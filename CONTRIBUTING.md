@@ -84,7 +84,7 @@ npm ci
 python scripts/validate.py
 ```
 
-It checks the frontmatter schema, `id`s, prerequisites (existence and cycles), links and that every formula compiles.
+It checks the frontmatter schema, `id`s, prerequisites (existence and cycles), links and that every formula compiles. On a pull request it also checks that new pages have at least 800 words and a figure (*Depth* in [conventions.md](conventions.md)).
 
 ## The path of a pull request
 
