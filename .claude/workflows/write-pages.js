@@ -65,13 +65,18 @@ phase('Plan')
 const state = await agent(
   `${TOOLS}\n\nCall my_task once and list_tasks once. Change nothing: do not claim, submit or ` +
     'release anything.\n\nFor every task my_task returns in state "in_review", read its pull ' +
-    'request with `gh pr view <pr_url> --json reviews,comments,commits` and decide needsFix. ' +
+    'request with `gh pr view <pr_url> --json headRefName,reviews,comments,commits` (and ' +
+    '`gh api repos/{owner}/{repo}/pulls/<n>/comments` for inline comments) and decide needsFix. ' +
     'needsFix is true when its `validate` check failed (my_task `ci.conclusion` is "failure"), ' +
-    'when my_task lists conflicts, or when a review or comment by a repository owner, member or ' +
-    "collaborator (authorAssociation OWNER, MEMBER or COLLABORATOR, not the bot) is newer than " +
-    "the PR's latest commit. Otherwise false. In `why`, say what has to be fixed, quoting the " +
-    'review points briefly. Claimed tasks have needsFix false.\n\nReturn every task of mine ' +
-    'and every open task, exactly as listed.',
+    'when my_task lists conflicts, or when there is feedback newer than the last work commit. ' +
+    'The last work commit is the newest commit whose headline is not "Update from main" (the ' +
+    'site adds those by itself when main moves; they are not answers to feedback). Feedback ' +
+    'means, from a repository owner, member or collaborator (authorAssociation OWNER, MEMBER or ' +
+    'COLLABORATOR, never the bot): a CHANGES_REQUESTED review, a review with a body, an inline ' +
+    'comment or a conversation comment. A bare APPROVED or COMMENTED review with no body is not ' +
+    'feedback. Otherwise needsFix is false. In `why`, say what has to be fixed, quoting the ' +
+    'review points briefly. Claimed tasks have needsFix false. Give each in-review task its ' +
+    'headRefName.\n\nReturn every task of mine and every open task.',
   {
     schema: {
       type: 'object',
@@ -85,6 +90,7 @@ const state = await agent(
               title: { type: 'string' },
               state: { type: 'string', enum: ['claimed', 'in_review'] },
               prUrl: { type: 'string' },
+              headRefName: { type: 'string', description: "the PR's head branch" },
               needsFix: { type: 'boolean' },
               why: { type: 'string' },
             },
@@ -115,7 +121,14 @@ const kindRank = (title) => {
 }
 const fixes = state.mine
   .filter((t) => t.state === 'in_review' && t.needsFix)
-  .map((t) => ({ number: t.number, title: t.title, kind: 'fix', why: t.why || '', prUrl: t.prUrl }))
+  .map((t) => ({
+    number: t.number,
+    title: t.title,
+    kind: 'fix',
+    why: t.why || '',
+    prUrl: t.prUrl || '',
+    branch: t.headRefName || '',
+  }))
 const held = state.mine
   .filter((t) => t.state === 'claimed')
   .map((t) => ({ number: t.number, title: t.title, kind: 'held' }))
@@ -160,8 +173,12 @@ const RESULT = {
 
 const START = {
   fix:
-    'This task is in review and needs work. What to fix: WHY. Fix every point, check, and ' +
-    'resubmit the complete set of files of the pull request.',
+    'This task is in review and needs work. What to fix: {WHY}. Your worktree starts from ' +
+    "main, which does not have the pull request's files: first load them with " +
+    '`git -C {DIR} fetch -q origin {BRANCH}` and `git -C {DIR} checkout FETCH_HEAD -- <paths>`, ' +
+    'taking the paths from `gh pr diff {PR} --name-only`. Edit those files, never the older ' +
+    'versions from main. Fix every point, check, and resubmit the complete set of files of the ' +
+    'pull request.',
   held:
     'You already hold this task without a pull request (an earlier batch stopped). Carry on ' +
     'from reading the rules and the pages.',
@@ -171,13 +188,20 @@ const START = {
 }
 
 const work = (t) => {
-  const dir = `\${TMPDIR:-/tmp}/naturae-batch/task-${t.number}`
+  const dir = `${ROOT}/.claude/batch/task-${t.number}`
+  const start = START[t.kind]
+    .replace('{WHY}', t.why || '')
+    .replaceAll('{DIR}', `"${dir}"`)
+    .replace('{BRANCH}', t.branch || '')
+    .replace('{PR}', t.prUrl || '')
   return (
     `${TOOLS}\n\nYou are one of several agents in a Naturae maintainer's batch. Work on task ` +
     `#${t.number} ("${t.title}") only, with the naturae:contribute skill (load it with the ` +
-    `Skill tool) and the task number ${t.number}. ${START[t.kind].replace('WHY', t.why || '')}\n\n` +
+    `Skill tool) and the task number ${t.number}. ${start}\n\n` +
     'Batch rules:\n' +
-    `- Work in a git worktree of your own: \`git -C ${ROOT} worktree add --detach "${dir}" origin/main\` ` +
+    `- Work in a git worktree of your own. First clear any left by an earlier batch: ` +
+    `\`git -C ${ROOT} worktree remove --force "${dir}" 2>/dev/null; git -C ${ROOT} worktree prune\`, ` +
+    `then \`git -C ${ROOT} worktree add --detach "${dir}" origin/main\` ` +
     '(if git reports a lock, wait a few seconds and try again). Read and write files only there, ' +
     "and only the paths this task needs under content/ and figures/.\n" +
     '- Run each figure script with `uv run --with matplotlib python <script>` to produce its SVG; ' +

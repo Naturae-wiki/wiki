@@ -3,3 +3,6 @@ __pycache__/
 *.pyc
 .venv/
 .DS_Store
+
+# Worktrees of the write-pages workflow (.claude/workflows/write-pages.js)
+.claude/batch/
