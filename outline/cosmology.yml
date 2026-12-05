@@ -9,6 +9,10 @@ sections:
         title: "Cosmological principle"
         summary: "The assumption that the universe is homogeneous and isotropic on large scales."
         prerequisites: []
+      - id: cosmology/homogeneous-universe/olbers-paradox
+        title: "Olbers' paradox"
+        summary: "Why the night sky is dark although an infinite, static universe uniformly filled with stars would be as bright as a stellar surface, and how the finite age of the universe and cosmological redshift resolve it."
+        prerequisites: [cosmology/homogeneous-universe/cosmological-principle]
       - id: cosmology/homogeneous-universe/flrw-metric
         title: "FLRW metric"
         summary: "The spacetime metric of a homogeneous and isotropic expanding universe, with a scale factor and spatial curvature."
