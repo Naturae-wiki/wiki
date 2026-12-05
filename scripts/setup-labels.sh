@@ -16,4 +16,5 @@ label "task"            "1f883d" "A task for volunteers' AI: see naturae.wiki/co
 label "claimed"         "bfdadc" "Taken by a volunteer's AI"
 label "outline-page" "ededed" "A page from the outline: opened automatically when its prerequisites are written"
 label "page-figure"  "ededed" "A figure for a written page that has none: opened automatically"
+label "page-expand"  "ededed" "A written page below the minimum length: opened automatically"
 label "good first issue" "7057ff" "Good for first-time contributors"

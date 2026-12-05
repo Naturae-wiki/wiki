@@ -116,6 +116,81 @@ def extract_links(md: str) -> list[tuple[str, int]]:
     return [(m.group(1), md.count("\n", 0, m.start()) + 1) for m in _LINK_RE.finditer(md)]
 
 
+# --- Depth and figures -------------------------------------------------------
+
+# A figure as `figures/README.md` asks: an image from `figures/`, embedded as an image. SVG for
+# figures generated from code; PNG or JPEG only for open-source images on Medicine pages.
+FIGURE_EMBED_RE = re.compile(r"!\[[^\]]*\]\([^)\s]*figures/[^)\s]+\.(?:svg|png|jpe?g)\)")
+_COMMENT_RE = re.compile(r"<!--.*?-->", re.S)
+
+
+def has_figure(body: str) -> bool:
+    return bool(FIGURE_EMBED_RE.search(strip_code(body)))
+
+
+def prose_words(body: str) -> int:
+    """Words of prose in a page body: code, formulas, HTML comments and link targets are left
+    out, and a word is a run of letters. naturae.wiki's check_files counts the same way, so
+    keep the two in step (src/tasks/depth.rs in the site's repository)."""
+    text = _COMMENT_RE.sub(" ", strip_code(body))
+    out = []
+    i, n = 0, len(text)
+    while i < n:
+        c = text[i]
+        if c == "\\":  # an escaped character, such as \$
+            i += 2
+        elif text.startswith("$$", i):
+            j = text.find("$$", i + 2)
+            i = n if j < 0 else j + 2
+        elif c == "$":
+            j = text.find("$", i + 1)
+            nl = text.find("\n", i + 1)
+            i = i + 1 if j < 0 or 0 <= nl < j else j + 1  # a lone $ is just a sign
+        elif text.startswith("](", i):
+            j = text.find(")", i + 2)
+            i = n if j < 0 else j + 1
+        else:
+            out.append(c)
+            i += 1
+            continue
+        out.append(" ")
+    words, in_word = 0, False
+    for ch in out:
+        if ch.isalpha():
+            words += not in_word
+            in_word = True
+        else:
+            in_word = False
+    return words
+
+
+@dataclass(frozen=True)
+class PageRules:
+    min_words: int = 0
+    require_figure: bool = False
+
+
+def page_rules(root: Path = ROOT) -> PageRules:
+    """`.github/page-rules.yml`; a missing file turns both rules off."""
+    f = root / ".github" / "page-rules.yml"
+    data = (yaml.safe_load(f.read_text(encoding="utf-8")) if f.exists() else None) or {}
+    if not isinstance(data, dict):
+        raise ValueError(f"{f}: must be a mapping, got {data!r}")
+    return PageRules(min_words=int(data.get("min_words") or 0),
+                     require_figure=bool(data.get("require_figure")))
+
+
+def no_figure_ids(root: Path = ROOT) -> set[str]:
+    """Pages a maintainer decided need no figure (`.github/no-figure.yml`)."""
+    f = root / ".github" / "no-figure.yml"
+    data = yaml.safe_load(f.read_text(encoding="utf-8")) if f.exists() else None
+    if data is None:
+        return set()
+    if not isinstance(data, list) or not all(isinstance(a, str) for a in data):
+        raise ValueError(f"{f}: must be a list of page ids (strings), got {data!r}")
+    return set(data)
+
+
 # --- RAG chunking ------------------------------------------------------------
 
 

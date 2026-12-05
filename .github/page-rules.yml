@@ -1,0 +1,10 @@
+# Limits for pages, read by scripts/validate.py, scripts/release_tasks.py and naturae.wiki's
+# check_files tool. See "Depth" in conventions.md.
+#
+# Words are counted in the prose only: front matter, code, formulas, HTML comments and link
+# targets are left out (content_lib.prose_words).
+# - A new page needs at least min_words; a changed page may not drop below it.
+# - A written page below it gets an "Expand" task.
+min_words: 800
+# A new page must embed at least one figure from figures/, unless its id is in no-figure.yml.
+require_figure: true

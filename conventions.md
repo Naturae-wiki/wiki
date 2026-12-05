@@ -12,6 +12,30 @@ Writing and notation rules for every page. If a page needs something that isn't 
 - **`references`** (optional) lists only the sources actually used to check the page, never a generic reading list. Allowed licenses: public domain, CC0, CC BY, CC BY-SA. Words stay ours: facts and equations can be checked against a source, sentences are not copied or closely paraphrased.
 - Language: English (British or American spelling, but consistent within a page).
 
+## Depth
+
+A page is the place a reader learns the concept properly, not a summary of it. Every page:
+
+- **Starts with the idea in words**: what the concept is for and the picture to keep in mind,
+  before any formula.
+- **States it precisely**: the definition, law or theorem, with every symbol named and its units.
+- **Shows where it comes from**: the derivation or proof, every step written out (see *Rigour and
+  checks*). A Medicine page explains the mechanism step by step instead.
+- **Works at least one example** with real numbers (or, in Medicine, a concrete case) that a
+  reader can follow and check.
+- **Checks the result**: a limiting case, a dimensional check, or what happens when an assumption
+  fails.
+- **Names the common mistakes and misconceptions**, and the limits of the model.
+- **Has at least one figure** where a picture helps, which is almost always: a setup, a graph of
+  the result, a diagram of the mechanism (see *Figures*).
+- **Places itself in the wiki**: what it builds on, and what later pages use it for.
+
+As a guide that is **800 to 1,500 words** of prose. New pages must have at least **800**, counted
+by `validate.py` without front matter, code, formulas or link targets, and must embed a figure
+unless the page is listed in [.github/no-figure.yml](.github/no-figure.yml). Both limits live in
+[.github/page-rules.yml](.github/page-rules.yml). Written pages below the limit get an automatic
+"Expand" task.
+
 ## Formulas (KaTeX)
 
 - Inline `$...$`, display `$$...$$` on their own lines.
