@@ -4,6 +4,9 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import content_lib as cl  # noqa: E402
 
+# The site's src/tasks/depth.rs is tested with the same cases (tests/tasks_depth.rs in
+# Naturae-wiki/website): keep the two in step.
+
 
 def test_prose_words_counts_plain_words():
     assert cl.prose_words("The velocity of a body.\n\nIt changes.") == 7
@@ -31,12 +34,19 @@ def test_prose_words_counts_hyphens_and_accents_as_word_breaks_only():
     assert cl.prose_words("Schrödinger's well-known equation") == 5
 
 
+def test_prose_words_keeps_an_unclosed_fence_or_comment():
+    assert cl.prose_words("```\nthree more words") == 3
+    assert cl.prose_words("<!-- not closed") == 2
+
+
 def test_has_figure():
     assert cl.has_figure("![Plot](../../figures/a/b/plot.svg)")
     assert cl.has_figure("![Heart. Public domain](../../figures/anatomy/x/heart.jpeg)")
     assert not cl.has_figure("[a link to a figure](../../figures/a/plot.svg)")
     assert not cl.has_figure("```\n![Plot](../../figures/a/plot.svg)\n```")
     assert not cl.has_figure("![Photo](https://example.org/photo.png)")
+    assert not cl.has_figure("![Empty](figures/.svg)")
+    assert not cl.has_figure("![Loop](../../figures/a/loop.gif)")
 
 
 def test_page_rules_defaults_and_file(tmp_path):
