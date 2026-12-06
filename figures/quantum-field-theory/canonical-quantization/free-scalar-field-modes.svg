@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 300" width="660" height="300" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724" stroke-linejoin="round">
+<g fill="none" stroke="#2b2724">
+<path d="M52.0 28V250H320.0"/>
+<path d="M52.0 250v4M96.7 250v4M141.3 250v4M186.0 250v4M230.7 250v4M275.3 250v4M320.0 250v4M52.0 250.0h-4M52.0 188.3h-4M52.0 126.7h-4M52.0 65.0h-4"/>
+<path d="M52.0 65.0L186.0 250.0L320.0 65.0M120 46h26" stroke-dasharray="5 3"/>
+<polyline points="52.0,55.0 56.5,60.8 60.9,66.7 65.4,72.4 69.9,78.2 74.3,84.0 78.8,89.7 83.3,95.3 87.7,101.0 92.2,106.6 96.7,112.1 101.1,117.6 105.6,123.0 110.1,128.4 114.5,133.6 119.0,138.8 123.5,143.9 127.9,148.9 132.4,153.7 136.9,158.3 141.3,162.8 145.8,167.0 150.3,171.0 154.7,174.7 159.2,178.1 163.7,181.1 168.1,183.6 172.6,185.6 177.1,187.1 181.5,188.0 186.0,188.3 190.5,188.0 194.9,187.1 199.4,185.6 203.9,183.6 208.3,181.1 212.8,178.1 217.3,174.7 221.7,171.0 226.2,167.0 230.7,162.8 235.1,158.3 239.6,153.7 244.1,148.9 248.5,143.9 253.0,138.8 257.5,133.6 261.9,128.4 266.4,123.0 270.9,117.6 275.3,112.1 279.8,106.6 284.3,101.0 288.7,95.3 293.2,89.7 297.7,84.0 302.1,78.2 306.6,72.4 311.1,66.7 315.5,60.8 320.0,55.0" stroke-width="2"/>
+<path d="M120 66h26" stroke-width="2"/>
+<path d="M186.0 194.3V250.0M183.0 200.3L186.0 194.3l3 6M183.0 244.0L186.0 250.0l3 -6" stroke="#8C3B2E"/>
+<path d="M400 28V250M400 250.0h-4M400 215.3h-4M400 180.6h-4M400 145.9h-4M400 111.2h-4M400 76.6h-4M400 41.9h-4"/>
+<path d="M438 250.0h40M438 215.3h40M438 180.6h40M438 145.9h40M438 111.2h40M438 76.6h40M438 41.9h40" stroke="#8C3B2E" stroke-width="2"/>
+<path d="M430.0 215.3V250.0M427.0 221.3L430.0 215.3l3 6M427.0 244.0L430.0 250.0l3 -6" stroke="#8C3B2E"/>
+<path d="M515 250.0h40M515 187.5h40M515 124.9h40M515 62.4h40" stroke="#2F5D7C" stroke-width="2" stroke-dasharray="7 4"/>
+<path d="M507.0 187.5V250.0M504.0 193.5L507.0 187.5l3 6M504.0 244.0L507.0 250.0l3 -6" stroke="#2F5D7C"/>
+<path d="M592 250.0h40M592 156.6h40M592 63.2h40" stroke="#5B7F3A" stroke-width="2" stroke-dasharray="2 4"/>
+<path d="M584.0 156.6V250.0M581.0 162.6L584.0 156.6l3 6M581.0 244.0L584.0 250.0l3 -6" stroke="#5B7F3A"/>
+</g>
+<circle cx="186.0" cy="188.3" r="5" fill="#8C3B2E"/>
+<circle cx="458.0" cy="28.9" r="5" fill="#8C3B2E"/>
+<rect x="248.5" y="134.3" width="9" height="9" fill="#2F5D7C"/>
+<rect x="530.5" y="44.9" width="9" height="9" fill="#2F5D7C"/>
+<polygon points="297.7,78.0 292.2,88.0 303.2,88.0" fill="#5B7F3A"/>
+<polygon points="612.0,44.2 606.5,54.2 617.5,54.2" fill="#5B7F3A"/>
+<g text-anchor="middle">
+<text x="52.0" y="267">−3</text>
+<text x="96.7" y="267">−2</text>
+<text x="141.3" y="267">−1</text>
+<text x="186.0" y="267">0</text>
+<text x="230.7" y="267">1</text>
+<text x="275.3" y="267">2</text>
+<text x="320.0" y="267">3</text>
+<text x="186.0" y="288">momentum <tspan font-style="italic">p</tspan> / <tspan font-style="italic">m</tspan></text>
+<text transform="translate(14 139) rotate(-90)">mode frequency <tspan font-style="italic">ω</tspan> / <tspan font-style="italic">m</tspan></text>
+<text transform="translate(366 139) rotate(-90)">energy above the vacuum, <tspan font-style="italic">E</tspan> / <tspan font-style="italic">m</tspan></text>
+<text x="458" y="267"><tspan font-style="italic">p</tspan> = 0</text>
+<text x="535" y="267"><tspan font-style="italic">p</tspan> = 1.5 <tspan font-style="italic">m</tspan></text>
+<text x="612" y="267"><tspan font-style="italic">p</tspan> = 2.5 <tspan font-style="italic">m</tspan></text>
+</g>
+<g text-anchor="end">
+<text x="652" y="12">number of quanta <tspan font-style="italic">n</tspan> beside each level</text>
+<text x="45.0" y="254.0">0</text>
+<text x="45.0" y="192.3">1</text>
+<text x="45.0" y="130.7">2</text>
+<text x="45.0" y="69.0">3</text>
+<text x="389" y="254.0">0</text>
+<text x="389" y="219.3">1</text>
+<text x="389" y="184.6">2</text>
+<text x="389" y="149.9">3</text>
+<text x="389" y="115.2">4</text>
+<text x="389" y="80.6">5</text>
+<text x="389" y="45.9">6</text>
+</g>
+<text x="152" y="50">massless: <tspan font-style="italic">ω</tspan> = |<tspan font-style="italic">p</tspan>|</text>
+<text x="152" y="70"><tspan font-style="italic">ω</tspan> = √(<tspan font-style="italic">p</tspan>² + <tspan font-style="italic">m</tspan>²)</text>
+<text x="193.0" y="222.2" fill="#8C3B2E"><tspan font-style="italic">m</tspan></text>
+<text x="424" y="236.7" fill="#8C3B2E" text-anchor="end"><tspan font-style="italic">ω</tspan></text>
+<g font-size="10">
+<text x="483" y="253.5">0</text>
+<text x="483" y="218.8">1</text>
+<text x="483" y="184.1">2</text>
+<text x="483" y="149.4">3</text>
+<text x="483" y="114.8">4</text>
+<text x="483" y="80.1">5</text>
+<text x="483" y="45.4">6</text>
+<text x="560" y="253.5">0</text>
+<text x="560" y="191.0">1</text>
+<text x="560" y="128.4">2</text>
+<text x="560" y="65.9">3</text>
+<text x="637" y="253.5">0</text>
+<text x="637" y="160.1">1</text>
+<text x="637" y="66.7">2</text>
+</g>
+</svg>
