@@ -649,3 +649,104 @@ def test_client_create_figure_checks_its_label():
     finally:
         stub.stop()
     assert stub.writes()[0][3]["labels"] == ["task", "page-figure"]
+
+
+# --- Expand tasks ------------------------------------------------------------
+
+RULES = rt.PageRules(min_words=10, require_figure=True)
+
+
+def exp_issue(n, pid, open=True, reason=None, labels=("page-expand",), extra="", title="t"):
+    return rt.TaskIssue(n, title, rt.expand_marker(pid) + "\n" + extra, open, tuple(labels), reason)
+
+
+def WW(pid, words, area="a", fig=False, title=None):
+    return rt.WrittenPage(pid, title or pid, area, fig, words)
+
+
+def page_rules_file(root, min_words=10):
+    f = root / ".github" / "page-rules.yml"
+    f.parent.mkdir(exist_ok=True)
+    f.write_text(f"min_words: {min_words}\nrequire_figure: true\n", encoding="utf-8")
+
+
+def test_expand_marker_round_trip_and_kinds_do_not_mix():
+    assert rt.parse_expand_marker(rt.expand_marker("a/s/x")) == "a/s/x"
+    assert rt.parse_expand_marker(rt.figure_marker("a/s/x")) is None
+    assert rt.parse_figure_marker(rt.expand_marker("a/s/x")) is None
+    assert rt.parse_marker(rt.expand_marker("a/s/x")) is None
+
+
+def test_written_pages_count_words(tmp_path):
+    write_page(tmp_path, "a/s/one", "One", "Three short words. $x = 1$")
+    assert rt.written_pages(tmp_path)[0].words == 3
+
+
+def test_expand_ready_takes_short_pages_in_turn_and_skips_busy_and_blocked():
+    pages = [WW("a/1", 5), WW("a/2", 50), WW("a/3", 5), WW("a/4", 5), WW("a/5", 5),
+             WW("b/1", 9, "b")]
+    issues = [exp_issue(1, "a/3"),                                   # open: blocks
+              exp_issue(2, "a/4", open=False, reason="not_planned",
+                        extra=rt.WITHDRAWN)]                         # withdrawn: may return
+    ready = rt.expand_ready(pages, 10, issues, busy={"a/5"})
+    assert [p.id for p in ready] == ["a/1", "b/1", "a/4"]
+
+
+def test_render_expand_issue_asks_for_a_figure_only_when_missing():
+    title, body = rt.render_expand_issue(WW("a/s/v", 120, title="Velocity"), RULES)
+    assert title == "[task] Expand: Velocity"
+    assert body.startswith(rt.expand_marker("a/s/v"))
+    assert "### Kind\nChange to existing pages\n" in body
+    assert "it has 120 words of prose" in body and "at least 10" in body
+    assert "figures/a/s/" in body
+    _, with_fig = rt.render_expand_issue(WW("a/s/v", 120, fig=True), RULES)
+    _, waived = rt.render_expand_issue(WW("a/s/v", 120), RULES, {"a/s/v"})
+    assert "no figure yet" not in with_fig and "no figure yet" not in waived
+
+
+def test_plan_expand_sync_closes_long_and_gone_pages_and_refreshes_text():
+    pages = [WW("a/long", 20), WW("a/short", 3, title="Short")]
+    issues = [exp_issue(1, "a/long"), exp_issue(2, "a/gone"), exp_issue(3, "a/short"),
+              exp_issue(4, "a/gone", labels=("page-expand", "claimed"))]
+    acts = rt.plan_expand_sync(pages, RULES, set(), issues)
+    assert acts[0] == rt.Close(1, "completed", "This page now has 20 words of prose on main.",
+                               False)
+    assert acts[1].number == 2 and acts[1].withdraw
+    assert isinstance(acts[2], rt.Edit) and acts[2].title == "[task] Expand: Short"
+    assert len(acts) == 3
+
+
+def test_figure_ready_leaves_short_and_busy_pages_to_expand_tasks():
+    pages = [WW("a/1", 5), WW("a/2", 50), WW("a/3", 50)]
+    assert [p.id for p in rt.figure_ready(pages, set(), [], 10, {"a/3"})] == ["a/2"]
+
+
+def test_plan_run_opens_expand_tasks_between_page_and_figure_tasks(tmp_path):
+    _figure_setup(tmp_path, 1, 2)  # one outline page, two short written pages without figures
+    write_page(tmp_path, "a/s/long", "Long", " ".join(["word"] * 12))
+    page_rules_file(tmp_path)
+    acts = rt.plan_run(tmp_path, [], 50, 200, 5, max_expands_available=5)
+    assert [(a.label, a.title) for a in acts] == [
+        ("outline-page", "[task] Write: P0"),
+        ("page-expand", "[task] Expand: W0"), ("page-expand", "[task] Expand: W1"),
+        ("page-figure", "[task] Figure: Long")]
+    # Without an Expand cap, short pages get no task of either kind.
+    assert [a.label for a in rt.plan_run(tmp_path, [], 50, 200, 5)] == ["outline-page",
+                                                                         "page-figure"]
+
+
+def test_plan_run_write_tasks_carry_the_page_rules(tmp_path):
+    _figure_setup(tmp_path, 1, 0)
+    page_rules_file(tmp_path, 800)
+    body = rt.plan_run(tmp_path, [], 50, 200)[0].body
+    assert "at least 800 words of prose" in body
+    assert "embeds at least one figure" in body
+
+
+def test_client_reads_expand_tasks_too():
+    stub = Stub({1: []})
+    try:
+        rt.GitHubIssues("o/r", "tok", stub.url).outline_issues()
+    finally:
+        stub.stop()
+    assert any("labels=page-expand" in e[1] for e in stub.log)

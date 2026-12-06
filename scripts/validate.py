@@ -16,6 +16,9 @@ Pull request checks (on when BASE_SHA is set, as the workflow does):
   9. a page touched by a PR may stay/become `reviewed` only if the same PR adds a
      review by its author; otherwise it must go back to `in-review`
  10. new pages created by an agent must be `ai-draft` with `generated_by`
+ 11. depth (`.github/page-rules.yml`): a new page has at least `min_words` words of prose and
+     embeds a figure unless it is in `.github/no-figure.yml`; a changed page may not drop
+     below `min_words` (a page already below it, or without a figure, only gets a warning)
 
 Local use:  python scripts/validate.py [--no-katex]
 """
@@ -42,8 +45,12 @@ from content_lib import (  # noqa: E402
     Page,
     extract_links,
     extract_math,
+    has_figure,
     load_pages,
+    no_figure_ids,
+    page_rules,
     parse_frontmatter,
+    prose_words,
 )
 
 AI_LABEL = "ai-generated"
@@ -226,6 +233,9 @@ def check_pr(base: str) -> None:
     reviewers_src = file_at(base, ".github/reviewers.yml") or ""
     reviewers = set((yaml.safe_load(reviewers_src) or {}).get("reviewers") or [])
 
+    rules = page_rules()
+    no_figure = no_figure_ids()
+
     agent_pr = author.endswith("[bot]") or head_ref.startswith("ai/")
     if agent_pr and AI_LABEL not in labels:
         err(".github", f"agent PR (author '{author}', branch '{head_ref}') without the '{AI_LABEL}' label")
@@ -249,11 +259,12 @@ def check_pr(base: str) -> None:
                 warn(old_path, "deletes a reviewed page: needs an explicit OK from a reviewer")
             continue
 
-        new_meta, _, e = parse_frontmatter((ROOT / new_path).read_text(encoding="utf-8"))
+        new_meta, new_body, e = parse_frontmatter((ROOT / new_path).read_text(encoding="utf-8"))
         if e or not new_meta:
             continue  # already reported by the schema check
         old_src = None if code.startswith("A") else file_at(base, old_path)
-        old_meta = parse_frontmatter(old_src)[0] if old_src else None
+        old_meta, old_body, _ = parse_frontmatter(old_src) if old_src else (None, "", None)
+        check_depth(new_path, new_body, old_body if old_meta else None, rules, no_figure)
 
         old_reviews = (old_meta or {}).get("reviews") or []
         new_reviews = new_meta.get("reviews") or []
@@ -280,6 +291,32 @@ def check_pr(base: str) -> None:
         if is_ai and code.startswith("A"):
             if new_meta.get("status") != "ai-draft" or not new_meta.get("generated_by"):
                 err(new_path, "new pages written by an agent must have `status: ai-draft` and `generated_by`", 1)
+
+
+def check_depth(path: str, body: str, old_body: str | None, rules, no_figure: set[str]) -> None:
+    """Check 11. `old_body` is None for a new page."""
+    pid = Path(path).relative_to("content").with_suffix("").as_posix()
+    words = prose_words(body)
+    short = words < rules.min_words
+    see = "see Depth in conventions.md"
+    if old_body is None:
+        if short:
+            err(path, f"a new page needs at least {rules.min_words} words of prose, this one has "
+                      f"{words} ({see})", 1)
+        if rules.require_figure and not has_figure(body) and pid not in no_figure:
+            err(path, "a new page needs at least one figure from figures/, embedded as an image "
+                      f"(or a maintainer lists it in .github/no-figure.yml; {see})", 1)
+        return
+    if short:
+        old_words = prose_words(old_body)
+        if old_words >= rules.min_words:
+            err(path, f"the page drops from {old_words} to {words} words of prose, below the "
+                      f"minimum of {rules.min_words} ({see})", 1)
+        else:
+            warn(path, f"the page has {words} words of prose, below the minimum of "
+                       f"{rules.min_words} for new pages ({see})", 1)
+    if rules.require_figure and not has_figure(body) and pid not in no_figure:
+        warn(path, "the page has no figure yet", 1)
 
 
 # --- main --------------------------------------------------------------------
