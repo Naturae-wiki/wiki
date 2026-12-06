@@ -76,6 +76,8 @@ Naturae uses AI agents to write first drafts, under strict rules:
 - a draft becomes `reviewed` only through a separate PR by a reviewer, after reading it.
 - when they check a page against a source, they list it in `references` (title, author, `https` url, license, optional note). Only public-domain or CC0 / CC BY / CC BY-SA works are allowed there; the page text is always original.
 
+Maintainers listed in naturae.wiki's `NATURAE_MAINTAINERS` can run a batch of tasks with Claude Code: from a clean checkout of this repository on `main`, ask Claude to run the `write-pages` workflow ([.claude/workflows/write-pages.js](.claude/workflows/write-pages.js)) with a count, for example 20. It fixes the maintainer's pull requests that have review comments, failing checks or conflicts first, then takes new tasks (Write, then Expand, then Figure), four at a time, until 40 of their pull requests are waiting for review. Every task still goes through `check_files` and `submit_task`, and every pull request through human review.
+
 ## Checking locally
 
 ```bash
