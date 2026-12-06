@@ -25,7 +25,8 @@ jobs:
       github.event_name != 'issues' ||
       (github.event.action == 'labeled' && github.event.label.name == 'claimed') ||
       (github.event.action == 'closed' && (contains(github.event.issue.labels.*.name, 'outline-page') ||
-        contains(github.event.issue.labels.*.name, 'page-figure')))
+        contains(github.event.issue.labels.*.name, 'page-figure') ||
+        contains(github.event.issue.labels.*.name, 'page-expand')))
     # A burst of claims queues at most one run behind the current one; each run reads fresh
     # state. Set on the job, not the workflow, so skipped runs never displace a pending refill.
     concurrency:
@@ -50,6 +51,9 @@ jobs:
           MAX_AVAILABLE_PER_AREA: "3"
           MAX_OPEN: "200"
           # Unclaimed figure tasks for written pages that have no figure; 0 turns them off.
-          MAX_FIGURES_AVAILABLE: "20"
+          MAX_FIGURES_AVAILABLE: "40"
+          # Unclaimed Expand tasks for written pages below min_words in .github/page-rules.yml;
+          # they also add a figure when the page has none. 0 turns them off.
+          MAX_EXPANDS_AVAILABLE: "40"
           DRY_RUN: ${{ inputs.dry_run && 'true' || 'false' }}
         run: python scripts/release_tasks.py $([ "$DRY_RUN" = true ] && echo --dry-run)
