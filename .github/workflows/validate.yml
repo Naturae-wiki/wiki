@@ -41,6 +41,9 @@ jobs:
           PR_AUTHOR: ${{ github.event.pull_request.user.login }}
           PR_HEAD_REF: ${{ github.event.pull_request.head.ref }}
           PR_LABELS: ${{ toJson(github.event.pull_request.labels.*.name) }}
+          # PRs by this login record reviews made on naturae.wiki; validate.py lets them change
+          # only `status` and `reviews` (or `site_reviewers`). Empty turns that path off.
+          REVIEWS_APP_LOGIN: naturae-reviews[bot]
           # The labels above are frozen when the event fires; a label added a second later
           # (the task bot opens a PR, then labels it) is read live through these.
           PR_NUMBER: ${{ github.event.pull_request.number }}
