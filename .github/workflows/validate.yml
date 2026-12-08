@@ -16,10 +16,43 @@ permissions:
 jobs:
   validate:
     runs-on: ubuntu-latest
+    env:
+      # The reviews App: its PRs record reviews made on naturae.wiki and are merged without a
+      # code-owner review, so `validate` is all that checks them. validate.py lets them change
+      # only `status` and `reviews` (or `site_reviewers`); empty turns that path off.
+      REVIEWS_APP_LOGIN: naturae-reviews[bot]
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 0
+          fetch-depth: 0  # full history: BASE_SHA must be reachable
+
+      # This job runs the PR's own scripts and installs its own dependencies, so a reviews App
+      # PR that touched them could make `validate` pass whatever it contains. Before anything
+      # from the repo runs, allow it only pages and .github/reviewers.yml. Pure shell, no repo
+      # code. It relies on the App never having the `workflows` permission: a PR that edits
+      # this file runs the edited copy.
+      - name: Reviews App PR touches only pages and the reviewer list
+        if: github.event.pull_request.user.login == env.REVIEWS_APP_LOGIN
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          paths="$RUNNER_TEMP/reviews-app-paths"
+          git diff --name-only --no-renames -z "$BASE_SHA" HEAD > "$paths"
+          page='^content/.+\.md$'
+          bad=0
+          while IFS= read -r -d '' p; do
+            if [[ "$p" =~ $page || "$p" == ".github/reviewers.yml" ]]; then
+              continue
+            fi
+            printf 'not allowed for the reviews App: %q\n' "$p"
+            bad=1
+          done < "$paths"
+          if [ "$bad" -ne 0 ]; then
+            echo "::error::the reviews App may only change content/**/*.md and .github/reviewers.yml"
+          fi
+          exit "$bad"
 
       - uses: actions/setup-python@v5
         with:
@@ -41,9 +74,7 @@ jobs:
           PR_AUTHOR: ${{ github.event.pull_request.user.login }}
           PR_HEAD_REF: ${{ github.event.pull_request.head.ref }}
           PR_LABELS: ${{ toJson(github.event.pull_request.labels.*.name) }}
-          # PRs by this login record reviews made on naturae.wiki; validate.py lets them change
-          # only `status` and `reviews` (or `site_reviewers`). Empty turns that path off.
-          REVIEWS_APP_LOGIN: naturae-reviews[bot]
+          # REVIEWS_APP_LOGIN comes from the job's env.
           # The labels above are frozen when the event fires; a label added a second later
           # (the task bot opens a PR, then labels it) is read live through these.
           PR_NUMBER: ${{ github.event.pull_request.number }}

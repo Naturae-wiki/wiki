@@ -148,7 +148,8 @@ def test_app_review_handle_not_listed_fails(tmp_path, check):
     base = make_repo(sub, {PAGE: page()},
                      {".github/reviewers.yml": reviewers_yml(site=("mrossi", "lbianchi")),
                       PAGE: approved(entry(by="naturae:lbianchi"))})
-    assert has(check(base), PAGE)
+    # Changing the list makes it a list PR, where a page can only be set back to in-review.
+    assert has(check(base), PAGE, "site_reviewers", "also changed: reviews")
 
 
 def test_app_review_other_field_changed_fails(tmp_path, check):
@@ -177,6 +178,7 @@ def test_app_review_bad_entry_fails(tmp_path, check):
         entry(date="2026-13-01"),            # not a date
         entry(date="1 Dec 2026"),            # wrong format
         entry(date="2999-01-01"),            # in the future
+        entry(date="2025-12-31"),            # before site reviews existed
         entry(note="''"),                    # empty note
         entry() + "\n    extra: 1",          # unknown key
         "  - by: naturae:mrossi\n    date: 2026-12-01",  # no note
@@ -350,7 +352,7 @@ def test_app_revert_without_removal_fails(tmp_path, check):
     old = approved()
     base = make_repo(tmp_path, {PAGE: old},
                      {PAGE: old.replace("status: reviewed", "status: in-review")})
-    assert has(check(base), PAGE)
+    assert has(check(base), PAGE, "must set `status: reviewed`")
 
 
 def test_app_revert_changing_more_than_status_fails(tmp_path, check):
@@ -359,14 +361,16 @@ def test_app_revert_changing_more_than_status_fails(tmp_path, check):
     base = make_repo(tmp_path,
                      {".github/reviewers.yml": reviewers_yml(site=("mrossi", "lbianchi")), PAGE: old},
                      {".github/reviewers.yml": reviewers_yml(site=("lbianchi",)), PAGE: new})
-    assert has(check(base, head_ref="reviewers/1"), PAGE)
+    assert has(check(base, head_ref="reviewers/1"), PAGE, "also changed: title")
 
 
 def test_app_list_with_approval_fails(tmp_path, check):
     base = make_repo(tmp_path, {".github/reviewers.yml": reviewers_yml(), PAGE: page()},
                      {".github/reviewers.yml": reviewers_yml(site=("mrossi", "lbianchi")),
                       PAGE: approved()})
-    assert has(check(base, head_ref="reviewers/1"), PAGE)
+    errs = check(base, head_ref="reviewers/1")
+    assert has(errs, PAGE, "site_reviewers", "also changed: reviews")
+    assert has(errs, PAGE, "from `status: reviewed` to `in-review`")
 
 
 # --- everyone else -----------------------------------------------------------
@@ -406,7 +410,30 @@ def test_schema_by_accepts_github_logins_and_site_handles():
     schema = json.loads((Path(__file__).resolve().parent.parent / "schema" /
                          "frontmatter.schema.json").read_text(encoding="utf-8"))
     by = Draft202012Validator(schema["properties"]["reviews"]["items"]["properties"]["by"])
-    for ok in ("MarchicaG", "naturae:mrossi", "naturae:m-rossi-2"):
+    for ok in ("MarchicaG", "naturae:mrossi", "naturae:m-rossi-2", "naturae:abc",
+               "naturae:" + "a" * 30):
         assert by.is_valid(ok), ok
-    for bad in ("naturae:MRossi", "naturae:-x", "evil:x", "naturae:", "-x", "a b"):
+    for bad in ("naturae:MRossi", "naturae:-x", "evil:x", "naturae:", "-x", "a b", "naturae:a",
+                "naturae:ab", "naturae:" + "a" * 31, "naturae:abc-"):
         assert not by.is_valid(bad), bad
+
+
+@pytest.mark.parametrize("handle,ok", [
+    ("a", False), ("ab", False), ("abc", True), ("a" * 30, True), ("a" * 31, False),
+    ("a-b", True), ("-ab", False), ("ab-", False), ("aBc", False),
+])
+def test_handle_length_3_to_30(handle, ok):
+    assert bool(v.HANDLE_RE.fullmatch(handle)) is ok
+
+
+def test_app_short_handles_fail(tmp_path, check):
+    # Even if a 2-character handle got into the list by hand, the App can't review as it...
+    base = make_repo(tmp_path, {".github/reviewers.yml": reviewers_yml(site=("mrossi", "ab")),
+                                PAGE: page()}, {PAGE: approved(entry(by="naturae:ab"))})
+    assert has(check(base), PAGE, "naturae:<handle>")
+    # ...nor add one to the list.
+    sub = tmp_path / "list"
+    sub.mkdir()
+    v.ROOT = sub
+    base = make_repo(sub, {}, {".github/reviewers.yml": reviewers_yml(site=("mrossi", "a"))})
+    assert has(check(base, head_ref="reviewers/1"), ".github/reviewers.yml", "not valid handles")

@@ -324,8 +324,9 @@ def check_pr(base: str) -> None:
 
 REVIEWERS_FILE = ".github/reviewers.yml"
 SITE_PREFIX = "naturae:"
-HANDLE_RE = re.compile(r"^[a-z0-9]([a-z0-9-]{1,28}[a-z0-9])?$")
+HANDLE_RE = re.compile(r"^[a-z0-9][a-z0-9-]{1,28}[a-z0-9]$")  # 3-30 characters
 DATE_RE = re.compile(r"[0-9]{4}-[0-9]{2}-[0-9]{2}")
+FIRST_SITE_REVIEW = date(2026, 1, 1)  # no site review can be older than this
 REGULAR_FILE = "100644"
 ENTRY_KEYS = {"by", "date", "note"}
 _MISSING = object()
@@ -630,6 +631,8 @@ def check_site_entry(path: str, entry, site: set[str]) -> None:
         err(path, f"the new review's `date` must be a date written YYYY-MM-DD, got {day!r}", 1)
     elif parsed > utc_today() + timedelta(days=1):
         err(path, f"the new review's `date` {day} is in the future", 1)
+    elif parsed < FIRST_SITE_REVIEW:
+        err(path, f"the new review's `date` {day} is before {FIRST_SITE_REVIEW.isoformat()}", 1)
     if not isinstance(note, str) or not note.strip():
         err(path, "the new review's `note` must say what was checked", 1)
 
@@ -676,10 +679,11 @@ def check_app_reopen(path: str, old: str, new: str, removed: set[str]) -> None:
     old_fm, new_fm, old_meta, new_meta = parts
     changed = _changed_keys(old_meta, new_meta, {"status"})
     if changed:
-        err(path, "a reviewer-list PR may only change a page's `status`; it also changed: "
+        err(path, "a PR that changes `site_reviewers` may only change a page's `status`; it also changed: "
                   + ", ".join(changed), 1)
     if old_meta.get("status") != "reviewed" or new_meta.get("status") != "in-review":
-        err(path, "a reviewer-list PR may only set a page from `status: reviewed` to `in-review`", 1)
+        err(path, "a PR that changes `site_reviewers` may only set a page from `status: reviewed` to "
+                  "`in-review`", 1)
     reviews = old_meta.get("reviews")
     last = reviews[-1] if isinstance(reviews, list) and reviews else None
     by = last.get("by") if isinstance(last, dict) else None
