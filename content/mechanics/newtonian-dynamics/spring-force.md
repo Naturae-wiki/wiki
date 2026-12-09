@@ -15,6 +15,7 @@ references:
     url: "https://openstax.org/details/books/physics"
     license: "CC-BY-4.0"
     note: "Ch. 5.5 \"Simple Harmonic Motion\": Hooke's law and spring constant."
+aliases: [forza elastica e legge di Hooke, legge di Hooke, forza elastica]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

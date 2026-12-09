@@ -4,6 +4,7 @@ title: "Virial equation of state"
 summary: "The expansion of pV/nRT in powers of density, with the second virial coefficient."
 prerequisites: [thermodynamics/thermodynamic-phase-transitions/real-gases]
 tags: [thermodynamics, real-gases, equation-of-state]
+aliases: [equazione di stato del viriale, sviluppo del viriale]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

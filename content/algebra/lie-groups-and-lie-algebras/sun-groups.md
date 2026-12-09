@@ -4,6 +4,7 @@ title: SU(N)
 summary: The general special unitary groups, their generators and fundamental representations.
 prerequisites: [algebra/lie-groups-and-lie-algebras/su3-group]
 tags: [sun, generators, fundamental-representation]
+aliases: [gruppo SU(N)]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

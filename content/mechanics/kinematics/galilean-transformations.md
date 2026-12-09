@@ -10,6 +10,7 @@ references:
     url: "https://www.lightandmatter.com/sn/"
     license: "CC-BY-SA-3.0"
     note: "Ch. 1, section \"Galilean Relativity\": inertial frames and the principle of Galilean relativity."
+aliases: [trasformazioni di Galileo, trasformazioni galileiane]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

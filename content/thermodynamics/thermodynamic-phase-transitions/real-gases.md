@@ -4,6 +4,7 @@ title: "Real gases"
 summary: "Deviations from ideal behaviour, the compressibility factor and the isotherms of a real gas."
 prerequisites: [thermodynamics/temperature-and-heat/ideal-gas-law]
 tags: [thermodynamics, real-gases, equation-of-state]
+aliases: [gas reali]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

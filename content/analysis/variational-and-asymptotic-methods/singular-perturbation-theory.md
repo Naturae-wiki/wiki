@@ -4,6 +4,7 @@ title: "Singular perturbation theory"
 summary: "Perturbation problems where a small parameter multiplies the highest derivative, requiring matched or multiple scales."
 prerequisites: [analysis/variational-and-asymptotic-methods/asymptotic-expansions]
 tags: [perturbation-theory, asymptotics, multiple-scales]
+aliases: [teoria delle perturbazioni singolari, perturbazioni singolari]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

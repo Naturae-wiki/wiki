@@ -4,6 +4,7 @@ title: Tensor product
 summary: The construction that combines two vector spaces into one, used for composite systems and multi-index objects.
 prerequisites: [algebra/linear-algebra/bases-and-dimension]
 tags: [linear-algebra, tensor-product, entanglement]
+aliases: [prodotto tensoriale]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

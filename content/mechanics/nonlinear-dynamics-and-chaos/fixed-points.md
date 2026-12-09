@@ -4,6 +4,7 @@ title: Fixed points
 summary: Equilibrium states of a dynamical system, where the vector field vanishes, classified by linearisation into nodes, foci, saddles and centres according to the eigenvalues of the Jacobian.
 prerequisites: [mechanics/nonlinear-dynamics-and-chaos/phase-space]
 tags: [dynamical-systems, stability, linearization]
+aliases: [punti fissi, punti di equilibrio]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

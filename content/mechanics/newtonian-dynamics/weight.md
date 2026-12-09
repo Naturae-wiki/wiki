@@ -15,6 +15,7 @@ references:
     url: "https://www.lightandmatter.com/lm/"
     license: "CC-BY-SA-3.0"
     note: "Section \"The acceleration of gravity is different in different locations.\""
+aliases: [peso, forza peso]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

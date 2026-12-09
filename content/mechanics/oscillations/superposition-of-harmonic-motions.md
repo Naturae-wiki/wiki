@@ -4,6 +4,7 @@ title: "Superposition of harmonic motions"
 summary: "Adding oscillations along the same line (beats) and along perpendicular lines (Lissajous figures)."
 prerequisites: [mechanics/oscillations/harmonic-oscillator]
 tags: [oscillations, superposition]
+aliases: [sovrapposizione di moti armonici, composizione di moti armonici]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

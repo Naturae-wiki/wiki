@@ -10,6 +10,7 @@ references:
     url: "https://www.lightandmatter.com/lm/"
     license: "CC-BY-SA-3.0"
     note: "Sections \"Reflection and transmission\", \"Inverted and uninverted reflections\", \"Quantitative Treatment of Reflection\" and \"Intensity of reflection\"."
+aliases: [riflessione e trasmissione delle onde]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

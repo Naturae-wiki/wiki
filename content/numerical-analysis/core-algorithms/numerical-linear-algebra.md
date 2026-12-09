@@ -4,6 +4,7 @@ title: Numerical linear algebra
 summary: Algorithms for linear systems and eigenvalue problems, such as LU, QR and iterative methods.
 prerequisites: [numerical-analysis/core-algorithms/rounding-errors, algebra/linear-algebra/eigenvalues-and-eigenvectors]
 tags: [numerical-methods, linear-algebra, matrices]
+aliases: [algebra lineare numerica]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

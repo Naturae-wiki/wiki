@@ -4,6 +4,7 @@ title: "Rolling motion"
 summary: "Rolling without slipping, the rolling constraint and bodies rolling down an incline."
 prerequisites: [mechanics/rigid-body/rotational-kinetic-energy, mechanics/angular-momentum/koenigs-theorems, mechanics/newtonian-dynamics/static-friction]
 tags: [rigid-body, rolling, friction]
+aliases: [moto di rotolamento, rotolamento]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

@@ -4,6 +4,7 @@ title: Damped oscillator
 summary: A harmonic oscillator with friction, showing underdamped, critically damped and overdamped behaviour.
 prerequisites: [mechanics/oscillations/harmonic-oscillator]
 tags: [oscillations, damping, friction]
+aliases: [oscillatore smorzato, oscillazioni smorzate]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

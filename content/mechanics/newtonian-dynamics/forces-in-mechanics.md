@@ -4,6 +4,7 @@ title: Weight, friction, elastic and viscous forces
 summary: "Force laws used throughout mechanics: weight near the Earth, static and kinetic friction, Hooke's law for springs, and drag proportional to velocity or its square."
 prerequisites: [mechanics/newtonian-dynamics/newtons-laws]
 tags: [dynamics, friction, springs, drag]
+aliases: ["forza peso, forza d'attrito, forza elastica e forza viscosa", forze in meccanica]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

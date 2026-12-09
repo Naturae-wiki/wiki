@@ -4,6 +4,7 @@ title: "Thermodynamic temperature scale"
 summary: "Kelvin's absolute scale defined from Carnot efficiencies, independent of any substance."
 prerequisites: [thermodynamics/second-law/carnot-theorem]
 tags: [thermodynamics, temperature, second-law]
+aliases: [scala termodinamica delle temperature, scala assoluta delle temperature]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

@@ -10,6 +10,7 @@ references:
     url: "https://www.lightandmatter.com/lm/"
     license: "CC-BY-SA-3.0"
     note: "Section \"Parallel axis theorem\"."
+aliases: [teorema di Huygens-Steiner, teorema degli assi paralleli, teorema di Steiner]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

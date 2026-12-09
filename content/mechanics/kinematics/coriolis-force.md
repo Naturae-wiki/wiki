@@ -4,6 +4,7 @@ title: "Coriolis force"
 summary: "The velocity-dependent fictitious force in a rotating frame, with effects on projectiles, winds and rivers."
 prerequisites: [mechanics/kinematics/fictitious-forces, mechanics/kinematics/rotating-reference-frames]
 tags: [dynamics, reference-frames, rotation]
+aliases: [forza di Coriolis]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

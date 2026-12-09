@@ -4,6 +4,7 @@ title: Inner product
 summary: A bilinear or sesquilinear pairing of vectors that defines lengths, angles and orthogonality.
 prerequisites: [algebra/linear-algebra/bases-and-dimension]
 tags: [linear-algebra, inner-product, orthogonality]
+aliases: [prodotto scalare, prodotto interno]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

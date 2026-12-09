@@ -4,6 +4,7 @@ title: Differential forms
 summary: Antisymmetric covariant tensor fields integrated over submanifolds, with the exterior derivative.
 prerequisites: [geometry/differential-geometry/vector-fields-on-manifolds, algebra/linear-algebra/dual-spaces]
 tags: [differential-forms, exterior-derivative, stokes-theorem]
+aliases: [forme differenziali]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

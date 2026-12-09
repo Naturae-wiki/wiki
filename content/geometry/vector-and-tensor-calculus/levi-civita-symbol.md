@@ -4,6 +4,7 @@ title: Levi-Civita symbol
 summary: The totally antisymmetric symbol used to express cross products, determinants and curls in index notation.
 prerequisites: [geometry/vector-and-tensor-calculus/index-notation]
 tags: [tensors, index-notation, cross-product]
+aliases: [simbolo di Levi-Civita, tensore di Levi-Civita]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

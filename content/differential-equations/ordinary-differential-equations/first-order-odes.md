@@ -4,6 +4,7 @@ title: First-order ODEs
 summary: Equations relating a function to its first derivative, solved by separation, integrating factors and exact methods.
 prerequisites: []
 tags: [ode, first-order, integrating-factor]
+aliases: [equazioni differenziali ordinarie del primo ordine, EDO del primo ordine]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

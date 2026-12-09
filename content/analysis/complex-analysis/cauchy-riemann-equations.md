@@ -4,6 +4,7 @@ title: Cauchy-Riemann equations
 summary: The pair of partial differential equations that the real and imaginary parts of a holomorphic function must satisfy.
 prerequisites: [analysis/complex-analysis/holomorphic-functions]
 tags: [complex-analysis, pde, harmonic-functions]
+aliases: [equazioni di Cauchy-Riemann]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

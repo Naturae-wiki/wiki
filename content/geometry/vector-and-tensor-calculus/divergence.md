@@ -4,6 +4,7 @@ title: Divergence
 summary: A scalar measure of how much a vector field spreads out from a point.
 prerequisites: [geometry/vector-and-tensor-calculus/gradient]
 tags: [vector-calculus, vector-fields, flux]
+aliases: [divergenza]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

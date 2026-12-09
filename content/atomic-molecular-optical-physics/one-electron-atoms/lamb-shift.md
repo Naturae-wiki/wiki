@@ -10,6 +10,7 @@ references:
     url: "https://en.wikipedia.org/wiki/Lamb_shift"
     license: "CC-BY-SA-4.0"
     note: "History (Lamb and Retherford 1947, Bethe 1947), Welton's heuristic derivation and the measured 2s-2p interval."
+aliases: [spostamento di Lamb]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

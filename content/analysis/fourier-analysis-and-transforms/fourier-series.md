@@ -4,6 +4,7 @@ title: Fourier series
 summary: Expansion of a periodic function in sines and cosines, with convergence properties.
 prerequisites: [algebra/linear-algebra/inner-product]
 tags: [fourier, series, periodic-functions]
+aliases: [serie di Fourier]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

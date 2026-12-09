@@ -4,6 +4,7 @@ title: Impulse
 summary: Impulse is the time integral of a force and equals the change in momentum; it describes brief, intense interactions where only the total effect is known.
 prerequisites: [mechanics/newtonian-dynamics/momentum]
 tags: [dynamics, momentum, impulse]
+aliases: [impulso]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

@@ -4,6 +4,7 @@ title: Curvature
 summary: A measure of how parallel transport depends on the path, encoded in the Riemann tensor.
 prerequisites: [geometry/differential-geometry/connections-and-covariant-derivative]
 tags: [curvature, riemann-tensor, parallel-transport]
+aliases: [curvatura]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

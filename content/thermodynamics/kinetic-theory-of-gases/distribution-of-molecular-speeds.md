@@ -4,6 +4,7 @@ title: "Distribution of molecular speeds"
 summary: "The Maxwell speed distribution and its most probable, mean and rms speeds."
 prerequisites: [thermodynamics/kinetic-theory-of-gases/temperature-and-molecular-kinetic-energy]
 tags: [kinetic-theory, probability, maxwell-distribution]
+aliases: [distribuzione delle velocità molecolari, distribuzione di Maxwell-Boltzmann]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

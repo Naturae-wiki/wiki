@@ -4,6 +4,7 @@ title: "Gibbs free energy"
 summary: "G = H - TS and equilibrium at fixed T and p."
 prerequisites: [thermodynamics/thermodynamic-potentials/helmholtz-free-energy, thermodynamics/thermodynamic-potentials/enthalpy]
 tags: [thermodynamics, potentials, free-energy]
+aliases: [energia libera di Gibbs, entalpia libera]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

@@ -4,6 +4,7 @@ title: "Lagrange points"
 summary: "The five equilibrium points of the restricted three-body problem and their stability."
 prerequisites: [mechanics/gravitation-and-central-forces/three-body-problem, mechanics/kinematics/rotating-reference-frames]
 tags: [gravity, three-body-problem, rotating-frames]
+aliases: [punti di Lagrange, punti lagrangiani]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

@@ -4,6 +4,7 @@ title: Lagrangian density
 summary: The function of fields and their derivatives whose integral over space and time is the action of a field theory; its stationarity gives the Euler-Lagrange field equations.
 prerequisites: [mechanics/lagrangian-mechanics/principle-of-least-action]
 tags: [field-theory, lagrangian-mechanics, variational-principles]
+aliases: [densità lagrangiana, densità di lagrangiana]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

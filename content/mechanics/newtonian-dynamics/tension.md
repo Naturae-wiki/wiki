@@ -15,6 +15,7 @@ references:
     url: "https://www.lightandmatter.com/sn/"
     license: "CC-BY-SA-3.0"
     note: "Ch. 3, section \"Transmission of forces by low-mass objects\"."
+aliases: [tensione]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

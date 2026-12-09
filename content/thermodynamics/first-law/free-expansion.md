@@ -4,6 +4,7 @@ title: "Free expansion"
 summary: "Joule's free expansion of a gas and why the internal energy of an ideal gas depends only on T."
 prerequisites: [thermodynamics/first-law/first-law-of-thermodynamics, thermodynamics/temperature-and-heat/ideal-gas-law]
 tags: [thermodynamics, ideal-gas, irreversibility]
+aliases: [espansione libera, espansione libera di Joule]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

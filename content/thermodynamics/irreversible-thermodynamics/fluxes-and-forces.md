@@ -4,6 +4,7 @@ title: "Thermodynamic fluxes and forces"
 summary: "Entropy production as a sum of fluxes times forces, and linear phenomenological laws."
 prerequisites: [thermodynamics/irreversible-thermodynamics/entropy-production]
 tags: [thermodynamics, non-equilibrium, transport]
+aliases: [flussi e forze termodinamiche]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

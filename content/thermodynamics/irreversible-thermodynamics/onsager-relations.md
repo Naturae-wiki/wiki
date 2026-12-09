@@ -4,6 +4,7 @@ title: "Onsager reciprocal relations"
 summary: "Symmetry of the phenomenological coefficients from microscopic reversibility."
 prerequisites: [thermodynamics/irreversible-thermodynamics/fluxes-and-forces]
 tags: [thermodynamics, non-equilibrium, symmetry]
+aliases: [relazioni di reciprocità di Onsager, relazioni di Onsager]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

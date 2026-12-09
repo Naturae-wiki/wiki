@@ -4,6 +4,7 @@ title: "Law of mass action"
 summary: "Equilibrium constants for gas reactions and van 't Hoff's equation."
 prerequisites: [thermodynamics/open-and-chemical-systems/chemical-equilibrium]
 tags: [thermodynamics, chemistry, equilibrium]
+aliases: [legge di azione di massa, "legge dell'azione di massa"]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

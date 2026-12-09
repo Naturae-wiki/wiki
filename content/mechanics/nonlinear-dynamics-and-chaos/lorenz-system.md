@@ -4,6 +4,7 @@ title: "Lorenz system"
 summary: "The three-variable model of convection whose butterfly-shaped attractor started the study of chaos."
 prerequisites: [mechanics/nonlinear-dynamics-and-chaos/strange-attractors]
 tags: [chaos, strange-attractors, dynamical-systems]
+aliases: [sistema di Lorenz, attrattore di Lorenz]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

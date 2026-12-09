@@ -4,6 +4,7 @@ title: Rectilinear motion
 summary: Motion along a straight line described by x(t), v(t) and a(t), with the equations for constant acceleration and the graphical meaning of derivatives and integrals.
 prerequisites: [mechanics/kinematics/acceleration]
 tags: [kinematics, one-dimensional, acceleration]
+aliases: [moto rettilineo]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

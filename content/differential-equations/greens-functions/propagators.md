@@ -4,6 +4,7 @@ title: "Propagators"
 summary: "Green's functions of time-dependent equations, giving evolution of a state from one point to another."
 prerequisites: [differential-equations/greens-functions/greens-functions-for-differential-operators, analysis/fourier-analysis-and-transforms/fourier-transform]
 tags: [green-functions, propagator, diffusion, quantum-mechanics]
+aliases: [propagatori]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

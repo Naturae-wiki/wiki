@@ -4,6 +4,7 @@ title: Parseval and Plancherel theorems
 summary: The Fourier transform preserves the integral of the squared modulus, linking time and frequency descriptions.
 prerequisites: [analysis/fourier-analysis-and-transforms/fourier-transform]
 tags: [fourier, parseval, energy]
+aliases: [teoremi di Parseval e di Plancherel, teorema di Parseval, teorema di Plancherel]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

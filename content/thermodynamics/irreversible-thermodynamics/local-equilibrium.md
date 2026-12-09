@@ -4,6 +4,7 @@ title: "Local equilibrium"
 summary: "The assumption that thermodynamic variables are defined locally in a system out of equilibrium."
 prerequisites: [thermodynamics/second-law/entropy]
 tags: [thermodynamics, non-equilibrium, continuum]
+aliases: [equilibrio locale]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

@@ -4,6 +4,7 @@ title: Fourier transform
 summary: Representation of a function as a continuous superposition of plane waves, the limit of Fourier series.
 prerequisites: [analysis/fourier-analysis-and-transforms/fourier-series]
 tags: [fourier, integral-transform, waves]
+aliases: [trasformata di Fourier]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

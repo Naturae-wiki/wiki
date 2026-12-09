@@ -4,6 +4,7 @@ title: Covariance and contravariance
 summary: How vector and covector components transform under general changes of coordinates, and how the metric relates them.
 prerequisites: [geometry/vector-and-tensor-calculus/cartesian-tensors, algebra/linear-algebra/dual-spaces, geometry/vector-and-tensor-calculus/curvilinear-coordinates]
 tags: [tensors, coordinates, metric]
+aliases: [covarianza e controvarianza]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

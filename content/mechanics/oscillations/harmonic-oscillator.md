@@ -4,6 +4,7 @@ title: Simple harmonic oscillator
 summary: A system with a linear restoring force, oscillating sinusoidally at a fixed frequency.
 prerequisites: [mechanics/newtonian-dynamics/spring-force]
 tags: [oscillations, harmonic, springs]
+aliases: [oscillatore armonico semplice, oscillatore armonico, moto armonico semplice]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

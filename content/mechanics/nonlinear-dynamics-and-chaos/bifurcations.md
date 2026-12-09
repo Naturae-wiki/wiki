@@ -4,6 +4,7 @@ title: Bifurcations
 summary: Qualitative changes in a system's phase portrait as a parameter varies, such as the creation, destruction or change of stability of fixed points and limit cycles, with their normal forms.
 prerequisites: [mechanics/nonlinear-dynamics-and-chaos/fixed-points]
 tags: [dynamical-systems, bifurcations, stability]
+aliases: [biforcazioni]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

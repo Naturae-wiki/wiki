@@ -4,6 +4,7 @@ title: "Parametric resonance"
 summary: "Growth of oscillations when a parameter is modulated at twice the natural frequency."
 prerequisites: [mechanics/oscillations/driven-oscillator]
 tags: [oscillations, resonance, nonlinear]
+aliases: [risonanza parametrica]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

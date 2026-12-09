@@ -4,6 +4,7 @@ title: Linear systems of ODEs
 summary: Coupled first-order linear equations solved with eigenvalues and the matrix exponential.
 prerequisites: [differential-equations/ordinary-differential-equations/second-order-linear-odes, algebra/linear-algebra/eigenvalues-and-eigenvectors]
 tags: [ode, linear-algebra, matrix-exponential]
+aliases: [sistemi lineari di equazioni differenziali ordinarie, sistemi di EDO lineari]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

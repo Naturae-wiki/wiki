@@ -4,6 +4,7 @@ title: "Stability conditions"
 summary: "Convexity of the potentials and the positivity of C_V and kappa_T."
 prerequisites: [thermodynamics/thermodynamic-potentials/response-functions]
 tags: [thermodynamics, stability, convexity]
+aliases: [condizioni di stabilità]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

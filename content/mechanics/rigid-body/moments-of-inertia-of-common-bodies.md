@@ -10,6 +10,7 @@ references:
     url: "https://www.lightandmatter.com/lm/"
     license: "CC-BY-SA-3.0"
     note: "Sections \"Finding moments of inertia by integration\", \"Moment of inertia of a thin rod\", \"Moment of inertia of a disk\" and \"Moment of inertia of a cube\"."
+aliases: ["momenti d'inerzia di corpi notevoli"]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

@@ -15,6 +15,7 @@ references:
     url: "https://openstax.org/details/books/physics"
     license: "CC-BY-4.0"
     note: "Ch. 3.2: falling objects and g."
+aliases: [caduta libera, caduta dei gravi]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

@@ -4,6 +4,7 @@ title: Quadratic forms
 summary: Homogeneous second-degree functions of several variables, classified by definiteness and reduced to principal axes.
 prerequisites: [algebra/linear-algebra/diagonalization]
 tags: [linear-algebra, quadratic-forms, principal-axes]
+aliases: [forme quadratiche]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

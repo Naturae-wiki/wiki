@@ -4,6 +4,7 @@ title: Lyapunov exponents
 summary: Average exponential rates at which nearby trajectories separate or approach, whose largest value measures sensitivity to initial conditions and sets the horizon of predictability.
 prerequisites: [mechanics/nonlinear-dynamics-and-chaos/phase-space]
 tags: [chaos, dynamical-systems, stability]
+aliases: [esponenti di Lyapunov]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

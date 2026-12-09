@@ -4,6 +4,7 @@ title: Logistic map
 summary: The quadratic iterated map x -> r x (1 - x), which passes through a cascade of period doublings to chaos with universal Feigenbaum scaling.
 prerequisites: [mechanics/nonlinear-dynamics-and-chaos/bifurcations]
 tags: [dynamical-systems, chaos, iterated-maps, period-doubling]
+aliases: [mappa logistica]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

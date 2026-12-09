@@ -15,6 +15,7 @@ references:
     url: "https://openstax.org/details/books/physics"
     license: "CC-BY-4.0"
     note: "Ch. 11.1 \"Temperature and Thermal Energy\": temperature and average kinetic energy."
+aliases: [temperatura ed energia cinetica molecolare, interpretazione cinetica della temperatura]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

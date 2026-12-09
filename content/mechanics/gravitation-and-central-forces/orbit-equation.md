@@ -4,6 +4,7 @@ title: "Orbit equation"
 summary: "The Binet equation for the shape of an orbit under a central force."
 prerequisites: [mechanics/gravitation-and-central-forces/effective-potential, mechanics/kinematics/kinematics-in-polar-coordinates]
 tags: [dynamics, central-forces, orbits]
+aliases: ["equazione dell'orbita", equazione di Binet]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

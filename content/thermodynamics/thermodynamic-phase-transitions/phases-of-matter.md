@@ -10,6 +10,7 @@ references:
     url: "https://openstax.org/details/books/physics"
     license: "CC-BY-4.0"
     note: "Ch. 11.3 \"Phase Change and Latent Heat\": phases and phase changes."
+aliases: [stati della materia, stati di aggregazione della materia]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

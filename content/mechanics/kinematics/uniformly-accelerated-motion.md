@@ -15,6 +15,7 @@ references:
     url: "https://openstax.org/details/books/physics"
     license: "CC-BY-4.0"
     note: "Ch. 3.2 \"Representing Acceleration with Equations and Graphs\"."
+aliases: [moto uniformemente accelerato, moto rettilineo uniformemente accelerato]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

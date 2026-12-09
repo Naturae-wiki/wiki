@@ -15,6 +15,7 @@ references:
     url: "https://openstax.org/details/books/physics"
     license: "CC-BY-4.0"
     note: "Ch. 9.2 \"Mechanical Energy and Conservation of Energy\": friction as a non-conservative force."
+aliases: [attrito dinamico, attrito radente dinamico]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

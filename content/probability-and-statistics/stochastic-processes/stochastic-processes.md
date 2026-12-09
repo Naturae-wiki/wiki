@@ -4,6 +4,7 @@ title: Stochastic processes
 summary: Families of random variables indexed by time, such as random walks and Brownian motion.
 prerequisites: [probability-and-statistics/probability/central-limit-theorem]
 tags: [probability, random-walk, brownian-motion]
+aliases: [processi stocastici]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

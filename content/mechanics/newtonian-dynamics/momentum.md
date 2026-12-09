@@ -4,6 +4,7 @@ title: Linear momentum and its conservation
 summary: Momentum is mass times velocity; it changes only through external forces, so for an isolated system the total momentum is conserved, a consequence of the third law.
 prerequisites: [mechanics/newtonian-dynamics/newtons-laws]
 tags: [dynamics, momentum, conservation]
+aliases: [quantità di moto e sua conservazione, quantità di moto, momento lineare]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

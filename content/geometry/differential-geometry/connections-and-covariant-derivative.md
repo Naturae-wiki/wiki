@@ -4,6 +4,7 @@ title: Connections and covariant derivative
 summary: A rule for differentiating tensor fields that accounts for the geometry of the space.
 prerequisites: [geometry/differential-geometry/vector-fields-on-manifolds]
 tags: [connection, covariant-derivative, geodesics, christoffel]
+aliases: [connessioni e derivata covariante, derivata covariante]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

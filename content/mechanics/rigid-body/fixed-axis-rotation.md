@@ -15,6 +15,7 @@ references:
     url: "https://openstax.org/details/books/physics"
     license: "CC-BY-4.0"
     note: "Ch. 6.3 \"Rotational Motion\"."
+aliases: [rotazione attorno a un asse fisso, corpo rigido con asse fisso]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

@@ -4,6 +4,7 @@ title: "Energy equation"
 summary: "(dU/dV)_T = T (dp/dT)_V - p and its consequences for ideal and van der Waals gases."
 prerequisites: [thermodynamics/thermodynamic-potentials/maxwell-relations]
 tags: [thermodynamics, internal-energy, maxwell-relations]
+aliases: ["equazione dell'energia"]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

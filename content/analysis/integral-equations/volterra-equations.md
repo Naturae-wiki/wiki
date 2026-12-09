@@ -4,6 +4,7 @@ title: "Volterra equations"
 summary: "Integral equations with a variable upper limit, equivalent to initial value problems."
 prerequisites: [differential-equations/ordinary-differential-equations/first-order-odes]
 tags: [integral-equations, volterra, initial-value-problems]
+aliases: [equazioni di Volterra]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

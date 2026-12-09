@@ -4,6 +4,7 @@ title: "Triple products"
 summary: "The scalar triple product as a volume and the vector triple product identity."
 prerequisites: [geometry/vector-algebra/dot-product, geometry/vector-algebra/cross-product]
 tags: [vectors]
+aliases: [prodotto misto, doppio prodotto vettoriale]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

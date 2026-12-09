@@ -4,6 +4,7 @@ title: Canonical transformations
 summary: Changes of phase-space coordinates that preserve the form of Hamilton's equations.
 prerequisites: [mechanics/hamiltonian-mechanics/hamiltons-equations]
 tags: [canonical-transformation, phase-space, hamiltonian]
+aliases: [trasformazioni canoniche]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

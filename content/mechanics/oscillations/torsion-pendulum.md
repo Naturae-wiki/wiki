@@ -4,6 +4,7 @@ title: "Torsion pendulum"
 summary: "Angular oscillations under an elastic restoring torque, as in the Cavendish balance."
 prerequisites: [mechanics/oscillations/harmonic-oscillator, mechanics/rigid-body/fixed-axis-rotation]
 tags: [oscillations, rotation, elasticity]
+aliases: [pendolo di torsione]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

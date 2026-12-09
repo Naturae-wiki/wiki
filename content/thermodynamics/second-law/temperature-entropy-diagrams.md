@@ -4,6 +4,7 @@ title: "Temperature-entropy diagrams"
 summary: "T-S diagrams, heat as area, and the Carnot cycle as a rectangle."
 prerequisites: [thermodynamics/second-law/entropy, thermodynamics/second-law/carnot-cycle]
 tags: [thermodynamics, entropy, diagrams]
+aliases: [diagrammi temperatura-entropia, diagramma T-S]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

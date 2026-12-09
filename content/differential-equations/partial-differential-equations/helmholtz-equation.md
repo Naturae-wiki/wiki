@@ -4,6 +4,7 @@ title: Helmholtz equation
 summary: The eigenvalue equation for the Laplacian that results from separating time in the wave equation, with plane and spherical wave solutions.
 prerequisites: [differential-equations/partial-differential-equations/laplace-and-poisson-equations]
 tags: [pde, waves, eigenvalue-problem]
+aliases: [equazione di Helmholtz]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

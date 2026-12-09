@@ -4,6 +4,7 @@ title: Wave equation
 summary: The hyperbolic equation describing waves propagating at finite speed, with d'Alembert's solution in one dimension.
 prerequisites: [differential-equations/partial-differential-equations/classification-of-pdes]
 tags: [pde, hyperbolic, waves]
+aliases: [equazione delle onde, "equazione di d'Alembert"]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

@@ -4,6 +4,7 @@ title: Laguerre polynomials
 summary: Orthogonal polynomials with exponential weight, appearing in the radial hydrogen atom wave functions.
 prerequisites: [differential-equations/special-functions/orthogonal-polynomials]
 tags: [laguerre, hydrogen-atom, radial-wave-functions]
+aliases: [polinomi di Laguerre]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

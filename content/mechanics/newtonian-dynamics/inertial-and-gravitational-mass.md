@@ -10,6 +10,7 @@ references:
     url: "https://www.lightandmatter.com/sn/"
     license: "CC-BY-SA-3.0"
     note: "Ch. 1, sections \"Mass\" and \"Equivalence of Gravitational and Inertial Mass\"."
+aliases: [massa inerziale e massa gravitazionale]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

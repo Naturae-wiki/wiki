@@ -4,6 +4,7 @@ title: Analytic continuation
 summary: Extending a holomorphic function beyond its original domain in a unique way.
 prerequisites: [analysis/complex-analysis/cauchy-integral-theorem-and-formula]
 tags: [complex-analysis, analytic-continuation, uniqueness]
+aliases: [prolungamento analitico, continuazione analitica]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

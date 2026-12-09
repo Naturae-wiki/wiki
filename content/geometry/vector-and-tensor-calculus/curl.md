@@ -4,6 +4,7 @@ title: Curl
 summary: A vector measure of the local rotation of a vector field.
 prerequisites: [geometry/vector-and-tensor-calculus/gradient]
 tags: [vector-calculus, vector-fields, circulation]
+aliases: [rotore]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

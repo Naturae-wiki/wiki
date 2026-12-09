@@ -15,6 +15,7 @@ references:
     url: "https://openstax.org/details/books/physics"
     license: "CC-BY-4.0"
     note: "Ch. 5.5 \"Simple Harmonic Motion\": the simple pendulum."
+aliases: [pendolo semplice]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

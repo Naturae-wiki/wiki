@@ -95,6 +95,7 @@ references:
     url: "https://en.wikipedia.org/wiki/Optical_microscope"
     license: "CC-BY-SA-4.0"
     note: "Practical resolution limit of conventional lenses, about 200 nm."
+aliases: [diversità e classificazione microbica, classificazione dei microrganismi]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

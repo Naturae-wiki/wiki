@@ -4,6 +4,7 @@ title: "Equations of state"
 summary: "Relations among p, V and T for a substance, and the p-V-T surface."
 prerequisites: [thermodynamics/temperature-and-heat/ideal-gas-law]
 tags: [thermodynamics, equation-of-state]
+aliases: [equazioni di stato]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

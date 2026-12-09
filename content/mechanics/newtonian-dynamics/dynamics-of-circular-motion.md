@@ -15,6 +15,7 @@ references:
     url: "https://www.lightandmatter.com/lm/"
     license: "CC-BY-SA-3.0"
     note: "Section \"Uniform Circular Motion\"."
+aliases: [dinamica del moto circolare, forza centripeta]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

@@ -15,6 +15,7 @@ references:
     url: "https://openstax.org/details/books/physics"
     license: "CC-BY-4.0"
     note: "Ch. 5.1 \"Vector Addition and Subtraction: Graphical Methods\": vectors and scalars."
+aliases: [vettori]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []
