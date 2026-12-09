@@ -7,7 +7,7 @@ Thanks for wanting to improve Naturae. Anyone can propose changes, and no change
 1. **Report a mistake** without touching git: open an issue with the [Report a mistake](https://github.com/Naturae-wiki/wiki/issues/new/choose) form.
 2. **Fix it directly**: every page on the site has an "Edit on GitHub" link. GitHub makes a copy (fork) for you and walks you to a pull request, all in the browser.
 3. **Write a new page**: propose it first with the [Propose a page](https://github.com/Naturae-wiki/wiki/issues/new/choose) form, so we avoid duplicates.
-4. **Review drafts**: `ai-draft` and `in-review` pages need expert eyes. If you'd like to join the reviewers team, say so in Discussions.
+4. **Review drafts**: `ai-draft` and `in-review` pages need expert eyes. If you work at a university, you can review on [naturae.wiki](https://naturae.wiki): sign in, confirm your university email on your account page and choose **Become a reviewer**. To review through GitHub pull requests instead, say so in Discussions.
 
 For questions and ideas, use [Discussions](https://github.com/Naturae-wiki/wiki/discussions).
 
@@ -48,7 +48,7 @@ Follow [conventions.md](conventions.md) for notation, units and formulas.
 |---|---|---|
 | `ai-draft` | Written by an AI agent, not yet read by a person | the agent |
 | `in-review` | Written or changed by a person, or a draft under review | anyone |
-| `reviewed` | Checked by a human reviewer | reviewers only |
+| `reviewed` | Checked by a human reviewer, on GitHub or on naturae.wiki | reviewers only |
 
 On the site, pages that aren't `reviewed` show a notice, and the RAG API can filter them out (`?status=reviewed`).
 
@@ -65,6 +65,7 @@ Rules enforced automatically by CI:
       note: checked the proof and limiting cases
   ```
 - Reviewers are listed in [.github/reviewers.yml](.github/reviewers.yml).
+- Reviewers on naturae.wiki approve a page on the site. The reviews App (`naturae-reviews[bot]`) then records it in a pull request that changes nothing but `status: reviewed` and one new entry, `by: naturae:<handle>`, and merges it once the checks pass. Only that App may write `naturae:` entries; their handles are listed under `site_reviewers` in the same file.
 
 ## AI-written content
 
@@ -73,7 +74,7 @@ Naturae uses AI agents to write first drafts, under strict rules:
 - they work only through pull requests, on `ai/*` branches, labelled `ai-generated`;
 - their pages start as `ai-draft` with `generated_by`;
 - they can **never** mark a page `reviewed` or add entries to `reviews`;
-- a draft becomes `reviewed` only through a separate PR by a reviewer, after reading it.
+- a draft becomes `reviewed` only through a separate PR by a reviewer, after reading it (for a review made on naturae.wiki, the reviews App opens that PR for the reviewer).
 - when they check a page against a source, they list it in `references` (title, author, `https` url, license, optional note). Only public-domain or CC0 / CC BY / CC BY-SA works are allowed there; the page text is always original.
 
 Maintainers listed in naturae.wiki's `NATURAE_MAINTAINERS` can run a batch of tasks with Claude Code: from a clean checkout of this repository on `main`, ask Claude to run the `write-pages` workflow ([.claude/workflows/write-pages.js](.claude/workflows/write-pages.js)) with a count, for example 20. It fixes the maintainer's pull requests that have review comments, failing checks or conflicts first, then takes new tasks (Write, then Expand, then Figure), four at a time, until 40 of their pull requests are waiting for review. Every task still goes through `check_files` and `submit_task`, and every pull request through human review.
