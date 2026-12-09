@@ -4,6 +4,7 @@ title: Limit cycles
 summary: Isolated closed trajectories in phase space that attract or repel nearby motion, describing self-sustained oscillations such as those of the van der Pol oscillator.
 prerequisites: [mechanics/nonlinear-dynamics-and-chaos/fixed-points]
 tags: [dynamical-systems, oscillations, stability]
+aliases: [cicli limite]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

@@ -4,6 +4,7 @@ title: "Torque-free rigid body"
 summary: "Free rotation: stability about the principal axes, Poinsot's construction and the tennis racket theorem."
 prerequisites: [mechanics/rigid-body/eulers-equations]
 tags: [rigid-body, rotation, stability]
+aliases: [corpo rigido libero, moto alla Poinsot]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

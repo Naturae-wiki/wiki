@@ -4,6 +4,7 @@ title: Small oscillations
 summary: Motion near a stable equilibrium, approximated by a harmonic oscillator through expansion of the potential.
 prerequisites: [mechanics/work-and-energy/stability-of-equilibrium, mechanics/lagrangian-mechanics/lagranges-equations]
 tags: [oscillations, equilibrium, potential]
+aliases: [piccole oscillazioni]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

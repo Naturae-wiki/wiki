@@ -10,6 +10,7 @@ references:
     url: "https://www.lightandmatter.com/lm/"
     license: "CC-BY-SA-3.0"
     note: "Section \"Nonuniform Circular Motion\": radial component v^2/r and tangential component dv/dt."
+aliases: [moto circolare non uniforme, moto circolare vario]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

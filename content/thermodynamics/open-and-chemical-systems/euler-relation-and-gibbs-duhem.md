@@ -4,6 +4,7 @@ title: "Euler relation and Gibbs-Duhem equation"
 summary: "Extensivity gives U = TS - pV + mu N and the Gibbs-Duhem relation among intensive variables."
 prerequisites: [thermodynamics/open-and-chemical-systems/chemical-potential]
 tags: [thermodynamics, extensivity, chemical-potential]
+aliases: [relazione di Eulero ed equazione di Gibbs-Duhem, equazione di Gibbs-Duhem]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

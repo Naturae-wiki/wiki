@@ -4,6 +4,7 @@ title: "Euler-Lagrange equation"
 summary: "The differential equation a function must satisfy to make an action-like functional stationary."
 prerequisites: [analysis/variational-and-asymptotic-methods/calculus-of-variations]
 tags: [variational-methods, euler-lagrange, lagrangian]
+aliases: [equazione di Eulero-Lagrange, equazioni di Eulero-Lagrange]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

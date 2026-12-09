@@ -4,6 +4,7 @@ title: "Groups and subgroups"
 summary: "Sets with an associative operation, identity and inverses, the mathematics of symmetry."
 prerequisites: []
 tags: [group-theory, symmetry, algebra]
+aliases: [gruppi e sottogruppi]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

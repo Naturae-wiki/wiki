@@ -4,6 +4,7 @@ title: Hermite polynomials
 summary: Orthogonal polynomials with Gaussian weight, the eigenfunctions of the quantum harmonic oscillator.
 prerequisites: [differential-equations/special-functions/orthogonal-polynomials]
 tags: [hermite, harmonic-oscillator, gaussian]
+aliases: [polinomi di Hermite]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

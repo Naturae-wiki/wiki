@@ -4,6 +4,7 @@ title: Standard map
 summary: The area-preserving map of the periodically kicked rotor, a model for the breakup of KAM curves and the transition to global Hamiltonian chaos as the kick strength grows.
 prerequisites: [mechanics/nonlinear-dynamics-and-chaos/poincare-sections]
 tags: [hamiltonian-chaos, iterated-maps, kam-theory]
+aliases: [mappa standard, mappa di Chirikov]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

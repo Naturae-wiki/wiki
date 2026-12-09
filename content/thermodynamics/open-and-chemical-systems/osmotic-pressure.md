@@ -4,6 +4,7 @@ title: "Osmotic pressure"
 summary: "Van 't Hoff's law for the osmotic pressure of a dilute solution."
 prerequisites: [thermodynamics/open-and-chemical-systems/colligative-properties]
 tags: [thermodynamics, solutions, osmosis]
+aliases: [pressione osmotica]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

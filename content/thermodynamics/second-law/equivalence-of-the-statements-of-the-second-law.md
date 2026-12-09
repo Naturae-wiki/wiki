@@ -4,6 +4,7 @@ title: "Equivalence of the Kelvin-Planck and Clausius statements"
 summary: "Proof that violating either statement allows violating the other."
 prerequisites: [thermodynamics/second-law/kelvin-planck-statement, thermodynamics/second-law/clausius-statement]
 tags: [thermodynamics, second-law, proofs]
+aliases: [equivalenza degli enunciati di Kelvin-Planck e Clausius, equivalenza degli enunciati del secondo principio]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

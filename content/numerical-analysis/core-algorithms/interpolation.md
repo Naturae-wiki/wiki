@@ -4,6 +4,7 @@ title: Interpolation
 summary: Constructing functions that pass through given data points, using polynomials and splines.
 prerequisites: [numerical-analysis/core-algorithms/rounding-errors]
 tags: [numerical-methods, interpolation, polynomials]
+aliases: [interpolazione]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

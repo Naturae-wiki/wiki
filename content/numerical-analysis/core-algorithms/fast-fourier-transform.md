@@ -4,6 +4,7 @@ title: Fast Fourier transform
 summary: An algorithm computing the discrete Fourier transform in N log N operations.
 prerequisites: [analysis/fourier-analysis-and-transforms/fourier-transform]
 tags: [numerical-methods, fourier-analysis, algorithms]
+aliases: [trasformata di Fourier veloce, FFT]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

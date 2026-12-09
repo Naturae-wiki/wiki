@@ -4,6 +4,7 @@ title: "Maxwell relations"
 summary: "The four Maxwell relations from the equality of mixed second derivatives."
 prerequisites: [thermodynamics/thermodynamic-potentials/gibbs-free-energy]
 tags: [thermodynamics, potentials, partial-derivatives]
+aliases: [relazioni di Maxwell]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

@@ -4,6 +4,7 @@ title: Energy-momentum tensor
 summary: The rank-two tensor collecting the densities and fluxes of energy and momentum of a field, conserved when the Lagrangian density does not depend explicitly on spacetime position.
 prerequisites: [mechanics/classical-field-theory/lagrangian-density]
 tags: [field-theory, conservation-laws, energy, tensors]
+aliases: [tensore energia-impulso]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

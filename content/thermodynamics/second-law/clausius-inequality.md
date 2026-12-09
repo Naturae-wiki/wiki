@@ -4,6 +4,7 @@ title: "Clausius inequality"
 summary: "The cyclic integral of delta Q / T is non-positive, with equality for reversible cycles."
 prerequisites: [thermodynamics/second-law/carnot-theorem]
 tags: [thermodynamics, second-law, entropy]
+aliases: [disuguaglianza di Clausius]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

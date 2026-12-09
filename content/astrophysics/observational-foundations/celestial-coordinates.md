@@ -35,6 +35,7 @@ references:
     url: "https://en.wikipedia.org/wiki/Sirius"
     license: "CC-BY-SA-4.0"
     note: "J2000 right ascension and declination of Sirius A, used in the worked example."
+aliases: [coordinate celesti]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

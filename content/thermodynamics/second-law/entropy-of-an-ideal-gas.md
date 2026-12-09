@@ -10,6 +10,7 @@ references:
     url: "https://www.lightandmatter.com/sn/"
     license: "CC-BY-SA-3.0"
     note: "Ch. 5, section \"Entropy of a monoatomic ideal gas\"."
+aliases: [entropia del gas ideale, entropia del gas perfetto]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

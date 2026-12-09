@@ -4,6 +4,7 @@ title: "Enthalpy"
 summary: "H = U + pV, heat at constant pressure and enthalpy of transformation."
 prerequisites: [thermodynamics/thermodynamic-potentials/fundamental-thermodynamic-relation]
 tags: [thermodynamics, potentials, enthalpy]
+aliases: [entalpia]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

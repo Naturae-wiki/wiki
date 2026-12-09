@@ -4,6 +4,7 @@ title: Chi-squared and Student t distributions
 summary: Sampling distributions for goodness of fit and for small-sample estimates of a mean.
 prerequisites: [probability-and-statistics/probability/gaussian-distribution]
 tags: [statistics, sampling-distributions, data-analysis]
+aliases: [distribuzioni chi quadro e t di Student, distribuzione chi quadro, distribuzione t di Student]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

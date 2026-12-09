@@ -4,6 +4,7 @@ title: Dual spaces
 summary: The space of linear functionals on a vector space, underlying bras, covectors and one-forms.
 prerequisites: [algebra/linear-algebra/linear-operators]
 tags: [linear-algebra, dual-space, covectors]
+aliases: [spazi duali, spazio duale]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

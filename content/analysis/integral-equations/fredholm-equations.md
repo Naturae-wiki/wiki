@@ -4,6 +4,7 @@ title: "Fredholm equations"
 summary: "Integral equations with fixed limits of integration, of the first and second kind."
 prerequisites: [analysis/distributions-and-function-spaces/hilbert-spaces]
 tags: [integral-equations, fredholm, kernels]
+aliases: [equazioni di Fredholm]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

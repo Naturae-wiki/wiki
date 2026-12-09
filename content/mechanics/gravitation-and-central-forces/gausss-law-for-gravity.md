@@ -4,6 +4,7 @@ title: "Gauss's law for gravity"
 summary: "The flux of the gravitational field through a closed surface is proportional to the enclosed mass."
 prerequisites: [mechanics/gravitation-and-central-forces/gravitational-field, geometry/vector-and-tensor-calculus/divergence-theorem]
 tags: [gravity, fields, vector-calculus]
+aliases: [teorema di Gauss per il campo gravitazionale]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

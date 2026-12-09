@@ -4,6 +4,7 @@ title: SO(3)
 summary: The rotation group in three dimensions, its generators and angular momentum algebra.
 prerequisites: [algebra/lie-groups-and-lie-algebras/lie-groups-and-lie-algebras]
 tags: [rotations, angular-momentum, lie-groups]
+aliases: [gruppo SO(3), gruppo delle rotazioni]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

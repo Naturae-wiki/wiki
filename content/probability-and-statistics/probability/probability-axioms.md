@@ -4,6 +4,7 @@ title: Probability axioms
 summary: The Kolmogorov axioms and basic rules for probabilities of events, including conditioning and Bayes' theorem.
 prerequisites: []
 tags: [probability, statistics, bayes]
+aliases: [assiomi della probabilità, assiomi di Kolmogorov]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

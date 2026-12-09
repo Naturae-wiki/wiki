@@ -4,6 +4,7 @@ title: Law of universal gravitation
 summary: "Every pair of masses attracts with a force proportional to the product of the masses and inversely proportional to the square of their distance; potential energy, surface gravity and escape speed follow."
 prerequisites: [mechanics/newtonian-dynamics/newtons-laws]
 tags: [gravitation, central-force, potential-energy]
+aliases: [legge di gravitazione universale, gravitazione universale]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

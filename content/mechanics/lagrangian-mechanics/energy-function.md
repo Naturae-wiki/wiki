@@ -4,6 +4,7 @@ title: "Energy function"
 summary: "The Jacobi integral h = sum q' dL/dq' - L and when it equals the total energy."
 prerequisites: [mechanics/lagrangian-mechanics/lagranges-equations]
 tags: [analytical-mechanics, energy, conservation-laws]
+aliases: [funzione energia, integrale di Jacobi]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

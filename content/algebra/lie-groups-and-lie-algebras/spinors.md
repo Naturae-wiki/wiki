@@ -4,6 +4,7 @@ title: Spinors
 summary: Objects transforming under spinor representations of rotation and Lorentz groups.
 prerequisites: [algebra/lie-groups-and-lie-algebras/su2-group, algebra/lie-groups-and-lie-algebras/lorentz-and-poincare-groups]
 tags: [spinors, spin, dirac, weyl]
+aliases: [spinori]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

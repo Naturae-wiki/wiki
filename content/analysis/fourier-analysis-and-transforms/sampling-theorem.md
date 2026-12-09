@@ -4,6 +4,7 @@ title: Sampling theorem
 summary: A band-limited signal is fully determined by samples taken above the Nyquist rate.
 prerequisites: [analysis/fourier-analysis-and-transforms/fourier-transform]
 tags: [sampling, nyquist, signal-processing]
+aliases: [teorema del campionamento, teorema di Nyquist-Shannon]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

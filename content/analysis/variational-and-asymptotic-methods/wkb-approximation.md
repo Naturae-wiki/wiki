@@ -4,6 +4,7 @@ title: "WKB approximation"
 summary: "A semiclassical approximation for solutions of ODEs with a large or small parameter, with turning point connection."
 prerequisites: [analysis/variational-and-asymptotic-methods/asymptotic-expansions, differential-equations/special-functions/airy-functions]
 tags: [wkb, semiclassical, quantum-mechanics, asymptotics]
+aliases: [approssimazione WKB]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

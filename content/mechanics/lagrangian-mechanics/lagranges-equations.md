@@ -4,6 +4,7 @@ title: "Lagrange's equations"
 summary: "The Euler-Lagrange equations of motion from D'Alembert's principle, with worked examples."
 prerequisites: [mechanics/lagrangian-mechanics/dalemberts-principle]
 tags: [analytical-mechanics, lagrangian]
+aliases: [equazioni di Lagrange]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

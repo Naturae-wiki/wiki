@@ -10,6 +10,7 @@ references:
     url: "https://openstax.org/details/books/physics"
     license: "CC-BY-4.0"
     note: "Ch. 12.4 \"Applications of Thermodynamics: Heat Engines, Heat Pumps, and Refrigerators\": the four-stroke petrol engine."
+aliases: [ciclo Otto]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

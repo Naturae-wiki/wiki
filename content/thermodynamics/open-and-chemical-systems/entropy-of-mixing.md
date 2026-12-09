@@ -4,6 +4,7 @@ title: "Entropy of mixing"
 summary: "Mixing of ideal gases, partial pressures and the entropy increase."
 prerequisites: [thermodynamics/open-and-chemical-systems/chemical-potential, thermodynamics/second-law/entropy-of-an-ideal-gas]
 tags: [thermodynamics, entropy, mixtures]
+aliases: [entropia di mescolamento]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

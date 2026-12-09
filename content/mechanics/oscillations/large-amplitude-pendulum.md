@@ -10,6 +10,7 @@ references:
     url: "https://www.lightandmatter.com/lm/"
     license: "CC-BY-SA-3.0"
     note: "Section \"Period is approximately independent of amplitude, if the amplitude is small.\"."
+aliases: [pendolo a grandi oscillazioni, pendolo semplice a grandi ampiezze]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

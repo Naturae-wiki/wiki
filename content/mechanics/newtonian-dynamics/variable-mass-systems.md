@@ -4,6 +4,7 @@ title: "Variable-mass systems"
 summary: "Newton's second law for bodies that gain or lose mass, such as conveyor belts and falling chains."
 prerequisites: [mechanics/newtonian-dynamics/conservation-of-momentum]
 tags: [dynamics, momentum]
+aliases: [sistemi a massa variabile]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

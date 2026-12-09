@@ -4,6 +4,7 @@ title: Residue theorem
 summary: A contour integral equals 2 pi i times the sum of residues at enclosed singularities.
 prerequisites: [analysis/complex-analysis/laurent-series]
 tags: [complex-analysis, residues, contour-integrals]
+aliases: [teorema dei residui]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

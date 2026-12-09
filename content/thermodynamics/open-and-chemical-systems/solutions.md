@@ -4,6 +4,7 @@ title: "Solutions"
 summary: "Ideal and dilute solutions, Raoult's and Henry's laws."
 prerequisites: [thermodynamics/open-and-chemical-systems/entropy-of-mixing]
 tags: [thermodynamics, mixtures, solutions]
+aliases: [soluzioni]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

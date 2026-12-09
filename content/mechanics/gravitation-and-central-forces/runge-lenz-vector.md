@@ -4,6 +4,7 @@ title: Runge-Lenz vector
 summary: "A conserved vector of the Kepler problem, directed along the major axis towards the perihelion, whose conservation implies that bound orbits do not precess."
 prerequisites: [mechanics/gravitation-and-central-forces/orbits]
 tags: [kepler-problem, conserved-quantity, symmetry]
+aliases: [vettore di Runge-Lenz, vettore di Laplace-Runge-Lenz]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

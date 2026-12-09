@@ -4,6 +4,7 @@ title: Legendre transform
 summary: A transformation that swaps a function's variable for its slope, taking the Lagrangian to the Hamiltonian.
 prerequisites: [mechanics/lagrangian-mechanics/lagranges-equations]
 tags: [legendre-transform, hamiltonian, convexity]
+aliases: [trasformata di Legendre]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

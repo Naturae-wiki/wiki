@@ -4,6 +4,7 @@ title: Legendre polynomials
 summary: Orthogonal polynomials solving Legendre's equation, central to axially symmetric potentials.
 prerequisites: [differential-equations/special-functions/orthogonal-polynomials]
 tags: [legendre, potential-theory, multipole-expansion]
+aliases: [polinomi di Legendre]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

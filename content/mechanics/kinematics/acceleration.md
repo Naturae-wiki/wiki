@@ -15,6 +15,7 @@ references:
     url: "https://openstax.org/details/books/physics"
     license: "CC-BY-4.0"
     note: "Ch. 3.1 \"Acceleration\": average and instantaneous acceleration, units."
+aliases: [accelerazione]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

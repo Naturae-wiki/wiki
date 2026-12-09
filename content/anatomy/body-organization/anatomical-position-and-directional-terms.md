@@ -20,6 +20,7 @@ references:
     url: "https://en.wikisource.org/wiki/Anatomy_of_the_Human_Body"
     license: "public-domain"
     note: "Introduction: erect body with palms forwards, median plane, and the terms ventral/dorsal, cephalic (cranial)/caudal, medial/lateral, superficial/deep, proximal/distal."
+aliases: [posizione anatomica e termini di direzione, posizione anatomica]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

@@ -4,6 +4,7 @@ title: "Diesel cycle"
 summary: "The idealized compression-ignition cycle and its efficiency."
 prerequisites: [thermodynamics/second-law/otto-cycle]
 tags: [thermodynamics, cycles, engines]
+aliases: [ciclo Diesel]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

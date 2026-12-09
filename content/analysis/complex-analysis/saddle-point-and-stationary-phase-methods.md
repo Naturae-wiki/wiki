@@ -4,6 +4,7 @@ title: Saddle-point and stationary-phase methods
 summary: Asymptotic evaluation of oscillatory or exponentially peaked integrals from points of stationarity.
 prerequisites: [analysis/complex-analysis/real-integrals-by-contour-methods]
 tags: [complex-analysis, asymptotics, integrals]
+aliases: [metodo del punto di sella e della fase stazionaria, metodo del punto di sella, metodo della fase stazionaria]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

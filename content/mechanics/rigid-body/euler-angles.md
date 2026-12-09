@@ -4,6 +4,7 @@ title: Euler angles
 summary: Three angles specifying the orientation of a rigid body relative to a fixed frame.
 prerequisites: [mechanics/rigid-body/rigid-body-kinematics]
 tags: [rigid-body, rotation, orientation]
+aliases: [angoli di Eulero]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

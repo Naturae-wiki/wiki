@@ -4,6 +4,7 @@ title: "Point groups and space groups"
 summary: "Symmetry groups of molecules and crystals, combining rotations, reflections and translations."
 prerequisites: [algebra/group-theory/finite-groups, algebra/group-theory/group-representations]
 tags: [group-theory, symmetry, molecules, crystals]
+aliases: [gruppi puntuali e gruppi spaziali, gruppi puntuali, gruppi spaziali]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

@@ -50,6 +50,7 @@ references:
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12799637/"
     license: "CC-BY-4.0"
     note: "Post-mortem clots (chicken-fat and currant-jelly parts, layering by sedimentation, not adherent) vs thrombi; limits of gross criteria and of lines of Zahn; agonal clots."
+aliases: [trombosi]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

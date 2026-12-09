@@ -15,6 +15,7 @@ references:
     url: "https://openstax.org/details/books/physics"
     license: "CC-BY-4.0"
     note: "Ch. 5.3 \"Projectile Motion\": trajectory, maximum height, range and time of flight."
+aliases: [moto del proiettile, moto parabolico]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

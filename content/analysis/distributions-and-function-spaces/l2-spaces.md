@@ -4,6 +4,7 @@ title: L2 spaces
 summary: Spaces of square-integrable functions, the natural setting for wave functions and Fourier theory.
 prerequisites: [algebra/linear-algebra/inner-product, analysis/fourier-analysis-and-transforms/fourier-series]
 tags: [l2, square-integrable, wave-functions]
+aliases: [spazi L2]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

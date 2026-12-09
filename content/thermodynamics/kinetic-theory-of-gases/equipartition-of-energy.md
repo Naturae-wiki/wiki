@@ -10,6 +10,7 @@ references:
     url: "https://www.lightandmatter.com/sn/"
     license: "CC-BY-SA-3.0"
     note: "Ch. 5, sections \"Equipartition\" and \"An unexpected glimpse of the microcosm\"."
+aliases: ["equipartizione dell'energia", "teorema di equipartizione dell'energia"]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

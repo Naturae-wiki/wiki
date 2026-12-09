@@ -4,6 +4,7 @@ title: Laplace and Poisson equations
 summary: The elliptic equations for potentials in electrostatics, gravity and steady flow, with harmonic functions, the mean-value property and uniqueness.
 prerequisites: [geometry/vector-and-tensor-calculus/laplacian, differential-equations/partial-differential-equations/boundary-and-initial-conditions]
 tags: [pde, elliptic, potential-theory]
+aliases: [equazioni di Laplace e di Poisson, equazione di Laplace, equazione di Poisson]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

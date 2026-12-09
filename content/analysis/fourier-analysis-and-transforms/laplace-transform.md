@@ -4,6 +4,7 @@ title: Laplace transform
 summary: An integral transform turning differential equations into algebraic ones, suited to initial value problems.
 prerequisites: [analysis/fourier-analysis-and-transforms/fourier-transform]
 tags: [laplace, integral-transform, initial-value-problems]
+aliases: [trasformata di Laplace]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

@@ -4,6 +4,7 @@ title: Tempered distributions
 summary: Continuous linear functionals on rapidly decaying functions, for which the Fourier transform is always defined.
 prerequisites: [analysis/distributions-and-function-spaces/dirac-delta]
 tags: [distributions, schwartz-space, fourier]
+aliases: [distribuzioni temperate]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

@@ -15,6 +15,7 @@ references:
     url: "https://openstax.org/details/books/physics"
     license: "CC-BY-4.0"
     note: "Ch. 9.1 \"Work, Power, and the Work–Energy Theorem\"."
+aliases: [lavoro]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

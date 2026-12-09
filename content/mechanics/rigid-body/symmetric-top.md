@@ -4,6 +4,7 @@ title: Symmetric top
 summary: A rigid body with two equal principal moments spinning under gravity or torque-free.
 prerequisites: [mechanics/rigid-body/eulers-equations, mechanics/rigid-body/euler-angles]
 tags: [rigid-body, rotation, top]
+aliases: [trottola simmetrica]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

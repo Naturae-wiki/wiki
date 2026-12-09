@@ -4,6 +4,7 @@ title: Cauchy integral theorem and formula
 summary: Contour integrals of holomorphic functions vanish on closed loops and determine values inside the loop.
 prerequisites: [analysis/complex-analysis/cauchy-riemann-equations]
 tags: [complex-analysis, contour-integrals, cauchy]
+aliases: [teorema integrale di Cauchy e formula integrale di Cauchy, teorema di Cauchy, formula integrale di Cauchy]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

@@ -10,6 +10,7 @@ references:
     url: "https://en.wikipedia.org/wiki/Fine_structure"
     license: "CC-BY-SA-4.0"
     note: "Section \"Hydrogen atom\": the three first-order shifts and the Dirac formula."
+aliases: [struttura fine]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

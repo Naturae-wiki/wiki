@@ -4,6 +4,7 @@ title: "Coefficient of restitution"
 summary: "The ratio of separation to approach speed, interpolating between elastic and perfectly inelastic collisions."
 prerequisites: [mechanics/newtonian-dynamics/elastic-collisions, mechanics/newtonian-dynamics/inelastic-collisions]
 tags: [dynamics, collisions]
+aliases: [coefficiente di restituzione]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

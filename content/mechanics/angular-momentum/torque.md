@@ -15,6 +15,7 @@ references:
     url: "https://www.lightandmatter.com/lm/"
     license: "CC-BY-SA-3.0"
     note: "Section \"The vector cross product\"."
+aliases: [momento torcente, momento di una forza, momento meccanico]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

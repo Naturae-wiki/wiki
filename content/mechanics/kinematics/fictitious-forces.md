@@ -4,6 +4,7 @@ title: Fictitious forces
 summary: The inertial, centrifugal and Coriolis terms that must be added to Newton's second law when it is applied in an accelerating or rotating frame, with Earth-based examples.
 prerequisites: [mechanics/kinematics/non-inertial-frames, mechanics/newtonian-dynamics/newtons-laws]
 tags: [dynamics, frames, rotation, coriolis]
+aliases: [forze apparenti, forze fittizie]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

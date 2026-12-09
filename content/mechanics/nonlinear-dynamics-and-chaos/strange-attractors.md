@@ -4,6 +4,7 @@ title: Strange attractors
 summary: Attracting sets of dissipative chaotic systems, combining contraction of phase-space volume with stretching and folding, which gives them a fractal structure and a positive Lyapunov exponent.
 prerequisites: [mechanics/nonlinear-dynamics-and-chaos/lyapunov-exponents]
 tags: [chaos, attractors, dissipative-systems, fractals]
+aliases: [attrattori strani]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

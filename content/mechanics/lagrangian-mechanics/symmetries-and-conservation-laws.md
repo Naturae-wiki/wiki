@@ -4,6 +4,7 @@ title: Symmetries and conservation laws
 summary: How translation, rotation and time invariance give conservation of momentum, angular momentum and energy.
 prerequisites: [mechanics/lagrangian-mechanics/noethers-theorem]
 tags: [symmetry, momentum, angular-momentum, energy]
+aliases: [simmetrie e leggi di conservazione]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

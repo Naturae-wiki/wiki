@@ -4,6 +4,7 @@ title: Stability of ODE solutions
 summary: Classification of fixed points and the behavior of nearby solutions via linearization and Lyapunov ideas.
 prerequisites: [differential-equations/ordinary-differential-equations/linear-systems-of-odes]
 tags: [ode, stability, fixed-points, linearization]
+aliases: [stabilità delle soluzioni di equazioni differenziali, stabilità di Lyapunov]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

@@ -4,6 +4,7 @@ title: Separation of variables
 summary: Seeking product solutions that split a PDE into ODEs, leading to eigenfunction expansions fitted to initial and boundary data.
 prerequisites: [differential-equations/ordinary-differential-equations/sturm-liouville-problems, differential-equations/partial-differential-equations/boundary-and-initial-conditions]
 tags: [pde, separation-of-variables, eigenfunctions]
+aliases: [separazione delle variabili]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

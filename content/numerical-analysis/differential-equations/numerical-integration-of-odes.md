@@ -4,6 +4,7 @@ title: Numerical integration of ODEs
 summary: Euler and Runge-Kutta schemes for initial value problems, with accuracy and stability.
 prerequisites: [numerical-analysis/core-algorithms/root-finding, differential-equations/ordinary-differential-equations/first-order-odes]
 tags: [numerical-methods, odes, runge-kutta]
+aliases: [integrazione numerica delle equazioni differenziali ordinarie, integrazione numerica delle EDO]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

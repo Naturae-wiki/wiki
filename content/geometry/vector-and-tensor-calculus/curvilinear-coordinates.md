@@ -4,6 +4,7 @@ title: Curvilinear coordinates
 summary: Coordinate systems such as cylindrical and spherical, with scale factors and local orthogonal basis vectors.
 prerequisites: [geometry/vector-and-tensor-calculus/laplacian]
 tags: [vector-calculus, coordinates, scale-factors]
+aliases: [coordinate curvilinee]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

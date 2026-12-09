@@ -15,6 +15,7 @@ references:
     url: "https://www.lightandmatter.com/lm/"
     license: "CC-BY-SA-3.0"
     note: "Section \"Proof of the shell theorem\"."
+aliases: [teorema del guscio sferico]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

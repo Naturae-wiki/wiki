@@ -4,6 +4,7 @@ title: "Helmholtz free energy"
 summary: "F = U - TS, maximum work at constant temperature and equilibrium at fixed T and V."
 prerequisites: [thermodynamics/thermodynamic-potentials/fundamental-thermodynamic-relation, mechanics/hamiltonian-mechanics/legendre-transform]
 tags: [thermodynamics, potentials, free-energy]
+aliases: [energia libera di Helmholtz]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

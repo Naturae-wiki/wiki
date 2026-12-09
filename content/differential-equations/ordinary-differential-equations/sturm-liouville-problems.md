@@ -4,6 +4,7 @@ title: Sturm-Liouville problems
 summary: Eigenvalue boundary problems for self-adjoint second-order operators with orthogonal eigenfunctions.
 prerequisites: [differential-equations/ordinary-differential-equations/second-order-linear-odes, algebra/linear-algebra/inner-product]
 tags: [ode, eigenvalue-problems, orthogonality]
+aliases: [problemi di Sturm-Liouville]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

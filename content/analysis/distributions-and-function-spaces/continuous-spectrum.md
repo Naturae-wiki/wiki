@@ -4,6 +4,7 @@ title: Continuous spectrum
 summary: Part of an operator's spectrum without normalizable eigenvectors, as for position and momentum.
 prerequisites: [analysis/distributions-and-function-spaces/bounded-and-unbounded-operators, analysis/distributions-and-function-spaces/dirac-delta]
 tags: [spectrum, spectral-theorem, quantum-mechanics]
+aliases: [spettro continuo]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

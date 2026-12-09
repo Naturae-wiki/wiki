@@ -4,6 +4,7 @@ title: Euler's equations
 summary: The equations of motion of a rigid body in its principal-axes frame, describing free rotation.
 prerequisites: [mechanics/rigid-body/principal-axes-of-inertia]
 tags: [rigid-body, rotation, torque-free]
+aliases: [equazioni di Eulero]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

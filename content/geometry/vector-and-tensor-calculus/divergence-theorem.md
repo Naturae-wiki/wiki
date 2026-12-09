@@ -4,6 +4,7 @@ title: Divergence theorem
 summary: The flux of a vector field through a closed surface equals the integral of its divergence over the enclosed volume.
 prerequisites: [geometry/vector-and-tensor-calculus/divergence]
 tags: [vector-calculus, integral-theorems, flux]
+aliases: [teorema della divergenza, teorema di Gauss]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

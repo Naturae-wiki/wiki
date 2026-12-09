@@ -4,6 +4,7 @@ title: "Noether's theorem"
 summary: Every continuous symmetry of the action corresponds to a conserved quantity.
 prerequisites: [mechanics/lagrangian-mechanics/principle-of-least-action, mechanics/lagrangian-mechanics/cyclic-coordinates]
 tags: [noether, symmetry, conservation-laws]
+aliases: [teorema di Noether]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

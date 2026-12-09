@@ -4,6 +4,7 @@ title: "Tides"
 summary: "Tidal forces as differences of gravity across a body, with the two daily tides."
 prerequisites: [mechanics/gravitation-and-central-forces/gravitational-field]
 tags: [gravity, tides]
+aliases: [maree]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

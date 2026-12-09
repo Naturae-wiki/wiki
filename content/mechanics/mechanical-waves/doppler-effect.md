@@ -15,6 +15,7 @@ references:
     url: "https://openstax.org/details/books/physics"
     license: "CC-BY-4.0"
     note: "Ch. 14.3 \"Doppler Effect and Sonic Booms\"."
+aliases: [effetto Doppler]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

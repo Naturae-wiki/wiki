@@ -10,6 +10,7 @@ references:
     url: "https://www.lightandmatter.com/sn/"
     license: "CC-BY-SA-3.0"
     note: "Ch. 5, section \"Summary of the laws of thermodynamics\"."
+aliases: ["principio di aumento dell'entropia", "legge di accrescimento dell'entropia"]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

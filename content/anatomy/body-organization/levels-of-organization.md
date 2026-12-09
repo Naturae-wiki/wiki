@@ -30,6 +30,7 @@ references:
     url: "https://en.wikipedia.org/wiki/Sickle_cell_disease"
     license: "CC-BY-SA-4.0"
     note: "Glu6Val substitution in beta-globin, polymerisation of HbS at low oxygen, sickled red cells, vaso-occlusion and organs affected."
+aliases: [livelli di organizzazione del corpo umano]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

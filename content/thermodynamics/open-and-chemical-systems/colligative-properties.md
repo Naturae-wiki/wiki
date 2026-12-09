@@ -4,6 +4,7 @@ title: "Colligative properties"
 summary: "Vapour-pressure lowering, boiling-point elevation and freezing-point depression."
 prerequisites: [thermodynamics/open-and-chemical-systems/solutions]
 tags: [thermodynamics, solutions]
+aliases: [proprietà colligative]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

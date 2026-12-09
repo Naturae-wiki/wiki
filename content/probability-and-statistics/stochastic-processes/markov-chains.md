@@ -4,6 +4,7 @@ title: Markov chains
 summary: Stochastic processes where the next state depends only on the current one, with transition matrices and stationary distributions.
 prerequisites: [probability-and-statistics/stochastic-processes/stochastic-processes, algebra/linear-algebra/eigenvalues-and-eigenvectors]
 tags: [probability, markov-chains, linear-algebra]
+aliases: [catene di Markov]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

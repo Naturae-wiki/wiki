@@ -4,6 +4,7 @@ title: Second-order linear ODEs
 summary: Linear equations with constant or variable coefficients, their homogeneous and particular solutions.
 prerequisites: [differential-equations/ordinary-differential-equations/first-order-odes]
 tags: [ode, second-order, oscillations]
+aliases: [equazioni differenziali lineari del secondo ordine, EDO lineari del secondo ordine]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

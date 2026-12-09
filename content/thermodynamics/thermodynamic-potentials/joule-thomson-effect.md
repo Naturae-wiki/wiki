@@ -4,6 +4,7 @@ title: "Joule-Thomson effect"
 summary: "Throttling at constant enthalpy, the Joule-Thomson coefficient and the inversion temperature."
 prerequisites: [thermodynamics/thermodynamic-potentials/enthalpy, thermodynamics/thermodynamic-potentials/maxwell-relations]
 tags: [thermodynamics, enthalpy, real-gases, refrigeration]
+aliases: [effetto Joule-Thomson]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

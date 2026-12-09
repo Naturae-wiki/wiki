@@ -4,6 +4,7 @@ title: "Hamilton's equations"
 summary: First-order equations for coordinates and momenta derived from the Hamiltonian.
 prerequisites: [mechanics/hamiltonian-mechanics/legendre-transform]
 tags: [hamiltonian, phase-space, canonical-equations]
+aliases: [equazioni di Hamilton, equazioni canoniche]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

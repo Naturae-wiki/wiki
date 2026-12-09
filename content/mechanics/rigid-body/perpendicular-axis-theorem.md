@@ -4,6 +4,7 @@ title: "Perpendicular axis theorem"
 summary: "For a plane lamina, I_z = I_x + I_y."
 prerequisites: [mechanics/rigid-body/moment-of-inertia]
 tags: [rigid-body, moment-of-inertia]
+aliases: [teorema degli assi perpendicolari]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

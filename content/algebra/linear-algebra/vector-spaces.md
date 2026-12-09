@@ -4,6 +4,7 @@ title: Vector spaces
 summary: Sets closed under addition and scalar multiplication, the stage on which linear algebra and quantum states live.
 prerequisites: []
 tags: [linear-algebra, vector-spaces, quantum-mechanics]
+aliases: [spazi vettoriali, spazio vettoriale]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

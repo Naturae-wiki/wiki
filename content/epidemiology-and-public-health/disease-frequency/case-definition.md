@@ -10,6 +10,7 @@ references:
     url: "https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson6/section2.html"
     license: "public-domain"
     note: "Step 4 (working case definition): clinical criteria, person, place and time limits; confirmed, probable, possible; loose vs strict; exposure kept out."
+aliases: [definizione di caso]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

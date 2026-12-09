@@ -4,6 +4,7 @@ title: "Principal axes of inertia"
 summary: "The eigenvectors of the inertia tensor and the principal moments."
 prerequisites: [mechanics/rigid-body/inertia-tensor, algebra/linear-algebra/spectral-theorem]
 tags: [rigid-body, inertia-tensor, linear-algebra]
+aliases: ["assi principali d'inerzia"]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []
