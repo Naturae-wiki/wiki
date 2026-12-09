@@ -1,7 +1,14 @@
 # Human reviewers allowed to record reviews (`reviews`) and set `status: reviewed`.
 # validate.py reads this file from the PR's BASE branch: adding yourself in a PR is not enough.
+#
+# reviewers: GitHub logins, who review through their own GitHub pull requests.
 # Keep it in sync with the @Naturae-wiki/reviewers team (this file is protected by CODEOWNERS).
 # Never list agent or bot accounts.
+#
+# site_reviewers: handles of the people who review on naturae.wiki. Only the reviews App
+# (naturae-reviews[bot]) changes this list, by adding or removing handles, and it records
+# their reviews as `by: naturae:<handle>`. Don't edit it by hand.
 
 reviewers:
   - MarchicaG
+site_reviewers: []
