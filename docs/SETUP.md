@@ -14,9 +14,11 @@ Everything that can't live in a file of the repo is done by hand, once. Follow t
 
 - [ ] **Settings → General**: enable *Discussions* and *Issues*. Under *Pull Requests* keep only **Allow squash merging** and turn on *Automatically delete head branches*.
 - [ ] **Discussions**: categories "Questions", "Errata", "Proposals", "Announcements".
-- [ ] **Settings → Rules → Rulesets → New → Import a ruleset**: import `.github/rulesets/main.json`.
-  - The *Organization admin* bypass in `pull_request` mode lets you merge your own PRs while you're the only reviewer: GitHub doesn't let you approve your own PR. You still always go through a PR and never push to `main`. Remove the bypass once there are other reviewers.
-  - The `validate` status check becomes selectable after the workflow has run once.
+- [ ] **Settings → Rules → Rulesets → New → Import a ruleset**, twice: import `.github/rulesets/main-review.json` and `.github/rulesets/main-checks.json`.
+  - They are split so a bypass can skip the human review without skipping the checks. `main-review` asks for an approving code owner review. `main-checks` protects the branch and requires `validate`, and nobody bypasses it.
+  - The *Organization admin* bypass on `main-review`, in `pull_request` mode, lets you merge your own PRs while you're the only reviewer: GitHub doesn't let you approve your own PR. You still always go through a PR and never push to `main`. Remove that bypass once there are other reviewers.
+  - The `naturae-reviews` App (ID 6132675) is also on `main-review`'s bypass list, so it can merge the review PRs it opens for reviews made on naturae.wiki once `validate` passes. If you recreate the App, replace its ID in the file.
+  - `validate` is pinned to GitHub Actions (integration 15368), so no App can post a fake green check. The check becomes selectable after the workflow has run once.
 - [ ] **Settings → Actions → General**:
   - *Fork pull request workflows from outside collaborators*: **Require approval for all external contributors**.
   - *Workflow permissions*: **Read repository contents**, and turn off *Allow GitHub Actions to create and approve pull requests*.

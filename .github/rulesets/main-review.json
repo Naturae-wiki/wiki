@@ -1,5 +1,5 @@
 {
-  "name": "main",
+  "name": "main-review",
   "target": "branch",
   "enforcement": "active",
   "conditions": {
@@ -9,9 +9,6 @@
     }
   },
   "rules": [
-    { "type": "deletion" },
-    { "type": "non_fast_forward" },
-    { "type": "required_linear_history" },
     {
       "type": "pull_request",
       "parameters": {
@@ -22,19 +19,17 @@
         "required_review_thread_resolution": true,
         "allowed_merge_methods": ["squash"]
       }
-    },
-    {
-      "type": "required_status_checks",
-      "parameters": {
-        "strict_required_status_checks_policy": true,
-        "required_status_checks": [{ "context": "validate" }]
-      }
     }
   ],
   "bypass_actors": [
     {
       "actor_id": 1,
       "actor_type": "OrganizationAdmin",
+      "bypass_mode": "pull_request"
+    },
+    {
+      "actor_id": 6132675,
+      "actor_type": "Integration",
       "bypass_mode": "pull_request"
     }
   ]
