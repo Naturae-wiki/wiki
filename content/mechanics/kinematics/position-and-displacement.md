@@ -4,9 +4,12 @@ title: Position and displacement
 summary: How to describe where a point particle is and how far it moves, telling displacement apart from distance travelled.
 prerequisites: []
 tags: [kinematics, vectors]
-status: ai-draft
+status: reviewed
 generated_by: claude-opus-5-5
-reviews: []
+reviews:
+  - by: "naturae:marchicag"
+    date: 2026-12-09
+    note: "Ok."
 ---
 
 To describe the motion of a **point particle** we first need a **frame of reference**: an origin $O$, three mutually perpendicular Cartesian axes, and a clock.
