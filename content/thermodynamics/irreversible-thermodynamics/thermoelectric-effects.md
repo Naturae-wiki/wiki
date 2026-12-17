@@ -4,6 +4,7 @@ title: "Thermoelectric effects"
 summary: "Seebeck, Peltier and Thomson effects as coupled flows of heat and charge."
 prerequisites: [thermodynamics/irreversible-thermodynamics/onsager-relations]
 tags: [thermodynamics, non-equilibrium, thermoelectricity]
+aliases: [effetti termoelettrici]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

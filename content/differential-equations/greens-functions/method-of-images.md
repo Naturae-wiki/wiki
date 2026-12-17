@@ -4,6 +4,7 @@ title: "Method of images"
 summary: "Satisfying boundary conditions by adding fictitious sources outside the domain."
 prerequisites: [differential-equations/partial-differential-equations/laplace-and-poisson-equations, differential-equations/greens-functions/greens-functions-for-boundary-value-problems]
 tags: [green-functions, electrostatics, boundary-conditions]
+aliases: [metodo delle immagini, metodo delle cariche immagine]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

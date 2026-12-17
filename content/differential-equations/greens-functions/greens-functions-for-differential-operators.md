@@ -4,6 +4,7 @@ title: "Green's functions for differential operators"
 summary: "The response of a linear operator to a point source, used to build solutions for arbitrary sources."
 prerequisites: [analysis/distributions-and-function-spaces/dirac-delta, differential-equations/ordinary-differential-equations/sturm-liouville-problems]
 tags: [green-functions, differential-operators, linear-equations]
+aliases: [funzioni di Green per operatori differenziali, funzioni di Green]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

@@ -4,6 +4,7 @@ title: Stokes' theorem
 summary: The circulation of a vector field around a closed curve equals the flux of its curl through a bounded surface.
 prerequisites: [geometry/vector-and-tensor-calculus/curl]
 tags: [vector-calculus, integral-theorems, circulation]
+aliases: [teorema di Stokes, teorema del rotore]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

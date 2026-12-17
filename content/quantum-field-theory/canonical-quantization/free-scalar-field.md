@@ -4,6 +4,7 @@ title: Free scalar field
 summary: Quantization of the Klein-Gordon field as an infinite set of harmonic oscillators, with particles as excitations.
 prerequisites: []
 tags: [quantum-field-theory, canonical-quantization, klein-gordon-field, harmonic-oscillator, particles]
+aliases: [campo scalare libero]
 status: ai-draft
 generated_by: claude-fable-5-2
 reviews: []

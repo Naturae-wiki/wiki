@@ -10,6 +10,7 @@ references:
     url: "https://openstax.org/details/books/physics"
     license: "CC-BY-4.0"
     note: "Ch. 5.5 \"Simple Harmonic Motion\": energy in a spring."
+aliases: [energia potenziale elastica]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

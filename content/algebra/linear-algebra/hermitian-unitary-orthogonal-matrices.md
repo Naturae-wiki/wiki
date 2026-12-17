@@ -4,6 +4,7 @@ title: Hermitian, unitary and orthogonal matrices
 summary: Matrices equal to their adjoint, preserving the inner product, or real and length-preserving; central to quantum theory.
 prerequisites: [algebra/linear-algebra/inner-product, algebra/linear-algebra/linear-operators]
 tags: [linear-algebra, hermitian, unitary, orthogonal]
+aliases: ["matrici hermitiane, unitarie e ortogonali", matrici hermitiane, matrici unitarie]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

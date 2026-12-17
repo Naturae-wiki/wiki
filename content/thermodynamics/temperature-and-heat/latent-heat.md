@@ -10,6 +10,7 @@ references:
     url: "https://openstax.org/details/books/physics"
     license: "CC-BY-4.0"
     note: "Ch. 11.3 \"Phase Change and Latent Heat\"."
+aliases: [calore latente e transizioni di fase, calore latente, cambiamenti di stato]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

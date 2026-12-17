@@ -4,6 +4,7 @@ title: Finite difference methods
 summary: Discretizing PDEs on a grid by replacing derivatives with differences, with accuracy and stability conditions.
 prerequisites: [numerical-analysis/differential-equations/numerical-integration-of-odes, differential-equations/partial-differential-equations/classification-of-pdes]
 tags: [numerical-methods, pdes, discretization]
+aliases: [metodo delle differenze finite, differenze finite]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

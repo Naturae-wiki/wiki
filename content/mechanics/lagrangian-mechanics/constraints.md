@@ -4,6 +4,7 @@ title: Constraints
 summary: Restrictions on the motion of a system, classified as holonomic or non-holonomic.
 prerequisites: [mechanics/newtonian-dynamics/newtons-laws]
 tags: [constraints, holonomic, degrees-of-freedom]
+aliases: [vincoli]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

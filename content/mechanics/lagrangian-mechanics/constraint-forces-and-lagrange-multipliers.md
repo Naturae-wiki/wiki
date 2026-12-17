@@ -4,6 +4,7 @@ title: "Constraint forces and Lagrange multipliers"
 summary: "Lagrange's equations of the first kind and how they give the constraint forces."
 prerequisites: [mechanics/lagrangian-mechanics/lagranges-equations, analysis/variational-and-asymptotic-methods/lagrange-multipliers]
 tags: [analytical-mechanics, constraints, lagrange-multipliers]
+aliases: [reazioni vincolari e moltiplicatori di Lagrange]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

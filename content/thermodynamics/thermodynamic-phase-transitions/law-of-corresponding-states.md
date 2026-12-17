@@ -4,6 +4,7 @@ title: "Law of corresponding states"
 summary: "Reduced variables and the near-universal behaviour of real gases."
 prerequisites: [thermodynamics/thermodynamic-phase-transitions/van-der-waals-equation]
 tags: [thermodynamics, real-gases, critical-point]
+aliases: [legge degli stati corrispondenti, principio degli stati corrispondenti]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []
