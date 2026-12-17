@@ -15,6 +15,7 @@ references:
     url: "https://openstax.org/details/books/physics"
     license: "CC-BY-4.0"
     note: "Ch. 13.1 \"Types of Waves\": transverse and longitudinal waves."
+aliases: [moto ondulatorio, onde]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

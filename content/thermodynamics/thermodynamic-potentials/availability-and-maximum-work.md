@@ -4,6 +4,7 @@ title: "Availability and maximum work"
 summary: "Exergy: the maximum useful work obtainable from a system in a given environment."
 prerequisites: [thermodynamics/thermodynamic-potentials/gibbs-free-energy, thermodynamics/second-law/entropy-and-irreversibility]
 tags: [thermodynamics, exergy, efficiency]
+aliases: [exergia, lavoro massimo]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

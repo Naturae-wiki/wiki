@@ -4,6 +4,7 @@ title: "Separable kernels"
 summary: "Kernels written as finite sums of products, reducing an integral equation to linear algebra."
 prerequisites: [analysis/integral-equations/fredholm-equations]
 tags: [integral-equations, degenerate-kernels, linear-algebra]
+aliases: [nuclei separabili]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

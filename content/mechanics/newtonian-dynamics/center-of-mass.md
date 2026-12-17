@@ -4,6 +4,7 @@ title: Center of mass
 summary: The mass-weighted average position of a system, which moves as if all the mass and all external forces were concentrated there.
 prerequisites: [mechanics/newtonian-dynamics/systems-of-particles]
 tags: [dynamics, many-body, center-of-mass]
+aliases: [centro di massa, baricentro]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

@@ -10,6 +10,7 @@ references:
     url: "https://www.lightandmatter.com/lm/"
     license: "CC-BY-SA-3.0"
     note: "Section \"Kinematics\" (rigid-body rotation) and \"Relations between angular quantities and motion of a point\"."
+aliases: [cinematica del corpo rigido]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

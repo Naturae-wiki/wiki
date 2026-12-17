@@ -4,6 +4,7 @@ title: Elliptic integrals and functions
 summary: Integrals involving square roots of cubic or quartic polynomials and their inverses, as in the pendulum.
 prerequisites: [differential-equations/special-functions/gamma-and-beta-functions]
 tags: [elliptic-integrals, pendulum, jacobi-functions]
+aliases: [integrali ellittici e funzioni ellittiche, integrali ellittici, funzioni ellittiche]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

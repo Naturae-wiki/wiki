@@ -4,6 +4,7 @@ title: KAM theorem
 summary: Under small analytic perturbations of a non-degenerate integrable Hamiltonian, the invariant tori with Diophantine frequencies survive, slightly deformed, and fill most of phase space.
 prerequisites: [mechanics/integrable-systems-and-perturbations/resonances-in-hamiltonian-systems]
 tags: [hamiltonian-mechanics, kam-theory, invariant-tori, perturbation-theory]
+aliases: [teorema KAM, teorema di Kolmogorov-Arnold-Moser]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

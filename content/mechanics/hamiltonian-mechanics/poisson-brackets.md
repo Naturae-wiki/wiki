@@ -4,6 +4,7 @@ title: Poisson brackets
 summary: An antisymmetric bilinear operation on phase-space functions that gives the time evolution of any observable.
 prerequisites: [mechanics/hamiltonian-mechanics/hamiltons-equations]
 tags: [poisson-bracket, observables, hamiltonian]
+aliases: [parentesi di Poisson]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

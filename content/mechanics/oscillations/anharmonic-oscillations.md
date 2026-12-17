@@ -4,6 +4,7 @@ title: Anharmonic oscillations
 summary: Oscillations beyond the linear approximation, with amplitude-dependent frequency and harmonic generation.
 prerequisites: [mechanics/oscillations/harmonic-oscillator]
 tags: [oscillations, nonlinear, pendulum]
+aliases: [oscillazioni anarmoniche]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

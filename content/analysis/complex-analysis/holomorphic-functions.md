@@ -4,6 +4,7 @@ title: Holomorphic functions
 summary: Complex functions that are differentiable in a neighborhood, with strong smoothness properties.
 prerequisites: []
 tags: [complex-analysis, holomorphic, derivative]
+aliases: [funzioni olomorfe]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []
