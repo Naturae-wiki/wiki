@@ -15,6 +15,7 @@ references:
     url: "https://openstax.org/details/books/physics"
     license: "CC-BY-4.0"
     note: "Ch. 12.3 \"Second Law of Thermodynamics: Entropy\"."
+aliases: [enunciato di Kelvin-Planck]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

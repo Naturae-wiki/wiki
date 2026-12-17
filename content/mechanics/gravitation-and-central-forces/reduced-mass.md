@@ -10,6 +10,7 @@ references:
     url: "https://www.lightandmatter.com/lm/"
     license: "CC-BY-SA-3.0"
     note: "Section \"The center of mass frame of reference\"."
+aliases: [massa ridotta]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

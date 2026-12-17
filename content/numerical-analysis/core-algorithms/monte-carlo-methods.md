@@ -4,6 +4,7 @@ title: Monte Carlo methods
 summary: Estimating integrals and averages with random sampling, including importance sampling.
 prerequisites: [probability-and-statistics/probability/central-limit-theorem]
 tags: [numerical-methods, monte-carlo, sampling]
+aliases: [metodi Monte Carlo, metodo Monte Carlo]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

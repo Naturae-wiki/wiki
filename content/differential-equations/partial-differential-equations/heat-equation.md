@@ -4,6 +4,7 @@ title: Heat equation
 summary: The parabolic equation for diffusion of temperature or concentration over time, with its Gaussian fundamental solution.
 prerequisites: [differential-equations/partial-differential-equations/classification-of-pdes]
 tags: [pde, parabolic, diffusion]
+aliases: [equazione del calore]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

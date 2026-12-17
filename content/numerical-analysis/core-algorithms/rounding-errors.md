@@ -4,6 +4,7 @@ title: Rounding errors
 summary: Finite-precision arithmetic, error propagation, cancellation and numerical stability.
 prerequisites: []
 tags: [numerical-methods, floating-point, error-analysis]
+aliases: [errori di arrotondamento]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

@@ -10,6 +10,7 @@ references:
     url: "https://www.lightandmatter.com/sn/"
     license: "CC-BY-SA-3.0"
     note: "Ch. 5, sections \"Microscopic Description of an Ideal Gas\" and \"Evidence for the kinetic theory\"."
+aliases: [modello molecolare del gas ideale, modello cinetico del gas perfetto]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

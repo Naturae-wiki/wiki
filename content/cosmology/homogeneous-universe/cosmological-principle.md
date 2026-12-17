@@ -4,6 +4,7 @@ title: Cosmological principle
 summary: The assumption that the universe is homogeneous and isotropic on large scales.
 prerequisites: []
 tags: [cosmology, homogeneity, isotropy, hubble-law]
+aliases: [principio cosmologico]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

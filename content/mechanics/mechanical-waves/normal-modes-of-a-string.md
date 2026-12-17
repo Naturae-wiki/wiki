@@ -15,6 +15,7 @@ references:
     url: "https://openstax.org/details/books/physics"
     license: "CC-BY-4.0"
     note: "Ch. 14.4 \"Sound Interference and Resonance\"."
+aliases: [modi normali di una corda, modi normali di vibrazione di una corda]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

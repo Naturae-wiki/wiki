@@ -10,6 +10,7 @@ references:
     url: "https://openstax.org/details/books/physics"
     license: "CC-BY-4.0"
     note: "Ch. 9.2 \"Mechanical Energy and Conservation of Energy\": non-conservative forces and friction."
+aliases: [lavoro delle forze non conservative]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

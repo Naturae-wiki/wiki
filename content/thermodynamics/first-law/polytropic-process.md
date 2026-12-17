@@ -4,6 +4,7 @@ title: "Polytropic process"
 summary: "Processes with p V^n = const, which include the four classical cases."
 prerequisites: [thermodynamics/first-law/adiabatic-process, thermodynamics/first-law/isothermal-process]
 tags: [thermodynamics, processes]
+aliases: [trasformazione politropica, processo politropico]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

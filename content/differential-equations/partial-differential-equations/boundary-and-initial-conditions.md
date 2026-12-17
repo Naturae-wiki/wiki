@@ -4,6 +4,7 @@ title: Boundary and initial conditions
 summary: Dirichlet, Neumann and Robin boundary conditions and Cauchy initial data, and Hadamard's idea of a well-posed PDE problem.
 prerequisites: [differential-equations/partial-differential-equations/classification-of-pdes]
 tags: [pde, boundary-conditions, well-posedness]
+aliases: [condizioni al contorno e condizioni iniziali, condizioni al contorno]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

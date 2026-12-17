@@ -10,6 +10,7 @@ references:
     url: "https://www.lightandmatter.com/sn/"
     license: "CC-BY-SA-3.0"
     note: "Ch. 3, sections \"Calculus with vectors\", \"Differentiation\" and \"Integration\"."
+aliases: [derivata di una funzione vettoriale]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

@@ -4,6 +4,7 @@ title: "Green's functions for boundary value problems"
 summary: "Constructing the Green's function that satisfies given boundary conditions and solves inhomogeneous problems."
 prerequisites: [differential-equations/greens-functions/greens-functions-for-differential-operators, differential-equations/partial-differential-equations/boundary-and-initial-conditions]
 tags: [green-functions, boundary-value-problems, ode]
+aliases: [funzioni di Green per problemi al contorno]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

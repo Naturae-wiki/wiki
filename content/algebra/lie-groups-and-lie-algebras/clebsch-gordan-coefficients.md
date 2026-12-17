@@ -4,6 +4,7 @@ title: Clebsch-Gordan coefficients
 summary: Coefficients for combining two irreducible representations, such as adding angular momenta.
 prerequisites: [algebra/lie-groups-and-lie-algebras/su2-group, algebra/linear-algebra/tensor-product]
 tags: [angular-momentum, clebsch-gordan, tensor-product]
+aliases: [coefficienti di Clebsch-Gordan]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []
