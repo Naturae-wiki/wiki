@@ -4,6 +4,7 @@ title: Method of characteristics
 summary: Reducing a first-order PDE to ODEs along curves in the domain, and locating wave fronts and shock formation.
 prerequisites: [differential-equations/ordinary-differential-equations/first-order-odes, differential-equations/partial-differential-equations/classification-of-pdes]
 tags: [pde, characteristics, first-order]
+aliases: [metodo delle caratteristiche]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

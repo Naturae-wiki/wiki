@@ -4,6 +4,7 @@ title: Classical scattering and Rutherford scattering
 summary: "Deflection of particles by a central force, characterized by the differential cross section, with Rutherford's result for the repulsive Coulomb force."
 prerequisites: [mechanics/gravitation-and-central-forces/orbits]
 tags: [scattering, cross-section, coulomb]
+aliases: [scattering di Rutherford, diffusione di Rutherford]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

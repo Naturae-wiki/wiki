@@ -4,6 +4,7 @@ title: "Rotating reference frames"
 summary: "Time derivatives of vectors in a rotating frame and the general law of transformation of acceleration."
 prerequisites: [mechanics/kinematics/non-inertial-frames]
 tags: [kinematics, reference-frames, rotation]
+aliases: [sistemi di riferimento rotanti]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

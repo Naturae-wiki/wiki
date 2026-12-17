@@ -4,6 +4,7 @@ title: Bases and dimension
 summary: Linearly independent spanning sets of a vector space and the number of vectors they contain.
 prerequisites: [algebra/linear-algebra/vector-spaces]
 tags: [linear-algebra, basis, dimension]
+aliases: [basi e dimensione]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

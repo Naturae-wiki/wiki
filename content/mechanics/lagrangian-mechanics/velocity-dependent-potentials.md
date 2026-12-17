@@ -4,6 +4,7 @@ title: "Velocity-dependent potentials"
 summary: "Generalized potentials, with the Lagrangian of a charged particle in an electromagnetic field."
 prerequisites: [mechanics/lagrangian-mechanics/lagranges-equations]
 tags: [analytical-mechanics, electromagnetism, lagrangian]
+aliases: [potenziali dipendenti dalla velocità, potenziale generalizzato]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

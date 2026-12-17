@@ -10,6 +10,7 @@ references:
     url: "https://openstax.org/details/books/physics"
     license: "CC-BY-4.0"
     note: "Ch. 5.4 \"Inclined Planes\": components of weight, normal force and friction on a slope."
+aliases: [piano inclinato]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

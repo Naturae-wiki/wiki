@@ -4,6 +4,7 @@ title: "Lagrange multipliers"
 summary: "Constrained extremization by adding multiplied constraint terms to the function or functional."
 prerequisites: [analysis/variational-and-asymptotic-methods/euler-lagrange-equation]
 tags: [variational-methods, constraints, optimisation]
+aliases: [moltiplicatori di Lagrange]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

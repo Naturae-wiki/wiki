@@ -15,6 +15,7 @@ references:
     url: "https://www.lightandmatter.com/sn/"
     license: "CC-BY-SA-3.0"
     note: "Ch. 3, section \"Energy transferred to a particle\"."
+aliases: ["teorema dell'energia cinetica", teorema delle forze vive]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

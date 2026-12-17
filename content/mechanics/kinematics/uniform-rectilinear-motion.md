@@ -10,6 +10,7 @@ references:
     url: "https://openstax.org/details/books/physics"
     license: "CC-BY-4.0"
     note: "Ch. 2.3 \"Position vs. Time Graphs\": straight-line x-t graphs and constant velocity."
+aliases: [moto rettilineo uniforme]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

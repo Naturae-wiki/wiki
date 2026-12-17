@@ -4,6 +4,7 @@ title: Gamma and Beta functions
 summary: Extensions of the factorial to non-integers and the related Euler integral of the first kind.
 prerequisites: []
 tags: [gamma-function, beta-function, factorial]
+aliases: [funzioni Gamma e Beta, funzione Gamma, funzione Beta]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

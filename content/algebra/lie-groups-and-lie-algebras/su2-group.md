@@ -4,6 +4,7 @@ title: SU(2)
 summary: The group of unitary 2 by 2 matrices of unit determinant, the double cover of SO(3) behind spin one half.
 prerequisites: [algebra/lie-groups-and-lie-algebras/so3-group]
 tags: [su2, spin, double-cover]
+aliases: [gruppo SU(2)]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

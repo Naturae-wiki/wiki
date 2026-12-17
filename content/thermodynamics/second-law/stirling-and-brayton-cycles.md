@@ -4,6 +4,7 @@ title: "Stirling and Brayton cycles"
 summary: "Regenerative Stirling and gas-turbine Brayton cycles."
 prerequisites: [thermodynamics/second-law/otto-cycle]
 tags: [thermodynamics, cycles, engines]
+aliases: [cicli Stirling e Brayton, ciclo Stirling, ciclo Brayton]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

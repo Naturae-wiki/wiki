@@ -4,6 +4,7 @@ title: "Rolling resistance"
 summary: "The resistance to rolling caused by deformation at the contact, with the rolling-resistance coefficient."
 prerequisites: [mechanics/newtonian-dynamics/kinetic-friction]
 tags: [dynamics, friction]
+aliases: [attrito volvente, resistenza al rotolamento]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

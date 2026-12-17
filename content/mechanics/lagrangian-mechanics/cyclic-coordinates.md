@@ -4,6 +4,7 @@ title: "Cyclic coordinates"
 summary: "Coordinates absent from the Lagrangian and their conserved conjugate momenta."
 prerequisites: [mechanics/lagrangian-mechanics/lagranges-equations]
 tags: [analytical-mechanics, conservation-laws]
+aliases: [coordinate cicliche, coordinate ignorabili]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

@@ -4,6 +4,7 @@ title: Green's theorem
 summary: The planar case of Stokes' theorem relating a line integral around a closed curve to a double integral over its interior.
 prerequisites: [geometry/vector-and-tensor-calculus/stokes-theorem]
 tags: [vector-calculus, integral-theorems, plane]
+aliases: [teorema di Green, formule di Gauss-Green]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

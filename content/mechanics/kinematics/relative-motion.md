@@ -4,6 +4,7 @@ title: Relative motion
 summary: How position, velocity and acceleration of a particle in two frames are related when one frame translates relative to the other, and the Galilean addition of velocities.
 prerequisites: [mechanics/kinematics/reference-frames, mechanics/kinematics/velocity]
 tags: [kinematics, frames, velocity-addition]
+aliases: [moto relativo]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

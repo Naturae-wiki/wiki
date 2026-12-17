@@ -4,6 +4,7 @@ title: "Mean free path"
 summary: "The average distance between collisions, lambda = 1/(sqrt 2 n sigma)."
 prerequisites: [thermodynamics/kinetic-theory-of-gases/molecular-model-of-an-ideal-gas]
 tags: [kinetic-theory, collisions, transport]
+aliases: [cammino libero medio]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

@@ -4,6 +4,7 @@ title: "Chemical equilibrium"
 summary: "Equilibrium of reactions, affinity and the condition sum nu_i mu_i = 0."
 prerequisites: [thermodynamics/open-and-chemical-systems/chemical-potential]
 tags: [thermodynamics, chemistry, equilibrium]
+aliases: [equilibrio chimico]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

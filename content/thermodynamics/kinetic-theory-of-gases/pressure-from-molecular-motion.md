@@ -10,6 +10,7 @@ references:
     url: "https://www.lightandmatter.com/sn/"
     license: "CC-BY-SA-3.0"
     note: "Ch. 5, section \"Pressure, volume, and temperature\": derivation of pressure from collisions with the walls."
+aliases: [pressione e moto molecolare, interpretazione cinetica della pressione]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []
