@@ -4,6 +4,7 @@ title: Hamiltonian chaos
 summary: Irregular motion in conservative systems, born at homoclinic tangles near separatrices and coexisting with KAM tori and islands of regular motion in a mixed phase space.
 prerequisites: [mechanics/integrable-systems-and-perturbations/kam-theorem]
 tags: [hamiltonian-chaos, kam-theory, chaos]
+aliases: [caos hamiltoniano]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

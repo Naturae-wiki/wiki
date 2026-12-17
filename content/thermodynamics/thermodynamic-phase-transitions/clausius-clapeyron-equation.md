@@ -4,6 +4,7 @@ title: "Clausius-Clapeyron equation"
 summary: "The slope of a coexistence line, dp/dT = L / (T Delta v), and the vapour pressure curve."
 prerequisites: [thermodynamics/thermodynamic-phase-transitions/conditions-for-phase-equilibrium]
 tags: [thermodynamics, phase-transitions, vapour-pressure]
+aliases: [equazione di Clausius-Clapeyron]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

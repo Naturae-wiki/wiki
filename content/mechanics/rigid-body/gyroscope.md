@@ -4,6 +4,7 @@ title: Gyroscope
 summary: A spinning rotor whose axis resists reorientation, used for navigation and stabilisation.
 prerequisites: [mechanics/rigid-body/precession-and-nutation]
 tags: [rigid-body, rotation, navigation]
+aliases: [giroscopio]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

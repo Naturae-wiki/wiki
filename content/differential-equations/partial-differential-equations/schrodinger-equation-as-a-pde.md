@@ -4,6 +4,7 @@ title: Schrodinger equation as a PDE
 summary: The Schrodinger equation viewed as a complex diffusion-like equation, with probability conservation, stationary states and wave-packet spreading.
 prerequisites: [differential-equations/partial-differential-equations/heat-equation, differential-equations/partial-differential-equations/helmholtz-equation]
 tags: [pde, quantum-mechanics, wave-function]
+aliases: [equazione di Schrödinger come equazione alle derivate parziali, equazione di Schrödinger]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

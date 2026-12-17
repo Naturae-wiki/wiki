@@ -15,6 +15,7 @@ references:
     url: "https://www.lightandmatter.com/sn/"
     license: "CC-BY-SA-3.0"
     note: "Ch. 3, section \"Gradients and line integrals (optional)\"."
+aliases: [forza ed energia potenziale, "forza come gradiente dell'energia potenziale"]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

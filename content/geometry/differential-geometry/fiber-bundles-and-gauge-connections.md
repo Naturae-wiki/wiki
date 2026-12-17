@@ -4,6 +4,7 @@ title: Fiber bundles and gauge connections
 summary: The geometric framework for gauge fields, with the connection as the gauge potential and curvature as field strength.
 prerequisites: [geometry/differential-geometry/curvature, geometry/differential-geometry/differential-forms, algebra/lie-groups-and-lie-algebras/lie-groups-and-lie-algebras]
 tags: [fiber-bundles, gauge-theory, yang-mills]
+aliases: [fibrati, connessioni di gauge]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

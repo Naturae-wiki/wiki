@@ -4,6 +4,7 @@ title: Spectral theorem
 summary: A Hermitian or normal operator on a finite-dimensional space has an orthonormal eigenbasis and a spectral decomposition.
 prerequisites: [algebra/linear-algebra/diagonalization, algebra/linear-algebra/hermitian-unitary-orthogonal-matrices]
 tags: [linear-algebra, spectral-theorem, projectors]
+aliases: [teorema spettrale]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

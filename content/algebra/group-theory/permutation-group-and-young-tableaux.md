@@ -4,6 +4,7 @@ title: "Permutation group and Young tableaux"
 summary: "The symmetric group, its representations and their classification by Young diagrams."
 prerequisites: [algebra/group-theory/group-representations]
 tags: [group-theory, symmetric-group, young-diagrams, identical-particles]
+aliases: [gruppo delle permutazioni e tableaux di Young, gruppo simmetrico]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []
