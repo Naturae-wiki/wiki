@@ -4,6 +4,7 @@ title: "Quasi-static processes"
 summary: "Processes made of a succession of equilibrium states, and reversible versus irreversible processes."
 prerequisites: [thermodynamics/temperature-and-heat/thermodynamic-systems-and-states]
 tags: [thermodynamics, processes, reversibility]
+aliases: [trasformazioni quasistatiche, processi quasistatici]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

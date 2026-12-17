@@ -10,6 +10,7 @@ references:
     url: "https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson1/section1.html"
     license: "public-domain"
     note: "Section 1 (definition and its key terms), Section 2 (historical milestones: Graunt 1662, Farr, Snow 1854, Doll and Hill), Section 4 (core epidemiologic functions, descriptive vs analytic)."
+aliases: ["ambito dell'epidemiologia", epidemiologia]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

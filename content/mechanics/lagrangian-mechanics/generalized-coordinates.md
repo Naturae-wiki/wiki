@@ -4,6 +4,7 @@ title: Generalized coordinates
 summary: Independent variables that describe the configuration of a constrained system.
 prerequisites: [mechanics/lagrangian-mechanics/constraints]
 tags: [generalized-coordinates, configuration-space, lagrangian]
+aliases: [coordinate generalizzate, coordinate lagrangiane]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

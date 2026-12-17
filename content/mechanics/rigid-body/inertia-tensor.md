@@ -4,6 +4,7 @@ title: Inertia tensor
 summary: The matrix relating angular momentum to angular velocity for a rigid body, with its principal axes and moments.
 prerequisites: [mechanics/rigid-body/moment-of-inertia, geometry/vector-and-tensor-calculus/cartesian-tensors]
 tags: [rigid-body, tensors, rotation]
+aliases: ["tensore d'inerzia"]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

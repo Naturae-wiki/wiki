@@ -4,6 +4,7 @@ title: Frobenius method
 summary: A series solution about a regular singular point of a linear ODE using indicial exponents.
 prerequisites: [differential-equations/ordinary-differential-equations/wronskian]
 tags: [ode, series-solutions, singular-points]
+aliases: [metodo di Frobenius]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

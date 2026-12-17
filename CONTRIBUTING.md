@@ -34,6 +34,7 @@ title: Velocity
 summary: One or two sentences.
 prerequisites: [mechanics/kinematics/position-and-displacement]
 tags: [kinematics]
+aliases: [velocità]                        # other names readers may type, e.g. Italian
 status: ai-draft                           # ai-draft | in-review | reviewed
 generated_by: claude-opus-5-5              # only if written by an AI
 reviews: []                                # log of human reviews
@@ -74,6 +75,7 @@ Naturae uses AI agents to write first drafts, under strict rules:
 - they work only through pull requests, on `ai/*` branches, labelled `ai-generated`;
 - their pages start as `ai-draft` with `generated_by`;
 - they can **never** mark a page `reviewed` or add entries to `reviews`;
+- a new page gets `aliases` with its standard Italian name (one to three, as in Italian textbooks; none if it is the same as the title), so Italian readers find it;
 - a draft becomes `reviewed` only through a separate PR by a reviewer, after reading it (for a review made on naturae.wiki, the reviews App opens that PR for the reviewer).
 - when they check a page against a source, they list it in `references` (title, author, `https` url, license, optional note). Only public-domain or CC0 / CC BY / CC BY-SA works are allowed there; the page text is always original.
 

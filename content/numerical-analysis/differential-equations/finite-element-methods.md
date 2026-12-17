@@ -4,6 +4,7 @@ title: Finite element methods
 summary: Solving PDEs by expanding in piecewise polynomial functions on a mesh using a weak formulation.
 prerequisites: [numerical-analysis/differential-equations/finite-difference-methods]
 tags: [numerical-methods, pdes, weak-formulation]
+aliases: [metodo degli elementi finiti, elementi finiti, FEM]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

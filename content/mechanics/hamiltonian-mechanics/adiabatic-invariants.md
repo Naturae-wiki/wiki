@@ -4,6 +4,7 @@ title: Adiabatic invariants
 summary: Quantities that stay approximately constant when parameters change slowly, such as the action variable.
 prerequisites: [mechanics/hamiltonian-mechanics/action-angle-variables]
 tags: [adiabatic-invariant, action-variable, perturbation]
+aliases: [invarianti adiabatici]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

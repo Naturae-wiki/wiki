@@ -4,6 +4,7 @@ title: "Conditions for phase equilibrium"
 summary: "Equal temperature, pressure and chemical potential between coexisting phases."
 prerequisites: [thermodynamics/thermodynamic-phase-transitions/phase-diagrams, thermodynamics/open-and-chemical-systems/chemical-potential]
 tags: [thermodynamics, phases, chemical-potential]
+aliases: [condizioni di equilibrio tra fasi]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

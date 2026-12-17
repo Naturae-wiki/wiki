@@ -15,6 +15,7 @@ references:
     url: "https://openstax.org/details/books/physics"
     license: "CC-BY-4.0"
     note: "Ch. 6.1 \"Angle of Rotation and Angular Velocity\"."
+aliases: [velocità angolare, vettore velocità angolare]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

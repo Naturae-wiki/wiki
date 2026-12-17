@@ -10,6 +10,7 @@ references:
     url: "https://openstax.org/details/books/physics"
     license: "CC-BY-4.0"
     note: "Ch. 4.4 \"Newton's Third Law of Motion\": rocket propulsion as action and reaction."
+aliases: [equazione del razzo, equazione di Tsiolkovsky]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []
