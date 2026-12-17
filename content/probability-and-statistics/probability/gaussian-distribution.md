@@ -4,6 +4,7 @@ title: Gaussian distribution
 summary: The normal distribution, its density, standard deviations as intervals, and why it appears so often in physics.
 prerequisites: [probability-and-statistics/probability/random-variables]
 tags: [probability, normal-distribution, continuous-distributions]
+aliases: [distribuzione gaussiana, distribuzione normale]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

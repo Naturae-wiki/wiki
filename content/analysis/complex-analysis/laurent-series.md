@@ -4,6 +4,7 @@ title: Laurent series
 summary: Expansion of a function about a singularity in positive and negative powers, classifying poles and essential singularities.
 prerequisites: [analysis/complex-analysis/cauchy-integral-theorem-and-formula]
 tags: [complex-analysis, series, singularities]
+aliases: [serie di Laurent]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

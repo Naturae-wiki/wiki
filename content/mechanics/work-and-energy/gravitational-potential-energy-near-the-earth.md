@@ -15,6 +15,7 @@ references:
     url: "https://www.lightandmatter.com/sn/"
     license: "CC-BY-SA-3.0"
     note: "Ch. 2, section \"Gravitational energy\"."
+aliases: [energia potenziale gravitazionale, energia potenziale della forza peso]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

@@ -4,6 +4,7 @@ title: Airy functions
 summary: Solutions of the equation y'' = x y, describing behavior near a turning point.
 prerequisites: [differential-equations/ordinary-differential-equations/second-order-linear-odes]
 tags: [airy, turning-point, wkb]
+aliases: [funzioni di Airy]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

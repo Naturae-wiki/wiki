@@ -4,6 +4,7 @@ title: Root finding
 summary: Iterative methods such as bisection and Newton's method for solving nonlinear equations.
 prerequisites: [numerical-analysis/core-algorithms/rounding-errors]
 tags: [numerical-methods, iteration, nonlinear-equations]
+aliases: [ricerca degli zeri, metodi per la ricerca delle radici]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

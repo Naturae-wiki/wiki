@@ -4,6 +4,7 @@ title: "Poincare sections"
 summary: "Reducing a continuous flow to a discrete map by recording crossings of a surface."
 prerequisites: [mechanics/nonlinear-dynamics-and-chaos/phase-space]
 tags: [chaos, phase-space, maps]
+aliases: [sezioni di Poincaré, mappa di Poincaré]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

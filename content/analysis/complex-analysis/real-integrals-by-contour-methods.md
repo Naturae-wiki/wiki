@@ -4,6 +4,7 @@ title: Real integrals by contour methods
 summary: Evaluating definite real integrals by closing contours in the complex plane and applying residues.
 prerequisites: [analysis/complex-analysis/residue-theorem]
 tags: [complex-analysis, contour-integrals, residues]
+aliases: [integrali reali con il metodo dei residui, calcolo di integrali con i residui]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

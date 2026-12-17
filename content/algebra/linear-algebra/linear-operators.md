@@ -4,6 +4,7 @@ title: Linear operators
 summary: Linear maps between vector spaces and their representation as matrices in a chosen basis.
 prerequisites: [algebra/linear-algebra/bases-and-dimension]
 tags: [linear-algebra, operators, matrices]
+aliases: [operatori lineari]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

@@ -4,6 +4,7 @@ title: Rigged Hilbert spaces
 summary: A triple of spaces giving rigorous meaning to Dirac's generalized eigenvectors.
 prerequisites: [analysis/distributions-and-function-spaces/continuous-spectrum, analysis/distributions-and-function-spaces/tempered-distributions]
 tags: [rigged-hilbert-space, gelfand-triple, dirac-notation]
+aliases: [spazi di Hilbert equipaggiati, terne di Gelfand]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

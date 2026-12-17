@@ -4,6 +4,7 @@ title: Two-body problem
 summary: "Two particles interacting through a central force reduce to a free center of mass plus one effective particle of reduced mass moving in the same force field."
 prerequisites: [mechanics/gravitation-and-central-forces/central-forces, mechanics/newtonian-dynamics/center-of-mass-frame]
 tags: [central-force, reduced-mass, two-body]
+aliases: [problema dei due corpi]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

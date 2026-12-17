@@ -4,6 +4,7 @@ title: Topology for physicists
 summary: Homotopy, homology and characteristic classes as tools for classifying topological defects and gauge sectors.
 prerequisites: [geometry/differential-geometry/manifolds]
 tags: [topology, homotopy, homology, defects]
+aliases: [topologia]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

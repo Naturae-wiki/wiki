@@ -4,6 +4,7 @@ title: "Entropy change in irreversible processes"
 summary: "Computing Delta S for free expansion, heat conduction and mixing by a reversible path."
 prerequisites: [thermodynamics/second-law/principle-of-increase-of-entropy, thermodynamics/second-law/entropy-of-an-ideal-gas]
 tags: [thermodynamics, entropy, irreversibility]
+aliases: [variazione di entropia nei processi irreversibili]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

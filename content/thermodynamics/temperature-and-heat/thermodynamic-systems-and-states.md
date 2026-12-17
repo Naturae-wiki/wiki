@@ -10,6 +10,7 @@ references:
     url: "https://openstax.org/details/books/physics"
     license: "CC-BY-4.0"
     note: "Ch. 12.1 \"Zeroth Law of Thermodynamics: Thermal Equilibrium\": systems and surroundings."
+aliases: [sistemi e stati termodinamici]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []
