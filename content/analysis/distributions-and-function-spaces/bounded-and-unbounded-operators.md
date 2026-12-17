@@ -4,6 +4,7 @@ title: Bounded and unbounded operators
 summary: Operators with or without a finite norm, and the domain issues of position and momentum.
 prerequisites: [analysis/distributions-and-function-spaces/hilbert-spaces]
 tags: [operators, unbounded-operators, self-adjoint]
+aliases: [operatori limitati e non limitati]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

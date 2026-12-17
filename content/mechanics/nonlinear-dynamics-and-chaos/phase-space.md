@@ -4,6 +4,7 @@ title: Phase space
 summary: The space of all instantaneous states of a system; each point fixes the future, and trajectories through it represent the possible evolutions.
 prerequisites: []
 tags: [dynamical-systems, phase-space, hamiltonian-mechanics]
+aliases: [spazio delle fasi]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

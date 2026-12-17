@@ -4,6 +4,7 @@ title: "Calculus of variations"
 summary: "Finding functions that make an integral functional stationary."
 prerequisites: [differential-equations/ordinary-differential-equations/first-order-odes]
 tags: [variational-methods, functionals, optimisation]
+aliases: [calcolo delle variazioni]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

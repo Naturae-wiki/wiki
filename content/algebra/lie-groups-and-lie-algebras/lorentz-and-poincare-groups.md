@@ -4,6 +4,7 @@ title: Lorentz and Poincare groups
 summary: Symmetry groups of special relativity, with boosts, rotations and translations.
 prerequisites: [algebra/lie-groups-and-lie-algebras/lie-groups-and-lie-algebras]
 tags: [lorentz-group, poincare-group, boosts, relativity]
+aliases: [gruppi di Lorentz e di Poincaré, gruppo di Lorentz, gruppo di Poincaré]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

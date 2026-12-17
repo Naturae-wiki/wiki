@@ -10,6 +10,7 @@ references:
     url: "https://openstax.org/details/books/physics"
     license: "CC-BY-4.0"
     note: "Ch. 8.3 \"Elastic and Inelastic Collisions\": perfectly inelastic collisions and kinetic energy loss."
+aliases: [urti anelastici]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

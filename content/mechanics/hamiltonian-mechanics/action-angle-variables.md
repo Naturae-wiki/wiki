@@ -4,6 +4,7 @@ title: Action-angle variables
 summary: Canonical coordinates in which integrable motion is uniform rotation on tori.
 prerequisites: [mechanics/hamiltonian-mechanics/hamilton-jacobi-equation]
 tags: [action-angle, integrable-systems, hamiltonian]
+aliases: [variabili azione-angolo]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

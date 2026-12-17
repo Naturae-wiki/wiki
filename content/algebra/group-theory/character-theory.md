@@ -4,6 +4,7 @@ title: "Character theory"
 summary: "Traces of representation matrices that classify representations and obey orthogonality relations."
 prerequisites: [algebra/group-theory/group-representations]
 tags: [group-theory, characters, representations]
+aliases: [teoria dei caratteri]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

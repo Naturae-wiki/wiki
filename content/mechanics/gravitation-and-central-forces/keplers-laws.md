@@ -4,6 +4,7 @@ title: Kepler's laws
 summary: "Three empirical laws of planetary motion: elliptical orbits with the Sun at one focus, equal areas swept in equal times, and the period squared proportional to the semi-major axis cubed."
 prerequisites: [mechanics/gravitation-and-central-forces/universal-gravitation, mechanics/angular-momentum/conservation-of-angular-momentum]
 tags: [gravitation, orbits, kepler]
+aliases: [leggi di Keplero]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

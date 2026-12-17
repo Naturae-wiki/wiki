@@ -4,6 +4,7 @@ title: Reference frames
 summary: A frame of reference is an origin, a set of axes and a clock; positions and velocities are only meaningful relative to one, and inertial frames are those in which free particles move uniformly.
 prerequisites: []
 tags: [kinematics, frames, galilean-relativity]
+aliases: [sistemi di riferimento]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

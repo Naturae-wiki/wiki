@@ -15,6 +15,7 @@ references:
     url: "https://www.lightandmatter.com/lm/"
     license: "CC-BY-SA-3.0"
     note: "Section \"Analysis of Forces\": listing forces by type, object and partner."
+aliases: [diagramma di corpo libero, diagramma delle forze]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

@@ -15,6 +15,7 @@ references:
     url: "https://www.lightandmatter.com/lm/"
     license: "CC-BY-SA-3.0"
     note: "Section \"Dynamics\" (rigid-body rotation)."
+aliases: [energia cinetica di rotazione, energia cinetica rotazionale]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

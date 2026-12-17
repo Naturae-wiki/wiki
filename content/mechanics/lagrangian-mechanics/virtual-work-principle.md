@@ -4,6 +4,7 @@ title: "Principle of virtual work"
 summary: "Equilibrium as vanishing virtual work of the applied forces for ideal constraints."
 prerequisites: [mechanics/lagrangian-mechanics/generalized-coordinates]
 tags: [analytical-mechanics, statics, constraints]
+aliases: [principio dei lavori virtuali]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

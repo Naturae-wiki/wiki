@@ -4,6 +4,7 @@ title: Bessel functions
 summary: Solutions of Bessel's equation, arising in cylindrical and spherical wave problems.
 prerequisites: [differential-equations/ordinary-differential-equations/frobenius-method, differential-equations/special-functions/gamma-and-beta-functions]
 tags: [bessel, cylindrical-waves, special-functions]
+aliases: [funzioni di Bessel]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

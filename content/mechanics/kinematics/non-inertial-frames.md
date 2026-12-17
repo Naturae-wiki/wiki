@@ -4,6 +4,7 @@ title: Non-inertial frames
 summary: Frames that accelerate or rotate relative to an inertial frame; the acceleration of a particle measured in them differs from the inertial one by extra terms, derived here.
 prerequisites: [mechanics/kinematics/relative-motion, mechanics/kinematics/angular-velocity-vector]
 tags: [kinematics, frames, rotation]
+aliases: [sistemi di riferimento non inerziali]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

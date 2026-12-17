@@ -4,6 +4,7 @@ title: Classification of PDEs
 summary: Sorting second-order linear PDEs into elliptic, parabolic and hyperbolic types by the sign of a discriminant, and what each type means for solutions.
 prerequisites: [geometry/vector-and-tensor-calculus/gradient]
 tags: [pde, classification, characteristics]
+aliases: [classificazione delle equazioni alle derivate parziali, classificazione delle EDP]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

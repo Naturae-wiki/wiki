@@ -4,6 +4,7 @@ title: Symplectic structure
 summary: The geometric structure of phase space defined by a closed non-degenerate two-form underlying Hamiltonian dynamics.
 prerequisites: [mechanics/hamiltonian-mechanics/poisson-brackets, mechanics/hamiltonian-mechanics/canonical-transformations]
 tags: [symplectic, differential-forms, phase-space]
+aliases: [struttura simplettica]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []
