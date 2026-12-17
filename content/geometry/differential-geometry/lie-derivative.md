@@ -4,6 +4,7 @@ title: Lie derivative
 summary: The rate of change of a tensor field along the flow of a vector field.
 prerequisites: [geometry/differential-geometry/vector-fields-on-manifolds]
 tags: [lie-derivative, symmetry, killing-vectors]
+aliases: [derivata di Lie]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

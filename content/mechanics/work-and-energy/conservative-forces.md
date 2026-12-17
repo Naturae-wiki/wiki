@@ -10,6 +10,7 @@ references:
     url: "https://www.lightandmatter.com/lm/"
     license: "CC-BY-SA-3.0"
     note: "Sections \"Work and Potential Energy\" and \"Positive and negative work\"."
+aliases: [forze conservative]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

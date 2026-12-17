@@ -4,6 +4,7 @@ title: "Rayleigh dissipation function"
 summary: "Including linear friction forces in Lagrange's equations."
 prerequisites: [mechanics/lagrangian-mechanics/lagranges-equations]
 tags: [analytical-mechanics, damping]
+aliases: [funzione di dissipazione di Rayleigh]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

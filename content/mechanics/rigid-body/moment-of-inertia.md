@@ -4,6 +4,7 @@ title: Moment of inertia
 summary: The measure of a body's resistance to changes in rotation about a given axis.
 prerequisites: [mechanics/rigid-body/fixed-axis-rotation]
 tags: [rigid-body, rotation, inertia]
+aliases: ["momento d'inerzia", momento di inerzia]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

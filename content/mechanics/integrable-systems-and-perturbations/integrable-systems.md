@@ -4,6 +4,7 @@ title: "Integrable systems"
 summary: "The Liouville-Arnold theorem: n conserved quantities in involution and motion on invariant tori."
 prerequisites: [mechanics/hamiltonian-mechanics/action-angle-variables, mechanics/hamiltonian-mechanics/poisson-brackets]
 tags: [hamiltonian-mechanics, integrability, action-angle]
+aliases: [sistemi integrabili]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

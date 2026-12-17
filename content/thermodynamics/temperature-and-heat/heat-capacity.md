@@ -10,6 +10,7 @@ references:
     url: "https://openstax.org/details/books/physics"
     license: "CC-BY-4.0"
     note: "Ch. 11.2 \"Heat, Specific Heat, and Heat Transfer\": heat capacity, specific heat, table of values."
+aliases: [capacità termica]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

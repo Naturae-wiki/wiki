@@ -4,6 +4,7 @@ title: Principle of least action
 summary: The path of a system makes the action integral stationary, yielding the Euler-Lagrange equations.
 prerequisites: [mechanics/lagrangian-mechanics/lagranges-equations, analysis/variational-and-asymptotic-methods/euler-lagrange-equation]
 tags: [action, lagrangian, variational-principle]
+aliases: [principio di minima azione, principio di Hamilton]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

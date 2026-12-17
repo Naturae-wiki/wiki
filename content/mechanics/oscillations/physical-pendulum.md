@@ -4,6 +4,7 @@ title: "Physical pendulum"
 summary: "Oscillations of a rigid body about a fixed axis, with the reduced length."
 prerequisites: [mechanics/oscillations/simple-pendulum, mechanics/rigid-body/parallel-axis-theorem]
 tags: [oscillations, pendulum, rigid-body]
+aliases: [pendolo fisico, pendolo composto]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

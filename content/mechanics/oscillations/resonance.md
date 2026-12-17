@@ -4,6 +4,7 @@ title: Resonance
 summary: The large amplitude response of an oscillator driven near its natural frequency.
 prerequisites: [mechanics/oscillations/driven-oscillator]
 tags: [oscillations, resonance, quality-factor]
+aliases: [risonanza]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

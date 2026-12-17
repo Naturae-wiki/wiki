@@ -4,6 +4,7 @@ title: Central limit theorem
 summary: The sum or average of many independent random variables tends to a Gaussian distribution, whatever the underlying distribution.
 prerequisites: [probability-and-statistics/probability/gaussian-distribution]
 tags: [probability, gaussian, limit-theorems]
+aliases: [teorema del limite centrale, teorema centrale del limite]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

@@ -4,6 +4,7 @@ title: Hypergeometric functions
 summary: A family of series solving a second-order ODE with three regular singular points, containing many special functions.
 prerequisites: [differential-equations/ordinary-differential-equations/frobenius-method, differential-equations/special-functions/gamma-and-beta-functions]
 tags: [hypergeometric, series, ode]
+aliases: [funzioni ipergeometriche]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

@@ -4,6 +4,7 @@ title: "Finite groups"
 summary: "Groups with finitely many elements, such as cyclic and dihedral groups, and their structure."
 prerequisites: [algebra/group-theory/groups-and-subgroups]
 tags: [group-theory, finite-groups, dihedral-group]
+aliases: [gruppi finiti]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []
