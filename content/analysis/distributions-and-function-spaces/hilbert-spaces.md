@@ -4,6 +4,7 @@ title: Hilbert spaces
 summary: Complete inner product spaces, infinite-dimensional generalizations of Euclidean space.
 prerequisites: [analysis/distributions-and-function-spaces/l2-spaces]
 tags: [hilbert-space, completeness, quantum-mechanics]
+aliases: [spazi di Hilbert, spazio di Hilbert]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

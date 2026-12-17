@@ -4,6 +4,7 @@ title: "Kinematics in polar coordinates"
 summary: "Radial and transverse components of velocity and acceleration for plane motion."
 prerequisites: [mechanics/kinematics/curvilinear-motion, geometry/vector-and-tensor-calculus/curvilinear-coordinates]
 tags: [kinematics, coordinates]
+aliases: [cinematica in coordinate polari]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

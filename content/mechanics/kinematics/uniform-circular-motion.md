@@ -15,6 +15,7 @@ references:
     url: "https://openstax.org/details/books/physics"
     license: "CC-BY-4.0"
     note: "Ch. 6.2 \"Uniform Circular Motion\": centripetal acceleration and period."
+aliases: [moto circolare uniforme]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

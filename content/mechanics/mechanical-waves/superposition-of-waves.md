@@ -15,6 +15,7 @@ references:
     url: "https://openstax.org/details/books/physics"
     license: "CC-BY-4.0"
     note: "Ch. 13.3 \"Wave Interaction: Superposition and Interference\"."
+aliases: [sovrapposizione delle onde, principio di sovrapposizione]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

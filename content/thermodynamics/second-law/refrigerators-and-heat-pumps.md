@@ -10,6 +10,7 @@ references:
     url: "https://openstax.org/details/books/physics"
     license: "CC-BY-4.0"
     note: "Ch. 12.4 \"Applications of Thermodynamics: Heat Engines, Heat Pumps, and Refrigerators\": coefficients of performance."
+aliases: [frigoriferi e pompe di calore, macchine frigorifere, pompa di calore]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

@@ -4,6 +4,7 @@ title: Cartesian tensors
 summary: Multi-index quantities that transform under rotations of Cartesian axes, such as the inertia and stress tensors.
 prerequisites: [geometry/vector-and-tensor-calculus/index-notation, geometry/vector-and-tensor-calculus/levi-civita-symbol]
 tags: [tensors, rotations, inertia-tensor]
+aliases: [tensori cartesiani]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

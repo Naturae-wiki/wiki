@@ -4,6 +4,7 @@ title: Generating functions
 summary: Functions that produce canonical transformations from a choice of old and new variables.
 prerequisites: [mechanics/hamiltonian-mechanics/canonical-transformations]
 tags: [generating-function, canonical-transformation, hamiltonian]
+aliases: [funzioni generatrici]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

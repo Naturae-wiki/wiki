@@ -4,6 +4,7 @@ title: Resonances in Hamiltonian systems
 summary: Rational relations between the frequencies of a nearly integrable system, which produce small divisors, break resonant tori into chains of islands and set the width of the perturbed region.
 prerequisites: [mechanics/integrable-systems-and-perturbations/canonical-perturbation-theory]
 tags: [hamiltonian-mechanics, resonance, perturbation-theory]
+aliases: [risonanze nei sistemi hamiltoniani]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

@@ -4,6 +4,7 @@ title: "Centrifugal force"
 summary: "The fictitious force in a rotating frame directed away from the axis, and its effect on apparent gravity."
 prerequisites: [mechanics/kinematics/fictitious-forces, mechanics/kinematics/rotating-reference-frames]
 tags: [dynamics, reference-frames, rotation]
+aliases: [forza centrifuga]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

@@ -4,6 +4,7 @@ title: Branch cuts and Riemann surfaces
 summary: Handling multivalued functions such as the logarithm and square root with cuts or multi-sheeted surfaces.
 prerequisites: [analysis/complex-analysis/analytic-continuation]
 tags: [complex-analysis, multivalued-functions, branch-cuts]
+aliases: [tagli e superfici di Riemann, superfici di Riemann]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

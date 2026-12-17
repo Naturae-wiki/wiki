@@ -4,6 +4,7 @@ title: Hamilton-Jacobi equation
 summary: A partial differential equation for the action as a function of coordinates, solved by a canonical transformation to constants.
 prerequisites: [mechanics/hamiltonian-mechanics/generating-functions]
 tags: [hamilton-jacobi, action, canonical-transformation]
+aliases: [equazione di Hamilton-Jacobi]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []
