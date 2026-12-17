@@ -4,6 +4,7 @@ title: Precession and nutation
 summary: The slow turning of a spin axis about a fixed direction, and the superposed nodding oscillation.
 prerequisites: [mechanics/rigid-body/symmetric-top]
 tags: [rigid-body, rotation, top]
+aliases: [precessione e nutazione]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

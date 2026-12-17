@@ -15,6 +15,7 @@ references:
     url: "https://openstax.org/details/books/physics"
     license: "CC-BY-4.0"
     note: "Ch. 12.2 \"First law of Thermodynamics: Thermal Energy and Work\": the ideal gas law."
+aliases: [legge dei gas perfetti, equazione di stato dei gas perfetti]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

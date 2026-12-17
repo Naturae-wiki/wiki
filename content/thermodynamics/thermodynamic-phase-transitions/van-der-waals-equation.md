@@ -4,6 +4,7 @@ title: "Van der Waals equation"
 summary: "The van der Waals equation of state, its constants and its critical point."
 prerequisites: [thermodynamics/thermodynamic-phase-transitions/real-gases]
 tags: [thermodynamics, real-gases, equation-of-state, critical-point]
+aliases: [equazione di van der Waals]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

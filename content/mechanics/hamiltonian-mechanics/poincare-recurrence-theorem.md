@@ -4,6 +4,7 @@ title: "Poincare recurrence theorem"
 summary: "A bounded Hamiltonian system returns arbitrarily close to its initial state."
 prerequisites: [mechanics/hamiltonian-mechanics/liouvilles-theorem]
 tags: [hamiltonian-mechanics, phase-space, ergodic-theory]
+aliases: [teorema di ricorrenza di Poincaré]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

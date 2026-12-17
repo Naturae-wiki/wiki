@@ -4,6 +4,7 @@ title: Lie groups and Lie algebras
 summary: Continuous groups of symmetries and the algebras of their infinitesimal generators.
 prerequisites: [algebra/group-theory/group-representations]
 tags: [lie-groups, symmetry, generators]
+aliases: [gruppi di Lie e algebre di Lie, gruppi di Lie, algebre di Lie]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

@@ -10,6 +10,7 @@ references:
     url: "https://www.lightandmatter.com/lm/"
     license: "CC-BY-SA-3.0"
     note: "Sections \"Potential Energy: Energy of Distance or Closeness\", \"All Energy is Potential or Kinetic\" and \"Work and Potential Energy\"."
+aliases: [energia potenziale]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

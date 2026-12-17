@@ -10,6 +10,7 @@ references:
     url: "https://openstax.org/details/books/physics"
     license: "CC-BY-4.0"
     note: "Ch. 12.2 \"First law of Thermodynamics: Thermal Energy and Work\": adiabatic process."
+aliases: [trasformazione adiabatica, processo adiabatico]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

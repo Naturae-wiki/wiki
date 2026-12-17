@@ -10,6 +10,7 @@ references:
     url: "https://www.lightandmatter.com/sn/"
     license: "CC-BY-SA-3.0"
     note: "Ch. 4, sections \"Two Theorems About Angular Momentum\" and \"Relationship between force and torque\"."
+aliases: [teorema del momento angolare, seconda equazione cardinale]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

@@ -4,6 +4,7 @@ title: "Ehrenfest classification"
 summary: "First- and second-order phase transitions from discontinuities in derivatives of G."
 prerequisites: [thermodynamics/thermodynamic-phase-transitions/conditions-for-phase-equilibrium]
 tags: [thermodynamics, phase-transitions, critical-phenomena]
+aliases: [classificazione di Ehrenfest]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

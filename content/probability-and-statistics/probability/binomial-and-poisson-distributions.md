@@ -4,6 +4,7 @@ title: Binomial and Poisson distributions
 summary: Discrete distributions for counting successes in repeated trials and for rare independent events.
 prerequisites: [probability-and-statistics/probability/random-variables]
 tags: [probability, discrete-distributions, counting]
+aliases: [distribuzione binomiale e di Poisson, distribuzione binomiale, distribuzione di Poisson]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

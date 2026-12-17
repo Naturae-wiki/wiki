@@ -4,6 +4,7 @@ title: "Retarded and advanced Green's functions"
 summary: "The causal and anticausal solutions to the wave equation with a point source."
 prerequisites: [differential-equations/greens-functions/propagators, differential-equations/partial-differential-equations/wave-equation]
 tags: [green-functions, wave-equation, causality, electrodynamics]
+aliases: [funzioni di Green ritardate e avanzate]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []
