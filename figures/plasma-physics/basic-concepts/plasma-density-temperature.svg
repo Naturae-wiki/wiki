@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 570 360" width="570" height="360" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<polyline points="70.0,106.0 470.0,47.7" fill="none" stroke="#8a8580" stroke-width="1" stroke-dasharray="4 4"/><text x="474.0" y="51.7" font-size="10.5" fill="#8a8580">λ_D = 1 nm</text>
+<polyline points="70.0,156.0 470.0,97.7" fill="none" stroke="#8a8580" stroke-width="1" stroke-dasharray="4 4"/><text x="474.0" y="101.7" font-size="10.5" fill="#8a8580">1 μm</text>
+<polyline points="70.0,206.0 470.0,147.7" fill="none" stroke="#8a8580" stroke-width="1" stroke-dasharray="4 4"/><text x="474.0" y="151.7" font-size="10.5" fill="#8a8580">1 mm</text>
+<polyline points="70.0,256.0 470.0,197.7" fill="none" stroke="#8a8580" stroke-width="1" stroke-dasharray="4 4"/><text x="474.0" y="201.7" font-size="10.5" fill="#8a8580">1 m</text>
+<polyline points="70.0,306.0 470.0,247.7" fill="none" stroke="#8a8580" stroke-width="1" stroke-dasharray="4 4"/><text x="474.0" y="251.7" font-size="10.5" fill="#8a8580">1 km</text>
+<polyline points="70.0,151.0 367.1,21.0" fill="none" stroke="#8C3B2E" stroke-width="2"/><text x="371.1" y="25.0" font-size="10.5" fill="#8C3B2E">N_D = 1</text>
+<text x="87.1" y="45.0" font-size="11" fill="#8C3B2E">not a classical plasma</text><text x="87.1" y="61.7" font-size="11" fill="#8C3B2E">(N_D &lt; 1)</text>
+<path d="M70 20V320H470" fill="none" stroke="#2b2724"/>
+<path d="M70.0 320v4" stroke="#2b2724"/><text x="70.0" y="337" text-anchor="middle" font-size="11">10²</text>
+<path d="M127.1 320v4" stroke="#2b2724"/><text x="127.1" y="337" text-anchor="middle" font-size="11">10³</text>
+<path d="M184.3 320v4" stroke="#2b2724"/><text x="184.3" y="337" text-anchor="middle" font-size="11">10⁴</text>
+<path d="M241.4 320v4" stroke="#2b2724"/><text x="241.4" y="337" text-anchor="middle" font-size="11">10⁵</text>
+<path d="M298.6 320v4" stroke="#2b2724"/><text x="298.6" y="337" text-anchor="middle" font-size="11">10⁶</text>
+<path d="M355.7 320v4" stroke="#2b2724"/><text x="355.7" y="337" text-anchor="middle" font-size="11">10⁷</text>
+<path d="M412.9 320v4" stroke="#2b2724"/><text x="412.9" y="337" text-anchor="middle" font-size="11">10⁸</text>
+<path d="M470.0 320v4" stroke="#2b2724"/><text x="470.0" y="337" text-anchor="middle" font-size="11">10⁹</text>
+<path d="M70 303.3h-4" stroke="#2b2724"/><text x="63" y="307.3" text-anchor="end" font-size="11">10⁰</text>
+<path d="M70 261.7h-4" stroke="#2b2724"/><text x="63" y="265.7" text-anchor="end" font-size="11">10⁵</text>
+<path d="M70 220.0h-4" stroke="#2b2724"/><text x="63" y="224.0" text-anchor="end" font-size="11">10¹⁰</text>
+<path d="M70 178.3h-4" stroke="#2b2724"/><text x="63" y="182.3" text-anchor="end" font-size="11">10¹⁵</text>
+<path d="M70 136.7h-4" stroke="#2b2724"/><text x="63" y="140.7" text-anchor="end" font-size="11">10²⁰</text>
+<path d="M70 95.0h-4" stroke="#2b2724"/><text x="63" y="99.0" text-anchor="end" font-size="11">10²⁵</text>
+<path d="M70 53.3h-4" stroke="#2b2724"/><text x="63" y="57.3" text-anchor="end" font-size="11">10³⁰</text>
+<text x="270.0" y="356" text-anchor="middle">electron temperature T (K)</text><text transform="translate(22 170.0) rotate(-90)" text-anchor="middle">electron density n (m⁻³)</text>
+<circle cx="355.7" cy="36.7" r="5" fill="#2F5D7C"/><text x="347.7" y="40.7" text-anchor="end">solar core</text>
+<circle cx="412.9" cy="136.7" r="5" fill="#2F5D7C"/><text x="404.9" y="140.7" text-anchor="end">tokamak</text>
+<circle cx="212.9" cy="170.0" r="5" fill="#2F5D7C"/><text x="220.9" y="174.0" text-anchor="start">glow discharge</text>
+<circle cx="127.1" cy="203.3" r="5" fill="#2F5D7C"/><text x="135.1" y="207.3" text-anchor="start">ionosphere</text>
+<circle cx="241.4" cy="245.0" r="5" fill="#2F5D7C"/><text x="249.4" y="249.0" text-anchor="start">solar wind</text>
+<circle cx="298.6" cy="303.3" r="5" fill="#2F5D7C"/><text x="306.6" y="307.3" text-anchor="start">intergalactic gas</text>
+</svg>
