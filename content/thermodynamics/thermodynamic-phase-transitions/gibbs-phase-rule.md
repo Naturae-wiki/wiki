@@ -4,6 +4,7 @@ title: "Gibbs phase rule"
 summary: "F = C - P + 2 degrees of freedom for C components in P phases."
 prerequisites: [thermodynamics/thermodynamic-phase-transitions/conditions-for-phase-equilibrium]
 tags: [thermodynamics, phases, mixtures]
+aliases: [regola delle fasi di Gibbs, regola delle fasi]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

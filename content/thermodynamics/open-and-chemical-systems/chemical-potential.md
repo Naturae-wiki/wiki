@@ -4,6 +4,7 @@ title: "Chemical potential"
 summary: "The energy cost of adding particles, mu = (dG/dN)_{T,p}, for open systems."
 prerequisites: [thermodynamics/thermodynamic-potentials/gibbs-free-energy]
 tags: [thermodynamics, chemical-potential, open-systems]
+aliases: [potenziale chimico]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

@@ -4,6 +4,7 @@ title: Convolution
 summary: An operation combining two functions that becomes a product under Fourier and Laplace transforms.
 prerequisites: [analysis/fourier-analysis-and-transforms/fourier-transform]
 tags: [convolution, fourier, response-functions]
+aliases: [convoluzione]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

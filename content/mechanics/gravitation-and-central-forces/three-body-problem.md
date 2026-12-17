@@ -4,6 +4,7 @@ title: Three-body problem and Lagrange points
 summary: "The motion of three gravitating bodies is generally not solvable in closed form, but in the circular restricted problem five equilibrium points, the Lagrange points, exist."
 prerequisites: [mechanics/gravitation-and-central-forces/two-body-problem]
 tags: [gravitation, three-body, lagrange-points]
+aliases: [problema dei tre corpi]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

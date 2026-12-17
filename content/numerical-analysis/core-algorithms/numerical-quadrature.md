@@ -4,6 +4,7 @@ title: Numerical quadrature
 summary: Approximating definite integrals by weighted sums, as in the trapezoid rule, Simpson's rule and Gaussian quadrature.
 prerequisites: [numerical-analysis/core-algorithms/interpolation]
 tags: [numerical-methods, integration, quadrature]
+aliases: [quadratura numerica, integrazione numerica]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

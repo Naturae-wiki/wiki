@@ -4,6 +4,7 @@ title: "Minimum entropy production"
 summary: "Prigogine's principle for linear non-equilibrium steady states."
 prerequisites: [thermodynamics/irreversible-thermodynamics/onsager-relations]
 tags: [thermodynamics, non-equilibrium, steady-states]
+aliases: [principio di minima produzione di entropia, teorema di Prigogine]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

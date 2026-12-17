@@ -20,6 +20,7 @@ references:
     url: "https://en.wikipedia.org/wiki/Incidence_(epidemiology)"
     license: "CC-BY-SA-4.0"
     note: "Incidence proportion vs incidence rate; prevalence = incidence x duration when incidence is roughly constant."
+aliases: [incidenza e prevalenza]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

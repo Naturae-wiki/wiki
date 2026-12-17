@@ -4,6 +4,7 @@ title: Laplacian
 summary: The divergence of the gradient, a second-order operator measuring how a field differs from its local average.
 prerequisites: [geometry/vector-and-tensor-calculus/divergence]
 tags: [vector-calculus, differential-operators, pde]
+aliases: [laplaciano, operatore di Laplace]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

@@ -15,6 +15,7 @@ references:
     url: "https://www.lightandmatter.com/lm/"
     license: "CC-BY-SA-3.0"
     note: "Section \"Conservation of Angular Momentum\"."
+aliases: [momento angolare di un sistema]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

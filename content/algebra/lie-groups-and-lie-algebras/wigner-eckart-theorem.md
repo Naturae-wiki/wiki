@@ -4,6 +4,7 @@ title: Wigner-Eckart theorem
 summary: Matrix elements of tensor operators factor into a reduced element and a Clebsch-Gordan coefficient.
 prerequisites: [algebra/lie-groups-and-lie-algebras/clebsch-gordan-coefficients]
 tags: [tensor-operators, selection-rules, angular-momentum]
+aliases: [teorema di Wigner-Eckart]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []
