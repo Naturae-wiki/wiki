@@ -4,6 +4,7 @@ title: Index notation
 summary: Writing vector and tensor expressions with indices and the Einstein summation convention.
 prerequisites: [algebra/linear-algebra/inner-product]
 tags: [tensors, index-notation, summation-convention]
+aliases: [notazione indiciale, convenzione di Einstein]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

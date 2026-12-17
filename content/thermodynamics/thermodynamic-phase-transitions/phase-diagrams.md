@@ -4,6 +4,7 @@ title: "Phase diagrams"
 summary: "p-T and p-V diagrams with coexistence lines, triple point and critical point."
 prerequisites: [thermodynamics/thermodynamic-phase-transitions/phases-of-matter, thermodynamics/temperature-and-heat/equations-of-state]
 tags: [thermodynamics, phases, phase-diagrams]
+aliases: [diagrammi di fase, diagramma di stato]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

@@ -4,6 +4,7 @@ title: Symplectic integrators
 summary: Time-stepping schemes that preserve the geometric structure of Hamiltonian dynamics and conserve energy over long times.
 prerequisites: [numerical-analysis/differential-equations/numerical-integration-of-odes]
 tags: [numerical-methods, hamiltonian-mechanics, integrators]
+aliases: [integratori simplettici]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

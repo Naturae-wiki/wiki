@@ -4,6 +4,7 @@ title: Eigenvalues and eigenvectors
 summary: Vectors that an operator only rescales, and the scale factors, found from the characteristic equation.
 prerequisites: [algebra/linear-algebra/linear-operators]
 tags: [linear-algebra, eigenvalues, characteristic-equation]
+aliases: [autovalori e autovettori]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

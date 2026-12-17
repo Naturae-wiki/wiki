@@ -4,6 +4,7 @@ title: Vector fields on manifolds
 summary: Smooth assignments of tangent vectors to points of a manifold, with flows and commutators.
 prerequisites: [geometry/differential-geometry/manifolds]
 tags: [vector-fields, tangent-space, flows]
+aliases: [campi vettoriali su varietà]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

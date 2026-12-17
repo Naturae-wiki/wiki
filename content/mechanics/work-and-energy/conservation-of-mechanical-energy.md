@@ -15,6 +15,7 @@ references:
     url: "https://www.lightandmatter.com/lm/"
     license: "CC-BY-SA-3.0"
     note: "Section \"Work and Potential Energy\"."
+aliases: ["conservazione dell'energia meccanica"]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

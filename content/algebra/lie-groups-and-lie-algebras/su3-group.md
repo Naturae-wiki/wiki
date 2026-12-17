@@ -4,6 +4,7 @@ title: SU(3)
 summary: The eight-parameter special unitary group of flavor and color symmetry in particle physics.
 prerequisites: [algebra/lie-groups-and-lie-algebras/su2-group]
 tags: [su3, quarks, flavor, color]
+aliases: [gruppo SU(3)]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

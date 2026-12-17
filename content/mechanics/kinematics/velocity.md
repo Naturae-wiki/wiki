@@ -4,6 +4,7 @@ title: Velocity
 summary: Average and instantaneous velocity as the ratio of displacement to time and as the derivative of position; speed.
 prerequisites: [mechanics/kinematics/position-and-displacement]
 tags: [kinematics, vectors, derivatives]
+aliases: [velocità]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

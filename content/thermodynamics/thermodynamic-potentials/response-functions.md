@@ -4,6 +4,7 @@ title: "Response functions"
 summary: "Heat capacities, compressibilities and the expansion coefficient, with C_p - C_V = T V alpha^2 / kappa_T."
 prerequisites: [thermodynamics/thermodynamic-potentials/maxwell-relations]
 tags: [thermodynamics, heat-capacity, compressibility]
+aliases: [funzioni risposta, coefficienti termodinamici]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

@@ -28,6 +28,13 @@
       "uniqueItems": true,
       "items": { "type": "string", "pattern": "^[a-z0-9-]+$" }
     },
+    "aliases": {
+      "description": "Other names readers may look the page up by, such as the Italian ones. Used by search and the Telegram bot.",
+      "type": "array",
+      "uniqueItems": true,
+      "maxItems": 10,
+      "items": { "type": "string", "minLength": 1, "maxLength": 120 }
+    },
     "references": {
       "description": "Sources actually consulted to check this page. Only public-domain or openly licensed works: the page text stays original.",
       "type": "array",

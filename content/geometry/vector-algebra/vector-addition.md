@@ -15,6 +15,7 @@ references:
     url: "https://openstax.org/details/books/physics"
     license: "CC-BY-4.0"
     note: "Ch. 5.1 \"Vector Addition and Subtraction: Graphical Methods\": head-to-tail method, subtraction."
+aliases: [somma di vettori, prodotto di un vettore per uno scalare]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

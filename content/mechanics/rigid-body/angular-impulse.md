@@ -10,6 +10,7 @@ references:
     url: "https://www.lightandmatter.com/sn/"
     license: "CC-BY-SA-3.0"
     note: "Ch. 4, section \"Two Theorems About Angular Momentum\"."
+aliases: [impulso angolare]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

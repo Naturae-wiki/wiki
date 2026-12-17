@@ -4,6 +4,7 @@ title: Kramers-Kronig relations
 summary: Dispersion relations linking real and imaginary parts of a causal response function, from analyticity in the upper half plane.
 prerequisites: [analysis/complex-analysis/residue-theorem]
 tags: [complex-analysis, causality, dispersion]
+aliases: [relazioni di Kramers-Kronig]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

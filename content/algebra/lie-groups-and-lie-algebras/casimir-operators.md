@@ -4,6 +4,7 @@ title: Casimir operators
 summary: Operators built from generators that commute with the whole algebra and label irreducible representations.
 prerequisites: [algebra/lie-groups-and-lie-algebras/roots-and-weights]
 tags: [casimir, representations, invariants]
+aliases: [operatori di Casimir]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

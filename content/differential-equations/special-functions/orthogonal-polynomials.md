@@ -4,6 +4,7 @@ title: Orthogonal polynomials
 summary: Families of polynomials orthogonal under a weight function, with recurrence relations and Rodrigues formulas.
 prerequisites: [differential-equations/ordinary-differential-equations/sturm-liouville-problems]
 tags: [orthogonal-polynomials, weight-function, recurrence]
+aliases: [polinomi ortogonali]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

@@ -15,6 +15,7 @@ references:
     url: "https://openstax.org/details/books/physics"
     license: "CC-BY-4.0"
     note: "Ch. 9.1 \"Work, Power, and the Work–Energy Theorem\": kinetic energy."
+aliases: [energia cinetica]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

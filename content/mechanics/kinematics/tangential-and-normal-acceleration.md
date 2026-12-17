@@ -10,6 +10,7 @@ references:
     url: "https://www.lightandmatter.com/lm/"
     license: "CC-BY-SA-3.0"
     note: "Section \"Nonuniform Circular Motion\": radial component v^2/r and tangential component dv/dt."
+aliases: [accelerazione tangenziale e normale, accelerazione centripeta]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []
