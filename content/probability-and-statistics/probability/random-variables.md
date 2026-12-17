@@ -4,6 +4,7 @@ title: Random variables
 summary: Quantities with probabilistic outcomes, described by distribution functions, expectation and variance.
 prerequisites: [probability-and-statistics/probability/probability-axioms]
 tags: [probability, expectation, variance]
+aliases: [variabili aleatorie, variabili casuali]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

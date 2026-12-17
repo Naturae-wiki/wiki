@@ -4,6 +4,7 @@ title: "Maxwell construction"
 summary: "The equal-area rule that replaces the unstable part of van der Waals isotherms."
 prerequisites: [thermodynamics/thermodynamic-phase-transitions/van-der-waals-equation, thermodynamics/thermodynamic-potentials/gibbs-free-energy]
 tags: [thermodynamics, phase-transitions, van-der-waals]
+aliases: [costruzione di Maxwell, regola delle aree di Maxwell]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

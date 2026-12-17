@@ -4,6 +4,7 @@ title: "Duffing oscillator"
 summary: "The driven oscillator with a cubic restoring force: hysteresis, jumps and chaos."
 prerequisites: [mechanics/oscillations/anharmonic-oscillations, mechanics/oscillations/driven-oscillator, mechanics/nonlinear-dynamics-and-chaos/poincare-sections]
 tags: [chaos, oscillations, nonlinear]
+aliases: [oscillatore di Duffing]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

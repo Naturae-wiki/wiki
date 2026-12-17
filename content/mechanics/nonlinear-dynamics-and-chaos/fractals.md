@@ -4,6 +4,7 @@ title: Fractals
 summary: Sets with structure on every scale, often self-similar, whose size is measured by a box-counting or Hausdorff dimension that need not be an integer, as for chaotic attractors.
 prerequisites: [mechanics/nonlinear-dynamics-and-chaos/strange-attractors]
 tags: [fractals, chaos, dimension]
+aliases: [frattali]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

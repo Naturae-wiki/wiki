@@ -4,6 +4,7 @@ title: Diagonalization
 summary: Choosing a basis of eigenvectors so that an operator is represented by a diagonal matrix.
 prerequisites: [algebra/linear-algebra/eigenvalues-and-eigenvectors]
 tags: [linear-algebra, diagonalization, matrix-functions]
+aliases: [diagonalizzazione]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

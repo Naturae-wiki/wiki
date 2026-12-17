@@ -20,6 +20,7 @@ references:
     url: "https://en.wikipedia.org/wiki/Sound_pressure"
     license: "CC-BY-SA-4.0"
     note: "Reference pressure 20 uPa and 1 Pa = 94 dB SPL, used in the numerical example."
+aliases: [equazione delle onde acustiche]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

@@ -10,6 +10,7 @@ references:
     url: "https://www.lightandmatter.com/sn/"
     license: "CC-BY-SA-3.0"
     note: "Ch. 2, sections \"Equilibrium and stability\" and \"Predicting the direction of motion\"."
+aliases: ["diagrammi dell'energia", "diagrammi dell'energia potenziale"]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

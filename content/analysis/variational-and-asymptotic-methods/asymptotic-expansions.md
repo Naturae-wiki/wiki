@@ -4,6 +4,7 @@ title: "Asymptotic expansions"
 summary: "Series that approximate a function increasingly well in a limit, even if divergent."
 prerequisites: [differential-equations/ordinary-differential-equations/first-order-odes]
 tags: [asymptotics, series, approximation]
+aliases: [sviluppi asintotici]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

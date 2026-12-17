@@ -4,6 +4,7 @@ title: Spherical harmonics
 summary: Angular eigenfunctions of the Laplacian on the sphere, labeled by degree and order.
 prerequisites: [differential-equations/special-functions/legendre-polynomials, differential-equations/partial-differential-equations/separation-of-variables]
 tags: [spherical-harmonics, angular-momentum, sphere]
+aliases: [armoniche sferiche]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

@@ -15,6 +15,7 @@ references:
     url: "https://openstax.org/details/books/physics"
     license: "CC-BY-4.0"
     note: "Ch. 5.5 \"Simple Harmonic Motion\"."
+aliases: ["energia dell'oscillatore armonico"]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

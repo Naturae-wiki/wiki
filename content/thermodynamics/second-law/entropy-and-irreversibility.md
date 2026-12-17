@@ -10,6 +10,7 @@ references:
     url: "https://www.lightandmatter.com/sn/"
     license: "CC-BY-SA-3.0"
     note: "Ch. 5, sections \"A microscopic view of entropy\", \"Microscopic definitions of entropy and temperature\" and \"The arrow of time\"."
+aliases: [entropia e irreversibilità]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

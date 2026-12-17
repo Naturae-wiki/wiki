@@ -4,6 +4,7 @@ title: Manifolds
 summary: Spaces that look locally like Euclidean space, with charts and smooth structure.
 prerequisites: [geometry/vector-and-tensor-calculus/covariance-and-contravariance]
 tags: [manifolds, charts, coordinates]
+aliases: [varietà, varietà differenziabili]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

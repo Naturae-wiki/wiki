@@ -4,6 +4,7 @@ title: Hankel and Mellin transforms
 summary: Integral transforms adapted to radial symmetry and to scale invariance.
 prerequisites: [analysis/fourier-analysis-and-transforms/fourier-transform]
 tags: [hankel, mellin, integral-transform]
+aliases: [trasformate di Hankel e di Mellin, trasformata di Hankel, trasformata di Mellin]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

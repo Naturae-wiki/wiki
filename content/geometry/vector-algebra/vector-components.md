@@ -15,6 +15,7 @@ references:
     url: "https://openstax.org/details/books/physics"
     license: "CC-BY-4.0"
     note: "Ch. 5.2 \"Vector Addition and Subtraction: Analytical Methods\": resolving vectors into components."
+aliases: [componenti di un vettore, componenti cartesiane]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

@@ -4,6 +4,7 @@ title: "Entropy production"
 summary: "The local entropy balance and the positive entropy production rate."
 prerequisites: [thermodynamics/irreversible-thermodynamics/local-equilibrium]
 tags: [thermodynamics, non-equilibrium, entropy]
+aliases: [produzione di entropia]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

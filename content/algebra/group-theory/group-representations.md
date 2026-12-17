@@ -4,6 +4,7 @@ title: "Group representations"
 summary: "Realizations of a group as matrices acting on a vector space, with reducibility and Schur's lemma."
 prerequisites: [algebra/group-theory/groups-and-subgroups, algebra/linear-algebra/linear-operators]
 tags: [group-theory, representations, schurs-lemma]
+aliases: [rappresentazioni dei gruppi, rappresentazioni di gruppo]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []
