@@ -4,6 +4,7 @@ title: Wronskian
 summary: A determinant that tests linear independence of solutions of a linear ODE and enters reduction of order.
 prerequisites: [differential-equations/ordinary-differential-equations/second-order-linear-odes]
 tags: [ode, linear-independence, reduction-of-order]
+aliases: [wronskiano]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

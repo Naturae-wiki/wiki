@@ -4,6 +4,7 @@ title: Dirac delta
 summary: A generalized function that picks out the value of a test function at a point.
 prerequisites: [analysis/fourier-analysis-and-transforms/fourier-transform]
 tags: [dirac-delta, generalized-functions, point-sources]
+aliases: [delta di Dirac]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

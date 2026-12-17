@@ -4,6 +4,7 @@ title: "Grand potential"
 summary: "Omega = F - mu N, the potential for systems at fixed T, V and mu."
 prerequisites: [thermodynamics/open-and-chemical-systems/chemical-potential]
 tags: [thermodynamics, potentials, open-systems]
+aliases: [granpotenziale, potenziale gran canonico]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

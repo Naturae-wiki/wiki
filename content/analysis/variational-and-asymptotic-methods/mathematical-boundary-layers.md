@@ -4,6 +4,7 @@ title: "Mathematical boundary layers"
 summary: "Thin regions where a solution changes rapidly, matched to the outer solution."
 prerequisites: [analysis/variational-and-asymptotic-methods/singular-perturbation-theory]
 tags: [boundary-layers, matched-asymptotics, singular-perturbation]
+aliases: [strati limite]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

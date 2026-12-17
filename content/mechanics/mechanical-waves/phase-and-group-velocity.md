@@ -15,6 +15,7 @@ references:
     url: "https://www.lightandmatter.com/sn/"
     license: "CC-BY-SA-3.0"
     note: "Ch. 13, section \"Dispersive waves\"."
+aliases: [velocità di fase e velocità di gruppo, velocità di fase, velocità di gruppo]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

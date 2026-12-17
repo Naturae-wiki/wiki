@@ -4,6 +4,7 @@ title: "Fundamental thermodynamic relation"
 summary: "dU = T dS - p dV, with U(S, V) as a fundamental relation."
 prerequisites: [thermodynamics/second-law/entropy, thermodynamics/first-law/first-law-of-thermodynamics]
 tags: [thermodynamics, entropy, state-functions]
+aliases: [relazione fondamentale della termodinamica]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

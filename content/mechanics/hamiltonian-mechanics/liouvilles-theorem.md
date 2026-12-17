@@ -4,6 +4,7 @@ title: "Liouville's theorem"
 summary: The phase-space density is constant along trajectories, so phase-space volume is conserved.
 prerequisites: [mechanics/hamiltonian-mechanics/hamiltons-equations]
 tags: [liouville, phase-space, statistical-mechanics]
+aliases: [teorema di Liouville]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

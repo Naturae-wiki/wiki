@@ -4,6 +4,7 @@ title: Roots and weights
 summary: Eigenvalue labels of the Cartan generators that classify Lie algebra representations.
 prerequisites: [algebra/lie-groups-and-lie-algebras/su3-group]
 tags: [roots, weights, cartan-subalgebra]
+aliases: [radici e pesi]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

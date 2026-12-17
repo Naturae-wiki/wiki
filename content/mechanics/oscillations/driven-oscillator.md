@@ -4,6 +4,7 @@ title: Driven oscillator
 summary: An oscillator under a periodic external force, settling to steady motion at the driving frequency.
 prerequisites: [mechanics/oscillations/damped-oscillator]
 tags: [oscillations, driven, steady-state]
+aliases: [oscillatore forzato, oscillazioni forzate]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

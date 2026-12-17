@@ -10,6 +10,7 @@ references:
     url: "https://www.lightandmatter.com/lm/"
     license: "CC-BY-SA-3.0"
     note: "Section \"The vector cross product\": magnitude, right-hand rule, antisymmetry, components."
+aliases: [prodotto vettoriale, prodotto esterno]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

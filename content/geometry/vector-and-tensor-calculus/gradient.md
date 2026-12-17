@@ -4,6 +4,7 @@ title: Gradient
 summary: The vector of partial derivatives of a scalar field, pointing in the direction of steepest increase.
 prerequisites: []
 tags: [vector-calculus, scalar-fields, derivatives]
+aliases: [gradiente]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []
