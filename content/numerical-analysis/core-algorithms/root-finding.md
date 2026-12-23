@@ -1,10 +1,10 @@
 ---
 id: numerical-analysis/core-algorithms/root-finding
 title: Root finding
-summary: Numerical methods for solving f(x) = 0, from bisection to Newton's method, and their convergence.
+summary: Iterative methods such as bisection and Newton's method for solving nonlinear equations.
 prerequisites: [numerical-analysis/core-algorithms/rounding-errors]
-tags: [numerical-methods, nonlinear-equations, iteration]
-aliases: [ricerca degli zeri, metodo di Newton, metodo di bisezione]
+tags: [numerical-methods, iteration, nonlinear-equations]
+aliases: [ricerca degli zeri, metodi per la ricerca delle radici]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []
