@@ -1,10 +1,10 @@
 ---
 id: numerical-analysis/core-algorithms/root-finding
 title: Root finding
-summary: Iterative methods such as bisection and Newton's method for solving nonlinear equations.
+summary: Numerical methods for solving f(x) = 0, from bisection to Newton's method, and their convergence.
 prerequisites: [numerical-analysis/core-algorithms/rounding-errors]
-tags: [numerical-methods, iteration, nonlinear-equations]
-aliases: [ricerca degli zeri, metodi per la ricerca delle radici]
+tags: [numerical-methods, nonlinear-equations, iteration]
+aliases: [ricerca degli zeri, metodo di Newton, metodo di bisezione]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []
@@ -59,6 +59,10 @@ The order of convergence is the golden ratio $\approx 1.618$, between bisection 
 Stop when the step $|x_{n+1} - x_n|$ or $|f(x_n)|$ falls below a tolerance chosen no smaller than a few times the machine epsilon times $|x_n|$.
 
 **Dimensional check.** In $x_{n+1} = x_n - f/f'$ the ratio $f/f'$ has the dimension of $x$, so the update is consistent.
+
+The figure compares the methods on $f(x)=x^2-2$. Panel (a) starts Newton's method further away, at $x_0=2.5$, so that the tangent construction is visible: the iterates are $1.65$, $1.431$ and $1.4143$. Panel (b) plots the error on a logarithmic scale. Bisection on $[1,2]$ follows its bound, a straight line that halves each step, and still has an error of order $10^{-6}$ after 20 steps; the secant method from $1$ and $2$ reaches the limit of double precision after 7 steps, and Newton's method from $1.5$ reaches $1.6\times10^{-12}$ after 3.
+
+![(a) Newton's method for f(x) = x² − 2 started at x₀ = 2.5: each tangent line crosses zero at the next iterate, 1.65 and then 1.431, closing in on the root at √2. (b) Error against step on a logarithmic scale for bisection on the interval from 1 to 2, the secant method and Newton's method from 1.5: bisection follows a straight line, the other two curve down ever faster](../../../figures/numerical-analysis/core-algorithms/root-finding-methods.svg)
 
 ## Use in physics
 
