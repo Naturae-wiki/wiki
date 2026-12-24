@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 380" width="700" height="380" font-family="sans-serif">
+<path d="M60 45 L60 325 L520 325" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M60 325 L60 330" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M136.7 325 L136.7 330" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M213.3 325 L213.3 330" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M290 325 L290 330" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M366.7 325 L366.7 330" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M443.3 325 L443.3 330" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M520 325 L520 330" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M55 325 L60 325" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M55 278.3 L60 278.3" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M55 231.7 L60 231.7" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M55 185 L60 185" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M55 138.3 L60 138.3" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M55 91.7 L60 91.7" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M55 45 L60 45" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M60 325 L520 45" fill="none" stroke="#8C3B2E" stroke-width="2.5"/>
+<path d="M60 269 L520 101" fill="none" stroke="#2F5D7C" stroke-width="2.5" stroke-dasharray="8 4"/>
+<path d="M290 185 L290 325" fill="none" stroke="#2b2724" stroke-width="1" stroke-dasharray="3 4"/>
+<circle cx="290" cy="185" r="5" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<text x="60" y="344.2" font-size="12" fill="#2b2724" text-anchor="middle">0</text>
+<text x="136.7" y="344.2" font-size="12" fill="#2b2724" text-anchor="middle">2</text>
+<text x="213.3" y="344.2" font-size="12" fill="#2b2724" text-anchor="middle">4</text>
+<text x="290" y="344.2" font-size="12" fill="#2b2724" text-anchor="middle">6</text>
+<text x="366.7" y="344.2" font-size="12" fill="#2b2724" text-anchor="middle">8</text>
+<text x="443.3" y="344.2" font-size="12" fill="#2b2724" text-anchor="middle">10</text>
+<text x="520" y="344.2" font-size="12" fill="#2b2724" text-anchor="middle">12</text>
+<text x="51" y="329.2" font-size="12" fill="#2b2724" text-anchor="end">0</text>
+<text x="51" y="282.5" font-size="12" fill="#2b2724" text-anchor="end">10</text>
+<text x="51" y="235.9" font-size="12" fill="#2b2724" text-anchor="end">20</text>
+<text x="51" y="189.2" font-size="12" fill="#2b2724" text-anchor="end">30</text>
+<text x="51" y="142.5" font-size="12" fill="#2b2724" text-anchor="end">40</text>
+<text x="51" y="95.9" font-size="12" fill="#2b2724" text-anchor="end">50</text>
+<text x="51" y="49.2" font-size="12" fill="#2b2724" text-anchor="end">60</text>
+<text x="290" y="363.6" font-size="13" fill="#2b2724" text-anchor="middle">number of changes</text>
+<text x="60" y="35.5" font-size="13" fill="#2b2724">total hours</text>
+<text x="304" y="209.6" font-size="13" fill="#2b2724">balance: 6 changes, 30 hours</text>
+<text x="530" y="49.9" font-size="14" fill="#8C3B2E">as it is</text>
+<text x="530" y="67.5" font-size="13" fill="#8C3B2E">5 h per change</text>
+<text x="530" y="105.9" font-size="14" fill="#2F5D7C">refactored first</text>
+<text x="530" y="123.5" font-size="13" fill="#2F5D7C">12 h, then 3 h per change</text>
+</svg>

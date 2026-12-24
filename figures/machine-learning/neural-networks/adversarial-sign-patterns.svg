@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 360" width="660" height="360" font-family="sans-serif">
+<path d="M70 50 L70 300 L490 300" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M70 300 L70 305" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M154 300 L154 305" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M238 300 L238 305" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M322 300 L322 305" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M406 300 L406 305" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M490 300 L490 305" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M65 286.1 L70 286.1" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M65 230.6 L70 230.6" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M65 175 L70 175" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M65 119.4 L70 119.4" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M65 63.9 L70 63.9" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M70 230.6 L490 230.6" fill="none" stroke="#2b2724" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M70 175 L490 63.9" fill="none" stroke="#8a837c" stroke-width="1"/>
+<path d="M70 175 L490 91.7" fill="none" stroke="#8a837c" stroke-width="1"/>
+<path d="M70 175 L490 119.4" fill="none" stroke="#8a837c" stroke-width="1"/>
+<path d="M70 175 L490 119.4" fill="none" stroke="#8a837c" stroke-width="1"/>
+<path d="M70 175 L490 147.2" fill="none" stroke="#8a837c" stroke-width="1"/>
+<path d="M70 175 L490 147.2" fill="none" stroke="#8a837c" stroke-width="1"/>
+<path d="M70 175 L490 147.2" fill="none" stroke="#8a837c" stroke-width="1"/>
+<path d="M70 175 L490 175" fill="none" stroke="#8a837c" stroke-width="1"/>
+<path d="M70 175 L490 175" fill="none" stroke="#8a837c" stroke-width="1"/>
+<path d="M70 175 L490 202.8" fill="none" stroke="#8a837c" stroke-width="1"/>
+<path d="M70 175 L490 202.8" fill="none" stroke="#8a837c" stroke-width="1"/>
+<path d="M70 175 L490 202.8" fill="none" stroke="#8a837c" stroke-width="1"/>
+<path d="M70 175 L490 230.6" fill="none" stroke="#8a837c" stroke-width="1"/>
+<path d="M70 175 L490 230.6" fill="none" stroke="#8a837c" stroke-width="1"/>
+<path d="M70 175 L490 258.3" fill="none" stroke="#8a837c" stroke-width="1"/>
+<path d="M70 175 L490 286.1" fill="none" stroke="#8C3B2E" stroke-width="3"/>
+<circle cx="280" cy="230.6" r="5" fill="#8C3B2E" stroke="#2b2724" stroke-width="1.5"/>
+<text x="70" y="319.2" font-size="12" fill="#2b2724" text-anchor="middle">0.00</text>
+<text x="154" y="319.2" font-size="12" fill="#2b2724" text-anchor="middle">0.02</text>
+<text x="238" y="319.2" font-size="12" fill="#2b2724" text-anchor="middle">0.04</text>
+<text x="322" y="319.2" font-size="12" fill="#2b2724" text-anchor="middle">0.06</text>
+<text x="406" y="319.2" font-size="12" fill="#2b2724" text-anchor="middle">0.08</text>
+<text x="490" y="319.2" font-size="12" fill="#2b2724" text-anchor="middle">0.10</text>
+<text x="61" y="290.3" font-size="12" fill="#2b2724" text-anchor="end">-0.4</text>
+<text x="61" y="234.8" font-size="12" fill="#2b2724" text-anchor="end">0</text>
+<text x="61" y="179.2" font-size="12" fill="#2b2724" text-anchor="end">0.4</text>
+<text x="61" y="123.6" font-size="12" fill="#2b2724" text-anchor="end">0.8</text>
+<text x="61" y="68.1" font-size="12" fill="#2b2724" text-anchor="end">1.2</text>
+<text x="280" y="338.6" font-size="13" fill="#2b2724" text-anchor="middle">size ε of the change to every input</text>
+<text x="70" y="40.5" font-size="13" fill="#2b2724">score z</text>
+<text x="272" y="255.1" font-size="13" fill="#8C3B2E" text-anchor="end">ε = 0.05</text>
+<text x="500" y="268.7" font-size="13" fill="#8C3B2E">all four signs chosen</text>
+<text x="500" y="284.7" font-size="13" fill="#8C3B2E">against the score</text>
+<text x="500" y="179.6" font-size="13" fill="#2b2724">the other 15 sign</text>
+<text x="500" y="196.6" font-size="13" fill="#2b2724">patterns</text>
+<text x="500" y="229.1" font-size="13" fill="#2b2724">decision boundary</text>
+</svg>

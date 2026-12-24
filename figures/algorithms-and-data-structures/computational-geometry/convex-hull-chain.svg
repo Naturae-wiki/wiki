@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 290" width="780" height="290" font-family="sans-serif">
+<path d="M35 193 L73 235 L149 193 L149 67" fill="none" stroke="#2F5D7C" stroke-width="3"/>
+<path d="M295 193 L333 235 L447 235" fill="none" stroke="#2F5D7C" stroke-width="3"/>
+<path d="M402 186 L416 200" fill="none" stroke="#8C3B2E" stroke-width="3"/>
+<path d="M402 200 L416 186" fill="none" stroke="#8C3B2E" stroke-width="3"/>
+<path d="M402 60 L416 74" fill="none" stroke="#8C3B2E" stroke-width="3"/>
+<path d="M402 74 L416 60" fill="none" stroke="#8C3B2E" stroke-width="3"/>
+<path d="M555 193 L593 235 L707 235 L745 109" fill="none" stroke="#2F5D7C" stroke-width="3"/>
+<path d="M745 109 L669 67 L593 109 L555 193" fill="none" stroke="#2b2724" stroke-width="2" stroke-dasharray="6 4"/>
+<circle cx="35" cy="193" r="5" fill="#2F5D7C" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="73" cy="235" r="5" fill="#2F5D7C" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="73" cy="109" r="5" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="111" cy="151" r="5" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="149" cy="193" r="5" fill="#2F5D7C" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="149" cy="67" r="5" fill="#2F5D7C" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="187" cy="235" r="5" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="225" cy="109" r="5" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="295" cy="193" r="5" fill="#2F5D7C" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="333" cy="235" r="5" fill="#2F5D7C" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="333" cy="109" r="5" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="371" cy="151" r="5" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="447" cy="235" r="5" fill="#2F5D7C" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="485" cy="109" r="5" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="555" cy="193" r="5" fill="#2F5D7C" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="593" cy="235" r="5" fill="#2F5D7C" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="593" cy="109" r="5" fill="#2F5D7C" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="631" cy="151" r="5" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="669" cy="193" r="5" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="669" cy="67" r="5" fill="#2F5D7C" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="707" cy="235" r="5" fill="#2F5D7C" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="745" cy="109" r="5" fill="#2F5D7C" stroke="#2b2724" stroke-width="1.5"/>
+<text x="130" y="24.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">before (4, 0)</text>
+<text x="21" y="183.2" font-size="12" fill="#2b2724" text-anchor="middle">0,1</text>
+<text x="73" y="257.2" font-size="12" fill="#2b2724" text-anchor="middle">1,0</text>
+<text x="63" y="97.2" font-size="12" fill="#2b2724" text-anchor="middle">1,3</text>
+<text x="115" y="139.2" font-size="12" fill="#2b2724" text-anchor="middle">2,2</text>
+<text x="173" y="185.2" font-size="12" fill="#2b2724" text-anchor="middle">3,1</text>
+<text x="149" y="55.2" font-size="12" fill="#2b2724" text-anchor="middle">3,4</text>
+<text x="191" y="257.2" font-size="12" fill="#2b2724" text-anchor="middle">4,0</text>
+<text x="225" y="97.2" font-size="12" fill="#2b2724" text-anchor="middle">5,3</text>
+<text x="390" y="24.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">(4, 0) pops two points</text>
+<text x="281" y="183.2" font-size="12" fill="#2b2724" text-anchor="middle">0,1</text>
+<text x="333" y="257.2" font-size="12" fill="#2b2724" text-anchor="middle">1,0</text>
+<text x="323" y="97.2" font-size="12" fill="#2b2724" text-anchor="middle">1,3</text>
+<text x="375" y="139.2" font-size="12" fill="#2b2724" text-anchor="middle">2,2</text>
+<text x="433" y="185.2" font-size="12" fill="#8C3B2E" text-anchor="middle">3,1</text>
+<text x="409" y="55.2" font-size="12" fill="#8C3B2E" text-anchor="middle">3,4</text>
+<text x="451" y="257.2" font-size="12" fill="#2b2724" text-anchor="middle">4,0</text>
+<text x="485" y="97.2" font-size="12" fill="#2b2724" text-anchor="middle">5,3</text>
+<text x="650" y="24.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">finished hull</text>
+<text x="541" y="183.2" font-size="12" fill="#2b2724" text-anchor="middle">0,1</text>
+<text x="593" y="257.2" font-size="12" fill="#2b2724" text-anchor="middle">1,0</text>
+<text x="583" y="97.2" font-size="12" fill="#2b2724" text-anchor="middle">1,3</text>
+<text x="635" y="139.2" font-size="12" fill="#2b2724" text-anchor="middle">2,2</text>
+<text x="693" y="185.2" font-size="12" fill="#2b2724" text-anchor="middle">3,1</text>
+<text x="669" y="55.2" font-size="12" fill="#2b2724" text-anchor="middle">3,4</text>
+<text x="711" y="257.2" font-size="12" fill="#2b2724" text-anchor="middle">4,0</text>
+<text x="745" y="97.2" font-size="12" fill="#2b2724" text-anchor="middle">5,3</text>
+</svg>

@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 372" width="720" height="372" font-family="sans-serif">
+<rect x="186" y="40" width="72" height="30" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="276" y="40" width="72" height="30" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="366" y="40" width="72" height="30" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="484" y="40" width="52" height="30" fill="#e9e5df" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="186" y="76" width="72" height="30" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="276" y="76" width="72" height="30" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="366" y="76" width="72" height="30" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="484" y="76" width="52" height="30" fill="#e9e5df" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="186" y="112" width="72" height="30" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="276" y="112" width="72" height="30" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="366" y="112" width="72" height="30" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="484" y="112" width="52" height="30" fill="#e9e5df" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="186" y="148" width="72" height="30" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="276" y="148" width="72" height="30" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="366" y="148" width="72" height="30" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="484" y="148" width="52" height="30" fill="#e9e5df" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="186" y="184" width="72" height="30" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="276" y="184" width="72" height="30" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="366" y="184" width="72" height="30" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="484" y="184" width="52" height="30" fill="#e9e5df" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="186" y="220" width="72" height="30" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="276" y="220" width="72" height="30" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="366" y="220" width="72" height="30" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="484" y="220" width="52" height="30" fill="#e9e5df" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="186" y="256" width="72" height="30" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="276" y="256" width="72" height="30" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="366" y="256" width="72" height="30" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="484" y="256" width="52" height="30" fill="#e9e5df" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="186" y="292" width="72" height="30" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="276" y="292" width="72" height="30" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="366" y="292" width="72" height="30" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="484" y="292" width="52" height="30" fill="#e9e5df" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="186" y="328" width="72" height="30" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="276" y="328" width="72" height="30" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="366" y="328" width="72" height="30" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="484" y="328" width="52" height="30" fill="#e9e5df" stroke="#2b2724" stroke-width="1.5"/>
+<text x="100" y="26.6" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">access</text>
+<text x="222" y="26.6" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">core 0</text>
+<text x="312" y="26.6" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">core 1</text>
+<text x="402" y="26.6" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">core 2</text>
+<text x="510" y="26.6" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">memory</text>
+<text x="632" y="26.6" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">bus request</text>
+<text x="100" y="59.5" font-size="13" fill="#2b2724" text-anchor="middle">start</text>
+<text x="222" y="59.9" font-size="14" fill="#2b2724" text-anchor="middle">I</text>
+<text x="312" y="59.9" font-size="14" fill="#2b2724" text-anchor="middle">I</text>
+<text x="402" y="59.9" font-size="14" fill="#2b2724" text-anchor="middle">I</text>
+<text x="510" y="59.9" font-size="14" fill="#2b2724" text-anchor="middle">5</text>
+<text x="632" y="59.5" font-size="13" fill="#2b2724" text-anchor="middle"></text>
+<text x="100" y="95.5" font-size="13" fill="#2b2724" text-anchor="middle">core 0 reads</text>
+<text x="222" y="95.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">E   5</text>
+<text x="312" y="95.9" font-size="14" fill="#2b2724" text-anchor="middle">I</text>
+<text x="402" y="95.9" font-size="14" fill="#2b2724" text-anchor="middle">I</text>
+<text x="510" y="95.9" font-size="14" fill="#2b2724" text-anchor="middle">5</text>
+<text x="632" y="95.5" font-size="13" fill="#2b2724" text-anchor="middle">read</text>
+<text x="100" y="131.6" font-size="13" fill="#2b2724" text-anchor="middle">core 0 writes 6</text>
+<text x="222" y="131.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">M   6</text>
+<text x="312" y="131.9" font-size="14" fill="#2b2724" text-anchor="middle">I</text>
+<text x="402" y="131.9" font-size="14" fill="#2b2724" text-anchor="middle">I</text>
+<text x="510" y="131.9" font-size="14" fill="#2b2724" text-anchor="middle">5</text>
+<text x="632" y="131.6" font-size="13" fill="#2b2724" text-anchor="middle">none</text>
+<text x="100" y="167.6" font-size="13" fill="#2b2724" text-anchor="middle">core 1 reads</text>
+<text x="222" y="167.9" font-size="14" fill="#2b2724" text-anchor="middle">S   6</text>
+<text x="312" y="167.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">S   6</text>
+<text x="402" y="167.9" font-size="14" fill="#2b2724" text-anchor="middle">I</text>
+<text x="510" y="167.9" font-size="14" fill="#2b2724" text-anchor="middle">6</text>
+<text x="632" y="167.6" font-size="13" fill="#2b2724" text-anchor="middle">read</text>
+<text x="100" y="203.6" font-size="13" fill="#2b2724" text-anchor="middle">core 1 writes 7</text>
+<text x="222" y="203.9" font-size="14" fill="#2b2724" text-anchor="middle">I</text>
+<text x="312" y="203.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">M   7</text>
+<text x="402" y="203.9" font-size="14" fill="#2b2724" text-anchor="middle">I</text>
+<text x="510" y="203.9" font-size="14" fill="#2b2724" text-anchor="middle">6</text>
+<text x="632" y="203.6" font-size="13" fill="#2b2724" text-anchor="middle">invalidate</text>
+<text x="100" y="239.6" font-size="13" fill="#2b2724" text-anchor="middle">core 0 reads</text>
+<text x="222" y="239.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">S   7</text>
+<text x="312" y="239.9" font-size="14" fill="#2b2724" text-anchor="middle">S   7</text>
+<text x="402" y="239.9" font-size="14" fill="#2b2724" text-anchor="middle">I</text>
+<text x="510" y="239.9" font-size="14" fill="#2b2724" text-anchor="middle">7</text>
+<text x="632" y="239.6" font-size="13" fill="#2b2724" text-anchor="middle">read</text>
+<text x="100" y="275.6" font-size="13" fill="#2b2724" text-anchor="middle">core 2 reads</text>
+<text x="222" y="275.9" font-size="14" fill="#2b2724" text-anchor="middle">S   7</text>
+<text x="312" y="275.9" font-size="14" fill="#2b2724" text-anchor="middle">S   7</text>
+<text x="402" y="275.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">S   7</text>
+<text x="510" y="275.9" font-size="14" fill="#2b2724" text-anchor="middle">7</text>
+<text x="632" y="275.6" font-size="13" fill="#2b2724" text-anchor="middle">read</text>
+<text x="100" y="311.6" font-size="13" fill="#2b2724" text-anchor="middle">core 2 writes 8</text>
+<text x="222" y="311.9" font-size="14" fill="#2b2724" text-anchor="middle">I</text>
+<text x="312" y="311.9" font-size="14" fill="#2b2724" text-anchor="middle">I</text>
+<text x="402" y="311.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">M   8</text>
+<text x="510" y="311.9" font-size="14" fill="#2b2724" text-anchor="middle">7</text>
+<text x="632" y="311.6" font-size="13" fill="#2b2724" text-anchor="middle">invalidate</text>
+<text x="100" y="347.6" font-size="13" fill="#2b2724" text-anchor="middle">core 0 writes 9</text>
+<text x="222" y="347.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">M   9</text>
+<text x="312" y="347.9" font-size="14" fill="#2b2724" text-anchor="middle">I</text>
+<text x="402" y="347.9" font-size="14" fill="#2b2724" text-anchor="middle">I</text>
+<text x="510" y="347.9" font-size="14" fill="#2b2724" text-anchor="middle">8</text>
+<text x="632" y="347.6" font-size="13" fill="#2b2724" text-anchor="middle">read, invalidate</text>
+</svg>

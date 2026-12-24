@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 390" width="760" height="390" font-family="sans-serif">
+<path d="M150 44 L150 375" fill="none" stroke="#2b2724" stroke-width="1"/>
+<path d="M500 44 L500 375" fill="none" stroke="#2b2724" stroke-width="1"/>
+<path d="M150 75 L500 110" fill="none" stroke="#2F5D7C" stroke-width="1.5"/>
+<path d="M500 140 L330 158" fill="none" stroke="#8C3B2E" stroke-width="1.5" stroke-dasharray="5 3"/>
+<path d="M150 245 L500 280" fill="none" stroke="#2F5D7C" stroke-width="1.5"/>
+<path d="M500 310 L150 345" fill="none" stroke="#2F5D7C" stroke-width="1.5"/>
+<rect x="100" y="12" width="100" height="32" fill="#e9e5df" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="450" y="12" width="100" height="32" fill="#e9e5df" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M500 110 L492.1 105.7 L491.4 112.7 Z" fill="#2F5D7C"/>
+<rect x="514" y="99" width="236" height="46" fill="#dfe8d5" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M330 158 L338.6 160.6 L337.9 153.6 Z" fill="#8C3B2E"/>
+<path d="M500 280 L492.1 275.7 L491.4 282.7 Z" fill="#2F5D7C"/>
+<rect x="514" y="269" width="236" height="46" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M150 345 L158.6 347.7 L157.9 340.7 Z" fill="#2F5D7C"/>
+<text x="150" y="32.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">client</text>
+<text x="500" y="32.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">server</text>
+<text x="325" y="73.9" font-size="14" fill="#2b2724" text-anchor="middle">attempt 1: 500 cents, key k-81f3</text>
+<text x="632" y="118.4" font-size="13" fill="#2b2724" text-anchor="middle">key is new: move 500 cents</text>
+<text x="632" y="134.7" font-size="13" fill="#2b2724" text-anchor="middle">balance of account 17: 1500</text>
+<text x="316" y="168.4" font-size="24" fill="#8C3B2E" text-anchor="middle" font-weight="bold">×</text>
+<text x="330" y="186.9" font-size="14" fill="#8C3B2E" text-anchor="middle">reply 201, transfer 1: lost</text>
+<text x="140" y="199.6" font-size="13" fill="#2b2724" text-anchor="end">no reply:</text>
+<text x="140" y="216.6" font-size="13" fill="#2b2724" text-anchor="end">wait, then retry</text>
+<text x="325" y="243.9" font-size="14" fill="#2b2724" text-anchor="middle">attempt 2: 500 cents, key k-81f3</text>
+<text x="632" y="288.4" font-size="13" fill="#2b2724" text-anchor="middle">key is known: change nothing</text>
+<text x="632" y="304.7" font-size="13" fill="#2b2724" text-anchor="middle">balance of account 17: 1500</text>
+<text x="330" y="357.9" font-size="14" fill="#2b2724" text-anchor="middle">stored reply 201, transfer 1</text>
+</svg>

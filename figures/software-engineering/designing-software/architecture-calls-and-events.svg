@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" font-family="sans-serif">
+<path d="M710 28 L710 168" fill="none" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="5 3"/>
+<path d="M347.5 204 L347.5 366" fill="none" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="5 3"/>
+<rect x="110" y="34" width="25" height="26" fill="#e9e5df" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="135" y="66" width="200" height="26" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="335" y="98" width="75" height="26" fill="#dfe8d5" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="410" y="130" width="300" height="26" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="110" y="210" width="25" height="26" fill="#e9e5df" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="135" y="242" width="200" height="26" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="335" y="274" width="12.5" height="26" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="347.5" y="306" width="75" height="26" fill="#dfe8d5" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="347.5" y="338" width="300" height="26" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<text x="20" y="20.9" font-size="14" fill="#2b2724" font-weight="bold">A. Calls in turn</text>
+<text x="100" y="51.9" font-size="14" fill="#2b2724" text-anchor="end">order</text>
+<text x="142" y="51.2" font-size="12" fill="#2b2724">10 ms</text>
+<text x="100" y="83.9" font-size="14" fill="#2b2724" text-anchor="end">payment</text>
+<text x="235" y="83.2" font-size="12" fill="#2b2724" text-anchor="middle">80 ms</text>
+<text x="100" y="115.9" font-size="14" fill="#2b2724" text-anchor="end">stock</text>
+<text x="372.5" y="115.2" font-size="12" fill="#2b2724" text-anchor="middle">30 ms</text>
+<text x="100" y="147.9" font-size="14" fill="#2b2724" text-anchor="end">mail</text>
+<text x="560" y="147.2" font-size="12" fill="#2b2724" text-anchor="middle">120 ms</text>
+<text x="702" y="48.9" font-size="14" fill="#8C3B2E" text-anchor="end" font-weight="bold">answer after 240 ms</text>
+<text x="20" y="196.9" font-size="14" fill="#2b2724" font-weight="bold">B. Payment by call, the rest by event</text>
+<text x="100" y="227.9" font-size="14" fill="#2b2724" text-anchor="end">order</text>
+<text x="142" y="227.2" font-size="12" fill="#2b2724">10 ms</text>
+<text x="100" y="259.9" font-size="14" fill="#2b2724" text-anchor="end">payment</text>
+<text x="235" y="259.2" font-size="12" fill="#2b2724" text-anchor="middle">80 ms</text>
+<text x="100" y="291.9" font-size="14" fill="#2b2724" text-anchor="end">queue</text>
+<text x="355.5" y="224.9" font-size="14" fill="#8C3B2E" font-weight="bold">answer after 95 ms</text>
+<text x="355.5" y="291.2" font-size="12" fill="#2b2724">5 ms to store the event</text>
+<text x="100" y="323.9" font-size="14" fill="#2b2724" text-anchor="end">stock</text>
+<text x="385" y="323.2" font-size="12" fill="#2b2724" text-anchor="middle">30 ms</text>
+<text x="100" y="355.9" font-size="14" fill="#2b2724" text-anchor="end">mail</text>
+<text x="497.5" y="355.2" font-size="12" fill="#2b2724" text-anchor="middle">120 ms</text>
+<text x="380" y="391.2" font-size="12" fill="#2b2724" text-anchor="middle">time runs to the right; in B stock and mail are drawn starting at once, they may also start later</text>
+</svg>

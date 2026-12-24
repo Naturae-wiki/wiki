@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 470" width="740" height="470" font-family="sans-serif">
+<path d="M436 56 L660 116" fill="none" stroke="#8a837c" stroke-width="1.2" stroke-dasharray="4 4"/>
+<path d="M436 148 L100 208" fill="none" stroke="#8a837c" stroke-width="1.2" stroke-dasharray="4 4"/>
+<path d="M604 148 L660 208" fill="none" stroke="#8a837c" stroke-width="1.2" stroke-dasharray="4 4"/>
+<path d="M436 240 L660 300" fill="none" stroke="#8a837c" stroke-width="1.2" stroke-dasharray="4 4"/>
+<path d="M604 332 L100 392" fill="none" stroke="#8a837c" stroke-width="1.2" stroke-dasharray="4 4"/>
+<path d="M293.8 424 L293.8 431" fill="none" stroke="#2b2724" stroke-width="2"/>
+<path d="M496.3 424 L496.3 431" fill="none" stroke="#2b2724" stroke-width="2"/>
+<rect x="100" y="24" width="336" height="32" fill="#f0e3cc" stroke="#2b2724" stroke-width="2"/>
+<rect x="436" y="24" width="168" height="32" fill="#ffffff" stroke="#2b2724" stroke-width="1.2"/>
+<rect x="604" y="24" width="56" height="32" fill="#ffffff" stroke="#2b2724" stroke-width="1.2"/>
+<rect x="100" y="116" width="336" height="32" fill="#ffffff" stroke="#2b2724" stroke-width="1.2"/>
+<rect x="436" y="116" width="168" height="32" fill="#f0e3cc" stroke="#2b2724" stroke-width="2"/>
+<rect x="604" y="116" width="56" height="32" fill="#ffffff" stroke="#2b2724" stroke-width="1.2"/>
+<rect x="100" y="208" width="336" height="32" fill="#f0e3cc" stroke="#2b2724" stroke-width="2"/>
+<rect x="436" y="208" width="168" height="32" fill="#ffffff" stroke="#2b2724" stroke-width="1.2"/>
+<rect x="604" y="208" width="56" height="32" fill="#ffffff" stroke="#2b2724" stroke-width="1.2"/>
+<rect x="100" y="300" width="336" height="32" fill="#ffffff" stroke="#2b2724" stroke-width="1.2"/>
+<rect x="436" y="300" width="168" height="32" fill="#ffffff" stroke="#2b2724" stroke-width="1.2"/>
+<rect x="604" y="300" width="56" height="32" fill="#f0e3cc" stroke="#2b2724" stroke-width="2"/>
+<rect x="100" y="392" width="560" height="32" fill="#ffffff" stroke="#2b2724" stroke-width="2"/>
+<rect x="293.8" y="392" width="202.5" height="32" fill="#dfe8d5" stroke="#2b2724" stroke-width="1.5"/>
+<text x="84" y="44.5" font-size="13" fill="#2b2724" text-anchor="end">start</text>
+<text x="100" y="73.5" font-size="13" fill="#2b2724" text-anchor="middle">0</text>
+<text x="660" y="73.5" font-size="13" fill="#2b2724" text-anchor="middle">1</text>
+<text x="268" y="44.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">a</text>
+<text x="520" y="44.9" font-size="14" fill="#2b2724" text-anchor="middle">b</text>
+<text x="632" y="44.9" font-size="14" fill="#2b2724" text-anchor="middle">c</text>
+<text x="84" y="136.6" font-size="13" fill="#2b2724" text-anchor="end">after a</text>
+<text x="100" y="165.6" font-size="13" fill="#2b2724" text-anchor="middle">0</text>
+<text x="660" y="165.6" font-size="13" fill="#2b2724" text-anchor="middle">0.6</text>
+<text x="268" y="136.9" font-size="14" fill="#2b2724" text-anchor="middle">a</text>
+<text x="520" y="136.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">b</text>
+<text x="632" y="136.9" font-size="14" fill="#2b2724" text-anchor="middle">c</text>
+<text x="84" y="228.6" font-size="13" fill="#2b2724" text-anchor="end">after ab</text>
+<text x="100" y="257.6" font-size="13" fill="#2b2724" text-anchor="middle">0.36</text>
+<text x="660" y="257.6" font-size="13" fill="#2b2724" text-anchor="middle">0.54</text>
+<text x="268" y="228.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">a</text>
+<text x="520" y="228.9" font-size="14" fill="#2b2724" text-anchor="middle">b</text>
+<text x="632" y="228.9" font-size="14" fill="#2b2724" text-anchor="middle">c</text>
+<text x="84" y="320.6" font-size="13" fill="#2b2724" text-anchor="end">after aba</text>
+<text x="100" y="349.6" font-size="13" fill="#2b2724" text-anchor="middle">0.36</text>
+<text x="660" y="349.6" font-size="13" fill="#2b2724" text-anchor="middle">0.468</text>
+<text x="268" y="320.9" font-size="14" fill="#2b2724" text-anchor="middle">a</text>
+<text x="520" y="320.9" font-size="14" fill="#2b2724" text-anchor="middle">b</text>
+<text x="632" y="320.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">c</text>
+<text x="84" y="412.6" font-size="13" fill="#2b2724" text-anchor="end">after abac</text>
+<text x="100" y="441.6" font-size="13" fill="#2b2724" text-anchor="middle">0.4572</text>
+<text x="660" y="441.6" font-size="13" fill="#2b2724" text-anchor="middle">0.468</text>
+<text x="293.8" y="444.6" font-size="13" fill="#2b2724" text-anchor="middle">118/256</text>
+<text x="496.3" y="444.6" font-size="13" fill="#2b2724" text-anchor="middle">119/256</text>
+<text x="395.1" y="412.6" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">01110110...</text>
+</svg>

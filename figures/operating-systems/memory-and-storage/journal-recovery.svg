@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 250" width="720" height="250" font-family="sans-serif">
+<path d="M136 63 L160 63" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M276 63 L300 63" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M416 63 L440 63" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M556 63 L580 63" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M428 14 L428 215" fill="none" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="6 4"/>
+<path d="M20 130 L420 130" fill="none" stroke="#8a837c" stroke-width="4"/>
+<path d="M436 130 L696 130" fill="none" stroke="#5B7F3A" stroke-width="4"/>
+<rect x="20" y="30" width="116" height="66" fill="#e9e5df" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="160" y="30" width="116" height="66" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M160 63 L151.7 59.5 L151.7 66.5 Z" fill="#2b2724"/>
+<rect x="300" y="30" width="116" height="66" fill="#ecd9d4" stroke="#2b2724" stroke-width="3"/>
+<path d="M300 63 L291.7 59.5 L291.7 66.5 Z" fill="#2b2724"/>
+<rect x="440" y="30" width="116" height="66" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M440 63 L431.7 59.5 L431.7 66.5 Z" fill="#2b2724"/>
+<rect x="580" y="30" width="116" height="66" fill="#e9e5df" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M580 63 L571.7 59.5 L571.7 66.5 Z" fill="#2b2724"/>
+<text x="78" y="59.4" font-size="13" fill="#2b2724" text-anchor="middle">data block</text>
+<text x="78" y="75.7" font-size="13" fill="#2b2724" text-anchor="middle">in place</text>
+<text x="218" y="51.3" font-size="13" fill="#2b2724" text-anchor="middle">copies of inode</text>
+<text x="218" y="67.5" font-size="13" fill="#2b2724" text-anchor="middle">and bitmap</text>
+<text x="218" y="83.8" font-size="13" fill="#2b2724" text-anchor="middle">in the journal</text>
+<text x="358" y="59.4" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">commit</text>
+<text x="358" y="75.7" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">record</text>
+<text x="498" y="51.3" font-size="13" fill="#2b2724" text-anchor="middle">inode and</text>
+<text x="498" y="67.5" font-size="13" fill="#2b2724" text-anchor="middle">bitmap</text>
+<text x="498" y="83.8" font-size="13" fill="#2b2724" text-anchor="middle">in place</text>
+<text x="638" y="51.3" font-size="13" fill="#2b2724" text-anchor="middle">journal</text>
+<text x="638" y="67.5" font-size="13" fill="#2b2724" text-anchor="middle">space</text>
+<text x="638" y="83.8" font-size="13" fill="#2b2724" text-anchor="middle">released</text>
+<text x="20" y="18.6" font-size="13" fill="#2b2724" font-weight="bold">writes, in order</text>
+<text x="224" y="156.6" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">crash here: no valid commit record</text>
+<text x="224" y="178.6" font-size="13" fill="#2b2724" text-anchor="middle">recovery ignores the copies</text>
+<text x="224" y="200.6" font-size="13" fill="#2b2724" text-anchor="middle">the file has its old length</text>
+<text x="562" y="156.6" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">crash here: commit record found</text>
+<text x="562" y="178.6" font-size="13" fill="#2b2724" text-anchor="middle">recovery writes the copies in place</text>
+<text x="562" y="200.6" font-size="13" fill="#2b2724" text-anchor="middle">the file has its new length</text>
+<text x="428" y="238.6" font-size="13" fill="#8C3B2E" text-anchor="middle">the change happens at this instant</text>
+</svg>
