@@ -95,7 +95,13 @@ $$
 |1,1\rangle|1,{-1}\rangle=\sqrt{\tfrac16}\,|2,0\rangle+\sqrt{\tfrac12}\,|1,0\rangle+\sqrt{\tfrac13}\,|0,0\rangle .
 $$
 
-A $\pi^+\pi^-$ pair is therefore in total isospin $0$, $1$, $2$ with probabilities $\tfrac13$, $\tfrac12$, $\tfrac16$, and the isospin singlet is $|0,0\rangle=\tfrac{1}{\sqrt3}\left(|1,1\rangle|1,{-1}\rangle-|1,0\rangle|1,0\rangle+|1,{-1}\rangle|1,1\rangle\right)$. In a process that conserves isospin and starts from $I=0$, the ratio of $\pi^+\pi^-$ to $\pi^0\pi^0$ final states counts both orderings of the charged pair, giving $2:1$.
+A $\pi^+\pi^-$ pair is therefore in total isospin $0$, $1$, $2$ with probabilities $\tfrac13$, $\tfrac12$, $\tfrac16$, and the isospin singlet is
+
+$$
+|0,0\rangle=\tfrac{1}{\sqrt3}\left(|1,1\rangle|1,{-1}\rangle-|1,0\rangle|1,0\rangle+|1,{-1}\rangle|1,1\rangle\right).
+$$
+
+In a process that conserves isospin and starts from $I=0$, the ratio of $\pi^+\pi^-$ to $\pi^0\pi^0$ final states counts both orderings of the charged pair, giving $2:1$.
 
 ## Checks and properties
 
