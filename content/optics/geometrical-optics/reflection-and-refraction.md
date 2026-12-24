@@ -21,6 +21,11 @@ references:
     license: "CC-BY-SA-4.0"
     note: "Normal-incidence reflectance of glass, about 4% per surface."
 aliases: [riflessione e rifrazione, legge di Snell, riflessione totale]
+  - title: "Periscope"
+    author: "Wikipedia contributors"
+    url: "https://en.wikipedia.org/wiki/Periscope"
+    license: "CC-BY-SA-4.0"
+    note: "Mirrors at 45 degrees in a simple periscope; prisms with total internal reflection in modern submarine periscopes."
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

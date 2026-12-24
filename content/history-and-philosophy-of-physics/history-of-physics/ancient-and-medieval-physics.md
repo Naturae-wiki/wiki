@@ -15,6 +15,11 @@ references:
     url: "https://en.wikipedia.org/wiki/Mean_speed_theorem"
     license: "CC-BY-SA-4.0"
     note: "Statement of the theorem, the Oxford calculators of Merton College, Oresme's geometric proof, credit usually given to Galileo."
+  - title: "Domingo de Soto"
+    author: "Wikipedia contributors"
+    url: "https://en.wikipedia.org/wiki/Domingo_de_Soto"
+    license: "CC-BY-SA-4.0"
+    note: "First to state, in 1551, that a body in free fall accelerates uniformly."
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

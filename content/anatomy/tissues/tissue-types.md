@@ -92,7 +92,7 @@ Apply the two questions to a section through the skin, from the surface inwards.
 
 1. **Outermost layer, the epidermis.** Cells packed in many layers, almost no matrix, a free surface, no blood vessels: **epithelial tissue**, specifically a stratified squamous keratinised epithelium. The deepest cells survive by diffusion from capillaries in the layer below.
 2. **Below it, the dermis.** Few cells, mostly fibroblasts, among thick interwoven bundles of collagen with elastic and reticular fibres: **connective tissue**, dense irregular in its deeper part. The interwoven fibres resist pulling from any direction.
-3. **Deeper still, the subcutaneous tissue (hypodermis).** Loose connective tissue rich in adipocytes: **connective tissue**, partly adipose. It is not counted as part of the skin, yet it holds about half of the body's fat.
+3. **Deeper still, the subcutaneous tissue (hypodermis).** Loose connective tissue rich in adipocytes: **connective tissue**, partly adipose. It is not counted as part of the skin, yet it holds most of the body's fat, about 80 %.
 4. **A small bundle of spindle-shaped cells attached to hair follicles**: the arrector pili muscle, **smooth muscle tissue**. Controlled by sympathetic nerves, it raises the hairs and produces "goose bumps".
 5. **Fine fibres ending among the cells**: sensory nerve endings for touch, temperature and pain, **nervous tissue**.
 

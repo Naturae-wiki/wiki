@@ -41,6 +41,11 @@ references:
     url: "https://en.wikipedia.org/wiki/Cri_du_chat_syndrome"
     license: "CC-BY-SA-4.0"
     note: "Partial deletion of 5p; about 90% de novo, the rest from a parental balanced translocation; about 1 in 22,000 live births; cat-like cry; main features."
+  - title: "Triploid syndrome"
+    author: "Wikipedia contributors"
+    url: "https://en.wikipedia.org/wiki/Triploid_syndrome"
+    license: "CC-BY-SA-4.0"
+    note: "Most embryos with triploidy miscarry early; those that survive to birth usually die within days."
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

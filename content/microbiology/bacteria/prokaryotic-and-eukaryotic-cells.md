@@ -46,6 +46,11 @@ references:
     license: "CC-BY-SA-4.0"
     note: "Fungal cell wall made of a chitin-glucan complex; sterol-containing membranes."
 aliases: [cellula procariote e cellula eucariote, cellule procariotiche ed eucariotiche]
+  - title: "Archaea"
+    author: "Wikipedia contributors"
+    url: "https://en.wikipedia.org/wiki/Archaea"
+    license: "CC-BY-SA-4.0"
+    note: "Archaea and eukaryotes share a more recent common ancestor than eukaryotes and bacteria; eukaryotes evolved from archaea."
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

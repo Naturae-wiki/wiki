@@ -41,6 +41,11 @@ references:
     url: "https://en.wikipedia.org/wiki/Compton_scattering"
     license: "CC-BY-SA-4.0"
     note: "Compton scattering as the most probable interaction of high-energy X-rays and gamma rays in living matter."
+  - title: "Commissioning measurements for photon beam data on three TrueBeam linear accelerators, and comparison with Trilogy and Clinac 2100 linear accelerators"
+    author: "G. P. Beyer, J. Appl. Clin. Med. Phys. 14(1), 273-288 (2013)"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5714054/"
+    license: "CC-BY-3.0"
+    note: "Measured percentage depth dose at 10 cm of about 66% for 6 MV and a 10 cm x 10 cm field."
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []
@@ -77,9 +82,9 @@ Take a $6\unit{MV}$ beam with $f = 100\unit{cm}$ and $d_\text{max} = 1.5\unit{cm
 - inverse square: $(101.5/110)^2 = 0.851$;
 - PDD: $0.657 \times 0.851 = 55.9\,\%$.
 
-For a $10\unit{MV}$ beam ($\mu = 0.0397\unit{cm^{-1}}$ at $3\unit{MeV}$, $d_\text{max} = 2.3\unit{cm}$) the same steps give $63.7\,\%$: higher energy penetrates better. Measured depth doses are somewhat higher than these numbers, because scattered photons add to the primary beam, but the trend and the size are right.
+For a $10\unit{MV}$ beam ($\mu = 0.0397\unit{cm^{-1}}$ at $3\unit{MeV}$, $d_\text{max} = 2.3\unit{cm}$) the same steps give $63.7\,\%$: higher energy penetrates better. Measured depth doses are clearly higher, about $66\,\%$ at $6\unit{MV}$ and $73\,\%$ at $10\unit{MV}$ for a field $10\unit{cm}$ wide, because scattered photons add to the primary beam; the primary-only model gets the trend right but underestimates the dose at depth by a tenth to a sixth.
 
-A single beam therefore gives a tumour at $10\unit{cm}$ depth only $56\,\%$ of the dose at $1.5\unit{cm}$: the healthy tissue in front receives $1/0.559 = 1.79$ times the tumour dose. Now add a second, identical beam from the opposite side of a body $20\unit{cm}$ thick. At the midline each beam contributes $0.559$, total $1.119$. At $1.5\unit{cm}$ from either surface the near beam gives $1.000$ and the far beam, after $18.5\unit{cm}$, gives $0.317$, total $1.317$. The dose near the surfaces is now only $1.317/1.119 = 1.18$ times the midline dose, instead of $1.79$: the **parallel-opposed pair** gives a nearly uniform dose through the whole thickness, as the right panel of the figure shows.
+In this model a single $6\unit{MV}$ beam gives a tumour at $10\unit{cm}$ depth only $56\,\%$ of the dose at $1.5\unit{cm}$: the healthy tissue in front receives $1/0.559 = 1.79$ times the tumour dose. Now add a second, identical beam from the opposite side of a body $20\unit{cm}$ thick. At the midline each beam contributes $0.559$, total $1.119$. At $1.5\unit{cm}$ from either surface the near beam gives $1.000$ and the far beam, after $18.5\unit{cm}$, gives $0.317$, total $1.317$. The dose near the surfaces is now only $1.317/1.119 = 1.18$ times the midline dose, instead of $1.79$: the **parallel-opposed pair** gives a nearly uniform dose through the whole thickness, as the right panel of the figure shows.
 
 Add two more beams at right angles (a **four-field box**). The tumour at the centre receives $4 \times 0.559 = 2.24$, while a point $1.5\unit{cm}$ under the skin on the axis of one pair, outside the other two beams, still receives $1.317$, or $59\,\%$ of the tumour dose. Each added direction spreads the entrance dose over more healthy tissue while the tumour collects every contribution. Modern techniques push this to its limit, with many beam directions or a continuous arc.
 
