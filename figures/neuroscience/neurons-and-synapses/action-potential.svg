@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" width="680" height="400" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<marker id="r" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L8 4L0 8z" fill="#8C3B2E"/></marker>
+<marker id="b" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L8 4L0 8z" fill="#2F5D7C"/></marker>
+<marker id="g" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L8 4L0 8z" fill="#5B7F3A"/></marker>
+<marker id="o" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L8 4L0 8z" fill="#B07A2A"/></marker>
+<marker id="i" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L8 4L0 8z" fill="#2b2724"/></marker>
+<path d="M62 26V225H352" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<path d="M62 211h-5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="54" y="215" text-anchor="end">−80</text>
+<path d="M62 155h-5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="54" y="159" text-anchor="end">−40</text>
+<path d="M62 100h-5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="54" y="104" text-anchor="end">0</text>
+<path d="M62 44h-5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="54" y="48" text-anchor="end">40</text>
+<text x="0" y="0" text-anchor="middle" transform="translate(18 126) rotate(-90)">voltage (mV)</text>
+<path d="M62 190H352" fill="none" stroke="#2b2724" stroke-width="1" stroke-dasharray="2 4"/>
+<polyline points="62,190 65,190 68,190 71,190 74,190 76,190 79,190 82,190 85,190 88,189 91,187 94,185 97,184 100,183 103,183 106,183 108,183 111,183 114,183 117,183 120,183 123,183 126,183 129,183 132,183 134,183 137,183 140,183 143,183 146,183 149,183 152,184 155,184 158,184 161,184 164,185 166,185 169,185 172,186 175,186 178,187 181,187 184,188 187,188 190,188 192,189 195,189 198,190 201,190 204,190 207,191 210,191 213,191 216,191 219,192 222,192 224,192 227,192 230,192 233,192 236,193 239,193 242,193 245,193 248,193 250,193 253,193 256,193 259,193 262,193 265,193 268,193 271,193 274,193 277,193 280,193 282,193 285,193 288,193 291,193 294,193 297,192 300,192 303,192 306,192 308,192 311,192 314,192 317,192 320,192 323,192 326,192 329,192 332,192 335,192 338,192 340,191 343,191 346,191 349,191" fill="none" stroke="#B07A2A" stroke-width="2.2" stroke-dasharray="2 3"/>
+<polyline points="62,190 65,190 68,190 71,190 74,190 76,190 79,190 82,190 85,190 88,188 91,185 94,182 97,179 100,178 103,178 106,177 108,176 111,175 114,173 117,171 120,168 123,162 126,153 129,135 132,97 134,52 137,44 140,48 143,55 146,62 149,70 152,79 155,88 158,96 161,105 164,113 166,121 169,128 172,136 175,143 178,151 181,159 184,169 187,180 190,192 192,200 195,204 198,205 201,206 204,206 207,206 210,206 213,206 216,206 219,205 222,205 224,205 227,205 230,205 233,205 236,205 239,205 242,205 245,205 248,205 250,204 253,204 256,204 259,204 262,204 265,204 268,204 271,203 274,203 277,203 280,203 282,203 285,203 288,203 291,202 294,202 297,202 300,202 303,202 306,202 308,201 311,201 314,201 317,201 320,201 323,200 326,200 329,200 332,200 335,200 338,200 340,199 343,199 346,199 349,199" fill="none" stroke="#8C3B2E" stroke-width="2.2" />
+<polyline points="62,190 65,190 68,190 71,190 74,190 76,190 79,190 82,190 85,190 88,186 91,180 94,174 97,168 100,163 103,158 106,146 108,119 111,69 114,43 117,44 120,49 123,56 126,64 129,72 132,80 134,89 137,98 140,106 143,114 146,122 149,129 152,137 155,144 158,152 161,161 164,171 166,182 169,193 172,201 175,204 178,205 181,206 184,206 187,206 190,206 192,206 195,206 198,205 201,205 204,205 207,205 210,205 213,205 216,205 219,205 222,205 224,205 227,205 230,204 233,204 236,204 239,204 242,204 245,204 248,204 250,204 253,203 256,203 259,203 262,203 265,203 268,203 271,202 274,202 277,202 280,202 282,202 285,202 288,201 291,201 294,201 297,201 300,201 303,200 306,200 308,200 311,200 314,200 317,200 320,199 323,199 326,199 329,199 332,199 335,198 338,198 340,198 343,198 346,198 349,197" fill="none" stroke="#2F5D7C" stroke-width="2.2" stroke-dasharray="7 4"/>
+<text x="200" y="44" fill="#2F5D7C">pulse 3 × threshold</text>
+<text x="200" y="62" fill="#8C3B2E">1.5 × threshold</text>
+<path d="M196 40H122" fill="none" stroke="#2F5D7C" stroke-width="1" marker-end="url(#b)" />
+<path d="M196 58H152" fill="none" stroke="#8C3B2E" stroke-width="1" marker-end="url(#r)" />
+<text x="200" y="172" fill="#B07A2A">0.9 × threshold: dies away</text>
+<path d="M86 228h12" fill="none" stroke="#2b2724" stroke-width="5" />
+<path d="M62 250V356H352" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<path d="M62 356h-5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="54" y="360" text-anchor="end">0</text>
+<path d="M62 314h-5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="54" y="318" text-anchor="end">15</text>
+<path d="M62 273h-5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="54" y="277" text-anchor="end">30</text>
+<path d="M62 356v5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="62" y="374" text-anchor="middle">0</text>
+<path d="M110 356v5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="110" y="374" text-anchor="middle">2</text>
+<path d="M159 356v5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="159" y="374" text-anchor="middle">4</text>
+<path d="M207 356v5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="207" y="374" text-anchor="middle">6</text>
+<path d="M255 356v5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="255" y="374" text-anchor="middle">8</text>
+<path d="M304 356v5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="304" y="374" text-anchor="middle">10</text>
+<path d="M352 356v5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="352" y="374" text-anchor="middle">12</text>
+<polyline points="62,356 65,356 68,356 71,356 74,356 76,356 79,356 82,356 85,356 88,356 91,356 94,356 97,356 100,356 103,356 106,356 108,356 111,355 114,355 117,355 120,355 123,354 126,353 129,348 132,332 134,295 137,270 140,267 143,273 146,281 149,289 152,296 155,303 158,310 161,316 164,321 166,326 169,330 172,334 175,338 178,341 181,345 184,349 187,352 190,355 192,356 195,356 198,356 201,356 204,356 207,356 210,356 213,356 216,356 219,356 222,356 224,356 227,356 230,356 233,356 236,356 239,356 242,356 245,356 248,356 250,356 253,356 256,356 259,356 262,356 265,356 268,356 271,356 274,356 277,356 280,356 282,356 285,356 288,356 291,356 294,356 297,356 300,356 303,356 306,356 308,356 311,356 314,356 317,356 320,356 323,356 326,356 329,356 332,356 335,356 338,356 340,356 343,356 346,356 349,356" fill="none" stroke="#8C3B2E" stroke-width="2.4" />
+<polyline points="62,355 65,355 68,355 71,355 74,355 76,355 79,355 82,355 85,355 88,355 91,355 94,355 97,355 100,355 103,355 106,355 108,355 111,355 114,355 117,355 120,354 123,354 126,354 129,354 132,353 134,351 137,349 140,346 143,342 146,339 149,335 152,332 155,330 158,327 161,325 164,324 166,323 169,322 172,321 175,321 178,321 181,322 184,323 187,324 190,325 192,327 195,329 198,331 201,332 204,334 207,335 210,336 213,337 216,338 219,340 222,340 224,341 227,342 230,343 233,344 236,344 239,345 242,346 245,346 248,347 250,347 253,348 256,348 259,349 262,349 265,349 268,350 271,350 274,350 277,351 280,351 282,351 285,351 288,352 291,352 294,352 297,352 300,352 303,353 306,353 308,353 311,353 314,353 317,353 320,353 323,353 326,353 329,354 332,354 335,354 338,354 340,354 343,354 346,354 349,354" fill="none" stroke="#2F5D7C" stroke-width="2.4" stroke-dasharray="7 4"/>
+<text x="156" y="276" fill="#8C3B2E">sodium: fast, shuts itself</text>
+<text x="226" y="318" fill="#2F5D7C">potassium: late, slow</text>
+<text x="207" y="392" text-anchor="middle">time (ms); black bar: the pulse</text>
+<text x="0" y="0" text-anchor="middle" transform="translate(18 304) rotate(-90)" font-size="11">conductance (mS/cm²)</text>
+<rect x="430" y="60" width="64" height="296" fill="#8C3B2E" fill-opacity=".18"/>
+<path d="M430 60V356H664" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<path d="M430 356v5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="430" y="374" text-anchor="middle">0</text>
+<path d="M488 356v5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="488" y="374" text-anchor="middle">5</text>
+<path d="M547 356v5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="547" y="374" text-anchor="middle">10</text>
+<path d="M606 356v5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="606" y="374" text-anchor="middle">15</text>
+<path d="M664 356v5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="664" y="374" text-anchor="middle">20</text>
+<path d="M430 356h-5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="422" y="360" text-anchor="end">0</text>
+<path d="M430 326h-5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="422" y="330" text-anchor="end">1</text>
+<path d="M430 297h-5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="422" y="301" text-anchor="end">2</text>
+<path d="M430 238h-5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="422" y="242" text-anchor="end">4</text>
+<path d="M430 178h-5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="422" y="182" text-anchor="end">6</text>
+<path d="M430 119h-5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="422" y="123" text-anchor="end">8</text>
+<path d="M430 60h-5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="422" y="64" text-anchor="end">10</text>
+<path d="M430 326H664" fill="none" stroke="#2b2724" stroke-width="1" stroke-dasharray="2 4"/>
+<polyline points="512,96 518,141 524,174 529,201 535,222 541,239 547,253 553,265 559,276 565,285 570,293 576,299 582,305 588,310 594,314 600,318 606,321 611,324 617,326 623,328 629,329 635,330 641,331 646,331 652,331 658,331 664,331" fill="none" stroke="#5B7F3A" stroke-width="2.4" />
+<text x="436" y="150" fill="#8C3B2E">absolute:</text>
+<text x="436" y="166" fill="#8C3B2E">no pulse</text>
+<text x="436" y="182" fill="#8C3B2E">works</text>
+<text x="552" y="200" fill="#5B7F3A">relative: only a</text>
+<text x="552" y="216" fill="#5B7F3A">stronger pulse</text>
+<text x="552" y="232" fill="#5B7F3A">works</text>
+<text x="547" y="392" text-anchor="middle">interval between pulses (ms)</text>
+<text x="547" y="24" text-anchor="middle" font-weight="bold">strength needed for a second</text>
+<text x="547" y="40" text-anchor="middle" font-weight="bold">impulse (first threshold = 1)</text>
+</svg>

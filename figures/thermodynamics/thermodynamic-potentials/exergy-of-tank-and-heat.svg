@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 320" width="660" height="320" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<polyline points="75.6,54.7 77.0,66.3 78.5,77.3 80.1,87.6 81.8,97.4 83.5,106.6 85.4,115.3 87.4,123.5 89.5,131.2 91.7,138.5 94.0,145.4 96.5,152.0 99.2,158.1 102.0,163.9 104.9,169.4 108.1,174.6 111.4,179.5 114.9,184.1 118.6,188.5 122.6,192.6 126.7,196.5 131.2,200.1 135.9,203.6 140.8,206.9 146.1,209.9 151.7,212.8 157.6,215.6 163.8,218.2 170.5,220.6 177.5,223.0 184.9,225.1 192.8,227.2 201.1,229.1 210.0,231.0 219.3,232.7 229.2,234.4 239.8,235.9 250.9,237.4 262.7,238.7 275.1,240.0 288.4,241.3 75.6,241.3" fill="#2F5D7C" fill-opacity="0.25" stroke="none" stroke-width="0"/>
+<polyline points="75.6,241.3 288.4,241.3 288.4,262.0 75.6,262.0" fill="#B07A2A" fill-opacity="0.35" stroke="none" stroke-width="0"/>
+<polyline points="52.0,34.0 52.0,262.0 312.0,262.0" fill="none" stroke="#2b2724" stroke-width="1.0"/>
+<polyline points="75.6,262.0 75.6,266.0" fill="none" stroke="#2b2724" stroke-width="1.0"/>
+<text x="75.6" y="279.0" text-anchor="middle" fill="#2b2724" font-size="12">1</text>
+<polyline points="170.2,262.0 170.2,266.0" fill="none" stroke="#2b2724" stroke-width="1.0"/>
+<text x="170.2" y="279.0" text-anchor="middle" fill="#2b2724" font-size="12">5</text>
+<polyline points="288.4,262.0 288.4,266.0" fill="none" stroke="#2b2724" stroke-width="1.0"/>
+<text x="288.4" y="279.0" text-anchor="middle" fill="#2b2724" font-size="12">10</text>
+<polyline points="48.0,241.3 52.0,241.3" fill="none" stroke="#2b2724" stroke-width="1.0"/>
+<text x="45.0" y="245.3" text-anchor="end" fill="#2b2724" font-size="12">1</text>
+<polyline points="48.0,158.4 52.0,158.4" fill="none" stroke="#2b2724" stroke-width="1.0"/>
+<text x="45.0" y="162.4" text-anchor="end" fill="#2b2724" font-size="12">5</text>
+<polyline points="48.0,54.7 52.0,54.7" fill="none" stroke="#2b2724" stroke-width="1.0"/>
+<text x="45.0" y="58.7" text-anchor="end" fill="#2b2724" font-size="12">10</text>
+<text x="182.0" y="299.0" text-anchor="middle" fill="#2b2724" font-size="12">volume of the air (m³)</text>
+<text x="18.0" y="148.0" text-anchor="middle" fill="#2b2724" font-size="12" transform="rotate(-90 18.0 148.0)">pressure (bar)</text>
+<polyline points="75.6,262.0 75.6,54.7" fill="none" stroke="#2b2724" stroke-width="1"/>
+<polyline points="288.4,262.0 288.4,241.3" fill="none" stroke="#2b2724" stroke-width="1"/>
+<polyline points="52.0,241.3 312.0,241.3" fill="none" stroke="#B07A2A" stroke-width="1.5" stroke-dasharray="6 4"/>
+<polyline points="75.6,54.7 77.0,66.3 78.5,77.3 80.1,87.6 81.8,97.4 83.5,106.6 85.4,115.3 87.4,123.5 89.5,131.2 91.7,138.5 94.0,145.4 96.5,152.0 99.2,158.1 102.0,163.9 104.9,169.4 108.1,174.6 111.4,179.5 114.9,184.1 118.6,188.5 122.6,192.6 126.7,196.5 131.2,200.1 135.9,203.6 140.8,206.9 146.1,209.9 151.7,212.8 157.6,215.6 163.8,218.2 170.5,220.6 177.5,223.0 184.9,225.1 192.8,227.2 201.1,229.1 210.0,231.0 219.3,232.7 229.2,234.4 239.8,235.9 250.9,237.4 262.7,238.7 275.1,240.0 288.4,241.3" fill="none" stroke="#2F5D7C" stroke-width="2.2"/>
+<circle cx="75.6" cy="54.7" r="4.5" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="288.4" cy="241.3" r="4.5" fill="#fff" stroke="#2b2724" stroke-width="1.5"/>
+<text x="88.7" y="58.7" text-anchor="start" fill="#2b2724" font-size="12">full tank, 10 bar, 300 K</text>
+<text x="125.3" y="158.4" text-anchor="start" fill="#2F5D7C" font-size="12">useful work</text>
+<text x="125.3" y="174.4" text-anchor="start" fill="#2F5D7C" font-size="12">= exergy = 1.40 MJ</text>
+<text x="163.3" y="255.6" text-anchor="middle" fill="#2b2724" font-size="11">spent on the air: 0.90 MJ</text>
+<text x="294.4" y="227.3" text-anchor="end" fill="#2b2724" font-size="12">dead state</text>
+<text x="52.0" y="18.0" text-anchor="start" fill="#2b2724" font-size="12">Compressed air at constant temperature</text>
+<polyline points="402.0,34.0 402.0,262.0 645.0,262.0" fill="none" stroke="#2b2724" stroke-width="1.0"/>
+<polyline points="402.0,262.0 402.0,266.0" fill="none" stroke="#2b2724" stroke-width="1.0"/>
+<text x="402.0" y="279.0" text-anchor="middle" fill="#2b2724" font-size="12">300</text>
+<polyline points="471.4,262.0 471.4,266.0" fill="none" stroke="#2b2724" stroke-width="1.0"/>
+<text x="471.4" y="279.0" text-anchor="middle" fill="#2b2724" font-size="12">500</text>
+<polyline points="540.9,262.0 540.9,266.0" fill="none" stroke="#2b2724" stroke-width="1.0"/>
+<text x="540.9" y="279.0" text-anchor="middle" fill="#2b2724" font-size="12">700</text>
+<polyline points="610.3,262.0 610.3,266.0" fill="none" stroke="#2b2724" stroke-width="1.0"/>
+<text x="610.3" y="279.0" text-anchor="middle" fill="#2b2724" font-size="12">900</text>
+<polyline points="398.0,262.0 402.0,262.0" fill="none" stroke="#2b2724" stroke-width="1.0"/>
+<text x="395.0" y="266.0" text-anchor="end" fill="#2b2724" font-size="12">0</text>
+<polyline points="398.0,205.0 402.0,205.0" fill="none" stroke="#2b2724" stroke-width="1.0"/>
+<text x="395.0" y="209.0" text-anchor="end" fill="#2b2724" font-size="12">0.2</text>
+<polyline points="398.0,148.0 402.0,148.0" fill="none" stroke="#2b2724" stroke-width="1.0"/>
+<text x="395.0" y="152.0" text-anchor="end" fill="#2b2724" font-size="12">0.4</text>
+<polyline points="398.0,91.0 402.0,91.0" fill="none" stroke="#2b2724" stroke-width="1.0"/>
+<text x="395.0" y="95.0" text-anchor="end" fill="#2b2724" font-size="12">0.6</text>
+<polyline points="398.0,34.0 402.0,34.0" fill="none" stroke="#2b2724" stroke-width="1.0"/>
+<text x="395.0" y="38.0" text-anchor="end" fill="#2b2724" font-size="12">0.8</text>
+<text x="523.5" y="299.0" text-anchor="middle" fill="#2b2724" font-size="12">temperature T (K)</text>
+<text x="368.0" y="148.0" text-anchor="middle" fill="#2b2724" font-size="12" transform="rotate(-90 368.0 148.0)">exergy / energy</text>
+<polyline points="402.0,262.0 408.9,244.2 415.9,228.5 422.8,214.5 429.8,202.0 436.7,190.8 443.7,180.6 450.6,171.3 457.5,162.9 464.5,155.1 471.4,148.0 478.4,141.4 485.3,135.3 492.3,129.7 499.2,124.4 506.1,119.5 513.1,114.9 520.0,110.6 527.0,106.5 533.9,102.7 540.9,99.1 547.8,95.8 554.7,92.5 561.7,89.5 568.6,86.6 575.6,83.9 582.5,81.3 589.5,78.8 596.4,76.4 603.3,74.2 610.3,72.0 617.2,69.9 624.2,68.0 631.1,66.1 638.1,64.2 645.0,62.5" fill="none" stroke="#8C3B2E" stroke-width="2.2"/>
+<polyline points="402.0,262.0 408.9,252.9 415.9,244.5 422.8,236.8 429.8,229.6 436.7,223.0 443.7,216.7 450.6,210.9 457.5,205.4 464.5,200.3 471.4,195.4 478.4,190.8 485.3,186.4 492.3,182.3 499.2,178.3 506.1,174.5 513.1,171.0 520.0,167.5 527.0,164.3 533.9,161.1 540.9,158.1 547.8,155.2 554.7,152.4 561.7,149.8 568.6,147.2 575.6,144.7 582.5,142.3 589.5,140.0 596.4,137.8 603.3,135.6 610.3,133.6 617.2,131.5 624.2,129.6 631.1,127.7 638.1,125.8 645.0,124.1" fill="none" stroke="#5B7F3A" stroke-width="2.2" stroke-dasharray="7 4"/>
+<circle cx="506.1" cy="119.5" r="4.5" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<circle cx="412.4" cy="236.1" r="4.5" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<circle cx="419.4" cy="240.6" r="4.5" fill="#fff" stroke="#5B7F3A" stroke-width="1.5"/>
+<text x="500.1" y="109.5" text-anchor="end" fill="#8C3B2E" font-size="12">fixed source</text>
+<text x="645.0" y="192.1" text-anchor="end" fill="#5B7F3A" font-size="12">body cooling to 300 K</text>
+<text x="402.0" y="18.0" text-anchor="start" fill="#2b2724" font-size="12">Heat, environment at 300 K</text>
+</svg>

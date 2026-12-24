@@ -4,6 +4,7 @@ title: "Dosimetry"
 summary: "Quantities and methods for measuring the energy that ionizing radiation deposits in matter and tissue."
 prerequisites: []
 tags: [medical-physics, dosimetry, ionizing-radiation, absorbed-dose, radiation-protection]
+aliases: [dosimetria]
 references:
   - title: "Absorbed dose"
     author: "Wikipedia contributors"
@@ -112,4 +113,4 @@ This page explains physics and is not medical advice: decisions about medical ex
 
 ## Connections
 
-This page needs no prerequisites; it uses the specific heat from thermodynamics and the idea of collected *electric charge*. Later pages build on it: *radiation protection* turns effective dose into limits and shielding, *photon radiotherapy* plans absorbed dose to tumours, and *X-ray imaging and CT* weighs image quality against the dose to the patient.
+This page needs no prerequisites; it uses the specific heat from thermodynamics and the idea of collected [electric charge](../../electromagnetism/electrostatics-in-vacuum/electric-charge.md). Later pages build on it: [radiation protection](radiation-protection.md) turns effective dose into limits and shielding, *photon radiotherapy* plans absorbed dose to tumours, and *X-ray imaging and CT* weighs image quality against the dose to the patient.

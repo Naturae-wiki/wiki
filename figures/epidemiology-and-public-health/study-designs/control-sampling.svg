@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" width="680" height="400" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724" stroke-linejoin="round">
+<text x="230" y="26" text-anchor="middle" font-weight="bold" font-size="13">Percentage exposed</text>
+<text x="550" y="26" text-anchor="middle" font-weight="bold" font-size="13">Controls drawn from</text>
+<path d="M70 50V330H390" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M65 330h5" fill="none" stroke="#2b2724" stroke-width="1.2"/>
+<text x="61" y="334" text-anchor="end">0 %</text>
+<path d="M65 268h5" fill="none" stroke="#2b2724" stroke-width="1.2"/>
+<text x="61" y="272" text-anchor="end">10 %</text>
+<path d="M65 206h5" fill="none" stroke="#2b2724" stroke-width="1.2"/>
+<text x="61" y="210" text-anchor="end">20 %</text>
+<path d="M65 143h5" fill="none" stroke="#2b2724" stroke-width="1.2"/>
+<text x="61" y="147" text-anchor="end">30 %</text>
+<path d="M65 81h5" fill="none" stroke="#2b2724" stroke-width="1.2"/>
+<text x="61" y="85" text-anchor="end">40 %</text>
+<path d="M70 330v5" fill="none" stroke="#2b2724" stroke-width="1.2"/>
+<text x="70" y="349" text-anchor="middle">0</text>
+<path d="M134 330v5" fill="none" stroke="#2b2724" stroke-width="1.2"/>
+<text x="134" y="349" text-anchor="middle">2</text>
+<path d="M198 330v5" fill="none" stroke="#2b2724" stroke-width="1.2"/>
+<text x="198" y="349" text-anchor="middle">4</text>
+<path d="M262 330v5" fill="none" stroke="#2b2724" stroke-width="1.2"/>
+<text x="262" y="349" text-anchor="middle">6</text>
+<path d="M326 330v5" fill="none" stroke="#2b2724" stroke-width="1.2"/>
+<text x="326" y="349" text-anchor="middle">8</text>
+<path d="M390 330v5" fill="none" stroke="#2b2724" stroke-width="1.2"/>
+<text x="390" y="349" text-anchor="middle">10</text>
+<text x="230" y="370" text-anchor="middle">years since the start</text>
+<path d="M70 91H390" fill="none" stroke="#8C3B2E" stroke-width="2.5"/>
+<text x="230" y="81" text-anchor="middle" fill="#8C3B2E">all cases of the 10 years: 38.4 %</text>
+<path d="M70 206L102 209L134 213L166 217L198 221L230 224L262 228L294 231L326 234L358 238L390 241" fill="none" stroke="#2F5D7C" stroke-width="2.5"/>
+<text x="83" y="190" fill="#2F5D7C">people still free of the disease</text>
+<path d="M70 223H390" fill="none" stroke="#5B7F3A" stroke-width="1.8" stroke-dasharray="6 4"/>
+<circle cx="70" cy="206" r="6" fill="#B07A2A" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="384" y="235" width="12" height="12" fill="#2F5D7C" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="428" cy="126" r="6" fill="#B07A2A" stroke="#2b2724" stroke-width="1.5"/>
+<text x="448" y="130" fill="#B07A2A" font-weight="bold">everyone at the start</text>
+<text x="448" y="147">20.0 % exposed; study gives 2.49,</text>
+<text x="448" y="163">the risk ratio</text>
+<path d="M416 201h24" fill="none" stroke="#5B7F3A" stroke-width="1.8" stroke-dasharray="6 4"/>
+<text x="448" y="205" fill="#5B7F3A" font-weight="bold">people at risk over time</text>
+<text x="448" y="222">17.2 % exposed; study gives 3.00,</text>
+<text x="448" y="238">the rate ratio</text>
+<rect x="422" y="270" width="12" height="12" fill="#2F5D7C" stroke="#2b2724" stroke-width="1.5"/>
+<text x="448" y="280" fill="#2F5D7C" font-weight="bold">those still well at the end</text>
+<text x="448" y="297">14.4 % exposed; study gives 3.71,</text>
+<text x="448" y="313">the odds ratio of the risks</text>
+</svg>

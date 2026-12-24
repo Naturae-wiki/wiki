@@ -1,0 +1,72 @@
+area: information-theory
+title: "Information theory"
+sections:
+  - id: information-theory/information-and-entropy
+    title: "Information and entropy"
+    pages:
+      - id: information-theory/information-and-entropy/shannon-entropy
+        title: "Shannon entropy"
+        summary: "The average uncertainty of a random variable in bits, and why it takes the form it does."
+        prerequisites: [probability-and-statistics/probability/random-variables]
+      - id: information-theory/information-and-entropy/mutual-information
+        title: "Joint entropy and mutual information"
+        summary: "How much one variable tells about another, from conditional and joint entropies."
+        prerequisites: [information-theory/information-and-entropy/shannon-entropy]
+      - id: information-theory/information-and-entropy/relative-entropy
+        title: "Relative entropy"
+        summary: "The cost in bits of using the wrong distribution, its positivity and its link to cross-entropy."
+        prerequisites: [information-theory/information-and-entropy/shannon-entropy]
+      - id: information-theory/information-and-entropy/kolmogorov-complexity
+        title: "Kolmogorov complexity"
+        summary: "The length of the shortest program that prints a string, a definition of randomness that no program can compute."
+        prerequisites: [information-theory/information-and-entropy/shannon-entropy, theory-of-computation/computability/halting-problem]
+  - id: information-theory/source-coding
+    title: "Source coding"
+    pages:
+      - id: information-theory/source-coding/prefix-codes
+        title: "Prefix codes and the Kraft inequality"
+        summary: "Codes that can be decoded without separators, and the limit on how short their words can be."
+        prerequisites: [information-theory/information-and-entropy/shannon-entropy, discrete-mathematics/graph-theory/trees]
+      - id: information-theory/source-coding/source-coding-theorem
+        title: "Source coding theorem"
+        summary: "Entropy is the limit to lossless compression, proved with typical sequences."
+        prerequisites: [information-theory/source-coding/prefix-codes]
+      - id: information-theory/source-coding/huffman-coding
+        title: "Huffman coding"
+        summary: "Building the optimal prefix code by merging the two least probable symbols."
+        prerequisites: [information-theory/source-coding/prefix-codes, algorithms-and-data-structures/design-techniques/greedy-algorithms, algorithms-and-data-structures/data-structures/heaps-and-priority-queues]
+      - id: information-theory/source-coding/arithmetic-coding
+        title: "Arithmetic coding"
+        summary: "Encoding a whole message as an interval of numbers, so that its length approaches the entropy."
+        prerequisites: [information-theory/source-coding/source-coding-theorem]
+      - id: information-theory/source-coding/dictionary-compression
+        title: "Dictionary compression"
+        summary: "Replacing repeated strings with references to earlier ones, the Lempel-Ziv family behind common file formats."
+        prerequisites: [information-theory/source-coding/source-coding-theorem, algorithms-and-data-structures/data-structures/tries]
+      - id: information-theory/source-coding/lossy-compression
+        title: "Lossy compression"
+        summary: "Discarding what matters least, from rate-distortion theory to transform coding of images and sound."
+        prerequisites: [information-theory/source-coding/source-coding-theorem, analysis/fourier-analysis-and-transforms/fourier-transform]
+  - id: information-theory/channel-coding
+    title: "Channel coding"
+    pages:
+      - id: information-theory/channel-coding/channel-capacity
+        title: "Channel capacity"
+        summary: "The highest rate at which a noisy channel can carry information with vanishing error."
+        prerequisites: [information-theory/information-and-entropy/mutual-information]
+      - id: information-theory/channel-coding/hamming-distance-and-error-correction
+        title: "Hamming distance and error correction"
+        summary: "How the distance between codewords sets the number of errors a code can detect and correct."
+        prerequisites: [discrete-mathematics/logic-and-proof/propositional-logic, discrete-mathematics/combinatorics/permutations-and-combinations]
+      - id: information-theory/channel-coding/linear-codes-and-hamming-codes
+        title: "Linear codes and Hamming codes"
+        summary: "Codes that are vector spaces over the bits, with parity checks and syndromes that locate a single error."
+        prerequisites: [information-theory/channel-coding/hamming-distance-and-error-correction, discrete-mathematics/number-theory/modular-arithmetic, algebra/linear-algebra/vector-spaces]
+      - id: information-theory/channel-coding/cyclic-redundancy-check
+        title: "Cyclic redundancy check"
+        summary: "Detecting transmission errors with the remainder of a polynomial division over the bits."
+        prerequisites: [information-theory/channel-coding/linear-codes-and-hamming-codes]
+      - id: information-theory/channel-coding/reed-solomon-codes
+        title: "Reed-Solomon codes"
+        summary: "Codes made of polynomial values over a finite field, which correct bursts of errors on discs and in QR codes."
+        prerequisites: [information-theory/channel-coding/hamming-distance-and-error-correction, discrete-mathematics/number-theory/finite-fields]

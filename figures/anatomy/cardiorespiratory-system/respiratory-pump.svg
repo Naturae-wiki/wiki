@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 450" width="680" height="450" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L8 4 L0 8 Z" fill="#2b2724"/></marker></defs>
+<rect width="680" height="450" fill="#fff"/>
+<text x="10" y="18" text-anchor="start" fill="#2b2724" font-weight="bold">Front section</text>
+<path d="M162 56 Q92 78 74 160 Q58 250 62 340 L78 340 Q76 316 80 290 Q88 196 134 190 Q168 192 186 232 Q196 238 206 236 Q222 204 256 204 Q296 212 304 296 Q308 318 306 340 L322 340 Q326 250 310 160 Q292 78 222 56 Q206 70 192 70 Q178 70 162 56 Z" fill="#eef3f6" stroke="none" stroke-width="0"/>
+<ellipse cx="112" cy="84" rx="5" ry="10" fill="#e9dcc3" stroke="#2b2724" transform="rotate(12 112 84)"/>
+<ellipse cx="272" cy="84" rx="5" ry="10" fill="#e9dcc3" stroke="#2b2724" transform="rotate(-12 272 84)"/>
+<ellipse cx="88" cy="118" rx="5" ry="10" fill="#e9dcc3" stroke="#2b2724" transform="rotate(12 88 118)"/>
+<ellipse cx="296" cy="118" rx="5" ry="10" fill="#e9dcc3" stroke="#2b2724" transform="rotate(-12 296 118)"/>
+<ellipse cx="75" cy="152" rx="5" ry="10" fill="#e9dcc3" stroke="#2b2724" transform="rotate(12 75 152)"/>
+<ellipse cx="309" cy="152" rx="5" ry="10" fill="#e9dcc3" stroke="#2b2724" transform="rotate(-12 309 152)"/>
+<ellipse cx="68" cy="186" rx="5" ry="10" fill="#e9dcc3" stroke="#2b2724" transform="rotate(12 68 186)"/>
+<ellipse cx="316" cy="186" rx="5" ry="10" fill="#e9dcc3" stroke="#2b2724" transform="rotate(-12 316 186)"/>
+<ellipse cx="64" cy="220" rx="5" ry="10" fill="#e9dcc3" stroke="#2b2724" transform="rotate(12 64 220)"/>
+<ellipse cx="320" cy="220" rx="5" ry="10" fill="#e9dcc3" stroke="#2b2724" transform="rotate(-12 320 220)"/>
+<ellipse cx="61" cy="254" rx="5" ry="10" fill="#e9dcc3" stroke="#2b2724" transform="rotate(12 61 254)"/>
+<ellipse cx="323" cy="254" rx="5" ry="10" fill="#e9dcc3" stroke="#2b2724" transform="rotate(-12 323 254)"/>
+<ellipse cx="60" cy="288" rx="5" ry="10" fill="#e9dcc3" stroke="#2b2724" transform="rotate(12 60 288)"/>
+<ellipse cx="324" cy="288" rx="5" ry="10" fill="#e9dcc3" stroke="#2b2724" transform="rotate(-12 324 288)"/>
+<ellipse cx="60" cy="322" rx="5" ry="10" fill="#e9dcc3" stroke="#2b2724" transform="rotate(12 60 322)"/>
+<ellipse cx="324" cy="322" rx="5" ry="10" fill="#e9dcc3" stroke="#2b2724" transform="rotate(-12 324 322)"/>
+<path d="M176 128 Q206 112 224 134 Q252 172 244 206 Q216 222 190 222 Q166 172 176 128 Z" fill="#f1dfda" stroke="#8C3B2E" stroke-width="1.2"/>
+<text x="208" y="176" text-anchor="middle" fill="#8C3B2E">heart</text>
+<text x="122" y="146" text-anchor="middle" fill="#2F5D7C">right</text>
+<text x="122" y="160" text-anchor="middle" fill="#2F5D7C">lung</text>
+<text x="276" y="146" text-anchor="middle" fill="#2F5D7C">left</text>
+<text x="276" y="160" text-anchor="middle" fill="#2F5D7C">lung</text>
+<path d="M70 338 Q74 316 78 290 Q88 196 134 190 Q168 192 186 230 Q196 238 208 234 Q224 204 256 204 Q296 212 304 296 Q310 320 314 338" fill="none" stroke="#8C3B2E" stroke-width="3"/>
+<path d="M70 338 Q78 326 86 306 Q98 232 138 226 Q170 228 188 254 Q198 260 210 256 Q226 238 254 238 Q286 244 296 308 Q304 326 314 338" fill="none" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="6 4"/>
+<path d="M136 196 V218" fill="none" stroke="#2b2724" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M256 210 V230" fill="none" stroke="#2b2724" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="136" y="262" text-anchor="middle" fill="#7d746c">liver</text>
+<text x="252" y="270" text-anchor="middle" fill="#7d746c">stomach</text>
+<path d="M44 250 V330" fill="none" stroke="#2b2724" stroke-width="1.2" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="10" y="364" text-anchor="start" fill="#2b2724">Arrow at the left: zone where the diaphragm</text>
+<text x="10" y="379" text-anchor="start" fill="#2b2724">lies against the ribs; it shortens on breathing in.</text>
+<path d="M12 397 H40" fill="none" stroke="#8C3B2E" stroke-width="3"/>
+<text x="46" y="401" text-anchor="start" fill="#2b2724">diaphragm, end of a breath out</text>
+<path d="M12 415 H40" fill="none" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="46" y="419" text-anchor="start" fill="#2b2724">end of a breath in</text>
+<text x="10" y="440" text-anchor="start" fill="#2b2724">Movements are exaggerated.</text>
+<text x="400" y="18" text-anchor="start" fill="#2b2724" font-weight="bold">Side view: ribs swing up</text>
+<path d="M620 34 V206" fill="none" stroke="#b8aea2" stroke-width="9"/>
+<text x="636" y="60" text-anchor="start" fill="#2b2724">spine</text>
+<path d="M616 52 L495 122" fill="none" stroke="#2b2724" stroke-width="3"/>
+<path d="M616 52 L482 93" fill="none" stroke="#B07A2A" stroke-width="2.5" stroke-dasharray="6 4"/>
+<path d="M616 82 L490 154" fill="none" stroke="#2b2724" stroke-width="3"/>
+<path d="M616 82 L477 124" fill="none" stroke="#B07A2A" stroke-width="2.5" stroke-dasharray="6 4"/>
+<path d="M616 112 L486 187" fill="none" stroke="#2b2724" stroke-width="3"/>
+<path d="M616 112 L473 156" fill="none" stroke="#B07A2A" stroke-width="2.5" stroke-dasharray="6 4"/>
+<path d="M616 142 L482 220" fill="none" stroke="#2b2724" stroke-width="3"/>
+<path d="M616 142 L468 187" fill="none" stroke="#B07A2A" stroke-width="2.5" stroke-dasharray="6 4"/>
+<path d="M489 118 L476 224" fill="none" stroke="#2b2724" stroke-width="5"/>
+<path d="M476 89 L462 191" fill="none" stroke="#B07A2A" stroke-width="5" stroke-dasharray="6 4"/>
+<path d="M470 226 L458 196" fill="none" stroke="#2b2724" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="400" y="240" text-anchor="start" fill="#2b2724">sternum moves up and forwards</text>
+<text x="400" y="272" text-anchor="start" fill="#2b2724" font-weight="bold">Why the pull raises both ribs</text>
+<path d="M620 284 V420" fill="none" stroke="#b8aea2" stroke-width="9"/>
+<path d="M616 296 L432 342" fill="none" stroke="#2b2724" stroke-width="4"/>
+<path d="M616 356 L432 402" fill="none" stroke="#2b2724" stroke-width="4"/>
+<path d="M558 311 L490 387" fill="none" stroke="#8C3B2E" stroke-width="3.5"/>
+<text x="508" y="356" text-anchor="end" fill="#8C3B2E">fibre</text>
+<path d="M612 287 L558 301" fill="none" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="590" y="288" text-anchor="middle" fill="#2F5D7C" font-weight="bold">a</text>
+<path d="M612 367 L490 397" fill="none" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="552" y="398" text-anchor="middle" fill="#2F5D7C" font-weight="bold">b</text>
+<text x="400" y="440" text-anchor="start" fill="#2b2724">b is longer than a: net turn is upwards</text>
+</svg>

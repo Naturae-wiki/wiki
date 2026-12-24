@@ -1,0 +1,202 @@
+area: organic-chemistry
+title: "Organic chemistry"
+sections:
+  - id: organic-chemistry/structure-of-organic-molecules
+    title: "Structure of organic molecules"
+    pages:
+      - id: organic-chemistry/structure-of-organic-molecules/organic-molecules-and-functional-groups
+        title: "Organic molecules and functional groups"
+        summary: "Why carbon forms so many compounds, how to draw them with skeletal formulas, and the functional groups that decide their reactions."
+        prerequisites: [general-chemistry/chemical-bonding/valence-bond-theory-and-hybridisation]
+      - id: organic-chemistry/structure-of-organic-molecules/nomenclature-of-organic-compounds
+        title: "Nomenclature of organic compounds"
+        summary: "The systematic rules that turn a structure into a name and back, with parent chain, locants, prefixes and suffixes."
+        prerequisites: [organic-chemistry/structure-of-organic-molecules/organic-molecules-and-functional-groups]
+      - id: organic-chemistry/structure-of-organic-molecules/structural-isomerism
+        title: "Structural isomerism"
+        summary: "Compounds with the same molecular formula but different connectivity, degrees of unsaturation, and tautomers."
+        prerequisites: [organic-chemistry/structure-of-organic-molecules/organic-molecules-and-functional-groups, general-chemistry/atoms-and-amounts/empirical-and-molecular-formulas]
+      - id: organic-chemistry/structure-of-organic-molecules/conformations-of-alkanes
+        title: "Conformations of alkanes"
+        summary: "Rotation about carbon-carbon single bonds, Newman projections, staggered and eclipsed forms, and the energy profile of butane."
+        prerequisites: [organic-chemistry/structure-of-organic-molecules/organic-molecules-and-functional-groups]
+      - id: organic-chemistry/structure-of-organic-molecules/cycloalkanes-and-ring-strain
+        title: "Cycloalkanes and ring strain"
+        summary: "Angle and torsional strain in small rings, the chair form of cyclohexane, and axial and equatorial substituents."
+        prerequisites: [organic-chemistry/structure-of-organic-molecules/conformations-of-alkanes]
+      - id: organic-chemistry/structure-of-organic-molecules/chirality-and-enantiomers
+        title: "Chirality and enantiomers"
+        summary: "Molecules that differ from their mirror image, stereocentres, the R and S descriptors, optical activity and racemic mixtures."
+        prerequisites: [organic-chemistry/structure-of-organic-molecules/organic-molecules-and-functional-groups]
+      - id: organic-chemistry/structure-of-organic-molecules/diastereomers-and-geometric-isomers
+        title: "Diastereomers and geometric isomers"
+        summary: "Stereoisomers that are not mirror images, meso compounds, E and Z alkenes, and why diastereomers can be separated."
+        prerequisites: [organic-chemistry/structure-of-organic-molecules/chirality-and-enantiomers]
+      - id: organic-chemistry/structure-of-organic-molecules/electronic-effects-in-organic-molecules
+        title: "Inductive and resonance effects"
+        summary: "How substituents push or pull electron density through sigma bonds and conjugation, and how this changes stability and reactivity."
+        prerequisites: [organic-chemistry/structure-of-organic-molecules/organic-molecules-and-functional-groups, general-chemistry/chemical-bonding/formal-charge-and-resonance]
+      - id: organic-chemistry/structure-of-organic-molecules/acidity-of-organic-compounds
+        title: "Acidity of organic compounds"
+        summary: "The acidity scale from alkanes to carboxylic acids, explained by the stability of the conjugate base, and how to predict proton transfers."
+        prerequisites: [organic-chemistry/structure-of-organic-molecules/electronic-effects-in-organic-molecules, general-chemistry/equilibrium-acids-and-bases/acid-strength-and-molecular-structure]
+      - id: organic-chemistry/structure-of-organic-molecules/aromaticity
+        title: "Aromaticity"
+        summary: "The special stability of cyclic, planar, conjugated systems with 4n + 2 pi electrons, with benzene, aromatic ions and antiaromatic rings."
+        prerequisites: [organic-chemistry/structure-of-organic-molecules/electronic-effects-in-organic-molecules]
+      - id: organic-chemistry/structure-of-organic-molecules/heterocyclic-compounds
+        title: "Heterocyclic compounds"
+        summary: "Aromatic rings with nitrogen, oxygen or sulfur, such as pyridine, pyrrole and imidazole, and how the lone pair decides their basicity and reactivity."
+        prerequisites: [organic-chemistry/structure-of-organic-molecules/aromaticity, organic-chemistry/structure-of-organic-molecules/acidity-of-organic-compounds]
+
+  - id: organic-chemistry/reaction-mechanisms
+    title: "Reaction mechanisms"
+    pages:
+      - id: organic-chemistry/reaction-mechanisms/nucleophiles-electrophiles-and-curved-arrows
+        title: "Nucleophiles, electrophiles and curved arrows"
+        summary: "The language of organic mechanisms, with electron-rich and electron-poor sites and arrows that follow electron pairs."
+        prerequisites: [organic-chemistry/structure-of-organic-molecules/electronic-effects-in-organic-molecules, physical-chemistry/chemical-kinetics/elementary-reactions-and-mechanisms, general-chemistry/equilibrium-acids-and-bases/lewis-acids-and-bases]
+      - id: organic-chemistry/reaction-mechanisms/carbocations-carbanions-and-radicals
+        title: "Carbocations, carbanions and radicals"
+        summary: "The short-lived carbon intermediates of organic reactions, their structures and stabilities, and the Hammond postulate."
+        prerequisites: [organic-chemistry/reaction-mechanisms/nucleophiles-electrophiles-and-curved-arrows, physical-chemistry/chemical-kinetics/transition-state-theory]
+      - id: organic-chemistry/reaction-mechanisms/sn2-reaction
+        title: "SN2 reaction"
+        summary: "One-step nucleophilic substitution with inversion at carbon, its second-order rate law, and the effects of substrate, nucleophile, leaving group and solvent."
+        prerequisites: [organic-chemistry/reaction-mechanisms/nucleophiles-electrophiles-and-curved-arrows, organic-chemistry/structure-of-organic-molecules/chirality-and-enantiomers]
+      - id: organic-chemistry/reaction-mechanisms/sn1-reaction
+        title: "SN1 reaction"
+        summary: "Nucleophilic substitution through a carbocation, its first-order rate law, loss of configuration, and rearrangements."
+        prerequisites: [organic-chemistry/reaction-mechanisms/sn2-reaction, organic-chemistry/reaction-mechanisms/carbocations-carbanions-and-radicals]
+      - id: organic-chemistry/reaction-mechanisms/elimination-reactions
+        title: "Elimination reactions"
+        summary: "The E1 and E2 routes to alkenes, anti-periplanar geometry, the Zaitsev and Hofmann products, and the competition with substitution."
+        prerequisites: [organic-chemistry/reaction-mechanisms/sn1-reaction, organic-chemistry/structure-of-organic-molecules/conformations-of-alkanes]
+      - id: organic-chemistry/reaction-mechanisms/electrophilic-addition-to-alkenes
+        title: "Electrophilic addition to alkenes"
+        summary: "Addition of hydrogen halides, water and halogens to the double bond, Markovnikov's rule explained by carbocation stability, and anti addition of bromine."
+        prerequisites: [organic-chemistry/reaction-mechanisms/carbocations-carbanions-and-radicals, organic-chemistry/structure-of-organic-molecules/diastereomers-and-geometric-isomers]
+      - id: organic-chemistry/reaction-mechanisms/hydrogenation-of-alkenes
+        title: "Hydrogenation of alkenes and alkynes"
+        summary: "Addition of hydrogen on a metal surface, its syn stereochemistry, partial reduction of alkynes, and heats of hydrogenation as a measure of stability."
+        prerequisites: [organic-chemistry/reaction-mechanisms/electrophilic-addition-to-alkenes, physical-chemistry/mixtures-and-interfaces/heterogeneous-catalysis]
+      - id: organic-chemistry/reaction-mechanisms/radical-halogenation-of-alkanes
+        title: "Radical halogenation of alkanes"
+        summary: "The chain mechanism of chlorination and bromination, and why bromine is far more selective than chlorine."
+        prerequisites: [organic-chemistry/reaction-mechanisms/carbocations-carbanions-and-radicals, physical-chemistry/chemical-kinetics/chain-reactions]
+      - id: organic-chemistry/reaction-mechanisms/conjugated-dienes
+        title: "Conjugated dienes"
+        summary: "The stability of conjugated double bonds, and 1,2 against 1,4 addition as a case of kinetic and thermodynamic control."
+        prerequisites: [organic-chemistry/reaction-mechanisms/electrophilic-addition-to-alkenes]
+      - id: organic-chemistry/reaction-mechanisms/pericyclic-reactions
+        title: "Pericyclic reactions"
+        summary: "Concerted reactions through a cyclic transition state, frontier orbitals, and the Woodward-Hoffmann rules for electrocyclic and cycloaddition reactions."
+        prerequisites: [organic-chemistry/reaction-mechanisms/conjugated-dienes, physical-chemistry/quantum-chemistry/huckel-method]
+      - id: organic-chemistry/reaction-mechanisms/diels-alder-reaction
+        title: "Diels-Alder reaction"
+        summary: "The cycloaddition of a diene and a dienophile to a six-membered ring, its stereospecificity, the endo rule and regiochemistry."
+        prerequisites: [organic-chemistry/reaction-mechanisms/conjugated-dienes, organic-chemistry/structure-of-organic-molecules/diastereomers-and-geometric-isomers]
+      - id: organic-chemistry/reaction-mechanisms/electrophilic-aromatic-substitution
+        title: "Electrophilic aromatic substitution"
+        summary: "Why benzene substitutes instead of adding, the arenium ion mechanism, and the effect of substituents on rate and position."
+        prerequisites: [organic-chemistry/structure-of-organic-molecules/aromaticity, organic-chemistry/reaction-mechanisms/carbocations-carbanions-and-radicals]
+      - id: organic-chemistry/reaction-mechanisms/nucleophilic-aromatic-substitution
+        title: "Nucleophilic aromatic substitution"
+        summary: "Displacement of a leaving group from electron-poor rings by addition and elimination, and the benzyne route."
+        prerequisites: [organic-chemistry/reaction-mechanisms/electrophilic-aromatic-substitution, organic-chemistry/reaction-mechanisms/sn2-reaction]
+      - id: organic-chemistry/reaction-mechanisms/linear-free-energy-relationships
+        title: "Linear free-energy relationships"
+        summary: "The Hammett equation, substituent and reaction constants, and what the slope of a Hammett plot says about a transition state."
+        prerequisites: [organic-chemistry/reaction-mechanisms/electrophilic-aromatic-substitution, organic-chemistry/structure-of-organic-molecules/acidity-of-organic-compounds]
+
+  - id: organic-chemistry/functional-group-chemistry
+    title: "Functional-group chemistry"
+    pages:
+      - id: organic-chemistry/functional-group-chemistry/alcohols-and-phenols
+        title: "Alcohols and phenols"
+        summary: "Structure, hydrogen bonding and acidity of the hydroxyl group, and its conversion by oxidation, dehydration and substitution."
+        prerequisites: [organic-chemistry/reaction-mechanisms/elimination-reactions, organic-chemistry/structure-of-organic-molecules/acidity-of-organic-compounds, general-chemistry/chemical-bonding/hydrogen-bonding]
+      - id: organic-chemistry/functional-group-chemistry/ethers-and-epoxides
+        title: "Ethers and epoxides"
+        summary: "The low reactivity of ethers, their formation by substitution, and the ring opening of strained epoxides in acid and in base."
+        prerequisites: [organic-chemistry/functional-group-chemistry/alcohols-and-phenols, organic-chemistry/structure-of-organic-molecules/cycloalkanes-and-ring-strain]
+      - id: organic-chemistry/functional-group-chemistry/amines
+        title: "Amines"
+        summary: "Structure and inversion of nitrogen, basicity of alkyl and aryl amines, and their behaviour as nucleophiles."
+        prerequisites: [organic-chemistry/reaction-mechanisms/sn2-reaction, organic-chemistry/structure-of-organic-molecules/acidity-of-organic-compounds]
+      - id: organic-chemistry/functional-group-chemistry/carbonyl-group-and-nucleophilic-addition
+        title: "Carbonyl group and nucleophilic addition"
+        summary: "The polar C=O bond of aldehydes and ketones, addition of nucleophiles through a tetrahedral intermediate, and trends in reactivity."
+        prerequisites: [organic-chemistry/reaction-mechanisms/nucleophiles-electrophiles-and-curved-arrows, organic-chemistry/functional-group-chemistry/alcohols-and-phenols]
+      - id: organic-chemistry/functional-group-chemistry/acetals-and-imines
+        title: "Acetals and imines"
+        summary: "Reversible reactions of aldehydes and ketones with alcohols and amines, their acid catalysis and how the equilibrium is driven."
+        prerequisites: [organic-chemistry/functional-group-chemistry/carbonyl-group-and-nucleophilic-addition, organic-chemistry/functional-group-chemistry/amines, general-chemistry/equilibrium-acids-and-bases/le-chateliers-principle]
+      - id: organic-chemistry/functional-group-chemistry/organic-oxidations-and-reductions
+        title: "Oxidation and reduction in organic chemistry"
+        summary: "Oxidation levels of carbon, and the reagents that move between alcohols, carbonyl compounds and carboxylic acids."
+        prerequisites: [organic-chemistry/functional-group-chemistry/carbonyl-group-and-nucleophilic-addition, general-chemistry/chemical-reactions/oxidation-numbers]
+      - id: organic-chemistry/functional-group-chemistry/organomagnesium-and-organolithium-compounds
+        title: "Organomagnesium and organolithium compounds"
+        summary: "Carbon bound to an electropositive metal as a strong nucleophile and base, and carbon-carbon bond formation with carbonyl compounds."
+        prerequisites: [organic-chemistry/functional-group-chemistry/carbonyl-group-and-nucleophilic-addition]
+      - id: organic-chemistry/functional-group-chemistry/wittig-reaction
+        title: "Wittig reaction"
+        summary: "Making an alkene at a defined position from a carbonyl compound and a phosphorus ylide, with its mechanism and stereochemistry."
+        prerequisites: [organic-chemistry/functional-group-chemistry/carbonyl-group-and-nucleophilic-addition, organic-chemistry/structure-of-organic-molecules/diastereomers-and-geometric-isomers]
+      - id: organic-chemistry/functional-group-chemistry/carboxylic-acids
+        title: "Carboxylic acids"
+        summary: "Structure, dimers and acidity of the carboxyl group, effects of substituents, and an overview of its derivatives."
+        prerequisites: [organic-chemistry/structure-of-organic-molecules/acidity-of-organic-compounds, organic-chemistry/functional-group-chemistry/carbonyl-group-and-nucleophilic-addition]
+      - id: organic-chemistry/functional-group-chemistry/nucleophilic-acyl-substitution
+        title: "Nucleophilic acyl substitution"
+        summary: "Interconversion of acyl chlorides, anhydrides, esters and amides, their order of reactivity, and ester formation and hydrolysis."
+        prerequisites: [organic-chemistry/functional-group-chemistry/carboxylic-acids]
+      - id: organic-chemistry/functional-group-chemistry/enols-and-enolates
+        title: "Enols and enolates"
+        summary: "Keto-enol tautomerism, acidity next to a carbonyl group, and enolates as carbon nucleophiles in halogenation and alkylation."
+        prerequisites: [organic-chemistry/functional-group-chemistry/carbonyl-group-and-nucleophilic-addition, organic-chemistry/structure-of-organic-molecules/structural-isomerism]
+      - id: organic-chemistry/functional-group-chemistry/aldol-reaction
+        title: "Aldol reaction"
+        summary: "Addition of an enolate to an aldehyde or ketone, loss of water to give conjugated products, and crossed and intramolecular versions."
+        prerequisites: [organic-chemistry/functional-group-chemistry/enols-and-enolates]
+      - id: organic-chemistry/functional-group-chemistry/claisen-condensation-and-michael-addition
+        title: "Claisen condensation and Michael addition"
+        summary: "Enolates attacking esters and conjugated carbonyl compounds, two routes to dicarbonyl compounds and to larger carbon skeletons."
+        prerequisites: [organic-chemistry/functional-group-chemistry/aldol-reaction, organic-chemistry/functional-group-chemistry/nucleophilic-acyl-substitution]
+
+  - id: organic-chemistry/synthesis-and-polymers
+    title: "Synthesis and polymers"
+    pages:
+      - id: organic-chemistry/synthesis-and-polymers/retrosynthetic-analysis
+        title: "Retrosynthetic analysis"
+        summary: "Planning a synthesis backwards from the target by disconnecting bonds into synthons, and judging routes by yield and selectivity."
+        prerequisites: [organic-chemistry/functional-group-chemistry/aldol-reaction, organic-chemistry/functional-group-chemistry/organomagnesium-and-organolithium-compounds]
+      - id: organic-chemistry/synthesis-and-polymers/protecting-groups
+        title: "Protecting groups"
+        summary: "Masking a reactive group while another reacts, what makes a good protecting group, and orthogonal protection."
+        prerequisites: [organic-chemistry/functional-group-chemistry/acetals-and-imines, organic-chemistry/functional-group-chemistry/nucleophilic-acyl-substitution]
+      - id: organic-chemistry/synthesis-and-polymers/asymmetric-synthesis
+        title: "Asymmetric synthesis"
+        summary: "Making one enantiomer in excess with chiral auxiliaries or catalysts, enantiomeric excess and the energy difference it needs."
+        prerequisites: [organic-chemistry/structure-of-organic-molecules/diastereomers-and-geometric-isomers, physical-chemistry/chemical-kinetics/catalysis]
+      - id: organic-chemistry/synthesis-and-polymers/cross-coupling-reactions
+        title: "Cross-coupling reactions"
+        summary: "Palladium-catalysed formation of carbon-carbon bonds between aryl or vinyl halides and organometallic partners, with the common catalytic cycle."
+        prerequisites: [inorganic-chemistry/transition-metals-and-organometallics/organometallic-reactions, organic-chemistry/functional-group-chemistry/organomagnesium-and-organolithium-compounds]
+      - id: organic-chemistry/synthesis-and-polymers/solid-phase-peptide-synthesis
+        title: "Solid-phase peptide synthesis"
+        summary: "Building a peptide one residue at a time on a resin, the cycle of coupling and deprotection, and why the yield of each step matters."
+        prerequisites: [organic-chemistry/synthesis-and-polymers/protecting-groups, biochemistry/biomolecules/amino-acids]
+      - id: organic-chemistry/synthesis-and-polymers/chain-growth-polymerisation
+        title: "Chain-growth polymerisation"
+        summary: "Radical, ionic and coordination polymerisation of alkenes, their kinetics, and control of chain length and tacticity."
+        prerequisites: [organic-chemistry/reaction-mechanisms/radical-halogenation-of-alkanes, physical-chemistry/chemical-kinetics/steady-state-approximation]
+      - id: organic-chemistry/synthesis-and-polymers/step-growth-polymerisation
+        title: "Step-growth polymerisation"
+        summary: "Polyesters and polyamides from bifunctional monomers, the Carothers equation, and the high conversion that long chains need."
+        prerequisites: [organic-chemistry/functional-group-chemistry/nucleophilic-acyl-substitution]
+      - id: organic-chemistry/synthesis-and-polymers/molar-mass-of-polymers
+        title: "Molar mass distribution of polymers"
+        summary: "Number- and mass-average molar masses, dispersity, and how they are measured and linked to the way the polymer grew."
+        prerequisites: [organic-chemistry/synthesis-and-polymers/chain-growth-polymerisation, organic-chemistry/synthesis-and-polymers/step-growth-polymerisation]

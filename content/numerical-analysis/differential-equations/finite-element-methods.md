@@ -5,49 +5,123 @@ summary: Solving PDEs by expanding in piecewise polynomial functions on a mesh u
 prerequisites: [numerical-analysis/differential-equations/finite-difference-methods]
 tags: [numerical-methods, pdes, weak-formulation]
 aliases: [metodo degli elementi finiti, elementi finiti, FEM]
+references:
+  - title: "Finite element method"
+    author: "Wikipedia contributors"
+    url: "https://en.wikipedia.org/wiki/Finite_element_method"
+    license: "CC-BY-SA-4.0"
+    note: "Weak formulation, hat functions, sparse symmetric positive definite stiffness matrix, comparison with finite differences."
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []
 ---
 
-The finite element method (FEM) solves a differential equation by approximating the unknown as a combination of simple piecewise polynomial basis functions on a mesh. Unlike a finite-difference grid, the mesh can be unstructured, which suits complicated geometries.
+How does a bracket bend, or heat spread through an engine block? The equations are known, but the shape is awkward, and a regular grid does not fit it. The finite element method cuts the body into many small, simple pieces, the *elements*, and assumes that inside each piece the unknown field is something very plain, such as a straight line or a flat facet. The picture to keep in mind is a dome built from flat triangular panels: no panel is curved, but with enough of them the whole is as close to the dome as you like. The mathematics then answers one question: at what height should each corner be placed? This page works in one dimension, where everything can be written out; the same steps carry over to real shapes.
 
-## Weak formulation
+## From the equation to the weak form
 
-Consider $-u''(x) = f(x)$ on $(0, 1)$ with $u(0) = u(1) = 0$. Multiply by a test function $v$ that also vanishes at the ends and integrate by parts; the boundary terms drop out and
-
-$$
-\int_0^1 u'(x)\,v'(x)\,\dd x = \int_0^1 f(x)\,v(x)\,\dd x \quad \text{for all admissible } v
-$$
-
-This weak form needs only first derivatives, so $u$ may be less smooth than the original equation demands. For this problem it is equivalent to minimising the energy $\tfrac12\int u'^2\,\dd x - \int f u\,\dd x$.
-
-## Galerkin discretisation
-
-Split $[0,1]$ into elements with nodes $x_0 < x_1 < \dots < x_{N+1}$. Use the hat functions $\varphi_j(x)$, piecewise linear, equal to $1$ at node $x_j$ and $0$ at all other nodes. Write $u \approx \sum_j u_j\varphi_j$ and choose $v = \varphi_i$. The weak form becomes a linear system
+Consider the model problem
 
 $$
-\sum_j K_{ij}u_j = F_i, \qquad K_{ij} = \int \varphi_i'\varphi_j'\,\dd x, \qquad F_i = \int f\,\varphi_i\,\dd x
+-u''(x) = f(x) \quad\text{for } 0 < x < 1, \qquad u(0) = u(1) = 0,
 $$
 
-The stiffness matrix $K$ is symmetric, positive definite and sparse, since $K_{ij} = 0$ unless the nodes are neighbours. On a uniform mesh of spacing $h$, the diagonal entries are $2/h$, the off-diagonals $-1/h$. The unknowns $u_j$ are the nodal values, found by the methods of [numerical linear algebra](../core-algorithms/numerical-linear-algebra.md).
-
-**Example.** Take $f = 1$, whose exact solution is $u = x(1-x)/2$. With $h = 0.25$ there are three interior unknowns, $F_i = h\cdot 1 = 0.25$, and
+where $f$ is a given source and all quantities have been made dimensionless. A field made of straight pieces cannot satisfy this equation directly: its second derivative is zero inside each piece and undefined at the joints. The way out is to ask for less. Multiply by any **test function** $v(x)$ that vanishes at both ends, integrate, and then integrate by parts:
 
 $$
-\frac{1}{0.25}\begin{pmatrix} 2 & -1 & 0 \\ -1 & 2 & -1 \\ 0 & -1 & 2 \end{pmatrix}\vec u = \begin{pmatrix} 0.25 \\ 0.25 \\ 0.25 \end{pmatrix} \;\Rightarrow\; \vec u = (0.09375,\ 0.125,\ 0.09375)
+\int_0^1 f\,v\,\dd x = -\int_0^1 u''v\,\dd x = -\big[u'v\big]_0^1 + \int_0^1 u'v'\,\dd x .
 $$
 
-These equal the exact values $u(0.25) = 0.09375$ and $u(0.5) = 0.125$ (a special property of one-dimensional linear elements). Between nodes the approximation is linear, so at $x = 0.375$ it gives $0.109375$ versus $0.117188$ exactly, an error of $0.0078 = \tfrac{h^2}{8}|u''|$.
+The boundary term is zero because $v(0) = v(1) = 0$. What remains is the **weak form**: find $u$, zero at both ends, such that
 
-## Error and refinement
+$$
+\int_0^1 u'v'\,\dd x = \int_0^1 f\,v\,\dd x \qquad\text{for every test function } v .
+$$
 
-For smooth solutions, the energy-norm error of degree-$p$ elements scales as $h^p$ and the error in the function values as $h^{p+1}$. The mesh can be refined locally (h-refinement) where the solution changes quickly, or the polynomial degree raised (p-refinement). In two and three dimensions the elements are triangles, tetrahedra or quadrilaterals, with local basis functions defined on a reference element and mapped to each one. Assembly of $K$ is done element by element, adding each local contribution to the global matrix.
+Only first derivatives appear, so functions with corners are allowed. If $u$ is smooth, the steps can be reversed and the original equation returns.
 
-Time-dependent problems are treated by discretising space with FEM and time with an ODE scheme (the method of lines), see [numerical integration of ODEs](numerical-integration-of-odes.md).
+## Galerkin's method with hat functions
 
-**Limiting case.** As $h \to 0$ the hat-function space becomes dense, and the FEM solution converges to the exact weak solution.
+Choose nodes $0 = x_0 < x_1 < \dots < x_{N+1} = 1$. The **hat function** $\varphi_j(x)$ is $1$ at node $x_j$, $0$ at every other node, and linear in between. Any continuous function made of straight pieces and vanishing at the ends is a sum
 
-## Use in physics
+$$
+u_h(x) = \sum_{j=1}^N u_j\,\varphi_j(x),
+$$
 
-FEM is the standard tool for structural mechanics, heat conduction, electromagnetic fields in complicated geometries and, with suitable basis functions, for solving the Schrödinger equation in molecules and nanostructures.
+and the coefficient $u_j$ is simply its value at node $j$. *Galerkin's method* demands the weak form not for every $v$, which $N$ numbers cannot satisfy, but for the $N$ hats. Putting $v = \varphi_i$ gives
+
+$$
+\sum_{j=1}^N K_{ij}\,u_j = F_i, \qquad K_{ij} = \int_0^1\varphi_i'\varphi_j'\,\dd x, \qquad F_i = \int_0^1 f\,\varphi_i\,\dd x .
+$$
+
+The differential equation has become a linear system. $K$ is called the **stiffness matrix** and $F$ the *load vector*, names inherited from structural engineering.
+
+On a uniform mesh of spacing $h$, the slope of a hat is $+1/h$ on its left element and $-1/h$ on its right one. Hence
+
+$$
+K_{ii} = \frac{1}{h^2}\,h + \frac{1}{h^2}\,h = \frac2h, \qquad K_{i,i\pm1} = -\frac{1}{h^2}\,h = -\frac1h,
+$$
+
+and all other entries vanish because the hats do not overlap. $K$ is symmetric and *sparse*. It is also positive definite: $\sum_{ij}u_iK_{ij}u_j = \int u_h'^2\,\dd x$ is positive unless $u_h$ is constant, and the constant can only be zero. So the system always has exactly one solution, found with the tools of [numerical linear algebra](../core-algorithms/numerical-linear-algebra.md).
+
+**Assembly.** Programs do not compute $K$ entry by entry. They visit each element in turn and add its own small matrix to the rows and columns of its two nodes. For an element of length $h_e$ this is
+
+$$
+k^{(e)} = \frac{1}{h_e}\begin{pmatrix} 1 & -1 \\ -1 & 1 \end{pmatrix}.
+$$
+
+The elements may all have different lengths, which is why the mesh can be refined just where it is needed. In two dimensions the elements are often triangles, but the loop is the same.
+
+## Worked example: a wall heated from within
+
+A steel wall of thickness $\ell = 0.10\unit{m}$ and conductivity $k = 50\unit{W/(m\,K)}$ produces heat uniformly at a rate $q = 1.0\times10^6\unit{W/m^3}$, with both faces held at the same temperature. The excess temperature $T$ obeys $-k\,T'' = q$. With $x$ measured in units of $\ell$ and $T = (q\ell^2/k)\,u$, this is the model problem with $f = 1$, and the scale is $q\ell^2/k = 10^6\times10^{-2}/50 = 200\unit{K}$.
+
+Take four elements, $h = 0.25$. The area under a hat is $h$, so $F_i = 0.25$ and
+
+$$
+4\begin{pmatrix} 2 & -1 & 0 \\ -1 & 2 & -1 \\ 0 & -1 & 2 \end{pmatrix}
+\begin{pmatrix} u_1 \\ u_2 \\ u_3 \end{pmatrix} = \begin{pmatrix} 0.25 \\ 0.25 \\ 0.25 \end{pmatrix}.
+$$
+
+By symmetry $u_3 = u_1$. The first row gives $2u_1 - u_2 = 0.0625$ and the second $2u_2 - 2u_1 = 0.0625$. Adding them, $u_2 = 0.125$, and then $u_1 = 0.09375$. The temperatures are $18.75$, $25.0$ and $18.75\unit{K}$ above the faces.
+
+![Left: the three hat functions scaled by their nodal values (dashed and dotted), their sum, the finite element solution (thick line with circles), and the exact parabola (thin curve). Right: the error of the finite element solution; it is zero at the nodes, largest in the middle of each element, and four times smaller when the elements are halved.](../../../figures/numerical-analysis/differential-equations/hat-functions-and-error.svg)
+
+The exact solution is $u = x(1-x)/2$, which gives the same values at the nodes. Between them the straight line falls short: at $x = 0.375$ it gives $0.1094$ instead of $0.1172$, or $21.9\unit{K}$ instead of $23.4\unit{K}$. The gap, $0.0078$, equals $h^2|u''|/8$, the largest distance between a parabola and its chord.
+
+## How good is the answer?
+
+Subtract the Galerkin equations from the weak form with $v = \varphi_i$. The error $e = u - u_h$ satisfies
+
+$$
+\int_0^1 e'\varphi_i'\,\dd x = 0 \quad\text{for every } i .
+$$
+
+This is **Galerkin orthogonality**, and two results follow.
+
+*Best approximation.* Let $w$ be any other combination of hats. Then $u - w = e + (u_h - w)$, and the cross term $\int e'(u_h - w)'\,\dd x$ is zero because $u_h - w$ is itself a sum of hats. So
+
+$$
+\int_0^1(u - w)'^2\,\dd x = \int_0^1 e'^2\,\dd x + \int_0^1(u_h - w)'^2\,\dd x \ \ge\ \int_0^1 e'^2\,\dd x .
+$$
+
+Measured by the slope, no function made of straight pieces on this mesh does better than $u_h$.
+
+*Exact nodes.* Because $\varphi_i'$ is constant on each element, the orthogonality condition reads $(e_i - e_{i-1})/h - (e_{i+1} - e_i)/h = 0$ on the nodal errors. They must lie on a straight line, and since they vanish at both ends they are all zero. This happens for this one-dimensional problem when the $F_i$ are computed exactly; it is not a general property.
+
+For smooth solutions, elements of polynomial degree $p$ give an error of order $h^p$ in the slope and, typically, $h^{p+1}$ in the value. In the example the root-mean-square slope error is $h/\sqrt{12} = 0.072$, first order, and the largest value error is $h^2/8$, second order.
+
+## Common mistakes and limits
+
+- **Expecting exact nodal values everywhere.** In two or three dimensions, or with a varying coefficient, the nodes carry errors too.
+- **Trusting the slope as much as the value.** Heat flux and mechanical stress come from derivatives, which are one order less accurate and jump from element to element.
+- **Forgetting the boundary term.** Where $u$ is not prescribed, $v$ need not vanish and $[u'v]$ stays. A given flux enters the load vector there; writing nothing means imposing zero flux.
+- **Bad meshes.** Very flat triangles spoil accuracy and make the system hard to solve. Refinement belongs where the solution changes fast, such as near re-entrant corners.
+- **One mesh, one answer.** Repeat the computation on a finer mesh; a number that still changes is not converged.
+- **Every problem is not Poisson's.** When convection dominates over diffusion, the plain Galerkin method oscillates and needs modification.
+
+**Limiting check.** As $h \to 0$ the chords close on the curve and both errors vanish, as the figure begins to show.
+
+## Connections
+
+The page builds on [finite difference methods](finite-difference-methods.md): on a uniform mesh, $K/h$ is exactly the centred second difference with its sign reversed. The two methods part company on irregular meshes and curved bodies. The symmetric weak form is also the condition that an energy, $\tfrac12\int u'^2\,\dd x - \int fu\,\dd x$, be least, which links the method to the [calculus of variations](../../analysis/variational-and-asymptotic-methods/calculus-of-variations.md). For problems that change in time, finite elements handle space and the schemes of [numerical integration of ODEs](numerical-integration-of-odes.md) handle time. In several dimensions the model problem becomes the [Poisson equation](../../differential-equations/partial-differential-equations/laplace-and-poisson-equations.md), and the method is a standard tool for elasticity, heat conduction and electromagnetic fields; [numerical solution of PDEs](../../computational-physics/computational-methods/numerical-solution-of-pdes.md) compares it with its rivals.

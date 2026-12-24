@@ -1,0 +1,118 @@
+area: analytical-chemistry
+title: "Analytical chemistry"
+sections:
+  - id: analytical-chemistry/quantitative-analysis
+    title: "Quantitative analysis"
+    pages:
+      - id: analytical-chemistry/quantitative-analysis/calibration-and-standards
+        title: "Calibration and standards"
+        summary: "Turning an instrument signal into a concentration with external calibration, standard addition and internal standards."
+        prerequisites: [general-chemistry/chemical-reactions/concentration-and-dilution, experimental-methods/statistics-for-physics/least-squares-fitting]
+      - id: analytical-chemistry/quantitative-analysis/detection-limits-and-validation
+        title: "Detection limits and method validation"
+        summary: "Accuracy, precision, sensitivity and selectivity of an analytical method, and how the limits of detection and quantification are defined."
+        prerequisites: [analytical-chemistry/quantitative-analysis/calibration-and-standards, experimental-methods/measurement-and-uncertainty/random-and-systematic-errors]
+      - id: analytical-chemistry/quantitative-analysis/gravimetric-analysis
+        title: "Gravimetric analysis"
+        summary: "Finding the amount of a substance by weighing a precipitate of known composition, and the conditions for a pure and complete one."
+        prerequisites: [general-chemistry/equilibrium-acids-and-bases/solubility-equilibria, general-chemistry/chemical-reactions/stoichiometry]
+      - id: analytical-chemistry/quantitative-analysis/redox-titrations
+        title: "Redox titrations"
+        summary: "Titration curves from the Nernst equation, redox indicators, and the use of permanganate, dichromate and iodine."
+        prerequisites: [physical-chemistry/electrochemistry/nernst-equation, general-chemistry/equilibrium-acids-and-bases/acid-base-titrations]
+      - id: analytical-chemistry/quantitative-analysis/complexometric-titrations
+        title: "Complexometric titrations"
+        summary: "Titration of metal ions with EDTA, conditional stability constants, the role of pH, and the measurement of water hardness."
+        prerequisites: [inorganic-chemistry/coordination-chemistry/stability-of-complexes, general-chemistry/equilibrium-acids-and-bases/acid-base-titrations]
+
+  - id: analytical-chemistry/separation-methods
+    title: "Separation methods"
+    pages:
+      - id: analytical-chemistry/separation-methods/liquid-liquid-extraction
+        title: "Liquid-liquid extraction"
+        summary: "The distribution of a solute between two immiscible liquids, the effect of pH, and why several small extractions beat a large one."
+        prerequisites: [general-chemistry/equilibrium-acids-and-bases/reaction-quotient-and-equilibrium-composition, general-chemistry/chemical-bonding/intermolecular-forces, general-chemistry/equilibrium-acids-and-bases/weak-acids-and-bases]
+      - id: analytical-chemistry/separation-methods/principles-of-chromatography
+        title: "Principles of chromatography"
+        summary: "Separation by different distribution between a moving and a stationary phase, retention factor, theoretical plates and resolution."
+        prerequisites: [analytical-chemistry/separation-methods/liquid-liquid-extraction]
+      - id: analytical-chemistry/separation-methods/van-deemter-equation
+        title: "Band broadening and the van Deemter equation"
+        summary: "Why chromatographic peaks widen, through path differences, diffusion and slow mass transfer, and the flow rate that gives the best efficiency."
+        prerequisites: [analytical-chemistry/separation-methods/principles-of-chromatography]
+      - id: analytical-chemistry/separation-methods/gas-chromatography
+        title: "Gas chromatography"
+        summary: "Separation of volatile compounds in a carrier gas, stationary phases, temperature programmes, detectors and retention indices."
+        prerequisites: [analytical-chemistry/separation-methods/van-deemter-equation]
+      - id: analytical-chemistry/separation-methods/liquid-chromatography
+        title: "Liquid chromatography"
+        summary: "High-performance liquid chromatography, normal and reversed phase, gradient elution, and ion-exchange and size-exclusion columns."
+        prerequisites: [analytical-chemistry/separation-methods/van-deemter-equation]
+      - id: analytical-chemistry/separation-methods/electrophoresis
+        title: "Electrophoresis"
+        summary: "Separation of ions and biomolecules by their mobility in an electric field, in gels and in capillaries, and the role of electro-osmotic flow."
+        prerequisites: [physical-chemistry/electrochemistry/ionic-conductivity, general-chemistry/equilibrium-acids-and-bases/ph-and-autoionisation-of-water]
+
+  - id: analytical-chemistry/spectroscopic-analysis
+    title: "Spectroscopic analysis"
+    pages:
+      - id: analytical-chemistry/spectroscopic-analysis/beer-lambert-law
+        title: "Beer-Lambert law"
+        summary: "The exponential decrease of light in an absorbing medium, absorbance and molar absorption coefficient, and the deviations at high concentration."
+        prerequisites: [general-chemistry/chemical-reactions/concentration-and-dilution]
+      - id: analytical-chemistry/spectroscopic-analysis/uv-visible-spectroscopy
+        title: "UV-visible spectroscopy"
+        summary: "Electronic absorption by conjugated molecules and ions in solution, chromophores, solvent effects, and quantitative analysis of mixtures."
+        prerequisites: [analytical-chemistry/spectroscopic-analysis/beer-lambert-law, general-chemistry/chemical-bonding/valence-bond-theory-and-hybridisation]
+      - id: analytical-chemistry/spectroscopic-analysis/infrared-spectroscopy
+        title: "Infrared spectroscopy"
+        summary: "Bond vibrations as fingerprints of functional groups, characteristic wavenumbers from force constants and reduced masses, and Fourier-transform instruments."
+        prerequisites: [organic-chemistry/structure-of-organic-molecules/organic-molecules-and-functional-groups, atomic-molecular-optical-physics/molecules/vibrational-spectra]
+      - id: analytical-chemistry/spectroscopic-analysis/nmr-spectroscopy
+        title: "NMR spectroscopy"
+        summary: "Nuclear spins in a magnetic field, shielding and the chemical shift, and what the number, position and area of proton signals say about a molecule."
+        prerequisites: [organic-chemistry/structure-of-organic-molecules/organic-molecules-and-functional-groups, nuclear-physics/nuclear-properties/nuclear-spin]
+      - id: analytical-chemistry/spectroscopic-analysis/spin-spin-coupling-in-nmr
+        title: "Spin-spin coupling in NMR"
+        summary: "The splitting of signals by neighbouring nuclei, the n + 1 rule and its limits, and coupling constants as a probe of geometry."
+        prerequisites: [analytical-chemistry/spectroscopic-analysis/nmr-spectroscopy]
+      - id: analytical-chemistry/spectroscopic-analysis/carbon-13-and-two-dimensional-nmr
+        title: "Carbon-13 and two-dimensional NMR"
+        summary: "Spectra of a rare, weakly magnetic nucleus with proton decoupling, and correlation experiments that map which nuclei are neighbours."
+        prerequisites: [analytical-chemistry/spectroscopic-analysis/spin-spin-coupling-in-nmr]
+      - id: analytical-chemistry/spectroscopic-analysis/mass-spectrometry
+        title: "Mass spectrometry"
+        summary: "Ionising molecules and sorting ions by mass-to-charge ratio, isotope patterns, exact mass, fragmentation and the main types of analyser."
+        prerequisites: [general-chemistry/atoms-and-amounts/relative-atomic-mass, general-chemistry/atoms-and-amounts/empirical-and-molecular-formulas]
+      - id: analytical-chemistry/spectroscopic-analysis/atomic-absorption-and-emission-analysis
+        title: "Atomic absorption and emission analysis"
+        summary: "Measuring traces of elements by the light their free atoms absorb or emit in flames, furnaces and inductively coupled plasmas."
+        prerequisites: [analytical-chemistry/spectroscopic-analysis/beer-lambert-law, analytical-chemistry/quantitative-analysis/calibration-and-standards]
+      - id: analytical-chemistry/spectroscopic-analysis/fluorescence-spectroscopy
+        title: "Fluorescence spectroscopy"
+        summary: "Excitation and emission spectra, why fluorescence reaches lower concentrations than absorption, and the inner-filter effect."
+        prerequisites: [physical-chemistry/photochemistry/fluorescence-and-phosphorescence, analytical-chemistry/spectroscopic-analysis/beer-lambert-law]
+      - id: analytical-chemistry/spectroscopic-analysis/molecular-crystallography
+        title: "X-ray crystallography of molecules"
+        summary: "From a crystal to atomic positions, with diffraction data, the phase problem, refinement, and how to judge a published structure."
+        prerequisites: [condensed-matter-physics/crystal-structure/bragg-and-laue-diffraction, condensed-matter-physics/crystal-structure/structure-factor, general-chemistry/chemical-bonding/valence-bond-theory-and-hybridisation]
+      - id: analytical-chemistry/spectroscopic-analysis/structure-determination
+        title: "Structure determination from combined spectra"
+        summary: "A worked strategy that joins mass, infrared and NMR data to find the structure of an unknown organic compound."
+        prerequisites: [analytical-chemistry/spectroscopic-analysis/carbon-13-and-two-dimensional-nmr, analytical-chemistry/spectroscopic-analysis/infrared-spectroscopy, analytical-chemistry/spectroscopic-analysis/mass-spectrometry, organic-chemistry/structure-of-organic-molecules/structural-isomerism]
+
+  - id: analytical-chemistry/electroanalytical-and-thermal-methods
+    title: "Electroanalytical and thermal methods"
+    pages:
+      - id: analytical-chemistry/electroanalytical-and-thermal-methods/potentiometry-and-ion-selective-electrodes
+        title: "Potentiometry and ion-selective electrodes"
+        summary: "Measuring activities from a voltage at zero current, reference electrodes, the glass pH electrode and its errors."
+        prerequisites: [physical-chemistry/electrochemistry/nernst-equation, physical-chemistry/electrochemistry/activity-and-ionic-strength]
+      - id: analytical-chemistry/electroanalytical-and-thermal-methods/voltammetry
+        title: "Voltammetry"
+        summary: "Current as a function of applied potential, diffusion-limited currents, and what the shape of a cyclic voltammogram reveals."
+        prerequisites: [physical-chemistry/electrochemistry/electrode-kinetics]
+      - id: analytical-chemistry/electroanalytical-and-thermal-methods/thermal-analysis
+        title: "Thermal analysis"
+        summary: "Following mass or heat flow while a sample is heated, with thermogravimetry and differential scanning calorimetry, to study decomposition and transitions."
+        prerequisites: [general-chemistry/thermochemistry/reaction-enthalpy, general-chemistry/chemical-reactions/stoichiometry]

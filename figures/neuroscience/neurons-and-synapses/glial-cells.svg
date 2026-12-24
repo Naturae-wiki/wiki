@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" width="680" height="400" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<marker id="r" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L8 4L0 8z" fill="#8C3B2E"/></marker>
+<marker id="b" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L8 4L0 8z" fill="#2F5D7C"/></marker>
+<marker id="g" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L8 4L0 8z" fill="#5B7F3A"/></marker>
+<marker id="o" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L8 4L0 8z" fill="#B07A2A"/></marker>
+<marker id="i" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L8 4L0 8z" fill="#2b2724"/></marker>
+<path d="M452 10V390" fill="none" stroke="#2b2724" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="222" y="18" text-anchor="middle" font-weight="bold">central nervous system</text>
+<text x="566" y="18" text-anchor="middle" font-weight="bold">peripheral nervous system</text>
+<path d="M18 44H52V386H18Z" fill="#8C3B2E" fill-opacity=".2" stroke="#8C3B2E" stroke-width="2.5"/>
+<text x="0" y="0" text-anchor="middle" transform="translate(39 130) rotate(-90)" fill="#8C3B2E">blood capillary</text>
+<path d="M150 96L120 62M134 78L112 80" fill="none" stroke="#2b2724" stroke-width="4" stroke-linecap="round"/>
+<path d="M160 92L164 52M163 66L182 50" fill="none" stroke="#2b2724" stroke-width="4" stroke-linecap="round"/>
+<path d="M146 112L112 118M128 115L108 134" fill="none" stroke="#2b2724" stroke-width="4" stroke-linecap="round"/>
+<path d="M144 92Q162 82 178 94L196 106H440V114H196L178 126Q158 136 146 120Q138 106 144 92Z" fill="white" stroke="#2b2724" stroke-width="1.8"/>
+<ellipse cx="162" cy="108" rx="8" ry="7" fill="#2b2724"/>
+<text x="192" y="78" >neuron</text>
+<path d="M150 252H440M150 260H440" fill="none" stroke="#2b2724" stroke-width="1.8" />
+<text x="152" y="278" >another axon</text>
+<rect x="216" y="97" width="96" height="26" rx="10" fill="#2F5D7C" fill-opacity=".45" stroke="#2F5D7C" stroke-width="1.5"/>
+<path d="M210 106H318M210 114H318" fill="none" stroke="#2b2724" stroke-width="1" stroke-dasharray="3 2"/>
+<rect x="330" y="97" width="96" height="26" rx="10" fill="#2F5D7C" fill-opacity=".45" stroke="#2F5D7C" stroke-width="1.5"/>
+<path d="M324 106H432M324 114H432" fill="none" stroke="#2b2724" stroke-width="1" stroke-dasharray="3 2"/>
+<rect x="216" y="243" width="96" height="26" rx="10" fill="#2F5D7C" fill-opacity=".45" stroke="#2F5D7C" stroke-width="1.5"/>
+<path d="M210 252H318M210 260H318" fill="none" stroke="#2b2724" stroke-width="1" stroke-dasharray="3 2"/>
+<rect x="330" y="243" width="96" height="26" rx="10" fill="#2F5D7C" fill-opacity=".45" stroke="#2F5D7C" stroke-width="1.5"/>
+<path d="M324 252H432M324 260H432" fill="none" stroke="#2b2724" stroke-width="1" stroke-dasharray="3 2"/>
+<path d="M321 183L264 123" fill="none" stroke="#2F5D7C" stroke-width="4" />
+<path d="M321 183L378 123" fill="none" stroke="#2F5D7C" stroke-width="4" />
+<path d="M321 183L264 243" fill="none" stroke="#2F5D7C" stroke-width="4" />
+<path d="M321 183L378 243" fill="none" stroke="#2F5D7C" stroke-width="4" />
+<circle cx="321" cy="183" r="17" fill="white" stroke="#2F5D7C" stroke-width="3"/>
+<ellipse cx="321" cy="183" rx="6" ry="5" fill="#2F5D7C"/>
+<text x="326" y="290" text-anchor="middle" fill="#2F5D7C" font-weight="bold">oligodendrocyte</text>
+<text x="326" y="306" text-anchor="middle" fill="#2F5D7C">myelin on several axons</text>
+<path d="M104 200L58 160" fill="none" stroke="#5B7F3A" stroke-width="4" stroke-linecap="round"/>
+<path d="M104 200L58 200" fill="none" stroke="#5B7F3A" stroke-width="4" stroke-linecap="round"/>
+<path d="M104 200L58 244" fill="none" stroke="#5B7F3A" stroke-width="4" stroke-linecap="round"/>
+<path d="M104 200L138 134" fill="none" stroke="#5B7F3A" stroke-width="4" stroke-linecap="round"/>
+<path d="M104 200L148 212" fill="none" stroke="#5B7F3A" stroke-width="4" stroke-linecap="round"/>
+<path d="M104 200L142 244" fill="none" stroke="#5B7F3A" stroke-width="4" stroke-linecap="round"/>
+<path d="M104 200L96 158" fill="none" stroke="#5B7F3A" stroke-width="4" stroke-linecap="round"/>
+<ellipse cx="57" cy="160" rx="5" ry="17" fill="#5B7F3A"/>
+<ellipse cx="57" cy="200" rx="5" ry="17" fill="#5B7F3A"/>
+<ellipse cx="57" cy="244" rx="5" ry="17" fill="#5B7F3A"/>
+<circle cx="104" cy="200" r="15" fill="white" stroke="#5B7F3A" stroke-width="3"/>
+<ellipse cx="104" cy="200" rx="6" ry="5" fill="#5B7F3A"/>
+<text x="154" y="186" fill="#5B7F3A" font-weight="bold">astrocyte</text>
+<text x="154" y="202" fill="#5B7F3A">feet on vessel,</text>
+<text x="154" y="218" fill="#5B7F3A">tips at neuron</text>
+<path d="M110 336l-28-16m12 7l-4-16" fill="none" stroke="#B07A2A" stroke-width="3" stroke-linecap="round"/>
+<path d="M110 336l-30 14m14-7l0 16" fill="none" stroke="#B07A2A" stroke-width="3" stroke-linecap="round"/>
+<path d="M110 336l30-18m-14 8l0-14" fill="none" stroke="#B07A2A" stroke-width="3" stroke-linecap="round"/>
+<path d="M110 336l32 14m-16-7l4 14" fill="none" stroke="#B07A2A" stroke-width="3" stroke-linecap="round"/>
+<path d="M110 336l2-24" fill="none" stroke="#B07A2A" stroke-width="3" stroke-linecap="round"/>
+<path d="M110 336l-2 26" fill="none" stroke="#B07A2A" stroke-width="3" stroke-linecap="round"/>
+<ellipse cx="110" cy="336" rx="11" ry="8" fill="#B07A2A"/>
+<text x="156" y="332" fill="#B07A2A" font-weight="bold">microglial cell</text>
+<text x="156" y="348" fill="#B07A2A">moving branches search the tissue</text>
+<text x="566" y="50" text-anchor="middle" fill="#2F5D7C" font-weight="bold">Schwann cells</text>
+<text x="566" y="66" text-anchor="middle" fill="#2F5D7C">one for each segment</text>
+<path d="M466 104H670M466 112H670" fill="none" stroke="#2b2724" stroke-width="1.8" />
+<rect x="472" y="94" width="58" height="28" rx="10" fill="#2F5D7C" fill-opacity=".45" stroke="#2F5D7C" stroke-width="1.5"/>
+<ellipse cx="501" cy="90" rx="13" ry="7" fill="white" stroke="#2F5D7C" stroke-width="2"/>
+<ellipse cx="501" cy="90" rx="6" ry="3" fill="#2F5D7C"/>
+<path d="M468 104h66M468 112h66" fill="none" stroke="#2b2724" stroke-width="1" stroke-dasharray="3 2"/>
+<rect x="538" y="94" width="58" height="28" rx="10" fill="#2F5D7C" fill-opacity=".45" stroke="#2F5D7C" stroke-width="1.5"/>
+<ellipse cx="567" cy="90" rx="13" ry="7" fill="white" stroke="#2F5D7C" stroke-width="2"/>
+<ellipse cx="567" cy="90" rx="6" ry="3" fill="#2F5D7C"/>
+<path d="M534 104h66M534 112h66" fill="none" stroke="#2b2724" stroke-width="1" stroke-dasharray="3 2"/>
+<rect x="604" y="94" width="58" height="28" rx="10" fill="#2F5D7C" fill-opacity=".45" stroke="#2F5D7C" stroke-width="1.5"/>
+<ellipse cx="633" cy="90" rx="13" ry="7" fill="white" stroke="#2F5D7C" stroke-width="2"/>
+<ellipse cx="633" cy="90" rx="6" ry="3" fill="#2F5D7C"/>
+<path d="M600 104h66M600 112h66" fill="none" stroke="#2b2724" stroke-width="1" stroke-dasharray="3 2"/>
+<path d="M534 146V126" fill="none" stroke="#2b2724" stroke-width="1.8" marker-end="url(#i)" />
+<text x="534" y="162" text-anchor="middle">gap: node of Ranvier</text>
+<text x="566" y="212" text-anchor="middle" fill="#2F5D7C" font-weight="bold">Remak bundle, cut across</text>
+<circle cx="566" cy="284" r="54" fill="#2F5D7C" fill-opacity=".45" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="524" cy="262" r="9" fill="white" stroke="#2b2724" stroke-width="1.8"/>
+<circle cx="544" cy="240" r="9" fill="white" stroke="#2b2724" stroke-width="1.8"/>
+<circle cx="574" cy="233" r="9" fill="white" stroke="#2b2724" stroke-width="1.8"/>
+<circle cx="601" cy="250" r="9" fill="white" stroke="#2b2724" stroke-width="1.8"/>
+<circle cx="612" cy="278" r="9" fill="white" stroke="#2b2724" stroke-width="1.8"/>
+<circle cx="602" cy="311" r="9" fill="white" stroke="#2b2724" stroke-width="1.8"/>
+<circle cx="574" cy="331" r="9" fill="white" stroke="#2b2724" stroke-width="1.8"/>
+<circle cx="542" cy="324" r="9" fill="white" stroke="#2b2724" stroke-width="1.8"/>
+<circle cx="522" cy="298" r="9" fill="white" stroke="#2b2724" stroke-width="1.8"/>
+<circle cx="566" cy="284" r="17" fill="white" stroke="#2F5D7C" stroke-width="2"/>
+<ellipse cx="566" cy="284" rx="11" ry="9" fill="#2F5D7C"/>
+<text x="566" y="360" text-anchor="middle">one Schwann cell holds several</text>
+<text x="566" y="376" text-anchor="middle">thin axons, without myelin</text>
+</svg>

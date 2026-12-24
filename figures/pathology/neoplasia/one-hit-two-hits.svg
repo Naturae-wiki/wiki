@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 520" width="680" height="520" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724" stroke-linejoin="round">
+<text x="150" y="24" text-anchor="middle" font-weight="bold">Oncogene: one copy is enough</text>
+<circle cx="70" cy="66" r="20" fill="#f3ead9" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="61" y="57" width="6" height="18" rx="0" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1"/>
+<rect x="73" y="57" width="6" height="18" rx="0" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1"/>
+<path d="M98 66L142 66" fill="none" stroke="#2b2724" stroke-width="1.8"/>
+<path d="M142 66L135 69L135 63Z" fill="#2b2724" stroke="#2b2724" stroke-width="1"/>
+<text x="120" y="56" text-anchor="middle">1 hit</text>
+<circle cx="170" cy="66" r="20" fill="#e2cfae" stroke="#8C3B2E" stroke-width="3"/>
+<rect x="161" y="57" width="6" height="18" rx="0" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1"/>
+<path d="M176 55l7 11l-7 11l-7 -11Z" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1"/>
+<text x="70" y="104" text-anchor="middle">divides when</text>
+<text x="70" y="119" text-anchor="middle">told to</text>
+<text x="176" y="104" text-anchor="middle">signal always on</text>
+<path d="M300 12V130" fill="none" stroke="#2b2724" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="490" y="24" text-anchor="middle" font-weight="bold">Tumour suppressor: both copies must fail</text>
+<circle cx="350" cy="66" r="20" fill="#f3ead9" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="341" y="57" width="6" height="18" rx="0" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1"/>
+<rect x="353" y="57" width="6" height="18" rx="0" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1"/>
+<path d="M378 66L446 66" fill="none" stroke="#2b2724" stroke-width="1.8"/>
+<path d="M446 66L439 69L439 63Z" fill="#2b2724" stroke="#2b2724" stroke-width="1"/>
+<text x="411" y="56" text-anchor="middle">1st hit</text>
+<circle cx="474" cy="66" r="20" fill="#f3ead9" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="465" y="57" width="6" height="18" rx="0" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1"/>
+<rect x="477" y="57" width="6" height="18" rx="0" fill="white" stroke="#2b2724" stroke-width="1"/>
+<path d="M475 61l10 10m0 -10l-10 10" fill="none" stroke="#8C3B2E" stroke-width="2"/>
+<path d="M502 66L570 66" fill="none" stroke="#2b2724" stroke-width="1.8"/>
+<path d="M570 66L563 69L563 63Z" fill="#2b2724" stroke="#2b2724" stroke-width="1"/>
+<text x="535" y="56" text-anchor="middle">2nd hit</text>
+<circle cx="598" cy="66" r="20" fill="#e2cfae" stroke="#8C3B2E" stroke-width="3"/>
+<rect x="589" y="57" width="6" height="18" rx="0" fill="white" stroke="#2b2724" stroke-width="1"/>
+<path d="M587 61l10 10m0 -10l-10 10" fill="none" stroke="#8C3B2E" stroke-width="2"/>
+<rect x="601" y="57" width="6" height="18" rx="0" fill="white" stroke="#2b2724" stroke-width="1"/>
+<path d="M599 61l10 10m0 -10l-10 10" fill="none" stroke="#8C3B2E" stroke-width="2"/>
+<text x="350" y="104" text-anchor="middle">brake works</text>
+<text x="474" y="104" text-anchor="middle">brake still holds</text>
+<text x="598" y="104" text-anchor="middle">no brake</text>
+<path d="M16 142H664" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="16" y="166" font-weight="bold">Retinoblastoma</text>
+<text x="16" y="200" fill="#2F5D7C" font-weight="bold">First hit inherited</text>
+<text x="16" y="310" fill="#2F5D7C" font-weight="bold">No inherited hit</text>
+<circle cx="38" cy="242" r="20" fill="#f3ead9" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="29" y="233" width="6" height="18" rx="0" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1"/>
+<rect x="41" y="233" width="6" height="18" rx="0" fill="white" stroke="#2b2724" stroke-width="1"/>
+<path d="M39 237l10 10m0 -10l-10 10" fill="none" stroke="#8C3B2E" stroke-width="2"/>
+<circle cx="82" cy="242" r="20" fill="#f3ead9" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="73" y="233" width="6" height="18" rx="0" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1"/>
+<rect x="85" y="233" width="6" height="18" rx="0" fill="white" stroke="#2b2724" stroke-width="1"/>
+<path d="M83 237l10 10m0 -10l-10 10" fill="none" stroke="#8C3B2E" stroke-width="2"/>
+<circle cx="126" cy="242" r="20" fill="#f3ead9" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="117" y="233" width="6" height="18" rx="0" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1"/>
+<rect x="129" y="233" width="6" height="18" rx="0" fill="white" stroke="#2b2724" stroke-width="1"/>
+<path d="M127 237l10 10m0 -10l-10 10" fill="none" stroke="#8C3B2E" stroke-width="2"/>
+<circle cx="170" cy="242" r="20" fill="#f3ead9" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="161" y="233" width="6" height="18" rx="0" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1"/>
+<rect x="173" y="233" width="6" height="18" rx="0" fill="white" stroke="#2b2724" stroke-width="1"/>
+<path d="M171 237l10 10m0 -10l-10 10" fill="none" stroke="#8C3B2E" stroke-width="2"/>
+<path d="M200 242L256 242" fill="none" stroke="#2b2724" stroke-width="1.8"/>
+<path d="M256 242L249 245L249 239Z" fill="#2b2724" stroke="#2b2724" stroke-width="1"/>
+<circle cx="284" cy="242" r="20" fill="#e2cfae" stroke="#8C3B2E" stroke-width="3"/>
+<rect x="275" y="233" width="6" height="18" rx="0" fill="white" stroke="#2b2724" stroke-width="1"/>
+<path d="M273 237l10 10m0 -10l-10 10" fill="none" stroke="#8C3B2E" stroke-width="2"/>
+<rect x="287" y="233" width="6" height="18" rx="0" fill="white" stroke="#2b2724" stroke-width="1"/>
+<path d="M285 237l10 10m0 -10l-10 10" fill="none" stroke="#8C3B2E" stroke-width="2"/>
+<circle cx="328" cy="242" r="20" fill="#f3ead9" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="319" y="233" width="6" height="18" rx="0" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1"/>
+<rect x="331" y="233" width="6" height="18" rx="0" fill="white" stroke="#2b2724" stroke-width="1"/>
+<path d="M329 237l10 10m0 -10l-10 10" fill="none" stroke="#8C3B2E" stroke-width="2"/>
+<circle cx="372" cy="242" r="20" fill="#e2cfae" stroke="#8C3B2E" stroke-width="3"/>
+<rect x="363" y="233" width="6" height="18" rx="0" fill="white" stroke="#2b2724" stroke-width="1"/>
+<path d="M361 237l10 10m0 -10l-10 10" fill="none" stroke="#8C3B2E" stroke-width="2"/>
+<rect x="375" y="233" width="6" height="18" rx="0" fill="white" stroke="#2b2724" stroke-width="1"/>
+<path d="M373 237l10 10m0 -10l-10 10" fill="none" stroke="#8C3B2E" stroke-width="2"/>
+<circle cx="416" cy="242" r="20" fill="#f3ead9" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="407" y="233" width="6" height="18" rx="0" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1"/>
+<rect x="419" y="233" width="6" height="18" rx="0" fill="white" stroke="#2b2724" stroke-width="1"/>
+<path d="M417 237l10 10m0 -10l-10 10" fill="none" stroke="#8C3B2E" stroke-width="2"/>
+<text x="228" y="232" text-anchor="middle">1 hit</text>
+<text x="16" y="280">every cell already carries one hit</text>
+<text x="270" y="280" fill="#8C3B2E">several tumours, early</text>
+<circle cx="38" cy="352" r="20" fill="#f3ead9" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="29" y="343" width="6" height="18" rx="0" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1"/>
+<rect x="41" y="343" width="6" height="18" rx="0" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1"/>
+<circle cx="82" cy="352" r="20" fill="#f3ead9" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="73" y="343" width="6" height="18" rx="0" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1"/>
+<rect x="85" y="343" width="6" height="18" rx="0" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1"/>
+<circle cx="126" cy="352" r="20" fill="#f3ead9" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="117" y="343" width="6" height="18" rx="0" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1"/>
+<rect x="129" y="343" width="6" height="18" rx="0" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1"/>
+<circle cx="170" cy="352" r="20" fill="#f3ead9" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="161" y="343" width="6" height="18" rx="0" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1"/>
+<rect x="173" y="343" width="6" height="18" rx="0" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1"/>
+<path d="M200 352L256 352" fill="none" stroke="#2b2724" stroke-width="1.8"/>
+<path d="M256 352L249 355L249 349Z" fill="#2b2724" stroke="#2b2724" stroke-width="1"/>
+<text x="228" y="342" text-anchor="middle">2 hits</text>
+<circle cx="284" cy="352" r="20" fill="#f3ead9" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="275" y="343" width="6" height="18" rx="0" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1"/>
+<rect x="287" y="343" width="6" height="18" rx="0" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1"/>
+<circle cx="328" cy="352" r="20" fill="#e2cfae" stroke="#8C3B2E" stroke-width="3"/>
+<rect x="319" y="343" width="6" height="18" rx="0" fill="white" stroke="#2b2724" stroke-width="1"/>
+<path d="M317 347l10 10m0 -10l-10 10" fill="none" stroke="#8C3B2E" stroke-width="2"/>
+<rect x="331" y="343" width="6" height="18" rx="0" fill="white" stroke="#2b2724" stroke-width="1"/>
+<path d="M329 347l10 10m0 -10l-10 10" fill="none" stroke="#8C3B2E" stroke-width="2"/>
+<circle cx="372" cy="352" r="20" fill="#f3ead9" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="363" y="343" width="6" height="18" rx="0" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1"/>
+<rect x="375" y="343" width="6" height="18" rx="0" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1"/>
+<circle cx="416" cy="352" r="20" fill="#f3ead9" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="407" y="343" width="6" height="18" rx="0" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1"/>
+<rect x="419" y="343" width="6" height="18" rx="0" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1"/>
+<text x="16" y="390">both hits must fall in one cell line</text>
+<text x="270" y="390" fill="#8C3B2E">almost always one, later</text>
+<text x="566" y="166" text-anchor="middle" font-weight="bold">Carriers of the</text>
+<text x="566" y="181" text-anchor="middle" font-weight="bold">inherited hit, %</text>
+<path d="M482 392H652" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="490" y="377" width="40" height="15" rx="0" fill="#c9d8e4" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="510" y="370" text-anchor="middle">5</text>
+<text x="510" y="408" text-anchor="middle">no</text>
+<text x="510" y="423" text-anchor="middle">tumour</text>
+<rect x="546" y="288" width="40" height="104" rx="0" fill="#c9d8e4" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="566" y="281" text-anchor="middle">35</text>
+<text x="566" y="408" text-anchor="middle">one</text>
+<text x="566" y="423" text-anchor="middle">eye</text>
+<rect x="602" y="211" width="40" height="181" rx="0" fill="#c9d8e4" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="622" y="204" text-anchor="middle">60</text>
+<text x="622" y="408" text-anchor="middle">both</text>
+<text x="622" y="423" text-anchor="middle">eyes</text>
+<text x="566" y="440" text-anchor="middle">calculated for a mean</text>
+<text x="566" y="455" text-anchor="middle">of 3 tumours</text>
+<rect x="20" y="474" width="6" height="18" rx="0" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1"/>
+<text x="34" y="488">working copy</text>
+<path d="M150 472l7 11l-7 11l-7 -11Z" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1"/>
+<text x="164" y="488">copy stuck on</text>
+<rect x="280" y="474" width="6" height="18" rx="0" fill="white" stroke="#2b2724" stroke-width="1"/>
+<path d="M278 478l10 10m0 -10l-10 10" fill="none" stroke="#8C3B2E" stroke-width="2"/>
+<text x="296" y="488">lost copy</text>
+<circle cx="400" cy="483" r="11" fill="#e2cfae" stroke="#8C3B2E" stroke-width="3"/>
+<text x="420" y="488">cell that divides without control</text>
+</svg>

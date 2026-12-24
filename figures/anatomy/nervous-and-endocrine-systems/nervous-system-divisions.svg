@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 392" width="680" height="392" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<path d="M180 48V62M80 76V62H270V76M270 118V132M204 146V132H334V146M334 188V204M150 218V204H334V218M320 260V280M62 300V280H338V300M200 280V300" fill="none" stroke="#2b2724"/>
+<rect x="105" y="10" width="150" height="38" rx="5" fill="#2b2724" fill-opacity=".14" stroke="#2b2724" stroke-width="1.5"/>
+<text x="180" y="33" text-anchor="middle" font-weight="bold">nervous system</text>
+<rect x="10" y="76" width="140" height="42" rx="5" fill="#2F5D7C" fill-opacity=".14" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="80" y="94" text-anchor="middle" font-weight="bold">central (CNS)</text>
+<text x="80" y="109" text-anchor="middle" font-size="11">brain, spinal cord</text>
+<rect x="190" y="76" width="160" height="42" rx="5" fill="#2b2724" fill-opacity=".14" stroke="#2b2724" stroke-width="1.5"/>
+<text x="270" y="94" text-anchor="middle" font-weight="bold">peripheral (PNS)</text>
+<text x="270" y="109" text-anchor="middle" font-size="11">nerves, ganglia</text>
+<rect x="148" y="146" width="112" height="42" rx="5" fill="#B07A2A" fill-opacity=".14" stroke="#B07A2A" stroke-width="1.5"/>
+<text x="204" y="164" text-anchor="middle" font-weight="bold">afferent</text>
+<text x="204" y="179" text-anchor="middle" font-size="11">sensory</text>
+<rect x="278" y="146" width="112" height="42" rx="5" fill="#8C3B2E" fill-opacity=".14" stroke="#8C3B2E" stroke-width="1.5"/>
+<text x="334" y="164" text-anchor="middle" font-weight="bold">efferent</text>
+<text x="334" y="179" text-anchor="middle" font-size="11">motor</text>
+<rect x="90" y="218" width="120" height="42" rx="5" fill="#8C3B2E" fill-opacity=".14" stroke="#8C3B2E" stroke-width="1.5"/>
+<text x="150" y="236" text-anchor="middle" font-weight="bold">somatic</text>
+<text x="150" y="251" text-anchor="middle" font-size="11">skeletal muscle</text>
+<rect x="236" y="218" width="158" height="42" rx="5" fill="#5B7F3A" fill-opacity=".14" stroke="#5B7F3A" stroke-width="1.5"/>
+<text x="315" y="236" text-anchor="middle" font-weight="bold">autonomic</text>
+<text x="315" y="251" text-anchor="middle" font-size="11">organs, vessels, glands</text>
+<rect x="6" y="300" width="112" height="42" rx="5" fill="#5B7F3A" fill-opacity=".14" stroke="#5B7F3A" stroke-width="1.5"/>
+<text x="62" y="318" text-anchor="middle" font-weight="bold">sympathetic</text>
+<text x="62" y="333" text-anchor="middle" font-size="11">thoracolumbar</text>
+<rect x="126" y="300" width="144" height="42" rx="5" fill="#2F5D7C" fill-opacity=".14" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="198" y="318" text-anchor="middle" font-weight="bold">parasympathetic</text>
+<text x="198" y="333" text-anchor="middle" font-size="11">cranial and sacral</text>
+<rect x="280" y="300" width="114" height="42" rx="5" fill="#B07A2A" fill-opacity=".14" stroke="#B07A2A" stroke-width="1.5"/>
+<text x="337" y="318" text-anchor="middle" font-weight="bold">enteric</text>
+<text x="337" y="333" text-anchor="middle" font-size="11">gut wall</text>
+<path d="M409 10V390" stroke="#2b2724" stroke-width=".6"/>
+<text x="545" y="24" text-anchor="middle" font-weight="bold">neurons from CNS to effector</text>
+<rect x="424" y="46" width="34" height="320" rx="6" fill="#2F5D7C" fill-opacity=".14" stroke="#2F5D7C"/>
+<text x="441" y="382" text-anchor="middle" fill="#2F5D7C">CNS</text>
+<text x="466" y="60" text-anchor="start" fill="#8C3B2E">somatic: one neuron</text>
+<circle cx="441" cy="80" r="7" fill="#8C3B2E"/>
+<path d="M448 80H628" stroke="#8C3B2E" stroke-width="2.5"/>
+<rect x="628" y="67" width="34" height="26" rx="4" fill="#B07A2A" fill-opacity=".3" stroke="#2b2724"/>
+<text x="668" y="108" text-anchor="end" font-size="11">skeletal muscle</text>
+<text x="466" y="170" text-anchor="start" fill="#5B7F3A">sympathetic: two neurons</text>
+<circle cx="441" cy="190" r="7" fill="#5B7F3A"/>
+<path d="M448 190H492" stroke="#5B7F3A" stroke-width="2.5"/>
+<path d="M500 190H628" stroke="#5B7F3A" stroke-width="2.5" stroke-dasharray="6 4"/>
+<circle cx="500" cy="190" r="13" fill="#fff" stroke="#2b2724"/>
+<circle cx="502" cy="190" r="6" fill="#5B7F3A"/>
+<text x="500" y="218" text-anchor="middle" font-size="11">ganglion</text>
+<rect x="628" y="177" width="34" height="26" rx="4" fill="#B07A2A" fill-opacity=".3" stroke="#2b2724"/>
+<text x="668" y="218" text-anchor="end" font-size="11">gland, vessel, heart</text>
+<text x="466" y="280" text-anchor="start" fill="#2F5D7C">parasympathetic: two neurons</text>
+<circle cx="441" cy="300" r="7" fill="#2F5D7C"/>
+<path d="M448 300H582" stroke="#2F5D7C" stroke-width="2.5"/>
+<path d="M590 300H628" stroke="#2F5D7C" stroke-width="2.5" stroke-dasharray="6 4"/>
+<circle cx="590" cy="300" r="13" fill="#fff" stroke="#2b2724"/>
+<circle cx="592" cy="300" r="6" fill="#2F5D7C"/>
+<text x="590" y="328" text-anchor="middle" font-size="11">ganglion</text>
+<rect x="628" y="287" width="34" height="26" rx="4" fill="#B07A2A" fill-opacity=".3" stroke="#2b2724"/>
+<text x="668" y="344" text-anchor="end" font-size="11">gland, gut, heart</text>
+</svg>

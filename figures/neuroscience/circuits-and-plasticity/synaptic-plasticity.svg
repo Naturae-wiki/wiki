@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 316" width="680" height="316" font-family="DejaVu Sans, Verdana, sans-serif" font-size="11" fill="#2b2724" stroke-linejoin="round" stroke-linecap="round">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8C3B2E"/></marker></defs>
+<text x="10" y="18" text-anchor="start" fill="#2b2724" font-weight="bold">NMDA receptor, glutamate bound</text>
+<text x="72" y="40" text-anchor="middle" fill="#2b2724">at rest</text>
+<path d="M10 130H45M99 130H134M10 170H45M99 170H134" stroke="#2b2724" stroke-width="2.5"/>
+<path d="M63 112Q44 108 44 150Q44 192 63 188Q58 150 63 112z" fill="#2F5D7C" fill-opacity=".25" stroke="#2F5D7C" stroke-width="1.8"/>
+<path d="M37 114l5 -9l5 9z" fill="#5B7F3A"/>
+<path d="M81 112Q100 108 100 150Q100 192 81 188Q86 150 81 112z" fill="#2F5D7C" fill-opacity=".25" stroke="#2F5D7C" stroke-width="1.8"/>
+<path d="M97 114l5 -9l5 9z" fill="#5B7F3A"/>
+<circle cx="72" cy="142" r="10" fill="white" stroke="#2b2724" stroke-width="1.6"/>
+<text x="72" y="146" text-anchor="middle" fill="#2b2724" font-size="11">Mg</text>
+<text x="72" y="84" text-anchor="middle" fill="#8C3B2E">Ca²⁺, Na⁺</text>
+<text x="72" y="232" text-anchor="middle" fill="#2b2724">almost no current</text>
+<text x="72" y="210" text-anchor="middle" fill="#2b2724">inside −70 mV</text>
+<text x="212" y="40" text-anchor="middle" fill="#2b2724">depolarised</text>
+<path d="M150 130H185M239 130H274M150 170H185M239 170H274" stroke="#2b2724" stroke-width="2.5"/>
+<path d="M203 112Q184 108 184 150Q184 192 203 188Q198 150 203 112z" fill="#2F5D7C" fill-opacity=".25" stroke="#2F5D7C" stroke-width="1.8"/>
+<path d="M177 114l5 -9l5 9z" fill="#5B7F3A"/>
+<path d="M221 112Q240 108 240 150Q240 192 221 188Q226 150 221 112z" fill="#2F5D7C" fill-opacity=".25" stroke="#2F5D7C" stroke-width="1.8"/>
+<path d="M237 114l5 -9l5 9z" fill="#5B7F3A"/>
+<circle cx="172" cy="74" r="10" fill="white" stroke="#2b2724" stroke-width="1.6"/>
+<text x="172" y="78" text-anchor="middle" fill="#2b2724" font-size="11">Mg</text>
+<path d="M212 92V214" fill="none" stroke="#8C3B2E" stroke-width="2.4" marker-end="url(#a)"/>
+<text x="212" y="84" text-anchor="middle" fill="#8C3B2E">Ca²⁺, Na⁺</text>
+<text x="212" y="232" text-anchor="middle" fill="#8C3B2E">calcium enters</text>
+<text x="212" y="250" text-anchor="middle" fill="#2b2724">inside −20 mV</text>
+<path d="M14 283l5 -9l5 9z" fill="#5B7F3A"/>
+<text x="30" y="283" text-anchor="start" fill="#2b2724">glutamate (glycine site not drawn)</text>
+<text x="14" y="304" text-anchor="start" fill="#2b2724">Mg: magnesium ion plugging the pore</text>
+<text x="306" y="18" text-anchor="start" fill="#2b2724" font-weight="bold">Pores not plugged</text>
+<path d="M336 66V262H466" fill="none" stroke="#2b2724"/>
+<path d="M336 262h-4" stroke="#2b2724"/>
+<text x="329" y="266" text-anchor="end" fill="#2b2724">0</text>
+<path d="M336 167h-4" stroke="#2b2724"/>
+<text x="329" y="171" text-anchor="end" fill="#2b2724">0.5</text>
+<path d="M336 72h-4" stroke="#2b2724"/>
+<text x="329" y="76" text-anchor="end" fill="#2b2724">1</text>
+<path d="M362 262v4" stroke="#2b2724"/>
+<text x="362" y="279" text-anchor="middle" fill="#2b2724">−70</text>
+<path d="M427 262v4" stroke="#2b2724"/>
+<text x="427" y="279" text-anchor="middle" fill="#2b2724">−20</text>
+<path d="M453 262v4" stroke="#2b2724"/>
+<text x="453" y="279" text-anchor="middle" fill="#2b2724">0</text>
+<path d="M336 259L342 259L349 257L356 256L362 254L368 251L375 247L382 242L388 236L394 228L401 218L408 207L414 194L420 180L427 165L434 151L440 137L446 125L453 114L460 104L466 97" fill="none" stroke="#2F5D7C" stroke-width="2.4"/>
+<circle cx="362" cy="254" r="4" fill="#2F5D7C"/>
+<text x="358" y="244" text-anchor="middle" fill="#2F5D7C">0.04</text>
+<circle cx="427" cy="165" r="4" fill="#2F5D7C"/>
+<text x="418" y="161" text-anchor="end" fill="#2F5D7C">0.51</text>
+<circle cx="453" cy="114" r="4" fill="#2F5D7C"/>
+<text x="444" y="110" text-anchor="end" fill="#2F5D7C">0.78</text>
+<text x="401" y="298" text-anchor="middle" fill="#2b2724">membrane voltage (mV)</text>
+<text x="496" y="18" text-anchor="start" fill="#2b2724" font-weight="bold">Change after 60 pairings</text>
+<path d="M500 166H668M584 42V262" stroke="#2b2724" fill="none"/>
+<path d="M581 51h6" stroke="#2b2724"/>
+<text x="577" y="55" text-anchor="end" fill="#2b2724">+100%</text>
+<path d="M581 108h6" stroke="#2b2724"/>
+<text x="577" y="112" text-anchor="end" fill="#2b2724">+50%</text>
+<path d="M581 224h6" stroke="#2b2724"/>
+<text x="591" y="228" text-anchor="start" fill="#2b2724">−50%</text>
+<path d="M584 51L589 84L594 106L600 121L605 133L610 141L616 147L621 151L626 155L631 157L636 159L642 161L647 162L652 163L658 164L663 164L668 165" fill="none" stroke="#5B7F3A" stroke-width="2.4"/>
+<path d="M584 224L579 214L574 205L568 198L563 192L558 187L552 182L547 179L542 176L537 174L532 172L526 171L521 170L516 169L510 168L505 168L500 167" fill="none" stroke="#8C3B2E" stroke-width="2.4" stroke-dasharray="6 4"/>
+<text x="610" y="84" text-anchor="start" fill="#5B7F3A">pre first:</text>
+<text x="610" y="98" text-anchor="start" fill="#5B7F3A">stronger</text>
+<text x="558" y="222" text-anchor="end" fill="#8C3B2E">post first:</text>
+<text x="558" y="236" text-anchor="end" fill="#8C3B2E">weaker</text>
+<path d="M532 163v6" stroke="#2b2724"/>
+<text x="532" y="158" text-anchor="middle" fill="#2b2724">−50</text>
+<path d="M636 163v6" stroke="#2b2724"/>
+<text x="636" y="183" text-anchor="middle" fill="#2b2724">50</text>
+<text x="584" y="279" text-anchor="middle" fill="#2b2724">time from pre to post</text>
+<text x="584" y="294" text-anchor="middle" fill="#2b2724">spike (ms)</text>
+</svg>
