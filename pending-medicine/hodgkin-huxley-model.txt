@@ -1,5 +1,0 @@
-Checked independently by my own scripts: resting gates, leak potential, clamp values, threshold 13.3 uA/cm2, peak +39, undershoot -76 mV, conductances 32 and 12.6, sodium charge 1.4 uC/cm2 (ratios 13 and 4), onset of firing near 6.3 uA/cm2, and speed: a cable simulation gives 18.7 m/s (page 18.8) and 9.3 at a quarter of the radius. Figure agrees.
-Full text (by passage): Korngreen 2026 (120 mS/cm2, 35.4 ohm cm, phasic firing), Ganguly 2019 (6.3 C, Q10 of 3), Goldwyn & Shea-Brown 2011 (subunits, later sodium scheme). CC BY confirmed.
-Corrected: the total clamp current reverses at 1.6 ms, not "a few milliseconds later"; firing starts at a little over 50 per second (52 at 6.3, 54 at 6.4 uA/cm2); constants came from clamped axons, not "every constant".
-Removed from references: Stiles & Gray, arXiv 1908.05086, because no licence could be confirmed. It remains the source, through a summarised fetch, of 0.238 mm and the measured 21.2 m/s at 18.5 C; it also reports that some freshly dissected fibres did fire repeatedly.
-NOT verified: the 1952 paper itself (sign convention, sodium replacement).

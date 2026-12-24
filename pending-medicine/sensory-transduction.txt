@@ -1,6 +1,0 @@
-Second-agent check. The three papers opened as PMC full text (searched for the claims used), Wikipedia "Mechanoreceptor" read; authors, titles, licences confirmed.
-Confirmed: PIEZO2 faults with selective touch loss and poorer proprioception, doubt about human Ruffini endings (Cobo); 40 microseconds, direction of deflection, K+ as main carrier (Qiu); Na+/Ca2+ dark current, cascade, hyperpolarisation, less glutamate, amplification in the cascade (Michalakis); adaptation, field sizes, 50 and 250 Hz, frequency coding (Wikipedia).
-Changed: the 40 microseconds were measured in the bullfrog, now stated.
-Recomputed: table (0, 67, 126, 258 per second), intervals 6 to 14 ms, gain 0.013 at 1 Hz and 0.95 at 250 Hz; script rerun gives the same figure.
-Assumed and labelled: threshold 15 mV, tau 10 ms, refractory time 1 ms, receptor potentials, tau_a 2 ms. Decay times 60 and 12 ms are in the figure script only. The filter explains the low-frequency cut, not the fall above the optimum. The off response is drawn positive, a simplification.
-Not sourced: light seen on pressing the closed eye; pattern coding in taste, smell and texture. Textbook statements.

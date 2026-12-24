@@ -1,8 +1,0 @@
-Independent check done.
-STROBE explanation (PMC2020496): CC BY 4.0 and authors confirmed; text searched: confusion of effects, residual confounding with broad classes, matched case-control odds ratio biased towards 1, advice against choosing confounders by significance tests: agree.
-Wikipedia "Confounding" reread: criteria and their limits, maternal age and Down syndrome, indication, colliders, randomisation agree. Its remark that differing stratum risk ratios mean confounding is wrong (effect modification) and is not used.
-Recomputed: 0.164, 0.112, 1.46; distortion 8.2/2.8 = 2.93; standardised 0.11/0.22; Mantel-Haenszel 35.2/70.4 = 0.5. Bounds (at most gamma, at most p1/p0) hold for one binary confounder and multiplicative effects, as the page assumes.
-Figure looked at: lines, points and arrows agree with the table.
-No error found, page text unchanged.
-The treatment table is INVENTED and labelled so.
-Remains unverified in an opened source: that Down syndrome is commoner in fourth and fifth children (Wikipedia explains the confounding, gives no figures); salt, blood pressure and stroke (illustration only); change of the odds ratio without confounding (textbook).

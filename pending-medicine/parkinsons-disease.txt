@@ -1,6 +1,0 @@
-Listed: Galvan 2015 and Sarkar 2016 (CC BY 4.0, read), Wikipedia "Parkinson's disease" (CC BY-SA 4.0).
-Not listed (no open licence confirmed): Fox et al. 2018, Movement Disorder Society evidence-based review (doi 10.1002/mds.27372), abstract only, literature to end of 2016: levodopa, STN and GPi stimulation, no disease-modifying intervention. Wikipedia still says none as of 2025.
-Model: d = s(1+k)/(s+k) from release and linear uptake is mine; k = 0.2 is assumed. The limits 0.75 and 0.4 come from the toy model on the basal ganglia page. Losses of 66.7% and 90% are computed by the figure script. Not fitted to data; the overlap with 50-80% depends on the choice of k.
-NOT verified in an opened source: that fluctuations arise because few terminals store dopamine (worded as likely); that small automatic movements fade early while a cue can release a step; origin of tremor in other circuits (worded as probably); receptor supersensitivity; time course of MPTP in animals; Lewy bodies harmful or protective.
-50-80% is quoted for nigral neurons; the model uses striatal terminals, which is not the same quantity.
-Also standard but not seen in an opened source: pale nigra, onset on one side, shrinking handwriting, dopamine crossing poorly into the brain.

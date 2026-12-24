@@ -1,5 +1,0 @@
-Independent check. Opened: Vandenberghe 2016, Gavriilidis 2022, Bouchareb 2024 (all CC BY 4.0, full text): 500-600 ps timing, windows of 4-6 ns, gain in large patients, 0.635 and 1.899 MeV, NaI(Tl), OSEM. Also read, not listed: Alqahtani 2023 (10.1016/j.jsps.2022.12.013, licence not confirmed; 99mTc 140 keV and 6.03 h, resolution 5-7 mm PET, 10-14 mm SPECT) and Du & Jones 2023 (10.1186/s40658-022-00523-6; 0.0022 D, partial volume effect). Wikipedia PET not reopened.
-Recomputed: collimator 7.5 and 8.3 mm, 1.6 x 10^-4; ring 0.24 and 0.16; attenuation 0.15, 6.8 and 0.22; 2.3 ns; 75 mm; 2.7 mm; decay fractions. MLEM and randoms derivations followed: correct.
-Corrected: figure label "511 keV" that crossed the body outline. Text unchanged.
-Assumed: collimator and ring sizes, detection probability 0.8, intrinsic resolution 3.5 mm.
-Not checked in an opened source: water attenuation coefficients (the writer computed them), half-lives other than 99mTc, FDG in inflamed tissue.
