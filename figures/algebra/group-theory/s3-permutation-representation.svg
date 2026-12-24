@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="600" height="360" font-family="DejaVu Sans, Verdana, sans-serif" font-size="13" fill="#2b2724">
+<path d="M210 28L210 352" stroke="#5B7F3A" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="218" y="40" fill="#5B7F3A">mirror of (1 2)</text>
+<polygon points="330,121 90,121 210,329" fill="#B07A2A" fill-opacity="0.12" stroke="#B07A2A"/>
+<path d="M210 190L320 127" stroke="#8C3B2E" stroke-width="3"/><path d="M330 121L322 131L317 123Z" fill="#8C3B2E"/>
+<text x="340" y="115" fill="#8C3B2E" font-size="15">e₁</text>
+<path d="M210 190L100 127" stroke="#8C3B2E" stroke-width="3"/><path d="M90 121L103 123L98 131Z" fill="#8C3B2E"/>
+<text x="56" y="115" fill="#8C3B2E" font-size="15">e₂</text>
+<path d="M210 190L210 317" stroke="#8C3B2E" stroke-width="3"/><path d="M210 329L205 317L215 317Z" fill="#8C3B2E"/>
+<text x="218" y="347" fill="#8C3B2E" font-size="15">e₃</text>
+<path d="M210 190L274 190" stroke="#2F5D7C" stroke-width="2" stroke-dasharray="5 3"/><path d="M286 190L274 195L274 185Z" fill="#2F5D7C"/>
+<text x="290" y="208" fill="#2F5D7C">u₁</text>
+<path d="M210 190L210 126" stroke="#2F5D7C" stroke-width="2" stroke-dasharray="5 3"/><path d="M210 114L215 126L205 126Z" fill="#2F5D7C"/>
+<text x="184" y="118" fill="#2F5D7C">u₂</text>
+<circle cx="210" cy="190" r="8" fill="#fff" stroke="#2b2724" stroke-width="1.5"/><circle cx="210" cy="190" r="2.5" fill="#2b2724"/>
+<circle cx="408" cy="66" r="8" fill="#fff" stroke="#2b2724" stroke-width="1.5"/><circle cx="408" cy="66" r="2.5" fill="#2b2724"/>
+<text x="424" y="62">line of (1, 1, 1),</text>
+<text x="424" y="78">towards the viewer:</text>
+<text x="424" y="94">trivial representation</text>
+<path d="M400 130H418" stroke="#8C3B2E" stroke-width="3"/>
+<text x="424" y="126">axes projected on</text>
+<text x="424" y="142">x + y + z = 0</text>
+<path d="M400 176H418" stroke="#2F5D7C" stroke-width="2" stroke-dasharray="5 3"/>
+<text x="424" y="180">basis u₁, u₂ of the plane:</text>
+<text x="424" y="196">two-dimensional irrep</text>
+<text x="400" y="240">(1 2 3): turn by 120°</text>
+<text x="400" y="260">(1 2): reflect in the</text>
+<text x="400" y="276">dashed line</text>
+</svg>

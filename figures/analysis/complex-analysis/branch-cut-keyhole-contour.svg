@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<path d="M30 160H190M190 10V310" stroke="#2b2724" stroke-width="0.7"/>
+<path d="M190 160H350" stroke="#B07A2A" stroke-width="2"/>
+<path d="M194 156l6 8M202 156l6 8M210 156l6 8M218 156l6 8M226 156l6 8M234 156l6 8M242 156l6 8M250 156l6 8M258 156l6 8M266 156l6 8M274 156l6 8M282 156l6 8M290 156l6 8M298 156l6 8M306 156l6 8M314 156l6 8M322 156l6 8M330 156l6 8M338 156l6 8M346 156l6 8" stroke="#B07A2A" stroke-width="1.2"/>
+<path d="M207 154H320A130 130 0 1 0 320 166H207A18 18 0 1 1 207 154Z" fill="#2F5D7C" fill-opacity="0.08" stroke="#2F5D7C" stroke-width="2"/>
+<path d="M258 158L265 154L258 150" fill="none" stroke="#2F5D7C" stroke-width="2"/>
+<path d="M272 162L265 166L272 170" fill="none" stroke="#2F5D7C" stroke-width="2"/>
+<path d="M197 26L190 30L197 34" fill="none" stroke="#2F5D7C" stroke-width="2"/>
+<path d="M183 294L190 290L183 286" fill="none" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="190" cy="160" r="3.5" fill="#2b2724"/>
+<path d="M114 154l12 12M114 166l12 -12" stroke="#8C3B2E" stroke-width="2.5"/>
+<text x="120" y="182" text-anchor="middle" fill="#8C3B2E">−1</text>
+<text x="224" y="146" fill="#2F5D7C">arg <tspan font-style="italic">z</tspan> = 0</text>
+<text x="224" y="185" fill="#2F5D7C">arg <tspan font-style="italic">z</tspan> = 2π</text>
+<text x="288" y="62" fill="#2F5D7C"><tspan font-style="italic">R</tspan></text>
+<text x="168" y="138" fill="#2F5D7C">ε</text>
+<text x="328" y="150" fill="#B07A2A">cut</text>
+<text x="380" y="40" font-weight="bold">∫₀<tspan dy="-6" font-size="9">∞</tspan><tspan dy="6"> <tspan font-style="italic">x</tspan></tspan><tspan dy="-6" font-size="9"><tspan font-style="italic">a</tspan>−1</tspan><tspan dy="6"> / (1 + <tspan font-style="italic">x</tspan>) d<tspan font-style="italic">x</tspan></tspan></text>
+<text x="380" y="64">= π / sin(π<tspan font-style="italic">a</tspan>),  0 &lt; <tspan font-style="italic">a</tspan> &lt; 1</text>
+<text x="380" y="112">× pole at −1, residue −e<tspan dy="-6" font-size="9"><tspan font-style="italic">i</tspan>π<tspan font-style="italic">a</tspan></tspan></text>
+<text x="380" y="136">● branch point at 0; hatched line: cut</text>
+<text x="380" y="184"><tspan font-style="italic">a</tspan> = 0.5: numerical 3.1416,</text>
+<text x="380" y="208">π / sin(π<tspan font-style="italic">a</tspan>) = 3.1416</text>
+<text x="380" y="232"><tspan font-style="italic">a</tspan> = 0.3333: numerical 3.6276,</text>
+<text x="380" y="256">π / sin(π<tspan font-style="italic">a</tspan>) = 3.6276</text>
+</svg>

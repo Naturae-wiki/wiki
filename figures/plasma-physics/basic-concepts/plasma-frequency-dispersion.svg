@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 300" width="660" height="300" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<path d="M64 24V240H294" fill="none" stroke="#2b2724"/>
+<path d="M64 240v4" stroke="#2b2724"/><text x="64" y="257" text-anchor="middle">0</text>
+<path d="M141 240v4" stroke="#2b2724"/><text x="141" y="257" text-anchor="middle">1</text>
+<path d="M217 240v4" stroke="#2b2724"/><text x="217" y="257" text-anchor="middle">2</text>
+<path d="M294 240v4" stroke="#2b2724"/><text x="294" y="257" text-anchor="middle">3</text>
+<path d="M64 240h-4" stroke="#2b2724"/><text x="57" y="244" text-anchor="end">0</text>
+<path d="M64 178h-4" stroke="#2b2724"/><text x="57" y="182" text-anchor="end">1</text>
+<path d="M64 117h-4" stroke="#2b2724"/><text x="57" y="121" text-anchor="end">2</text>
+<path d="M64 55h-4" stroke="#2b2724"/><text x="57" y="59" text-anchor="end">3</text>
+<text x="179" y="278" text-anchor="middle">c k / ωₚ</text><text transform="translate(30 132) rotate(-90)" text-anchor="middle">ω / ωₚ</text>
+<polyline points="64,240 68,237 72,234 76,231 79,228 83,225 87,221 91,218 95,215 98,212 102,209 106,206 110,203 114,200 118,197 122,194 125,191 129,188 133,184 137,181 141,178 144,175 148,172 152,169 156,166 160,163 164,160 168,157 171,154 175,151 179,147 183,144 187,141 190,138 194,135 198,132 202,129 206,126 210,123 214,120 217,117 221,113 225,110 229,107 233,104 236,101 240,98 244,95 248,92 252,89 256,86 260,83 263,80 267,76 271,73 275,70 279,67 282,64 286,61 290,58 294,55" fill="none" stroke="#2b2724" stroke-width="1.5" stroke-dasharray="5 3"/>
+<polyline points="64,178 68,178 72,178 76,178 79,177 83,176 87,176 91,175 95,174 98,172 102,171 106,170 110,168 114,166 118,165 122,163 125,161 129,159 133,157 137,155 141,153 144,151 148,148 152,146 156,144 160,141 164,139 168,136 171,134 175,131 179,129 183,126 187,124 190,121 194,118 198,116 202,113 206,110 210,107 214,105 217,102 221,99 225,96 229,94 233,91 236,88 240,85 244,82 248,80 252,77 256,74 260,71 263,68 267,65 271,62 275,59 279,57 282,54 286,51 290,48 294,45" fill="none" stroke="#8C3B2E" stroke-width="2"/>
+<polyline points="64,178 68,178 72,178 76,178 79,178 83,178 87,178 91,178 95,178 98,178 102,178 106,178 110,178 114,178 118,178 122,178 125,178 129,178 133,178 137,177 141,177 144,177 148,177 152,177 156,177 160,177 164,177 168,177 171,176 175,176 179,176 183,176 187,176 190,176 194,176 198,176 202,175 206,175 210,175 214,175 217,175 221,175 225,174 229,174 233,174 236,174 240,174 244,173 248,173 252,173 256,173 260,173 263,172 267,172 271,172 275,172 279,171 282,171 286,171 290,171 294,170" fill="none" stroke="#2F5D7C" stroke-width="2" stroke-dasharray="2 3"/>
+<path d="M64 178h230" stroke="#2b2724" stroke-width="0.7" stroke-dasharray="1 3"/>
+<text x="175" y="120" text-anchor="end" fill="#8C3B2E">light in plasma</text>
+<text x="268" y="97">vacuum</text>
+<text x="236" y="164" fill="#2F5D7C" text-anchor="middle">Langmuir wave</text>
+<path d="M400 24V240H630" fill="none" stroke="#2b2724"/>
+<path d="M400 240v4" stroke="#2b2724"/><text x="400" y="257" text-anchor="middle">0</text>
+<path d="M458 240v4" stroke="#2b2724"/><text x="458" y="257" text-anchor="middle">1</text>
+<path d="M515 240v4" stroke="#2b2724"/><text x="515" y="257" text-anchor="middle">2</text>
+<path d="M572 240v4" stroke="#2b2724"/><text x="572" y="257" text-anchor="middle">3</text>
+<path d="M630 240v4" stroke="#2b2724"/><text x="630" y="257" text-anchor="middle">4</text>
+<path d="M400 240h-4" stroke="#2b2724"/><text x="393" y="244" text-anchor="end">0</text>
+<path d="M400 132h-4" stroke="#2b2724"/><text x="393" y="136" text-anchor="end">0.5</text>
+<path d="M400 24h-4" stroke="#2b2724"/><text x="393" y="28" text-anchor="end">1</text>
+<text x="515" y="278" text-anchor="middle">ω / ωₚ</text><text transform="translate(366 132) rotate(-90)" text-anchor="middle">refractive index n</text>
+<rect x="401" y="24" width="57" height="216" fill="#B07A2A" fill-opacity="0.18"/>
+<text x="429" y="84" text-anchor="middle" font-size="11">no</text><text x="429" y="98" text-anchor="middle" font-size="11">propagation</text>
+<polyline points="458,240 458,233 458,227 458,220 458,214 458,207 458,201 459,194 459,188 460,182 460,176 461,170 461,164 462,159 463,153 464,148 464,143 465,138 466,133 467,128 468,124 469,119 471,115 472,111 473,107 474,103 476,99 477,96 479,93 480,89 482,86 483,84 485,81 487,78 489,76 491,73 492,71 494,69 496,67 498,65 501,63 503,61 505,59 507,58 510,56 512,55 515,53 517,52 520,51 522,49 525,48 528,47 530,46 533,45 536,44 539,43 542,42 545,42 548,41 551,40 555,40 558,39 561,38 564,38 568,37 571,37 575,36 578,36 582,35 586,35 590,34 593,34 597,33 601,33 605,33 609,32 613,32 617,32 621,31 626,31 630,31" fill="none" stroke="#8C3B2E" stroke-width="2"/>
+<path d="M400 24h230" stroke="#2b2724" stroke-dasharray="5 3" stroke-width="1.5"/>
+<text x="626" y="18" text-anchor="end">vacuum, n = 1</text>
+<text x="529" y="68" fill="#8C3B2E">n = √(1 − ωₚ²/ω²)</text>
+</svg>

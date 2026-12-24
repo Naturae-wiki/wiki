@@ -37,6 +37,10 @@ reviews: []
 ---
 Anatomy describes a body that can be looked at on many scales, from the molecules inside a cell to a person standing in a room. Rather than treating these scales as unrelated, anatomists and physiologists arrange them in a hierarchy of **levels of organisation**: chemical, cellular, tissue, organ, organ system and organism. Each level is built from units of the level below, and each has properties that its parts do not have on their own. This page sets out the levels, gives an example at each one, and explains why the scheme is useful and where it is only a convention.
 
+The figure follows one thread through the whole hierarchy, the stomach example used below: molecules make up the cells of the stomach lining, those cells form tissues, four tissue types form the stomach, the stomach belongs to the digestive system, and the systems together make the person. The bar at the bottom shows the chemical level as shares of body mass by element.
+
+![The six levels of organisation as a ladder from chemical to organism, each with its example in the stomach thread, and a bar of body mass by element: oxygen 65 %, carbon 18.5 %, hydrogen 9.5 %, nitrogen 3.2 %, all others 3.8 %](../../../figures/anatomy/body-organization/levels-of-organization.svg)
+
 ## Chemical and cellular levels
 
 At the **chemical level** the body is matter like any other. Four elements make up about 96 % of its mass: oxygen (about 65 %), carbon (about 18.5 %), hydrogen (about 9.5 %) and nitrogen (about 3.2 %). Calcium and phosphorus, mostly in bone, come next, followed by small amounts of potassium, sulphur, sodium, chlorine and magnesium, and traces of others such as iron and iodine. Most of the oxygen and hydrogen is in water, which accounts for roughly 60 % of the mass of an adult man.

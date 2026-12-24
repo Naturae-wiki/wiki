@@ -27,6 +27,10 @@ Each phrase of the definition carries weight.
 - **Specified populations** are the unit of study. The population must be defined, for example the residents of a region in a given year or the guests at one wedding, because every measure of frequency needs a denominator.
 - **Application** completes the definition. Epidemiological findings are meant to be used, to decide where to direct prevention, which outbreak to investigate or whether a programme is working, and this step needs judgement about local conditions as well as data.
 
+The figure makes the point about frequency concrete with the example from the first item of the list. Forty cases are forty cases whether they occur in a village of 500 people or in a city of 5 million, but divided by the population they become 8,000 and 0.8 cases per 100,000 people: the same count stands for a risk ten thousand times higher in the village.
+
+![Left, equal counts of 40 cases in a village of 500 and a city of 5,000,000; right, the same counts as rates on a logarithmic scale, 8,000 and 0.8 cases per 100,000 people, a ratio of 10,000](../../../figures/epidemiology-and-public-health/disease-frequency/same-count-different-denominator.svg)
+
 ## The population rather than the patient
 
 A clinician and an epidemiologist may look at the same person with the same diagnosis, but they treat that person differently in their reasoning. For the clinician the person is the whole problem. For the epidemiologist the person is one unit of a count, one entry in the numerator of a fraction whose denominator is the population at risk. The questions that follow are about groups: is this illness more frequent this month than last, more frequent in one district than in another, more frequent among people with a given exposure than among people without it?

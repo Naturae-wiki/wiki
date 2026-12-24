@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<path d="M64 24V270H610" fill="none" stroke="#2b2724"/>
+<path d="M64 270h-5" stroke="#2b2724"/><text x="55" y="274" text-anchor="end">0</text>
+<path d="M64 212h-5" stroke="#2b2724"/><text x="55" y="216" text-anchor="end">8</text>
+<path d="M64 154h-5" stroke="#2b2724"/><text x="55" y="158" text-anchor="end">16</text>
+<path d="M64 96h-5" stroke="#2b2724"/><text x="55" y="100" text-anchor="end">24</text>
+<path d="M64 38h-5" stroke="#2b2724"/><text x="55" y="42" text-anchor="end">32</text>
+<path d="M72 270v5" stroke="#2b2724"/><text x="72" y="289" text-anchor="middle">0</text>
+<path d="M138 270v5" stroke="#2b2724"/><text x="138" y="289" text-anchor="middle">4</text>
+<path d="M204 270v5" stroke="#2b2724"/><text x="204" y="289" text-anchor="middle">8</text>
+<path d="M271 270v5" stroke="#2b2724"/><text x="271" y="289" text-anchor="middle">12</text>
+<path d="M337 270v5" stroke="#2b2724"/><text x="337" y="289" text-anchor="middle">16</text>
+<path d="M403 270v5" stroke="#2b2724"/><text x="403" y="289" text-anchor="middle">20</text>
+<path d="M470 270v5" stroke="#2b2724"/><text x="470" y="289" text-anchor="middle">24</text>
+<path d="M536 270v5" stroke="#2b2724"/><text x="536" y="289" text-anchor="middle">28</text>
+<path d="M602 270v5" stroke="#2b2724"/><text x="602" y="289" text-anchor="middle">32</text>
+<text x="337" y="314" text-anchor="middle">bin k (frequency in Hz, since NΔt = 1 s)</text>
+<text x="18" y="147" text-anchor="middle" transform="rotate(-90 18 147)">magnitude |Xₖ|</text>
+<path d="M221 154H354" stroke="#B07A2A" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="360" y="158">16: height if 12.5 Hz were on a bin</text>
+<path d="M72 270V265" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="72" cy="265" r="3.5" fill="#2F5D7C"/>
+<path d="M89 270V265" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="89" cy="265" r="3.5" fill="#2F5D7C"/>
+<path d="M105 270V265" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="105" cy="265" r="3.5" fill="#2F5D7C"/>
+<path d="M122 270V265" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="122" cy="265" r="3.5" fill="#2F5D7C"/>
+<path d="M138 270V264" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="138" cy="264" r="3.5" fill="#2F5D7C"/>
+<path d="M155 270V38" stroke="#8C3B2E" stroke-width="2"/>
+<rect x="151" y="34" width="8" height="8" fill="#8C3B2E"/>
+<path d="M171 270V263" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="171" cy="263" r="3.5" fill="#2F5D7C"/>
+<path d="M188 270V262" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="188" cy="262" r="3.5" fill="#2F5D7C"/>
+<path d="M204 270V261" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="204" cy="261" r="3.5" fill="#2F5D7C"/>
+<path d="M221 270V259" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="221" cy="259" r="3.5" fill="#2F5D7C"/>
+<path d="M238 270V254" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="238" cy="254" r="3.5" fill="#2F5D7C"/>
+<path d="M254 270V245" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="254" cy="245" r="3.5" fill="#2F5D7C"/>
+<path d="M271 270V196" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="271" cy="196" r="3.5" fill="#2F5D7C"/>
+<path d="M287 270V197" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="287" cy="197" r="3.5" fill="#2F5D7C"/>
+<path d="M304 270V246" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="304" cy="246" r="3.5" fill="#2F5D7C"/>
+<path d="M320 270V256" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="320" cy="256" r="3.5" fill="#2F5D7C"/>
+<path d="M337 270V260" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="337" cy="260" r="3.5" fill="#2F5D7C"/>
+<path d="M354 270V262" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="354" cy="262" r="3.5" fill="#2F5D7C"/>
+<path d="M370 270V264" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="370" cy="264" r="3.5" fill="#2F5D7C"/>
+<path d="M387 270V265" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="387" cy="265" r="3.5" fill="#2F5D7C"/>
+<path d="M403 270V265" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="403" cy="265" r="3.5" fill="#2F5D7C"/>
+<path d="M420 270V266" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="420" cy="266" r="3.5" fill="#2F5D7C"/>
+<path d="M436 270V266" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="436" cy="266" r="3.5" fill="#2F5D7C"/>
+<path d="M453 270V266" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="453" cy="266" r="3.5" fill="#2F5D7C"/>
+<path d="M470 270V267" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="470" cy="267" r="3.5" fill="#2F5D7C"/>
+<path d="M486 270V267" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="486" cy="267" r="3.5" fill="#2F5D7C"/>
+<path d="M503 270V267" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="503" cy="267" r="3.5" fill="#2F5D7C"/>
+<path d="M519 270V267" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="519" cy="267" r="3.5" fill="#2F5D7C"/>
+<path d="M536 270V267" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="536" cy="267" r="3.5" fill="#2F5D7C"/>
+<path d="M552 270V267" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="552" cy="267" r="3.5" fill="#2F5D7C"/>
+<path d="M569 270V267" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="569" cy="267" r="3.5" fill="#2F5D7C"/>
+<path d="M585 270V267" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="585" cy="267" r="3.5" fill="#2F5D7C"/>
+<path d="M602 270V267" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="602" cy="267" r="3.5" fill="#2F5D7C"/>
+<text x="165" y="43">5 Hz tone: one bin, height <tspan font-style="italic">N</tspan>/2 = 32</text>
+<text x="297" y="190">12.5 Hz tone: leaks, peaks 10.3 and 10.1</text>
+</svg>
