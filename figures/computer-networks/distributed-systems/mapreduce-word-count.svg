@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 390" width="720" height="390" font-family="sans-serif">
+<path d="M150 88 L190 88" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M350 62 L430 126" fill="none" stroke="#2F5D7C" stroke-width="1.5"/>
+<path d="M350 112 L430 278" fill="none" stroke="#8C3B2E" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M150 206 L190 206" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M350 180 L430 140" fill="none" stroke="#2F5D7C" stroke-width="1.5"/>
+<path d="M350 230 L430 292" fill="none" stroke="#8C3B2E" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M150 324 L190 324" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M350 298 L430 154" fill="none" stroke="#2F5D7C" stroke-width="1.5"/>
+<path d="M350 348 L430 306" fill="none" stroke="#8C3B2E" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M570 140 L612 140" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M570 292 L612 292" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="10" y="66" width="140" height="44" fill="#e9e5df" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M190 88 L181.7 84.5 L181.7 91.5 Z" fill="#2b2724"/>
+<rect x="190" y="40" width="160" height="44" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M430 126 L425.7 118.1 L421.3 123.6 Z" fill="#2F5D7C"/>
+<rect x="190" y="90" width="160" height="44" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M430 278 L429.6 269 L423.2 272.1 Z" fill="#8C3B2E"/>
+<rect x="10" y="184" width="140" height="44" fill="#e9e5df" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M190 206 L181.7 202.5 L181.7 209.5 Z" fill="#2b2724"/>
+<rect x="190" y="158" width="160" height="44" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M430 140 L421 140.6 L424.2 146.8 Z" fill="#2F5D7C"/>
+<rect x="190" y="208" width="160" height="44" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M430 292 L425.6 284.2 L421.3 289.7 Z" fill="#8C3B2E"/>
+<rect x="10" y="302" width="140" height="44" fill="#e9e5df" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M190 324 L181.7 320.5 L181.7 327.5 Z" fill="#2b2724"/>
+<rect x="190" y="276" width="160" height="44" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M430 154 L422.9 159.5 L429 162.9 Z" fill="#2F5D7C"/>
+<rect x="190" y="326" width="160" height="44" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M430 306 L421 306.8 L424.3 313 Z" fill="#8C3B2E"/>
+<rect x="430" y="99" width="140" height="82" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M612 140 L603.7 136.5 L603.7 143.5 Z" fill="#2b2724"/>
+<rect x="612" y="99" width="100" height="82" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="430" y="262" width="140" height="60" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M612 292 L603.7 288.5 L603.7 295.5 Z" fill="#2b2724"/>
+<rect x="612" y="262" width="100" height="60" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="80" y="22.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">input</text>
+<text x="270" y="22.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">map output</text>
+<text x="500" y="22.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">sorted groups</text>
+<text x="662" y="22.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">output</text>
+<text x="80" y="92.5" font-size="13" fill="#2b2724" text-anchor="middle">rain falls on rain</text>
+<text x="270" y="58.4" font-size="13" fill="#2b2724" text-anchor="middle">rain 1, on 1,</text>
+<text x="270" y="74.7" font-size="13" fill="#2b2724" text-anchor="middle">rain 1</text>
+<text x="270" y="116.5" font-size="13" fill="#2b2724" text-anchor="middle">falls 1</text>
+<text x="80" y="210.6" font-size="13" fill="#2b2724" text-anchor="middle">snow falls on hills</text>
+<text x="270" y="184.6" font-size="13" fill="#2b2724" text-anchor="middle">snow 1, on 1</text>
+<text x="270" y="234.6" font-size="13" fill="#2b2724" text-anchor="middle">falls 1, hills 1</text>
+<text x="80" y="328.6" font-size="13" fill="#2b2724" text-anchor="middle">rain on snow</text>
+<text x="270" y="294.4" font-size="13" fill="#2b2724" text-anchor="middle">rain 1, on 1,</text>
+<text x="270" y="310.7" font-size="13" fill="#2b2724" text-anchor="middle">snow 1</text>
+<text x="270" y="352.6" font-size="13" fill="#2b2724" text-anchor="middle">(empty)</text>
+<text x="500" y="127.4" font-size="14" fill="#2b2724" text-anchor="middle">on: 1, 1, 1</text>
+<text x="500" y="144.9" font-size="14" fill="#2b2724" text-anchor="middle">rain: 1, 1, 1</text>
+<text x="500" y="162.4" font-size="14" fill="#2b2724" text-anchor="middle">snow: 1, 1</text>
+<text x="500" y="89.5" font-size="13" fill="#2b2724" text-anchor="middle">reduce task 0</text>
+<text x="662" y="127.4" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">on 3</text>
+<text x="662" y="144.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">rain 3</text>
+<text x="662" y="162.4" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">snow 2</text>
+<text x="500" y="288.1" font-size="14" fill="#2b2724" text-anchor="middle">falls: 1, 1</text>
+<text x="500" y="305.6" font-size="14" fill="#2b2724" text-anchor="middle">hills: 1</text>
+<text x="500" y="252.6" font-size="13" fill="#2b2724" text-anchor="middle">reduce task 1</text>
+<text x="662" y="288.1" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">falls 2</text>
+<text x="662" y="305.6" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">hills 1</text>
+</svg>

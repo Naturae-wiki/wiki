@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 495" width="760" height="495" font-family="sans-serif">
+<path d="M175 34 L175 60" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M175 112 L175 156" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M175 188 L175 232" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M80 388 L52 388 L52 172 L80 172" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M270 182 L304 182 L304 464 L270 464" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M555 34 L555 60" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M555 152 L555 196" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M555 228 L555 272" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M460 348 L432 348 L432 212 L460 212" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M650 222 L684 222 L684 424 L650 424" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="80" y="60" width="190" height="52" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="80" y="156" width="190" height="32" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="80" y="232" width="190" height="172" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="80" y="448" width="190" height="32" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M175 60 L178.5 51.7 L171.5 51.7 Z" fill="#2b2724"/>
+<path d="M175 156 L178.5 147.7 L171.5 147.7 Z" fill="#2b2724"/>
+<path d="M175 232 L178.5 223.7 L171.5 223.7 Z" fill="#2b2724"/>
+<path d="M80 172 L71.7 168.5 L71.7 175.5 Z" fill="#2b2724"/>
+<path d="M270 464 L278.3 467.5 L278.3 460.5 Z" fill="#2b2724"/>
+<rect x="460" y="60" width="190" height="92" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="460" y="196" width="190" height="32" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="460" y="272" width="190" height="92" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="460" y="408" width="190" height="32" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M555 60 L558.5 51.7 L551.5 51.7 Z" fill="#2b2724"/>
+<path d="M555 196 L558.5 187.7 L551.5 187.7 Z" fill="#2b2724"/>
+<path d="M555 272 L558.5 263.7 L551.5 263.7 Z" fill="#2b2724"/>
+<path d="M460 212 L451.7 208.5 L451.7 215.5 Z" fill="#2b2724"/>
+<path d="M650 424 L658.3 427.5 L658.3 420.5 Z" fill="#2b2724"/>
+<text x="20" y="22.9" font-size="14" fill="#2b2724" font-weight="bold">(a) Before</text>
+<text x="92" y="80.9" font-size="14" fill="#2b2724" font-family="monospace" xml:space="preserve">s = 0</text>
+<text x="92" y="100.9" font-size="14" fill="#2b2724" font-family="monospace" xml:space="preserve">i = 0</text>
+<text x="262" y="78.5" font-size="13" fill="#2b2724" text-anchor="end" font-weight="bold">B1</text>
+<text x="185" y="51.5" font-size="13" fill="#2F5D7C">live: h n w</text>
+<text x="92" y="176.9" font-size="14" fill="#2b2724" font-family="monospace" xml:space="preserve">if i &gt;= n goto B4</text>
+<text x="278" y="176.6" font-size="13" fill="#2b2724" font-weight="bold">B2</text>
+<text x="185" y="147.6" font-size="13" fill="#2F5D7C">live: h i n s w</text>
+<text x="92" y="252.9" font-size="14" fill="#2b2724" font-family="monospace" xml:space="preserve">k = 2 * 3</text>
+<text x="92" y="272.9" font-size="14" fill="#2b2724" font-family="monospace" xml:space="preserve">t = w * h</text>
+<text x="92" y="292.9" font-size="14" fill="#2b2724" font-family="monospace" xml:space="preserve">u = t * k</text>
+<text x="92" y="312.9" font-size="14" fill="#2b2724" font-family="monospace" xml:space="preserve">s = s + u</text>
+<text x="92" y="332.9" font-size="14" fill="#2b2724" font-family="monospace" xml:space="preserve">v = w * h</text>
+<text x="92" y="352.9" font-size="14" fill="#2b2724" font-family="monospace" xml:space="preserve">s = s + v</text>
+<text x="92" y="372.9" font-size="14" fill="#2b2724" font-family="monospace" xml:space="preserve">i = i + 1</text>
+<text x="92" y="392.9" font-size="14" fill="#2b2724" font-family="monospace" xml:space="preserve">goto B2</text>
+<text x="262" y="250.6" font-size="13" fill="#2b2724" text-anchor="end" font-weight="bold">B3</text>
+<text x="185" y="223.6" font-size="13" fill="#2F5D7C">live: h i n s w</text>
+<text x="92" y="468.9" font-size="14" fill="#2b2724" font-family="monospace" xml:space="preserve">return s</text>
+<text x="262" y="466.6" font-size="13" fill="#2b2724" text-anchor="end" font-weight="bold">B4</text>
+<text x="185" y="439.6" font-size="13" fill="#2F5D7C">live: s</text>
+<text x="400" y="22.9" font-size="14" fill="#2b2724" font-weight="bold">(b) After</text>
+<text x="472" y="80.9" font-size="14" fill="#2b2724" font-family="monospace" xml:space="preserve">s = 0</text>
+<text x="472" y="100.9" font-size="14" fill="#2b2724" font-family="monospace" xml:space="preserve">i = 0</text>
+<text x="472" y="120.9" font-size="14" fill="#2b2724" font-family="monospace" xml:space="preserve">t = w * h</text>
+<text x="472" y="140.9" font-size="14" fill="#2b2724" font-family="monospace" xml:space="preserve">u = t * 6</text>
+<text x="642" y="78.5" font-size="13" fill="#2b2724" text-anchor="end" font-weight="bold">B1</text>
+<text x="565" y="51.5" font-size="13" fill="#2F5D7C">live: h n w</text>
+<text x="472" y="216.9" font-size="14" fill="#2b2724" font-family="monospace" xml:space="preserve">if i &gt;= n goto B4</text>
+<text x="658" y="216.6" font-size="13" fill="#2b2724" font-weight="bold">B2</text>
+<text x="565" y="187.6" font-size="13" fill="#2F5D7C">live: i n s t u</text>
+<text x="472" y="292.9" font-size="14" fill="#2b2724" font-family="monospace" xml:space="preserve">s = s + u</text>
+<text x="472" y="312.9" font-size="14" fill="#2b2724" font-family="monospace" xml:space="preserve">s = s + t</text>
+<text x="472" y="332.9" font-size="14" fill="#2b2724" font-family="monospace" xml:space="preserve">i = i + 1</text>
+<text x="472" y="352.9" font-size="14" fill="#2b2724" font-family="monospace" xml:space="preserve">goto B2</text>
+<text x="642" y="290.6" font-size="13" fill="#2b2724" text-anchor="end" font-weight="bold">B3</text>
+<text x="565" y="263.6" font-size="13" fill="#2F5D7C">live: i n s t u</text>
+<text x="472" y="428.9" font-size="14" fill="#2b2724" font-family="monospace" xml:space="preserve">return s</text>
+<text x="642" y="426.6" font-size="13" fill="#2b2724" text-anchor="end" font-weight="bold">B4</text>
+<text x="565" y="399.6" font-size="13" fill="#2F5D7C">live: s</text>
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" width="800" height="430" font-family="sans-serif">
+<path d="M40 75 L560 75" fill="none" stroke="#8a837c" stroke-width="1"/>
+<path d="M40 165 L560 165" fill="none" stroke="#8a837c" stroke-width="1"/>
+<path d="M126 91 L231 149" fill="none" stroke="#2F5D7C" stroke-width="2.2"/>
+<path d="M376 91 L481 149" fill="none" stroke="#B07A2A" stroke-width="2.2" stroke-dasharray="6 3"/>
+<path d="M655.6 107.5 Q695 76 734.4 107.5" fill="none" stroke="#2b2724" stroke-width="2"/>
+<path d="M40 285 L560 285" fill="none" stroke="#8a837c" stroke-width="1"/>
+<path d="M40 375 L560 375" fill="none" stroke="#8a837c" stroke-width="1"/>
+<path d="M126 301 L231 359" fill="none" stroke="#2F5D7C" stroke-width="2.2"/>
+<path d="M376 359 L481 301" fill="none" stroke="#B07A2A" stroke-width="2.2" stroke-dasharray="6 3"/>
+<path d="M655.6 317.5 Q695 286 734.4 317.5" fill="none" stroke="#2b2724" stroke-width="2"/>
+<path d="M734.4 342.5 Q695 374 655.6 342.5" fill="none" stroke="#2b2724" stroke-width="2"/>
+<rect x="60" y="59" width="112" height="32" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="185" y="149" width="112" height="32" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="310" y="59" width="112" height="32" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="435" y="149" width="112" height="32" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M231 149 L225.4 141.9 L222 148.1 Z" fill="#2F5D7C"/>
+<path d="M481 149 L475.4 141.9 L472 148.1 Z" fill="#B07A2A"/>
+<circle cx="640" cy="120" r="20" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="750" cy="120" r="20" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M734.4 107.5 L730.1 99.6 L725.7 105.1 Z" fill="#2b2724"/>
+<rect x="60" y="269" width="112" height="32" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="185" y="359" width="112" height="32" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="310" y="359" width="112" height="32" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="435" y="269" width="112" height="32" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M231 359 L225.4 351.9 L222 358.1 Z" fill="#2F5D7C"/>
+<path d="M481 301 L472 301.9 L475.4 308.1 Z" fill="#B07A2A"/>
+<circle cx="640" cy="330" r="20" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="750" cy="330" r="20" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M734.4 317.5 L730.1 309.6 L725.7 315.1 Z" fill="#2b2724"/>
+<path d="M655.6 342.5 L659.9 350.4 L664.3 344.9 Z" fill="#2b2724"/>
+<text x="8" y="35.2" font-size="15" fill="#5B7F3A" font-weight="bold">serialisable</text>
+<text x="8" y="80.2" font-size="15" fill="#2b2724" font-weight="bold">T1</text>
+<text x="8" y="170.2" font-size="15" fill="#2b2724" font-weight="bold">T2</text>
+<text x="116" y="79.9" font-size="14" fill="#2b2724" text-anchor="middle">r1(A)  w1(A)</text>
+<text x="241" y="169.9" font-size="14" fill="#2b2724" text-anchor="middle">r2(A)  w2(A)</text>
+<text x="366" y="79.9" font-size="14" fill="#2b2724" text-anchor="middle">r1(B)  w1(B)</text>
+<text x="491" y="169.9" font-size="14" fill="#2b2724" text-anchor="middle">r2(B)  w2(B)</text>
+<text x="196.5" y="116.5" font-size="13" fill="#2F5D7C">on A</text>
+<text x="446.5" y="116.5" font-size="13" fill="#B07A2A">on B</text>
+<text x="640" y="124.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">T1</text>
+<text x="750" y="124.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">T2</text>
+<text x="695" y="54.5" font-size="13" fill="#2b2724" text-anchor="middle">precedence graph</text>
+<text x="695" y="88.5" font-size="13" fill="#2b2724" text-anchor="middle">A and B</text>
+<text x="8" y="245.2" font-size="15" fill="#8C3B2E" font-weight="bold">not serialisable</text>
+<text x="8" y="290.2" font-size="15" fill="#2b2724" font-weight="bold">T1</text>
+<text x="8" y="380.2" font-size="15" fill="#2b2724" font-weight="bold">T2</text>
+<text x="116" y="289.9" font-size="14" fill="#2b2724" text-anchor="middle">r1(A)  w1(A)</text>
+<text x="241" y="379.9" font-size="14" fill="#2b2724" text-anchor="middle">r2(A)  w2(A)</text>
+<text x="366" y="379.9" font-size="14" fill="#2b2724" text-anchor="middle">r2(B)  w2(B)</text>
+<text x="491" y="289.9" font-size="14" fill="#2b2724" text-anchor="middle">r1(B)  w1(B)</text>
+<text x="196.5" y="326.6" font-size="13" fill="#2F5D7C">on A</text>
+<text x="446.5" y="344.6" font-size="13" fill="#B07A2A">on B</text>
+<text x="640" y="334.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">T1</text>
+<text x="750" y="334.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">T2</text>
+<text x="695" y="264.6" font-size="13" fill="#2b2724" text-anchor="middle">precedence graph</text>
+<text x="695" y="298.6" font-size="13" fill="#2b2724" text-anchor="middle">A</text>
+<text x="695" y="370.6" font-size="13" fill="#2b2724" text-anchor="middle">B</text>
+<text x="300" y="419.6" font-size="13" fill="#2b2724" text-anchor="middle">time runs from left to right; arrows join conflicting actions on the same account</text>
+</svg>
