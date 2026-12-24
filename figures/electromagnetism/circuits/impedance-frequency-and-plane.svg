@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 345" width="720" height="345" font-family="DejaVu Sans, Verdana, sans-serif" font-size="13" fill="#2b2724">
+<path d="M62 22V285H400" fill="none" stroke="#2b2724"/>
+<path d="M62.0 285v5" stroke="#2b2724"/><text x="62.0" y="306" text-anchor="middle">10³</text>
+<path d="M231.0 285v5" stroke="#2b2724"/><text x="231.0" y="306" text-anchor="middle">10⁴</text>
+<path d="M400.0 285v5" stroke="#2b2724"/><text x="400.0" y="306" text-anchor="middle">10⁵</text>
+<path d="M62 254.4h-5" stroke="#2b2724"/><text x="53" y="259.4" text-anchor="end">10</text>
+<path d="M62 152.4h-5" stroke="#2b2724"/><text x="53" y="157.4" text-anchor="end">100</text>
+<path d="M62 50.4h-5" stroke="#2b2724"/><text x="53" y="55.4" text-anchor="end">1000</text>
+<text x="231.0" y="330" text-anchor="middle">angular frequency, rad/s</text>
+<text transform="translate(16 157.5) rotate(-90)" text-anchor="middle">|Z|, ohm</text>
+<path d="M62.0 223.7L400.0 223.7" stroke="#2b2724" stroke-width="2" stroke-dasharray="2 3"/>
+<path d="M62.0 254.4L400.0 50.4" stroke="#2F5D7C" stroke-width="2" stroke-dasharray="8 4"/>
+<path d="M62.0 50.4L400.0 254.4" stroke="#5B7F3A" stroke-width="2" stroke-dasharray="8 3 2 3"/>
+<polyline points="62.0,50.8 65.4,52.9 68.8,55.0 72.1,57.1 75.5,59.2 78.9,61.3 82.3,63.4 85.7,65.5 89.0,67.6 92.4,69.8 95.8,71.9 99.2,74.1 102.6,76.2 105.9,78.4 109.3,80.6 112.7,82.8 116.1,85.0 119.5,87.2 122.8,89.5 126.2,91.7 129.6,94.0 133.0,96.3 136.4,98.7 139.7,101.1 143.1,103.5 146.5,106.0 149.9,108.5 153.3,111.0 156.6,113.6 160.0,116.3 163.4,119.0 166.8,121.9 170.2,124.8 173.5,127.8 176.9,130.9 180.3,134.2 183.7,137.7 187.1,141.3 190.4,145.1 193.8,149.2 197.2,153.5 200.6,158.3 204.0,163.4 207.3,169.1 210.7,175.4 214.1,182.6 217.5,190.7 220.9,200.0 224.2,210.1 227.6,219.4 231.0,223.7 234.4,219.4 237.8,210.1 241.1,200.0 244.5,190.7 247.9,182.6 251.3,175.4 254.7,169.1 258.0,163.4 261.4,158.3 264.8,153.5 268.2,149.2 271.6,145.1 274.9,141.3 278.3,137.7 281.7,134.2 285.1,130.9 288.5,127.8 291.8,124.8 295.2,121.9 298.6,119.0 302.0,116.3 305.4,113.6 308.7,111.0 312.1,108.5 315.5,106.0 318.9,103.5 322.3,101.1 325.6,98.7 329.0,96.3 332.4,94.0 335.8,91.7 339.2,89.5 342.5,87.2 345.9,85.0 349.3,82.8 352.7,80.6 356.1,78.4 359.4,76.2 362.8,74.1 366.2,71.9 369.6,69.8 373.0,67.6 376.3,65.5 379.7,63.4 383.1,61.3 386.5,59.2 389.9,57.1 393.2,55.0 396.6,52.9 400.0,50.8" fill="none" stroke="#8C3B2E" stroke-width="2.6"/>
+<text x="158" y="216.7">resistor</text>
+<text x="109" y="254.4" fill="#2F5D7C">coil</text>
+<text x="336" y="195.3" fill="#5B7F3A">capacitor</text>
+<text x="235" y="99.5" fill="#8C3B2E" text-anchor="middle">all three in series</text>
+<path d="M475 165H705M500 25V310" stroke="#2b2724" stroke-opacity=".6"/>
+<path d="M542.0 25V310" stroke="#8C3B2E" stroke-dasharray="3 4"/>
+<text x="705" y="157" text-anchor="end">Re Z, ohm</text>
+<text x="492" y="35" text-anchor="end">Im Z</text>
+<path d="M500 165L537.5 249.4" stroke="#8C3B2E" stroke-width="2.4"/><polygon points="542.0,259.5 533.0,251.5 542.1,247.4" fill="#8C3B2E"/>
+<text x="552.0" y="256.5">ω = 8000</text><text x="552.0" y="273.5">20 − 45i</text>
+<path d="M500 165L537.5 80.6" stroke="#8C3B2E" stroke-width="2.4"/><polygon points="542.0,70.5 542.1,82.6 533.0,78.5" fill="#8C3B2E"/>
+<text x="552.0" y="67.5">ω = 12500</text><text x="552.0" y="84.5">20 + 45i</text>
+<circle cx="542.0" cy="165" r="4.5" fill="#8C3B2E"/><text x="552.0" y="183">ω = 10000: 20</text>
+<text x="488" y="55" text-anchor="end">like a</text><text x="488" y="71" text-anchor="end">coil</text>
+<text x="488" y="285" text-anchor="end">like a</text><text x="488" y="301" text-anchor="end">capacitor</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 420" width="660" height="420" font-family="DejaVu Sans, Verdana, sans-serif" font-size="13" stroke-linejoin="round">
+<polyline points="30.0,165.0 640.0,165.0" fill="none" stroke="#2b2724" stroke-width="1" stroke-dasharray="8 3 2 3"/>
+<text x="640.0" y="182.0" text-anchor="end" fill="#2b2724">axis</text>
+<polyline points="330.0,40.0 330.0,205.0" fill="none" stroke="#2F5D7C" stroke-width="2"/>
+<polygon points="330.0,40.0 326.7,47.3 333.3,47.3" fill="#2F5D7C"/>
+<polygon points="330.0,205.0 333.3,197.7 326.7,197.7" fill="#2F5D7C"/>
+<polyline points="90.0,125.0 330.0,77.0 600.0,148.1" fill="none" stroke="#8C3B2E" stroke-width="2.4"/>
+<polygon points="222.0,98.6 214.2,96.8 215.5,103.2" fill="#8C3B2E"/>
+<polygon points="438.0,105.4 431.8,100.4 430.1,106.7" fill="#8C3B2E"/>
+<polyline points="90.0,165.0 90.0,125.0" fill="none" stroke="#2b2724" stroke-width="1.2" stroke-dasharray="3 3"/>
+<text x="66.6" y="150.0" text-anchor="start" fill="#2b2724"><tspan font-style="italic">h</tspan><tspan dy="4" font-size="10">1</tspan></text>
+<polyline points="320.0,165.0 320.0,79.0" fill="none" stroke="#2b2724" stroke-width="1.2" stroke-dasharray="3 3"/>
+<text x="296.6" y="127.0" text-anchor="start" fill="#2b2724"><tspan font-style="italic">h</tspan><tspan dy="4" font-size="10">2</tspan></text>
+<polyline points="90.0,125.0 160.0,125.0" fill="none" stroke="#2b2724" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="166.0" y="130.0" text-anchor="start" fill="#2b2724">slope <tspan font-style="italic">u</tspan><tspan dy="4" font-size="10">1</tspan></text>
+<polyline points="330.0,77.0 430.0,77.0" fill="none" stroke="#2b2724" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="436.0" y="82.0" text-anchor="start" fill="#2b2724">slope <tspan font-style="italic">u</tspan><tspan dy="4" font-size="10">2</tspan><tspan dy="-4"> = </tspan><tspan font-style="italic">u</tspan><tspan dy="4" font-size="10">1</tspan><tspan dy="-4"> − </tspan><tspan font-style="italic">h</tspan><tspan dy="4" font-size="10">2</tspan><tspan dy="-4">/</tspan><tspan font-style="italic">f</tspan></text>
+<text x="56.0" y="22.0" text-anchor="start" fill="#2b2724">gap of length <tspan font-style="italic">L</tspan>: only the height changes</text>
+<text x="372.0" y="22.0" text-anchor="start" fill="#2b2724">thin lens: only the slope changes</text>
+<text x="159.9" y="189.0" text-anchor="start" fill="#2b2724"><tspan font-style="italic">h</tspan><tspan dy="4" font-size="10">2</tspan><tspan dy="-4"> = </tspan><tspan font-style="italic">h</tspan><tspan dy="4" font-size="10">1</tspan><tspan dy="-4"> + </tspan><tspan font-style="italic">Lu</tspan><tspan dy="4" font-size="10">1</tspan></text>
+<polyline points="30.0,262.0 640.0,262.0" fill="none" stroke="#2b2724" stroke-width="1" stroke-dasharray="8 3 2 3"/>
+<polyline points="60.0,226.0 60.0,298.0" fill="none" stroke="#2F5D7C" stroke-width="1.2"/>
+<polyline points="117.0,226.0 117.0,298.0" fill="none" stroke="#2F5D7C" stroke-width="1.2"/>
+<polyline points="174.0,226.0 174.0,298.0" fill="none" stroke="#2F5D7C" stroke-width="1.2"/>
+<polyline points="231.0,226.0 231.0,298.0" fill="none" stroke="#2F5D7C" stroke-width="1.2"/>
+<polyline points="288.0,226.0 288.0,298.0" fill="none" stroke="#2F5D7C" stroke-width="1.2"/>
+<polyline points="345.0,226.0 345.0,298.0" fill="none" stroke="#2F5D7C" stroke-width="1.2"/>
+<polyline points="402.0,226.0 402.0,298.0" fill="none" stroke="#2F5D7C" stroke-width="1.2"/>
+<polyline points="459.0,226.0 459.0,298.0" fill="none" stroke="#2F5D7C" stroke-width="1.2"/>
+<polyline points="516.0,226.0 516.0,298.0" fill="none" stroke="#2F5D7C" stroke-width="1.2"/>
+<polyline points="573.0,226.0 573.0,298.0" fill="none" stroke="#2F5D7C" stroke-width="1.2"/>
+<polyline points="630.0,226.0 630.0,298.0" fill="none" stroke="#2F5D7C" stroke-width="1.2"/>
+<polyline points="60.0,232.0 117.0,253.0 174.0,280.3 231.0,294.8 288.0,286.3 345.0,260.8 402.0,236.2 459.0,229.6 516.0,245.7 573.0,273.2 630.0,292.9" fill="none" stroke="#8C3B2E" stroke-width="2.2"/>
+<text x="34.0" y="218.0" text-anchor="start" fill="#2b2724">spacing 0.7 <tspan font-style="italic">f</tspan>: stable</text>
+<polyline points="30.0,365.0 640.0,365.0" fill="none" stroke="#2b2724" stroke-width="1" stroke-dasharray="8 3 2 3"/>
+<polyline points="60.0,329.0 60.0,401.0" fill="none" stroke="#2F5D7C" stroke-width="1.2"/>
+<polyline points="117.0,329.0 117.0,401.0" fill="none" stroke="#2F5D7C" stroke-width="1.2"/>
+<polyline points="174.0,329.0 174.0,401.0" fill="none" stroke="#2F5D7C" stroke-width="1.2"/>
+<polyline points="231.0,329.0 231.0,401.0" fill="none" stroke="#2F5D7C" stroke-width="1.2"/>
+<polyline points="288.0,329.0 288.0,401.0" fill="none" stroke="#2F5D7C" stroke-width="1.2"/>
+<polyline points="345.0,329.0 345.0,401.0" fill="none" stroke="#2F5D7C" stroke-width="1.2"/>
+<polyline points="402.0,329.0 402.0,401.0" fill="none" stroke="#2F5D7C" stroke-width="1.2"/>
+<polyline points="459.0,329.0 459.0,401.0" fill="none" stroke="#2F5D7C" stroke-width="1.2"/>
+<polyline points="516.0,329.0 516.0,401.0" fill="none" stroke="#2F5D7C" stroke-width="1.2"/>
+<polyline points="573.0,329.0 573.0,401.0" fill="none" stroke="#2F5D7C" stroke-width="1.2"/>
+<polyline points="630.0,329.0 630.0,401.0" fill="none" stroke="#2F5D7C" stroke-width="1.2"/>
+<polyline points="60.0,364.2 117.0,367.6 174.0,360.2 231.0,373.1 288.0,352.1 345.0,385.4 402.0,333.1" fill="none" stroke="#8C3B2E" stroke-width="2.2"/>
+<text x="34.0" y="321.0" text-anchor="start" fill="#2b2724">spacing 4.2 <tspan font-style="italic">f</tspan>: unstable</text>
+</svg>

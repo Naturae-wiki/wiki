@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 340" width="680" height="340" font-family="DejaVu Sans, Verdana, sans-serif" font-size="13" fill="#2b2724">
+<text x="8" y="20" text-anchor="start" fill="#2b2724">(a) Densities in a flat universe</text>
+<text x="352" y="20" text-anchor="start" fill="#2b2724">(b) Scale factor, same slope today</text>
+<path d="M62 44V278H316" fill="none" stroke="#2b2724"/>
+<path d="M62.0 278v4" stroke="#2b2724"/><text x="62" y="298" text-anchor="middle" fill="#2b2724">10⁻⁵</text>
+<path d="M104.3 278v4" stroke="#2b2724"/>
+<path d="M146.7 278v4" stroke="#2b2724"/><text x="147" y="298" text-anchor="middle" fill="#2b2724">10⁻³</text>
+<path d="M189.0 278v4" stroke="#2b2724"/>
+<path d="M231.3 278v4" stroke="#2b2724"/><text x="231" y="298" text-anchor="middle" fill="#2b2724">10⁻¹</text>
+<path d="M273.7 278v4" stroke="#2b2724"/><text x="274" y="298" text-anchor="middle" fill="#2b2724">1</text>
+<path d="M316.0 278v4" stroke="#2b2724"/><text x="316" y="298" text-anchor="middle" fill="#2b2724">10</text>
+<path d="M62 267.4h-4" stroke="#2b2724"/><text x="55" y="271" text-anchor="end" fill="#2b2724">10⁻⁵</text>
+<path d="M62 214.2h-4" stroke="#2b2724"/><text x="55" y="218" text-anchor="end" fill="#2b2724">1</text>
+<path d="M62 161.0h-4" stroke="#2b2724"/><text x="55" y="165" text-anchor="end" fill="#2b2724">10⁵</text>
+<path d="M62 107.8h-4" stroke="#2b2724"/><text x="55" y="112" text-anchor="end" fill="#2b2724">10¹⁰</text>
+<path d="M62 54.6h-4" stroke="#2b2724"/><text x="55" y="59" text-anchor="end" fill="#2b2724">10¹⁵</text>
+<path d="M124.1 278V52" stroke="#2b2724" stroke-width="0.9" stroke-dasharray="1 4"/>
+<path d="M268.8 278V52" stroke="#2b2724" stroke-width="0.9" stroke-dasharray="1 4"/>
+<polyline points="62.0,44.4 294.4,278.0" fill="none" stroke="#8C3B2E" stroke-width="2.4" stroke-dasharray="2 4"/>
+<polyline points="62.0,60.0 316.0,251.5" fill="none" stroke="#2F5D7C" stroke-width="2.4"/>
+<polyline points="62.0,215.9 316.0,215.9" fill="none" stroke="#5B7F3A" stroke-width="2.4" stroke-dasharray="8 4"/>
+<text x="132" y="95" text-anchor="start" fill="#8C3B2E">radiation</text>
+<text x="166" y="129" text-anchor="start" fill="#2F5D7C">matter</text>
+<text x="138" y="234" text-anchor="middle" fill="#5B7F3A">vacuum energy</text>
+<text x="189" y="322" text-anchor="middle" fill="#2b2724">scale factor a (1 today)</text>
+<text x="0" y="0" text-anchor="middle" fill="#2b2724" transform="translate(16 161) rotate(-90)">density / critical density today</text>
+<path d="M392 44V278H630" fill="none" stroke="#2b2724"/>
+<path d="M392.0 278v4" stroke="#2b2724"/><text x="392" y="298" text-anchor="middle" fill="#2b2724">−15</text>
+<path d="M431.7 278v4" stroke="#2b2724"/><text x="432" y="298" text-anchor="middle" fill="#2b2724">−10</text>
+<path d="M471.3 278v4" stroke="#2b2724"/><text x="471" y="298" text-anchor="middle" fill="#2b2724">−5</text>
+<path d="M511.0 278v4" stroke="#2b2724"/><text x="511" y="298" text-anchor="middle" fill="#2b2724">0</text>
+<path d="M550.7 278v4" stroke="#2b2724"/><text x="551" y="298" text-anchor="middle" fill="#2b2724">5</text>
+<path d="M590.3 278v4" stroke="#2b2724"/><text x="590" y="298" text-anchor="middle" fill="#2b2724">10</text>
+<path d="M630.0 278v4" stroke="#2b2724"/><text x="630" y="298" text-anchor="middle" fill="#2b2724">15</text>
+<path d="M392 278.0h-4" stroke="#2b2724"/><text x="385" y="282" text-anchor="end" fill="#2b2724">0</text>
+<path d="M392 194.4h-4" stroke="#2b2724"/><text x="385" y="198" text-anchor="end" fill="#2b2724">1</text>
+<path d="M392 110.9h-4" stroke="#2b2724"/><text x="385" y="115" text-anchor="end" fill="#2b2724">2</text>
+<path d="M511.0 278V194.4H392" fill="none" stroke="#2b2724" stroke-width="0.9" stroke-dasharray="1 4"/>
+<polyline points="437.1,278.0 437.2,277.3 437.3,276.3 437.6,275.1 438.0,273.7 438.5,272.2 439.1,270.6 439.8,269.0 440.6,267.2 441.5,265.4 442.5,263.5 443.6,261.5 444.8,259.5 446.2,257.4 447.6,255.2 449.2,253.0 450.8,250.8 452.6,248.5 454.5,246.2 456.5,243.8 458.6,241.4 460.8,238.9 463.1,236.4 465.5,233.9 468.0,231.3 470.6,228.7 473.3,226.0 476.2,223.4 479.1,220.6 482.2,217.9 485.3,215.1 488.6,212.3 492.0,209.5 495.5,206.6 499.1,203.7 502.8,200.8 506.6,197.8 510.5,194.8 514.5,191.8 518.6,188.8 522.8,185.7 527.2,182.6 531.6,179.5 536.2,176.4 540.8,173.2 545.6,170.0 550.5,166.8 555.5,163.6 560.6,160.3 565.8,157.0 571.1,153.7 576.5,150.4 582.0,147.1 587.6,143.7 593.4,140.3 599.2,136.9 605.1,133.5 611.2,130.0 617.4,126.5 623.6,123.1 630.0,119.5" fill="none" stroke="#8C3B2E" stroke-width="2.4" stroke-dasharray="2 4"/>
+<polyline points="400.2,278.0 400.3,278.0 400.4,277.8 400.8,277.6 401.2,277.2 401.8,276.8 402.5,276.3 403.3,275.6 404.3,274.9 405.4,274.1 406.6,273.2 407.9,272.2 409.4,271.1 411.0,269.9 412.7,268.6 414.6,267.2 416.5,265.7 418.6,264.1 420.9,262.4 423.2,260.6 425.7,258.7 428.3,256.8 431.1,254.7 434.0,252.5 437.0,250.3 440.1,247.9 443.3,245.5 446.7,242.9 450.2,240.3 453.9,237.5 457.6,234.7 461.5,231.7 465.6,228.7 469.7,225.6 474.0,222.3 478.4,219.0 482.9,215.6 487.6,212.1 492.4,208.5 497.3,204.8 502.3,201.0 507.5,197.1 512.8,193.1 518.2,189.0 523.8,184.8 529.5,180.5 535.3,176.1 541.2,171.7 547.3,167.1 553.5,162.4 559.8,157.6 566.2,152.8 572.8,147.8 579.5,142.8 586.3,137.6 593.3,132.4 600.4,127.0 607.6,121.6 614.9,116.0 622.4,110.4 630.0,104.7" fill="none" stroke="#2b2724" stroke-width="2.4" stroke-dasharray="8 4"/>
+<polyline points="405.1,278.0 405.2,277.5 405.4,276.7 405.7,275.8 406.1,274.8 406.7,273.7 407.4,272.5 408.2,271.2 409.1,269.9 410.2,268.5 411.4,267.1 412.7,265.6 414.1,264.1 415.7,262.5 417.4,260.9 419.2,259.2 421.1,257.5 423.2,255.8 425.4,254.0 427.7,252.2 430.1,250.3 432.7,248.4 435.4,246.4 438.2,244.4 441.1,242.4 444.2,240.2 447.4,238.1 450.7,235.8 454.1,233.5 457.7,231.2 461.4,228.7 465.2,226.2 469.1,223.6 473.2,220.9 477.3,218.2 481.7,215.3 486.1,212.2 490.7,209.1 495.3,205.8 500.1,202.4 505.1,198.8 510.1,195.1 515.3,191.1 520.6,187.0 526.1,182.6 531.6,178.0 537.3,173.1 543.1,168.0 549.1,162.5 555.1,156.8 561.3,150.6 567.6,144.1 574.0,137.1 580.6,129.7 587.3,121.8 594.1,113.4 601.0,104.4 608.1,94.7 615.3,84.4 622.6,73.3 630.0,61.4" fill="none" stroke="#2F5D7C" stroke-width="2.4"/>
+<circle cx="511.0" cy="194.4" r="4.5"/>
+<text x="576" y="84" text-anchor="end" fill="#2F5D7C">matter and vacuum</text>
+<text x="634" y="109" text-anchor="start" fill="#2b2724">empty</text>
+<text x="563" y="184" text-anchor="start" fill="#8C3B2E">matter only</text>
+<text x="511" y="322" text-anchor="middle" fill="#2b2724">time from today / billion years</text>
+<text x="0" y="0" text-anchor="middle" fill="#2b2724" transform="translate(362 161) rotate(-90)">scale factor a</text>
+</svg>
