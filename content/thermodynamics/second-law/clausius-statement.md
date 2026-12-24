@@ -10,7 +10,7 @@ references:
     url: "https://openstax.org/details/books/physics"
     license: "CC-BY-4.0"
     note: "Ch. 12.3 \"Second Law of Thermodynamics: Entropy\": heat flows spontaneously from hot to cold."
-aliases: [enunciato di Clausius]
+aliases: [enunciato di Clausius, second law of thermodynamics, secondo principio della termodinamica]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []
