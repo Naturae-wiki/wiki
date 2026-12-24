@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 710 410" width="710" height="410" font-family="sans-serif">
+<path d="M83 60 L90 60" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M83 108 L90 108" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M83 156 L90 156" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M83 204 L90 204" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M83 252 L90 252" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M83 300 L90 300" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M83 348 L90 348" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M90.0 60.0 L260.0 84.0 L260.0 132.0 L90.0 108.0 Z" fill="#d5e1ea" stroke="#2b2724"/>
+<path d="M90.0 108.0 L260.0 132.0 L260.0 180.0 L90.0 156.0 Z" fill="#f0e3cc" stroke="#2b2724"/>
+<path d="M90.0 156.0 L260.0 180.0 L260.0 228.0 L90.0 204.0 Z" fill="#dfe8d5" stroke="#2b2724"/>
+<path d="M260.0 132.0 L430.0 156.0 L430.0 204.0 L260.0 180.0 Z" fill="#d5e1ea" stroke="#2b2724"/>
+<path d="M260.0 180.0 L430.0 204.0 L430.0 252.0 L260.0 228.0 Z" fill="#f0e3cc" stroke="#2b2724"/>
+<path d="M260.0 228.0 L430.0 252.0 L430.0 300.0 L260.0 276.0 Z" fill="#dfe8d5" stroke="#2b2724"/>
+<path d="M430.0 204.0 L600.0 228.0 L600.0 276.0 L430.0 252.0 Z" fill="#d5e1ea" stroke="#2b2724"/>
+<path d="M430.0 252.0 L600.0 276.0 L600.0 324.0 L430.0 300.0 Z" fill="#f0e3cc" stroke="#2b2724"/>
+<path d="M430.0 300.0 L600.0 324.0 L600.0 372.0 L430.0 348.0 Z" fill="#dfe8d5" stroke="#2b2724"/>
+<path d="M90 40 L90 391.2" stroke="#2b2724" stroke-width="2"/>
+<path d="M260 40 L260 391.2" stroke="#2b2724" stroke-width="2"/>
+<path d="M430 40 L430 391.2" stroke="#2b2724" stroke-width="2"/>
+<path d="M600 40 L600 391.2" stroke="#2b2724" stroke-width="2"/>
+<text x="90" y="26.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">host A</text>
+<text x="260" y="26.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">router 1</text>
+<text x="430" y="26.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">router 2</text>
+<text x="600" y="26.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">host B</text>
+<text x="175" y="100.5" font-size="13" fill="#2b2724" text-anchor="middle">packet 1</text>
+<text x="175" y="148.6" font-size="13" fill="#2b2724" text-anchor="middle">packet 2</text>
+<text x="175" y="196.6" font-size="13" fill="#2b2724" text-anchor="middle">packet 3</text>
+<text x="345" y="172.6" font-size="13" fill="#2b2724" text-anchor="middle">packet 1</text>
+<text x="345" y="220.6" font-size="13" fill="#2b2724" text-anchor="middle">packet 2</text>
+<text x="345" y="268.6" font-size="13" fill="#2b2724" text-anchor="middle">packet 3</text>
+<text x="515" y="244.6" font-size="13" fill="#2b2724" text-anchor="middle">packet 1</text>
+<text x="515" y="292.6" font-size="13" fill="#2b2724" text-anchor="middle">packet 2</text>
+<text x="515" y="340.6" font-size="13" fill="#2b2724" text-anchor="middle">packet 3</text>
+<text x="77" y="64.2" font-size="12" fill="#2b2724" text-anchor="end">0</text>
+<text x="77" y="112.2" font-size="12" fill="#2b2724" text-anchor="end">1</text>
+<text x="77" y="160.2" font-size="12" fill="#2b2724" text-anchor="end">2</text>
+<text x="77" y="208.2" font-size="12" fill="#2b2724" text-anchor="end">3</text>
+<text x="77" y="256.2" font-size="12" fill="#2b2724" text-anchor="end">4</text>
+<text x="77" y="304.2" font-size="12" fill="#2b2724" text-anchor="end">5</text>
+<text x="77" y="352.2" font-size="12" fill="#2b2724" text-anchor="end">6</text>
+<text x="40" y="232.6" font-size="13" fill="#2b2724" text-anchor="middle">time</text>
+<text x="40" y="248.6" font-size="13" fill="#2b2724" text-anchor="middle">(ms)</text>
+<text x="612" y="376.6" font-size="13" fill="#2b2724">6.5 ms:</text>
+<text x="612" y="392.6" font-size="13" fill="#2b2724">last bit</text>
+</svg>

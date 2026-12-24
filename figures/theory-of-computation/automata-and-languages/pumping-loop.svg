@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 350" width="720" height="350" font-family="sans-serif">
+<path d="M56 180 L92 180" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M128 180 Q205 180 282 180" fill="none" stroke="#2F5D7C" stroke-width="2.5"/>
+<path d="M287.6 166.9 Q248 125 287.6 83.1" fill="none" stroke="#8C3B2E" stroke-width="2.5"/>
+<path d="M312.4 83.1 Q352 125 312.4 166.9" fill="none" stroke="#8C3B2E" stroke-width="2.5"/>
+<path d="M318 180 Q395 180 472 180" fill="none" stroke="#5B7F3A" stroke-width="2.5"/>
+<path d="M92 180 L83.7 176.5 L83.7 183.5 Z" fill="#2b2724"/>
+<path d="M282 180 L273.7 176.5 L273.7 183.5 Z" fill="#2F5D7C"/>
+<path d="M287.6 83.1 L279.4 86.7 L284.5 91.5 Z" fill="#8C3B2E"/>
+<path d="M312.4 166.9 L320.6 163.3 L315.5 158.5 Z" fill="#8C3B2E"/>
+<path d="M472 180 L463.7 176.5 L463.7 183.5 Z" fill="#5B7F3A"/>
+<circle cx="110" cy="180" r="18" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="110" cy="180" r="14" fill="none" stroke="#2b2724"/>
+<circle cx="300" cy="180" r="18" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="300" cy="70" r="18" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="490" cy="180" r="18" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="490" cy="180" r="14" fill="none" stroke="#2b2724"/>
+<rect x="64" y="256" width="26" height="32" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="90" y="256" width="26" height="32" fill="#dfe8d5" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="64" y="306" width="26" height="32" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="90" y="306" width="26" height="32" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="116" y="306" width="26" height="32" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="142" y="306" width="26" height="32" fill="#dfe8d5" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="374" y="256" width="26" height="32" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="400" y="256" width="26" height="32" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="426" y="256" width="26" height="32" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="452" y="256" width="26" height="32" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="478" y="256" width="26" height="32" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="504" y="256" width="26" height="32" fill="#dfe8d5" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="374" y="306" width="26" height="32" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="400" y="306" width="26" height="32" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="426" y="306" width="26" height="32" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="452" y="306" width="26" height="32" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="478" y="306" width="26" height="32" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="504" y="306" width="26" height="32" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="530" y="306" width="26" height="32" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="556" y="306" width="26" height="32" fill="#dfe8d5" stroke="#2b2724" stroke-width="1.5"/>
+<text x="20" y="24.9" font-size="14" fill="#2b2724" font-weight="bold">(a) States visited on 1001</text>
+<text x="205" y="170.6" font-size="13" fill="#2F5D7C" text-anchor="middle">1</text>
+<text x="260" y="129.6" font-size="13" fill="#8C3B2E" text-anchor="middle">0</text>
+<text x="340" y="129.6" font-size="13" fill="#8C3B2E" text-anchor="middle">0</text>
+<text x="395" y="170.6" font-size="13" fill="#5B7F3A" text-anchor="middle">1</text>
+<text x="110" y="184.9" font-size="14" fill="#2b2724" text-anchor="middle">0</text>
+<text x="300" y="184.9" font-size="14" fill="#2b2724" text-anchor="middle">1</text>
+<text x="300" y="74.9" font-size="14" fill="#2b2724" text-anchor="middle">2</text>
+<text x="490" y="184.9" font-size="14" fill="#2b2724" text-anchor="middle">0</text>
+<text x="205" y="208.9" font-size="14" fill="#2F5D7C" text-anchor="middle" font-weight="bold">x = 1</text>
+<text x="352" y="104.9" font-size="14" fill="#8C3B2E" font-weight="bold">y = 00, the loop</text>
+<text x="395" y="208.9" font-size="14" fill="#5B7F3A" text-anchor="middle" font-weight="bold">z = 1</text>
+<text x="520" y="176.6" font-size="13" fill="#2b2724">state 0 again,</text>
+<text x="520" y="194.6" font-size="13" fill="#2b2724">accepting</text>
+<text x="20" y="240.9" font-size="14" fill="#2b2724" font-weight="bold">(b) Going round the loop i times</text>
+<text x="20" y="276.6" font-size="13" fill="#2b2724">i = 0</text>
+<text x="77" y="276.9" font-size="14" fill="#2b2724" text-anchor="middle">1</text>
+<text x="103" y="276.9" font-size="14" fill="#2b2724" text-anchor="middle">1</text>
+<text x="124" y="276.6" font-size="13" fill="#2b2724">= 3 = 3 · 1</text>
+<text x="20" y="326.6" font-size="13" fill="#2b2724">i = 1</text>
+<text x="77" y="326.9" font-size="14" fill="#2b2724" text-anchor="middle">1</text>
+<text x="103" y="326.9" font-size="14" fill="#2b2724" text-anchor="middle">0</text>
+<text x="129" y="326.9" font-size="14" fill="#2b2724" text-anchor="middle">0</text>
+<text x="155" y="326.9" font-size="14" fill="#2b2724" text-anchor="middle">1</text>
+<text x="176" y="326.6" font-size="13" fill="#2b2724">= 9 = 3 · 3</text>
+<text x="330" y="276.6" font-size="13" fill="#2b2724">i = 2</text>
+<text x="387" y="276.9" font-size="14" fill="#2b2724" text-anchor="middle">1</text>
+<text x="413" y="276.9" font-size="14" fill="#2b2724" text-anchor="middle">0</text>
+<text x="439" y="276.9" font-size="14" fill="#2b2724" text-anchor="middle">0</text>
+<text x="465" y="276.9" font-size="14" fill="#2b2724" text-anchor="middle">0</text>
+<text x="491" y="276.9" font-size="14" fill="#2b2724" text-anchor="middle">0</text>
+<text x="517" y="276.9" font-size="14" fill="#2b2724" text-anchor="middle">1</text>
+<text x="538" y="276.6" font-size="13" fill="#2b2724">= 33 = 3 · 11</text>
+<text x="330" y="326.6" font-size="13" fill="#2b2724">i = 3</text>
+<text x="387" y="326.9" font-size="14" fill="#2b2724" text-anchor="middle">1</text>
+<text x="413" y="326.9" font-size="14" fill="#2b2724" text-anchor="middle">0</text>
+<text x="439" y="326.9" font-size="14" fill="#2b2724" text-anchor="middle">0</text>
+<text x="465" y="326.9" font-size="14" fill="#2b2724" text-anchor="middle">0</text>
+<text x="491" y="326.9" font-size="14" fill="#2b2724" text-anchor="middle">0</text>
+<text x="517" y="326.9" font-size="14" fill="#2b2724" text-anchor="middle">0</text>
+<text x="543" y="326.9" font-size="14" fill="#2b2724" text-anchor="middle">0</text>
+<text x="569" y="326.9" font-size="14" fill="#2b2724" text-anchor="middle">1</text>
+<text x="590" y="326.6" font-size="13" fill="#2b2724">= 129 = 3 · 43</text>
+</svg>

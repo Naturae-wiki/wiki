@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 235" width="750" height="235" font-family="sans-serif">
+<path d="M80 34 L80 205" fill="none" stroke="#8a837c" stroke-width="1" stroke-dasharray="3 4"/>
+<path d="M388 34 L388 205" fill="none" stroke="#8a837c" stroke-width="1" stroke-dasharray="3 4"/>
+<path d="M80 34 L80 205" fill="none" stroke="#8a837c" stroke-width="1" stroke-dasharray="3 4"/>
+<path d="M80 222 L720 222" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="80" y="46" width="46" height="28" fill="#e9e5df" stroke="#8a837c" stroke-width="1.5"/>
+<rect x="80" y="106" width="46" height="28" fill="#e9e5df" stroke="#8a837c" stroke-width="1.5"/>
+<rect x="126" y="46" width="24" height="28" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="126" y="106" width="24" height="28" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="150" y="46" width="24" height="28" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="150" y="106" width="24" height="28" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="174" y="46" width="24" height="28" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="174" y="106" width="24" height="28" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="198" y="46" width="130" height="28" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="198" y="106" width="190" height="28" fill="none" stroke="#8a837c" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="344" y="166" width="44" height="28" fill="#dfe8d5" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="388" y="46" width="46" height="28" fill="#e9e5df" stroke="#8a837c" stroke-width="1.5"/>
+<rect x="388" y="106" width="46" height="28" fill="#e9e5df" stroke="#8a837c" stroke-width="1.5"/>
+<rect x="434" y="46" width="24" height="28" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="434" y="106" width="24" height="28" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="458" y="46" width="24" height="28" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="458" y="106" width="24" height="28" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="482" y="46" width="24" height="28" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="482" y="106" width="24" height="28" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="506" y="46" width="24" height="28" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="506" y="106" width="24" height="28" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="530" y="106" width="130" height="28" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="530" y="46" width="190" height="28" fill="none" stroke="#8a837c" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="676" y="166" width="44" height="28" fill="#dfe8d5" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M720 222 L711.7 218.5 L711.7 225.5 Z" fill="#2b2724"/>
+<text x="68" y="64.5" font-size="13" fill="#2b2724" text-anchor="end">station A</text>
+<text x="68" y="124.5" font-size="13" fill="#2b2724" text-anchor="end">station B</text>
+<text x="68" y="184.6" font-size="13" fill="#2b2724" text-anchor="end">receiver</text>
+<text x="103" y="64.2" font-size="12" fill="#2b2724" text-anchor="middle">DIFS</text>
+<text x="103" y="124.2" font-size="12" fill="#2b2724" text-anchor="middle">DIFS</text>
+<text x="138" y="64.2" font-size="12" fill="#2b2724" text-anchor="middle">3</text>
+<text x="138" y="124.2" font-size="12" fill="#2b2724" text-anchor="middle">7</text>
+<text x="162" y="64.2" font-size="12" fill="#2b2724" text-anchor="middle">2</text>
+<text x="162" y="124.2" font-size="12" fill="#2b2724" text-anchor="middle">6</text>
+<text x="186" y="64.2" font-size="12" fill="#2b2724" text-anchor="middle">1</text>
+<text x="186" y="124.2" font-size="12" fill="#2b2724" text-anchor="middle">5</text>
+<text x="263" y="64.5" font-size="13" fill="#2b2724" text-anchor="middle">frame from A</text>
+<text x="293" y="124.5" font-size="13" fill="#2b2724" text-anchor="middle">frozen at 4</text>
+<text x="366" y="184.2" font-size="12" fill="#2b2724" text-anchor="middle">ACK</text>
+<text x="338" y="210.2" font-size="12" fill="#2b2724" text-anchor="middle">SIFS before ACK</text>
+<text x="411" y="64.2" font-size="12" fill="#2b2724" text-anchor="middle">DIFS</text>
+<text x="411" y="124.2" font-size="12" fill="#2b2724" text-anchor="middle">DIFS</text>
+<text x="446" y="64.2" font-size="12" fill="#2b2724" text-anchor="middle">9</text>
+<text x="446" y="124.2" font-size="12" fill="#2b2724" text-anchor="middle">4</text>
+<text x="470" y="64.2" font-size="12" fill="#2b2724" text-anchor="middle">8</text>
+<text x="470" y="124.2" font-size="12" fill="#2b2724" text-anchor="middle">3</text>
+<text x="494" y="64.2" font-size="12" fill="#2b2724" text-anchor="middle">7</text>
+<text x="494" y="124.2" font-size="12" fill="#2b2724" text-anchor="middle">2</text>
+<text x="518" y="64.2" font-size="12" fill="#2b2724" text-anchor="middle">6</text>
+<text x="518" y="124.2" font-size="12" fill="#2b2724" text-anchor="middle">1</text>
+<text x="595" y="124.5" font-size="13" fill="#2b2724" text-anchor="middle">frame from B</text>
+<text x="625" y="64.5" font-size="13" fill="#2b2724" text-anchor="middle">frozen at 5</text>
+<text x="698" y="184.2" font-size="12" fill="#2b2724" text-anchor="middle">ACK</text>
+<text x="670" y="210.2" font-size="12" fill="#2b2724" text-anchor="middle">SIFS before ACK</text>
+<text x="68" y="226.6" font-size="13" fill="#2b2724" text-anchor="end">time</text>
+</svg>

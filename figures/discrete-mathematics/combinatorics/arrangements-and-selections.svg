@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" font-family="sans-serif">
+<rect x="130" y="40" width="110" height="200" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5" rx="6"/>
+<rect x="255" y="40" width="110" height="200" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5" rx="6"/>
+<rect x="380" y="40" width="110" height="200" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5" rx="6"/>
+<rect x="505" y="40" width="110" height="200" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5" rx="6"/>
+<text x="185" y="27.2" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">{A, B, C}</text>
+<text x="185" y="67.2" font-size="15" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">A B C</text>
+<text x="185" y="98.2" font-size="15" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">A C B</text>
+<text x="185" y="129.2" font-size="15" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">B A C</text>
+<text x="185" y="160.2" font-size="15" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">B C A</text>
+<text x="185" y="191.2" font-size="15" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">C A B</text>
+<text x="185" y="222.2" font-size="15" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">C B A</text>
+<text x="310" y="27.2" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">{A, B, D}</text>
+<text x="310" y="67.2" font-size="15" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">A B D</text>
+<text x="310" y="98.2" font-size="15" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">A D B</text>
+<text x="310" y="129.2" font-size="15" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">B A D</text>
+<text x="310" y="160.2" font-size="15" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">B D A</text>
+<text x="310" y="191.2" font-size="15" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">D A B</text>
+<text x="310" y="222.2" font-size="15" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">D B A</text>
+<text x="435" y="27.2" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">{A, C, D}</text>
+<text x="435" y="67.2" font-size="15" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">A C D</text>
+<text x="435" y="98.2" font-size="15" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">A D C</text>
+<text x="435" y="129.2" font-size="15" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">C A D</text>
+<text x="435" y="160.2" font-size="15" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">C D A</text>
+<text x="435" y="191.2" font-size="15" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">D A C</text>
+<text x="435" y="222.2" font-size="15" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">D C A</text>
+<text x="560" y="27.2" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">{B, C, D}</text>
+<text x="560" y="67.2" font-size="15" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">B C D</text>
+<text x="560" y="98.2" font-size="15" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">B D C</text>
+<text x="560" y="129.2" font-size="15" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">C B D</text>
+<text x="560" y="160.2" font-size="15" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">C D B</text>
+<text x="560" y="191.2" font-size="15" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">D B C</text>
+<text x="560" y="222.2" font-size="15" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">D C B</text>
+<text x="112" y="26.9" font-size="14" fill="#2b2724" text-anchor="end">selection</text>
+<text x="112" y="134.9" font-size="14" fill="#2b2724" text-anchor="end">its 3! = 6</text>
+<text x="112" y="154.9" font-size="14" fill="#2b2724" text-anchor="end">orderings</text>
+<text x="372" y="275.2" font-size="15" fill="#2b2724" text-anchor="middle">4 columns × 6 rows = 24 ordered selections</text>
+</svg>
