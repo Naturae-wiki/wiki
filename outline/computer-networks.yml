@@ -1,0 +1,76 @@
+area: computer-networks
+title: "Computer networks"
+sections:
+  - id: computer-networks/network-foundations
+    title: "Network foundations"
+    pages:
+      - id: computer-networks/network-foundations/packet-switching
+        title: "Packet switching"
+        summary: "Sending data in independent packets over shared links, with the delays and losses that follow."
+        prerequisites: []
+      - id: computer-networks/network-foundations/network-layers
+        title: "Network layers and encapsulation"
+        summary: "Dividing communication into layers with separate tasks, each wrapping the data of the one above."
+        prerequisites: [computer-networks/network-foundations/packet-switching]
+      - id: computer-networks/network-foundations/ethernet-and-medium-access
+        title: "Ethernet and medium access"
+        summary: "Sharing a link among many stations, with frames, addresses, collisions and switches."
+        prerequisites: [computer-networks/network-foundations/network-layers]
+      - id: computer-networks/network-foundations/wireless-networks
+        title: "Wireless networks"
+        summary: "Sharing radio channels, hidden stations and collision avoidance in Wi-Fi."
+        prerequisites: [computer-networks/network-foundations/ethernet-and-medium-access]
+  - id: computer-networks/internet-protocols
+    title: "Internet protocols"
+    pages:
+      - id: computer-networks/internet-protocols/ip-addressing
+        title: "IP addressing and subnets"
+        summary: "Addresses of machines on the Internet, prefixes, subnets and the move from IPv4 to IPv6."
+        prerequisites: [computer-networks/network-foundations/network-layers, computer-architecture/digital-logic/binary-and-hexadecimal-numbers]
+      - id: computer-networks/internet-protocols/routing
+        title: "Routing"
+        summary: "How routers learn where to send packets, with link state, distance vector and path vector protocols."
+        prerequisites: [computer-networks/internet-protocols/ip-addressing, algorithms-and-data-structures/graph-algorithms/dijkstra-algorithm, algorithms-and-data-structures/graph-algorithms/bellman-ford-algorithm]
+      - id: computer-networks/internet-protocols/reliable-data-transfer
+        title: "Reliable data transfer"
+        summary: "Turning a lossy channel into a dependable one with acknowledgements, timers, numbering and sliding windows."
+        prerequisites: [computer-networks/network-foundations/network-layers]
+      - id: computer-networks/internet-protocols/transmission-control-protocol
+        title: "Transmission Control Protocol"
+        summary: "The reliable, ordered byte stream of the Internet, with its handshake, flow control and connectionless alternative UDP."
+        prerequisites: [computer-networks/internet-protocols/reliable-data-transfer, computer-networks/internet-protocols/ip-addressing]
+      - id: computer-networks/internet-protocols/congestion-control
+        title: "Congestion control"
+        summary: "How senders share a network without collapsing it, by additive increase and multiplicative decrease."
+        prerequisites: [computer-networks/internet-protocols/transmission-control-protocol]
+      - id: computer-networks/internet-protocols/domain-name-system
+        title: "Domain Name System"
+        summary: "The distributed directory that turns names into addresses, with delegation and caching."
+        prerequisites: [computer-networks/internet-protocols/ip-addressing, discrete-mathematics/graph-theory/trees]
+      - id: computer-networks/internet-protocols/hypertext-transfer-protocol
+        title: "Hypertext Transfer Protocol"
+        summary: "The request and response protocol of the Web, its methods, status codes, caching and versions."
+        prerequisites: [computer-networks/internet-protocols/transmission-control-protocol, computer-networks/internet-protocols/domain-name-system]
+  - id: computer-networks/distributed-systems
+    title: "Distributed systems"
+    pages:
+      - id: computer-networks/distributed-systems/logical-clocks
+        title: "Logical clocks"
+        summary: "Ordering events on machines without a common clock, with Lamport and vector clocks."
+        prerequisites: [computer-networks/network-foundations/packet-switching, discrete-mathematics/logic-and-proof/equivalence-relations-and-partial-orders]
+      - id: computer-networks/distributed-systems/consensus
+        title: "Consensus"
+        summary: "Making machines that may fail agree on one value, the majority idea, Raft and Paxos, and what is impossible."
+        prerequisites: [computer-networks/distributed-systems/logical-clocks]
+      - id: computer-networks/distributed-systems/cap-theorem
+        title: "CAP theorem"
+        summary: "When a network splits, a replicated system must give up either consistency or availability."
+        prerequisites: [computer-networks/distributed-systems/consensus]
+      - id: computer-networks/distributed-systems/consistent-hashing
+        title: "Consistent hashing"
+        summary: "Spreading keys over servers so that adding or removing one moves few keys."
+        prerequisites: [algorithms-and-data-structures/data-structures/hash-tables]
+      - id: computer-networks/distributed-systems/mapreduce
+        title: "MapReduce"
+        summary: "Processing large data sets on many machines with two functions, a shuffle in between and automatic recovery."
+        prerequisites: [algorithms-and-data-structures/searching-and-sorting/merge-sort, computer-networks/network-foundations/packet-switching]

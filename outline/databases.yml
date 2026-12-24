@@ -1,0 +1,53 @@
+area: databases
+title: "Databases"
+sections:
+  - id: databases/relational-databases
+    title: "Relational databases"
+    pages:
+      - id: databases/relational-databases/relational-model
+        title: "Relational model"
+        summary: "Data as relations with keys and constraints, separate from how it is stored."
+        prerequisites: [discrete-mathematics/logic-and-proof/sets-relations-and-functions]
+      - id: databases/relational-databases/relational-algebra
+        title: "Relational algebra"
+        summary: "Selection, projection, join and set operations, the language into which queries are translated."
+        prerequisites: [databases/relational-databases/relational-model]
+      - id: databases/relational-databases/sql
+        title: "SQL"
+        summary: "Asking questions of relational data by describing the result, with joins, grouping and subqueries."
+        prerequisites: [databases/relational-databases/relational-algebra]
+      - id: databases/relational-databases/entity-relationship-model
+        title: "Entity-relationship model"
+        summary: "Designing a database from entities, attributes and relationships, and turning the diagram into tables."
+        prerequisites: [databases/relational-databases/relational-model]
+      - id: databases/relational-databases/database-normalisation
+        title: "Database normalisation"
+        summary: "Splitting tables along functional dependencies to remove redundancy, up to third and Boyce-Codd normal form."
+        prerequisites: [databases/relational-databases/relational-model]
+  - id: databases/database-systems
+    title: "Database systems"
+    pages:
+      - id: databases/database-systems/database-indexes
+        title: "Database indexes"
+        summary: "Extra structures that find rows without reading the whole table, and what they cost on writes."
+        prerequisites: [databases/relational-databases/sql, algorithms-and-data-structures/data-structures/b-trees, algorithms-and-data-structures/data-structures/hash-tables]
+      - id: databases/database-systems/query-optimisation
+        title: "Query optimisation"
+        summary: "Choosing among equivalent plans with join algorithms, cost estimates and statistics."
+        prerequisites: [databases/database-systems/database-indexes, algorithms-and-data-structures/design-techniques/dynamic-programming]
+      - id: databases/database-systems/transactions
+        title: "Transactions"
+        summary: "Groups of operations that happen entirely or not at all, with atomicity, consistency, isolation and durability."
+        prerequisites: [databases/relational-databases/sql]
+      - id: databases/database-systems/concurrency-control
+        title: "Concurrency control in databases"
+        summary: "Making simultaneous transactions behave as if run one after another, with serialisability, locking and versions."
+        prerequisites: [databases/database-systems/transactions, operating-systems/concurrency/deadlock]
+      - id: databases/database-systems/write-ahead-logging-and-recovery
+        title: "Write-ahead logging and recovery"
+        summary: "Surviving crashes by writing the log before the data, then redoing and undoing."
+        prerequisites: [databases/database-systems/transactions, computer-architecture/memory-and-parallelism/storage-devices]
+      - id: databases/database-systems/non-relational-databases
+        title: "Non-relational databases"
+        summary: "Key-value, document, column and graph stores, and the trade-offs that make each one useful."
+        prerequisites: [databases/database-systems/transactions, computer-networks/distributed-systems/cap-theorem]
