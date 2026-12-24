@@ -40,6 +40,10 @@ Both $u$ and $v$ are harmonic, i.e. solve the [Laplace equation](../../different
 
 **Example 1.** For $f = z^3 = (x + iy)^3$ we get $u = x^3 - 3xy^2$, $v = 3x^2y - y^3$. Then $u_x = 3x^2 - 3y^2 = v_y$ and $u_y = -6xy = -v_x$, as required. Starting only from $u$, integrate $v_y = u_x = 3x^2 - 3y^2$ to get $v = 3x^2y - y^3 + g(x)$; the second equation $v_x = 6xy + g' = -u_y = 6xy$ gives $g' = 0$.
 
+The figure draws the level curves of these $u$ and $v$. At the point $(1, 0.25)$ the gradients are $\nabla u = (2.81, -1.50)$ and $\nabla v = (1.50, 2.81)$, of equal length $3|z|^2 \approx 3.19 = |f'(z)|$ and perpendicular, as the Cauchy-Riemann equations demand; the two families meet at right angles everywhere except at $z = 0$, where $f'(0) = 0$ and the zero levels of $u$ and $v$, six straight lines through the origin, meet at $30^\circ$ intervals.
+
+![Level curves of u = x³ − 3xy² (solid) and v = 3x²y − y³ (dashed), the real and imaginary parts of z³, crossing at right angles except at the origin; at (1, 0.25) the gradients of u and v are perpendicular and of equal length](../../../figures/analysis/complex-analysis/cube-level-curves.svg)
+
 **Example 2.** For $f = \bar z$, $u = x$, $v = -y$: $u_x = 1$ but $v_y = -1$, so the first equation fails and $\bar z$ is not holomorphic, in agreement with a direct check.
 
 ## Use in physics
