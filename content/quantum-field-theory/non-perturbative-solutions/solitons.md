@@ -111,7 +111,7 @@ $$
 (2 - D)\,E_\text{g} - D\,E_\text{p} = 0 .
 $$
 
-For $D = 1$ this says $E_\text{g} = E_\text{p}$, and indeed each is $M/2 = 1.67\,m$ for the kink. For $D \ge 2$ neither term is positive, so each must vanish separately. In $D = 2$ this requires $E_\text{p} = 0$, a field that sits at a minimum of $V$ everywhere, and in $D \ge 3$ also $E_\text{g} = 0$, a constant field: in three or more dimensions scalar fields with $V \ge 0$ have no static solutions of finite energy other than the vacua. This scaling argument is **Derrick's theorem** (1964). Solitons in more dimensions need other ingredients, in practice gauge fields.
+For $D = 1$ this says $E_\text{g} = E_\text{p}$, and indeed each is $M/2 = 1.67\,m$ for the kink. For $D \ge 2$ neither term is positive, so each must vanish separately. In $D = 2$ this requires $E_\text{p} = 0$, a field that sits at a minimum of $V$ everywhere, and in $D \ge 3$ also $E_\text{g} = 0$, a constant field: in three or more dimensions scalar fields with $V \ge 0$ have no static solutions of finite energy other than the vacua. This scaling argument is **Derrick's theorem** (1964). Solitons in more dimensions need other ingredients, such as gauge fields or terms with more derivatives.
 
 ## Common mistakes and limits
 

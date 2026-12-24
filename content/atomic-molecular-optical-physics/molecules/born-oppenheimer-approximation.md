@@ -77,7 +77,7 @@ $$
 
 The ground-state curve of $\mathrm{H_2}$ has its minimum at $r_e = 0.0741\unit{nm}$ and a well depth $D_e = 4.74\unit{eV}$; its vibrational wavenumber is $4401\unit{cm^{-1}}$. A convenient model for the curve is the Morse potential, $U(r) = D_e\big(1 - e^{-a(r - r_e)}\big)^2$.
 
-**Fixing the width.** Near the minimum $U \approx \tfrac12 k(r - r_e)^2$ with $k = 2D_e a^2$. The nuclei vibrate as a [harmonic oscillator](../../mechanics/oscillations/harmonic-oscillator.md) with the [reduced mass](../../mechanics/gravitation-and-central-forces/reduced-mass.md) $\mu = m_\mathrm{H}/2 = 0.504\unit u = 8.37\times10^{-28}\unit{kg}$. The wavenumber gives $\omega = 2\pi c\times440\,100\unit{m^{-1}} = 8.29\times10^{14}\unit{rad/s}$, so $k = \mu\omega^2 = 575\unit{N/m}$ and $a = \sqrt{k/2D_e} = 1.94\times10^{10}\unit{m^{-1}}$, about $19\unit{nm^{-1}}$.
+**Fixing the width.** Near the minimum $U \approx \tfrac12 k(r - r_e)^2$ with $k = 2D_e a^2$. The nuclei vibrate as a [harmonic oscillator](../../mechanics/oscillations/harmonic-oscillator.md) with the [reduced mass](../../mechanics/gravitation-and-central-forces/reduced-mass.md) $\mu = m_\mathrm{H}/2 = 0.504\unit u = 8.37\times10^{-28}\unit{kg}$. The wavenumber gives $\omega = 2\pi c\times440\,100\unit{m^{-1}} = 8.29\times10^{14}\unit{rad/s}$, so $k = \mu\omega^2 = 575\unit{N/m}$ and $a = \sqrt{k/2D_e} = 1.95\times10^{10}\unit{m^{-1}}$, about $19\unit{nm^{-1}}$.
 
 **Zero-point energy and bond energy.** The vibrational quantum is $\hbar\omega = 0.546\unit{eV}$, so even in its ground state the molecule sits $\hbar\omega/2 = 0.27\unit{eV}$ above the bottom of the well. The energy needed to separate the atoms is $D_0 = D_e - \hbar\omega/2 = 4.47\unit{eV}$, close to the measured $4.48\unit{eV}$.
 

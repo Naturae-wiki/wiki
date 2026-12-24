@@ -43,7 +43,7 @@ $$
 [E] = [m] = [p] = \mathrm{eV},\qquad [L] = [T] = \mathrm{eV}^{-1}.
 $$
 
-The conversion factors back to SI follow from $\hbar = 6.582120\times10^{-16}\unit{eV\,s}$ and $c = 299\,792\,458\unit{m/s}$, both exact since 2019:
+The conversion factors back to SI follow from $\hbar = 6.582120\times10^{-16}\unit{eV\,s}$ and $c = 299\,792\,458\unit{m/s}$, both exact in the SI ($c$ since 1983, $\hbar$ since 2019):
 
 $$
 \hbar c = 197.327\unit{MeV\,fm},
