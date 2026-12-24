@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" width="680" height="330" font-family="DejaVu Sans, Verdana, sans-serif" font-size="13" fill="#2b2724">
+<path d="M50 50V268H328M385 268H665" fill="none" stroke="#2b2724"/>
+<text x="8" y="20" text-anchor="start" fill="#2b2724">(a) Force on the bridge, plucked string</text>
+<path d="M50 268.0h-4" stroke="#2b2724"/><text x="42" y="272" text-anchor="end" fill="#2b2724">0</text>
+<path d="M50 164.2h-4" stroke="#2b2724"/><text x="42" y="168" text-anchor="end" fill="#2b2724">0.5</text>
+<path d="M50 60.4h-4" stroke="#2b2724"/><text x="42" y="64" text-anchor="end" fill="#2b2724">1</text>
+<text x="67" y="287" text-anchor="middle" fill="#2b2724">1</text>
+<rect x="57" y="60.4" width="9" height="207.6" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.6"/>
+<rect x="68" y="60.4" width="9" height="207.6" fill="none" stroke="#8C3B2E" stroke-width="1.6"/>
+<text x="94" y="287" text-anchor="middle" fill="#2b2724">2</text>
+<rect x="95" y="100.0" width="9" height="168.0" fill="none" stroke="#8C3B2E" stroke-width="1.6"/>
+<text x="121" y="287" text-anchor="middle" fill="#2b2724">3</text>
+<rect x="111" y="198.8" width="9" height="69.2" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.6"/>
+<rect x="122" y="156.0" width="9" height="112.0" fill="none" stroke="#8C3B2E" stroke-width="1.6"/>
+<text x="148" y="287" text-anchor="middle" fill="#2b2724">4</text>
+<rect x="149" y="216.1" width="9" height="51.9" fill="none" stroke="#8C3B2E" stroke-width="1.6"/>
+<text x="175" y="287" text-anchor="middle" fill="#2b2724">5</text>
+<rect x="165" y="226.5" width="9" height="41.5" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.6"/>
+<text x="202" y="287" text-anchor="middle" fill="#2b2724">6</text>
+<rect x="203" y="233.4" width="9" height="34.6" fill="none" stroke="#8C3B2E" stroke-width="1.6"/>
+<text x="229" y="287" text-anchor="middle" fill="#2b2724">7</text>
+<rect x="219" y="238.3" width="9" height="29.7" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.6"/>
+<rect x="230" y="220.0" width="9" height="48.0" fill="none" stroke="#8C3B2E" stroke-width="1.6"/>
+<text x="256" y="287" text-anchor="middle" fill="#2b2724">8</text>
+<rect x="257" y="226.0" width="9" height="42.0" fill="none" stroke="#8C3B2E" stroke-width="1.6"/>
+<text x="283" y="287" text-anchor="middle" fill="#2b2724">9</text>
+<rect x="273" y="244.9" width="9" height="23.1" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.6"/>
+<rect x="284" y="244.9" width="9" height="23.1" fill="none" stroke="#8C3B2E" stroke-width="1.6"/>
+<text x="310" y="287" text-anchor="middle" fill="#2b2724">10</text>
+<rect x="150" y="62" width="10" height="10" fill="#2F5D7C" stroke="#2F5D7C"/>
+<text x="168" y="72" text-anchor="start" fill="#2b2724">plucked in the middle</text>
+<rect x="150" y="84" width="10" height="10" fill="none" stroke="#8C3B2E" stroke-width="1.6"/>
+<text x="168" y="94" text-anchor="start" fill="#2b2724">plucked at 1/5</text>
+<text x="190" y="310" text-anchor="middle" fill="#2b2724">harmonic number</text>
+<text x="0" y="0" text-anchor="middle" fill="#2b2724" transform="translate(14 159) rotate(-90)">relative amplitude</text>
+<text x="370" y="20" text-anchor="start" fill="#2b2724">(b) Partials of three resonators</text>
+<path d="M400.0 50V268" stroke="#2b2724" stroke-opacity="0.3" stroke-dasharray="2 4"/><text x="400" y="287" text-anchor="middle" fill="#2b2724">1</text>
+<path d="M450.0 50V268" stroke="#2b2724" stroke-opacity="0.3" stroke-dasharray="2 4"/><text x="450" y="287" text-anchor="middle" fill="#2b2724">2</text>
+<path d="M500.0 50V268" stroke="#2b2724" stroke-opacity="0.3" stroke-dasharray="2 4"/><text x="500" y="287" text-anchor="middle" fill="#2b2724">3</text>
+<path d="M550.0 50V268" stroke="#2b2724" stroke-opacity="0.3" stroke-dasharray="2 4"/><text x="550" y="287" text-anchor="middle" fill="#2b2724">4</text>
+<path d="M600.0 50V268" stroke="#2b2724" stroke-opacity="0.3" stroke-dasharray="2 4"/><text x="600" y="287" text-anchor="middle" fill="#2b2724">5</text>
+<path d="M650.0 50V268" stroke="#2b2724" stroke-opacity="0.3" stroke-dasharray="2 4"/><text x="650" y="287" text-anchor="middle" fill="#2b2724">6</text>
+<rect x="394" y="68" width="136" height="17" fill="#fbf8f2"/>
+<text x="397" y="81" text-anchor="start" fill="#2F5D7C">string, open pipe</text>
+<path d="M400.0 116V90M450.0 116V90M500.0 116V90M550.0 116V90M600.0 116V90M650.0 116V90" stroke="#2F5D7C" stroke-width="4"/>
+<path d="M385 116H665" stroke="#2b2724" stroke-width="0.8"/>
+<rect x="394" y="134" width="120" height="17" fill="#fbf8f2"/>
+<text x="397" y="147" text-anchor="start" fill="#8C3B2E">closed cylinder</text>
+<path d="M400.0 182V156M500.0 182V156M600.0 182V156" stroke="#8C3B2E" stroke-width="4"/>
+<path d="M385 182H665" stroke="#2b2724" stroke-width="0.8"/>
+<rect x="394" y="200" width="80" height="17" fill="#fbf8f2"/>
+<text x="397" y="213" text-anchor="start" fill="#5B7F3A">ideal drum</text>
+<path d="M400.0 248V222M429.7 248V222M456.8 248V222M464.8 248V222M482.7 248V222M495.9 248V222M507.8 248V222M525.0 248V222M529.9 248V222M532.4 248V222" stroke="#5B7F3A" stroke-width="4"/>
+<path d="M385 248H665" stroke="#2b2724" stroke-width="0.8"/>
+<text x="580" y="239" text-anchor="start" fill="#5B7F3A">(first nine)</text>
+<text x="525" y="310" text-anchor="middle" fill="#2b2724">frequency / lowest frequency</text>
+</svg>

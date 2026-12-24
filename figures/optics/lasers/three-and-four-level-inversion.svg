@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 350" width="660" height="350" font-family="DejaVu Sans, Verdana, sans-serif" font-size="13" stroke-linejoin="round">
+<text x="90.0" y="24.0" text-anchor="middle" fill="#2b2724" font-weight="bold">three levels</text>
+<polyline points="28.0,290.0 153.0,290.0" fill="none" stroke="#2b2724" stroke-width="2.2"/>
+<text x="22.0" y="295.0" text-anchor="end" fill="#2b2724">1</text>
+<polyline points="28.0,120.0 153.0,120.0" fill="none" stroke="#2b2724" stroke-width="2.2"/>
+<text x="22.0" y="125.0" text-anchor="end" fill="#2b2724">2</text>
+<polyline points="28.0,60.0 153.0,60.0" fill="none" stroke="#2b2724" stroke-width="2.2"/>
+<text x="22.0" y="65.0" text-anchor="end" fill="#2b2724">3</text>
+<polyline points="53.0,290.0 53.0,62.0" fill="none" stroke="#2F5D7C" stroke-width="3"/>
+<polygon points="53.0,62.0 49.3,70.2 56.7,70.2" fill="#2F5D7C"/>
+<text x="46.0" y="180.0" text-anchor="middle" fill="#2F5D7C" transform="rotate(-90 46 180.0)">pump</text>
+<polyline points="90.0,60.0 90.0,118.0" fill="none" stroke="#2b2724" stroke-width="1.4" stroke-dasharray="4 3"/>
+<polygon points="90.0,118.0 93.7,109.8 86.3,109.8" fill="#2b2724"/>
+<text x="98.0" y="95.0" text-anchor="start" fill="#2b2724">fast</text>
+<polyline points="123.0,120.0 123.0,288.0" fill="none" stroke="#8C3B2E" stroke-width="3"/>
+<polygon points="123.0,288.0 126.7,279.8 119.3,279.8" fill="#8C3B2E"/>
+<text x="116.0" y="210.0" text-anchor="end" fill="#8C3B2E">laser</text>
+<text x="262.0" y="24.0" text-anchor="middle" fill="#2b2724" font-weight="bold">four levels</text>
+<polyline points="200.0,290.0 325.0,290.0" fill="none" stroke="#2b2724" stroke-width="2.2"/>
+<text x="194.0" y="295.0" text-anchor="end" fill="#2b2724">0</text>
+<polyline points="200.0,235.0 325.0,235.0" fill="none" stroke="#2b2724" stroke-width="2.2"/>
+<text x="194.0" y="240.0" text-anchor="end" fill="#2b2724">1</text>
+<polyline points="200.0,120.0 325.0,120.0" fill="none" stroke="#2b2724" stroke-width="2.2"/>
+<text x="194.0" y="125.0" text-anchor="end" fill="#2b2724">2</text>
+<polyline points="200.0,60.0 325.0,60.0" fill="none" stroke="#2b2724" stroke-width="2.2"/>
+<text x="194.0" y="65.0" text-anchor="end" fill="#2b2724">3</text>
+<polyline points="225.0,290.0 225.0,62.0" fill="none" stroke="#2F5D7C" stroke-width="3"/>
+<polygon points="225.0,62.0 221.3,70.2 228.7,70.2" fill="#2F5D7C"/>
+<text x="218.0" y="180.0" text-anchor="middle" fill="#2F5D7C" transform="rotate(-90 218 180.0)">pump</text>
+<polyline points="262.0,60.0 262.0,118.0" fill="none" stroke="#2b2724" stroke-width="1.4" stroke-dasharray="4 3"/>
+<polygon points="262.0,118.0 265.7,109.8 258.3,109.8" fill="#2b2724"/>
+<text x="270.0" y="95.0" text-anchor="start" fill="#2b2724">fast</text>
+<polyline points="295.0,120.0 295.0,233.0" fill="none" stroke="#8C3B2E" stroke-width="3"/>
+<polygon points="295.0,233.0 298.7,224.8 291.3,224.8" fill="#8C3B2E"/>
+<text x="288.0" y="182.5" text-anchor="end" fill="#8C3B2E">laser</text>
+<polyline points="262.0,235.0 262.0,288.0" fill="none" stroke="#2b2724" stroke-width="1.4" stroke-dasharray="4 3"/>
+<polygon points="262.0,288.0 265.7,279.8 258.3,279.8" fill="#2b2724"/>
+<text x="270.0" y="267.0" text-anchor="start" fill="#2b2724">fast</text>
+<text x="90.0" y="312.0" text-anchor="middle" fill="#2b2724">ground level</text>
+<text x="262.0" y="312.0" text-anchor="middle" fill="#2b2724">ground level</text>
+<polyline points="410.0,44.2 410.0,285.8 645.0,285.8" fill="none" stroke="#2b2724" stroke-width="1.6"/>
+<polyline points="410.0,165.0 645.0,165.0" fill="none" stroke="#2b2724" stroke-width="1" stroke-dasharray="2 3"/>
+<polyline points="410.0,285.8 410.0,289.8" fill="none" stroke="#2b2724" stroke-width="1.6"/>
+<text x="410.0" y="304.8" text-anchor="middle" fill="#2b2724">0.01</text>
+<polyline points="468.8,285.8 468.8,289.8" fill="none" stroke="#2b2724" stroke-width="1.6"/>
+<text x="468.8" y="304.8" text-anchor="middle" fill="#2b2724">0.1</text>
+<polyline points="527.5,285.8 527.5,289.8" fill="none" stroke="#2b2724" stroke-width="1.6"/>
+<text x="527.5" y="304.8" text-anchor="middle" fill="#2b2724">1</text>
+<polyline points="586.2,285.8 586.2,289.8" fill="none" stroke="#2b2724" stroke-width="1.6"/>
+<text x="586.2" y="304.8" text-anchor="middle" fill="#2b2724">10</text>
+<polyline points="645.0,285.8 645.0,289.8" fill="none" stroke="#2b2724" stroke-width="1.6"/>
+<text x="645.0" y="304.8" text-anchor="middle" fill="#2b2724">100</text>
+<polyline points="406.0,50.0 410.0,50.0" fill="none" stroke="#2b2724" stroke-width="1.6"/>
+<text x="402.0" y="54.5" text-anchor="end" fill="#2b2724">1</text>
+<polyline points="406.0,107.5 410.0,107.5" fill="none" stroke="#2b2724" stroke-width="1.6"/>
+<text x="402.0" y="112.0" text-anchor="end" fill="#2b2724">0.5</text>
+<polyline points="406.0,165.0 410.0,165.0" fill="none" stroke="#2b2724" stroke-width="1.6"/>
+<text x="402.0" y="169.5" text-anchor="end" fill="#2b2724">0</text>
+<polyline points="406.0,222.5 410.0,222.5" fill="none" stroke="#2b2724" stroke-width="1.6"/>
+<text x="402.0" y="227.0" text-anchor="end" fill="#2b2724">−0.5</text>
+<polyline points="406.0,280.0 410.0,280.0" fill="none" stroke="#2b2724" stroke-width="1.6"/>
+<text x="402.0" y="284.5" text-anchor="end" fill="#2b2724">−1</text>
+<polyline points="410.0,163.9 414.9,163.6 419.8,163.3 424.7,163.0 429.6,162.6 434.5,162.1 439.4,161.5 444.3,160.8 449.2,159.9 454.1,158.9 459.0,157.7 463.9,156.2 468.8,154.5 473.6,152.6 478.5,150.3 483.4,147.6 488.3,144.6 493.2,141.2 498.1,137.4 503.0,133.1 507.9,128.5 512.8,123.6 517.7,118.4 522.6,113.0 527.5,107.5 532.4,102.0 537.3,96.6 542.2,91.4 547.1,86.5 552.0,81.9 556.9,77.6 561.8,73.8 566.7,70.4 571.6,67.4 576.5,64.7 581.4,62.4 586.2,60.5 591.1,58.8 596.0,57.3 600.9,56.1 605.8,55.1 610.7,54.2 615.6,53.5 620.5,52.9 625.4,52.4 630.3,52.0 635.2,51.7 640.1,51.4 645.0,51.1" fill="none" stroke="#2F5D7C" stroke-width="2.4"/>
+<polyline points="410.0,277.7 414.9,277.2 419.8,276.7 424.7,276.0 429.6,275.1 434.5,274.1 439.4,272.9 444.3,271.5 449.2,269.8 454.1,267.8 459.0,265.3 463.9,262.5 468.8,259.1 473.6,255.1 478.5,250.6 483.4,245.3 488.3,239.2 493.2,232.4 498.1,224.7 503.0,216.3 507.9,207.1 512.8,197.2 517.7,186.8 522.6,176.0 527.5,165.0 532.4,154.0 537.3,143.2 542.2,132.8 547.1,122.9 552.0,113.7 556.9,105.3 561.8,97.6 566.7,90.8 571.6,84.7 576.5,79.4 581.4,74.9 586.2,70.9 591.1,67.5 596.0,64.7 600.9,62.2 605.8,60.2 610.7,58.5 615.6,57.1 620.5,55.9 625.4,54.9 630.3,54.0 635.2,53.3 640.1,52.8 645.0,52.3" fill="none" stroke="#8C3B2E" stroke-width="2.4" stroke-dasharray="7 4"/>
+<text x="416.7" y="130.5" text-anchor="start" fill="#2F5D7C">four levels</text>
+<text x="568.6" y="119.0" text-anchor="start" fill="#8C3B2E">three levels</text>
+<circle cx="527.5" cy="165.0" r="4" fill="#8C3B2E"/>
+<text x="536.5" y="183.0" text-anchor="start" fill="#8C3B2E">transparency</text>
+<text x="410.0" y="24.0" text-anchor="start" fill="#2b2724">inversion / number of atoms</text>
+<text x="435.1" y="335.0" text-anchor="start" fill="#2b2724">pump rate × lifetime, <tspan font-style="italic">Wτ</tspan></text>
+</svg>

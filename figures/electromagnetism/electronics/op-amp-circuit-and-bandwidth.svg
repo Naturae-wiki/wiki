@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" width="720" height="320" font-family="DejaVu Sans, Verdana, sans-serif" font-size="13" fill="#2b2724">
+<g fill="none" stroke="#2b2724" stroke-width="1.6"><path d="M33 150H60M60 142h48v16h-48zM108 150H180M180 125V235L275 180zM275 180H312"/><path d="M140 150V85H180M180 77h48v16h-48zM228 85H292V180"/><path d="M180 210H150V250M136 250h28M142 255h16M147 260h6"/><circle cx="30" cy="150" r="3"/><circle cx="315" cy="180" r="3"/></g>
+<circle cx="140" cy="150" r="3"/><circle cx="292" cy="180" r="3"/>
+<text x="192" y="155" text-anchor="middle" fill="#2b2724">−</text><text x="192" y="215" text-anchor="middle" fill="#2b2724">+</text>
+<text x="84" y="134" text-anchor="middle" fill="#2b2724"><tspan font-style="italic">R</tspan><tspan font-size="10" dy="3">1</tspan></text><text x="204" y="68" text-anchor="middle" fill="#2b2724"><tspan font-style="italic">R</tspan><tspan font-size="10" dy="3">2</tspan></text>
+<text x="30" y="134" text-anchor="middle" fill="#2b2724"><tspan font-style="italic">V</tspan><tspan font-size="10" dy="3">in</tspan></text><text x="318" y="204" text-anchor="middle" fill="#2b2724"><tspan font-style="italic">V</tspan><tspan font-size="10" dy="3">out</tspan></text>
+<path d="M62 176H102M182 108H222" stroke="#2F5D7C" stroke-width="1.6"/><path d="M110 176l-10 -5v10zM230 108l-10 -5v10z" fill="#2F5D7C"/>
+<text x="84" y="194" text-anchor="middle" fill="#2F5D7C"><tspan font-style="italic">I</tspan></text>
+<text x="246" y="113" text-anchor="middle" fill="#2F5D7C"><tspan font-style="italic">I</tspan></text>
+<text x="146" y="172" text-anchor="start" fill="#8C3B2E">0 V</text>
+<path d="M400 50V265H665" fill="none" stroke="#2b2724"/>
+<path d="M400 265v4" stroke="#2b2724"/><text x="400" y="284" text-anchor="middle" fill="#2b2724">1</text>
+<path d="M484 265v4" stroke="#2b2724"/><text x="484" y="284" text-anchor="middle" fill="#2b2724">10²</text>
+<path d="M568 265v4" stroke="#2b2724"/><text x="568" y="284" text-anchor="middle" fill="#2b2724">10⁴</text>
+<path d="M652 265v4" stroke="#2b2724"/><text x="652" y="284" text-anchor="middle" fill="#2b2724">10⁶</text>
+<path d="M396 265h4" stroke="#2b2724"/><text x="391" y="270" text-anchor="end" fill="#2b2724">1</text>
+<path d="M396 225h4" stroke="#2b2724"/><text x="391" y="230" text-anchor="end" fill="#2b2724">10</text>
+<path d="M396 185h4" stroke="#2b2724"/><text x="391" y="190" text-anchor="end" fill="#2b2724">10²</text>
+<path d="M396 145h4" stroke="#2b2724"/><text x="391" y="150" text-anchor="end" fill="#2b2724">10³</text>
+<path d="M396 105h4" stroke="#2b2724"/><text x="391" y="110" text-anchor="end" fill="#2b2724">10⁴</text>
+<path d="M396 65h4" stroke="#2b2724"/><text x="391" y="70" text-anchor="end" fill="#2b2724">10⁵</text>
+<polyline points="400.0,65.1 405.2,65.2 410.5,65.3 415.8,65.5 421.0,65.8 426.2,66.4 431.5,67.4 436.8,68.9 442.0,71.0 447.2,73.9 452.5,77.4 457.8,81.4 463.0,85.8 468.2,90.5 473.5,95.3 478.8,100.2 484.0,105.1 489.2,110.0 494.5,115.0 499.8,120.0 505.0,125.0 510.2,130.0 515.5,135.0 520.8,140.0 526.0,145.0 531.2,150.0 536.5,155.0 541.8,160.0 547.0,165.0 552.2,170.0 557.5,175.0 562.8,180.0 568.0,185.0 573.2,190.0 578.5,195.0 583.8,200.0 589.0,205.0 594.2,210.0 599.5,215.0 604.8,220.0 610.0,225.0 615.2,230.0 620.5,235.0 625.8,240.0 631.0,245.0 636.2,250.0 641.5,255.0 646.8,260.0 652.0,265.0" fill="none" stroke="#2b2724" stroke-width="2.2"/>
+<polyline points="400.0,184.8 405.2,184.8 410.5,184.8 415.8,184.8 421.0,184.8 426.2,184.8 431.5,184.8 436.8,184.8 442.0,184.8 447.2,184.8 452.5,184.8 457.8,184.8 463.0,184.8 468.2,184.8 473.5,184.8 478.8,184.8 484.0,184.8 489.2,184.8 494.5,184.8 499.8,184.8 505.0,184.9 510.2,184.9 515.5,184.9 520.8,184.9 526.0,184.9 531.2,185.0 536.5,185.1 541.8,185.3 547.0,185.7 552.2,186.3 557.5,187.3 562.8,188.8 568.0,190.9 573.2,193.8 578.5,197.3 583.8,201.4 589.0,205.8 594.2,210.5 599.5,215.3 604.8,220.2 610.0,225.1 615.2,230.0 620.5,235.0 625.8,240.0 631.0,245.0 636.2,250.0 641.5,255.0 646.8,260.0 652.0,265.0" fill="none" stroke="#2F5D7C" stroke-width="2.2" stroke-dasharray="8 4"/>
+<polyline points="400.0,223.3 405.2,223.3 410.5,223.3 415.8,223.3 421.0,223.3 426.2,223.3 431.5,223.3 436.8,223.3 442.0,223.3 447.2,223.3 452.5,223.3 457.8,223.3 463.0,223.3 468.2,223.3 473.5,223.3 478.8,223.3 484.0,223.3 489.2,223.3 494.5,223.3 499.8,223.3 505.0,223.3 510.2,223.3 515.5,223.3 520.8,223.3 526.0,223.3 531.2,223.3 536.5,223.3 541.8,223.4 547.0,223.4 552.2,223.4 557.5,223.4 562.8,223.4 568.0,223.5 573.2,223.5 578.5,223.7 583.8,223.9 589.0,224.3 594.2,225.0 599.5,226.2 604.8,227.9 610.0,230.2 615.2,233.3 620.5,237.0 625.8,241.2 631.0,245.7 636.2,250.4 641.5,255.2 646.8,260.1 652.0,265.1" fill="none" stroke="#8C3B2E" stroke-width="2.2" stroke-dasharray="2 4"/>
+<text x="490" y="92" text-anchor="start" fill="#2b2724">op-amp alone</text>
+<text x="406" y="177" text-anchor="start" fill="#2F5D7C">feedback, gain 101</text><text x="406" y="215" text-anchor="start" fill="#8C3B2E">feedback, gain 11</text>
+<text x="400" y="36" text-anchor="middle" fill="#2b2724">gain, output / input</text><text x="530" y="306" text-anchor="middle" fill="#2b2724">frequency (Hz)</text>
+</svg>
