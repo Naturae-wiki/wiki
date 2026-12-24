@@ -72,7 +72,7 @@ $$
 
 At late times the slower root $s_+$ dominates. Since $s_+s_- = \omega_0^2$, it can be written as $s_+ = -\omega_0^2/(\beta + \sqrt{\beta^2 - \omega_0^2})$, which tends to $-\omega_0^2/2\beta = -k/b$ for strong damping. The *more* friction, the *slower* the return: the mass is pushed through treacle by the spring, with inertia playing no part.
 
-**Which is quickest?** The late decay rate is $\beta$ below critical damping and $|s_+|$ above it, and both are less than $\omega_0$. Only at $\beta = \omega_0$ does the rate reach $\omega_0$. That is why door closers and the needles of measuring instruments are damped near the critical value. If a small overshoot is acceptable, slightly less damping settles sooner: for the system in the figure, released from rest, the displacement stays within $5\,\%$ of its initial value after $0.24\unit{s}$ at critical damping, but already after $0.15\unit{s}$ at $\beta = 0.7\,\omega_0$. It takes $0.73\unit{s}$ at $\beta = 50\unit{s^{-1}}$.
+**Which is quickest?** The late decay rate is $\beta$ below critical damping and $|s_+|$ above it, and both are less than $\omega_0$. Only at $\beta = \omega_0$ does the rate reach $\omega_0$. That is why door closers and the needles of measuring instruments are damped near the critical value. If a small overshoot is acceptable, slightly less damping settles sooner: for the system in the figure, released from rest, the displacement stays within $5\,\%$ of its initial value after $0.24\unit{s}$ at critical damping, but already after $0.14\unit{s}$ at $\beta = 0.7\,\omega_0$. It takes $0.73\unit{s}$ at $\beta = 50\unit{s^{-1}}$.
 
 ## Where the energy goes
 

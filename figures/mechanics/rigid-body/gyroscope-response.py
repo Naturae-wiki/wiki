@@ -61,10 +61,10 @@ def P(x, y, z):
 out = [text(CX, 20, "pushing the axle of a spinning rotor", anchor="middle"),
        text(515, 20, "the same, seen from above", anchor="middle")]
 end = P(1.3, 0, 0)
-out.append(line([P(0, 0, 0), end], w=4))
+out.append(line([P(-1.3, 0, 0), P(0, 0, 0)], w=4))
 rim = [P(0, 0.75 * cos(radians(a)), 0.75 * sin(radians(a))) for a in range(0, 361, 12)]
 out.append(line(rim, INK, 3, fill="#e6e1d8"))
-out.append(line([P(-1.3, 0, 0), P(0, 0, 0)], w=4))
+out.append(line([P(0, 0, 0), end], w=4))
 spin = [P(0.1, 0.9 * cos(radians(a)), 0.9 * sin(radians(a))) for a in range(105, 196, 9)]
 out.append(curve_arrow(spin, BLUE, 2))
 out.append(text(54, 95, "spin", BLUE))

@@ -77,7 +77,7 @@ $$
 
 Use the values of the figure, in units where $\omega_0 = 1$: $\gamma = 0.08$ and $\beta = 0.12$.
 
-**Threshold.** $F_\text{c}^2 = 32\times0.08^3/(9\sqrt3\times0.12) = 0.00876$, so $F_\text{c} = 0.094$. The drive $F = 0.05$ lies below it and gives a single-valued peak; $F = 0.3$ lies well above and gives a fold. (Solving the full cubic without the near-resonance approximation puts the threshold at $0.105$: the formula is good to about ten per cent here.)
+**Threshold.** $F_\text{c}^2 = 32\times0.08^3/(9\sqrt3\times0.12) = 0.00876$, so $F_\text{c} = 0.094$. The drive $F = 0.05$ lies below it and gives a single-valued peak; $F = 0.3$ lies well above and gives a fold. (Solving the full cubic without the near-resonance approximation puts the threshold at $0.104$: the formula is good to about ten per cent here.)
 
 **Three states.** For $F = 0.3$ and $\omega = 1.25$ the cubic has the solutions $A = 0.55$, $2.31$ and $2.62$. The first and last are stable.
 

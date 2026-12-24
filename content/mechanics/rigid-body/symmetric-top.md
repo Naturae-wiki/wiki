@@ -9,7 +9,7 @@ status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []
 ---
-Why does a spinning top stand on its tip when the same top, at rest, falls over at once? The equations of a general rigid body are hard to solve, but a body that looks the same after turning about its axis is much simpler. Its symmetry provides two extra conserved quantities. With them, the whole three-dimensional motion reduces to one question: how does the tilt of the axis move back and forth in an energy valley? The rest, the turning about the vertical and the spin, follows from the tilt.
+Why does a spinning top stand on its tip when the same top, at rest, falls over at once? The equations of a general rigid body are hard to solve, but a body that looks the same after turning about its axis is much simpler. Its symmetry, together with that of gravity about the vertical, provides two extra conserved quantities. With them, the whole three-dimensional motion reduces to one question: how does the tilt of the axis move back and forth in an energy valley? The rest, the turning about the vertical and the spin, follows from the tilt.
 
 ## What counts as a symmetric top
 
@@ -38,7 +38,7 @@ p_\psi = \frac{\partial\mathcal L}{\partial\dot\psi} = I_3\omega_3, \qquad
 p_\phi = \frac{\partial\mathcal L}{\partial\dot\phi} = I_1\dot\phi\sin^2\theta + I_3\omega_3\cos\theta .
 $$
 
-Both are components of the angular momentum about the tip, in $\mathrm{kg\,m^2/s}$: $p_\psi$ along the figure axis, $p_\phi$ along the vertical. There is a direct reason why they are conserved. The torque of the weight is perpendicular to both the vertical and the figure axis, so it has no component along either. In particular $\omega_3$ is constant even while the top nods.
+Both are components of the angular momentum about the tip, in $\mathrm{kg\,m^2/s}$: $p_\psi$ along the figure axis, $p_\phi$ along the vertical. There is a direct reason why they are conserved. The torque of the weight is perpendicular to both the vertical and the figure axis, so it has no component along either. For the vertical, which is fixed, that is enough. The figure axis moves, and there the equality $I_1 = I_2$ is needed too: it removes the term $(I_1 - I_2)\,\omega_1\omega_2$ from [Euler's equation](eulers-equations.md) for $I_3\dot\omega_3$. In particular $\omega_3$ is constant even while the top nods.
 
 ## Reduction to one dimension
 

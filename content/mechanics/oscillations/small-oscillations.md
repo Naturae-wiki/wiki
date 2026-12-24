@@ -83,7 +83,7 @@ The frequency is $f = \omega_0/2\pi = 0.79\unit{THz}$ and the period $1.3\unit{p
 
 The neglected cubic term is small compared with the quadratic one when $|V'''(x_0)|\,A \ll 3\,V''(x_0)$, where $A$ is the amplitude. For the Lennard-Jones well $V'''(r_0) = -1512\,\varepsilon/r_0^3$, so the condition is $A \ll r_0/7$: an amplitude of a few percent of the bond length. "Small" always means small compared with the distance over which the curvature of the potential changes.
 
-What goes wrong first is the period. The first correction to the frequency is proportional to $A^2$; perturbation theory, introduced under [anharmonic oscillations](anharmonic-oscillations.md), gives the standard result, with all derivatives at $x_0$,
+The error that builds up from one oscillation to the next is that of the period. The first correction to the frequency is proportional to $A^2$; perturbation theory, introduced under [anharmonic oscillations](anharmonic-oscillations.md), gives the standard result, with all derivatives at $x_0$,
 
 $$
 \frac{\omega}{\omega_0} \approx 1 + \frac{A^2}{16V''}\left(V'''' - \frac{5V'''^2}{3V''}\right) .
@@ -98,7 +98,7 @@ Here $V'''' = 26\,712\,\varepsilon/r_0^4$ and the correction is $-22.75\,(A/r_0)
 | $0.10$ | $0.053$ | $0.9368$ | $0.9355$ |
 | $0.20$ | $0.075$ | $0.8736$ | $0.8682$ |
 
-At one hundredth of the well depth the harmonic result is good to better than one percent, and at one fifth it is off by thirteen. The sign is typical of bonds: the well is softer than its parabola on the outer side, so vibrations slow down as they grow, and near the energy needed to break the bond the period becomes infinite. A potential that rises more steeply than its parabola does the opposite.
+At one hundredth of the well depth the harmonic frequency is good to better than one percent, and at one fifth it is off by thirteen. The sign is typical of bonds: the well is softer than its parabola on the outer side, so vibrations slow down as they grow, and near the energy needed to break the bond the period becomes infinite. A potential that rises more steeply than its parabola does the opposite.
 
 The well also opens more gently outwards than inwards, so the average distance grows with energy. This asymmetry, absent from the parabola, is the origin of [thermal expansion](../../thermodynamics/temperature-and-heat/thermal-expansion.md).
 

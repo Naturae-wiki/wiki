@@ -95,7 +95,7 @@ for k, (name, tau, det, starts, T) in enumerate((
     cx, cy = 432 + 154 * (k % 2), 90 + 168 * (k // 2)
     out.append(f'<rect x="{cx - R}" y="{cy - R}" width="{2 * R}" height="{2 * R}" fill="none" stroke="{INK}"/>')
     text(cx, cy - R - 8, name, "middle", extra=' font-weight="bold"')
-    text(cx, cy + R + 15, f"{it('τ')} = {tau}, {it('Δ')} = {det}".replace("-", "−"), "middle", extra=' font-size="11"')
+    text(cx, cy + R + 15, f"{it('τ')} = {tau}, {it('Δ')} = {det}".replace("= -", "= −"), "middle", extra=' font-size="11"')
     q = tau * tau - 4 * det
     if q > 0:                        # eigenvector directions (1, lambda), with y2 drawn in units of 2/s
         for lam in ((tau + sqrt(q)) / 2, (tau - sqrt(q)) / 2):

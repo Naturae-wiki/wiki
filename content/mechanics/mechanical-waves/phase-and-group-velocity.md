@@ -20,7 +20,7 @@ status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []
 ---
-Throw a stone into a pond and watch one ring of ripples closely. If the ripples are a few centimetres long or more, single crests appear at the back of the ring, run forward through it, and vanish at its front. The crests move faster than the ring they belong to. A wave can therefore have two speeds: the **phase velocity**, at which a single crest moves, and the **group velocity**, at which the whole bunch of waves moves. The two are equal only when waves of every wavelength travel equally fast. This page defines both, derives the group velocity, and applies it to ocean swell.
+Throw a stone into a pond and watch one ring of ripples closely. If the ripples are a few centimetres long or more, single crests appear at the back of the ring, run forward through it, and vanish at its front. The crests move faster than the ring they belong to. A wave can therefore have two speeds: the **phase velocity**, at which a single crest moves, and the **group velocity**, at which the whole bunch of waves moves. The two are equal for all waves only when every wavelength travels equally fast. This page defines both, derives the group velocity, and applies it to ocean swell.
 
 ## The dispersion relation
 
@@ -115,7 +115,7 @@ In the example, swell with periods between $11.5$ and $12.5\unit{s}$ has group v
 - **Phase velocity is not the speed of a signal.** An endless harmonic wave carries no message. In some systems, such as [Langmuir waves](../../plasma-physics/waves-and-instabilities/langmuir-waves.md) in a plasma, $v_\text{p}$ can exceed the speed of light $c$ without any conflict with relativity.
 - **Group velocity is not always a signal speed either.** Near an absorption line $\dd\omega/\dd k$ can exceed $c$ or be negative. There the packet is strongly distorted and the narrow-range argument no longer describes the arrival of energy. The front of a signal never travels faster than $c$.
 - **Dispersion is not absorption.** Dispersion rearranges the energy of a packet; absorption removes it.
-- **Dividing instead of differentiating.** $\omega/k$ and $\dd\omega/\dd k$ agree only if $\omega$ is proportional to $k$.
+- **Dividing instead of differentiating.** $\omega/k$ and $\dd\omega/\dd k$ agree at every $k$ only if $\omega$ is proportional to $k$.
 
 ## Connections
 

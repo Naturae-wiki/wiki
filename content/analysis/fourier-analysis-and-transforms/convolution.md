@@ -112,7 +112,7 @@ A line $3\unit{pm}$ wide seen through an instrument of resolution $4\unit{pm}$ a
 
 ## Common mistakes
 
-- **Forgetting the flip.** The integral of $f(y)\,g(x+y)$ is a *correlation*, not a convolution. For a symmetric $g$ the two agree, which hides the error.
+- **Forgetting the flip.** The integral of $f(y)\,g(x+y)$ is a *correlation*, not a convolution. For a symmetric $f$ the two agree, which hides the error.
 - **Confusing $f*g$ with the product $fg$.** The product at a point uses only the values there; the convolution uses all of them.
 - **Adding widths instead of squares.** Gaussian widths add in quadrature. Lorentzian widths, by contrast, do add directly.
 - **Using it where it does not apply.** An output is a convolution only if the system is linear and its response does not change with time or position. A saturating detector, or a lens whose blur varies across the image, breaks the rule.

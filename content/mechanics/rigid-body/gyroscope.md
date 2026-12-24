@@ -69,7 +69,7 @@ Mount the rotor in *gimbals*, nested rings that let the frame turn freely withou
 
 Real instruments have to fight stray torques. If the center of mass of the disc above misses the support by one micrometre, its weight produces up to $2.0\times10^{-5}\unit{N\,m}$, and the axis drifts at $\Omega = \tau/L = 6.5\times10^{-6}\unit{rad/s}$, or $1.3^\circ$ per hour.
 
-**Gyrocompass.** Now keep the axis horizontal, for instance with a weight, but let it turn freely about the vertical. The Earth's rotation carries the horizontal plane around, and a supporting torque results that swings the axis towards north. With $\alpha$ the angle from north,
+**Gyrocompass.** Now keep the axis horizontal with a rigid frame, but let it turn freely about the vertical. The Earth's rotation carries the horizontal plane around, and a supporting torque results that swings the axis towards north. With $\alpha$ the angle from north,
 
 $$
 I_\text{t}\ddot\alpha = -I\omega\,\omega_\text{E}\cos\lambda\,\sin\alpha ,

@@ -94,7 +94,7 @@ The figure shows how little the size of a force says about its work. The net wor
 
 - **"I am tired, so I did work."** Holding a suitcase still does no work on it: its displacement is zero. Muscle fibres keep contracting and relaxing, which uses up chemical energy, but that energy ends up as heat in your body and not in the suitcase. Carrying it along a level corridor at constant velocity does no work on it either, since the supporting force is vertical.
 - **Not saying which force.** "The work on the crate" is ambiguous. Always name the force, or say "net".
-- **"Friction always does negative work."** On a fixed floor it does. But a box standing on a truck that speeds up is pushed forward by friction, which does positive work on it, seen from the road.
+- **"Friction always does negative work."** Kinetic friction on a fixed floor does. But a box standing on a truck that speeds up is pushed forward by friction, which does positive work on it, seen from the road.
 - **Forgetting the frame.** Displacement depends on the reference frame, so work does too. The [page on kinetic energy](kinetic-energy.md) shows how the energy balance still closes in every inertial frame.
 - **Using the wrong displacement.** For extended bodies, what counts is the displacement of the point where the force is applied, which can differ from that of the centre of mass.
 

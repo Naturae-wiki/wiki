@@ -89,7 +89,7 @@ If instead both masses are pulled $3\unit{cm}$ to the same side and released, th
 
 ## When the oscillators differ
 
-Full transfer needs *equal* oscillators. Give the wall springs different stiffnesses $k_1$ and $k_2$. The modes are then no longer the simple sum and difference: each favours one of the masses, the more strongly the larger the mismatch. For weak coupling the largest fraction of the energy that reaches the second mass is
+Full transfer needs *equally tuned* oscillators. Give the wall springs different stiffnesses $k_1$ and $k_2$. The modes are then no longer the simple sum and difference: each favours one of the masses, the more strongly the larger the mismatch. For weak coupling the largest fraction of the energy that reaches the second mass is
 
 $$
 \frac{E_{2,\text{max}}}{E} \approx \frac{(2\kappa)^2}{(2\kappa)^2 + (k_1 - k_2)^2} .

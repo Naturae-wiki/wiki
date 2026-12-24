@@ -95,7 +95,7 @@ The [zeroth law](../temperature-and-heat/zeroth-law.md) says when two bodies hav
 - **Leaving the door of a refrigerator open to cool the kitchen.** The device releases $Q_h = Q_c + W$ into the same room, so on balance the room warms by the work supplied.
 - **"A lens can beat the law."** Sunlight focused by a lens can heat a target a great deal, but never above the temperature of the Sun's surface: a passive lens that did so would carry net heat from cold to hot with no other effect.
 - **Thinking of energy as going only one way.** Two bodies in view of each other both emit [thermal radiation](../temperature-and-heat/thermal-radiation.md). The colder one does send energy to the hotter; the *net* flow, which is the heat, goes from hot to cold.
-- **Assuming the compensation must be work.** Any other lasting change will do. An absorption refrigerator is driven by heat from a burner, which falls to room temperature as it operates.
+- **Assuming the compensation must be work.** Another lasting change can do instead, if it raises the entropy enough. An absorption refrigerator is driven by heat from a burner, which falls to room temperature as it operates.
 
 As with every form of the second law, the statement concerns bodies made of very many molecules. In tiny systems, over short times, energy can fluctuate the wrong way.
 

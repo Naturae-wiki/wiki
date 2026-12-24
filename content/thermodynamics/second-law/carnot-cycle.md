@@ -108,7 +108,7 @@ For a more practical case, take steam at $550^\circ\mathrm{C}$ ($823\unit{K}$) a
 ## Common mistakes and limits
 
 - **Using degrees Celsius.** The ratio $T_c/T_h$ makes sense only with absolute temperatures. With $550$ and $30$ the formula would give a nonsensical $95\,\%$.
-- **Forgetting the adiabats.** They contribute no net work, but without them the gas would have to change temperature while exchanging heat across a gap.
+- **Forgetting the adiabats.** They contribute no net work, but without them the gas, with only the two reservoirs to deal with, would have to change temperature while exchanging heat across a gap.
 - **Taking $\eta_\text{C}$ as the efficiency of any reversible cycle.** It belongs to cycles that exchange heat at only two temperatures. A cycle such as the [Otto cycle](otto-cycle.md) takes in heat over a range of temperatures and does worse than a Carnot cycle between its extremes.
 - **Trying to build one.** Heat crosses a vanishing temperature difference only infinitely slowly, so an exact Carnot engine delivers zero power. It is a yardstick, not a design.
 

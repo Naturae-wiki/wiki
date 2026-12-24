@@ -107,7 +107,7 @@ Two lamps lighting a wall do not make fringes. The waves still add at every inst
 - **Adding intensities or energies.** Displacements add, with their signs. Squares are taken afterwards. Intensities add only for incoherent waves.
 - **Thinking waves bounce off or damage each other.** In a linear medium each passes through unchanged; interference exists only where they overlap.
 - **Forgetting the initial phases.** The path rule assumes sources in step. If they are in antiphase, loud and quiet places are exchanged.
-- **Using the principle for strong waves.** It rests on a linear equation, valid for small disturbances. Shock waves, breaking water waves and other cases of [nonlinear acoustics](../../acoustics/acoustics/nonlinear-acoustics.md) do not obey it.
+- **Using the principle for strong waves.** It rests on a linear equation, valid for small disturbances. Breaking water waves do not obey it, nor do shock waves and the other cases of [nonlinear acoustics](../../acoustics/acoustics/nonlinear-acoustics.md).
 
 ## Connections
 

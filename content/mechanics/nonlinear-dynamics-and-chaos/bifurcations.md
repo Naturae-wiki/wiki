@@ -86,7 +86,7 @@ This is a supercritical pitchfork, and the symmetry behind it is $\theta\to-\the
 ## Common mistakes and limits
 
 - **Mixing up two kinds of plot.** A bifurcation diagram shows states against a parameter. It is not a phase portrait, and the system does not move along its branches unless someone turns the knob.
-- **Expecting a perfect pitchfork.** A slight asymmetry, such as a tilted axis, breaks it into one smooth branch and a separate saddle-node.
+- **Expecting a perfect pitchfork.** A slight asymmetry, such as an axis that passes slightly to one side of the centre of the hoop, breaks it into one smooth branch and a separate saddle-node.
 - **Looking only at fixed points.** *Global* bifurcations, such as a limit cycle running into a saddle, need not show up in the eigenvalues of any fixed point.
 - **Using the same rule for maps.** For iterated maps the critical boundary is the unit circle. An eigenvalue passing through $-1$ gives **period doubling**, which has no counterpart at a fixed point of a flow.
 

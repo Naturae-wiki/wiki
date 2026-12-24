@@ -96,7 +96,7 @@ $$
 t = \frac{2v_0}{7\mu_kg}, \qquad v = \tfrac57v_0 .
 $$
 
-The final speed does not depend on the friction, only the time does. For $v_0 = 8.0\unit{m/s}$ and $\mu_k = 0.10$, rolling begins after $2.33\unit{s}$ and $16.0\unit{m}$, at $5.71\unit{m/s}$. The kinetic energy has dropped from $\frac12Mv_0^2$ to $\frac12M\left(\frac57v_0\right)^2\frac75 = \frac57\cdot\frac12Mv_0^2$, so two sevenths of it became heat.
+The final speed does not depend on the friction; the time and the distance do. For $v_0 = 8.0\unit{m/s}$ and $\mu_k = 0.10$, rolling begins after $2.33\unit{s}$ and $16.0\unit{m}$, at $5.71\unit{m/s}$. The kinetic energy has dropped from $\frac12Mv_0^2$ to $\frac12M\left(\frac57v_0\right)^2\frac75 = \frac57\cdot\frac12Mv_0^2$, so two sevenths of it became heat.
 
 ![A bowling ball launched at 8.0 m/s without spin, with kinetic friction 0.10. The speed $v$ of the center falls while $\omega R$ grows; when they meet, at 5/7 of the launch speed, sliding ends and the ball rolls at constant speed.](../../../figures/mechanics/rigid-body/sliding-to-rolling.svg)
 

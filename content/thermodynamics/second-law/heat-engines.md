@@ -82,7 +82,7 @@ That is enough to harm river life, which is one reason why plants use cooling to
 | coal power plant | about $40\,\%$ |
 | combined-cycle gas plant | about $60\,\%$ |
 
-These are rounded, typical values; individual machines vary. The trend follows temperature: engines that receive their heat hotter do better.
+These are rounded, typical values; individual machines vary. Among engines of one kind, those that receive their heat hotter tend to do better. Between kinds other losses matter too: burning petrol is far hotter than the steam in a power plant, yet the petrol engine is less efficient.
 
 In an **external-combustion** engine, such as a steam turbine, the working fluid is heated through a wall, so the wall material limits $T_h$. In an **internal-combustion** engine the fuel burns inside the working fluid, which can be briefly much hotter than the metal around it. Idealized versions are treated in the pages on the [Otto](otto-cycle.md), [Diesel](diesel-cycle.md), and [Stirling and Brayton](stirling-and-brayton-cycles.md) cycles.
 

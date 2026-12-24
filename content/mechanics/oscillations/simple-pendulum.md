@@ -69,7 +69,7 @@ derived, together with the exact result, in [large-amplitude pendulum](large-amp
 | $30^\circ$ | $4.7\,\%$ | $1.7\,\%$ |
 | $60^\circ$ | $21\,\%$ | $7.3\,\%$ |
 
-The period suffers less than the force, because the bob spends only part of each swing near the extreme angle.
+The period suffers less than the force, mainly because it depends only on the square root of the force, and also because the error is smaller at all the other angles of the swing.
 
 ![Left: the restoring force divided by the weight, $\sin\theta$ (solid), and its small-angle replacement $\theta$ in radians (dashed). Right: the tension divided by the weight during a swing of amplitude 60 degrees (solid), compared with its value for a bob held at rest at the same angle (dashed). The two agree only at the turning points.](../../../figures/mechanics/oscillations/pendulum-small-angle-and-tension.svg)
 

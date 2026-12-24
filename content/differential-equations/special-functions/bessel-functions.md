@@ -16,7 +16,7 @@ generated_by: claude-sonnet-5-5
 reviews: []
 ---
 
-Drop a pebble in a pond and the ripples spread as circles. They oscillate like a sine, but not exactly: the crests get lower as the rings widen, and near the centre the spacing is not quite regular. **Bessel functions** are the sines and cosines of circular geometry. They give the shape of waves on a round drum, in a cylindrical pipe or around a wire, and wherever the Laplacian is split in cylindrical coordinates they supply the dependence on the distance from the axis. The picture to keep in mind is a cosine that starts at the centre and slowly dies away outwards, as its energy is shared by ever larger circles.
+Drop a pebble in a pond and the ripples spread as circles. They oscillate like a sine, but not exactly: the crests get lower as the rings widen, and near the centre the spacing is not quite regular. **Bessel functions** are the sines and cosines of circular geometry. They give the shape of waves on a round drum, in a cylindrical pipe or around a wire, and in most problems where the Laplacian is split in cylindrical coordinates they supply the dependence on the distance from the axis. The picture to keep in mind is a cosine that starts at the centre and slowly dies away outwards, as its energy is shared by ever larger circles.
 
 ## Where the equation comes from
 

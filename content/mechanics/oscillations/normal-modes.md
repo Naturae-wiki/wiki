@@ -107,7 +107,7 @@ The method is always the same four steps: write $T$ and $V$ to second order and 
 
 ## Common mistakes and special cases
 
-- **Using ordinary orthogonality.** $\vec a_1\cdot\vec a_2 = 0$ holds only for equal masses. In the example $\vec a_1\cdot\vec a_2 = 0.5$.
+- **Using ordinary orthogonality.** $\vec a_1\cdot\vec a_2 = 0$ is guaranteed only for equal masses. In the example $\vec a_1\cdot\vec a_2 = 0.5$.
 - **"The sum of modes is periodic."** It repeats only if the ratios of the frequencies are rational. In the example the ratio is $3.23$, irrational, and the motion never repeats exactly.
 - **Equal frequencies.** If two modes have the same frequency, any combination of them is also a mode. The shapes are then a matter of choice, and orthogonal ones can always be chosen.
 - **Zero frequency.** If some displacement costs no energy, as when a free molecule drifts or turns as a whole, $K$ is not positive definite and that mode has $\omega = 0$: uniform motion, not oscillation.

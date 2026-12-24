@@ -102,7 +102,7 @@ $$
 a_r = 0 - 2.0\times0.50^2 = -0.50\unit{m/s^2}, \qquad a_\theta = 0 + 2\times1.0\times0.50 = 1.0\unit{m/s^2} .
 $$
 
-The transverse part is the larger one, although neither the walking speed nor the rotation rate changes. The floor has to push the child sideways to bring the feet up to the higher speed of the outer part of the platform.
+The transverse part is the larger one, although neither the walking speed nor the rotation rate changes. The floor has to push the child sideways, half of it to turn the walking velocity with the platform and half to bring the feet up to the higher speed of its outer part.
 
 ## Checks
 

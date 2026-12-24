@@ -51,7 +51,7 @@ $$
 
 Away from equilibrium the same product, formed with the actual pressures, is the *reaction quotient* $Q$. If $Q < K$ the reaction runs forward, if $Q > K$ backward, until $Q = K$.
 
-There is also a well-known argument from speeds: at equilibrium the forward and backward rates are equal. If each rate is proportional to a product of concentrations, their ratio gives $K$. But rates have this simple form only for reactions that take place in a single step. The thermodynamic derivation needs no knowledge of the mechanism.
+There is also a well-known argument from speeds: at equilibrium the forward and backward rates are equal. If each rate is proportional to a product of concentrations, their ratio gives $K$. But rates are sure to have this simple form only for reactions that take place in a single step. The thermodynamic derivation needs no knowledge of the mechanism.
 
 ## Reading the constant
 

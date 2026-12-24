@@ -53,7 +53,7 @@ The **coefficient of rolling resistance** $C_\text{rr}$ is a ratio of two length
 | car tire on a hard road | $0.006$–$0.015$ |
 | car tire on sand | about $0.3$ |
 
-On a hard surface these are tens to hundreds of times smaller than typical coefficients of sliding friction, which lie between $0.1$ and $1$. On sand the advantage is gone, because the wheel digs a real rut and has to climb out of it. The small value for steel on steel is the reason why trains are so economical.
+On a hard surface these are tens to hundreds of times smaller than typical coefficients of sliding friction, which lie between $0.1$ and $1$. On sand the advantage is gone, because the wheel digs a real rut and has to climb out of it. The small value for steel on steel is a main reason why trains are so economical.
 
 Several things change the coefficient. *Lower tire pressure* means more flexing and more loss. *Larger wheels* generally roll more easily, though by how much is debated. If $b$ stayed the same, $C_\text{rr}$ would fall as $1/R$, but $b$ itself grows with the wheel. Measurements on wooden carriage wheels in the 1830s suggested $1/\sqrt R$, and for pneumatic tires on a hard road the effect is small. *Speed* also matters: the coefficient of a tire rises slowly at first and faster at high speed.
 

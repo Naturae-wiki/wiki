@@ -15,7 +15,7 @@ status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []
 ---
-Pull out the wall between a box of nitrogen and a box of oxygen, and in a while both gases are everywhere. Nobody has ever seen them sort themselves out again. No heat has flowed, the temperature and pressure are what they were, and the energy has not changed. Only the entropy has grown. This increase is the **entropy of mixing**. The picture to keep in mind is that nothing happens *between* the two gases: each simply spreads into more room, and there are vastly more ways to be spread out than to be confined to one side. That is why mixtures form by themselves, and why taking them apart always costs work.
+Pull out the wall between a box of nitrogen and a box of oxygen, and in a while both gases are everywhere. Nobody has ever seen them sort themselves out again. No heat has flowed, the temperature and pressure are what they were, and the energy has not changed. Only the entropy has grown. This increase is the **entropy of mixing**. The picture to keep in mind is that nothing happens *between* the two gases: each simply spreads into more room, and there are vastly more ways to be spread out than to be confined to one side. That is why mixtures form by themselves, and why taking them apart at the same temperature and pressure always costs work.
 
 ## Derivation for ideal gases
 

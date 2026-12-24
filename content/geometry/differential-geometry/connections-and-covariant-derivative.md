@@ -111,7 +111,7 @@ $$
 
 and $\nabla_rV^r$ and $\nabla_rV^\varphi$ vanish in the same way. The covariant derivative recognises the vector as constant.
 
-**Straight lines.** The geodesic equations are $\ddot r-r\dot\varphi^2=0$ and $\ddot\varphi+\frac2r\dot r\dot\varphi=0$, with dots for $\dd/\dd\lambda$. The line $x=\lambda$, $y=1$ has $r=\sqrt{1+\lambda^2}$, hence $\ddot r=1/r^3$. From $\tan\varphi=1/\lambda$ comes $\dot\varphi=-1/r^2$, so $r\dot\varphi^2=1/r^3$ too, and the first equation holds. The second says that $r^2\dot\varphi$ is constant, and here it equals $-1$. A circle does not satisfy it. With $r=2\unit{m}$ and $\dot\varphi=3\unit{s^{-1}}$ the left side is $-r\dot\varphi^2=-18\unit{m/s^2}$, the centripetal acceleration of [polar kinematics](../../mechanics/kinematics/kinematics-in-polar-coordinates.md). A force must supply it.
+**Straight lines.** The geodesic equations are $\ddot r-r\dot\varphi^2=0$ and $\ddot\varphi+\frac2r\dot r\dot\varphi=0$, with dots for $\dd/\dd\lambda$. The line $x=\lambda$, $y=1$ has $r=\sqrt{1+\lambda^2}$, hence $\ddot r=1/r^3$. From $\tan\varphi=1/\lambda$ comes $\dot\varphi=-1/r^2$, so $r\dot\varphi^2=1/r^3$ too, and the first equation holds. The second says that $r^2\dot\varphi$ is constant, and here it equals $-1$. A circle at constant speed satisfies the second equation but not the first. With $r=2\unit{m}$ and $\dot\varphi=3\unit{s^{-1}}$ the left side is $-r\dot\varphi^2=-18\unit{m/s^2}$, the centripetal acceleration of [polar kinematics](../../mechanics/kinematics/kinematics-in-polar-coordinates.md). A force must supply it.
 
 ## Common mistakes
 

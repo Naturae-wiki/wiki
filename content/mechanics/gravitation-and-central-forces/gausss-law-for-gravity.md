@@ -100,4 +100,4 @@ The law belongs to Newtonian gravity. General relativity replaces it, and it is 
 
 ## Connections
 
-The law restates [universal gravitation](universal-gravitation.md) for fields. It has the same form as Gauss's law of electrostatics, with one difference: charges have two signs and mass only one, so gravitational field lines never start on a mass. In astrophysics, $g = GM_\text{enc}/r^2$ is one of the equations of [stellar structure](../../astrophysics/stars/stellar-structure.md).
+The law restates [universal gravitation](universal-gravitation.md) for fields. It has the same form as Gauss's law of electrostatics, with two differences: like masses attract, hence the minus sign, and mass has only one sign. So gravitational field lines end on masses and never start on one. In astrophysics, $g = GM_\text{enc}/r^2$ is one of the equations of [stellar structure](../../astrophysics/stars/stellar-structure.md).

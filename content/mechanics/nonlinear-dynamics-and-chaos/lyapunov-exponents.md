@@ -15,7 +15,7 @@ status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []
 ---
-Release two leaves side by side on a smooth stream and they drift along together. Release them above a rapid and they soon part company. Lyapunov exponents put a number on this difference: they are **the average exponential rates at which neighbouring trajectories separate or approach**. If the largest rate is positive, a tiny error in the initial state is multiplied by a fixed factor in every unit of time, and prediction fails after a while however good the equations are. Eigenvalues describe this growth near a single [fixed point](fixed-points.md); Lyapunov exponents extend the idea to a trajectory that wanders over its whole [phase space](phase-space.md), stretching here and shrinking there.
+Release two leaves side by side on a smooth stream and they drift along together. Release them above a rapid and they soon part company. Lyapunov exponents put a number on this difference: they are **the average exponential rates at which neighbouring trajectories separate or approach**. If the largest rate is positive, a tiny error in the initial state is multiplied, on average, by a fixed factor in every unit of time, and prediction fails after a while however good the equations are. Eigenvalues describe this growth near a single [fixed point](fixed-points.md); Lyapunov exponents extend the idea to a trajectory that wanders over its whole [phase space](phase-space.md), stretching here and shrinking there.
 
 ## Definition
 
