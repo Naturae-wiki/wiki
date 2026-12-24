@@ -86,7 +86,13 @@ That is where the fluid picture breaks down. When the phase velocity is only a f
 
 Take a laboratory plasma with $n_0 = 1.0\times10^{16}\unit{m^{-3}}$ and $T_e = 3.0\times10^4\unit{K}$, the same as on the Debye length page.
 
-- **Plasma scales.** $\omega_{pe} = 5.64\times10^9\unit{s^{-1}}$, so $f_{pe} = \omega_{pe}/2\pi = 0.898\unit{GHz}$. The thermal speed is $v_{th} = \sqrt{1.38\times10^{-23}\times3.0\times10^4/9.11\times10^{-31}}\unit{m/s} = 6.74\times10^5\unit{m/s}$, and $\lambda_D = v_{th}/\omega_{pe} = 1.20\times10^{-4}\unit{m}$.
+- **Plasma scales.** $\omega_{pe} = 5.64\times10^9\unit{s^{-1}}$, so $f_{pe} = \omega_{pe}/2\pi = 0.898\unit{GHz}$. The thermal speed is
+
+  $$
+  v_{th} = \sqrt{\frac{1.38\times10^{-23}\times3.0\times10^4}{9.11\times10^{-31}}}\unit{m/s} = 6.74\times10^5\unit{m/s},
+  $$
+
+  and $\lambda_D = v_{th}/\omega_{pe} = 1.20\times10^{-4}\unit{m}$.
 - **A 1 cm wave.** $k = 2\pi/0.010\unit{m} = 628\unit{m^{-1}}$, so $k\lambda_D = 0.075$ and $3k^2\lambda_D^2 = 0.0169$. The frequency is $f = 0.898\times\sqrt{1.0169}\unit{GHz} = 0.905\unit{GHz}$, less than $1\,\%$ above the plasma frequency. The phase velocity is $f\lambda = 9.05\times10^6\unit{m/s}$, about $13\,v_{th}$, so few electrons can keep pace and damping is negligible. The group velocity is $3v_{th}^2/v_\phi = 1.5\times10^5\unit{m/s}$, about $0.22\,v_{th}$: a wave packet crawls compared with its crests.
 - **A 2 mm wave.** Now $k\lambda_D = 0.376$, the frequency is $1.19\,f_{pe} = 1.07\unit{GHz}$ and the phase velocity is $2.1\times10^6\unit{m/s}$, only $3.2\,v_{th}$. This point lies in the shaded band of the figure: the wave is strongly damped, and the Bohm–Gross frequency is only an estimate.
 - **Fixed ions.** The ion plasma frequency is smaller by $\sqrt{m_e/m_p}\approx1/43$ for hydrogen, about $21\unit{MHz}$, so ions cannot follow a wave near $0.9\unit{GHz}$.

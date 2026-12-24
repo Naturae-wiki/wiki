@@ -69,7 +69,7 @@ $$
 = \frac{\dd r^2}{1 - r^2/R^2} + r^2\dd\Omega^2 .
 $$
 
-This is the bracket of the FLRW metric with $k = 1/R^2$. Letting $R \to \infty$ gives flat space, $k = 0$. The third possibility, a space of constant negative curvature, is obtained by the same steps with $R^2 \to -R^2$, giving $k = -1/R^2$. These three are the only homogeneous and isotropic spaces, as H. P. Robertson and A. G. Walker proved in 1935.
+This is the bracket of the FLRW metric with $k = 1/R^2$. Letting $R \to \infty$ gives flat space, $k = 0$. The third possibility, a space of constant negative curvature, is obtained by the same steps with $R^2 \to -R^2$, giving $k = -1/R^2$. These three, up to differences in global topology, are the only homogeneous and isotropic spaces, as H. P. Robertson and A. G. Walker proved in 1935.
 
 **The scale factor.** The geometry of the slices can change with time only in a way that keeps every point and direction equivalent, that is, by a uniform rescaling of all lengths: $\dd\ell \to a(t)\,\dd\ell$. Symmetry does not say what $a(t)$ is. That is fixed by gravity, through the *Friedmann equations*, which follow when this metric is inserted in Einstein's equations (see [curvature](../../geometry/differential-geometry/curvature.md)).
 

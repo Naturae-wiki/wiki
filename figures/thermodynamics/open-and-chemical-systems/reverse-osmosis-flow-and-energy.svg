@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 310" width="660" height="310" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<path d="M56 34V252H306" fill="none" stroke="#2b2724"/>
+<polygon points="56.0,179.3 56.0,244.7 140.4,179.3" fill="#2F5D7C" fill-opacity="0.2"/>
+<polygon points="140.4,179.3 306.0,179.3 306.0,51.0" fill="#B07A2A" fill-opacity="0.25"/>
+<polyline points="56.0,179.3 306.0,179.3" fill="none" stroke="#2b2724" stroke-width="1"/>
+<polyline points="56.0,244.7 306.0,51.0" fill="none" stroke="#2b2724" stroke-width="2"/>
+<circle cx="140.4" cy="179.3" r="4" fill="#8C3B2E"/>
+<text x="150.4" y="196.3" fill="#8C3B2E" text-anchor="start">equilibrium: 27 bar</text>
+<text x="118.5" y="227.8" fill="#2F5D7C" text-anchor="start">osmosis: water</text>
+<text x="118.5" y="242.8" fill="#2F5D7C" text-anchor="start">enters the solution</text>
+<text x="68.5" y="63.1" fill="#2b2724" text-anchor="start">reverse osmosis: water</text>
+<text x="68.5" y="78.1" fill="#2b2724" text-anchor="start">leaves the solution</text>
+<path d="M56.0 252v4" stroke="#2b2724"/>
+<text x="56.0" y="269.0" fill="#2b2724" text-anchor="middle">0</text>
+<path d="M118.5 252v4" stroke="#2b2724"/>
+<text x="118.5" y="269.0" fill="#2b2724" text-anchor="middle">20</text>
+<path d="M181.0 252v4" stroke="#2b2724"/>
+<text x="181.0" y="269.0" fill="#2b2724" text-anchor="middle">40</text>
+<path d="M243.5 252v4" stroke="#2b2724"/>
+<text x="243.5" y="269.0" fill="#2b2724" text-anchor="middle">60</text>
+<path d="M306.0 252v4" stroke="#2b2724"/>
+<text x="306.0" y="269.0" fill="#2b2724" text-anchor="middle">80</text>
+<path d="M56 179.3h-4" stroke="#2b2724"/>
+<text x="49.0" y="183.3" fill="#2b2724" text-anchor="end">0</text>
+<text x="181" y="288" text-anchor="middle">applied pressure difference (bar)</text>
+<text transform="translate(28 143) rotate(-90)" text-anchor="middle">water flow out of solution</text>
+<text x="181" y="22" text-anchor="middle" font-weight="bold">Direction of flow</text>
+<path d="M390 34V252H640" fill="none" stroke="#2b2724"/>
+<polygon points="390.0,252.0 390.0,210.0 397.8,208.9 405.6,207.7 413.4,206.5 421.2,205.3 429.1,204.0 436.9,202.5 444.7,201.0 452.5,199.4 460.3,197.8 468.1,195.9 475.9,194.0 483.8,191.9 491.6,189.7 499.4,187.3 507.2,184.7 515.0,181.9 522.8,178.9 530.6,175.6 538.4,171.9 546.2,167.9 546.2,252.0" fill="#B07A2A" fill-opacity="0.25"/>
+<polyline points="390.0,210.0 397.8,208.9 405.6,207.7 413.4,206.5 421.2,205.3 429.1,204.0 436.9,202.5 444.7,201.0 452.5,199.4 460.3,197.8 468.1,195.9 475.9,194.0 483.8,191.9 491.6,189.7 499.4,187.3 507.2,184.7 515.0,181.9 522.8,178.9 530.6,175.6 538.4,171.9 546.2,167.9 554.1,163.5 561.9,158.6 569.7,153.1 577.5,146.9 585.3,139.9 593.1,131.9 600.9,122.6 608.8,111.9 616.6,99.1 624.4,83.8 632.2,65.1 640.0,41.8" fill="none" stroke="#2b2724" stroke-width="2"/>
+<polyline points="390.0,167.9 546.2,167.9 546.2,252.0" fill="none" stroke="#8C3B2E" stroke-width="1.5" stroke-dasharray="7 4"/>
+<circle cx="546.2" cy="167.9" r="4" fill="#8C3B2E"/>
+<circle cx="390.0" cy="210.0" r="4" fill="#2b2724"/>
+<text x="396.2" y="160.9" fill="#8C3B2E" text-anchor="start">constant 54 bar</text>
+<text x="468.1" y="231.8" fill="#2b2724" text-anchor="middle">least work</text>
+<text x="399.2" y="204.0" fill="#2b2724" text-anchor="start">27</text>
+<text x="557.5" y="90.1" fill="#2b2724" text-anchor="end">brine</text>
+<path d="M390.0 252v4" stroke="#2b2724"/>
+<text x="390.0" y="269.0" fill="#2b2724" text-anchor="middle">0</text>
+<path d="M452.5 252v4" stroke="#2b2724"/>
+<text x="452.5" y="269.0" fill="#2b2724" text-anchor="middle">0.2</text>
+<path d="M515.0 252v4" stroke="#2b2724"/>
+<text x="515.0" y="269.0" fill="#2b2724" text-anchor="middle">0.4</text>
+<path d="M577.5 252v4" stroke="#2b2724"/>
+<text x="577.5" y="269.0" fill="#2b2724" text-anchor="middle">0.6</text>
+<path d="M640.0 252v4" stroke="#2b2724"/>
+<text x="640.0" y="269.0" fill="#2b2724" text-anchor="middle">0.8</text>
+<path d="M390 252.0h-4" stroke="#2b2724"/>
+<text x="383.0" y="256.0" fill="#2b2724" text-anchor="end">0</text>
+<path d="M390 220.9h-4" stroke="#2b2724"/>
+<text x="383.0" y="224.9" fill="#2b2724" text-anchor="end">20</text>
+<path d="M390 189.7h-4" stroke="#2b2724"/>
+<text x="383.0" y="193.7" fill="#2b2724" text-anchor="end">40</text>
+<path d="M390 158.6h-4" stroke="#2b2724"/>
+<text x="383.0" y="162.6" fill="#2b2724" text-anchor="end">60</text>
+<path d="M390 127.4h-4" stroke="#2b2724"/>
+<text x="383.0" y="131.4" fill="#2b2724" text-anchor="end">80</text>
+<path d="M390 96.3h-4" stroke="#2b2724"/>
+<text x="383.0" y="100.3" fill="#2b2724" text-anchor="end">100</text>
+<path d="M390 65.1h-4" stroke="#2b2724"/>
+<text x="383.0" y="69.1" fill="#2b2724" text-anchor="end">120</text>
+<path d="M390 34.0h-4" stroke="#2b2724"/>
+<text x="383.0" y="38.0" fill="#2b2724" text-anchor="end">140</text>
+<text x="515" y="288" text-anchor="middle">fraction of water recovered</text>
+<text transform="translate(354 143) rotate(-90)" text-anchor="middle">osmotic pressure (bar)</text>
+<text x="515" y="22" text-anchor="middle" font-weight="bold">Concentrating the brine</text>
+</svg>

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 430" width="680" height="430" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<rect width="680" height="430" fill="#fff"/>
+<text x="10" y="18" text-anchor="start" fill="#2b2724" font-weight="bold">One quiet breath (computed)</text>
+<rect x="48" y="30" width="108" height="356" fill="#f3eee7"/>
+<text x="102" y="44" text-anchor="middle" fill="#2b2724">in</text>
+<text x="210" y="44" text-anchor="middle" fill="#2b2724">out</text>
+<path d="M48 54 V134" fill="none" stroke="#2b2724" stroke-width="1"/>
+<path d="M48 134 H318" fill="none" stroke="#cfc7bd" stroke-width="1"/>
+<text x="43" y="138" text-anchor="end" fill="#2b2724">0</text>
+<path d="M48 67 H318" fill="none" stroke="#cfc7bd" stroke-width="1"/>
+<text x="43" y="71" text-anchor="end" fill="#2b2724">0.5</text>
+<text x="318" y="86" text-anchor="end" fill="#2b2724">volume above rest, L</text>
+<polyline points="48,134 55,134 62,133 68,132 75,129 82,126 88,122 95,117 102,111 109,105 116,98 122,92 129,86 136,80 142,75 149,71 156,68 163,71 170,81 176,92 183,102 190,110 196,116 203,121 210,125 217,128 224,129 230,131 237,132 244,132 250,133 257,133 264,134 271,134 278,134 284,134 291,134 298,134 304,134 311,134 318,134" fill="none" stroke="#2F5D7C" stroke-width="2.5"/>
+<path d="M48 156 V236" fill="none" stroke="#2b2724" stroke-width="1"/>
+<path d="M48 219 H318" fill="none" stroke="#cfc7bd" stroke-width="1"/>
+<text x="43" y="223" text-anchor="end" fill="#2b2724">−0.5</text>
+<path d="M48 190 H318" fill="none" stroke="#cfc7bd" stroke-width="1"/>
+<text x="43" y="194" text-anchor="end" fill="#2b2724">0</text>
+<path d="M48 162 H318" fill="none" stroke="#cfc7bd" stroke-width="1"/>
+<text x="43" y="166" text-anchor="end" fill="#2b2724">0.5</text>
+<text x="318" y="236" text-anchor="end" fill="#2b2724">flow, L/s</text>
+<polyline points="48,190 55,189 62,186 68,182 75,178 82,174 88,170 95,167 102,164 109,163 116,163 122,163 129,165 136,168 142,171 149,175 156,180 163,223 170,236 176,235 183,229 190,222 196,215 203,209 210,204 217,200 224,197 230,195 237,194 244,193 250,192 257,191 264,191 271,191 278,191 284,191 291,190 298,190 304,190 311,190 318,190" fill="none" stroke="#5B7F3A" stroke-width="2.5"/>
+<path d="M48 258 V386" fill="none" stroke="#2b2724" stroke-width="1"/>
+<path d="M48 375 H318" fill="none" stroke="#cfc7bd" stroke-width="1"/>
+<text x="43" y="379" text-anchor="end" fill="#2b2724">−8</text>
+<path d="M48 341 H318" fill="none" stroke="#cfc7bd" stroke-width="1"/>
+<text x="43" y="345" text-anchor="end" fill="#2b2724">−5</text>
+<path d="M48 286 H318" fill="none" stroke="#cfc7bd" stroke-width="1"/>
+<text x="43" y="290" text-anchor="end" fill="#2b2724">0</text>
+<text x="318" y="266" text-anchor="end" fill="#2b2724">pressure, cmH₂O</text>
+<polyline points="48,286 55,286 62,287 68,289 75,291 82,292 88,294 95,295 102,296 109,296 116,297 122,296 129,296 136,295 142,293 149,292 156,290 163,273 170,268 176,268 183,271 190,274 196,276 203,279 210,281 217,282 224,283 230,284 237,284 244,285 250,285 257,285 264,286 271,286 278,286 284,286 291,286 298,286 304,286 311,286 318,286" fill="none" stroke="#B07A2A" stroke-width="2.5"/>
+<polyline points="48,341 55,342 62,343 68,346 75,348 82,351 88,355 95,358 102,361 109,364 116,367 122,370 129,372 136,373 142,374 149,374 156,373 163,355 170,346 176,342 183,340 190,339 196,339 203,340 210,340 217,340 224,341 230,341 237,341 244,341 250,341 257,341 264,341 271,341 278,341 284,341 291,341 298,341 304,341 311,341 318,341" fill="none" stroke="#8C3B2E" stroke-width="2.5" stroke-dasharray="7 3"/>
+<text x="318" y="304" text-anchor="end" fill="#B07A2A">alveolar</text>
+<text x="318" y="360" text-anchor="end" fill="#8C3B2E">pleural</text>
+<text x="48" y="404" text-anchor="middle" fill="#2b2724">0</text>
+<text x="116" y="404" text-anchor="middle" fill="#2b2724">1</text>
+<text x="183" y="404" text-anchor="middle" fill="#2b2724">2</text>
+<text x="250" y="404" text-anchor="middle" fill="#2b2724">3</text>
+<text x="318" y="404" text-anchor="middle" fill="#2b2724">4</text>
+<text x="183" y="422" text-anchor="middle" fill="#2b2724">time, seconds</text>
+<text x="362" y="18" text-anchor="start" fill="#2b2724" font-weight="bold">Two springs in balance</text>
+<path d="M390 386 H660" fill="none" stroke="#2b2724" stroke-width="1"/>
+<path d="M498 386 V60" fill="none" stroke="#2b2724" stroke-width="1"/>
+<path d="M390 242 H660" fill="none" stroke="#7d746c" stroke-width="1" stroke-dasharray="2 3"/>
+<path d="M390 386 v4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="390" y="404" text-anchor="middle" fill="#2b2724">−20</text>
+<path d="M444 386 v4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="444" y="404" text-anchor="middle" fill="#2b2724">−10</text>
+<path d="M498 386 v4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="498" y="404" text-anchor="middle" fill="#2b2724">0</text>
+<path d="M552 386 v4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="552" y="404" text-anchor="middle" fill="#2b2724">10</text>
+<path d="M606 386 v4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="606" y="404" text-anchor="middle" fill="#2b2724">20</text>
+<path d="M660 386 v4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="660" y="404" text-anchor="middle" fill="#2b2724">30</text>
+<text x="385" y="283" text-anchor="end" fill="#2b2724">2</text>
+<path d="M390 279 h4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="385" y="177" text-anchor="end" fill="#2b2724">4</text>
+<path d="M390 173 h4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="385" y="70" text-anchor="end" fill="#2b2724">6</text>
+<path d="M390 66 h4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="362" y="44" text-anchor="start" fill="#2b2724">lung volume, L</text>
+<text x="525" y="422" text-anchor="middle" fill="#2b2724">recoil pressure, cmH₂O</text>
+<polyline points="499,301 503,290 508,279 512,269 517,258 522,247 528,237 533,226 539,215 546,205 553,194 560,183 568,173 576,162 585,151 595,141 606,130 619,119 633,109 649,98" fill="none" stroke="#2F5D7C" stroke-width="2.5"/>
+<polyline points="436,301 445,290 451,279 457,269 463,258 468,247 474,237 479,226 484,215 490,205 495,194 501,183 506,173 511,162 517,151 522,141 528,130 533,119 538,109 544,98" fill="none" stroke="#8C3B2E" stroke-width="2.5" stroke-dasharray="7 3"/>
+<polyline points="437,301 450,290 461,279 471,269 482,258 493,247 503,237 515,226 526,215 538,205 550,194 563,183 576,173 590,162 604,151 620,141 636,130" fill="none" stroke="#2b2724" stroke-width="3"/>
+<circle cx="471" cy="242" r="4" fill="#2b2724"/>
+<circle cx="498" cy="242" r="4" fill="#2b2724"/>
+<circle cx="525" cy="242" r="4" fill="#2b2724"/>
+<text x="656" y="258" text-anchor="end" fill="#5d554e">resting volume</text>
+<text x="480" y="180" text-anchor="end" fill="#8C3B2E">chest wall</text>
+<text x="534" y="286" text-anchor="start" fill="#2F5D7C">lung</text>
+<text x="604" y="186" text-anchor="start" fill="#2b2724" font-weight="bold">both</text>
+</svg>

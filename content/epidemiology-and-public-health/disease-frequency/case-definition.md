@@ -33,6 +33,10 @@ A case definition has two kinds of criteria.
 
 An illustrative definition for an investigation of gastrointestinal illness after a conference dinner might read: *a person who attended the conference and who developed vomiting, or three or more loose stools in 24 hours, with onset between 6 and 72 hours after the dinner*. Each element can be checked from a short questionnaire, and two investigators working independently would classify the same people the same way.
 
+The figure applies this definition to seven invented attendees. Each row places one person's onset of symptoms on a timeline from the dinner; the shaded band is the 6 to 72 hour window. Four people meet every criterion and are cases (filled circles). The other three are not (open circles): one fell ill too soon after the dinner, one too late, and one, although ill inside the window, had too few loose stools and no vomiting to meet the clinical criterion.
+
+![Seven conference attendees on a timeline of hours from the dinner to onset, with the 6 to 72 hour window shaded; four meet the definition, while one with onset at 4 hours, one at 80 hours and one with only two loose stools do not](../../../figures/epidemiology-and-public-health/disease-frequency/case-definition-onset-window.svg)
+
 Many definitions also grade certainty. A **confirmed** case usually has laboratory evidence of the agent or condition; a **probable** case has the typical clinical picture, often with a link to a confirmed case, but no laboratory confirmation; a **possible** or **suspected** case has fewer of the typical features. A person may move between these levels as results arrive, or stay at a lower level permanently if no test is ever done.
 
 ## Sensitive and specific definitions

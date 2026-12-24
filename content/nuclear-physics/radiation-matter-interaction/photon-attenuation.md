@@ -71,7 +71,7 @@ $$
 \dd I = -n\sigma\, I\,\dd x \quad\Longrightarrow\quad I(x) = I_0\,e^{-n\sigma x}, \qquad \mu = n\sigma .
 $$
 
-This is the same reasoning that gives the [mean free path](../../thermodynamics/kinetic-theory-of-gases/mean-free-path-of-gas-molecules.md) $1/(n\sigma)$ of gas molecules, and the same mathematics as the *radioactive decay law*, with depth playing the role of time. Because the different processes are independent, their cross sections add:
+This is the same reasoning that gives the [mean free path](../../thermodynamics/kinetic-theory-of-gases/mean-free-path-of-gas-molecules.md) $1/(n\sigma)$ of gas molecules, and the same mathematics as the [radioactive decay law](../decays/radioactive-decay-law.md), with depth playing the role of time. Because the different processes are independent, their cross sections add:
 
 $$
 \sigma = \sigma_\text{pe} + \sigma_\text{C} + \sigma_\text{pair} + \sigma_\text{coh},
@@ -87,9 +87,9 @@ where the last term, coherent (Rayleigh) scattering, is a small correction at lo
 
 **Pair production.** In the field of a nucleus, the photon converts into an electron and a positron. This needs at least the rest energy of the pair, $2m_ec^2 = 1.022\unit{MeV}$, and a nucleus to take up momentum, since a lone photon cannot turn into a massive pair and conserve both energy and momentum. The cross section grows roughly as $Z^2$ and increases with energy, so pair production takes over at high energies, above a few MeV in lead.
 
-![Mass attenuation coefficient of water (blue circles) and lead (red squares) from 10 keV to 10 MeV, NIST tabulated values on log-log axes. Lead shows a jump at its K edge, 88 keV. The dashed ochre curve is the Compton part for water computed from the Klein–Nishina formula; it matches the water data above about 0.1 MeV. The dotted green line marks the pair-production threshold, 1.022 MeV, above which lead's coefficient rises again.](../../../figures/nuclear-physics/radiation-matter-interaction/mass-attenuation-water-lead.svg)
+![Mass attenuation coefficient of water (blue circles) and lead (red squares) from 10 keV to 10 MeV, NIST tabulated values on log-log axes. Lead shows a jump at its K edge, 88 keV. The dashed ochre curve is the Compton part for water computed from the Klein–Nishina formula; it matches the water data from about 0.1 MeV to a few MeV, above which pair production adds to it. The dotted green line marks the pair-production threshold, 1.022 MeV, above which lead's coefficient rises again.](../../../figures/nuclear-physics/radiation-matter-interaction/mass-attenuation-water-lead.svg)
 
-The figure shows all three regions. At low energy the photoelectric effect makes lead's coefficient hundreds of times larger than water's per gram. Around $1\unit{MeV}$ Compton scattering dominates both materials and their coefficients per gram almost coincide: $0.0707\unit{cm^2/g}$ for water and $0.0710\unit{cm^2/g}$ for lead. Above a few MeV pair production makes lead's curve turn up while water's keeps falling.
+The figure shows all three regions. At low energy the photoelectric effect makes lead's coefficient tens of times larger than water's per gram, up to about a hundred times near $20\unit{keV}$. Around $1\unit{MeV}$ Compton scattering dominates both materials and their coefficients per gram almost coincide: $0.0707\unit{cm^2/g}$ for water and $0.0710\unit{cm^2/g}$ for lead. Above a few MeV pair production makes lead's curve turn up while water's keeps falling.
 
 ## Worked example
 
@@ -119,4 +119,4 @@ At $100\unit{keV}$, the picture changes. Lead has $\mu/\rho = 5.55\unit{cm^2/g}$
 
 ## Connections
 
-The page builds on the idea of a cross section and the exponential law shared with the decay law and the mean free path. The attenuated energy is what [dosimetry](../../medical-physics/medical-physics/radiation-dosimetry.md) follows into kerma and absorbed dose. Later pages use it: *radiation protection* relies on half-value layers for shielding, *X-ray imaging and CT* builds images from differences in $\mu$ between tissues, and *Compton scattering* and *pair production* treat each process in detail. Charged particles behave differently, losing energy continuously, as described by *stopping power*.
+The page builds on the idea of a cross section and the exponential law shared with the decay law and the mean free path. The attenuated energy is what [dosimetry](../../medical-physics/medical-physics/radiation-dosimetry.md) follows into kerma and absorbed dose. Later pages use it: [radiation protection](../../medical-physics/medical-physics/radiation-protection.md) relies on half-value layers for shielding, *X-ray imaging and CT* builds images from differences in $\mu$ between tissues, and *Compton scattering* and *pair production* treat each process in detail. Charged particles behave differently, losing energy continuously, as described by *stopping power*.

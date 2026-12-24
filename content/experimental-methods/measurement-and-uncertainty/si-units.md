@@ -4,6 +4,7 @@ title: "SI units"
 summary: "The International System of Units and the seven base units, defined by fixed physical constants."
 prerequisites: []
 tags: [measurement, units, si, metrology, physical-constants]
+aliases: [Sistema Internazionale di unità di misura, unità SI]
 references:
   - title: "International System of Units"
     author: "Wikipedia contributors"
@@ -94,7 +95,7 @@ Prefixes scale a unit by powers of ten: kilo ($10^3$), mega ($10^6$), milli ($10
 
 ## Worked examples
 
-**A joule in base units.** Lifting $1\unit{kg}$ through $1\unit{m}$ against a force of $1\unit{N}$ takes one joule. Writing out the units,
+**A joule in base units.** Pushing a body through $1\unit{m}$ with a force of $1\unit{N}$ takes one joule. Writing out the units,
 
 $$
 1\unit{J} = 1\unit{N}\times1\unit{m} = 1\unit{kg\,m\,s^{-2}}\times1\unit{m} = 1\unit{kg\,m^2\,s^{-2}}
@@ -128,4 +129,4 @@ The new definitions also pass a continuity check. The values of the seven consta
 
 ## Connections
 
-This page needs no prerequisites. *Dimensional analysis* builds on it by tracking the dimensions $[L]$, $[M]$, $[T]$ and so on that sit behind the units, and *significant figures* deals with how many digits of a measured value in these units are meaningful. The defining constants reappear across the wiki: the elementary charge on the page about *electric charge*, the Boltzmann constant in thermodynamics, and the speed of light throughout relativity.
+This page needs no prerequisites. *Dimensional analysis* builds on it by tracking the dimensions $[L]$, $[M]$, $[T]$ and so on that sit behind the units, and *significant figures* deals with how many digits of a measured value in these units are meaningful. The defining constants reappear across the wiki: the elementary charge on the page about [electric charge](../../electromagnetism/electrostatics-in-vacuum/electric-charge.md), the Boltzmann constant in thermodynamics, and the speed of light throughout relativity.

@@ -18,7 +18,7 @@ references:
     author: Wikipedia contributors
     url: https://en.wikipedia.org/wiki/Wigner%27s_classification
     license: CC-BY-SA-4.0
-    note: "Wigner 1939; two Casimir invariants from the four-momentum and the Pauli-Lubanski vector; little group SO(3) for massive particles, helicity for massless ones."
+    note: "Wigner 1939; two Casimir invariants from the four-momentum and the Pauli-Lubanski vector; little group SU(2), the double cover of SO(3), for massive particles, helicity for massless ones."
 ---
 
 The Lorentz group consists of all linear transformations of spacetime coordinates that preserve the interval $s^2=c^2t^2-x^2-y^2-z^2$. It plays for spacetime the role that the rotation group plays for space: rotations keep the distance $x^2+y^2+z^2$ fixed and move points along spheres, Lorentz transformations keep $s^2$ fixed and move events along hyperboloids. Besides the ordinary rotations it contains the boosts, which relate observers in uniform relative motion. Adding translations in space and time gives the Poincare group, the full group of symmetries of flat spacetime. Both are [Lie groups](lie-groups-and-lie-algebras.md), with six and ten parameters respectively, and the requirement that the laws of physics look the same after any of these transformations is the content of special relativity.
@@ -102,7 +102,7 @@ $$
 Translations are rotated and boosted by the Lorentz part, so the group is not a simple product of the two; it has $6+4=10$ parameters. With four translation generators $P^\mu$ (in quantum mechanics $P^0=H/c$ is the energy and $\vec P$ the momentum, here in units $\hbar=1$) and the sign conventions used above for $\vec J$ and $\vec K$, the additional commutators are
 
 $$
-[P^\mu,P^\nu]=0,\quad [J_i,P^0]=0,\quad [J_i,P^j]=\mathrm i\epsilon_{ijk}P^k,\quad [K_i,P^0]=\mathrm iP^i,\quad [K_i,P^j]=\mathrm i\delta_{ij}P^0 .
+[P^\mu,P^\nu]=0,\quad [J_i,P^0]=0,\quad [J_i,P^j]=\mathrm i\epsilon_{ijk}P^k,\quad [K_i,P^0]=-\mathrm iP^i,\quad [K_i,P^j]=-\mathrm i\delta_{ij}P^0 .
 $$
 
 Energy is a scalar under rotations, momentum is a vector, and a boost mixes energy with the momentum along its direction. By [Noether's theorem](../../mechanics/classical-field-theory/noethers-theorem-for-fields.md) the ten generators are the ten conserved quantities of a relativistic theory: energy, momentum, angular momentum and the motion of the centre of energy.

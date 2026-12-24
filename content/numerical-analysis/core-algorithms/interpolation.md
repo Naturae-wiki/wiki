@@ -74,7 +74,7 @@ The end conditions matter. Interpolating $e^x$ on $[0,1]$ with $10$, $20$ and $4
 
 ## Common mistakes
 
-- **Extrapolating.** The error formula holds between the nodes; outside them $\omega$ grows like $|x|^{n+1}$ and the interpolant quickly becomes meaningless.
+- **Extrapolating.** The error formula still holds outside the nodes, but there $\omega$ grows like $|x|^{n+1}$ and the interpolant quickly becomes meaningless.
 - **Raising the degree on equal spacing.** As the Runge example shows, this can make things worse. Use Chebyshev points or splines.
 - **Interpolating noisy data.** Measurements with errors should be fitted, for example by least squares, not interpolated: an interpolant reproduces the noise exactly and amplifies it between points.
 - **Solving the Vandermonde system** for the monomial coefficients instead of using the Lagrange or Newton form.

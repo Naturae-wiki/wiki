@@ -29,9 +29,9 @@ $$
 The fine-structure constant $\alpha$ is dimensionless, and $mc^2 = 511.0\unit{keV}$. To order $\alpha^4 mc^2$, three corrections are added:
 
 $$
-H_\text{fs} = \underbrace{-\frac{p^4}{8m^3c^2}}_{H_\text{rel}}
-+ \underbrace{\frac{1}{2m^2c^2}\frac{1}{r}\frac{\dd V}{\dd r}\,\vec L\cdot\vec S}_{H_\text{SO}}
-+ \underbrace{\frac{\hbar^2}{8m^2c^2}\nabla^2 V}_{H_\text{D}} .
+H_\text{fs} = \underbrace{-\frac{p^4}{8m^3c^2}}_{H_\text{rel}} +
+\underbrace{\frac{1}{2m^2c^2}\frac{1}{r}\frac{\dd V}{\dd r}\,\vec L\cdot\vec S}_{H_\text{SO}} +
+\underbrace{\frac{\hbar^2}{8m^2c^2}\nabla^2 V}_{H_\text{D}} .
 $$
 
 Here $\vec L$ is the orbital and $\vec S$ the spin angular momentum of the electron, both in $\mathrm{J\,s}$. Each term is an energy. To first order in perturbation theory their sum shifts the level with quantum numbers $n$ and $j$ by

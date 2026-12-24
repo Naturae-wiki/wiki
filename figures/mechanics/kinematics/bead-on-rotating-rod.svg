@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 300" width="660" height="300" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" stroke-linejoin="round">
+<text x="170.0" y="18.0" fill="#2b2724" text-anchor="middle">seen from the ground: a spiral</text>
+<path d="M185 235L350.0 235.0" fill="none" stroke="#2b2724" stroke-width="1.6"/>
+<path d="M185 235L333.0 162.0" fill="none" stroke="#2b2724" stroke-width="0.7" stroke-dasharray="4 3"/>
+<path d="M185 235L285.4 104.0" fill="none" stroke="#2b2724" stroke-width="0.7" stroke-dasharray="4 3"/>
+<path d="M185 235L217.0 73.1" fill="none" stroke="#2b2724" stroke-width="0.7" stroke-dasharray="4 3"/>
+<path d="M185 235L142.1 75.7" fill="none" stroke="#2b2724" stroke-width="0.7" stroke-dasharray="4 3"/>
+<path d="M185 235L76.0 111.1" fill="none" stroke="#2b2724" stroke-width="1.6"/>
+<path d="M218.0 235.0L218.0 233.1L218.0 231.2L218.0 229.3L218.0 227.3L218.0 225.3L217.9 223.2L217.9 221.1L217.8 218.8L217.6 216.5L217.4 214.1L217.1 211.6L216.8 208.9L216.3 206.1L215.7 203.2L215.0 200.2L214.1 197.0L213.1 193.7L211.8 190.2L210.3 186.6L208.5 182.9L206.5 179.1L204.2 175.1L201.5 171.0L198.5 166.9L195.1 162.6L191.2 158.3L186.9 154.0L182.1 149.6L176.8 145.3L170.9 141.0L164.5 136.8L157.5 132.7L149.8 128.8L141.4 125.2L132.4 121.8L122.6 118.7L112.1 116.0L100.9 113.8L88.8 112.2L76.0 111.1" fill="none" stroke="#8C3B2E" stroke-width="2.0"/>
+<circle cx="218.0" cy="235.0" r="4.5" fill="#8C3B2E" stroke="#8C3B2E"/>
+<circle cx="217.8" cy="218.8" r="4.5" fill="#fff" stroke="#8C3B2E"/>
+<circle cx="214.1" cy="197.0" r="4.5" fill="#fff" stroke="#8C3B2E"/>
+<circle cx="198.5" cy="166.9" r="4.5" fill="#fff" stroke="#8C3B2E"/>
+<circle cx="157.5" cy="132.7" r="4.5" fill="#fff" stroke="#8C3B2E"/>
+<circle cx="76.0" cy="111.1" r="4.5" fill="#8C3B2E" stroke="#8C3B2E"/>
+<circle cx="185.0" cy="235.0" r="3" fill="#2b2724" stroke="#2b2724"/>
+<text x="185.0" y="255.0" fill="#2b2724" text-anchor="middle">axis</text>
+<text x="356.0" y="255.0" fill="#2b2724" text-anchor="end">start</text>
+<path d="M364.4 198.6L362.3 189.7L359.8 180.9L356.9 172.2L353.6 163.7L349.8 155.4L345.6 147.3L341.0 139.3L336.0 131.7L330.7 124.3L325.0 117.1" fill="none" stroke="#2F5D7C" stroke-width="1.5"/>
+<path d="M325.0 117.1L325.6 117.9" fill="none" stroke="#2F5D7C" stroke-width="1.5"/><polygon points="319.7,111.1 328.6,115.2 322.6,120.5" fill="#2F5D7C"/>
+<text x="357.0" y="151.0" fill="#2F5D7C" text-anchor="start"><tspan font-style="italic">ω</tspan></text>
+<text x="520.0" y="18.0" fill="#2b2724" text-anchor="middle">seen from the rod: a straight line</text>
+<path d="M410 160H542.0" fill="none" stroke="#2b2724" stroke-width="1.6"/>
+<circle cx="410.0" cy="160.0" r="3" fill="#2b2724" stroke="#2b2724"/>
+<text x="410.0" y="180.0" fill="#2b2724" text-anchor="middle">axis</text>
+<circle cx="436.4" cy="160.0" r="4.5" fill="#fff" stroke="#8C3B2E"/>
+<circle cx="439.2" cy="160.0" r="4.5" fill="#fff" stroke="#8C3B2E"/>
+<circle cx="448.3" cy="160.0" r="4.5" fill="#fff" stroke="#8C3B2E"/>
+<circle cx="465.6" cy="160.0" r="4.5" fill="#fff" stroke="#8C3B2E"/>
+<circle cx="494.7" cy="160.0" r="4.5" fill="#fff" stroke="#8C3B2E"/>
+<path d="M542.0 160.0L583.0 160.0" fill="none" stroke="#B07A2A" stroke-width="2.2" stroke-dasharray="6 3"/><polygon points="592.0,160.0 583.0,164.0 583.0,156.0" fill="#B07A2A"/>
+<path d="M542.0 160.0L542.0 249.0" fill="none" stroke="#2F5D7C" stroke-width="2.2" stroke-dasharray="6 3"/><polygon points="542.0,258.0 538.0,249.0 546.0,249.0" fill="#2F5D7C"/>
+<path d="M542.0 160.0L542.0 71.0" fill="none" stroke="#2b2724" stroke-width="2.2"/><polygon points="542.0,62.0 546.0,71.0 538.0,71.0" fill="#2b2724"/>
+<circle cx="542.0" cy="160.0" r="5.5" fill="#8C3B2E" stroke="#8C3B2E"/>
+<text x="552.0" y="178.0" fill="#B07A2A" text-anchor="start">centrifugal</text>
+<text x="552.0" y="193.0" fill="#B07A2A" text-anchor="start">0.40 N</text>
+<text x="552.0" y="238.0" fill="#2F5D7C" text-anchor="start">Coriolis</text>
+<text x="552.0" y="253.0" fill="#2F5D7C" text-anchor="start">0.78 N</text>
+<text x="552.0" y="72.0" fill="#2b2724" text-anchor="start">push of the rod</text>
+<text x="552.0" y="87.0" fill="#2b2724" text-anchor="start">0.78 N (real)</text>
+</svg>

@@ -1,0 +1,96 @@
+area: computer-architecture
+title: "Computer architecture"
+sections:
+  - id: computer-architecture/digital-logic
+    title: "Digital logic"
+    pages:
+      - id: computer-architecture/digital-logic/binary-and-hexadecimal-numbers
+        title: "Binary and hexadecimal numbers"
+        summary: "Positional notation in bases two and sixteen, conversions, and bits, bytes and their multiples."
+        prerequisites: []
+      - id: computer-architecture/digital-logic/integer-representation
+        title: "Integer representation"
+        summary: "Storing signed integers in a fixed number of bits with two's complement, and what overflow does."
+        prerequisites: [computer-architecture/digital-logic/binary-and-hexadecimal-numbers]
+      - id: computer-architecture/digital-logic/floating-point-representation
+        title: "Floating-point representation"
+        summary: "Storing real numbers as sign, exponent and significand in the IEEE 754 format, with its special values."
+        prerequisites: [computer-architecture/digital-logic/integer-representation]
+      - id: computer-architecture/digital-logic/character-encoding
+        title: "Character encoding"
+        summary: "Representing text as numbers, from ASCII to Unicode and its UTF-8 encoding."
+        prerequisites: [computer-architecture/digital-logic/binary-and-hexadecimal-numbers]
+      - id: computer-architecture/digital-logic/boolean-algebra-and-logic-gates
+        title: "Boolean algebra and logic gates"
+        summary: "The algebra of two values, the gates that compute it and the simplification of expressions."
+        prerequisites: [discrete-mathematics/logic-and-proof/propositional-logic, computer-architecture/digital-logic/binary-and-hexadecimal-numbers]
+      - id: computer-architecture/digital-logic/combinational-circuits
+        title: "Combinational circuits"
+        summary: "Circuits whose output depends only on the present input: multiplexers, decoders and minimisation with Karnaugh maps."
+        prerequisites: [computer-architecture/digital-logic/boolean-algebra-and-logic-gates]
+      - id: computer-architecture/digital-logic/adders-and-arithmetic-circuits
+        title: "Adders and arithmetic circuits"
+        summary: "Adding numbers with gates, the delay of the carry and faster designs, up to the arithmetic logic unit."
+        prerequisites: [computer-architecture/digital-logic/combinational-circuits, computer-architecture/digital-logic/integer-representation]
+      - id: computer-architecture/digital-logic/flip-flops-and-registers
+        title: "Flip-flops and registers"
+        summary: "Circuits with feedback that store a bit and change only on a clock edge."
+        prerequisites: [computer-architecture/digital-logic/combinational-circuits]
+      - id: computer-architecture/digital-logic/finite-state-machines
+        title: "Finite state machines in hardware"
+        summary: "Sequential circuits designed from a state diagram, with a register and combinational logic."
+        prerequisites: [computer-architecture/digital-logic/flip-flops-and-registers, theory-of-computation/automata-and-languages/finite-automata]
+  - id: computer-architecture/processors
+    title: "Processors"
+    pages:
+      - id: computer-architecture/processors/von-neumann-architecture
+        title: "Von Neumann architecture"
+        summary: "A processor and one memory holding both program and data, and the fetch, decode and execute cycle."
+        prerequisites: [computer-architecture/digital-logic/flip-flops-and-registers, computer-architecture/digital-logic/adders-and-arithmetic-circuits]
+      - id: computer-architecture/processors/instruction-sets-and-assembly-language
+        title: "Instruction sets and assembly language"
+        summary: "The commands a processor understands, their encoding and addressing, shown with RISC-V."
+        prerequisites: [computer-architecture/processors/von-neumann-architecture]
+      - id: computer-architecture/processors/processor-performance
+        title: "Processor performance"
+        summary: "Execution time from instruction count, cycles per instruction and clock rate, and what each design choice changes."
+        prerequisites: [computer-architecture/processors/instruction-sets-and-assembly-language]
+      - id: computer-architecture/processors/pipelining
+        title: "Pipelining"
+        summary: "Overlapping the stages of successive instructions, and the hazards that force stalls."
+        prerequisites: [computer-architecture/processors/processor-performance]
+      - id: computer-architecture/processors/branch-prediction
+        title: "Branch prediction"
+        summary: "Guessing where a program goes next so that the pipeline stays full, and the price of a wrong guess."
+        prerequisites: [computer-architecture/processors/pipelining]
+      - id: computer-architecture/processors/out-of-order-execution
+        title: "Superscalar and out-of-order execution"
+        summary: "Starting several instructions per cycle, in the order their data is ready, with register renaming."
+        prerequisites: [computer-architecture/processors/branch-prediction]
+  - id: computer-architecture/memory-and-parallelism
+    title: "Memory and parallelism"
+    pages:
+      - id: computer-architecture/memory-and-parallelism/memory-hierarchy
+        title: "Memory hierarchy"
+        summary: "Small fast memories in front of large slow ones, which works because programs have locality."
+        prerequisites: [computer-architecture/processors/von-neumann-architecture]
+      - id: computer-architecture/memory-and-parallelism/cache-memory
+        title: "Cache memory"
+        summary: "How a cache finds, keeps and replaces blocks, the kinds of miss and the average access time."
+        prerequisites: [computer-architecture/memory-and-parallelism/memory-hierarchy, computer-architecture/digital-logic/binary-and-hexadecimal-numbers]
+      - id: computer-architecture/memory-and-parallelism/storage-devices
+        title: "Storage devices"
+        summary: "How magnetic discs and flash memory keep data, and why their access times shape software."
+        prerequisites: [computer-architecture/memory-and-parallelism/memory-hierarchy]
+      - id: computer-architecture/memory-and-parallelism/multicore-processors-and-cache-coherence
+        title: "Multicore processors and cache coherence"
+        summary: "Several cores sharing memory, and the protocols that keep their private caches consistent."
+        prerequisites: [computer-architecture/memory-and-parallelism/cache-memory]
+      - id: computer-architecture/memory-and-parallelism/amdahl-law
+        title: "Amdahl's law"
+        summary: "The limit on speed-up set by the serial part of a program, and Gustafson's view with growing problems."
+        prerequisites: [computer-architecture/processors/processor-performance]
+      - id: computer-architecture/memory-and-parallelism/graphics-processing-units
+        title: "Graphics processing units"
+        summary: "Processors with many simple lanes running the same instruction on different data, and when they win."
+        prerequisites: [computer-architecture/memory-and-parallelism/multicore-processors-and-cache-coherence, computer-architecture/memory-and-parallelism/amdahl-law]

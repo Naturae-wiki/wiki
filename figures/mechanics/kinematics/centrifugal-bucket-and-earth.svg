@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 310" width="660" height="310" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" stroke-linejoin="round">
+<path d="M60.0 134.8L65.0 142.6L70.0 150.0L75.0 157.1L80.0 163.7L85.0 170.0L90.0 175.8L95.0 181.2L100.0 186.3L105.0 190.9L110.0 195.1L115.0 198.9L120.0 202.4L125.0 205.4L130.0 208.0L135.0 210.2L140.0 212.0L145.0 213.4L150.0 214.4L155.0 215.0L160.0 215.2L165.0 215.0L170.0 214.4L175.0 213.4L180.0 212.0L185.0 210.2L190.0 208.0L195.0 205.4L200.0 202.4L205.0 198.9L210.0 195.1L215.0 190.9L220.0 186.3L225.0 181.2L230.0 175.8L235.0 170.0L240.0 163.7L245.0 157.1L250.0 150.0L255.0 142.6L260.0 134.8V285H60Z" fill="#2F5D7C" fill-opacity="0.13"/>
+<path d="M60.0 134.8L65.0 142.6L70.0 150.0L75.0 157.1L80.0 163.7L85.0 170.0L90.0 175.8L95.0 181.2L100.0 186.3L105.0 190.9L110.0 195.1L115.0 198.9L120.0 202.4L125.0 205.4L130.0 208.0L135.0 210.2L140.0 212.0L145.0 213.4L150.0 214.4L155.0 215.0L160.0 215.2L165.0 215.0L170.0 214.4L175.0 213.4L180.0 212.0L185.0 210.2L190.0 208.0L195.0 205.4L200.0 202.4L205.0 198.9L210.0 195.1L215.0 190.9L220.0 186.3L225.0 181.2L230.0 175.8L235.0 170.0L240.0 163.7L245.0 157.1L250.0 150.0L255.0 142.6L260.0 134.8" fill="none" stroke="#2F5D7C" stroke-width="2.0"/>
+<path d="M60 90V285H260V90" fill="none" stroke="#2b2724" stroke-width="2"/>
+<path d="M160 48V285" fill="none" stroke="#2b2724" stroke-width="0.8" stroke-dasharray="8 3 2 3"/>
+<path d="M60 175.0H260" fill="none" stroke="#2b2724" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="66.0" y="169.0" fill="#2b2724" text-anchor="start">level at rest</text>
+<text x="160.0" y="18.0" fill="#2b2724" text-anchor="middle">water in a turning bucket</text>
+<path d="M144 52A16 5 0 0 0 172 55" fill="none" stroke="#2b2724" stroke-width="1.3"/>
+<path d="M168.0 56.5L168.8 56.2" fill="none" stroke="#2b2724" stroke-width="1.3"/><polygon points="177.0,52.5 170.4,59.8 167.2,52.5" fill="#2b2724"/>
+<text x="184.0" y="58.0" fill="#2b2724" text-anchor="start"><tspan font-style="italic">ω</tspan></text>
+<path d="M251.5 190.9V232.1H215.0" fill="none" stroke="#2b2724" stroke-width="0.7" stroke-dasharray="2 3"/>
+<path d="M215.0 190.9L215.0 223.1" fill="none" stroke="#2b2724" stroke-width="2.0"/><polygon points="215.0,232.1 211.0,223.1 219.0,223.1" fill="#2b2724"/>
+<path d="M215.0 190.9L242.5 190.9" fill="none" stroke="#B07A2A" stroke-width="2.2" stroke-dasharray="6 3"/><polygon points="251.5,190.9 242.5,194.9 242.5,186.9" fill="#B07A2A"/>
+<path d="M215.0 190.9L245.5 225.4" fill="none" stroke="#8C3B2E" stroke-width="2.4"/><polygon points="251.5,232.1 242.5,228.0 248.5,222.7" fill="#8C3B2E"/>
+<circle cx="215.0" cy="190.9" r="3.5" fill="#2b2724" stroke="#2b2724"/>
+<text x="209.0" y="228.9" fill="#2b2724" text-anchor="end"><tspan font-style="italic">m</tspan><tspan font-style="italic">g</tspan></text>
+<text x="268.0" y="194.9" fill="#B07A2A" text-anchor="start"><tspan font-style="italic">mω</tspan>²<tspan font-style="italic">R</tspan></text>
+<text x="268.0" y="235.9" fill="#8C3B2E" text-anchor="start"><tspan font-style="italic">m</tspan><tspan font-style="italic">g</tspan><tspan font-size="9" dy="3">eff</tspan><tspan dy="-3">​</tspan></text>
+<text x="475.0" y="18.0" fill="#2b2724" text-anchor="middle">plumb line on the turning Earth (not to scale)</text>
+<circle cx="455" cy="172" r="105" fill="#5B7F3A" fill-opacity="0.1" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M455 48V295" fill="none" stroke="#2b2724" stroke-width="0.8" stroke-dasharray="8 3 2 3"/>
+<path d="M455 172H560" fill="none" stroke="#2b2724" stroke-width="0.8"/>
+<path d="M439 52A16 5 0 0 0 467 55" fill="none" stroke="#2b2724" stroke-width="1.3"/>
+<path d="M463.0 56.5L463.8 56.2" fill="none" stroke="#2b2724" stroke-width="1.3"/><polygon points="472.0,52.5 465.4,59.8 462.2,52.5" fill="#2b2724"/>
+<text x="479.0" y="58.0" fill="#2b2724" text-anchor="start"><tspan font-style="italic">ω</tspan></text>
+<path d="M455 172L529.2 97.8" fill="none" stroke="#2b2724" stroke-width="0.8" stroke-dasharray="2 3"/>
+<path d="M455 97.8H529.2" fill="none" stroke="#2b2724" stroke-width="0.8" stroke-dasharray="4 3"/>
+<text x="490.1" y="92.8" fill="#2b2724" text-anchor="middle"><tspan font-style="italic">R</tspan></text>
+<path d="M481 172A26 26 0 0 0 473.4 153.6" fill="none" stroke="#2b2724" stroke-width="1.0"/>
+<text x="486.0" y="166.0" fill="#2b2724" text-anchor="start"><tspan font-style="italic">λ</tspan></text>
+<path d="M529.2 97.8L473.4 153.6" fill="none" stroke="#2b2724" stroke-width="2.0"/><polygon points="467.0,160.0 470.6,150.8 476.2,156.4" fill="#2b2724"/>
+<path d="M529.2 97.8L554.2 97.8" fill="none" stroke="#B07A2A" stroke-width="2.2" stroke-dasharray="6 3"/><polygon points="563.2,97.8 554.2,101.8 554.2,93.8" fill="#B07A2A"/>
+<path d="M529.2 97.8L504.7 151.8" fill="none" stroke="#8C3B2E" stroke-width="2.4"/><polygon points="501.0,160.0 501.1,150.1 508.4,153.4" fill="#8C3B2E"/>
+<path d="M467.0 160.0h34" fill="none" stroke="#B07A2A" stroke-width="1" stroke-dasharray="2 3"/>
+<circle cx="529.2" cy="97.8" r="3.5" fill="#2b2724" stroke="#2b2724"/>
+<text x="569.2" y="101.8" fill="#B07A2A" text-anchor="start"><tspan font-style="italic">ω</tspan>²<tspan font-style="italic">R</tspan></text>
+<text x="521.2" y="143.8" fill="#8C3B2E" text-anchor="start"><tspan font-style="italic">g</tspan><tspan font-size="9" dy="3">eff</tspan><tspan dy="-3">​</tspan></text>
+<text x="490.1" y="125.9" fill="#2b2724" text-anchor="end"><tspan font-style="italic">g</tspan><tspan font-size="9" dy="3">0</tspan><tspan dy="-3">​</tspan></text>
+</svg>

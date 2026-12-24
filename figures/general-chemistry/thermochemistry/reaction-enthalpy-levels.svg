@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="380" viewBox="0 0 660 380" font-family="Helvetica, Arial, sans-serif">
+<line x1="34" y1="350" x2="34" y2="56" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="34,50 30.4,58 37.6,58" fill="#2b2724"/>
+<text x="24" y="38" font-size="13" fill="#2b2724" text-anchor="start">H (scale: kJ/mol)</text>
+<line x1="30" y1="120" x2="38" y2="120" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="44" y="125" font-size="13" fill="#2b2724" text-anchor="start">0</text>
+<line x1="30" y1="168" x2="38" y2="168" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="44" y="173" font-size="13" fill="#2b2724" text-anchor="start">−200</text>
+<line x1="30" y1="216" x2="38" y2="216" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="44" y="221" font-size="13" fill="#2b2724" text-anchor="start">−400</text>
+<line x1="30" y1="264" x2="38" y2="264" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="44" y="269" font-size="13" fill="#2b2724" text-anchor="start">−600</text>
+<line x1="30" y1="312" x2="38" y2="312" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="44" y="317" font-size="13" fill="#2b2724" text-anchor="start">−800</text>
+<text x="230" y="72" font-size="15" fill="#8C3B2E" text-anchor="middle" font-weight="bold">Exothermic: heat flows out</text>
+<line x1="100" y1="120" x2="400" y2="120" stroke="#2b2724" stroke-width="2.4" stroke-linecap="round"/>
+<text x="250" y="111" font-size="14" fill="#2b2724" text-anchor="middle">CH<tspan font-size="10.1" dy="3.9">4</tspan><tspan font-size="0.1" dy="-3.9">​</tspan>(g) + 2 O<tspan font-size="10.1" dy="3.9">2</tspan><tspan font-size="0.1" dy="-3.9">​</tspan>(g)</text>
+<line x1="100" y1="312.7" x2="245" y2="312.7" stroke="#2b2724" stroke-width="2.4" stroke-linecap="round"/>
+<text x="172" y="332.7" font-size="14" fill="#2b2724" text-anchor="middle">CO<tspan font-size="10.1" dy="3.9">2</tspan><tspan font-size="0.1" dy="-3.9">​</tspan>(g) + 2 H<tspan font-size="10.1" dy="3.9">2</tspan><tspan font-size="0.1" dy="-3.9">​</tspan>O(g)</text>
+<line x1="255" y1="333.8" x2="400" y2="333.8" stroke="#2b2724" stroke-width="2.4" stroke-linecap="round"/>
+<text x="327" y="353.8" font-size="14" fill="#2b2724" text-anchor="middle">CO<tspan font-size="10.1" dy="3.9">2</tspan><tspan font-size="0.1" dy="-3.9">​</tspan>(g) + 2 H<tspan font-size="10.1" dy="3.9">2</tspan><tspan font-size="0.1" dy="-3.9">​</tspan>O(l)</text>
+<line x1="120" y1="123" x2="120" y2="303.7" stroke="#8C3B2E" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="120,309.7 123.6,301.7 116.4,301.7" fill="#8C3B2E"/>
+<text x="130" y="216" font-size="14" fill="#8C3B2E" text-anchor="start">−802.8 kJ/mol</text>
+<line x1="275" y1="123" x2="275" y2="324.8" stroke="#8C3B2E" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="275,330.8 278.6,322.8 271.4,322.8" fill="#8C3B2E"/>
+<text x="285" y="216" font-size="14" fill="#8C3B2E" text-anchor="start">−890.8 kJ/mol</text>
+<line x1="430" y1="60" x2="430" y2="350" stroke="#2b2724" stroke-width="1" stroke-linecap="round" stroke-dasharray="4 4"/>
+<text x="545" y="200" font-size="15" fill="#2F5D7C" text-anchor="middle" font-weight="bold">Endothermic: heat flows in</text>
+<line x1="450" y1="120" x2="545" y2="120" stroke="#2b2724" stroke-width="2.4" stroke-linecap="round"/>
+<text x="497" y="140" font-size="14" fill="#2b2724" text-anchor="middle">N<tspan font-size="10.1" dy="3.9">2</tspan><tspan font-size="0.1" dy="-3.9">​</tspan>(g) + O<tspan font-size="10.1" dy="3.9">2</tspan><tspan font-size="0.1" dy="-3.9">​</tspan>(g)</text>
+<line x1="555" y1="76.7" x2="645" y2="76.7" stroke="#2b2724" stroke-width="2.4" stroke-linecap="round"/>
+<text x="600" y="67.7" font-size="14" fill="#2b2724" text-anchor="middle">2 NO(g)</text>
+<line x1="575" y1="120" x2="575" y2="85.7" stroke="#2F5D7C" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="6 3"/>
+<polygon points="575,79.7 571.4,87.7 578.6,87.7" fill="#2F5D7C"/>
+<text x="583" y="103.3" font-size="14" fill="#2F5D7C" text-anchor="start">+180.5</text>
+<line x1="545" y1="120" x2="600" y2="120" stroke="#2b2724" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 3"/>
+</svg>

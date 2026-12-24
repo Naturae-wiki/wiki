@@ -10,7 +10,7 @@ references:
     author: Wikipedia contributors
     url: https://en.wikipedia.org/wiki/Metropolis%E2%80%93Hastings_algorithm
     license: CC-BY-SA-4.0
-    note: Checked the 1953 paper and its five authors, Hastings's 1970 generalisation, the acceptance rule, detailed balance, burn-in, autocorrelation and the acceptance-rate guidelines.
+    note: 1953 paper and authors, Hastings 1970, acceptance rule, detailed balance, burn-in, autocorrelation, 23% acceptance in many dimensions. It quotes about 50% in one dimension; the 44% here was computed.
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []
@@ -89,7 +89,7 @@ Now take a continuous case in reduced units: a particle with energy $U(x) = (x^2
 
 The figure shows why the high acceptance of the smallest step is deceptive: the chain creeps, and in $4000$ steps it never crosses the barrier. With $\delta = 1$ it hops often, and its histogram matches the exact density.
 
-**Error bars.** The naive error, the standard deviation of $x^2$ over $\sqrt N$, is $0.0008$ for both chains. It assumes independent samples, which they are not. Averaging the chain in blocks of $1000$ steps and treating the block means as independent gives $0.0017$ for $\delta = 1$: the samples are correlated over a couple of steps, and the honest result is $0.917 \pm 0.002$, consistent with $0.918$. For $\delta = 0.05$ the block error keeps growing with block size, reaching $0.016$ for blocks of $10\,000$, a sign that the chain has not yet sampled the two wells fairly.
+**Error bars.** The naive error, the standard deviation of $x^2$ over $\sqrt N$, is $0.0008$ for both chains. It assumes independent samples, which they are not. Averaging the chain in blocks of $1000$ steps and treating the block means as independent gives $0.0017$ for $\delta = 1$: the samples are correlated over a couple of steps, and the honest result is $0.917 \pm 0.002$, consistent with $0.918$. For $\delta = 0.05$ the block error is far larger, $0.012$ for blocks of $1000$ and $0.016$ for blocks of $10\,000$, because positions stay correlated for hundreds of steps. Even that does not reveal the worst problem: $x^2$ has the same average in both wells, so its error says nothing about whether the chain has shared its time fairly between them. With this step that takes tens of thousands of steps, and an average of $x$ itself would be far less reliable.
 
 ## Checks
 
@@ -102,7 +102,7 @@ The figure shows why the high acceptance of the smallest step is deceptive: the 
 - **Discarding rejected steps** instead of counting the old state again. This biases every average.
 - **Using a non-symmetric proposal without the Hastings correction**, for example a step that depends on the current position, or wrapping coordinates incorrectly at a boundary.
 - **Treating correlated samples as independent**, which underestimates errors, as the example shows by a factor of two even for a well-tuned chain. Use blocking or the autocorrelation time.
-- **Tuning for high acceptance.** A tiny step is almost always accepted but explores slowly; a huge step is almost always rejected. A common target is an acceptance between about $20$ and $50$ per cent: theory for Gaussian targets gives about $50\%$ in one dimension and about $23\%$ in many dimensions.
+- **Tuning for high acceptance.** A tiny step is almost always accepted but explores slowly; a huge step is almost always rejected. A common target is an acceptance between about $20$ and $50$ per cent: theory for Gaussian targets and proposals gives about $44\%$ in one dimension and about $23\%$ in many dimensions.
 - **Forgetting burn-in or broken ergodicity.** A chain that has not crossed a barrier reports the properties of one valley as if they were the whole system. Run several chains from different starts and compare.
 
 ## Connections

@@ -64,7 +64,7 @@ $$
 \frac{2(\alpha,\beta)}{(\alpha,\alpha)}\cdot\frac{2(\alpha,\beta)}{(\beta,\beta)}=4\cos^2\theta ,
 $$
 
-with $\theta$ the angle between them. Unless $\beta=\pm\alpha$, $4\cos^2\theta<4$, so it is $0$, $1$, $2$ or $3$: the angle between two roots can only be $90^\circ$, $60^\circ$ or $120^\circ$ (equal lengths), $45^\circ$ or $135^\circ$ (length ratio $\sqrt2$), $30^\circ$ or $150^\circ$ (ratio $\sqrt3$). This tiny list is why there are so few simple Lie algebras: Killing and Cartan showed that they fall into four infinite families, $A_n$, $B_n$, $C_n$, $D_n$, and five exceptional cases, $E_6$, $E_7$, $E_8$, $F_4$, $G_2$. SU(N) is $A_{N-1}$.
+with $\theta$ the angle between them. Unless $\beta=\pm\alpha$, $4\cos^2\theta<4$, so it is $0$, $1$, $2$ or $3$: the angle between two roots can only be $90^\circ$ (any length ratio), $60^\circ$ or $120^\circ$ (equal lengths), $45^\circ$ or $135^\circ$ (length ratio $\sqrt2$), $30^\circ$ or $150^\circ$ (ratio $\sqrt3$). This tiny list is why there are so few simple Lie algebras: Killing and Cartan showed that they fall into four infinite families, $A_n$, $B_n$, $C_n$, $D_n$, and five exceptional cases, $E_6$, $E_7$, $E_8$, $F_4$, $G_2$. SU(N) is $A_{N-1}$.
 
 ## Simple roots, highest weights and the Weyl group
 
@@ -100,7 +100,7 @@ The figure shows the root hexagon and the two triangles. Two checks follow. The 
 
 ## Common mistakes
 
-- **Using non-orthonormal coordinates for geometry.** Physicists often plot weights against isospin $I_3$ and hypercharge $Y$. Since $T_8=\tfrac{\sqrt3}{2}Y$, these axes are scaled differently, and angles read off such a plot are wrong: in $(I_3,Y)$ the root $u-s$ is $(\tfrac12,1)$, apparently not at $120^\circ$ to $(1,0)$. Rescale $Y$ by $\tfrac{\sqrt3}2$ before measuring angles or applying reflections.
+- **Using non-orthonormal coordinates for geometry.** Physicists often plot weights against isospin $I_3$ and hypercharge $Y$. Since $T_8=\tfrac{\sqrt3}{2}Y$, these axes are scaled differently, and angles read off such a plot are wrong: in $(I_3,Y)$ the root $u-s$ is $(\tfrac12,1)$, apparently not at $60^\circ$ to $(1,0)$. Rescale $Y$ by $\tfrac{\sqrt3}2$ before measuring angles or applying reflections.
 - **Confusing roots with weights.** Roots belong to the algebra (they are the weights of the adjoint representation); weights belong to whichever representation is being studied.
 - **Assuming weights are never repeated.** Nonzero roots are never repeated, but weights of a representation can be: the octet has the weight $(0,0)$ twice, once for the isospin triplet and once for the singlet ($\pi^0$ and $\eta$ among the mesons).
 - **Treating the highest weight as unique without an ordering.** "Highest" depends on the choice of positive roots; a different choice gives a Weyl-reflected highest weight, describing the same representation.

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 280" width="660" height="280" font-family="DejaVu Sans, Verdana, sans-serif" font-size="13" fill="#2b2724">
+<polyline points="70.0,25.0 70.0,225.0 630.0,225.0" stroke="#2b2724" stroke-width="1.2" fill="none"/>
+<path d="M70.0 225.0L70.0 229.0" stroke="#2b2724" stroke-width="1.2" fill="none"/><text x="70.0" y="243.0" fill="#2b2724" text-anchor="middle">0</text>
+<path d="M210.0 225.0L210.0 229.0" stroke="#2b2724" stroke-width="1.2" fill="none"/><text x="210.0" y="243.0" fill="#2b2724" text-anchor="middle">1</text>
+<path d="M350.0 225.0L350.0 229.0" stroke="#2b2724" stroke-width="1.2" fill="none"/><text x="350.0" y="243.0" fill="#2b2724" text-anchor="middle">2</text>
+<path d="M490.0 225.0L490.0 229.0" stroke="#2b2724" stroke-width="1.2" fill="none"/><text x="490.0" y="243.0" fill="#2b2724" text-anchor="middle">3</text>
+<path d="M630.0 225.0L630.0 229.0" stroke="#2b2724" stroke-width="1.2" fill="none"/><text x="630.0" y="243.0" fill="#2b2724" text-anchor="middle">4</text>
+<path d="M66.0 225.0L70.0 225.0" stroke="#2b2724" stroke-width="1.2" fill="none"/><text x="62.0" y="229.0" fill="#2b2724" text-anchor="end">0</text>
+<path d="M66.0 177.9L70.0 177.9" stroke="#2b2724" stroke-width="1.2" fill="none"/><text x="62.0" y="181.9" fill="#2b2724" text-anchor="end">2</text>
+<path d="M66.0 130.9L70.0 130.9" stroke="#2b2724" stroke-width="1.2" fill="none"/><text x="62.0" y="134.9" fill="#2b2724" text-anchor="end">4</text>
+<path d="M66.0 83.8L70.0 83.8" stroke="#2b2724" stroke-width="1.2" fill="none"/><text x="62.0" y="87.8" fill="#2b2724" text-anchor="end">6</text>
+<path d="M66.0 36.8L70.0 36.8" stroke="#2b2724" stroke-width="1.2" fill="none"/><text x="62.0" y="40.8" fill="#2b2724" text-anchor="end">8</text>
+<path d="M396.2 225.0L396.2 32.1" stroke="#2b2724" stroke-width="1" fill="none" stroke-dasharray="4 3"/>
+<polyline points="70.0,36.8 396.2,90.5 630.0,90.5" stroke="#2F5D7C" stroke-width="2.8" fill="none"/>
+<polyline points="70.0,225.0 396.2,90.5" stroke="#8C3B2E" stroke-width="2.8" fill="none" stroke-dasharray="7 4"/>
+<circle cx="396.2" cy="90.5" r="5" fill="#2b2724"/>
+<text x="203.0" y="45.9" fill="#2F5D7C" text-anchor="start"><tspan font-style="italic">v</tspan>, speed of the centre</text>
+<text x="179.2" y="201.5" fill="#8C3B2E" text-anchor="start"><tspan font-style="italic">ω</tspan><tspan font-style="italic">R</tspan>, rim speed due to spin</text>
+<text x="406.2" y="119.1" fill="#2b2724" text-anchor="start"><tspan font-style="italic">v</tspan> = <tspan font-style="italic">ω</tspan><tspan font-style="italic">R</tspan> = 5.71 m/s</text>
+<text x="86.8" y="121.5" fill="#2b2724" text-anchor="start">sliding</text><text x="518.0" y="69.7" fill="#2b2724" text-anchor="middle">rolling</text>
+<text x="402.2" y="215.6" fill="#2b2724" text-anchor="start">2.33 s</text>
+<text x="350.0" y="268.0" fill="#2b2724" text-anchor="middle">time (s)</text>
+<text x="0.0" y="0.0" fill="#2b2724" text-anchor="middle" transform="translate(24 125) rotate(-90)">speed (m/s)</text>
+</svg>

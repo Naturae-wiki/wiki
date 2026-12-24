@@ -4,6 +4,7 @@ title: "Nuclear size"
 summary: "Nuclear radii scale with the cube root of mass number, measured by electron scattering and hadronic probes."
 prerequisites: []
 tags: [nuclear-physics, nuclear-radius, electron-scattering, form-factor, nuclear-density]
+aliases: [dimensioni del nucleo, raggio nucleare]
 references:
   - title: "Atomic nucleus"
     author: "Wikipedia contributors"
@@ -73,7 +74,7 @@ where $R$ is the radius at which the density has fallen to half its central valu
 
 The first hint of nuclear size came from alpha particles. As [Rutherford scattering](../../mechanics/gravitation-and-central-forces/rutherford-scattering.md) shows, a $5\unit{MeV}$ alpha particle cannot get closer than about $45\unit{fm}$ to a gold nucleus, so the nucleus must be smaller than that; when faster alphas did reach the nucleus, the scattering departed from the point-charge formula. Alpha particles feel the nuclear force, though, which muddles the picture.
 
-Electrons are cleaner probes: they feel only the electromagnetic force, which is well understood, and they have no size of their own. To resolve a few femtometres, their de Broglie wavelength $\lambda = h/p$ must be comparable. With $hc \approx 1240\unit{MeV\,fm}$, an electron of $200\unit{MeV}$ has $\lambda \approx 6\unit{fm}$, and $\lambda/2\pi \approx 1\unit{fm}$. In the 1950s Robert Hofstadter and his group at Stanford scattered electrons of around $200\unit{MeV}$ off many nuclei and mapped their charge distributions, work recognised with the 1961 Nobel Prize in Physics.
+Electrons are cleaner probes: they do not feel the nuclear force and interact almost entirely through the electromagnetic force, which is well understood, and they have no size of their own. To resolve a few femtometres, their de Broglie wavelength $\lambda = h/p$ must be comparable. With $hc \approx 1240\unit{MeV\,fm}$, an electron of $200\unit{MeV}$ has $\lambda \approx 6\unit{fm}$, and $\lambda/2\pi \approx 1\unit{fm}$. In the 1950s Robert Hofstadter and his group at Stanford scattered electrons of around $200\unit{MeV}$ off many nuclei and mapped their charge distributions, work recognised with the 1961 Nobel Prize in Physics.
 
 **The form factor.** An electron that scatters through angle $\theta$ transfers momentum $\hbar q$, with $q = 2k\sin(\theta/2)$ when the nucleus is heavy and the electron ultra-relativistic, $k = p/\hbar$. Each part of the charge cloud scatters with a phase $e^{i\vec q\cdot\vec r}$, so the scattered amplitudes add up to the [Fourier transform](../../analysis/fourier-analysis-and-transforms/fourier-transform.md) of the charge density, normalised to the total charge $Ze$:
 
@@ -88,7 +89,7 @@ $$
 F(q) = \frac{3\,(\sin qR - qR\cos qR)}{(qR)^3},
 $$
 
-which vanishes first at $qR = 4.49$, then at $7.73$. The measured cross section therefore shows diffraction minima, just like light passing a small disc, and their positions fix $R$. Expanding for small $q$, $F(q) \approx 1 - q^2\langle r^2\rangle/6$ for any spherical distribution, so the initial fall-off measures the **root-mean-square charge radius** without assuming any shape.
+which vanishes first at $qR = 4.49$, then at $7.73$. The measured cross section therefore shows diffraction minima, just like light passing a small disc, and their positions fix $R$. These formulas are the Born approximation, good for light nuclei; in a heavy nucleus such as lead the strong Coulomb field distorts the electron waves, which shifts the minima and partly fills them. Expanding for small $q$, $F(q) \approx 1 - q^2\langle r^2\rangle/6$ for any spherical distribution, so the initial fall-off measures the **root-mean-square charge radius** without assuming any shape.
 
 ## Worked example: lead-208
 

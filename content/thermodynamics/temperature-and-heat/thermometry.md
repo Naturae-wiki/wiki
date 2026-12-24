@@ -46,7 +46,7 @@ $$
 \theta = 100^\circ\mathrm{C}\times\frac{X - X_0}{X_{100} - X_0}
 $$
 
-This works for any property, and that is the weakness: every choice gives its own scale. Two thermometers calibrated this way must agree at the fixed points, by construction, but in between they agree only if their two properties are exactly linear functions of each other, which in general they are not. A mercury thermometer and an alcohol thermometer, or a mercury thermometer and a platinum resistance, typically disagree by a fraction of a degree halfway between the fixed points. No empirical scale is privileged, and the linearity assumption is an arbitrary convention. The way out is to find a property whose behaviour does not depend on the substance.
+This works for any property, and that is the weakness: every choice gives its own scale. Two thermometers calibrated this way must agree at the fixed points, by construction, but in between they agree only if their two properties are exactly linear functions of each other, which in general they are not. A mercury thermometer and a platinum resistance typically disagree by a fraction of a degree halfway between the fixed points; an alcohol thermometer, whose liquid expands much less evenly, reads about six degrees below a mercury one there. No empirical scale is privileged, and the linearity assumption is an arbitrary convention. The way out is to find a property whose behaviour does not depend on the substance.
 
 ## The constant-volume gas thermometer
 
@@ -76,7 +76,7 @@ $$
 \frac{p}{p_\text{tp}} = \frac{T}{T_\text{tp}}\cdot\frac{1 + B(T)\rho}{1 + B(T_\text{tp})\rho}
 $$
 
-so the error is proportional to $\rho$ for small $\rho$. A rough van der Waals estimate for nitrogen, $B = b - a/(RT)$ with $a = 0.137\unit{Pa\,m^6/mol^2}$ and $b = 3.87\times10^{-5}\unit{m^3/mol}$, gives $B \approx -2.2\times10^{-5}\unit{m^3/mol}$ at the triple point and $-0.55\times10^{-5}\unit{m^3/mol}$ at the boiling point of water. A bath really at $373.15\unit{K}$ then reads about $0.27\unit{K}$ too high with a filling of $100\unit{kPa}$ at the triple point, $0.13\unit{K}$ with $50\unit{kPa}$ and $0.066\unit{K}$ with $25\unit{kPa}$. The error halves each time the filling halves, so a straight-line extrapolation of the readings to zero filling removes it. (Real nitrogen deviates less than the van der Waals model suggests, but the linear dependence on density is the general point.)
+so the error is proportional to $\rho$ for small $\rho$. A rough van der Waals estimate for nitrogen, $B = b - a/(RT)$ with $a = 0.137\unit{Pa\,m^6/mol^2}$ and $b = 3.87\times10^{-5}\unit{m^3/mol}$, gives $B \approx -2.2\times10^{-5}\unit{m^3/mol}$ at the triple point and $-0.55\times10^{-5}\unit{m^3/mol}$ at the boiling point of water. A bath really at $373.15\unit{K}$ then reads about $0.27\unit{K}$ too high with a filling of $100\unit{kPa}$ at the triple point, $0.13\unit{K}$ with $50\unit{kPa}$ and $0.066\unit{K}$ with $25\unit{kPa}$. The error halves each time the filling halves, so a straight-line extrapolation of the readings to zero filling removes it. (The measured $B$ of nitrogen is less negative than this estimate at the triple point, about $-1.0\times10^{-5}\unit{m^3/mol}$, but it changes by nearly the same amount between the two temperatures, so the error is about the same size.)
 
 **Check.** In the limit $\rho\to0$ the correction factor tends to one and the reading becomes exact; the ratio $p/p_\text{tp}$ is dimensionless, and $B\rho$ is dimensionless because $B$ is a volume per mole and $\rho$ moles per volume.
 

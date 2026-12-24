@@ -31,7 +31,7 @@ references:
     note: "Faraday's iron-ring experiment of 29 August 1831; emf of an N-turn coil; Lenz's law (1834)."
 ---
 
-Electrical measurements are the most precise a teaching laboratory has. A cheap digital multimeter reads voltages to a few parts in ten thousand, and clocks are better still, so in electromagnetism the limit on a result is rarely the reading. It is the circuit: the meter itself draws current, wires and contacts add resistance, a capacitor leaks, a field is not quite uniform. The classic experiments of a first course, the current–voltage curve of a resistor, the Wheatstone bridge, the charging and discharging of a capacitor, the field of a pair of coils and the voltage induced in a small coil, each teach one way of dealing with this. They are also the place where the laws of circuits and fields stop being formulas and become something that can be checked to better than a percent.
+Electrical measurements are the most precise a teaching laboratory has. A cheap digital multimeter reads voltages to about half a percent, a good one ten times better, and clocks are better still, so in electromagnetism the limit on a result is rarely the reading. It is the circuit: the meter itself draws current, wires and contacts add resistance, a capacitor leaks, a field is not quite uniform. The classic experiments of a first course, the current–voltage curve of a resistor, the Wheatstone bridge, the charging and discharging of a capacitor, the field of a pair of coils and the voltage induced in a small coil, each teach one way of dealing with this. They are also the place where the laws of circuits and fields stop being formulas and become something that can be checked to better than a percent.
 
 ## Meters disturb what they measure
 

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 372" width="680" height="372" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724" stroke-linejoin="round" stroke-linecap="round">
+<text x="24" y="18" text-anchor="start" fill="#2b2724" font-weight="bold">A. Each frequency has its place</text>
+<path d="M24 178L29 176L35 173L40 171L45 167L51 163L56 159L61 154L67 147L72 140L77 131L82 121L88 110L93 96L98 95L104 122L109 154L114 176L120 186L125 189L130 190L136 190" fill="none" stroke="#8C3B2E" stroke-width="2.5"/>
+<text x="95" y="82" text-anchor="middle" fill="#8C3B2E" font-weight="bold">8 kHz</text>
+<path d="M24 186L29 185L35 185L40 184L45 184L51 183L56 183L61 182L67 182L72 181L77 180L82 180L88 179L93 178L98 177L104 176L109 175L114 174L120 173L125 171L130 170L136 168L141 167L146 165L152 163L157 161L162 158L168 156L173 153L178 150L183 147L189 144L194 141L199 137L205 133L210 128L215 123L221 118L226 112L231 106L237 100L242 93L247 95L253 122L258 154L263 176L269 186L274 189L279 190L284 190" fill="none" stroke="#2F5D7C" stroke-width="2.5" stroke-dasharray="8 4"/>
+<text x="244" y="82" text-anchor="middle" fill="#2F5D7C" font-weight="bold">1 kHz</text>
+<path d="M24 187L29 186L35 186L40 186L45 186L51 185L56 185L61 185L67 185L72 184L77 184L82 184L88 183L93 183L98 183L104 182L109 182L114 181L120 181L125 180L130 180L136 179L141 178L146 178L152 177L157 176L162 176L168 175L173 174L178 173L183 172L189 171L194 170L199 169L205 168L210 167L215 165L221 164L226 163L231 161L237 160L242 158L247 156L253 154L258 152L263 150L269 148L274 146L279 143L284 140L290 138L295 135L300 132L306 128L311 125L316 121L322 118L327 114L332 109L338 105L343 100L348 95L354 90L359 104L364 136L369 164L375 181L380 188L385 190L391 190" fill="none" stroke="#5B7F3A" stroke-width="2.5" stroke-dasharray="2 4"/>
+<text x="353" y="82" text-anchor="middle" fill="#5B7F3A" font-weight="bold">125 Hz</text>
+<text x="24" y="48" text-anchor="start" fill="#2b2724" font-size="11">size of the travelling wave (shape schematic)</text>
+<path d="M24 206L391 198V230L24 222Z" fill="#B07A2A" fill-opacity=".3" stroke="#B07A2A" stroke-width="1.5"/>
+<path d="M43 199V236" stroke="#2b2724"/>
+<text x="43" y="250" text-anchor="middle" fill="#2b2724" font-size="11">16</text>
+<path d="M95 199V236" stroke="#2b2724"/>
+<text x="95" y="250" text-anchor="middle" fill="#2b2724" font-size="11">8</text>
+<path d="M146 199V236" stroke="#2b2724"/>
+<text x="146" y="250" text-anchor="middle" fill="#2b2724" font-size="11">4</text>
+<path d="M196 199V236" stroke="#2b2724"/>
+<text x="196" y="250" text-anchor="middle" fill="#2b2724" font-size="11">2</text>
+<path d="M244 199V236" stroke="#2b2724"/>
+<text x="244" y="250" text-anchor="middle" fill="#2b2724" font-size="11">1</text>
+<path d="M287 199V236" stroke="#2b2724"/>
+<text x="287" y="250" text-anchor="middle" fill="#2b2724" font-size="11">0.5</text>
+<path d="M325 199V236" stroke="#2b2724"/>
+<path d="M353 199V236" stroke="#2b2724"/>
+<text x="353" y="250" text-anchor="middle" fill="#2b2724" font-size="11">0.125</text>
+<text x="207" y="267" text-anchor="middle" fill="#2b2724">best frequency (kHz)</text>
+<path d="M24 296H391" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M24 291v10" stroke="#2b2724" stroke-width="1.5"/>
+<text x="24" y="315" text-anchor="middle" fill="#2b2724" font-size="11">0</text>
+<path d="M130 291v10" stroke="#2b2724" stroke-width="1.5"/>
+<text x="130" y="315" text-anchor="middle" fill="#2b2724" font-size="11">10</text>
+<path d="M236 291v10" stroke="#2b2724" stroke-width="1.5"/>
+<text x="236" y="315" text-anchor="middle" fill="#2b2724" font-size="11">20</text>
+<path d="M342 291v10" stroke="#2b2724" stroke-width="1.5"/>
+<text x="342" y="315" text-anchor="middle" fill="#2b2724" font-size="11">30</text>
+<text x="207" y="331" text-anchor="middle" fill="#2b2724">distance from the base (mm)</text>
+<text x="18" y="354" text-anchor="start" fill="#2b2724" font-weight="bold">BASE: narrow, stiff</text>
+<text x="391" y="354" text-anchor="end" fill="#2b2724" font-weight="bold">APEX: wide, floppy</text>
+<text x="430" y="18" text-anchor="start" fill="#2b2724" font-weight="bold">B. An inner hair cell</text>
+<path d="M430 34H666V132H430Z" fill="#2F5D7C" fill-opacity=".16"/>
+<path d="M430 132H666V350H430Z" fill="#B07A2A" fill-opacity=".14"/>
+<text x="436" y="50" text-anchor="start" fill="#2F5D7C" font-weight="bold">endolymph</text>
+<text x="436" y="66" text-anchor="start" fill="#2F5D7C">about +90 mV</text>
+<text x="436" y="82" text-anchor="start" fill="#2F5D7C">high K⁺</text>
+<path d="M430 132H666" stroke="#2b2724" stroke-width="3"/>
+<path d="M520 132V240Q520 284 552 284Q584 284 584 240V132Z" fill="#fff" stroke="#2b2724" stroke-width="2"/>
+<path d="M534 130V104" stroke="#2b2724" stroke-width="7"/>
+<path d="M534 100L544 90" stroke="#8C3B2E" stroke-width="2"/>
+<path d="M548 130V90" stroke="#2b2724" stroke-width="7"/>
+<path d="M548 86L558 76" stroke="#8C3B2E" stroke-width="2"/>
+<path d="M562 130V76" stroke="#2b2724" stroke-width="7"/>
+<text x="582" y="80" text-anchor="start" fill="#8C3B2E">tip links</text>
+<path d="M552 142V169" stroke="#8C3B2E" stroke-width="3"/><path d="M552 176l-6 -10h12z" fill="#8C3B2E"/>
+<text x="560" y="164" text-anchor="start" fill="#8C3B2E" font-weight="bold">K⁺</text>
+<text x="552" y="200" text-anchor="middle" fill="#2b2724">about</text>
+<text x="552" y="215" text-anchor="middle" fill="#2b2724" font-weight="bold">−60 mV</text>
+<path d="M570 226H608" stroke="#8C3B2E" stroke-width="3"/><path d="M618 226l-10 -6v12z" fill="#8C3B2E"/>
+<text x="622" y="230" text-anchor="start" fill="#8C3B2E" font-weight="bold">K⁺</text>
+<text x="436" y="156" text-anchor="start" fill="#B07A2A" font-weight="bold">perilymph</text>
+<text x="436" y="172" text-anchor="start" fill="#B07A2A">0 mV</text>
+<text x="436" y="188" text-anchor="start" fill="#B07A2A">low K⁺</text>
+<circle cx="538" cy="268" r="5" fill="#5B7F3A"/>
+<path d="M538 294V322" stroke="#5B7F3A" stroke-width="4"/><circle cx="538" cy="293" r="5" fill="none" stroke="#5B7F3A" stroke-width="2"/>
+<circle cx="566" cy="268" r="5" fill="#5B7F3A"/>
+<path d="M566 294V322" stroke="#5B7F3A" stroke-width="4"/><circle cx="566" cy="293" r="5" fill="none" stroke="#5B7F3A" stroke-width="2"/>
+<text x="594" y="272" text-anchor="start" fill="#5B7F3A">ribbon</text>
+<text x="594" y="287" text-anchor="start" fill="#5B7F3A">synapses</text>
+<text x="552" y="341" text-anchor="middle" fill="#5B7F3A">auditory nerve fibres</text>
+</svg>

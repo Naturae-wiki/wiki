@@ -82,7 +82,7 @@ Dropping the higher powers, $\beta = 3\alpha$. By the same argument an area grow
 
 **Holes and cavities expand as if they were made of the material around them.** Heating is a uniform magnification of an unstressed body, and a magnification enlarges every length, including the diameter of a hole. This is why a tight metal lid comes free under hot water and why a steel ring is heated before being slipped onto a shaft.
 
-For liquids only $\beta$ is meaningful. Near $20^\circ\mathrm{C}$, water has $\beta \approx 2.07\times10^{-4}\unit{K^{-1}}$, mercury $1.81\times10^{-4}\unit{K^{-1}}$, ethanol $7.5\times10^{-4}\unit{K^{-1}}$ and petrol about $9.5\times10^{-4}\unit{K^{-1}}$: ten to a hundred times more than solids. For an ideal gas at constant pressure, $V = nRT/p$ gives $(\partial V/\partial T)_p = nR/p = V/T$, so
+For liquids only $\beta$ is meaningful. Near $20^\circ\mathrm{C}$, water has $\beta \approx 2.07\times10^{-4}\unit{K^{-1}}$, mercury $1.81\times10^{-4}\unit{K^{-1}}$, ethanol $7.5\times10^{-4}\unit{K^{-1}}$ and petrol about $9.5\times10^{-4}\unit{K^{-1}}$: roughly three to thirty times more than common metals. For an ideal gas at constant pressure, $V = nRT/p$ gives $(\partial V/\partial T)_p = nR/p = V/T$, so
 
 $$
 \beta_\text{gas} = \frac1T
