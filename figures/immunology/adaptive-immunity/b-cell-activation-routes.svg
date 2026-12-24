@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 434" width="680" height="434" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724" stroke-linejoin="round">
+<text x="12" y="18" font-weight="bold" font-size="13">With T cell help (typical for proteins)</text>
+<text x="90" y="42" text-anchor="middle" font-weight="bold">1 bind</text>
+<text x="252" y="42" text-anchor="middle" font-weight="bold">2 take up, present</text>
+<text x="420" y="42" text-anchor="middle" font-weight="bold">3 get help</text>
+<text x="590" y="42" text-anchor="middle" font-weight="bold">4 multiply, specialise</text>
+<circle cx="90" cy="132" r="30" fill="#d3e0ea" stroke="#2F5D7C" stroke-width="2"/>
+<text x="90" y="137" text-anchor="middle" fill="#2F5D7C" font-weight="bold">B</text>
+<path d="M76 105v-8l-5 -8M76 97l5 -8" fill="none" stroke="#2F5D7C" stroke-width="2.2"/>
+<path d="M90 102v-8l-5 -8M90 94l5 -8" fill="none" stroke="#2F5D7C" stroke-width="2.2"/>
+<path d="M104 105v-8l-5 -8M104 97l5 -8" fill="none" stroke="#2F5D7C" stroke-width="2.2"/>
+<path d="M66 84Q90 70 114 84Q90 92 66 84Z" fill="#f2dcd7" stroke="#8C3B2E" stroke-width="1.8"/>
+<text x="90" y="66" text-anchor="middle" fill="#8C3B2E">antigen</text>
+<text x="90" y="184" text-anchor="middle">receptors gathered,</text>
+<text x="90" y="200" text-anchor="middle">signal starts</text>
+<path d="M136 132L194 132" fill="none" stroke="#2b2724" stroke-width="1.8"/>
+<path d="M194 132L187 135L187 129Z" fill="#2b2724" stroke="#2b2724" stroke-width="1"/>
+<circle cx="244" cy="132" r="34" fill="#d3e0ea" stroke="#2F5D7C" stroke-width="2"/>
+<text x="244" y="137" text-anchor="middle" fill="#2F5D7C" font-weight="bold"></text>
+<text x="236" y="158" text-anchor="middle" fill="#2F5D7C" font-weight="bold">B</text>
+<path d="M218 118Q228 108 238 118Q228 126 218 118Z" fill="#f2dcd7" stroke="#8C3B2E" stroke-width="1.6"/>
+<path d="M240 124L268 131" fill="none" stroke="#8C3B2E" stroke-width="1.5"/>
+<path d="M268 131L262 132L263 127Z" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1"/>
+<path d="M277 124h12M277 140h12M289 120v24" fill="none" stroke="#5B7F3A" stroke-width="2.4"/>
+<circle cx="295" cy="132" r="4" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<text x="252" y="74" text-anchor="middle" fill="#5B7F3A">peptide on</text>
+<text x="252" y="90" text-anchor="middle" fill="#5B7F3A">MHC class II</text>
+<text x="252" y="184" text-anchor="middle">antigen cut up, one of</text>
+<text x="252" y="200" text-anchor="middle">its peptides displayed</text>
+<path d="M312 132L350 132" fill="none" stroke="#2b2724" stroke-width="1.8"/>
+<path d="M350 132L343 135L343 129Z" fill="#2b2724" stroke="#2b2724" stroke-width="1"/>
+<circle cx="382" cy="132" r="26" fill="#d3e0ea" stroke="#2F5D7C" stroke-width="2"/>
+<text x="382" y="137" text-anchor="middle" fill="#2F5D7C" font-weight="bold">B</text>
+<circle cx="462" cy="132" r="26" fill="#eadfc8" stroke="#B07A2A" stroke-width="2"/>
+<text x="462" y="137" text-anchor="middle" fill="#B07A2A" font-weight="bold">T</text>
+<path d="M408 124h12M436 124h-12" fill="none" stroke="#5B7F3A" stroke-width="2.4"/>
+<circle cx="422" cy="124" r="4" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<path d="M407 142h13" fill="none" stroke="#2F5D7C" stroke-width="3"/>
+<path d="M437 142h-15" fill="none" stroke="#B07A2A" stroke-width="3"/>
+<text x="422" y="78" text-anchor="middle" fill="#5B7F3A">peptide seen,</text>
+<text x="422" y="93" text-anchor="middle" fill="#B07A2A">CD40L on CD40</text>
+<text x="422" y="184" text-anchor="middle">helper T cell also gives</text>
+<text x="422" y="200" text-anchor="middle">cytokines such as IL-21</text>
+<path d="M494 122L522 88" fill="none" stroke="#2b2724" stroke-width="1.8"/>
+<path d="M522 88L520 96L515 91Z" fill="#2b2724" stroke="#2b2724" stroke-width="1"/>
+<path d="M494 142L522 166" fill="none" stroke="#2b2724" stroke-width="1.8"/>
+<path d="M522 166L514 164L519 159Z" fill="#2b2724" stroke="#2b2724" stroke-width="1"/>
+<rect x="526" y="56" width="146" height="50" rx="8" fill="#dfe8d3" stroke="#5B7F3A" stroke-width="1.6"/>
+<text x="599" y="77" text-anchor="middle">outside the follicle:</text>
+<text x="599" y="94" text-anchor="middle" fill="#5B7F3A" font-weight="bold">quick plasma cells</text>
+<rect x="526" y="122" width="146" height="82" rx="8" fill="#dfe8d3" stroke="#5B7F3A" stroke-width="1.6"/>
+<text x="599" y="141" text-anchor="middle">germinal centre:</text>
+<text x="599" y="159" text-anchor="middle" fill="#5B7F3A" font-weight="bold">memory B cells,</text>
+<text x="599" y="176" text-anchor="middle" fill="#5B7F3A" font-weight="bold">long-lived</text>
+<text x="599" y="193" text-anchor="middle" fill="#5B7F3A" font-weight="bold">plasma cells</text>
+<path d="M12 220H668" fill="none" stroke="#2b2724" stroke-width="0.8" stroke-dasharray="4 4"/>
+<text x="12" y="244" font-weight="bold" font-size="13">Without help (some polysaccharides)</text>
+<circle cx="130" cy="440" r="100" fill="#d3e0ea" stroke="#2F5D7C" stroke-width="2"/>
+<rect x="0" y="392" width="300" height="160" fill="white"/>
+<path d="M42 392H218" fill="none" stroke="#2F5D7C" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="130" y="380" text-anchor="middle" fill="#2F5D7C" font-weight="bold">B cell</text>
+<path d="M78 353v-8l-5 -8M78 345l5 -8" fill="none" stroke="#2F5D7C" stroke-width="2.2"/>
+<path d="M104 343v-8l-5 -8M104 335l5 -8" fill="none" stroke="#2F5D7C" stroke-width="2.2"/>
+<path d="M130 340v-8l-5 -8M130 332l5 -8" fill="none" stroke="#2F5D7C" stroke-width="2.2"/>
+<path d="M156 343v-8l-5 -8M156 335l5 -8" fill="none" stroke="#2F5D7C" stroke-width="2.2"/>
+<path d="M182 353v-8l-5 -8M182 345l5 -8" fill="none" stroke="#2F5D7C" stroke-width="2.2"/>
+<path d="M62 325Q130 300 198 325" fill="none" stroke="#8C3B2E" stroke-width="2"/>
+<rect x="73" y="323" width="10" height="10" rx="0" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1"/>
+<rect x="99" y="314" width="10" height="10" rx="0" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1"/>
+<rect x="125" y="311" width="10" height="10" rx="0" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1"/>
+<rect x="151" y="314" width="10" height="10" rx="0" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1"/>
+<rect x="177" y="323" width="10" height="10" rx="0" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1"/>
+<text x="130" y="276" text-anchor="middle" fill="#8C3B2E">one long molecule,</text>
+<text x="130" y="292" text-anchor="middle" fill="#8C3B2E">the same epitope many times</text>
+<path d="M232 362L262 362" fill="none" stroke="#2b2724" stroke-width="1.8"/>
+<path d="M262 362L255 365L255 359Z" fill="#2b2724" stroke="#2b2724" stroke-width="1"/>
+<text x="268" y="352">plasma cells</text>
+<text x="268" y="368">within days,</text>
+<text x="268" y="384">mostly IgM</text>
+<text x="392" y="244" font-weight="bold" font-size="13">Chance that 2 or more epitopes bind</text>
+<path d="M440 270V392H660" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M436 392H440" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="432" y="396" text-anchor="end">0</text>
+<path d="M436 331H440" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="432" y="335" text-anchor="end">0.5</text>
+<path d="M436 270H440" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="432" y="274" text-anchor="end">1</text>
+<path d="M447 392v4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="447" y="410" text-anchor="middle">1</text>
+<path d="M513 392v4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="513" y="410" text-anchor="middle">10</text>
+<path d="M587 392v4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="587" y="410" text-anchor="middle">20</text>
+<path d="M660 392v4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="660" y="410" text-anchor="middle">30</text>
+<text x="550" y="426" text-anchor="middle">epitopes on one antigen</text>
+<path d="M447 392L455 387L462 379L469 370L477 360L484 350L491 340L499 331L506 323L513 316L521 309L528 304L535 299L543 294L550 290L557 287L565 284L572 282L579 280L587 278L594 277L601 276L609 275L616 274L623 273L631 273L638 272L645 272L653 272L660 271" fill="none" stroke="#8C3B2E" stroke-width="2.2"/>
+<path d="M447 392L455 392L462 391L469 390L477 389L484 388L491 387L499 385L506 383L513 381L521 380L528 378L535 375L543 373L550 371L557 369L565 367L572 364L579 362L587 360L594 357L601 355L609 353L616 351L623 348L631 346L638 344L645 342L653 340L660 338" fill="none" stroke="#2F5D7C" stroke-width="2.2" stroke-dasharray="6 4"/>
+<circle cx="447" cy="392" r="3" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<circle cx="455" cy="387" r="3" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<circle cx="477" cy="360" r="3" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<circle cx="587" cy="278" r="3" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<text x="535" y="316" fill="#8C3B2E" font-size="11">each binds with</text>
+<text x="535" y="330" fill="#8C3B2E" font-size="11">chance 0.2</text>
+<text x="594" y="380" fill="#2F5D7C" font-size="11">chance 0.05</text>
+</svg>
