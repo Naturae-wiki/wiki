@@ -133,7 +133,7 @@ Potassium chloride has the same structure, with $a = 0.629\unit{nm}$. But $\math
 - **Adding intensities instead of amplitudes.** The sum over atoms comes first, then the square. Otherwise no peak could ever be missing.
 - **Believing that the intensities give the structure directly.** They give $|F_{hkl}|$. The phase of $F$ is lost, and with it a direct Fourier inversion to $\rho(\vec r)$. This is the **phase problem** of crystallography. If the $f_j$ are real, $F(-\vec q) = F(\vec q)^*$, so $hkl$ and $\bar h\bar k\bar l$ also have equal intensities whether or not the crystal has a centre of symmetry.
 - **Using $Z$ in place of $f$.** At the angles of the example the form factors are already well below $Z$.
-- **Using X-ray form factors for neutrons.** Neutrons are scattered by nuclei, and $f_j$ is replaced by a constant scattering length that differs irregularly between isotopes. Neutrons distinguish elements that X-rays confuse.
+- **Using X-ray form factors for neutrons.** Neutrons are scattered mainly by nuclei, and $f_j$ is replaced by a constant scattering length that differs irregularly between isotopes. Neutrons distinguish elements that X-rays confuse.
 - **Forgetting thermal motion.** Vibrations blur the atoms and multiply each $f_j$ by a factor $e^{-\langle(\vec q\cdot\vec u_j)^2\rangle/2}$, where $\vec u_j$ is the displacement of the atom. Peaks at large $q$ weaken but do not broaden.
 - **Confusing two meanings of the term.** For liquids, "structure factor" usually means the intensity per atom, $\langle|\sum_je^{-\mathrm i\vec q\cdot\vec r_j}|^2\rangle/N$, not an amplitude.
 

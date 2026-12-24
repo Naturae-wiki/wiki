@@ -58,7 +58,7 @@ and it keeps the value $\frac12\mu_nC_\text{ox}\frac ZLV_\text{ov}^2$ for larger
 
 The base is a p layer so thin that few electrons recombine while crossing it. At its emitter side the forward bias raises the electron density to $(n_i^2/N_B)\,e^{V_\text{BE}/V_T}$, as shown on the junction page. At its collector side the reverse-biased junction sweeps every arriving electron away, so the density there is nearly zero.
 
-Without recombination the diffusion current is the same at every depth, so the density falls linearly across the width $w_B$. The current density is $eD_B$ times the slope, which gives $J_C$. It does not depend on the collector voltage: the collector takes whatever the base delivers.
+Without recombination the diffusion current is the same at every depth, so the density falls linearly across the width $w_B$. The current density is $eD_B$ times the slope, which gives $J_C$. In this model it does not depend on the collector voltage: the collector takes whatever the base delivers. In a real transistor a larger collector voltage widens the depletion region, which shortens $w_B$, so the current rises slightly.
 
 The base current has another origin. The same forward bias injects holes from the base into the emitter. If they recombine at the far contact, at distance $w_E$, the same argument gives $J_B = eD_En_i^2\,e^{V_\text{BE}/V_T}/(N_Ew_E)$. The exponentials cancel in the ratio $\beta$. A high gain therefore needs an emitter doped much more heavily than the base, and a thin base.
 
@@ -110,4 +110,4 @@ The product $JV$ is largest at $0.50\unit V$ and $333\unit{A/m^2}$: $167\unit{W/
 
 ## Connections
 
-All the devices here rest on the [p-n junction](pn-junction.md) and on [doping](doping.md). The first working MOSFET was made at Bell Laboratories by Mohamed Atalla and Dawon Kahng, who invented it in 1959. *Heterostructures* improves LEDs, lasers and bipolar transistors by combining materials with different gaps. In the inversion layer of a MOSFET the electrons can move in only two dimensions when the layer is thin enough, which leads to the *two-dimensional electron gas*. The page on the [physics of energy](../../geophysics/climate-and-energy/physics-of-energy.md) places photovoltaic cells among other energy converters.
+All the devices here rest on the [p-n junction](pn-junction.md) and on [doping](doping.md). The first working MOSFET was made at Bell Laboratories by Mohamed Atalla and Dawon Kahng, who invented it in 1959 and demonstrated it in 1960. *Heterostructures* improves LEDs, lasers and bipolar transistors by combining materials with different gaps. In the inversion layer of a MOSFET the electrons can move in only two dimensions when the layer is thin enough, which leads to the *two-dimensional electron gas*. The page on the [physics of energy](../../geophysics/climate-and-energy/physics-of-energy.md) places photovoltaic cells among other energy converters.

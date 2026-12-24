@@ -31,7 +31,7 @@ generated_by: claude-opus-5-6
 reviews: []
 ---
 
-At the start of the nineteenth century, heat, electricity, magnetism and light were separate subjects, each explained by its own invisible fluid or medium. By its end they had been gathered into two great structures: thermodynamics, with a statistical theory of molecules beneath it, and the electromagnetic theory of light. Together with Newton's mechanics these form what we now call *classical physics*. The picture to keep in mind is of rivers joining. The most striking junction came from a laboratory measurement of electric charge that produced, unexpectedly, the speed of light. We can redo that argument here, and then look at the two places where the new structure refused to fit.
+At the start of the nineteenth century, heat, electricity, magnetism and light were separate subjects, each usually explained by its own invisible fluid, particles or medium. By its end they had been gathered into two great structures: thermodynamics, with a statistical theory of molecules beneath it, and the electromagnetic theory of light. Together with Newton's mechanics these form what we now call *classical physics*. The picture to keep in mind is of rivers joining. The most striking junction came from a laboratory measurement of electric charge that produced, unexpectedly, the speed of light. We can redo that argument here, and then look at the two places where the new structure refused to fit.
 
 ## The idea in words
 
@@ -93,7 +93,7 @@ $$
 \frac{310\,740 - 315\,000}{315\,000} = -0.0135
 $$
 
-An experiment without any light in it had given the speed of light to 1.4%. Maxwell concluded that light consists of waves in the same medium that causes electric and magnetic effects.
+An experiment without any light in it had reproduced Fizeau's speed of light to 1.4%. Maxwell concluded that light consists of waves in the same medium that causes electric and magnetic effects.
 
 Léon Foucault obtained $298\,000\unit{km/s}$ in 1862, and the comparison then gives $+4.3\%$. The modern values settle the matter: $k_\text{e} = 8.988\times10^9\unit{N\,m^2/C^2}$ and $k_\text{m} = 1.000\times10^{-7}\unit{N/A^2}$ give
 

@@ -84,7 +84,7 @@ The molar volume is $36.84\unit{cm^3}$, so $n=1.63\times10^{28}\unit{m^{-3}}$ an
 
 - **Degeneracy.** $\frac12\hbar k_Fv_F/k_\text B=1.8\unit K$ is the Fermi temperature. The ratio $T_c/T_F$ is $5\times10^{-4}$. The liquid is deep in the Fermi regime, and weak coupling is reasonable.
 - **Gap.** $\Delta_\text B=1.764\,k_\text BT_c=0.14\unit{\mu eV}$.
-- **Size of a pair.** $\hbar v_F/\pi\Delta_\text B=88\unit{nm}$, against a distance of $0.39\unit{nm}$ between atoms. The pairs overlap strongly. At the melting pressure, $34.4\unit{bar}$, where $T_c=2.49\unit{mK}$, the size falls to $18\unit{nm}$.
+- **Size of a pair.** $\hbar v_F/\pi\Delta_\text B=88\unit{nm}$, against a distance of $0.39\unit{nm}$ between atoms. The pairs overlap strongly. At the melting pressure, $34.3\unit{bar}$, where $T_c=2.49\unit{mK}$, the size falls to $18\unit{nm}$.
 - **Critical velocity.** By the criterion on the page on [helium-4](superfluid-helium-4.md), excitations can appear in the B phase only when it flows past a wall faster than about $\Delta_\text B/\hbar k_F=27\unit{mm/s}$. In helium-4 the limit set by rotons is $58\unit{m/s}$.
 - **Circulation.** The flowing unit is a pair, so the quantum of circulation in the B phase is $h/2m_3=6.6\times10^{-8}\unit{m^2/s}$, with $m_3$ the atomic mass.
 

@@ -107,7 +107,7 @@ The state $n = 1$ does not fit the series. It lies at $2.033\unit{eV}$, about $0
 
 When the attraction is strong and the bands are narrow, the electron and hole sit on the same atom or molecule, or on neighbouring ones. Such **Frenkel excitons** are found in molecular crystals such as anthracene and have binding energies of about $0.1$ to $1\unit{eV}$. The idea is due to Yakov Frenkel, who described in 1931 how the excitation of one atom can pass from site to site through a crystal. The hydrogen formula does not apply to them. Many real excitons lie between the two limits.
 
-In a sheet one atomic layer thick the field lines run partly outside the material, where the attraction is hardly screened. Binding energies there can reach about $0.5\unit{eV}$, and excitons dominate the optical spectrum even at room temperature.
+In a sheet one atomic layer thick the field lines run partly outside the material, where the attraction is hardly screened. Binding energies there can reach several tenths of an electronvolt, and excitons dominate the optical spectrum even at room temperature.
 
 ## Checks
 
@@ -122,7 +122,7 @@ In a sheet one atomic layer thick the field lines run partly outside the materia
 - **Reading the first absorption peak as the band gap.** It lies at $E_g-R$. The difference is small in gallium arsenide, but large in molecular crystals and atomically thin sheets.
 - **Placing exciton levels in the band diagram of one electron.** $E_n(\vec K)$ is the energy of a *pair*, not a state in the gap that an electron can occupy.
 - **Using the static $\varepsilon_r$ without thought.** It includes the response of the ions, which can follow only if $R$ is much smaller than the energy $\hbar\omega$ of the optical lattice vibrations. In gallium arsenide this is about $36\unit{meV}$, and the condition holds.
-- **Treating excitons as perfect bosons at any density.** They are pairs of fermions. When their spacing approaches $a_X$, about $4\times10^{23}\unit{m^{-3}}$ in gallium arsenide, screening and the exclusion principle break them up into an electron-hole plasma.
+- **Treating excitons as perfect bosons at any density.** They are pairs of fermions. As their density rises towards $1/a_X^3$, screening and the exclusion principle break them up into an electron-hole plasma. In gallium arsenide $1/a_X^3 = 4\times10^{23}\unit{m^{-3}}$, and experiments see the change at a density a few times lower.
 - **Expecting excitons in ordinary metals.** The mobile electrons screen the attraction, and bound pairs are generally suppressed.
 
 ## Connections

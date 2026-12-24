@@ -97,7 +97,7 @@ The mobilities have dropped out, and only the net count remains. This second res
 
 **A semiconductor.** A crystal with $10^{22}$ holes per cubic metre has $R_\text H=+6.2\times10^{-4}\unit{m^3/C}$, ten million times larger than copper. With the same thickness, only $1\unit{mA}$ and $0.5\unit T$, the voltage is $3.1\unit{mV}$. This is why sensors of magnetic field based on the Hall effect use semiconductors.
 
-**Counting electrons in metals.** The table compares quoted values with $-1/ne$ for $n$ equal to the density of valence electrons. The positive values were measured in single crystals at low temperature.
+**Counting electrons in metals.** The table compares quoted values with $-1/ne$ for $n$ equal to the density of valence electrons. The aluminium value was measured near $4\unit K$ in a strong field, the others by the conventional method.
 
 | metal | valence electrons per atom | $-1/ne$ ($10^{-11}\unit{m^3/C}$) | measured |
 |---|---|---|---|
@@ -106,7 +106,7 @@ The mobilities have dropped out, and only the net count remains. This second res
 | aluminium | $3$ | $-3.5$ | $+10.2$ |
 | beryllium | $2$ | $-2.5$ | $+24$ |
 
-For copper and silver the simple formula is right within about $30\%$. For aluminium it fails completely, sign included. Bands explain why. Aluminium has one atom per primitive cell and three valence electrons. Two fill the first band. The third is shared between the second and the third band: if the second has $p$ holes per atom and the third $n$ electrons, then $(2-p)+n=1$, so $p-n=1$. The strong-field formula with one net hole per atom gives $+10.4\times10^{-11}\unit{m^3/C}$, within $2\%$ of the measured value.
+For copper and silver the simple formula is right within about $30\%$. For aluminium it fails completely, sign included. Bands explain why. Aluminium has one atom per primitive cell and three valence electrons. Two fill the first band. The third is shared between the second and the third band: if the second has $p$ holes per atom and the third $n$ electrons, then $(2-p)+n=1$, so $p-n=1$. The strong-field formula with one net hole per atom gives $+10.4\times10^{-11}\unit{m^3/C}$, within $2\%$ of the measured value. In a weak field, at room temperature, the coefficient of aluminium is instead negative.
 
 Beryllium has an even number of electrons per cell, hence equal numbers of electrons and holes. No density can be read from its coefficient.
 
@@ -128,4 +128,4 @@ Beryllium has an even number of electrons per cell, hence equal numbers of elect
 
 ## Connections
 
-The effect is the first application of [semiclassical dynamics](semiclassical-electron-dynamics.md) with collisions, and the positive sign in some metals is direct evidence for [holes](metals-insulators-and-semiconductors.md). It is the standard way to find the result of *doping*. In a thin layer at low temperature and high field, $R_\text H/d$ takes values fixed by $h/e^2$: the *integer quantum Hall effect*. When $\omega_c\tau\gg1$ the magnetization oscillates too, as described in the *de Haas-van Alphen effect*.
+The effect is the first application of [semiclassical dynamics](semiclassical-electron-dynamics.md) with collisions, and the positive sign in some metals is direct evidence for [holes](metals-insulators-and-semiconductors.md). It is the standard way to find the result of *doping*. In a thin layer at low temperature and high field, the ratio $V_\text H/I$ takes values fixed by $h/e^2$: the *integer quantum Hall effect*. When $\omega_c\tau\gg1$ and the metal is cold, the magnetization oscillates with the field, as described in the *de Haas-van Alphen effect*.

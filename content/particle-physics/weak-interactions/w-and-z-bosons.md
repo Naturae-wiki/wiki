@@ -10,7 +10,7 @@ references:
     author: Wikipedia contributors
     url: https://en.wikipedia.org/wiki/W_and_Z_bosons
     license: CC-BY-SA-4.0
-    note: Checked the measured branching fractions of the W and the Z, the neutral currents seen by Gargamelle in 1973 and the 1983 discoveries.
+    note: Checked the neutral currents seen by Gargamelle in 1973 and the 1983 discoveries.
   - title: Memories from the W Boson Discovery
     author: Claudia-Elisabeth Wulz
     url: https://arxiv.org/abs/2307.02921
@@ -103,7 +103,7 @@ $N_c$ is 1 for leptons and 3 for quarks, which come in three colours. Gluon emis
 
 ## Worked example 1: the width of the W
 
-The formula gives $\Gamma(W\to e\nu)=227\unit{MeV}$. The $W$ can decay into three lepton pairs and into $u$ or $c$ with a lighter antiquark, two pairs in three colours. The top quark is too heavy. This makes $3+6\times1.038=9.2$ equal shares: a total of $2.09\unit{GeV}$, compatible with the measured $2.14\pm0.05\unit{GeV}$. Hadrons should take $67.5\,\%$; the measured fraction is $(67.60\pm0.27)\,\%$. The lifetime is $\hbar/\Gamma\approx3\times10^{-25}\unit{s}$.
+The formula gives $\Gamma(W\to e\nu)=227\unit{MeV}$. The $W$ can decay into three lepton pairs and into $u$ or $c$ with a lighter antiquark, two pairs in three colours. The top quark is too heavy. This makes $3+6\times1.038=9.2$ equal shares: a total of $2.09\unit{GeV}$, compatible with the measured $2.14\pm0.05\unit{GeV}$. Hadrons should take $67.5\,\%$; the measured fraction is $(67.41\pm0.27)\,\%$. The lifetime is $\hbar/\Gamma\approx3\times10^{-25}\unit{s}$.
 
 ## Worked example 2: counting neutrinos
 

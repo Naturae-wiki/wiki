@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 320" width="680" height="320" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<g fill="none" stroke="#2b2724">
+<path d="M58 32V280M58 280.0h-4M58 227.8h-4M58 175.7h-4M58 123.5h-4M58 71.3h-4"/>
+<path d="M76 229.3h72" stroke-width="2.4"/>
+<path d="M150 229.3L196 279.7" stroke-dasharray="2 4"/>
+<path d="M198 279.7h80" stroke="#8C3B2E" stroke-width="2.4"/>
+<path d="M150 229.3L196 173.6" stroke-dasharray="2 4"/>
+<path d="M198 173.6h80" stroke="#2F5D7C" stroke-width="2.4"/>
+<path d="M150 229.3L196 54.1" stroke-dasharray="2 4"/>
+<path d="M198 54.1h80" stroke="#5B7F3A" stroke-width="2.4"/>
+<path d="M354 279.7L440 86.7M354 279.7L440 266.0" stroke-dasharray="2 4"/>
+<path d="M444 266.0h84" stroke="#8C3B2E" stroke-width="2.4"/>
+<path d="M444 198.2h84" stroke="#8C3B2E" stroke-width="2.4"/>
+<path d="M444 86.7h84" stroke="#8C3B2E" stroke-width="2.4"/>
+<path d="M540 206.2h36" stroke="#2b2724" stroke-dasharray="4 3" stroke-width="2"/>
+</g>
+<g text-anchor="end">
+<text x="51" y="284.0">0</text>
+<text x="51" y="231.8">5000</text>
+<text x="51" y="179.7">10000</text>
+<text x="51" y="127.5">15000</text>
+<text x="51" y="75.3">20000</text>
+</g>
+<text x="10" y="18">energy (cm⁻¹)</text>
+<text x="76" y="247.3">2p² (15)</text>
+<text x="286" y="283.7" fill="#8C3B2E">³P  (9)</text>
+<text x="286" y="177.6" fill="#2F5D7C">¹D  (5)</text>
+<text x="286" y="58.1" fill="#5B7F3A">¹S  (1)</text>
+<text x="112" y="306" text-anchor="middle">central field</text><text x="238" y="306" text-anchor="middle">+ repulsion</text><text x="486" y="306" text-anchor="middle">+ magnetic interactions</text>
+<text x="444" y="58.7">³P magnified</text>
+<text x="448" y="260.0"><tspan font-style="italic">J</tspan> = 0</text><text x="526" y="260.0" text-anchor="end">0.0</text>
+<text x="448" y="192.2"><tspan font-style="italic">J</tspan> = 1</text><text x="526" y="192.2" text-anchor="end">16.4</text>
+<text x="448" y="80.7"><tspan font-style="italic">J</tspan> = 2</text><text x="526" y="80.7" text-anchor="end">43.4</text>
+<text x="582" y="210.2"><tspan font-style="italic">J</tspan> = 1 by the</text><text x="582" y="225.2">interval rule</text>
+</svg>

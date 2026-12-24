@@ -86,7 +86,7 @@ $$
 R_T=\frac X{\sinh X},\qquad X=\frac{2\pi^2k_\text BT}{\hbar\omega_c}=14.7\,\frac{m_c}{m_e}\,\frac{T}{B}
 $$
 
-with $T$ in kelvin and $B$ in tesla in the last form. Here $\omega_c=eB/m_c$, with $m_c$ the cyclotron mass of the orbit. Collisions, with mean time $\tau$, blur the levels and give another factor, $R_D=e^{-\pi/\omega_c\tau}$. These factors belong to the theory of Ilya Lifshitz and Arnold Kosevich (1954).
+with $T$ in kelvin and $B$ in tesla in the last form. Here $\omega_c=eB/m_c$, with $m_c$ the cyclotron mass of the orbit. Collisions, with mean time $\tau$, blur the levels and give another factor, $R_D=e^{-\pi/\omega_c\tau}$. The thermal factor belongs to the theory of Ilya Lifshitz and Arnold Kosevich (1954); the collision factor is due to Robert Dingle (1952).
 
 So one experiment gives three things: the frequency gives an area, the dependence of the amplitude on temperature gives a mass, and its dependence on field gives a collision time.
 
@@ -112,7 +112,7 @@ So one experiment gives three things: the frequency gives an area, the dependenc
 - **Reading $F$ as a volume or a density.** It is an area perpendicular to the field. The surface is reconstructed by rotating the crystal and repeating the measurement.
 - **Expecting to see where in $\vec k$-space the orbit lies, or whether it holds electrons or holes.** The frequency alone does not say. The Hall effect or a band calculation is needed.
 - **Forgetting spin.** The two spin directions have ladders shifted in energy. Their sum multiplies the amplitude by a factor that can even vanish for some orbits.
-- **Applying it to open orbits.** They are not periodic in $\vec k$-space and give no such oscillations.
+- **Applying it to open orbits.** They never close, so they enclose no area, their energies are not quantized in this way, and they give no such oscillations.
 
 The theory assumes that the field does not make electrons jump between neighbouring orbits across small gaps. In strong fields this *magnetic breakdown* occurs and adds new frequencies.
 

@@ -109,7 +109,7 @@ At $300\unit K$, $k_\text{B}T = 0.02585\unit{eV}$. To see the effect of the gap 
 
 Diamond's gap is five times that of silicon, and its density is lower by more than $36$ powers of ten. In silicon there is one conduction electron for every $5\times10^{12}$ atoms. In a pure diamond the size of the Earth, the formula would give about three. For comparison, copper has $8.5\times10^{28}\unit{m^{-3}}$ conduction electrons.
 
-**Real masses.** For silicon, counting its six equivalent minima, $m_n = 1.06\,m_e$. With $m_p = 0.59\,m_e$ the result is $7\times10^{15}\unit{m^{-3}}$, close to the accepted value of about $1\times10^{16}\unit{m^{-3}}$. In gallium arsenide the conduction electrons are light, $0.067\,m_e$, and $n_i$ is about ten times lower than in the table.
+**Real masses.** For silicon, counting its six equivalent minima, $m_n = 1.06\,m_e$. With $m_p = 0.59\,m_e$ (both measured at low temperature) the result is $7\times10^{15}\unit{m^{-3}}$, close to the accepted value of about $1\times10^{16}\unit{m^{-3}}$. In gallium arsenide the conduction electrons are light, $0.067\,m_e$, and the holes have about $0.5\,m_e$, so $n_i$ is about thirteen times lower than in the table.
 
 **Temperature.** Warming silicon from $300$ to $310\unit K$ multiplies $n_i$ by $2.1$. This assumes a constant gap; real gaps shrink slightly on heating.
 

@@ -30,7 +30,7 @@ Because the components do not commute, a state cannot in general have definite v
 
 The picture to keep in mind is a finite ladder. For a given length, the possible values of the $z$ component form equally spaced rungs. Two operators move the state up and down by one rung. The $z$ component cannot exceed the length, so the ladder must stop at the top and, by symmetry, at the bottom. A ladder with whole steps that is symmetric about zero can have a rung at zero or can straddle it. These two options are the integer and half-integer values of $j$.
 
-![Allowed values of the z component for j from 0 to 2. Each column has 2j + 1 rungs, solid for integer j and dashed for half-integer j; arrows carry the factor produced by the raising operator, and triangles mark the length of the angular momentum, always beyond the outermost rung](../../../figures/quantum-mechanics/angular-momentum/angular-momentum-ladders.svg)
+![Allowed values of the z component for j from 0 to 2. Each column has 2j + 1 rungs, solid for integer j and dashed for half-integer j; arrows carry the factor produced by the raising operator, and triangles mark the length of the angular momentum, beyond the outermost rung whenever j is not zero](../../../figures/quantum-mechanics/angular-momentum/angular-momentum-ladders.svg)
 
 ## Precise statement
 

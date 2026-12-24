@@ -93,7 +93,7 @@ Use the magnet alloy of the previous pages: $\lambda=240\unit{nm}$, $\xi=5.5\uni
 - **Pinning.** Suppose the wire must carry $J=3\times10^9\unit{A/m^2}$ at $5\unit T$. Each vortex feels $J\Phi_0=6.2\times10^{-6}\unit{N/m}$, and defects must supply $F_p=JB=1.5\times10^{10}\unit{N/m^3}$.
 - **Without pinning.** Take $\rho_n=6\times10^{-7}\unit{\Omega\,m}$, a value assumed for a concentrated alloy. Then $\rho_\text{ff}=2.7\times10^{-7}\unit{\Omega\,m}$, some sixteen times the resistivity of copper at room temperature. The heat released would be $\rho_\text{ff}J^2=2.5\times10^{12}\unit{W/m^3}$, or $2.5\unit{kW}$ in every cubic millimetre.
 
-An unpinned type-II superconductor is therefore useless as a wire, however high its $B_{c2}$.
+In a field above $B_{c1}$, an unpinned type-II superconductor is therefore useless as a wire, however high its $B_{c2}$.
 
 ## Checks
 

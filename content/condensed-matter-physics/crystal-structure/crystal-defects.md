@@ -66,7 +66,7 @@ $$
 \frac nN = e^{1.5}\,e^{-1.17/0.1162} = 4.48\times4.23\times10^{-5} = 1.9\times10^{-4},
 $$
 
-the measured value: about one site in five thousand is empty. At $1000\unit{K}$ the formula gives $5.7\times10^{-6}$, and at $300\unit{K}$ only $10^{-19}$. The uncertainty of $0.11\unit{eV}$ matters more as $T$ falls: at $300\unit{K}$ it changes the result by a factor of about 70 either way, so the last figure is only a rough indication. It is also never reached in practice: at room temperature vacancies in copper hardly move, and a cooled sample keeps many more than the equilibrium number.
+the measured value: about one site in five thousand is empty. At $1000\unit{K}$ the formula gives $5.7\times10^{-6}$, and at $300\unit{K}$ only $10^{-19}$. The uncertainty of $0.11\unit{eV}$ matters more as $T$ falls: at $300\unit{K}$ it changes the result by a factor of about 70 either way, so the last figure is only a rough indication. It is also hard to reach in practice: vacancies are removed mainly by migrating to surfaces, grain boundaries and dislocations, which takes longer as the metal cools, so a quickly cooled sample keeps many more than the equilibrium number.
 
 ## Dislocations and the Burgers vector
 

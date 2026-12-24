@@ -82,7 +82,7 @@ The molecule CN emits violet light in flames, electric arcs and comets, in trans
 | X | $0$ | $2068.6$ | $13.09$ | $1.8997$ | $0.0174$ |
 | B | $25\,752.0$ | $2163.9$ | $20.2$ | $1.9730$ | $0.023$ |
 
-**Origin of the 0–0 band.** The zero-point terms are $1081.95-5.05=1076.90$ for B and $1034.30-3.27=1031.02$ for X. Therefore $\tilde\nu_0=25\,752.0+1076.9-1031.0=25\,797.9\unit{cm^{-1}}$, or $387.63\unit{nm}$.
+**Origin of the 0–0 band.** The zero-point terms are $1081.95-5.05=1076.90$ for B and $1034.30-3.27=1031.03$ for X. Therefore $\tilde\nu_0=25\,752.0+1076.9-1031.0=25\,797.9\unit{cm^{-1}}$, or $387.63\unit{nm}$.
 
 **Head.** With $\tilde B'=1.973-0.0115=1.9615$ and $\tilde B''=1.8997-0.0087=1.8910$, the formulas give $m_h=-27.3$ and $\tilde\nu_h-\tilde\nu_0=-(3.8525)^2/(4\times0.0705)=-52.6\unit{cm^{-1}}$. The head is formed by the lines around $J=27$, at $25\,745.2\unit{cm^{-1}}$. This is $388.42\unit{nm}$ in vacuum and $388.31\unit{nm}$ in air. The band edge is observed at $388.3\unit{nm}$.
 
@@ -100,7 +100,7 @@ After absorption, an excited molecule may return with $\Delta S=0$ by **fluoresc
 
 ## Checks
 
-- **Sizes.** For CN the three scales are $25\,752$, $2069$ and $1.9\unit{cm^{-1}}$, that is $3.19\unit{eV}$, $0.256\unit{eV}$ and $0.24\unit{meV}$, in the order expected from the masses.
+- **Sizes.** For CN the three scales are $25\,752$, $2068.6$ and $1.9\unit{cm^{-1}}$, that is $3.19\unit{eV}$, $0.256\unit{eV}$ and $0.24\unit{meV}$, in the order expected from the masses.
 - **Equal bonds.** For $\tilde B'\to\tilde B''$ the head moves to infinite $m$. No head is then seen, as in pure rotational spectra.
 - **Link with infrared bands.** If both states are vibrational levels of the same curve, with $\tilde B'=\tilde B_1$ and $\tilde B''=\tilde B_0$, the formula in $m$ reproduces the P and R branches of the vibrational spectrum.
 

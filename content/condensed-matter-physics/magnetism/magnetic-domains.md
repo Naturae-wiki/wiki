@@ -106,7 +106,7 @@ These are estimates. In particular, $K$ is smaller than $K_\text d$ here, so the
 
 Apply a field $H$ along the easy axis. Moving a wall by $\dd x$ reverses a layer of that thickness and gains the energy $2\mu_0M_\text sH\,\dd x$ per unit area. So the field presses on the wall with a pressure $2\mu_0M_\text sH$, and favourable domains grow.
 
-In a perfect crystal an infinitely weak field would do. In a real one the wall energy depends on position, because impurities, grain boundaries and strains make $A$ and $K$ vary. The wall sits in a minimum of $\sigma(x)$ and leaves it only when
+In a perfect crystal an infinitely weak field would be enough to set the wall in motion, until the growing stray field stopped it. In a real one the wall energy depends on position, because impurities, grain boundaries and strains make $A$ and $K$ vary. The wall sits in a minimum of $\sigma(x)$ and leaves it only when
 
 $$
 2\mu_0M_\text sH>\left(\frac{\dd\sigma}{\dd x}\right)_\text{max}

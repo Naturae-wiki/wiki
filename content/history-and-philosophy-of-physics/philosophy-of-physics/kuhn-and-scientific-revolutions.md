@@ -15,7 +15,7 @@ references:
     author: "Galina Weinstein"
     url: "https://arxiv.org/abs/2201.00807"
     license: "CC-BY-4.0"
-    note: "Checked the date of Einstein's paper on the perihelion of Mercury, 18 November 1915, and its result of 43 seconds of arc per century."
+    note: "Checked the date of Einstein's paper on the perihelion of Mercury, 18 November 1915, its result of 43 seconds of arc per century, and his hope of 1907 to explain Mercury."
   - title: "Vulcan (hypothetical planet)"
     author: "Wikipedia contributors"
     url: "https://en.wikipedia.org/wiki/Vulcan_(hypothetical_planet)"
@@ -64,7 +64,7 @@ In 1859 Le Verrier reported a second irregularity. The point of Mercury's orbit 
 
 **Response 1: add a body.** Le Verrier repeated the winning move and supposed a planet inside Mercury's orbit, which was called Vulcan. It was never found.
 
-**Response 2: adjust the law.** Later in the century the astronomer Hall proposed changing the exponent of Newton's law a little, from $2$ to $2+\delta$. We can compute what this needs.
+**Response 2: adjust the law.** In 1894 the astronomer Asaph Hall proposed changing the exponent of Newton's law a little, from $2$ to $2+\delta$. We can compute what this needs.
 
 Use the angle $\phi$ around the Sun as the variable and $u = 1/r$, the inverse of the distance. For a body of unit mass with angular momentum $\ell$, attracted by a force $f(u)$, the orbit obeys
 
@@ -130,9 +130,9 @@ If the same exponent governs the Earth's attraction, the Moon, with $1337$ orbit
 
 **For.** The anomaly was known for more than fifty years, and Newton's theory was not abandoned because of it. The first two responses try to save the framework, as Kuhn would expect. The new theory also changed the meaning of the terms: gravitation is no longer a force between bodies but a property of spacetime.
 
-**Against.** The rivals did share a standard, the $43''$, and astronomers of every persuasion could compute it. Nor did a widespread crisis over Mercury prepare the change. Einstein was led to his theory mainly by the principle of relativity and the equality of inertial and gravitational mass, and then used Mercury as a test.
+**Against.** The rivals did share a standard, the $43''$, and astronomers of every persuasion could compute it. Nor did a widespread crisis over Mercury prepare the change. Einstein was led to his theory mainly by the principle of relativity and the equality of inertial and gravitational mass, although he had hoped since 1907 that it would also explain Mercury's orbit.
 
-Imre Lakatos proposed a middle way. A *research programme* has a hard core that its supporters protect and a belt of auxiliary hypotheses that they adjust. The programme progresses if the adjustments predict new facts, as Neptune did, and degenerates if they only patch old failures, as Vulcan did.
+Imre Lakatos proposed a middle way. A *research programme* has a hard core that its supporters protect and a belt of auxiliary hypotheses that they adjust. The programme progresses if the adjustments predict new facts and some of these are confirmed, as with Neptune. It degenerates if they only patch old failures. Vulcan was a real prediction too, but it was never confirmed, and a change of exponent fitted to Mercury alone is close to a mere patch.
 
 ## Checks and limits
 

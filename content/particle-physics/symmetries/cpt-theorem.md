@@ -74,7 +74,7 @@ The sign is the tensor rule for reversing all four axes. The following table sho
 | axial current | $+,+$ | $-,+$ | $+,-$ | $-,-$ |
 | derivative $\partial_\mu$ | $+,+$ | $+,-$ | $-,+$ | $-,-$ |
 
-The vector current is familiar: its components are the charge density and the electric current. Charge density changes sign under $C$ only, current under all three. The space part of the axial current is a density of spin, unchanged by $C$ and $P$ and reversed by $T$. In each separate column vector and axial currents behave differently, but in the last one they agree.
+The vector current is familiar: its components are the charge density and the electric current. Charge density changes sign under $C$ only, current under all three. The space part of the axial current is a density of spin, unchanged by $C$ and $P$ and reversed by $T$. Under $C$ and under $P$ the vector and axial currents behave differently, but in the last column they agree.
 
 Now use the three assumptions.
 

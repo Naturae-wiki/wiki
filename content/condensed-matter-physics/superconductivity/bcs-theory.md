@@ -27,7 +27,7 @@ A metal contains electrons that repel each other, and yet below a critical tempe
 
 **Why a weak attraction is enough.** Two particles alone in space, in three dimensions, bind only if their attraction exceeds a minimum strength. Electrons in a metal are different. The states below the Fermi energy are occupied, so the two electrons must use states at the edge of the Fermi sphere, where many states of nearly equal energy are available. With such a choice, any attraction binds them.
 
-**Why there is a gap.** All pairs use the same states near the Fermi surface, and each pair profits from the presence of the others. Breaking one pair removes two electrons from this cooperation. That has a minimum cost, and at low temperature nothing in the metal can pay it.
+**Why there is a gap.** All pairs use the same states near the Fermi surface, and each pair profits from the presence of the others. Breaking one pair removes two electrons from this cooperation. That has a minimum cost, and at low temperature almost nothing in the metal can pay it.
 
 ![Left: energy needed to add one excitation (solid) against electron energy; it never falls below the gap, unlike in the normal metal (dotted). The probability that a pair state is filled (dashed) falls smoothly from one to zero. Right: gap (solid) and specific heat (dashed) against temperature; the specific heat jumps at the critical temperature to the normal line (dotted)](../../../figures/condensed-matter-physics/superconductivity/bcs-gap-and-spectrum.svg)
 

@@ -80,7 +80,7 @@ $$
 |g_\pm|^2=\tfrac14\left[e^{-\Gamma_1t}+e^{-\Gamma_2t}\pm2e^{-\Gamma t}\cos(\Delta m\,t)\right],\qquad\Gamma=\tfrac12(\Gamma_1+\Gamma_2),
 $$
 
-with an extra factor $|q/p|^2$ in the second case. If the two rates are equal, these become $\frac12e^{-\Gamma t}(1\pm\cos\Delta m\,t)$. Integrating over all times, the fraction of mesons that decay with the opposite flavor (for $|q/p|=1$) is
+with an extra factor $|q/p|^2$ in the second case. If the two rates are equal, these become $\frac12e^{-\Gamma t}(1\pm\cos\Delta m\,t)$. Some decays reveal the flavor at the moment of decay, for example those into a charged lepton, a neutrino and a hadron. Integrating over all times, the fraction of these that show the opposite flavor (for $|q/p|=1$) is
 
 $$
 \chi=\frac{x^2+y^2}{2(1+x^2)} .
@@ -124,7 +124,7 @@ $$
 \propto e^{-\Gamma t}\left|\cos\frac{\Delta m\,t}2+\mathrm i\lambda_f\sin\frac{\Delta m\,t}2\right|^2=e^{-\Gamma t}\left[1-\mathrm{Im}\lambda_f\sin(\Delta m\,t)\right],\qquad\lambda_f=\frac qp\,\frac{\bar A}A,
 $$
 
-where the last step uses $|\lambda_f|=1$. For an initial $\bar B^0$ the sign of the sine is reversed. The mixing goes through a loop with top quarks, so $q/p=V_{tb}^*V_{td}/(V_{tb}V_{td}^*)=e^{-2\mathrm i\beta}$ in the usual phase convention. The decay involves $V_{cb}$ and $V_{cs}$, which are real there, and $\bar A/A=-1$ because $J/\psi K_S^0$ has $CP=-1$. Then $\lambda_f=-e^{-2\mathrm i\beta}$ and
+where the last step uses $|\lambda_f|=1$. For an initial $\bar B^0$ the sign of the sine is reversed. The mixing goes through a loop with top quarks, so $q/p=V_{tb}^*V_{td}/(V_{tb}V_{td}^*)=e^{-2\mathrm i\beta}$ in the usual phase convention. The decay involves $V_{cb}$ and $V_{cs}$, which are real there, and $\bar A/A=-1$ because $J/\psi K_S^0$ has $CP=-1$ (with $CP|B^0\rangle=|\bar B^0\rangle$, as for the kaons). Then $\lambda_f=-e^{-2\mathrm i\beta}$ and
 
 $$
 \frac{\Gamma(\bar B^0\to f)-\Gamma(B^0\to f)}{\Gamma(\bar B^0\to f)+\Gamma(B^0\to f)}=\sin2\beta\,\sin(\Delta m\,t) .

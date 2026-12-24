@@ -141,4 +141,4 @@ Mean-field theory with the same constants requires $(12J_1+6J_2)S/k_\text{B} = 5
 
 ## Connections
 
-The page corrects the low-temperature part of [ferromagnetism and antiferromagnetism](ferromagnetism-and-antiferromagnetism.md), starting from the exact ground state of the [Heisenberg model](heisenberg-and-ising-models.md). The method follows that of *phonons*, and the integral is the one met in *Bose–Einstein condensation*. The stiffness that sets the cost of a slow twist also fixes the thickness of the walls between *magnetic domains*.
+The page corrects the low-temperature part of [ferromagnetism and antiferromagnetism](ferromagnetism-and-antiferromagnetism.md), starting from the exact ground state of the [Heisenberg model](heisenberg-and-ising-models.md). The method follows that of *phonons*, and the integral is the one met in *Bose–Einstein condensation*. The stiffness that sets the cost of a slow twist also determines, together with the anisotropy, the thickness of the walls between *magnetic domains*.

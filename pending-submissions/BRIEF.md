@@ -75,3 +75,11 @@ A measured value you cannot confirm anywhere must be marked in the note as "from
 8. History: who was first, "reply to", dates. Check each.
 9. Rounding: last digit, and values repeated in caption, alt text and figure label.
 10. Field values quoted at the wrong place or for the wrong conditions.
+
+## Gauge-theory conventions (new pages)
+Metric (+,-,-,-). D_mu = d_mu + i q A_mu (electron: q = -e, e > 0), so L = psibar(i Dslash - m)psi - F^2/4 and the vertex is -i q gamma^mu.
+Non-abelian: D_mu = d_mu + i g A^a_mu T^a, Tr(T^a T^b) = delta^{ab}/2, F^a = dA^a - dA^a - g f^{abc} A^b A^c, quark-gluon vertex -i g gamma^mu T^a.
+Higgs: V = -mu^2 |phi|^2 + lambda |phi|^4, <phi> = v/sqrt2, v = 246 GeV, m_h^2 = 2 lambda v^2. Dimensional regularization: d = 4 - 2 eps, MSbar.
+beta(g) = mu dg/dmu. Say the convention on the page where a sign depends on it; if an existing page states another one, follow that page and report it.
+Pages of a neighbouring topic may be being written at this moment by another agent: do not edit them; if a file you need is missing, write from the outline's description and put its name in italics unless it is a prerequisite.
+Pages helium-atom, electric-dipole-transitions, exact-diagonalization, high-performance-computing, machine-learning-for-physics and particle-physics dark-matter are in the tree but belong to another thread and are not on main yet: read them, match them, never edit them; link to them only from pages that have them as (transitive) prerequisite.

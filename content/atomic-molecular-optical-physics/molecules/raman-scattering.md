@@ -20,7 +20,7 @@ Send a beam of green laser light through a clear liquid or gas and look at it fr
 
 ## The idea in words
 
-An electric field displaces the electrons of a molecule and induces in it a small dipole. The dipole oscillates with the light and radiates in all directions: this is ordinary, or **Rayleigh**, scattering. How easily the electrons are displaced is measured by the *polarizability*. If the molecule vibrates, its polarizability changes a little in the rhythm of the vibration. The induced dipole is then modulated, like the amplitude of a radio signal, and a modulated oscillation contains two extra frequencies, one below and one above the original.
+An electric field displaces the electrons of a molecule and induces in it a small dipole. The dipole oscillates with the light and radiates, to the sides as well as forwards: this is ordinary, or **Rayleigh**, scattering. How easily the electrons are displaced is measured by the *polarizability*. If the molecule vibrates, its polarizability changes a little in the rhythm of the vibration. The induced dipole is then modulated, like the amplitude of a radio signal, and a modulated oscillation contains two extra frequencies, one below and one above the original.
 
 In terms of photons, a photon of the beam is replaced by another with less energy, the difference being left in the molecule. This is **Stokes** scattering. If the molecule already had vibrational energy, it may give it to the photon, which leaves with more. This is **anti-Stokes** scattering.
 

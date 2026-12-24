@@ -117,7 +117,7 @@ $$
 0.94803+0.05147+0.00001=0.9995 ,
 $$
 
-with an uncertainty of about $0.001$: the row is complete. Another determination, from $K\to\pi\ell\nu$, gives a smaller value, $|V_{us}|=0.2233\pm0.0006$, and a sum of $0.9979\pm0.0007$. This tension of about three standard deviations is under study. The matrix of fitted values printed above cannot be used for such a test, because its rows add to 1 by construction.
+with an uncertainty of about $0.001$: the row is complete within the errors. Another determination, from $K\to\pi\ell\nu$, gives a smaller value, $|V_{us}|=0.2233\pm0.0006$, and a sum of $0.9979\pm0.0007$. This tension of about three standard deviations is under study. The matrix of fitted values printed above cannot be used for such a test, because its rows add to 1 by construction.
 
 ## Checks
 

@@ -93,7 +93,7 @@ $$
 | 4 | 142.0 | 0.103 | 0.120 |
 | 5 | 139.4 | 0.044 | 0.072 |
 
-The strongest band is $v'=2$. The vertical line agrees: at $R=0.1128\unit{nm}$ the upper Morse curve lies $3650\unit{cm^{-1}}$ above its minimum, and the level $v'=2$ is at $3674\unit{cm^{-1}}$.
+The strongest band is $v'=2$. The vertical line agrees: at $R=0.1128\unit{nm}$ the upper Morse curve lies about $3650\unit{cm^{-1}}$ above its minimum, and the level $v'=2$ is at $3674\unit{cm^{-1}}$.
 
 **A contrasting case.** In the violet system of CN the bond changes by only $0.0022\unit{nm}$. The same calculation gives $0.91$ for the 0–0 band and $0.08$ for its neighbour: almost no vibration is excited.
 

@@ -115,7 +115,7 @@ Take the magnet alloy of the [Ginzburg-Landau page](ginzburg-landau-theory.md), 
 
 ## Common mistakes and limits
 
-- **Picturing an empty hole.** The core contains electrons like the rest of the metal, in a nearly normal state. Its edge is gradual: $|\psi|$ reaches half its full value at about $0.9\,\xi$.
+- **Picturing an empty hole.** The core contains electrons like the rest of the metal, in a nearly normal state. Its edge is gradual: $|\psi|$ reaches half its full value at about $0.9\,\xi$ for $\kappa=5$ and $0.95\,\xi$ for $\kappa=44$.
 - **Letting the current grow as $1/r$ to the axis.** Its density there is zero, because $|\psi|^2$ vanishes faster than the velocity grows.
 - **Expecting one flux quantum in any geometry.** The argument needs a path on which $\vec J=0$. Near a surface, or in a sample no wider than $\lambda$, a vortex carries less than $\Phi_0$.
 - **Using the $K_0$ formula in the core.** It diverges logarithmically at $r=0$, while the true field is finite.

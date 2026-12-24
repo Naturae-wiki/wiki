@@ -90,7 +90,7 @@ $$
 
 Measured conductivities often fall somewhat faster.
 
-**Intermediate temperature.** For an umklapp merger, $\vec k_1+\vec k_2$ must leave the first Brillouin zone, so at least one of the two vectors must reach half-way to its boundary. Such a phonon has an energy of the order of half the maximum, $\tfrac12k_\text{B}\theta_\text{D}$, where $\theta_\text{D}$ is the Debye temperature of the [heat capacity](lattice-heat-capacity.md). Their number falls as $e^{-\theta_\text{D}/bT}$, with $b$ about $2$ to $3$. On cooling, the umklapp rate collapses and $\kappa$ rises steeply. The rise ends when defects or the surface take over. A defect much smaller than the wavelength scatters lattice waves at a rate proportional to $\omega^4$, as small particles scatter light, so it stops fast phonons and lets slow ones pass.
+**Intermediate temperature.** For an umklapp merger, $\vec k_1+\vec k_2$ must leave the first Brillouin zone, so at least one of the two vectors must reach half-way to its boundary. Such a phonon has an energy of the order of half the maximum, $\tfrac12k_\text{B}\theta_\text{D}$, where $\theta_\text{D}$ is the Debye temperature of the [heat capacity](lattice-heat-capacity.md). Their number falls as $e^{-\theta_\text{D}/bT}$, with $b$ about $2$ to $3$. On cooling, the umklapp rate collapses and $\kappa$ rises steeply. The rise ends when defects or the surface take over. A defect much smaller than the wavelength scatters lattice waves at a rate proportional to $\omega^4$, as small particles scatter light, so it stops phonons of high frequency and lets those of low frequency pass.
 
 **Low temperature.** Only long waves remain. Defects and umklapp hardly affect them, and $\ell$ is limited by the width $D$ of the sample if its surface scatters phonons in all directions. Then
 
@@ -110,7 +110,7 @@ $$
 \ell = \frac{3\kappa}{Cv} = \frac{3\times148}{8.98\times10^5\times5883} = 8.4\times10^{-8}\unit m ,
 $$
 
-or $84\unit{nm}$, some $360$ interatomic distances. This is an average. Slow phonons go much farther than fast ones, so a film of silicon conducts less well than a block even when it is thicker than $84\unit{nm}$.
+or $84\unit{nm}$, some $360$ interatomic distances. This is an average. Phonons of low frequency go much farther than those of high frequency, so a film of silicon conducts less well than a block even when it is thicker than $84\unit{nm}$.
 
 **At $2\unit K$.** In a rod of width $D = 5\unit{mm}$, $C = 4.81\unit{J/(m^3\,K)}$ and $\kappa\approx\tfrac13\times4.81\times5883\times0.005 = 47\unit{W/(m\,K)}$. The heat capacity is $190{,}000$ times smaller than at room temperature, yet the conductivity is only $3$ times smaller, because the free path is $60{,}000$ times longer.
 
@@ -131,7 +131,7 @@ In the model the maximum for the $5\unit{mm}$ rod is about $7\times10^3\unit{W/(
 ## Common mistakes and limits
 
 - **Saying that heat travels at the speed of sound.** Each phonon does, but the energy diffuses. The time to cross a length $L$ grows as $L^2$ once $L\gg\ell$.
-- **Counting all phonon collisions as resistance.** Normal processes have no direct effect. They matter indirectly, by moving energy from slow phonons to fast ones that are more easily stopped. Adding their rate to $1/\tau$ as if they were umklapp gives too low a conductivity.
+- **Counting all phonon collisions as resistance.** Normal processes have no direct effect. They matter indirectly, by moving energy from phonons of low frequency to those of high frequency, which are more easily stopped. Adding their rate to $1/\tau$ as if they were umklapp gives too low a conductivity.
 - **Assuming that good heat conductors are metals.** In metals electrons carry most of the heat. Yet diamond, an insulator, conducts heat better than copper at room temperature: its light atoms and stiff bonds give a high speed of sound and a high $\theta_\text{D}$, so umklapp processes are rare.
 - **Using a mean free path shorter than the distance between atoms.** The picture of a gas of phonons then fails. This happens in glasses, whose conductivity is low and *increases* with temperature.
 - **Taking $\tau$ as exact.** The relaxation time replaces a system of coupled equations, one for each mode. Precise work solves these with computed interatomic forces.

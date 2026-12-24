@@ -16,7 +16,7 @@ generated_by: claude-opus-5-6
 reviews: []
 ---
 
-[Deep inelastic scattering](deep-inelastic-scattering.md) shows that an energetic electron bounces off point-like objects inside the proton. The **parton model** turns this observation into a method. It describes a fast proton as a stream of independent constituents, the **partons**, each carrying a share of the momentum. Richard Feynman proposed it in 1969, before it was settled what the constituents were. Today they are identified with quarks, antiquarks and gluons. The model needs one unknown function for each kind of parton, and it says that the same functions describe every reaction with a large momentum transfer in which the proton takes part.
+[Deep inelastic scattering](deep-inelastic-scattering.md) shows that an energetic electron bounces off point-like objects inside the proton. The **parton model** turns this observation into a method. It describes a fast proton as a stream of independent constituents, the **partons**, each carrying a share of the momentum. Richard Feynman proposed it in 1969, before it was settled what the constituents were. Today they are identified with quarks, antiquarks and gluons. The model needs one unknown function for each kind of parton, and it says that the same functions can be used for different reactions of the proton with a large momentum transfer.
 
 ## The idea in words
 
@@ -78,7 +78,7 @@ $$
 \frac{F_2^p}x=\tfrac49(u+\bar u)+\tfrac19(d+\bar d+s+\bar s),\qquad\frac{F_2^n}x=\tfrac49(d+\bar d)+\tfrac19(u+\bar u+s+\bar s).
 $$
 
-Because all distributions are positive, the ratio is bounded: $\tfrac14\le F_2^n/F_2^p\le4$. Neutron data come from deuterium, after subtracting the proton and correcting for nuclear effects. The ratio is close to 1 at small $x$, where the sea dominates, and falls towards the lower limit at large $x$, where a single $u$ quark tends to carry most of the momentum.
+Because all distributions are positive, the ratio is bounded: $\tfrac14\le F_2^n/F_2^p\le4$. Neutron data come from deuterium, after subtracting the proton and correcting for nuclear effects. The ratio is close to 1 at small $x$, where the sea dominates, and falls as $x$ grows, because at large $x$ the struck parton is more often a $u$ quark. Measurements reach about $0.45$ at $x\approx0.8$, still well above the lower limit.
 
 ## Worked example: a model proton
 

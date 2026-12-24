@@ -100,7 +100,7 @@ $$
 \omega_p = \sqrt{\frac{1.81\times10^{29}\times(1.602\times10^{-19})^2}{8.854\times10^{-12}\times9.109\times10^{-31}}}\unit{rad/s} = 2.40\times10^{16}\unit{rad/s},\qquad\hbar\omega_p = 15.8\unit{eV}
 $$
 
-A photon of this energy has a wavelength of $79\unit{nm}$, in the far ultraviolet. Well below $\omega_p$, light enters the metal only to a depth of about $c/\omega_p = 12.5\unit{nm}$.
+A photon of this energy has a wavelength of $79\unit{nm}$, in the extreme ultraviolet. Well below $\omega_p$, light enters the metal only to a depth of about $c/\omega_p = 12.5\unit{nm}$.
 
 **Comparison.** A fast electron passing through a solid loses energy $\hbar\omega$ with a probability proportional to the **loss function** $\mathrm{Im}[-1/\varepsilon(\omega)]$, which peaks where $\varepsilon$ is close to zero. Optical data for aluminium give a peak at $15.0\unit{eV}$ with a width of about $0.5\unit{eV}$. Photoelectron spectra show losses at multiples of $15.3\unit{eV}$. The free-electron value is right to about $5\,\%$, with no adjustable constant. For magnesium, with two electrons per atom, the formula gives $10.9\unit{eV}$ and the experiment $10.6\unit{eV}$.
 

@@ -126,7 +126,7 @@ The angle $\beta$ can also be measured directly, through $B^0\to J/\psi K^0_S$. 
 
 LHCb measured $\mathcal A_{CP}=-0.0824\pm0.0047$ for $B^0\to K^+\pi^-$. The ratio of rates is $|A|^2/|\bar A|^2=1.0824/0.9176=1.18$, the 18 % of the introduction.
 
-Two mechanisms compete. In a **penguin** amplitude the $\bar b$ antiquark becomes an $\bar s$ through a loop containing a $W$ and a top quark. In a **tree** amplitude $\bar b\to\bar u$ occurs directly, with the small factor $V_{ub}^*V_{us}$. Their relative weak phase is close to $\gamma$, apart from a minus sign that we include in $\delta$. Take a tree with $r=0.2$ of the penguin, a round number chosen for illustration. With $\phi=65.6°$ the formula reproduces the measured value for a strong phase $\delta\approx-16°$. The largest asymmetry that this $r$ allows is $0.35$.
+Two mechanisms compete. In a **penguin** amplitude the $\bar b$ antiquark becomes an $\bar s$ through a loop containing a $W$ and a top quark. In a **tree** amplitude $\bar b\to\bar u$ occurs directly, with the small factor $V_{ub}^*V_{us}$. Their relative weak phase is close to $\gamma$, apart from a minus sign that we include in $\delta$. Take a tree with $r=0.2$ of the penguin, a round number chosen for illustration. With $\phi=65.6°$ the formula reproduces the measured value for a strong phase $\delta\approx-16°$ (or for $-169°$, since one number does not fix the phase uniquely). The largest asymmetry that this $r$ allows is $0.35$.
 
 The example shows the strength and the weakness of direct CP violation. It is easy to see, but hard to turn into a value of $\gamma$, because $r$ and $\delta$ depend on the strong interaction and are difficult to calculate.
 

@@ -100,7 +100,7 @@ No phase transition separates these regimes at low temperature. The superfluid o
 - $na^3=1.5\times10^{-5}$: the gas is weakly interacting.
 - $g=5.1\times10^{-51}\unit{J\,m^3}$, and $gn/k_\text B=37\unit{nK}$.
 - $c=1.9\unit{mm/s}$. In helium sound travels at $238\unit{m/s}$.
-- $\xi=0.27\unit{\mu m}$, about a thousand times the core radius of a helium vortex.
+- $\xi=0.27\unit{\mu m}$, over two thousand times the core size of a helium vortex, about $0.1\unit{nm}$.
 
 **Rotation.** As in helium, the circulation comes in units of $h/m$, here $4.6\times10^{-9}\unit{m^2/s}$. A cloud of radius $10\unit{\mu m}$ turning $50$ times a second should hold $(2\Omega m/h)\,\pi R^2=43$ vortices, spaced by about $2.7\unit{\mu m}$. They can be photographed after the cloud has been released and has expanded.
 

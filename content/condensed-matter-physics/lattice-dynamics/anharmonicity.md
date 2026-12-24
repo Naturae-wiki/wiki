@@ -119,7 +119,7 @@ Compressing copper by $1\%$ in volume raises its vibration frequencies by about 
 
 **How large is the cubic term?** The phonons page treats waves along a cube edge as a chain with $K = 61\unit{N/m}$ and $a = 0.1808\unit{nm}$. At $300\unit K$ the root mean square stretch of a spring is $\sqrt{k_\text{B}T/K} = 8.2\unit{pm}$, or $4.6\%$ of $a$. To reproduce the measured expansion, $\langle x\rangle/a = ck_\text{B}T/(K^2a) = 16.5\times10^{-6}\,T/\mathrm K$, the chain needs $c = 8.0\times10^{11}\unit{N/m^2}$. The ratio of cubic to quadratic energy at the typical stretch is then $2cx/3K = 0.07$. This is a rough model, but it shows why phonons are a good starting point: the correction is small, though its consequences are not.
 
-**In the cold.** Since $\alpha_V$ is proportional to $C_V$, the expansion freezes out together with the heat capacity. At $20\unit K$ the lattice heat capacity of copper is about $0.39\unit{J/(mol\,K)}$, sixty times smaller than at $300\unit K$. The predicted linear coefficient is $2.7\times10^{-7}\unit{K^{-1}}$.
+**In the cold.** Since $\alpha_V$ is proportional to $C_V$, the expansion freezes out together with the heat capacity. At $20\unit K$ the Debye model with $\theta_\text{D} = 343\unit K$ gives copper a lattice heat capacity of $0.39\unit{J/(mol\,K)}$, sixty times smaller than at $300\unit K$. The predicted linear coefficient is $2.7\times10^{-7}\unit{K^{-1}}$.
 
 ## Checks
 

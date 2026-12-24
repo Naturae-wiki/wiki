@@ -18,7 +18,7 @@ generated_by: claude-opus-5-6
 reviews: []
 ---
 
-Cool a pure metal and its resistance falls, then levels off at a value set by impurities. From 1930 some samples of gold were found to behave differently: below about ten kelvin their resistance rose again. The cause turned out to be traces of magnetic atoms such as iron. In 1964 Jun Kondo showed that the spin of such an atom makes its scattering of electrons stronger and stronger as the temperature falls. His calculation explained the minimum, but it also predicted an infinite resistance at zero temperature. Finding out what really happens there took another decade.
+Cool a pure metal such as copper and its resistance falls, then levels off at a value set by impurities. From 1930 some samples of gold were found to behave differently: below about ten kelvin their resistance rose again. The cause turned out to be traces of magnetic atoms such as iron. In 1964 Jun Kondo showed that the spin of such an atom makes its scattering of electrons stronger and stronger as the temperature falls. His calculation explained the minimum, but it also predicted an infinite resistance at zero temperature. Finding out what really happens there took another decade.
 
 ## The idea in words
 
@@ -137,7 +137,7 @@ The size of the screening cloud is estimated as $\hbar v_F/k_\text{B}T_\text K$,
 
 - **Expecting a phase transition at $T_\text K$.** It marks a smooth crossover, and different definitions differ by numerical factors.
 - **Extending the logarithm to $T = 0$.** It holds only above $T_\text K$. The true resistivity is finite.
-- **Thinking that any impurity gives a minimum.** A magnetic moment with antiferromagnetic coupling is needed.
+- **Thinking that any impurity gives a minimum of this kind.** The Kondo logarithm raises the resistivity on cooling only for a magnetic moment with antiferromagnetic coupling.
 - **Forgetting other impurities.** At higher concentration the moments interact with each other through the electrons and may freeze in random directions before they are screened.
 
 ## Connections

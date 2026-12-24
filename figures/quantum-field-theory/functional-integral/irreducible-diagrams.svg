@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 190" width="680" height="190" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724" text-anchor="middle">
+<g fill="none" stroke="#2b2724" stroke-width="2">
+<path d="M25 118H75" stroke-dasharray="2 4"/>
+<path d="M155 118H205" stroke-dasharray="2 4"/>
+<circle cx="75" cy="98" r="20"/>
+<circle cx="155" cy="98" r="20"/>
+<path d="M75 118H155" stroke="#8C3B2E"/><path d="M108 134L122 102" stroke="#8C3B2E" stroke-width="3"/>
+<path d="M280 118H340" stroke-dasharray="2 4"/>
+<path d="M340 118H400" stroke-dasharray="2 4"/>
+<circle cx="340" cy="98" r="20"/>
+<circle cx="340" cy="58" r="20"/>
+<path d="M480 118H530" stroke-dasharray="2 4"/>
+<path d="M600 118H650" stroke-dasharray="2 4"/>
+<circle cx="565" cy="118" r="35"/>
+<path d="M530 118H600"/>
+</g>
+<circle cx="75" cy="118" r="4" fill="#2b2724" stroke="none"/>
+<circle cx="155" cy="118" r="4" fill="#2b2724" stroke="none"/>
+<circle cx="340" cy="118" r="4" fill="#2b2724" stroke="none"/>
+<circle cx="340" cy="78" r="4" fill="#2b2724" stroke="none"/>
+<circle cx="530" cy="118" r="4" fill="#2b2724" stroke="none"/>
+<circle cx="600" cy="118" r="4" fill="#2b2724" stroke="none"/>
+<text x="115" y="152" fill="#8C3B2E">cut here</text>
+<text x="115" y="180" font-size="13" fill="#8C3B2E">chain: reducible</text>
+<text x="340" y="180" font-size="13" fill="#2F5D7C">double loop: irreducible</text>
+<text x="565" y="180" font-size="13" fill="#2F5D7C">sunset: irreducible</text>
+</svg>
