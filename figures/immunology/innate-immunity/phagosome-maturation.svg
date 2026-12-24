@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 400" width="690" height="400" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<marker id="i" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L8 4L0 8z" fill="#2b2724"/></marker>
+<marker id="r" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L8 4L0 8z" fill="#8C3B2E"/></marker>
+<marker id="b" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L8 4L0 8z" fill="#2F5D7C"/></marker>
+<path d="M6 118H166Q170 92 176 116A27 27 0 1 0 224 116Q230 92 234 118H684V262H6Z" fill="#2F5D7C" fill-opacity=".1"/>
+<path d="M6 118H166Q170 92 176 116A27 27 0 1 0 224 116Q230 92 234 118H684" fill="none" stroke="#2F5D7C" stroke-width="3" />
+<text x="72" y="20" fill="#2b2724" text-anchor="middle" font-weight="bold">1 Binding</text>
+<text x="200" y="20" fill="#2b2724" text-anchor="middle" font-weight="bold">2 Engulfment</text>
+<text x="324" y="20" fill="#2b2724" text-anchor="middle" font-weight="bold">3 Early phagosome</text>
+<text x="466" y="20" fill="#2b2724" text-anchor="middle" font-weight="bold">4 Late phagosome</text>
+<text x="614" y="20" fill="#2b2724" text-anchor="middle" font-weight="bold">5 Phagolysosome</text>
+<text x="26" y="252" fill="#2F5D7C" font-style="italic">inside the phagocyte</text>
+<circle cx="72" cy="76" r="17" fill="#B07A2A" stroke="#B07A2A" stroke-width="1.5" fill-opacity=".45"/>
+<path d="M52 92L56 97L60 92M56 97V108" fill="none" stroke="#8C3B2E" stroke-width="2" />
+<path d="M51 106Q56 114 61 106M56 110V118" fill="none" stroke="#2F5D7C" stroke-width="2" />
+<path d="M68 94L72 99L76 94M72 99V108" fill="none" stroke="#8C3B2E" stroke-width="2" />
+<path d="M67 106Q72 114 77 106M72 110V118" fill="none" stroke="#2F5D7C" stroke-width="2" />
+<path d="M84 92L88 97L92 92M88 97V108" fill="none" stroke="#8C3B2E" stroke-width="2" />
+<path d="M83 106Q88 114 93 106M88 110V118" fill="none" stroke="#2F5D7C" stroke-width="2" />
+<text x="72" y="38" fill="#2b2724" text-anchor="middle">opsonin (red) held</text>
+<text x="72" y="52" fill="#2b2724" text-anchor="middle">by a receptor (blue)</text>
+<circle cx="200" cy="129" r="17" fill="#B07A2A" stroke="#B07A2A" stroke-width="1.5" fill-opacity=".45"/>
+<text x="200" y="38" fill="#2b2724" text-anchor="middle">actin pushes the</text>
+<text x="200" y="52" fill="#2b2724" text-anchor="middle">membrane round</text>
+<text x="200" y="184" fill="#2b2724" text-anchor="middle">closes in minutes</text>
+<circle cx="324" cy="170" r="26" fill="white" stroke="#2F5D7C" stroke-width="1.5" />
+<circle cx="466" cy="170" r="26" fill="white" stroke="#2F5D7C" stroke-width="1.5" />
+<circle cx="614" cy="170" r="34" fill="white" stroke="#2F5D7C" stroke-width="1.5" />
+<circle cx="324" cy="170" r="17" fill="#B07A2A" stroke="#B07A2A" stroke-width="1.5" fill-opacity=".45"/>
+<circle cx="466" cy="170" r="17" fill="#B07A2A" stroke="#B07A2A" stroke-width="1.5" fill-opacity=".45"/>
+<path d="M596 160q4 -7 8 0" fill="none" stroke="#B07A2A" stroke-width="3" />
+<path d="M618 156q4 -7 8 0" fill="none" stroke="#B07A2A" stroke-width="3" />
+<path d="M606 176q4 -7 8 0" fill="none" stroke="#B07A2A" stroke-width="3" />
+<path d="M624 176q4 -7 8 0" fill="none" stroke="#B07A2A" stroke-width="3" />
+<path d="M592 180q4 -7 8 0" fill="none" stroke="#B07A2A" stroke-width="3" />
+<path d="M614 190q4 -7 8 0" fill="none" stroke="#B07A2A" stroke-width="3" />
+<circle cx="526" cy="148" r="8" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1.5" fill-opacity=".5"/>
+<circle cx="534" cy="170" r="8" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1.5" fill-opacity=".5"/>
+<circle cx="526" cy="192" r="8" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1.5" fill-opacity=".5"/>
+<path d="M546 170H577" fill="none" stroke="#5B7F3A" stroke-width="2" marker-end="url(#i)"/>
+<text x="526" y="218" fill="#5B7F3A" text-anchor="middle">lysosomes</text>
+<path d="M234 170H294" fill="none" stroke="#2b2724" stroke-width="1.8" marker-end="url(#i)"/>
+<path d="M354 170H436" fill="none" stroke="#2b2724" stroke-width="1.8" marker-end="url(#i)"/>
+<text x="324" y="138" fill="#8C3B2E" text-anchor="middle" font-weight="bold">pH 6.1 to 6.5</text>
+<text x="466" y="138" fill="#8C3B2E" text-anchor="middle" font-weight="bold">pH 5.5 to 6.0</text>
+<text x="614" y="130" fill="#8C3B2E" text-anchor="middle" font-weight="bold">pH down to 4.5</text>
+<text x="614" y="230" fill="#2b2724" text-anchor="middle">enzymes, oxidants</text>
+<text x="614" y="245" fill="#2b2724" text-anchor="middle">microbe digested</text>
+<path d="M6 278H684" fill="none" stroke="#2b2724" stroke-width="0.7" stroke-dasharray="3 3"/>
+<text x="345" y="296" fill="#2b2724" text-anchor="middle" font-weight="bold">Where some microbes interrupt it</text>
+<rect x="8" y="308" width="158" height="72" fill="none" stroke="#8C3B2E" rx="6"/>
+<text x="87" y="330" fill="#2b2724" text-anchor="middle" font-weight="bold">Bacterial capsule</text>
+<text x="87" y="348" fill="#2b2724" text-anchor="middle">step 1: hinders</text>
+<text x="87" y="366" fill="#2b2724" text-anchor="middle">recognition</text>
+<rect x="176" y="308" width="158" height="72" fill="none" stroke="#8C3B2E" rx="6"/>
+<text x="255" y="330" fill="#2b2724" text-anchor="middle" font-weight="bold" font-style="italic">S. aureus</text>
+<text x="255" y="348" fill="#2b2724" text-anchor="middle">step 1: protein A holds</text>
+<text x="255" y="366" fill="#2b2724" text-anchor="middle">IgG by the wrong end</text>
+<rect x="344" y="308" width="158" height="72" fill="none" stroke="#8C3B2E" rx="6"/>
+<text x="423" y="330" fill="#2b2724" text-anchor="middle" font-weight="bold" font-style="italic">M. tuberculosis</text>
+<text x="423" y="348" fill="#2b2724" text-anchor="middle">steps 3 to 5: hinders</text>
+<text x="423" y="366" fill="#2b2724" text-anchor="middle">maturation, stays inside</text>
+<rect x="512" y="308" width="172" height="72" fill="none" stroke="#8C3B2E" rx="6"/>
+<text x="598" y="330" fill="#2b2724" text-anchor="middle" font-weight="bold" font-style="italic">Listeria monocytogenes</text>
+<text x="598" y="348" fill="#2b2724" text-anchor="middle">before step 5: opens the</text>
+<text x="598" y="366" fill="#2b2724" text-anchor="middle">phagosome and escapes</text>
+</svg>
