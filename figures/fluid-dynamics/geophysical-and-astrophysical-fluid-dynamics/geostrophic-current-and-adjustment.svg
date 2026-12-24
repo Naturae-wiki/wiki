@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 340" width="660" height="340" font-family="DejaVu Sans, Verdana, sans-serif" font-size="13" fill="none">
+<text x="160" y="18" fill="#2b2724" text-anchor="middle">Section, looking downstream</text>
+<path d="M20 72H70L250 54H300V255H250L70 124H20Z" fill="#2F5D7C" fill-opacity=".10"/>
+<path d="M20 124H70L250 255H300V300H20Z" fill="#2F5D7C" fill-opacity=".28"/>
+<path d="M20 72H70L250 54H300" stroke="#2F5D7C" stroke-width="2.2"/>
+<path d="M20 124H70L250 255H300" stroke="#2b2724" stroke-width="1.6" stroke-dasharray="7 4"/>
+<circle cx="160" cy="110" r="9" stroke="#8C3B2E" stroke-width="2"/><path d="M154 104l12 12m0 -12l-12 12" stroke="#8C3B2E" stroke-width="2"/>
+<path d="M147 110H103" stroke="#5B7F3A" stroke-width="2"/><path d="M94 110l9 -4v8z" fill="#5B7F3A"/><path d="M173 110H217" stroke="#2b2724" stroke-width="2"/><path d="M226 110l-9 -4v8z" fill="#2b2724"/>
+<text x="86" y="101" fill="#5B7F3A" text-anchor="middle">pressure</text><text x="222" y="101" fill="#2b2724" text-anchor="middle">Coriolis</text>
+<text x="186" y="138" fill="#8C3B2E" text-anchor="middle">current, away from you</text>
+<text x="296" y="186" fill="#2b2724" text-anchor="end">light water</text>
+<text x="34" y="230" fill="#2b2724" text-anchor="start">dense water, at rest</text>
+<text x="28" y="48" fill="#2F5D7C" text-anchor="start">sea surface</text>
+<path d="M70 310H250m0 -4v8M70 306v8" stroke="#2b2724"/>
+<text x="160" y="328" fill="#2b2724" text-anchor="middle">100 km</text>
+<text x="500" y="18" fill="#2b2724" text-anchor="middle">After the release of a step</text>
+<path d="M374 102h252M374 280h252M500 40V280" stroke="#2b2724" stroke-width=".7"/>
+<path d="M374 150H500V54H626" stroke="#2b2724" stroke-width="1.6" stroke-dasharray="6 4"/>
+<polyline points="374.0,147.6 379.2,147.3 384.5,146.9 389.8,146.5 395.0,146.1 400.2,145.5 405.5,144.9 410.8,144.3 416.0,143.5 421.2,142.6 426.5,141.7 431.8,140.5 437.0,139.3 442.2,137.9 447.5,136.2 452.8,134.4 458.0,132.3 463.2,130.0 468.5,127.3 473.8,124.3 479.0,120.9 484.2,117.0 489.5,112.6 494.8,107.6 500.0,102.0 505.2,96.4 510.5,91.4 515.8,87.0 521.0,83.1 526.2,79.7 531.5,76.7 536.8,74.0 542.0,71.7 547.2,69.6 552.5,67.8 557.8,66.1 563.0,64.7 568.2,63.5 573.5,62.3 578.8,61.4 584.0,60.5 589.2,59.7 594.5,59.1 599.8,58.5 605.0,57.9 610.2,57.5 615.5,57.1 620.8,56.7 626.0,56.4" stroke="#2F5D7C" stroke-width="2.4"/>
+<polyline points="374.0,276.4 379.2,275.9 384.5,275.4 389.8,274.8 395.0,274.1 400.2,273.3 405.5,272.4 410.8,271.4 416.0,270.3 421.2,269.0 426.5,267.5 431.8,265.8 437.0,263.9 442.2,261.8 447.5,259.4 452.8,256.6 458.0,253.5 463.2,250.0 468.5,246.0 473.8,241.5 479.0,236.3 484.2,230.5 489.5,223.9 494.8,216.5 500.0,208.0 505.2,216.5 510.5,223.9 515.8,230.5 521.0,236.3 526.2,241.5 531.5,246.0 536.8,250.0 542.0,253.5 547.2,256.6 552.5,259.4 557.8,261.8 563.0,263.9 568.2,265.8 573.5,267.5 578.8,269.0 584.0,270.3 589.2,271.4 594.5,272.4 599.8,273.3 605.0,274.1 610.2,274.8 615.5,275.4 620.8,275.9 626.0,276.4" stroke="#8C3B2E" stroke-width="2.4"/>
+<text x="492" y="48" fill="#2b2724" text-anchor="end">level at the start</text>
+<text x="556" y="92" fill="#2F5D7C" text-anchor="start">final level</text>
+<text x="532" y="226" fill="#8C3B2E" text-anchor="start">final current</text>
+<text x="532" y="242" fill="#8C3B2E" text-anchor="start">along the step</text>
+<path d="M374 280v5M416 280v5M458 280v5M500 280v5M542 280v5M584 280v5M626 280v5" stroke="#2b2724"/>
+<text x="374" y="299" fill="#2b2724" text-anchor="middle">−3</text>
+<text x="416" y="299" fill="#2b2724" text-anchor="middle">−2</text>
+<text x="458" y="299" fill="#2b2724" text-anchor="middle">−1</text>
+<text x="500" y="299" fill="#2b2724" text-anchor="middle">0</text>
+<text x="542" y="299" fill="#2b2724" text-anchor="middle">1</text>
+<text x="584" y="299" fill="#2b2724" text-anchor="middle">2</text>
+<text x="626" y="299" fill="#2b2724" text-anchor="middle">3</text>
+<text x="500" y="320" fill="#2b2724" text-anchor="middle">distance from the step, in units of a</text>
+</svg>
