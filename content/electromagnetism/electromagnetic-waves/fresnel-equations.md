@@ -7,6 +7,12 @@ prerequisites:
 - electromagnetism/fields-in-matter/boundary-conditions-at-interfaces
 tags: [electromagnetism, electromagnetic-waves, reflection, refraction, brewster-angle, total-internal-reflection]
 aliases: [equazioni di Fresnel, formule di Fresnel, coefficienti di Fresnel]
+references:
+  - title: "Fresnel equations"
+    author: "Wikipedia contributors"
+    url: "https://en.wikipedia.org/wiki/Fresnel_equations"
+    license: "CC-BY-SA-4.0"
+    note: "s and p convention for r, about 4% per glass face, Brewster angle about 56 degrees and critical angle about 42 degrees for n = 1.5, total reflection, Fresnel's derivation in 1821-1823."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

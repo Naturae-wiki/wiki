@@ -5,6 +5,12 @@ summary: The equations relating spacetime curvature to the energy and momentum o
 prerequisites: [relativity/foundations-of-general-relativity/ricci-tensor, relativity/foundations-of-general-relativity/equivalence-principle]
 tags: [general-relativity, einstein-field-equations, energy-momentum-tensor, cosmological-constant, gravitation]
 aliases: [equazioni di campo di Einstein, equazione di campo di Einstein]
+references:
+  - title: "Twenty-Three Lectures on General Relativity"
+    author: "William H. Kinney"
+    url: "https://arxiv.org/abs/2612.06502"
+    license: "CC-BY-SA-4.0"
+    note: "Chapter 10: requirements on the equations, constant, trace-reversed and vacuum forms, geodesic motion of dust (opposite Riemann sign)."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

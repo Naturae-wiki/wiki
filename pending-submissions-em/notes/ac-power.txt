@@ -1,1 +1,3 @@
 Decomposition into active and reactive parts, conservation of complex power and conjugate matching derived. Motor, capacitor and line-loss numbers computed in Python; coil values agree with the impedance page. Reactive power positive for coils (stated as usual in engineering, not checked against a source). Motor data are invented examples. No references: the WebFetch quota refused every source tried, so nothing is cited and no history is given.
+
+Source added afterwards (supersedes any 'no reference' remark above): AC power, https://en.wikipedia.org/wiki/AC_power - Active, reactive, apparent and complex power with their units, S = P + jQ from voltage times conjugate current, power factor as cosine of the phase, positive reactance for inductors.

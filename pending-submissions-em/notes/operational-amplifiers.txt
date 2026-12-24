@@ -1,1 +1,3 @@
 Derived: closed-loop gains with finite open-loop gain, bandwidth from a first-order equation in real form (phasors are not a prerequisite), integrator, comparator with hysteresis. Numbers and curves computed in Python for a single-pole op-amp (gain 1e5, 1 MHz). No source could be opened (web quota). From memory: typical input currents, offsets, output current, and the origin of the name in analogue computing.
+
+Source added afterwards (supersedes any 'no reference' remark above): Operational amplifier, https://en.wikipedia.org/wiki/Operational_amplifier - Ideal properties, the two rules, non-inverting gain, open-loop gain of 100,000 or more, constant gain-bandwidth product, output current of about 25 mA, input offset voltage.

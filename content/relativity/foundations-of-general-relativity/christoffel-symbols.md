@@ -5,6 +5,12 @@ summary: The connection coefficients built from the metric that define covariant
 prerequisites: [relativity/foundations-of-general-relativity/curved-spacetime]
 tags: [general-relativity, christoffel-symbols, covariant-derivative, levi-civita-connection, free-fall]
 aliases: [simboli di Christoffel, connessione di Levi-Civita]
+references:
+  - title: "Twenty-Three Lectures on General Relativity"
+    author: "William H. Kinney"
+    url: "https://arxiv.org/abs/2612.06502"
+    license: "CC-BY-SA-4.0"
+    note: "Sections 1.3 and 2.1: symbols from free fall, transformation law, covariant derivative, metric compatibility, formula from the metric."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

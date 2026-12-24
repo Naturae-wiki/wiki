@@ -5,6 +5,17 @@ summary: "Transverse waves propagating along magnetic field lines, with magnetic
 prerequisites: [plasma-physics/magnetohydrodynamics/mhd-equations]
 tags: [plasma-physics, plasma, magnetohydrodynamics, waves, magnetic-tension, alfven-speed]
 aliases: [onde di Alfvén, velocità di Alfvén, onde magnetosoniche]
+references:
+  - title: "Alfvén wave"
+    author: "Wikipedia contributors"
+    url: "https://en.wikipedia.org/wiki/Alfv%C3%A9n_wave"
+    license: "CC-BY-SA-4.0"
+    note: "Field-line tension and ion inertia, transverse incompressible wave, low frequency, limit near the speed of light, coronal heating."
+  - title: "A Short Introduction to Plasma Physics"
+    author: "K. Wiesemann"
+    url: "https://arxiv.org/abs/1404.0509"
+    license: "CC-BY-3.0"
+    note: "Section 4.3, eq. 117: phase velocity of low-frequency waves along the field, string analogy."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

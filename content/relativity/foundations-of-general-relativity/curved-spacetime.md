@@ -5,6 +5,12 @@ summary: Gravity as the geometry of spacetime, described by a metric tensor.
 prerequisites: [relativity/foundations-of-general-relativity/equivalence-principle, relativity/special-relativity/four-vectors]
 tags: [general-relativity, metric-tensor, proper-time, local-inertial-frame, light-cone]
 aliases: [spaziotempo curvo e metrica, spaziotempo curvo, tensore metrico]
+references:
+  - title: "Twenty-Three Lectures on General Relativity"
+    author: "William H. Kinney"
+    url: "https://arxiv.org/abs/2612.06502"
+    license: "CC-BY-SA-4.0"
+    note: "Sections 1.2-1.3, 2.1 and 11.2: locally inertial coordinates, metric from free fall, inverse metric, weak-field metric (interval sign opposite)."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

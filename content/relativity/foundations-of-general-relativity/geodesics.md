@@ -5,6 +5,12 @@ summary: Paths of free particles and light in curved spacetime, the generalizati
 prerequisites: [relativity/foundations-of-general-relativity/christoffel-symbols]
 tags: [general-relativity, geodesics, free-fall, proper-time, null-geodesics, conserved-quantities]
 aliases: [geodetiche, geodetica, equazione geodetica]
+references:
+  - title: "Twenty-Three Lectures on General Relativity"
+    author: "William H. Kinney"
+    url: "https://arxiv.org/abs/2612.06502"
+    license: "CC-BY-SA-4.0"
+    note: "Sections 1.3, 6.3-6.4 and 7.1: geodesic equation from free fall, momentum and photon energy falling as 1/a, great circles."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

@@ -6,6 +6,12 @@ prerequisites:
 - electromagnetism/circuits/impedance
 tags: [electromagnetism, circuits, ac-power, reactive-power, power-factor, complex-power]
 aliases: [potenza in corrente alternata, potenza attiva e reattiva, fattore di potenza]
+references:
+  - title: "AC power"
+    author: "Wikipedia contributors"
+    url: "https://en.wikipedia.org/wiki/AC_power"
+    license: "CC-BY-SA-4.0"
+    note: "Active, reactive, apparent and complex power with their units, S = P + jQ from voltage times conjugate current, power factor as cosine of the phase, positive reactance for inductors."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

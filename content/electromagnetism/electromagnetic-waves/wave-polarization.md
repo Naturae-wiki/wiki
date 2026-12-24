@@ -5,6 +5,12 @@ summary: "The orientation of the electric field of a wave: linear, circular and 
 prerequisites: [electromagnetism/electromagnetic-waves/plane-waves]
 tags: [electromagnetism, electromagnetic-waves, polarization, stokes-parameters, circular-polarization, antennas]
 aliases: [polarizzazione delle onde elettromagnetiche, stati di polarizzazione, polarizzazione ellittica]
+references:
+  - title: "Polarization (waves)"
+    author: "Wikipedia contributors"
+    url: "https://en.wikipedia.org/wiki/Polarization_(waves)"
+    license: "CC-BY-SA-4.0"
+    note: "Linear, circular (equal amplitudes, 90 degrees) and elliptical states, two senses of rotation, degree of polarization from 0 to 1 obtained from the Stokes parameters."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

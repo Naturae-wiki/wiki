@@ -5,6 +5,17 @@ summary: "The tensor giving the force per unit area on any surface through a poi
 prerequisites: [continuum-mechanics/continuum-kinematics/strain-tensor]
 tags: [continuum-mechanics, stress, traction, tensors, principal-stresses]
 aliases: [tensore degli sforzi, tensore delle tensioni, tensore di Cauchy]
+references:
+  - title: "Cauchy stress tensor"
+    author: "Wikipedia contributors"
+    url: "https://en.wikipedia.org/wiki/Cauchy_stress_tensor"
+    license: "CC-BY-SA-4.0"
+    note: "Symmetry and six components, principal planes and stresses, greatest shear as half the difference of the extreme principal stresses, hydrostatic and deviatoric parts."
+  - title: "Notes on rate equations in nonlinear continuum mechanics"
+    author: "Daniel Aubram"
+    url: "https://arxiv.org/abs/1709.10048"
+    license: "CC-BY-4.0"
+    note: "Definition 2.21, Theorems 2.1 and 2.2: traction as force per unit area, Cauchy's relation between traction, stress and normal, symmetry from angular momentum."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

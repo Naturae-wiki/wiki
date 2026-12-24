@@ -6,6 +6,12 @@ prerequisites:
 - electromagnetism/circuits/impedance
 tags: [electromagnetism, circuits, filters, transfer-function, cutoff-frequency, decibel]
 aliases: [filtri elettrici, filtro passa-basso, filtro passa-alto, funzione di trasferimento]
+references:
+  - title: "Electronic filter"
+    author: "Wikipedia contributors"
+    url: "https://en.wikipedia.org/wiki/Electronic_filter"
+    license: "CC-BY-SA-4.0"
+    note: "Transfer function as output over input, low-pass and high-pass behaviour, order set by the number of reactive elements. Slopes and the band-pass case not checked."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

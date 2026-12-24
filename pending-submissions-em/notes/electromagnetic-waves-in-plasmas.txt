@@ -1,1 +1,3 @@
 Derived from the cold-electron equations: unmagnetized relation, R and L waves, Faraday rotation, O and X waves. Checked: sense of rotation by hand; RL/S numerically; Faraday formula 21.35 deg against 21.36 deg exact; fringes 5.34 both ways. Example numbers computed with Python; ionospheric density 1e12 m^-3 and Earth field 5e-5 T are representative textbook values, not sourced. Figure computed from the formulas. No references: web-fetch quota exhausted when tried.
+
+Update: sources now opened and listed in references (earlier "no reference" remark is superseded); see each note for what was checked.

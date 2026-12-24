@@ -5,6 +5,12 @@ summary: "Instability driven by counter-streaming particle beams that amplifies 
 prerequisites: [plasma-physics/waves-and-instabilities/langmuir-waves]
 tags: [plasma-physics, plasma, instability, electron-beam, electrostatic-waves, dispersion-relation]
 aliases: [instabilità a due fasci, instabilità a due correnti]
+references:
+  - title: "Particle-based plasma simulation using a graph neural network"
+    author: "Marin Mlinarević, George K. Holt, Adriano Agnello"
+    url: "https://arxiv.org/abs/2503.00274"
+    license: "CC-BY-4.0"
+    note: "Appendix A: cold-beam dispersion relation, instability range, fastest growth (rate and wavenumber), thermal-spread limit for Gaussian beams."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

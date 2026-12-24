@@ -5,6 +5,12 @@ summary: "Single-fluid equations coupling fluid motion to Maxwell's equations fo
 prerequisites: [plasma-physics/magnetohydrodynamics/fluid-description-of-plasmas]
 tags: [plasma-physics, plasma, magnetohydrodynamics, induction-equation, magnetic-pressure, ohms-law]
 aliases: [equazioni della magnetoidrodinamica, magnetoidrodinamica ideale e resistiva]
+references:
+  - title: "The effect of anisotropic viscosity on the nonlinear MHD kink instability"
+    author: "James Quinn, David MacTaggart, Radostin D. Simitev"
+    url: "https://arxiv.org/abs/1912.01076"
+    license: "CC-BY-4.0"
+    note: "Section 2.1: mass, momentum, induction and energy equations with Ohmic heating, index 5/3, resistivity as inverse Lundquist number."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

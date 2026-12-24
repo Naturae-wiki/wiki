@@ -5,6 +5,12 @@ summary: "The kinetic equation describing collisional diffusion and drag in velo
 prerequisites: [plasma-physics/kinetic-theory-of-plasmas/plasma-collisions]
 tags: [plasma-physics, kinetic-theory, collisions, fokker-planck, diffusion, pitch-angle-scattering]
 aliases: [operatore di collisione di Fokker-Planck, equazione di Fokker-Planck per un plasma, operatore di Landau]
+references:
+  - title: "Energy-momentum-conserving stochastic differential equations and algorithms for nonlinear Landau-Fokker-Planck equation"
+    author: "Yichen Fu, Justin R. Angus, Hong Qin, Vasily I. Geyko"
+    url: "https://arxiv.org/abs/2410.12079"
+    license: "CC-BY-4.0"
+    note: "Sections I-II, eqs. 1-3: drag and diffusion form with the factor 1/2, Landau coefficients and tensor, conservation of energy and momentum."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

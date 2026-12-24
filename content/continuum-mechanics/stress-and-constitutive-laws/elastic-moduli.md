@@ -5,6 +5,12 @@ summary: "Young's modulus, Poisson's ratio, shear and bulk moduli, and the relat
 prerequisites: [continuum-mechanics/stress-and-constitutive-laws/linear-elasticity-and-hookes-law]
 tags: [continuum-mechanics, elasticity, youngs-modulus, poissons-ratio, shear-modulus, bulk-modulus]
 aliases: [moduli elastici, modulo di Young, coefficiente di Poisson]
+references:
+  - title: "Elastic modulus"
+    author: "Wikipedia contributors"
+    url: "https://en.wikipedia.org/wiki/Elastic_modulus"
+    license: "CC-BY-SA-4.0"
+    note: "Definitions of Young's, shear and bulk moduli, two moduli fix all others in an isotropic solid, zero shear and Young's moduli for fluids. Conversion formulas not checked."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

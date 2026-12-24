@@ -5,6 +5,12 @@ summary: "Deflection of slender beams under load according to Euler-Bernoulli th
 prerequisites: [continuum-mechanics/stress-and-constitutive-laws/elastic-moduli]
 tags: [continuum-mechanics, elasticity, beams, bending-moment, structures]
 aliases: [flessione delle travi, trave di Eulero-Bernoulli, linea elastica]
+references:
+  - title: "Euler–Bernoulli beam theory"
+    author: "Wikipedia contributors"
+    url: "https://en.wikipedia.org/wiki/Euler%E2%80%93Bernoulli_beam_theory"
+    license: "CC-BY-SA-4.0"
+    note: "Assumptions, end conditions, cantilever with end load (deflection curve, 1/3 factor) and with uniform load (1/8 factor), neglect of shear in thick beams."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

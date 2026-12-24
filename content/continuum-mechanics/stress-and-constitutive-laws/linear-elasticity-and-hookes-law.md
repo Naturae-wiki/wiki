@@ -5,6 +5,17 @@ summary: "The linear relation between stress and strain in elastic solids, with 
 prerequisites: [continuum-mechanics/stress-and-constitutive-laws/stress-tensor]
 tags: [continuum-mechanics, elasticity, hookes-law, lame-parameters, anisotropy]
 aliases: [elasticità lineare, legge di Hooke, legge di Hooke generalizzata]
+references:
+  - title: "Linear elasticity"
+    author: "Wikipedia contributors"
+    url: "https://en.wikipedia.org/wiki/Linear_elasticity"
+    license: "CC-BY-SA-4.0"
+    note: "Text only: stiffness tensor, reduction to 21 constants by symmetry, 2 constants for isotropic media and 3 for cubic symmetry."
+  - title: "Elastic waves in bearing raceways: the forward and inverse problem"
+    author: "Jessica J. Kent, Matheus de C. Loures, Art L. Gower"
+    url: "https://arxiv.org/abs/2412.14928"
+    license: "CC-BY-4.0"
+    note: "Eq. 2.5: isotropic Hooke's law with the Lamé parameters."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

@@ -6,6 +6,12 @@ prerequisites:
 - electromagnetism/circuits/alternating-current
 tags: [electromagnetism, circuits, phasors, complex-numbers, alternating-current, steady-state]
 aliases: [fasori, metodo dei fasori, metodo simbolico]
+references:
+  - title: "Phasor"
+    author: "Wikipedia contributors"
+    url: "https://en.wikipedia.org/wiki/Phasor"
+    license: "CC-BY-SA-4.0"
+    note: "Definition by amplitude and phase, sums at one frequency, derivative as multiplication by a constant, one-frequency and steady-state limits, product of sinusoids as nonlinear."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

@@ -5,6 +5,12 @@ summary: Threshold energies, invariant mass and energy-momentum balance in parti
 prerequisites: [relativity/special-relativity/relativistic-collisions]
 tags: [relativity, special-relativity, threshold-energy, invariant-mass, particle-decays, q-value]
 aliases: [cinematica delle reazioni e dei decadimenti, energia di soglia, massa invariante]
+references:
+  - title: "Raubold-Lynch construction of the phase space in hypertriton three-body mesonic decay"
+    author: "Emile Meoto"
+    url: "https://arxiv.org/abs/2608.15142"
+    license: "CC-BY-4.0"
+    note: "Section 1.1: invariant mass of a pair, two-body decay momentum, extra freedom in three-body decays, boost of decay products. Not thresholds."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

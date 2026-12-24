@@ -5,6 +5,12 @@ summary: The tensor measuring the curvature of spacetime through the failure of 
 prerequisites: [relativity/foundations-of-general-relativity/christoffel-symbols]
 tags: [general-relativity, riemann-tensor, curvature, parallel-transport, geodesic-deviation, tidal-forces]
 aliases: [tensore di Riemann, tensore di curvatura di Riemann]
+references:
+  - title: "Twenty-Three Lectures on General Relativity"
+    author: "William H. Kinney"
+    url: "https://arxiv.org/abs/2612.06502"
+    license: "CC-BY-SA-4.0"
+    note: "Chapters 7-8: geodesic deviation, loop transport, commutator, symmetries, 20 components, Bianchi identity (opposite sign convention)."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

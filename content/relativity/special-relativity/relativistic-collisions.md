@@ -5,6 +5,12 @@ summary: Conservation of four-momentum in elastic and inelastic collisions at hi
 prerequisites: [relativity/special-relativity/mass-energy-equivalence]
 tags: [relativity, special-relativity, collisions, four-momentum, invariant-mass, compton-scattering]
 aliases: [urti relativistici, collisioni relativistiche]
+references:
+  - title: "Collision geometry of relativistic spinning particles"
+    author: "Simone Calogero"
+    url: "https://arxiv.org/abs/2607.05254"
+    license: "CC-BY-4.0"
+    note: "Section 2: elastic collision with four-momentum conservation, invariant mass, equal and unchanged momenta in the CM frame, free direction. Elastic only."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

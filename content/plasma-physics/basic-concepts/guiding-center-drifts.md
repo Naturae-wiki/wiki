@@ -5,6 +5,17 @@ summary: "Slow drift of the gyration center due to field gradients, curvature an
 prerequisites: [plasma-physics/basic-concepts/single-particle-motion-in-fields]
 tags: [plasma-physics, plasma, guiding-center, grad-b-drift, curvature-drift, magnetic-confinement]
 aliases: [deriva del centro di guida, derive del centro guida]
+references:
+  - title: "Guiding-centre Lagrangian and quasi-symmetry"
+    author: "Ted Jacobson"
+    url: "https://arxiv.org/abs/2408.05919"
+    license: "CC-BY-4.0"
+    note: "Sections 3 and 5: gradient, curvature and E x B drift velocities, their size, and the two drifts adding in a 1/r field."
+  - title: "A Short Introduction to Plasma Physics"
+    author: "K. Wiesemann"
+    url: "https://arxiv.org/abs/1404.0509"
+    license: "CC-BY-3.0"
+    note: "Section 3.1: drift under a constant force, E x B drift equal for all charges, opposite drifts for charge-independent forces."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

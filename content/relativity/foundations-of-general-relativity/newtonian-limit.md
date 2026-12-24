@@ -5,6 +5,12 @@ summary: Recovering Newtonian gravity and the Poisson equation from general rela
 prerequisites: [relativity/foundations-of-general-relativity/einstein-field-equations, relativity/foundations-of-general-relativity/geodesics]
 tags: [general-relativity, newtonian-limit, weak-field, poisson-equation, gravitational-potential]
 aliases: [limite newtoniano, limite di campo debole]
+references:
+  - title: "Twenty-Three Lectures on General Relativity"
+    author: "William H. Kinney"
+    url: "https://arxiv.org/abs/2612.06502"
+    license: "CC-BY-SA-4.0"
+    note: "Sections 11.1-11.3: weak static metric with both potentials, Poisson equation from R00, geodesic equation reduced to Newton (c = 1)."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

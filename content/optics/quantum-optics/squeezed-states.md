@@ -5,6 +5,12 @@ summary: States with reduced noise in one quadrature at the expense of the other
 prerequisites: [optics/quantum-optics/coherent-states]
 tags: [quantum-optics, squeezed-states, quadratures, quantum-noise, homodyne-detection, parametric-amplification]
 aliases: [stati compressi, stati squeezed, luce compressa]
+references:
+  - title: "Understanding Squeezed States of Light Through Wigner's Phase-Space"
+    author: "Sibel Başkal, Marilyn E. Noz"
+    url: "https://arxiv.org/abs/2606.23102"
+    license: "CC-BY-4.0"
+    note: "Section 6.2: squeezed vacuum as an ellipse of minimum uncertainty, mean photon number and photon-number variance (its lambda is 2r here)."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

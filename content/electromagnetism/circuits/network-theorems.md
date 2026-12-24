@@ -6,6 +6,12 @@ prerequisites:
 - electromagnetism/circuits/impedance
 tags: [electromagnetism, circuits, thevenin-theorem, norton-theorem, superposition, nodal-analysis]
 aliases: [teoremi delle reti elettriche, teorema di Thévenin, teorema di Norton]
+references:
+  - title: "Thévenin's theorem"
+    author: "Wikipedia contributors"
+    url: "https://en.wikipedia.org/wiki/Th%C3%A9venin%27s_theorem"
+    license: "CC-BY-SA-4.0"
+    note: "Statement, open-circuit voltage, sources switched off, ratio to the short-circuit current, AC impedances, test source for dependent sources, internal dissipation not reproduced."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

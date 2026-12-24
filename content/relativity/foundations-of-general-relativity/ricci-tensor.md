@@ -5,6 +5,12 @@ summary: Contractions of the Riemann tensor that enter the field equations, and 
 prerequisites: [relativity/foundations-of-general-relativity/riemann-curvature-tensor]
 tags: [general-relativity, ricci-tensor, scalar-curvature, einstein-tensor, bianchi-identity]
 aliases: [tensore di Ricci, scalare di curvatura, tensore di Einstein]
+references:
+  - title: "Twenty-Three Lectures on General Relativity"
+    author: "William H. Kinney"
+    url: "https://arxiv.org/abs/2612.06502"
+    license: "CC-BY-SA-4.0"
+    note: "Sections 8.5-8.6 and 10.2: contraction, symmetry, scalar, contracted Bianchi identity, Einstein tensor (opposite Riemann sign)."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

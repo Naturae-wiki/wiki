@@ -5,6 +5,12 @@ summary: "The continuous outflow of magnetized plasma from the Sun filling the h
 prerequisites: [plasma-physics/magnetohydrodynamics/mhd-equations]
 tags: [plasma-physics, plasma, solar-wind, space-physics, heliosphere, parker-spiral]
 aliases: [vento solare, spirale di Parker]
+references:
+  - title: "Solar wind"
+    author: "Wikipedia contributors"
+    url: "https://en.wikipedia.org/wiki/Solar_wind"
+    license: "CC-BY-SA-4.0"
+    note: "Slow and fast wind speeds, coronal holes, density at 1 au, escape speed 618 km/s, Parker 1958, Alfven surface crossing in 2021."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

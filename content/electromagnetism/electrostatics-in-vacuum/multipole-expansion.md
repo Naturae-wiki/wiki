@@ -5,6 +5,12 @@ summary: Expansion of the potential of a localized charge distribution in monopo
 prerequisites: [electromagnetism/electrostatics-in-vacuum/electric-dipole]
 tags: [electromagnetism, electrostatics, multipole-expansion, quadrupole, legendre-polynomials, far-field]
 aliases: [sviluppo in multipoli, espansione in multipoli, momento di quadrupolo elettrico]
+references:
+  - title: "Electrostatic multipole contributions to the binding energy of electrons"
+    author: "A. D. Alhaidari, H. Bahlouli"
+    url: "https://arxiv.org/abs/2210.13986"
+    license: "CC-BY-4.0"
+    note: "Eq. 2: monopole, dipole and axial quadrupole terms of the potential, their powers of distance and angular factors. Tensor form and origin shift not covered."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

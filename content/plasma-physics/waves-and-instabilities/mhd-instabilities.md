@@ -5,6 +5,12 @@ summary: "Macroscopic instabilities of magnetized plasmas such as kink, sausage 
 prerequisites: [plasma-physics/magnetohydrodynamics/mhd-equations]
 tags: [plasma-physics, plasma, magnetohydrodynamics, instability, kink, interchange, magnetic-confinement]
 aliases: [instabilità magnetoidrodinamiche, instabilità a salsiccia e a kink, instabilità di scambio]
+references:
+  - title: "Magnetic kink instability of jet-wind outflows. I. Static column configuration"
+    author: "Krishna Kumar, Serguei S. Komissarov"
+    url: "https://arxiv.org/abs/2611.18268"
+    license: "CC-BY-4.0"
+    note: "Section on the equilibrium model: Kruskal-Shafranov criterion, kink unstable for wavelengths above 2 pi times the magnetic pitch. Kink only."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

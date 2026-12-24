@@ -5,6 +5,12 @@ summary: Compact galactic centers powered by accretion onto supermassive black h
 prerequisites: [astrophysics/galaxies/galactic-dynamics]
 tags: [astrophysics, galaxies, quasars, supermassive-black-holes, relativistic-jets, superluminal-motion]
 aliases: [nuclei galattici attivi, quasar, galassie attive]
+references:
+  - title: "Active galactic nucleus"
+    author: "Wikipedia contributors"
+    url: "https://en.wikipedia.org/wiki/Active_galactic_nucleus"
+    license: "CC-BY-SA-4.0"
+    note: "3C 273 redshift 0.158 (Schmidt, 1963), Seyfert's 1943 galaxies, disk and hot corona, type 1 and type 2 lines, dusty torus and unification by viewing angle."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

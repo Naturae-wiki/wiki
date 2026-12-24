@@ -5,6 +5,17 @@ summary: "Conserved quantities such as the magnetic moment that explain particle
 prerequisites: [plasma-physics/basic-concepts/guiding-center-drifts]
 tags: [plasma-physics, plasma, magnetic-mirror, magnetic-moment, adiabatic-invariant, loss-cone, magnetic-confinement]
 aliases: [specchi magnetici, invarianti adiabatici del moto di una carica, bottiglia magnetica]
+references:
+  - title: "Experimental verification of the conservation of the magnetic moment and the longitudinal invariant"
+    author: "Juan Carlos Agurto, Felipe Darmazo, Amanda Guerra, Erick Burgos-Parra"
+    url: "https://arxiv.org/abs/2601.09189"
+    license: "CC-BY-4.0"
+    note: "Section I: magnetic bottle, reflection at the mirror point, definitions of mu and J and when each is conserved."
+  - title: "Kinetic simulations of collision-less plasmas in open magnetic geometries"
+    author: "Atul Kumar, Juan F. Caneses Marin"
+    url: "https://arxiv.org/abs/2106.01201"
+    license: "CC0-1.0"
+    note: "Section 6.4: loss-cone angle from the mirror ratio, and its change of shape with an electric potential."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

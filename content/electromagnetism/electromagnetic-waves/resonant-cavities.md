@@ -6,6 +6,12 @@ prerequisites:
 - electromagnetism/electromagnetic-waves/waveguides
 tags: [electromagnetism, resonance, cavity-modes, quality-factor, microwaves, standing-waves]
 aliases: [cavità risonanti, cavità risonante, risuonatore a cavità]
+references:
+  - title: "Cavity basics"
+    author: "E. Jensen"
+    url: "https://arxiv.org/abs/1201.3202"
+    license: "CC-BY-3.0"
+    note: "Sections 2.4-3.2: TM010 frequency from the zero 2.405 and independent of height, mode indices as half waves, E and B a quarter period apart, definition of Q."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

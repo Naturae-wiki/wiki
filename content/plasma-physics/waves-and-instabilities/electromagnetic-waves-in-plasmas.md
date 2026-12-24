@@ -5,6 +5,17 @@ summary: "Propagation of light in plasmas, with cutoffs, dispersion and magnetiz
 prerequisites: [plasma-physics/waves-and-instabilities/langmuir-waves]
 tags: [plasma-physics, plasma, electromagnetic-waves, dispersion-relation, cutoff, faraday-rotation]
 aliases: [onde elettromagnetiche nei plasmi, propagazione elettromagnetica in un plasma]
+references:
+  - title: "Introduction to Plasma Physics"
+    author: "P. Gibbon"
+    url: "https://arxiv.org/abs/1705.10529"
+    license: "CC-BY-4.0"
+    note: "Eqs. 30-35: transverse waves without field, dispersion relation, refractive index, phase and group velocity, evanescence above critical density."
+  - title: "A Short Introduction to Plasma Physics"
+    author: "K. Wiesemann"
+    url: "https://arxiv.org/abs/1404.0509"
+    license: "CC-BY-3.0"
+    note: "Section 4.3: R, L, O and X waves, X index RL/S, resonances at the cyclotron frequency and S = 0, common R and L cutoffs."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

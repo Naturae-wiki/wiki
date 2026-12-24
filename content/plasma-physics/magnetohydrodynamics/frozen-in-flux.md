@@ -5,6 +5,12 @@ summary: "In ideal MHD, magnetic field lines are carried with the fluid flow."
 prerequisites: [plasma-physics/magnetohydrodynamics/mhd-equations]
 tags: [plasma-physics, plasma, magnetohydrodynamics, magnetic-flux, field-lines, induction-equation]
 aliases: [teorema di Alfvén, congelamento del flusso magnetico, campo congelato]
+references:
+  - title: "Statistical Flux Freezing with Magnetic Path-lines in Turbulence"
+    author: "Amir Jafari"
+    url: "https://arxiv.org/abs/2603.22526"
+    license: "CC-BY-4.0"
+    note: "Section I and Appendix B: statement of the ideal theorem, need for smooth fields, resistive induction equation and its expanded form."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

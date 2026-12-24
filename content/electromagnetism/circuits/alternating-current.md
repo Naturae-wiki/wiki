@@ -6,6 +6,12 @@ prerequisites:
 - electromagnetism/circuits/rlc-circuits
 tags: [electromagnetism, circuits, alternating-current, rms-value, frequency, phase]
 aliases: [corrente alternata, tensione alternata, valore efficace]
+references:
+  - title: "Alternating current"
+    author: "Wikipedia contributors"
+    url: "https://en.wikipedia.org/wiki/Alternating_current"
+    license: "CC-BY-SA-4.0"
+    note: "RMS as root of the mean square over a cycle, power at twice the voltage frequency, 50 and 60 Hz supplies, transformers and high voltage for transmission."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

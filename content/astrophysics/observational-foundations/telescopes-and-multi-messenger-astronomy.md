@@ -5,6 +5,12 @@ summary: Telescope optics and detectors across the electromagnetic spectrum, com
 prerequisites: [astrophysics/observational-foundations/astronomical-spectroscopy]
 tags: [astrophysics, telescopes, angular-resolution, detectors, multi-messenger, gravitational-waves]
 aliases: [telescopi, astronomia multimessaggera, astronomia multi-messaggero]
+references:
+  - title: "Multi-messenger astronomy"
+    author: "Wikipedia contributors"
+    url: "https://en.wikipedia.org/wiki/Multi-messenger_astronomy"
+    license: "CC-BY-SA-4.0"
+    note: "The four messengers; neutrinos of SN 1987A hours before the light; GW170817 with gamma rays 1.7 s later; IceCube neutrino of about 290 TeV on 22 September 2017 and TXS 0506+056."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

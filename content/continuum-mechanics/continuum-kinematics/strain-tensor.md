@@ -5,6 +5,22 @@ summary: "A measure of local stretching and shearing, from finite Green-Lagrange
 prerequisites: [continuum-mechanics/continuum-kinematics/deformation-gradient]
 tags: [continuum-mechanics, kinematics, strain, tensors, elasticity]
 aliases: [tensore di deformazione, tensore delle deformazioni]
+references:
+  - title: "Infinitesimal strain theory"
+    author: "Wikipedia contributors"
+    url: "https://en.wikipedia.org/wiki/Infinitesimal_strain_theory"
+    license: "CC-BY-SA-4.0"
+    note: "Text only: normal strains on the diagonal, engineering shear as change of a right angle, trace as relative volume change, skew-symmetric rotation, principal strains, compatibility."
+  - title: "Elastic waves in bearing raceways: the forward and inverse problem"
+    author: "Jessica J. Kent, Matheus de C. Loures, Art L. Gower"
+    url: "https://arxiv.org/abs/2412.14928"
+    license: "CC-BY-4.0"
+    note: "Definition of the small-strain tensor as the symmetric part of the displacement gradient, below eq. 2.5."
+  - title: "Notes on rate equations in nonlinear continuum mechanics"
+    author: "Daniel Aubram"
+    url: "https://arxiv.org/abs/1709.10048"
+    license: "CC-BY-4.0"
+    note: "Definition 2.12: Green-Lagrange strain as half of (C - I), with C the product of the transposed deformation gradient and the gradient."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

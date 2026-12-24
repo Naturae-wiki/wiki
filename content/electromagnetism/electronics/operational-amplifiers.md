@@ -6,6 +6,12 @@ prerequisites:
 - electromagnetism/electronics/transistors
 tags: [electromagnetism, electronics, operational-amplifier, negative-feedback, integrator, comparator]
 aliases: [amplificatore operazionale, amplificatori operazionali, operazionale]
+references:
+  - title: "Operational amplifier"
+    author: "Wikipedia contributors"
+    url: "https://en.wikipedia.org/wiki/Operational_amplifier"
+    license: "CC-BY-SA-4.0"
+    note: "Ideal properties, the two rules, non-inverting gain, open-loop gain of 100,000 or more, constant gain-bandwidth product, output current of about 25 mA, input offset voltage."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

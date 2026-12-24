@@ -5,6 +5,12 @@ summary: "Longitudinal and transverse waves in elastic solids, including P and S
 prerequisites: [continuum-mechanics/stress-and-constitutive-laws/balance-equations, continuum-mechanics/stress-and-constitutive-laws/elastic-moduli]
 tags: [continuum-mechanics, elasticity, waves, p-waves, s-waves]
 aliases: [onde elastiche, onde elastiche nei solidi, onde longitudinali e trasversali]
+references:
+  - title: "Elastic waves in bearing raceways: the forward and inverse problem"
+    author: "Jessica J. Kent, Matheus de C. Loures, Art L. Gower"
+    url: "https://arxiv.org/abs/2412.14928"
+    license: "CC-BY-4.0"
+    note: "Section 2.1, eqs. 2.1-2.5: isotropic Hooke's law, splitting into pressure and shear parts, P and S speeds from the Lamé parameters and density."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

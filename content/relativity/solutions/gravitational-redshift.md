@@ -5,6 +5,12 @@ summary: The change in frequency of light climbing out of a gravitational potent
 prerequisites: [relativity/solutions/schwarzschild-solution]
 tags: [general-relativity, redshift, gravitational-time-dilation, schwarzschild-metric, clocks]
 aliases: [redshift gravitazionale, spostamento verso il rosso gravitazionale, dilatazione gravitazionale del tempo]
+references:
+  - title: "Twenty-Three Lectures on General Relativity"
+    author: "William H. Kinney"
+    url: "https://arxiv.org/abs/2612.06502"
+    license: "CC-BY-SA-4.0"
+    note: "Sections 15.2-15.3: redshift between static observers, weak-field form, GPS clock shifts of +45.7, -7.2 and +38.5 microseconds a day."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

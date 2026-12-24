@@ -5,6 +5,12 @@ summary: "Conservation of mass, momentum and energy written for a continuum, wit
 prerequisites: [continuum-mechanics/stress-and-constitutive-laws/stress-tensor]
 tags: [continuum-mechanics, conservation-laws, momentum, energy, stress]
 aliases: [equazioni di bilancio, equazioni di Cauchy del moto, equazioni indefinite di equilibrio]
+references:
+  - title: "Notes on rate equations in nonlinear continuum mechanics"
+    author: "Daniel Aubram"
+    url: "https://arxiv.org/abs/1709.10048"
+    license: "CC-BY-4.0"
+    note: "Definitions 2.23 and 5.1, Theorem 2.2: mass conservation, momentum balance with the divergence of the stress and body force per unit mass, symmetric stress. Energy balance not covered."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

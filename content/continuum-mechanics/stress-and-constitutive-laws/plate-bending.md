@@ -5,6 +5,12 @@ summary: "Deformation of thin flat plates under transverse loads, governed by th
 prerequisites: [continuum-mechanics/stress-and-constitutive-laws/beam-bending]
 tags: [continuum-mechanics, elasticity, plates, biharmonic-equation, structures]
 aliases: [flessione delle piastre, piastre sottili, equazione di Sophie Germain-Lagrange]
+references:
+  - title: "Kirchhoff–Love plate theory"
+    author: "Wikipedia contributors"
+    url: "https://en.wikipedia.org/wiki/Kirchhoff%E2%80%93Love_plate_theory"
+    license: "CC-BY-SA-4.0"
+    note: "Text only: normals stay straight and normal, thickness unchanged, flexural rigidity, biharmonic equation for isotropic plates. Formulas and circular-plate results not checked."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
