@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 340" width="660" height="340" font-family="DejaVu Sans, Verdana, sans-serif" font-size="13" fill="none">
+<path d="M62 50h5l3 -6 6 12 6 -12 6 12 6 -12 3 6h5M102 50h20m0 -5v10M114 42h16v16h-16M130 50h12" stroke="#8C3B2E" stroke-width="1.6"/>
+<path d="M208 50h10M218 36v28M218 36h5l3 -6 6 12 6 -12 6 12 6 -12 3 6h5M218 64h20m0 -5v10M230 56h16v16h-16M246 64h12M258 36v28M258 50h10" stroke="#2F5D7C" stroke-width="1.6"/>
+<text x="102" y="18" fill="#8C3B2E" text-anchor="middle">Maxwell</text><text x="238" y="18" fill="#2F5D7C" text-anchor="middle">Kelvin-Voigt</text>
+<path d="M44 92V290h264" stroke="#2b2724"/>
+<path d="M176 100V290" stroke="#2b2724" stroke-width=".8" stroke-dasharray="2 3"/>
+<polyline points="44.0,290.0 44.0,245.0 176.0,110.0 176.0,155.0 308.0,155.0" stroke="#8C3B2E" stroke-width="2.3"/>
+<polyline points="44.0,290.0 48.4,285.7 52.8,281.8 57.2,278.3 61.6,275.2 66.0,272.3 70.4,269.7 74.8,267.3 79.2,265.2 83.6,263.3 88.0,261.6 92.4,260.0 96.8,258.6 101.2,257.3 105.6,256.1 110.0,255.0 114.4,254.1 118.8,253.2 123.2,252.4 127.6,251.7 132.0,251.1 136.4,250.5 140.8,250.0 145.2,249.5 149.6,249.1 154.0,248.7 158.4,248.3 162.8,248.0 167.2,247.7 171.6,247.5 176.0,247.2 180.4,251.3 184.8,255.0 189.2,258.3 193.6,261.3 198.0,264.1 202.4,266.5 206.8,268.8 211.2,270.8 215.6,272.6 220.0,274.3 224.4,275.8 228.8,277.1 233.2,278.3 237.6,279.5 242.0,280.5 246.4,281.4 250.8,282.2 255.2,282.9 259.6,283.6 264.0,284.2 268.4,284.8 272.8,285.3 277.2,285.7 281.6,286.1 286.0,286.5 290.4,286.8 294.8,287.1 299.2,287.4 303.6,287.6 308.0,287.9" stroke="#2F5D7C" stroke-width="2.3" stroke-dasharray="8 4"/>
+<text x="54" y="112" fill="#2b2724" text-anchor="start">stress on</text>
+<text x="186" y="112" fill="#2b2724" text-anchor="start">stress off</text>
+<text x="44" y="308" fill="#2b2724" text-anchor="middle">0</text>
+<text x="176" y="308" fill="#2b2724" text-anchor="middle">3</text>
+<text x="308" y="308" fill="#2b2724" text-anchor="middle">6</text>
+<text x="176" y="330" fill="#2b2724" text-anchor="middle">time, in units of λ</text>
+<text x="0" y="0" fill="#2b2724" text-anchor="middle" transform="translate(28 191) rotate(-90)">strain</text>
+<text x="516" y="18" fill="#2b2724" text-anchor="middle">Maxwell model, oscillating strain</text>
+<path d="M400 50V290h232" stroke="#2b2724"/>
+<polyline points="433.8,278.0 438.7,266.1 443.5,254.1 448.3,242.1 453.2,230.2 458.0,218.3 462.8,206.5 467.7,194.7 472.5,183.0 477.3,171.4 482.2,160.1 487.0,149.0 491.8,138.3 496.7,128.1 501.5,118.6 506.3,109.9 511.2,102.2 516.0,95.7 520.8,90.2 525.7,85.9 530.5,82.6 535.3,80.1 540.2,78.3 545.0,77.0 549.8,76.1 554.7,75.4 559.5,75.0 564.3,74.7 569.2,74.5 574.0,74.3 578.8,74.2 583.7,74.1 588.5,74.1 593.3,74.1 598.2,74.0 603.0,74.0 607.8,74.0 612.7,74.0 617.5,74.0 622.3,74.0 627.2,74.0 632.0,74.0" stroke="#8C3B2E" stroke-width="2.3"/>
+<polyline points="400.0,218.0 404.8,212.0 409.7,206.0 414.5,200.0 419.3,194.0 424.2,188.0 429.0,182.0 433.8,176.0 438.7,170.1 443.5,164.1 448.3,158.1 453.2,152.2 458.0,146.3 462.8,140.5 467.7,134.7 472.5,129.0 477.3,123.4 482.2,118.1 487.0,113.0 491.8,108.3 496.7,104.1 501.5,100.6 506.3,97.9 511.2,96.2 516.0,95.7 520.8,96.2 525.7,97.9 530.5,100.6 535.3,104.1 540.2,108.3 545.0,113.0 549.8,118.1 554.7,123.4 559.5,129.0 564.3,134.7 569.2,140.5 574.0,146.3 578.8,152.2 583.7,158.1 588.5,164.1 593.3,170.1 598.2,176.0 603.0,182.0 607.8,188.0 612.7,194.0 617.5,200.0 622.3,206.0 627.2,212.0 632.0,218.0" stroke="#2F5D7C" stroke-width="2.3" stroke-dasharray="8 4"/>
+<path d="M516 62V290" stroke="#2b2724" stroke-width=".8" stroke-dasharray="2 3"/>
+<path d="M400 290v5" stroke="#2b2724"/><text x="400" y="308" fill="#2b2724" text-anchor="middle">0.01</text>
+<path d="M458 290v5" stroke="#2b2724"/><text x="458" y="308" fill="#2b2724" text-anchor="middle">0.1</text>
+<path d="M516 290v5" stroke="#2b2724"/><text x="516" y="308" fill="#2b2724" text-anchor="middle">1</text>
+<path d="M574 290v5" stroke="#2b2724"/><text x="574" y="308" fill="#2b2724" text-anchor="middle">10</text>
+<path d="M632 290v5" stroke="#2b2724"/><text x="632" y="308" fill="#2b2724" text-anchor="middle">100</text>
+<path d="M400 290h-5" stroke="#2b2724"/><text x="391" y="295" fill="#2b2724" text-anchor="end">0.001</text>
+<path d="M400 218h-5" stroke="#2b2724"/><text x="391" y="223" fill="#2b2724" text-anchor="end">0.01</text>
+<path d="M400 146h-5" stroke="#2b2724"/><text x="391" y="151" fill="#2b2724" text-anchor="end">0.1</text>
+<path d="M400 74h-5" stroke="#2b2724"/><text x="391" y="79" fill="#2b2724" text-anchor="end">1</text>
+<text x="516" y="330" fill="#2b2724" text-anchor="middle">ω λ</text>
+<text x="568" y="65" fill="#8C3B2E" text-anchor="start">G′ (elastic)</text>
+<text x="575" y="130" fill="#2F5D7C" text-anchor="start">G″ (viscous)</text>
+<text x="414" y="46" fill="#2b2724" text-anchor="start">modulus / G</text>
+<text x="422" y="90" fill="#2b2724" text-anchor="start">flows</text><text x="544" y="268" fill="#2b2724" text-anchor="start">springs back</text>
+</svg>

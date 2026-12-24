@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 384" width="660" height="384" font-family="DejaVu Sans, Verdana, sans-serif" font-size="13" fill="#2b2724">
+<path d="M56 24V318H341.2M56.0 318v5M125.8 318v5M195.5 318v5M265.2 318v5M335.0 318v5M56 318.0h-5M56 264.0h-5M56 210.0h-5M56 156.0h-5M56 102.0h-5M56 48.0h-5" fill="none" stroke="#2b2724"/>
+<path d="M56 210.0H335.0" stroke="#2b2724" stroke-dasharray="2 4"/>
+<polyline points="56.0,102.0 63.8,103.2 71.5,106.8 79.2,112.5 87.0,119.9 94.8,128.6 102.5,138.1 110.2,148.1 118.0,158.1 125.8,167.9 133.5,177.4 141.2,186.3 149.0,194.6 156.8,202.2 164.5,209.3 172.2,215.7 180.0,221.6 187.8,226.8 195.5,231.6 203.2,235.9 211.0,239.8 218.8,243.2 226.5,246.3 234.2,249.1 242.0,251.5 249.8,253.7 257.5,255.6 265.2,257.3 273.0,258.8 280.8,260.1 288.5,261.1 296.2,262.0 304.0,262.8 311.8,263.3 319.5,263.7 327.2,263.9 335.0,264.0" fill="none" stroke="#2F5D7C" stroke-width="2.2"/>
+<polyline points="56.0,48.0 63.8,49.5 71.5,54.0 79.2,61.1 87.0,70.4 94.8,81.3 102.5,93.2 110.2,105.6 118.0,118.1 125.8,130.4 133.5,142.2 141.2,153.3 149.0,163.7 156.8,173.3 164.5,182.1 172.2,190.1 180.0,197.4 187.8,204.0 195.5,210.0 203.2,215.4 211.0,220.2 218.8,224.5 226.5,228.4 234.2,231.8 242.0,234.9 249.8,237.7 257.5,240.1 265.2,242.2 273.0,244.0 280.8,245.6 288.5,246.9 296.2,248.0 304.0,248.9 311.8,249.6 319.5,250.1 327.2,250.4 335.0,250.5" fill="none" stroke="#8C3B2E" stroke-width="2.2" stroke-dasharray="7 4"/>
+<circle cx="195.5" cy="231.6" r="5" fill="#2b2724"/>
+<text x="187.5" y="255.6" fill="#2b2724" text-anchor="end">1/γ = 0.8</text>
+<text x="114.9" y="96.6" fill="#8C3B2E" text-anchor="start">without time dilation</text>
+<text x="66.8" y="199.2" fill="#2F5D7C" text-anchor="start">relativistic</text>
+<text x="56.0" y="338.0" fill="#2b2724" text-anchor="middle">0°</text>
+<text x="125.8" y="338.0" fill="#2b2724" text-anchor="middle">45°</text>
+<text x="195.5" y="338.0" fill="#2b2724" text-anchor="middle">90°</text>
+<text x="265.2" y="338.0" fill="#2b2724" text-anchor="middle">135°</text>
+<text x="335.0" y="338.0" fill="#2b2724" text-anchor="middle">180°</text>
+<text x="47.0" y="323.0" fill="#2b2724" text-anchor="end">0</text>
+<text x="47.0" y="269.0" fill="#2b2724" text-anchor="end">0.5</text>
+<text x="47.0" y="215.0" fill="#2b2724" text-anchor="end">1</text>
+<text x="47.0" y="161.0" fill="#2b2724" text-anchor="end">1.5</text>
+<text x="47.0" y="107.0" fill="#2b2724" text-anchor="end">2</text>
+<text x="47.0" y="53.0" fill="#2b2724" text-anchor="end">2.5</text>
+<text x="195.5" y="362.0" fill="#2b2724" text-anchor="middle">angle θ, observer's frame</text>
+<text transform="translate(16 177.6) rotate(-90)" text-anchor="middle">observed / emitted frequency</text>
+<text x="520.0" y="22.0" fill="#2b2724" text-anchor="middle">Rest frame of the source</text>
+<path d="M528.8 104.2L580.8 93.9" stroke="#B07A2A" stroke-width="1.8"/><polygon points="586.7,92.7 578.6,98.4 577.1,90.6" fill="#B07A2A"/>
+<path d="M527.5 101.0L571.6 71.6" stroke="#B07A2A" stroke-width="1.8"/><polygon points="576.5,68.2 571.3,76.5 566.8,69.9" fill="#B07A2A"/>
+<path d="M525.0 98.5L554.4 54.4" stroke="#B07A2A" stroke-width="1.8"/><polygon points="557.8,49.5 556.1,59.2 549.5,54.7" fill="#B07A2A"/>
+<path d="M521.8 97.2L532.1 45.2" stroke="#B07A2A" stroke-width="1.8"/><polygon points="533.3,39.3 535.4,48.9 527.6,47.4" fill="#B07A2A"/>
+<path d="M518.2 97.2L507.9 45.2" stroke="#2b2724" stroke-width="1.8" stroke-dasharray="5 3"/><polygon points="506.7,39.3 512.4,47.4 504.6,48.9" fill="#2b2724"/>
+<path d="M515.0 98.5L485.6 54.4" stroke="#2b2724" stroke-width="1.8" stroke-dasharray="5 3"/><polygon points="482.2,49.5 490.5,54.7 483.9,59.2" fill="#2b2724"/>
+<path d="M512.5 101.0L468.4 71.6" stroke="#2b2724" stroke-width="1.8" stroke-dasharray="5 3"/><polygon points="463.5,68.2 473.2,69.9 468.7,76.5" fill="#2b2724"/>
+<path d="M511.2 104.2L459.2 93.9" stroke="#2b2724" stroke-width="1.8" stroke-dasharray="5 3"/><polygon points="453.3,92.7 462.9,90.6 461.4,98.4" fill="#2b2724"/>
+<path d="M511.2 107.8L459.2 118.1" stroke="#2b2724" stroke-width="1.8" stroke-dasharray="5 3"/><polygon points="453.3,119.3 461.4,113.6 462.9,121.4" fill="#2b2724"/>
+<path d="M512.5 111.0L468.4 140.4" stroke="#2b2724" stroke-width="1.8" stroke-dasharray="5 3"/><polygon points="463.5,143.8 468.7,135.5 473.2,142.1" fill="#2b2724"/>
+<path d="M515.0 113.5L485.6 157.6" stroke="#2b2724" stroke-width="1.8" stroke-dasharray="5 3"/><polygon points="482.2,162.5 483.9,152.8 490.5,157.3" fill="#2b2724"/>
+<path d="M518.2 114.8L507.9 166.8" stroke="#2b2724" stroke-width="1.8" stroke-dasharray="5 3"/><polygon points="506.7,172.7 504.6,163.1 512.4,164.6" fill="#2b2724"/>
+<path d="M521.8 114.8L532.1 166.8" stroke="#B07A2A" stroke-width="1.8"/><polygon points="533.3,172.7 527.6,164.6 535.4,163.1" fill="#B07A2A"/>
+<path d="M525.0 113.5L554.4 157.6" stroke="#B07A2A" stroke-width="1.8"/><polygon points="557.8,162.5 549.5,157.3 556.1,152.8" fill="#B07A2A"/>
+<path d="M527.5 111.0L571.6 140.4" stroke="#B07A2A" stroke-width="1.8"/><polygon points="576.5,143.8 566.8,142.1 571.3,135.5" fill="#B07A2A"/>
+<path d="M528.8 107.8L580.8 118.1" stroke="#B07A2A" stroke-width="1.8"/><polygon points="586.7,119.3 577.1,121.4 578.6,113.6" fill="#B07A2A"/>
+<circle cx="520" cy="106" r="6" fill="#8C3B2E"/>
+<text x="520.0" y="194.0" fill="#2b2724" text-anchor="middle">Source moving at 0.6 c</text>
+<path d="M529.0 277.1L581.7 271.9" stroke="#B07A2A" stroke-width="1.8"/><polygon points="587.7,271.3 579.1,276.2 578.3,268.2" fill="#B07A2A"/>
+<path d="M528.6 275.3L579.2 259.6" stroke="#B07A2A" stroke-width="1.8"/><polygon points="584.9,257.8 577.5,264.3 575.2,256.7" fill="#B07A2A"/>
+<path d="M527.8 273.5L573.7 247.1" stroke="#B07A2A" stroke-width="1.8"/><polygon points="578.9,244.1 573.1,252.0 569.1,245.1" fill="#B07A2A"/>
+<path d="M526.4 271.7L564.1 234.5" stroke="#B07A2A" stroke-width="1.8"/><polygon points="568.4,230.2 564.8,239.4 559.2,233.7" fill="#B07A2A"/>
+<path d="M524.1 270.0L548.4 222.9" stroke="#2b2724" stroke-width="1.8" stroke-dasharray="5 3"/><polygon points="551.2,217.6 550.6,227.4 543.5,223.7" fill="#2b2724"/>
+<path d="M520.6 269.0L524.1 216.1" stroke="#2b2724" stroke-width="1.8" stroke-dasharray="5 3"/><polygon points="524.5,210.2 527.9,219.4 519.9,218.9" fill="#2b2724"/>
+<path d="M515.8 270.0L491.4 223.0" stroke="#2b2724" stroke-width="1.8" stroke-dasharray="5 3"/><polygon points="488.6,217.7 496.3,223.8 489.2,227.5" fill="#2b2724"/>
+<path d="M511.7 274.6L462.6 254.5" stroke="#2b2724" stroke-width="1.8" stroke-dasharray="5 3"/><polygon points="457.1,252.2 466.9,251.9 463.9,259.3" fill="#2b2724"/>
+<path d="M511.7 281.4L462.6 301.5" stroke="#2b2724" stroke-width="1.8" stroke-dasharray="5 3"/><polygon points="457.1,303.8 463.9,296.7 466.9,304.1" fill="#2b2724"/>
+<path d="M515.8 286.0L491.4 333.0" stroke="#2b2724" stroke-width="1.8" stroke-dasharray="5 3"/><polygon points="488.6,338.3 489.2,328.5 496.3,332.2" fill="#2b2724"/>
+<path d="M520.6 287.0L524.1 339.9" stroke="#2b2724" stroke-width="1.8" stroke-dasharray="5 3"/><polygon points="524.5,345.8 519.9,337.1 527.9,336.6" fill="#2b2724"/>
+<path d="M524.1 286.0L548.4 333.1" stroke="#2b2724" stroke-width="1.8" stroke-dasharray="5 3"/><polygon points="551.2,338.4 543.5,332.3 550.6,328.6" fill="#2b2724"/>
+<path d="M526.4 284.3L564.1 321.5" stroke="#B07A2A" stroke-width="1.8"/><polygon points="568.4,325.8 559.2,322.3 564.8,316.6" fill="#B07A2A"/>
+<path d="M527.8 282.5L573.7 308.9" stroke="#B07A2A" stroke-width="1.8"/><polygon points="578.9,311.9 569.1,310.9 573.1,304.0" fill="#B07A2A"/>
+<path d="M528.6 280.7L579.2 296.4" stroke="#B07A2A" stroke-width="1.8"/><polygon points="584.9,298.2 575.2,299.3 577.5,291.7" fill="#B07A2A"/>
+<path d="M529.0 278.9L581.7 284.1" stroke="#B07A2A" stroke-width="1.8"/><polygon points="587.7,284.7 578.3,287.8 579.1,279.8" fill="#B07A2A"/>
+<circle cx="520" cy="278" r="6" fill="#8C3B2E"/>
+<path d="M486.0 364.0L536.0 364.0" stroke="#2F5D7C" stroke-width="1.8"/><polygon points="542.0,364.0 533.0,368.0 533.0,360.0" fill="#2F5D7C"/>
+<text x="554.0" y="369.0" fill="#2F5D7C" text-anchor="middle">v</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 330" width="700" height="330" font-family="DejaVu Sans, Verdana, sans-serif" font-size="13" fill="#2b2724">
+<path d="M20 215H155" fill="none" stroke="#2b2724" stroke-width="2" />
+<polygon points="163,215 153,220 153,210" fill="#2b2724"/>
+<path d="M207 215H312" fill="none" stroke="#2b2724" stroke-width="2" />
+<polygon points="320,215 310,220 310,210" fill="#2b2724"/>
+<path d="M185 173V78" fill="none" stroke="#2b2724" stroke-width="2" />
+<polygon points="185,68 190,78 180,78" fill="#2b2724"/>
+<path d="M58 195V235" fill="none" stroke="#8C3B2E" stroke-width="2.4" />
+<polygon points="58,187 63,197 53,197" fill="#8C3B2E"/>
+<polygon points="58,243 53,233 63,233" fill="#8C3B2E"/>
+<circle cx="100" cy="215" r="8" fill="none" stroke="#2F5D7C" stroke-width="2"/><circle cx="100" cy="215" r="2.8" fill="#2F5D7C"/>
+<path d="M185 189V241" fill="none" stroke="#8C3B2E" stroke-width="2.4" />
+<polygon points="185,181 190,191 180,191" fill="#8C3B2E"/>
+<polygon points="185,249 180,239 190,239" fill="#8C3B2E"/>
+<circle cx="185" cy="215" r="8" fill="none" stroke="#2F5D7C" stroke-width="2"/><circle cx="185" cy="215" r="2.8" fill="#2F5D7C"/>
+<circle cx="185" cy="115" r="8" fill="none" stroke="#2F5D7C" stroke-width="2"/><circle cx="185" cy="115" r="2.8" fill="#2F5D7C"/>
+<text x="74" y="265" text-anchor="middle" fill="#2b2724">incident light:</text>
+<text x="74" y="282" text-anchor="middle" fill="#2b2724">both polarizations</text>
+<text x="197" y="265" text-anchor="start" fill="#2b2724">electron</text>
+<text x="258" y="203" text-anchor="middle" fill="#2b2724">beam goes on</text>
+<text x="185" y="58" text-anchor="middle" fill="#2b2724">observer at 90°</text>
+<text x="201" y="112" text-anchor="start" fill="#2b2724">only motion across</text>
+<text x="201" y="129" text-anchor="start" fill="#2b2724">the page is seen</text>
+<text x="170" y="20" text-anchor="middle" fill="#2b2724">scattering at a right angle</text>
+<path d="M420 52V270H670M420.0 270v5M482.5 270v5M545.0 270v5M607.5 270v5M670.0 270v5M420 270.0h-5M420 165.0h-5M420 60.0h-5" fill="none" stroke="#2b2724" stroke-width="1.4" />
+<text x="420" y="290" text-anchor="middle" fill="#2b2724">0°</text>
+<text x="482" y="290" text-anchor="middle" fill="#2b2724">45°</text>
+<text x="545" y="290" text-anchor="middle" fill="#2b2724">90°</text>
+<text x="608" y="290" text-anchor="middle" fill="#2b2724">135°</text>
+<text x="670" y="290" text-anchor="middle" fill="#2b2724">180°</text>
+<text x="411" y="275" text-anchor="end" fill="#2b2724">0</text>
+<text x="411" y="170" text-anchor="end" fill="#2b2724">0.5</text>
+<text x="411" y="65" text-anchor="end" fill="#2b2724">1</text>
+<text x="545" y="312" text-anchor="middle" fill="#2b2724">scattering angle θ</text>
+<text x="545" y="20" text-anchor="middle" fill="#2b2724">dσ/dΩ / (classical electron radius)²</text>
+<path d="M420.0 60.0L426.9 60.0L433.9 60.0L440.8 60.0L447.8 60.0L454.7 60.0L461.7 60.0L468.6 60.0L475.6 60.0L482.5 60.0L489.4 60.0L496.4 60.0L503.3 60.0L510.3 60.0L517.2 60.0L524.2 60.0L531.1 60.0L538.1 60.0L545.0 60.0L551.9 60.0L558.9 60.0L565.8 60.0L572.8 60.0L579.7 60.0L586.7 60.0L593.6 60.0L600.6 60.0L607.5 60.0L614.4 60.0L621.4 60.0L628.3 60.0L635.3 60.0L642.2 60.0L649.2 60.0L656.1 60.0L663.1 60.0L670.0 60.0" fill="none" stroke="#2F5D7C" stroke-width="2.4" stroke-dasharray="8 5"/>
+<path d="M420.0 60.0L426.9 61.6L433.9 66.3L440.8 74.1L447.8 84.6L454.7 97.5L461.7 112.5L468.6 129.1L475.6 146.8L482.5 165.0L489.4 183.2L496.4 200.9L503.3 217.5L510.3 232.5L517.2 245.4L524.2 255.9L531.1 263.7L538.1 268.4L545.0 270.0L551.9 268.4L558.9 263.7L565.8 255.9L572.8 245.4L579.7 232.5L586.7 217.5L593.6 200.9L600.6 183.2L607.5 165.0L614.4 146.8L621.4 129.1L628.3 112.5L635.3 97.5L642.2 84.6L649.2 74.1L656.1 66.3L663.1 61.6L670.0 60.0" fill="none" stroke="#8C3B2E" stroke-width="2.4" stroke-dasharray="2 4"/>
+<path d="M420.0 60.0L426.9 60.8L433.9 63.2L440.8 67.0L447.8 72.3L454.7 78.8L461.7 86.2L468.6 94.5L475.6 103.4L482.5 112.5L489.4 121.6L496.4 130.5L503.3 138.8L510.3 146.2L517.2 152.7L524.2 158.0L531.1 161.8L538.1 164.2L545.0 165.0L551.9 164.2L558.9 161.8L565.8 158.0L572.8 152.7L579.7 146.2L586.7 138.8L593.6 130.5L600.6 121.6L607.5 112.5L614.4 103.4L621.4 94.5L628.3 86.2L635.3 78.8L642.2 72.3L649.2 67.0L656.1 63.2L663.1 60.8L670.0 60.0" fill="none" stroke="#2b2724" stroke-width="2.4" stroke-dasharray=""/>
+<text x="545" y="52" text-anchor="middle" fill="#2F5D7C">perpendicular</text>
+<text x="545" y="127" text-anchor="middle" fill="#2b2724">unpolarized</text>
+<text x="545" y="197" text-anchor="middle" fill="#8C3B2E">in the</text>
+<text x="545" y="214" text-anchor="middle" fill="#8C3B2E">plane</text>
+</svg>
