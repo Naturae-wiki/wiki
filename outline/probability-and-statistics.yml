@@ -29,6 +29,50 @@ sections:
     summary: The sum of many independent random variables tends to a Gaussian distribution.
     prerequisites:
     - probability-and-statistics/probability/gaussian-distribution
+  - id: probability-and-statistics/probability/conditional-probability-and-independence
+    title: "Conditional probability and independence"
+    summary: "Updating probabilities when something is known, the product rule and events that do not influence each other."
+    prerequisites: [probability-and-statistics/probability/probability-axioms]
+  - id: probability-and-statistics/probability/bayes-theorem
+    title: "Bayes' theorem"
+    summary: "Reversing a conditional probability, from the chance of the evidence given a cause to that of the cause given the evidence."
+    prerequisites: [probability-and-statistics/probability/conditional-probability-and-independence]
+  - id: probability-and-statistics/probability/expectation-and-variance
+    title: "Expectation and variance"
+    summary: "The centre and the spread of a random variable, linearity and the variance of a sum."
+    prerequisites: [probability-and-statistics/probability/random-variables, probability-and-statistics/probability/conditional-probability-and-independence]
+  - id: probability-and-statistics/probability/joint-distributions-and-covariance
+    title: "Joint distributions and covariance"
+    summary: "Several random variables together, their marginals, covariance and correlation, and why zero correlation is not independence."
+    prerequisites: [probability-and-statistics/probability/expectation-and-variance]
+  - id: probability-and-statistics/probability/geometric-and-negative-binomial-distributions
+    title: "Geometric and negative binomial distributions"
+    summary: "How many trials until the first success, or the r-th, and the lack of memory."
+    prerequisites: [probability-and-statistics/probability/expectation-and-variance]
+  - id: probability-and-statistics/probability/exponential-and-gamma-distributions
+    title: "Exponential and gamma distributions"
+    summary: "Waiting times between random events, their lack of memory and the sum of several waits."
+    prerequisites: [probability-and-statistics/probability/expectation-and-variance]
+  - id: probability-and-statistics/probability/moment-generating-functions
+    title: "Moment generating functions"
+    summary: "One function that holds all the moments of a distribution and turns sums into products."
+    prerequisites: [probability-and-statistics/probability/expectation-and-variance]
+  - id: probability-and-statistics/probability/concentration-inequalities
+    title: "Concentration inequalities"
+    summary: "Bounds on how far a random variable strays from its mean, by Markov, Chebyshev, Chernoff and Hoeffding."
+    prerequisites: [probability-and-statistics/probability/moment-generating-functions]
+  - id: probability-and-statistics/probability/law-of-large-numbers
+    title: "Law of large numbers"
+    summary: "Averages of many independent observations settle on the expected value, in the weak and strong sense."
+    prerequisites: [probability-and-statistics/probability/concentration-inequalities]
+  - id: probability-and-statistics/probability/multivariate-gaussian-distribution
+    title: "Multivariate Gaussian distribution"
+    summary: "The bell curve in several dimensions, its covariance ellipses, marginals and conditionals."
+    prerequisites: [probability-and-statistics/probability/joint-distributions-and-covariance, probability-and-statistics/probability/gaussian-distribution, algebra/linear-algebra/spectral-theorem]
+  - id: probability-and-statistics/probability/conditional-expectation
+    title: "Conditional expectation"
+    summary: "The best prediction of one variable from another, and the laws of total expectation and total variance."
+    prerequisites: [probability-and-statistics/probability/joint-distributions-and-covariance]
 - id: probability-and-statistics/statistics
   title: Statistics
   from: MAT.15
@@ -38,6 +82,42 @@ sections:
     summary: Sampling distributions for fit quality and for small-sample estimates of a mean.
     prerequisites:
     - probability-and-statistics/probability/gaussian-distribution
+  - id: probability-and-statistics/statistics/descriptive-statistics
+    title: "Descriptive statistics"
+    summary: "Summarising data with means, medians, quantiles, spread, histograms and box plots, and what each summary hides."
+    prerequisites: []
+  - id: probability-and-statistics/statistics/sampling-distributions
+    title: "Sampling distributions"
+    summary: "How an estimate computed from a sample varies from sample to sample, and the standard error."
+    prerequisites: [probability-and-statistics/probability/central-limit-theorem, probability-and-statistics/probability/expectation-and-variance, probability-and-statistics/statistics/descriptive-statistics]
+  - id: probability-and-statistics/statistics/point-estimation
+    title: "Point estimation"
+    summary: "Judging estimators by bias, variance and consistency, and the bound of Cramér and Rao."
+    prerequisites: [probability-and-statistics/statistics/sampling-distributions, experimental-methods/statistics-for-physics/maximum-likelihood-estimation]
+  - id: probability-and-statistics/statistics/permutation-tests-and-the-bootstrap
+    title: "Permutation tests and the bootstrap"
+    summary: "Measuring significance and uncertainty by reshuffling or resampling the data itself."
+    prerequisites: [probability-and-statistics/statistics/sampling-distributions, discrete-mathematics/combinatorics/permutations-and-combinations]
+  - id: probability-and-statistics/statistics/statistical-power-and-sample-size
+    title: "Statistical power and sample size"
+    summary: "The chance of detecting a real effect, and how large a study must be."
+    prerequisites: [probability-and-statistics/statistics/sampling-distributions, probability-and-statistics/statistics/chi-squared-and-student-t-distributions]
+  - id: probability-and-statistics/statistics/multiple-testing
+    title: "Multiple testing"
+    summary: "Why many tests produce false discoveries, and corrections by Bonferroni and by Benjamini and Hochberg."
+    prerequisites: [probability-and-statistics/statistics/statistical-power-and-sample-size]
+  - id: probability-and-statistics/statistics/analysis-of-variance
+    title: "Analysis of variance"
+    summary: "Comparing the means of several groups by splitting the variation into between and within, with the F test."
+    prerequisites: [probability-and-statistics/statistics/sampling-distributions, probability-and-statistics/statistics/chi-squared-and-student-t-distributions]
+  - id: probability-and-statistics/statistics/correlation-and-causation
+    title: "Correlation and causation"
+    summary: "What a correlation coefficient measures, confounding, Simpson's paradox and what experiments add."
+    prerequisites: [probability-and-statistics/probability/joint-distributions-and-covariance, probability-and-statistics/statistics/descriptive-statistics]
+  - id: probability-and-statistics/statistics/bayesian-inference
+    title: "Bayesian inference"
+    summary: "Learning a parameter by turning a prior distribution into a posterior, with conjugate priors and credible intervals."
+    prerequisites: [probability-and-statistics/probability/bayes-theorem, probability-and-statistics/probability/exponential-and-gamma-distributions, probability-and-statistics/probability/binomial-and-poisson-distributions]
 - id: probability-and-statistics/stochastic-processes
   title: Stochastic processes
   from: MAT.15
@@ -53,3 +133,23 @@ sections:
     prerequisites:
     - probability-and-statistics/stochastic-processes/stochastic-processes
     - algebra/linear-algebra/eigenvalues-and-eigenvectors
+  - id: probability-and-statistics/stochastic-processes/random-walks
+    title: "Random walks"
+    summary: "Sums of random steps, their spread with the square root of time, return to the origin and the gambler's ruin."
+    prerequisites: [probability-and-statistics/probability/expectation-and-variance, probability-and-statistics/probability/binomial-and-poisson-distributions]
+  - id: probability-and-statistics/stochastic-processes/poisson-process
+    title: "Poisson process"
+    summary: "Events that happen independently at a constant average rate, counted, timed, merged and thinned."
+    prerequisites: [probability-and-statistics/probability/exponential-and-gamma-distributions, probability-and-statistics/probability/binomial-and-poisson-distributions]
+  - id: probability-and-statistics/stochastic-processes/martingales
+    title: "Martingales"
+    summary: "Fair games in mathematical form, stopping times and why no betting system beats them."
+    prerequisites: [probability-and-statistics/probability/conditional-expectation, probability-and-statistics/stochastic-processes/random-walks]
+  - id: probability-and-statistics/stochastic-processes/queueing-theory
+    title: "Queueing theory"
+    summary: "Waiting lines with random arrivals and services, Little's law and why delays explode near full load."
+    prerequisites: [probability-and-statistics/stochastic-processes/poisson-process, probability-and-statistics/stochastic-processes/markov-chains]
+  - id: probability-and-statistics/stochastic-processes/markov-chain-monte-carlo
+    title: "Markov chain Monte Carlo"
+    summary: "Sampling from a distribution known only up to a constant by running a Markov chain that has it as its limit."
+    prerequisites: [probability-and-statistics/statistics/bayesian-inference, probability-and-statistics/stochastic-processes/markov-chains]

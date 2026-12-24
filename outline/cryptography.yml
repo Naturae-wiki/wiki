@@ -67,3 +67,42 @@ sections:
         title: "Password storage"
         summary: "Keeping passwords so that a stolen database is of little use, with salts and slow hash functions."
         prerequisites: [cryptography/symmetric-cryptography/cryptographic-hash-functions]
+      - id: cryptography/public-key-cryptography/secret-sharing
+        title: "Secret sharing"
+        summary: "Splitting a secret among people so that enough of them can rebuild it and fewer learn nothing."
+        prerequisites: [cryptography/symmetric-cryptography/perfect-secrecy-and-the-one-time-pad, discrete-mathematics/number-theory/finite-fields]
+      - id: cryptography/public-key-cryptography/homomorphic-encryption
+        title: "Homomorphic encryption"
+        summary: "Computing on encrypted data without decrypting them."
+        prerequisites: [cryptography/public-key-cryptography/rsa-cryptosystem, cryptography/public-key-cryptography/post-quantum-cryptography]
+      - id: cryptography/public-key-cryptography/secure-multiparty-computation
+        title: "Secure multiparty computation"
+        summary: "Computing a joint result while each party keeps its input private."
+        prerequisites: [cryptography/public-key-cryptography/secret-sharing, cryptography/public-key-cryptography/zero-knowledge-proofs]
+  - id: cryptography/system-security
+    title: "System security"
+    pages:
+      - id: cryptography/system-security/threat-modelling-and-secure-design
+        title: "Threat modelling and secure design"
+        summary: "Listing what can go wrong before it does, and principles such as least privilege and defence in depth."
+        prerequisites: [cryptography/symmetric-cryptography/security-goals-and-attack-models]
+      - id: cryptography/system-security/memory-corruption-and-its-defences
+        title: "Memory corruption and its defences"
+        summary: "Why writing past a buffer can take over a program, and the protections that stop it."
+        prerequisites: [operating-systems/memory-and-storage/virtual-memory-and-paging, computer-architecture/processors/instruction-sets-and-assembly-language, cryptography/system-security/threat-modelling-and-secure-design]
+      - id: cryptography/system-security/web-application-security
+        title: "Web application security"
+        summary: "Injection, cross-site scripting and request forgery as one mistake, mixing data and code, and their remedies."
+        prerequisites: [computer-networks/internet-protocols/hypertext-transfer-protocol, databases/relational-databases/sql, cryptography/system-security/threat-modelling-and-secure-design]
+      - id: cryptography/system-security/user-authentication
+        title: "User authentication"
+        summary: "Proving who you are with what you know, have or are, up to passkeys."
+        prerequisites: [cryptography/public-key-cryptography/password-storage, cryptography/public-key-cryptography/digital-signatures]
+      - id: cryptography/system-security/side-channels
+        title: "Side channels"
+        summary: "Secrets that leak through time, power or shared caches, and code written to avoid it."
+        prerequisites: [computer-architecture/memory-and-parallelism/cache-memory, cryptography/public-key-cryptography/rsa-cryptosystem]
+      - id: cryptography/system-security/differential-privacy
+        title: "Differential privacy"
+        summary: "Publishing statistics with noise so that no one's presence in the data can be told."
+        prerequisites: [probability-and-statistics/probability/expectation-and-variance, probability-and-statistics/probability/conditional-probability-and-independence]
