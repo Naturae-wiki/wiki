@@ -46,7 +46,7 @@ $$
 \frac{\dd v}{\dd t} = -\frac1\rho\frac{\partial p}{\partial y} - fu + F_{r,y}.
 $$
 
-Check the signs: in the north, where $f > 0$, eastward motion ($u > 0$) is accelerated southwards, to its right. Vertically, the pressure gradient and gravity are each about $10\unit{m/s^2}$ and far exceed everything else, so large-scale flow stays in hydrostatic balance, $\partial p/\partial z = -\rho g$.
+Check the signs: in the north, where $f > 0$, eastward motion ($u > 0$) is accelerated southwards, to its right. (A further Coriolis term proportional to $w$ is left out, because large-scale vertical motion is so slow.) Vertically, the pressure gradient and gravity are each about $10\unit{m/s^2}$ and far exceed everything else, so large-scale flow stays in hydrostatic balance, $\partial p/\partial z = -\rho g$.
 
 ## Which terms matter: the Rossby number
 
@@ -91,7 +91,7 @@ $$
 \tan\alpha = \frac kf,\qquad V = \frac{G}{\sqrt{f^2 + k^2}}.
 $$
 
-The wind is slower than geostrophic and crosses the isobars towards low pressure. For $k = f/2$ it is turned by $27^\circ$ and slowed to $89\%$. Surface air thus spirals into lows, where it must rise, cool and form cloud, and out of highs, where air sinks and skies tend to be clear.
+The wind is slower than geostrophic and crosses the isobars towards low pressure. (In the southern hemisphere use $|f|$; the wind still slants towards low pressure.) For $k = f/2$ it is turned by $27^\circ$ and slowed to $89\%$. Surface air thus spirals into lows, where it must rise, cool and form cloud, and out of highs, where air sinks and skies tend to be clear.
 
 ![Left: forces on moving air in the northern hemisphere, seen from above. Without friction the wind runs along the isobars and the Coriolis force cancels the pressure force; with drag the wind is slower and slants towards low pressure. Right: south-north section at 45 degrees latitude, looking west. Pressure surfaces lie lower over cold air, so their slope, and the wind blowing from the west towards the reader, both increase with height](../../../figures/geophysics/atmosphere-and-ocean/geostrophic-and-thermal-wind.svg)
 

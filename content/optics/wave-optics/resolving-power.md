@@ -112,7 +112,7 @@ At the distance of the Moon, $3.84\times10^8\unit{m}$, this corresponds to $107\
 - **Dimensions.** $\lambda/D$ is a ratio of lengths, an angle in radians; $\mathcal R$ is a pure number.
 - **Limit of geometrical optics.** As $\lambda \to 0$, $\theta_\text{min} \to 0$ and $\mathcal R \to \infty$: only wave effects set these limits.
 - **Two slits.** With $N = 2$ and $m = 1$, $\mathcal R = 2$: a double slit tells violet from red and hardly more.
-- **A link between angle and spectrum.** The grating's formula gives $\mathcal R = 0$ for $m = 0$: the undeviated order separates no colours.
+- **Zeroth order.** The grating's formula gives $\mathcal R = 0$ for $m = 0$: the undeviated order separates no colours.
 
 ## Common mistakes
 

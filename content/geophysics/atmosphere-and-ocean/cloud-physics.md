@@ -83,9 +83,9 @@ $$
 r\frac{\dd r}{\dd t} = G\,s,\qquad \frac1G = \frac{\rho_wR_vT}{D\,e_s} + \frac{\rho_wL}{KT}\left(\frac{L}{R_vT} - 1\right),
 $$
 
-and so $r^2 = r_0^2 + 2Gst$. At $5\unit{^\circ C}$, with $e_s = 872\unit{Pa}$, $D = 2.2\times10^{-5}\unit{m^2/s}$, $K = 0.024\unit{W/(m\,K)}$ and $L = 2.5\times10^6\unit{J/kg}$, $G = 7.4\times10^{-11}\unit{m^2/s}$.
+and so $r^2 = r_0^2 + 2Gst$. At $5\unit{^\circ C}$, with $e_s = 872\unit{Pa}$, $D = 2.2\times10^{-5}\unit{m^2/s}$, $K = 0.024\unit{W/(m\,K)}$ and $L = 2.5\times10^6\unit{J/kg}$, $G = 7.3\times10^{-11}\unit{m^2/s}$.
 
-Take $s = 0.3\%$. A droplet reaches $10\unit{\mu m}$ in about $4$ minutes and $25\unit{\mu m}$ in $23$ minutes. A radius of $1\unit{mm}$ would take $26$ days. Condensation makes clouds, but it cannot make rain.
+Take $s = 0.3\%$. A droplet reaches $10\unit{\mu m}$ in about $4$ minutes and $25\unit{\mu m}$ in $24$ minutes. A radius of $1\unit{mm}$ would take $26$ days. Condensation makes clouds, but it cannot make rain.
 
 ## Warm rain: collision and coalescence
 
@@ -107,13 +107,14 @@ $$
 \frac{e_s}{e_i} = \exp\left[\frac{L_f}{R_v}\left(\frac1T - \frac1{T_0}\right)\right],
 $$
 
-where $e_i$ is the saturation pressure over ice. At $-15\unit{^\circ C}$ the ratio is $1.17$. Air just saturated for droplets is therefore supersaturated by $17\%$ for ice, against a few tenths of a per cent available to droplets in a warm cloud. The crystals grow quickly, the vapour falls below saturation for water, and the droplets evaporate to feed them. This is the **Wegener–Bergeron–Findeisen process**. The crystals then clump into snowflakes or collect freezing droplets as graupel and hail, and melt into rain if the air below is warm.
+where $e_i$ is the saturation pressure over ice. At $-15\unit{^\circ C}$ the ratio is $1.17$ (about $1.16$ if one allows for the slow decrease of $L_f$ below $0\unit{^\circ C}$). Air just saturated for droplets is therefore supersaturated by some $16\%$ for ice, against a few tenths of a per cent available to droplets in a warm cloud. The crystals grow quickly, the vapour falls below saturation for water, and the droplets evaporate to feed them. This is the **Wegener–Bergeron–Findeisen process**. The crystals then clump into snowflakes or collect freezing droplets as graupel and hail, and melt into rain if the air below is warm.
 
 ## Checks
 
 - **Dimensions.** $\sigma/(\rho_wR_vT)$ is $\mathrm{(N/m)/(J/m^3) = m}$. $E\,w\,v/\rho_w$ is a speed.
 - **Large drops.** As $r \to \infty$, $s_\text{eq} \to 0$: the flat surface is recovered.
 - **No salt.** With $B = 0$ the curve has no maximum, and small drops are always unstable.
+- **Limits of the model.** The growth law leaves out the curvature and salt terms, which matter below a micrometre or so. Real clouds are turbulent, mix with dry air and hold drops of many sizes, all of which alter these growth times.
 
 ## Common mistakes
 
@@ -121,7 +122,6 @@ where $e_i$ is the saturation pressure over ice. At $-15\unit{^\circ C}$ the rat
 - **Thinking clouds are vapour.** Vapour is invisible; the white is light scattered by droplets or ice.
 - **Assuming a cloud must rain.** Most droplets evaporate again. Rain needs collisions or ice, and time.
 - **Extrapolating condensation.** The law $r \propto \sqrt t$ holds back large drops, however moist the air.
-- **Limits of the model.** Real clouds are turbulent, mix with dry air and hold drops of many sizes, all of which alter these growth times.
 
 ## Connections
 

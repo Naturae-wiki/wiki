@@ -111,7 +111,7 @@ $$
 n - 1 = \frac{43\times632.8\times10^{-9}}{2\times0.0500} = 2.7\times10^{-4} .
 $$
 
-**The sodium doublet.** Sodium light has two strong lines at $589.0$ and $589.6\unit{nm}$. Then $\lambda_1\lambda_2/(\lambda_2-\lambda_1) = 0.579\unit{mm}$. The fringes first disappear at $\Delta = 0.289\unit{mm}$, about $490$ fringes from equal arms. They then return, and vanish again each time the mirror moves another $0.289\unit{mm}$. A splitting of one part in a thousand is measured with a screw and a naked eye.
+**The sodium doublet.** Sodium light has two strong lines at $589.0$ and $589.6\unit{nm}$. Then $\lambda_1\lambda_2/(\lambda_2-\lambda_1) = 0.579\unit{mm}$. The fringes first disappear at $\Delta = 0.289\unit{mm}$, about $490$ fringes from equal arms. They then return, and vanish again each time the mirror moves another $0.289\unit{mm}$. A splitting of one part in a thousand is measured with a screw and a naked eye. The two lines are not really equally strong: a thin sodium vapour emits the $589.0\unit{nm}$ line twice as strongly as the other. The visibility then falls to $(2-1)/(2+1) = 1/3$ instead of zero, but the minima are at the same places.
 
 **White light.** For a band $100\unit{nm}$ wide around $550\unit{nm}$, $\ell_c \sim 550^2/100\unit{nm} \approx 3\unit{\mu m}$. Only a few fringes are visible, as in the figure. This is hard to find but useful, because it marks the position of equal arms without ambiguity.
 

@@ -74,7 +74,7 @@ To see it, take the curl with respect to $\vec r$. Since $\dd\vec\ell_1$ does no
 **Step 3.** The flux through circuit 2 is, by [Stokes' theorem](../../geometry/vector-and-tensor-calculus/stokes-theorem.md),
 
 $$
-\Phi_2 = \int_{S_2}(\nabla\times\vec A)\cdot\vers n\,\dd S = \oint_{C_2}\vec A\cdot\dd\vec\ell_2
+\Phi_2 = \int_{S_2}(\nabla\times\vec A)\cdot\vers n\,\dd A = \oint_{C_2}\vec A\cdot\dd\vec\ell_2
 $$
 
 **Step 4.** Inserting $\vec A$ and dividing by $I_1$ gives **Neumann's formula**:

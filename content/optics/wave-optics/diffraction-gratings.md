@@ -27,7 +27,7 @@ The idea builds on two slits. With two, the fringes are broad: moving slightly a
 
 ## The grating equation
 
-Let the slits be a distance $d$ apart, the **grating period** (in metres; its inverse $1/d$ is quoted in lines per millimetre). Light of wavelength $\lambda$ arrives at an angle $\theta_\text{i}$ to the normal and leaves at an angle $\theta$, both positive on the same side. Between neighbouring slits, the outgoing paths differ by $d\sin\theta$ and the incoming ones by $d\sin\theta_\text{i}$. The total path difference is $d(\sin\theta - \sin\theta_\text{i})$, and all slits add in step when
+Let the slits be a distance $d$ apart, the **grating period** (in metres; its inverse $1/d$ is quoted in lines per millimetre). Light of wavelength $\lambda$ arrives travelling at an angle $\theta_\text{i}$ to the normal and leaves travelling at an angle $\theta$. Both angles describe the direction of travel and have the same sign when they lean the same way, so light that goes straight through has $\theta = \theta_\text{i}$. Of two neighbouring slits, the one farther along in the direction of positive angles is reached later, by a path $d\sin\theta_\text{i}$, but has a shorter way out, by $d\sin\theta$. The total path difference is $d(\sin\theta - \sin\theta_\text{i})$, and all slits add in step when
 
 $$
 d\,(\sin\theta_m - \sin\theta_\text{i}) = m\lambda,\qquad m = 0, \pm1, \pm2,\dots
@@ -37,7 +37,7 @@ This is the **grating equation**, and $m$ is the **order**. In the zeroth order,
 
 ## The intensity pattern
 
-Take $N$ slits of width $a$ at normal incidence, and let the pattern be observed far away or in the focal plane of a lens. From the [Fraunhofer theory](fraunhofer-diffraction.md), one slit sends an amplitude proportional to $\sin\beta/\beta$ into the direction $\theta$, with $\beta = \pi a\sin\theta/\lambda$. Each following slit sends the same, with an extra phase $\delta = 2\pi d\sin\theta/\lambda$. The sum over the slits is a geometric series,
+Take $N$ slits of width $a$ at normal incidence, and let the pattern be observed far away or in the focal plane of a lens. From the [Fraunhofer theory](fraunhofer-diffraction.md), one slit sends an amplitude proportional to $\sin\beta/\beta$ into the direction $\theta$, with $\beta = \pi a\sin\theta/\lambda$. Number the slits from the one with the shortest path. Each following slit sends the same, with an extra phase $\delta = 2\pi d\sin\theta/\lambda$. The sum over the slits is a geometric series,
 
 $$
 \sum_{n=0}^{N-1}e^{in\delta} = \frac{e^{iN\delta} - 1}{e^{i\delta} - 1} .
@@ -83,7 +83,7 @@ in radians per metre. It improves with finer grooves and higher order. Note that
 
 High orders overlap. The wavelength $\lambda + \Delta\lambda$ in order $m$ falls on the wavelength $\lambda$ in order $m+1$ if $m(\lambda + \Delta\lambda) = (m+1)\lambda$, so the range free of overlap, the **free spectral range**, is $\Delta\lambda = \lambda/m$.
 
-**Blazed gratings.** With plain slits most of the light goes into the useless zeroth order. A blazed grating has sawtooth grooves, each a tiny tilted mirror. Tilting the facets by an angle $\gamma$ moves the centre of the envelope to the direction of ordinary reflection from the facets, while the orders stay where the period puts them. If light arrives perpendicular to the facets and returns along its own path, neighbouring facets lie at depths differing by $d\sin\gamma$, and the order $m$ is at the peak of the envelope when $2d\sin\gamma = m\lambda$.
+**Blazed gratings.** With plain slits the brightest order is the useless zeroth, and the rest of the light is shared among many others. A blazed grating has sawtooth grooves, each a tiny tilted mirror. Tilting the facets by an angle $\gamma$ moves the centre of the envelope to the direction of ordinary reflection from the facets, while the orders stay where the period puts them. If light arrives perpendicular to the facets and returns along its own path, neighbouring facets lie at depths differing by $d\sin\gamma$, and the order $m$ is at the peak of the envelope when $2d\sin\gamma = m\lambda$.
 
 ## Worked example: the sodium doublet
 

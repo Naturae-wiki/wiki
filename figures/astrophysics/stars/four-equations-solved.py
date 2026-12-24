@@ -1,9 +1,10 @@
 """Numerical solution of the four stellar equilibrium equations for chemically uniform stars.
 
-Model: X = 0.70, Z = 0.02; ideal gas plus radiation pressure; electron scattering plus a Kramers
-opacity whose one constant is set so that a star of one solar mass shines with one solar luminosity;
-approximate pp and CNO burning rates; the smaller of the radiative and adiabatic gradients. The
-equations are integrated from the centre and from the surface and matched at 30 % of the mass.
+Model: X = 0.70, Z = 0.02; ideal gas plus radiation pressure; electron scattering plus Kramers'
+bound-free opacity, 4.34e21 Z (1 + X) rho T^-3.5 / t in SI units, whose correction factor t (between 1
+and 100) is tuned so that a star of one solar mass shines with one solar luminosity; textbook pp and
+CNO burning rates; the smaller of the radiative and adiabatic gradients. The equations
+are integrated from the centre and from the surface and matched at 30 % of the mass.
 Left: mass, luminosity and temperature inside the star of one solar mass. Right: the gradient
 d ln T / d ln P that radiation alone would need, for 1 and 5 solar masses; above 0.4 it convects.
 Used by content/astrophysics/stars/stellar-equilibrium-equations.md.
@@ -23,7 +24,7 @@ MSUN, RSUN, LSUN = 1.989e30, 6.957e8, 3.828e26
 ARAD = 4 * sigma / c
 X, Z = 0.70, 0.02
 MU = 1 / (2 * X + 0.75 * (1 - X - Z) + 0.5 * Z)
-KRAMERS = 4.251e20      # SI units; the calibrated constant
+KRAMERS = 4.34e21 / 10.22   # SI units; 10.22 is the tuned correction factor t
 MATCH = 0.3             # fraction of the mass where the two integrations meet
 
 
@@ -36,10 +37,10 @@ def opacity(d, t):
 
 
 def burning(d, t):
-    """Energy released in W/kg: pp chain plus CNO cycle (C, N, O being 70 % of Z)."""
+    """Energy released in W/kg: pp chain plus CNO cycle, for density d in kg/m^3."""
     t9 = t / 1e9
-    pp = 2.4 * X * X * np.exp(-3.380 / t9 ** (1 / 3))
-    cno = 4.4e21 * X * 0.7 * Z * np.exp(-15.228 / t9 ** (1 / 3))
+    pp = 2.4 * X * X * np.exp(-3.38 / t9 ** (1 / 3))
+    cno = 4.4e21 * X * Z * np.exp(-15.2 / t9 ** (1 / 3))
     return d / 1000 * t9 ** (-2 / 3) * (pp + cno)
 
 
@@ -84,7 +85,7 @@ def star(msun, guess):
 
 
 sun, csun = star(1, np.log([1.76e16, 1.46e7, 0.86, 1.0]))
-big, cbig = star(5, np.log([7.4e15, 2.76e7, 2.06, 801]))
+big, cbig = star(5, np.log([6.7e15, 2.69e7, 2.11, 799]))
 
 W, H, Y0, Y1 = 700, 340, 280, 34
 

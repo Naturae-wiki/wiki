@@ -27,7 +27,7 @@ The reason is mechanical in spirit. Light travels slower in matter because its e
 
 ## Ordinary and extraordinary waves
 
-The simplest birefringent crystals are **uniaxial**: they have one special direction, the **optic axis**. It is a direction, not a particular line in the crystal. A static description uses the relative permittivity, which relates the displacement $\vec D$ (in $\mathrm{C/m^2}$) to the field $\vec E$ (in $\mathrm{V/m}$). With $z$ along the optic axis,
+The simplest birefringent crystals are **uniaxial**: they have one special direction, the **optic axis**. It is a direction, not a particular line in the crystal. The optical properties are contained in the relative permittivity at the frequency of the light, which relates the displacement $\vec D$ (in $\mathrm{C/m^2}$) to the field $\vec E$ (in $\mathrm{V/m}$). With $z$ along the optic axis,
 
 $$
 D_x = \varepsilon_0n_\text{o}^2E_x,\qquad D_y = \varepsilon_0n_\text{o}^2E_y,\qquad D_z = \varepsilon_0n_\text{e}^2E_z .
@@ -91,13 +91,13 @@ The difference $\theta_\text{r} - \theta$ is the **walk-off angle**. It vanishes
 
 ## Waveplates
 
-Cut a plate with the optic axis *in* its faces and send light in perpendicularly. Then $\theta = 90^\circ$, there is no walk-off, and the two components travel along the same line with indices $n_\text{o}$ and $n_\text{e}$. The direction of $\vec E$ with the smaller index is the **fast axis**, the other the **slow axis**. In a thickness $\ell$ the phases advance by $2\pi n_\text{o}\ell/\lambda$ and $2\pi n_\text{e}\ell/\lambda$, where $\lambda$ is the wavelength in vacuum, so the slow component gains a phase lag, the **retardance**
+Cut a plate with the optic axis *in* its faces and send light in perpendicularly. Then $\theta = 90^\circ$, there is no walk-off, and the two components travel along the same line with indices $n_\text{o}$ and $n_\text{e}$. The direction of $\vec E$ with the smaller index is the **fast axis**, the other the **slow axis**. In a thickness $\ell$ the phases advance by $2\pi n_\text{o}\ell/\lambda$ and $2\pi n_\text{e}\ell/\lambda$, where $\lambda$ is the wavelength in vacuum, so the slow component comes out behind the fast one by a phase, the **retardance**
 
 $$
 \Gamma = \frac{2\pi\,|\Delta n|\,\ell}{\lambda} .
 $$
 
-If the incoming light is linear at an angle $\alpha$ to the fast axis, its [Jones vector](polarization-of-light.md) along the (fast, slow) axes changes from $(\cos\alpha, \sin\alpha)$ to $(\cos\alpha, \sin\alpha\,e^{i\Gamma})$, apart from a common phase. No light is lost; only the state changes.
+If the incoming light is linear at an angle $\alpha$ to the fast axis, its [Jones vector](polarization-of-light.md) along the (fast, slow) axes changes from $(\cos\alpha, \sin\alpha)$ to $(\cos\alpha, \sin\alpha\,e^{i\Gamma})$, apart from a common phase. The sign is that of waves written as $e^{i(kz - \omega t)}$, used throughout this page, in which a delay is a positive phase. No light is lost; only the state changes.
 
 - **Half-wave plate,** $\Gamma = \pi$. The result is $(\cos\alpha, -\sin\alpha)$: linear light at $-\alpha$. The polarization is mirrored in the fast axis, which turns it by $2\alpha$.
 - **Quarter-wave plate,** $\Gamma = \pi/2$. The result is $(\cos\alpha, i\sin\alpha)$. At $\alpha = 45^\circ$ it is circular light; at other angles, elliptical, with axes along those of the plate.

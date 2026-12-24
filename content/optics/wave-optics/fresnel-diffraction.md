@@ -51,7 +51,7 @@ $$
 N = \frac{b^2}{\lambda z},
 $$
 
-a pure number. Seen from the axis, the phase at the rim is $\pi N$, and $N$ is the number of Fresnel zones in the opening. If $N \gg 1$ the pattern is close to a geometrical shadow with fringes at its edges. If $N \ll 1$ the terms in $\xi^2 + \eta^2$ are negligible and what remains is *Fraunhofer diffraction*. Fresnel diffraction in the narrow sense is what happens between the two.
+a pure number. Seen from the axis, the quadratic phase at the rim is $\pi N$. For a circular hole, $N$ is the number of Fresnel zones in the opening. If $N \gg 1$ the pattern is close to a geometrical shadow with fringes at its edges. If $N \ll 1$ the terms in $\xi^2 + \eta^2$ are negligible and what remains is *Fraunhofer diffraction*. Fresnel diffraction in the narrow sense is what happens between the two.
 
 ## The Fresnel integrals and the straight edge
 
@@ -73,7 +73,7 @@ $$
 v = x\sqrt{\frac{2}{\lambda z}} ,
 $$
 
-the distance of $P$ from the geometrical edge of the shadow, positive on the bright side. Then
+the distance of $P$ from the geometrical edge of the shadow in this unit, positive on the bright side. Then
 
 $$
 U = \frac{U_0e^{ikz}e^{-i\pi/4}}{\sqrt2}\int_{-v}^{\infty}e^{i\pi u^2/2}\,\dd u .
@@ -101,6 +101,22 @@ Follow the point along the spiral as the observer moves from the dark side to th
 - **At the edge**, $v = 0$, the amplitude is exactly half the free one, because half the wavefront is covered. The intensity is $I_0/4$.
 - **On the bright side** the point winds around the upper eye, and the chord alternately lengthens and shortens. The first maximum is $1.370\,I_0$ at $v = 1.217$, the first minimum $0.778\,I_0$ at $v = 1.873$, the second maximum $1.199\,I_0$ at $v = 2.344$. Far from the edge $I \to I_0$.
 
+## A point source instead of a plane wave
+
+Often the light comes from a small source at a finite distance $z_0$ in front of the edge. Take the origin where the axis through the source meets the plane of the edge, and let the edge lie on this axis. The incident wave is now spherical. By the same expansion of the distance as above, it reaches the point $\xi$ of the plane with an extra phase $\pi\xi^2/(\lambda z_0)$, while its amplitude is almost constant near the axis. The total quadratic phase is $\pi/\lambda$ times
+
+$$
+\frac{\xi^2}{z_0} + \frac{(\xi - x)^2}{z} = \left(\frac1z + \frac1{z_0}\right)\left(\xi - \frac{x}{M}\right)^2 + \frac{x^2}{z + z_0},\qquad M = \frac{z + z_0}{z_0} .
+$$
+
+To check it, expand the right side: the terms in $\xi^2$ and $\xi x$ agree at once, and those in $x^2$ because $\frac{z_0}{z(z+z_0)} + \frac1{z+z_0} = \frac1z$. The last term does not contain $\xi$, so it does not affect the intensity. What remains is the plane-wave integral with two replacements: $1/z$ becomes $1/z + 1/z_0$, and $x$ becomes $x/M$. The formula for $I/I_0$ still holds, with $I_0$ the intensity without the edge, and
+
+$$
+v = \frac xM\sqrt{\frac2\lambda\left(\frac1z + \frac1{z_0}\right)} = x\sqrt{\frac{2z_0}{\lambda z(z + z_0)}} .
+$$
+
+The factor $M$ is the ordinary magnification of a shadow cast by a point source. For $z_0 \to \infty$ the earlier result returns.
+
 ## Worked examples
 
 **A razor blade.** A blade is lit by a wide laser beam with $\lambda = 600\unit{nm}$ and the screen is $z = 1.0\unit{m}$ behind it. The unit of length is $\sqrt{\lambda z/2} = \sqrt{3.0\times10^{-7}\unit{m^2}} = 0.548\unit{mm}$. The first bright fringe is at $x = 1.217\times0.548\unit{mm} = 0.67\unit{mm}$ from the geometrical edge, the first dark one at $1.03\unit{mm}$ and the second bright one at $1.28\unit{mm}$. The spacing shrinks from fringe to fringe. At $0.548\unit{mm}$ *inside* the shadow, $v = -1$ and $I = 0.041\,I_0$. With the screen four times closer, at $25\unit{cm}$, all distances are halved.
@@ -113,7 +129,7 @@ Follow the point along the spiral as the observer moves from the dark side to th
 | $1.0\unit{m}$ | $0.417$ | $1.43$ |
 | $10\unit{m}$ | $0.0417$ | $0.17$ |
 
-Close to the slit the centre is almost as bright as with no slit. Near $N \approx 0.4$ the light is concentrated on the axis. Beyond that the beam spreads: for small $w$, $C(w) \approx w$ and $S(w) \approx 0$, so $I/I_0 \approx 2w^2 = 4N$, which gives $0.167$ at $10\unit{m}$ and falls as $1/z$.
+Close to the slit the centre is almost as bright as with no slit. As the screen moves away the light first gathers on the axis: the intensity there passes through a last and highest maximum, $1.80\,I_0$, at $N = 0.73$ ($z = 0.57\unit{m}$). Beyond that the beam spreads: for small $w$, $C(w) \approx w$ and $S(w) \approx 0$, so $I/I_0 \approx 2w^2 = 4N$, which gives $0.167$ at $10\unit{m}$ and falls as $1/z$.
 
 **A zone plate.** Fresnel zones around the axis have outer radii $\sqrt{n\lambda z}$, and neighbouring zones contribute with opposite signs, each with twice the free amplitude. Paint alternate zones black, and all that remains adds up. For $\lambda = 600\unit{nm}$ and $z = 0.50\unit{m}$ the first radii are $0.55\unit{mm}$ and $0.77\unit{mm}$. With five open zones (the 1st, 3rd, 5th, 7th and 9th) the amplitude is $5\times2 = 10$ times the free one, and the intensity at that point is $100\,I_0$. The plate, only $1.6\unit{mm}$ in radius, focuses like a lens, with a focal length that depends on the wavelength: $f = \rho_1^2/\lambda$.
 
@@ -130,7 +146,7 @@ Close to the slit the centre is almost as bright as with no slit. Near $N \appro
 - **Mixing normalizations.** Some tables define the Fresnel integrals with $\cos t^2$ and $\sin t^2$. Their limits are then $\tfrac12\sqrt{\pi/2}$ rather than $\tfrac12$.
 - **Judging near and far by distance alone.** What counts is $N = b^2/(\lambda z)$. One metre is far for a hole of $0.1\unit{mm}$ and near for one of $10\unit{mm}$.
 - **Scaling the fringes linearly with distance.** Edge fringes move out as $\sqrt z$; far-field patterns grow as $z$.
-- **Using a plane-wave formula for a nearby source.** With a point source at distance $z_0$ before the edge, $1/z$ in the quadratic phase is replaced by $1/z + 1/z_0$, and the pattern on the screen is also magnified by $(z + z_0)/z_0$.
+- **Using a plane-wave formula for a nearby source.** If the source is as far before the edge as the screen is behind it, $z_0 = z$, the fringes are $\sqrt2$ times wider than the plane-wave formula says.
 
 The model is scalar: it ignores polarization and the material and thickness of the edge, and fails within a few wavelengths of it.
 

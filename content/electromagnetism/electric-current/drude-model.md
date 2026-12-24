@@ -95,9 +95,9 @@ $$
 
 Each electron collides about $4\times10^{13}$ times a second. In a cable with $J = 6.67\times10^6\unit{A/m^2}$ the field is $E = \rho J = 0.112\unit{V/m}$, and the drift speed $eE\tau/m = 4.9\times10^{-4}\unit{m/s}$, half a millimetre per second.
 
-For a classical gas the typical random speed follows from $\tfrac12m\langle v^2\rangle = \tfrac32k_BT$, which gives $1.2\times10^5\unit{m/s}$ at room temperature, over a hundred million times the drift speed. The distance travelled between collisions, the **mean free path**, would be $v\tau = 2.9\unit{nm}$, about 13 times the spacing between atoms.
+For a classical gas the typical random speed follows from $\tfrac12m\langle v^2\rangle = \tfrac32k_BT$, which gives $1.2\times10^5\unit{m/s}$ at room temperature, over a hundred million times the drift speed. The distance travelled between collisions, the **mean free path**, would be $v\tau = 2.9\unit{nm}$, about 11 times the distance between neighbouring atoms ($0.256\unit{nm}$ in copper).
 
-The electrons in a real metal are faster. They obey quantum statistics, and those that carry the current move at the Fermi speed, $1.57\times10^6\unit{m/s}$ in copper (see [free Fermi gas](../../condensed-matter-physics/electrons-in-solids/free-fermi-gas.md)). The mean free path is then $39\unit{nm}$, some 170 atomic spacings. Electrons evidently do not bump into every ion they meet, as Drude imagined.
+The electrons in a real metal are faster. They obey quantum statistics, and those that carry the current move at the Fermi speed, $1.57\times10^6\unit{m/s}$ in copper (see [free Fermi gas](../../condensed-matter-physics/electrons-in-solids/free-fermi-gas.md)). The mean free path is then $39\unit{nm}$, some 150 atomic spacings. Electrons evidently do not bump into every ion they meet, as Drude imagined.
 
 ## Alternating fields
 

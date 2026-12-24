@@ -75,7 +75,7 @@ so it is the *absolute* errors that add. The number of figures is irrelevant; th
 
 ## Rounding
 
-To round, drop the digits after the last one kept, and raise that one by one if the dropped part is more than half a unit. If the dropped part is *exactly* half a unit there is a choice. Always going up shifts long sums of positive numbers upwards. **Rounding half to even** avoids this: choose the neighbour whose last digit is even, so $2.345 \to 2.34$ and $2.355 \to 2.36$. Computers do this by default in binary floating-point arithmetic.
+To round, drop the digits after the last one kept, and increase the last kept digit by $1$ if the dropped part is more than half a unit. If the dropped part is *exactly* half a unit there is a choice. Always going up shifts long sums of positive numbers upwards. **Rounding half to even** avoids this: choose the neighbour whose last digit is even, so $2.345 \to 2.34$ and $2.355 \to 2.36$. Computers do this by default in binary floating-point arithmetic.
 
 Two rules matter more than the treatment of ties. First, **round once, from the full value**. Rounding $9.46$ to $9.5$ and then to a whole number gives $10$, but the nearest whole number is $9$. Second, **round only at the end**. In 1982 the Vancouver Stock Exchange started an index at $1000$ and cut it to three decimals at each of its thousands of daily updates. After $22$ months it stood near $520$, when the correct value was about $1099$.
 

@@ -135,7 +135,7 @@ A larger $N_\text{eff}$ makes the universe expand faster, which alters both the 
 ## Checks
 
 - **Dimensions.** $\tilde G_F^2(k_BT)^5$ has units $\mathrm{energy^{-4}\times energy^5}$, an energy, and dividing by $\hbar$ gives $\mathrm{s^{-1}}$.
-- **Stronger weak force.** If $G_F$ were larger, $T_\text{dec} \propto G_F^{-2/3}$ would be lower. Had it fallen well below the electron mass, neutrinos would have shared the annihilation heat and today $T_\nu = T_\gamma$.
+- **Stronger weak force.** If $G_F$ were larger, $T_\text{dec} \propto G_F^{-2/3}$ would be lower. Had $k_BT_\text{dec}$ fallen well below the electron rest energy, neutrinos would have shared the annihilation heat and today $T_\nu = T_\gamma$.
 - **No pairs.** Without $e^\pm$, the factor $\frac{11}{2}$ would be 2 and the temperatures would stay equal.
 
 ## Common mistakes

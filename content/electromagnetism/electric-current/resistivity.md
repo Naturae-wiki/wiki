@@ -47,8 +47,8 @@ Take a straight wire of length $\ell$ and constant cross-section $A$, made of a 
 
 1. The current is the flux of $\vec J$ through the section, so $I = JA$, and $J = I/A$. In a steady state the same $I$ crosses every section, and $A$ is constant, so $J$ is the same all along the wire.
 2. The field in the wire is $E = \rho J = \rho I/A$, directed along the wire and also uniform.
-3. The potential difference between the ends is the line integral of the field, $\Delta V = \int_0^\ell E\,\dd x = E\ell = \rho\ell I/A$.
-4. The resistance is defined as $R = \Delta V/I$, so
+3. The potential difference between the ends is the line integral of the field, $V = \int_0^\ell E\,\dd x = E\ell = \rho\ell I/A$.
+4. The resistance is defined as $R = V/I$, so
 
 $$
 R = \rho\,\frac{\ell}{A}

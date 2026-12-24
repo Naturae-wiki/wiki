@@ -78,7 +78,7 @@ The path difference is largest at normal incidence and *decreases* as the film i
 
 ## How much light is reflected
 
-Let the incident amplitude be $E_0$, and let $r_1$ and $r_2$ be the reflection factors of the front and back surfaces. If both are small, the light that crosses the front surface has almost the full amplitude, and light reflected three or more times inside can be ignored. The reflected amplitude is then $E_0(r_1 + r_2e^{i\delta})$ with $\delta = 2\pi\Delta/\lambda_0$. The reflected fraction of the power, the **reflectance**, is
+Let the incident amplitude be $E_0$, and let $r_1$ and $r_2$ be the reflection factors of the front and back surfaces. If both are small, the light that crosses the front surface has almost the full amplitude, and light reflected three or more times inside can be ignored. The reflected amplitude is then $E_0(r_1 + r_2e^{i\delta})$ with $\delta = 2\pi\Delta/\lambda_0$, where waves are written as $e^{i(kz - \omega t)}$, so that a longer path is a positive phase. The reflected fraction of the power, the **reflectance**, is
 
 $$
 R = |r_1 + r_2e^{i\delta}|^2 = r_1^2 + r_2^2 + 2r_1r_2\cos\delta .
@@ -140,4 +140,4 @@ The two-wave formula also assumes weakly reflecting surfaces. If they are silver
 
 ## Connections
 
-This page applies the [superposition of waves](../../mechanics/mechanical-waves/superposition-of-waves.md) and the phase rule of [Young's double slit](youngs-double-slit.md) to two reflections. The next step is the *Fabry-Perot interferometer*, a film with strongly reflecting surfaces, where the sum over all the reflections turns the gentle $\sin^2$ curve into very sharp peaks. The *Michelson interferometer* also divides the amplitude, but separates the two beams so that their path difference can be varied at will; it behaves like an air film of adjustable thickness. Why thick films lose their colours is made precise by *temporal coherence*.
+This page applies the [superposition of waves](../../mechanics/mechanical-waves/superposition-of-waves.md) and the two-beam formula of [Young's double slit](youngs-double-slit.md) to two reflections. The next step is the *Fabry-Perot interferometer*, a film with strongly reflecting surfaces, where the sum over all the reflections turns the gentle $\sin^2$ curve into very sharp peaks. The *Michelson interferometer* also divides the amplitude, but separates the two beams so that their path difference can be varied at will; it behaves like an air film of adjustable thickness. Why thick films lose their colours is made precise by *temporal coherence*.

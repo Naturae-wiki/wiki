@@ -43,8 +43,8 @@
 <polyline points="414.0,221.6 644.0,221.6" fill="none" stroke="#2b2724" stroke-width="2" stroke-dasharray="2 4"/>
 <polyline points="425.5,20.0 426.4,38.2 427.4,55.1 428.4,70.7 429.5,85.2 430.7,98.7 432.0,111.2 433.4,122.8 434.9,133.6 436.6,143.6 438.3,152.8 440.2,161.4 442.2,169.4 444.4,176.8 446.8,183.7 449.4,190.1 452.1,196.0 455.1,201.5 458.3,206.5 461.7,211.3 465.4,215.7 469.4,219.7 473.7,223.5 478.4,227.0 483.4,230.2 488.8,233.3 494.6,236.0 500.9,238.6 507.6,241.0 514.9,243.3 522.8,245.4 531.2,247.3 540.3,249.1 550.2,250.7 560.7,252.3 572.2,253.7 584.5,255.0 597.7,256.2 612.0,257.4 627.4,258.4 644.0,259.4" fill="none" stroke="#2F5D7C" stroke-width="2" stroke-dasharray="7 4"/>
 <polyline points="428.4,20.0 429.4,33.5 430.5,46.1 431.7,57.8 433.0,68.8 434.3,79.0 435.8,88.6 437.4,97.5 439.0,105.8 440.8,113.6 442.8,120.8 444.8,127.6 447.0,133.8 449.4,139.7 451.9,145.2 454.7,150.3 457.6,155.1 460.7,159.6 464.1,163.7 467.6,167.6 471.5,171.2 475.6,174.6 480.1,177.7 484.8,180.7 489.9,183.4 495.3,186.0 501.2,188.3 507.4,190.6 514.1,192.7 521.3,194.6 529.0,196.4 537.3,198.1 546.1,199.7 555.6,201.1 565.7,202.5 576.6,203.8 588.3,205.0 600.8,206.1 614.2,207.1 628.6,208.1 644.0,209.0" fill="none" stroke="#8C3B2E" stroke-width="2.4"/>
-<text x="457.1" y="143.5" fill="#8C3B2E" text-anchor="start">two spheres: 1 + a/g</text>
-<text x="468.6" y="265.4" fill="#2F5D7C" text-anchor="start">plates: a/g</text>
+<text x="457.1" y="143.5" fill="#8C3B2E" text-anchor="start">two spheres: 1 + a/d</text>
+<text x="468.6" y="265.4" fill="#2F5D7C" text-anchor="start">plates: a/d</text>
 <text x="537.6" y="235.7" fill="#2b2724" text-anchor="start">isolated sphere</text>
 <text x="414.0" y="290.0" fill="#2b2724" text-anchor="middle">0</text>
 <text x="471.5" y="290.0" fill="#2b2724" text-anchor="middle">1</text>
@@ -57,6 +57,6 @@
 <text x="406.0" y="125.3" fill="#2b2724" text-anchor="end">3</text>
 <text x="406.0" y="74.9" fill="#2b2724" text-anchor="end">4</text>
 <text x="406.0" y="24.5" fill="#2b2724" text-anchor="end">5</text>
-<text x="529.0" y="312.0" fill="#2b2724" text-anchor="middle">gap over inner radius, g / a</text>
+<text x="529.0" y="312.0" fill="#2b2724" text-anchor="middle">gap over inner radius, d / a</text>
 <text transform="translate(378 146.0) rotate(-90)" text-anchor="middle">capacitance C / (4πε₀a)</text>
 </svg>

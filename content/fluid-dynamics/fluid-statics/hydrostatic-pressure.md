@@ -119,7 +119,7 @@ $$
 \frac{\int_0^H h\,(H - h)\,\dd h}{\int_0^H h\,\dd h} = \frac{H^3/6}{H^2/2} = \frac{H}{3} = 6.7\unit{m}.
 $$
 
-This is why dams are thickest at the bottom.
+The load is greatest at the base, which is one reason why dams are thickest there.
 
 ## Checks and limits of the model
 

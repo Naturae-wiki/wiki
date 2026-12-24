@@ -55,7 +55,7 @@ The equations are linear, so the same formulas hold for the *differences* $\Delt
 
 **Step 1: the transformation is linear.** Space and time are homogeneous: no place or instant is special. The separation of two events in $S'$ can then depend only on their separation in $S$, not on where and when they occur. A continuous function whose increments depend only on the increments of its arguments is linear. Since the origins coincide, there is no constant term.
 
-**Step 2: the motion of the origin.** The transverse coordinates are unchanged, $y' = y$ and $z' = z$, by the paint-brush argument of the prerequisite page. That leaves $x'$ and $t'$ as linear functions of $x$ and $t$. The origin of $S'$, where $x' = 0$, moves along $x = vt$. So $x'$ must vanish whenever $x = vt$, and
+**Step 2: the motion of the origin.** The transverse coordinates are unchanged, $y' = y$ and $z' = z$, by the paint-brush argument of the prerequisite page. Next, $x'$. The origin of $S'$ moves along $x = vt$, and so does the whole plane $x' = 0$, whatever $y$ and $z$ are. So $x'$ is a linear function of $t, x, y, z$ that vanishes whenever $x = vt$. Such a function cannot contain $y$ or $z$, and it must be a multiple of $x - vt$:
 
 $$
 x' = A\,(x - vt),
@@ -156,7 +156,7 @@ For the ship the second lamp flashes *first*. No paradox follows: light covers o
 - **Applying the simple formulas to a boost in another direction.** Split the position into parts parallel and perpendicular to $\vec v$; only the parallel part and the time change. Boosts in different directions do not commute, and together they amount to a boost and a rotation.
 - **Using them between accelerated frames.** Both frames must be inertial, and gravity must be negligible.
 
-The name honours Hendrik Lorentz, who used these equations between 1892 and 1904 as an aid in his theory of the aether; Woldemar Voigt had written similar ones in 1887. In 1905 Poincaré recognized that they form a group, and Einstein derived them from the two postulates, with no aether.
+The name honours Hendrik Lorentz, who developed these equations step by step between 1892 and 1904 as an aid in his theory of the aether; Woldemar Voigt had written similar ones in 1887. In 1905 Poincaré recognized that they form a group, and Einstein derived them from the two postulates, with no aether.
 
 ## Connections
 

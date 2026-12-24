@@ -52,7 +52,7 @@ The two are equivalent by [Stokes' theorem](../../geometry/vector-and-tensor-cal
 
 ## Derivation from the Biot-Savart law
 
-Write $\vec R=\vec r-\vec r\,'$ and start from
+Let the currents occupy a finite region; an infinite wire or solenoid is the limit of a very long one. Write $\vec R=\vec r-\vec r\,'$ and start from
 
 $$
 \vec B(\vec r)=\frac{\mu_0}{4\pi}\int\frac{\vec J(\vec r\,')\times\vec R}{R^3}\,\dd V' .

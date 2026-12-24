@@ -9,7 +9,7 @@ aliases: [effetto Joule, legge di Joule, potenza dissipata per effetto Joule]
 references:
 - title: Joule heating
   author: Wikipedia contributors
-  url: https://en.wikipedia.org/wiki/Resistive_heating
+  url: https://en.wikipedia.org/wiki/Joule_heating
   license: CC-BY-SA-4.0
   note: Checked the I squared R law, the local form J·E and its versions with conductivity and resistivity, the microscopic picture, the average for alternating current, and high-voltage transmission.
 status: ai-draft
@@ -46,7 +46,7 @@ Since $\sigma > 0$, $p$ is never negative. Reverse the current and the heat is s
 
 ## From the local law to a whole device
 
-The total power is the integral of $p$ over the conductor. For a uniform wire of length $\ell$ and section $A$ it is immediate: $P = JE\,A\ell = (JA)(E\ell) = I\,V$, where $V = E\ell$ is the voltage between the ends.
+The total power is the integral of $p$ over the conductor. For a uniform wire of length $\ell$ and section $A$ it is immediate: $P = JE\,A\ell = (JA)(E\ell) = I\,V$, where $V = E\ell$ is the voltage between the ends. (In $\dd V$ the letter means volume; standing alone, on this page, it is always the voltage.)
 
 The result $P = IV$ holds for a conductor of any shape. In a steady state the field is minus the gradient of the potential $\phi$, and $\nabla\cdot\vec J = 0$. The product rule for the [divergence](../../geometry/vector-and-tensor-calculus/divergence.md) gives $\nabla\cdot(\phi\vec J) = \nabla\phi\cdot\vec J + \phi\,\nabla\cdot\vec J = -\vec E\cdot\vec J$. Integrating over the conductor and using the [divergence theorem](../../geometry/vector-and-tensor-calculus/divergence-theorem.md),
 
@@ -74,7 +74,7 @@ One form says that the power grows with $R$, another that it falls with $R$. The
 
 ![Left: power in a resistor against its resistance, at a fixed current of 2 A (dashed, rising) and at a fixed voltage of 12 V (solid, falling); the two agree at the dot, where the voltage equals resistance times current. Right: share of 10 MW lost as heat in a line of 5 ohm against the line voltage, on logarithmic axes; ten times the voltage means a hundred times less loss](../../../figures/electromagnetism/electric-current/power-against-resistance-and-line-loss.svg)
 
-Resistors in series share the same current, so the larger resistance gets hotter: this is why the heating element glows while its supply cable stays cool. Appliances plugged into the mains share the same voltage, so the *smaller* resistance takes more power. A $2000\unit W$ kettle at $230\unit V$ has $R = V^2/P = 26.5\unit\Omega$, while a $60\unit W$ lamp has $882\unit\Omega$ when lit.
+Resistors in series share the same current, so the larger resistance receives more power: this is why the heating element glows while its supply cable stays cool. Appliances plugged into the mains share the same voltage, so the *smaller* resistance takes more power. A $2000\unit W$ kettle at $230\unit V$ has $R = V^2/P = 26.5\unit\Omega$, while a $60\unit W$ lamp has $882\unit\Omega$ when lit.
 
 **Alternating current.** If $I(t) = I_0\cos\omega t$, the instantaneous power is $RI_0^2\cos^2\omega t$. The average of $\cos^2$ over a period is $\tfrac12$, so the mean power is $\tfrac12RI_0^2 = RI_\text{rms}^2$, with $I_\text{rms} = I_0/\sqrt2$. This is the meaning of the root mean square value: the steady current that would release the same heat.
 

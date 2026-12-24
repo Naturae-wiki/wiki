@@ -53,16 +53,16 @@ One feature deserves notice. A constant force in empty space produces constant a
 
 ## From the local law to resistance
 
-Take a uniform wire of length $L$ and cross-section $A$ that carries a steady current $I$. The current density is uniform along the wire, $J=I/A$, so the field is $E=J/\sigma$, directed along the wire. The **voltage** between the ends, the work per unit charge done by the field on a charge carried from one end to the other, is
+Take a uniform wire of length $\ell$ and cross-section $A$ that carries a steady current $I$. The current density is uniform along the wire, $J=I/A$, so the field is $E=J/\sigma$, directed along the wire. The **voltage** between the ends, the work per unit charge done by the field on a charge carried from one end to the other, is
 
 $$
-V=\int_0^L\vec E\cdot\dd\vec\ell=EL=\frac{J}{\sigma}L=\frac{L}{\sigma A}\,I .
+V=\int\vec E\cdot\dd\vec\ell=E\ell=\frac{J}{\sigma}\,\ell=\frac{\ell}{\sigma A}\,I .
 $$
 
 The factor in front of $I$ depends only on the object. It is its **resistance**:
 
 $$
-V=RI,\qquad R=\frac{L}{\sigma A}=\frac{\rho L}{A}.
+V=RI,\qquad R=\frac{\ell}{\sigma A}=\frac{\rho\ell}{A}.
 $$
 
 For a body of any shape with two contacts, the steady equations $\nabla\cdot\vec J=0$, $\vec J=\sigma\vec E$ are linear. Doubling $\vec E$ everywhere doubles $\vec J$ everywhere, and so doubles both $V$ and $I$. The ratio $R=V/I$ is therefore still a constant, though its value requires solving for the field.
@@ -77,7 +77,7 @@ $$
 E=\rho J=1.68\times10^{-8}\times6.67\times10^{6}\unit{V/m}=0.112\unit{V/m}.
 $$
 
-The voltage along the wire is $V=EL=1.1\unit{V}$ and its resistance $R=V/I=0.11\unit{\Omega}$. A field of a tenth of a volt per metre is enough to drive a large current, because the metal holds so many carriers.
+The voltage along the wire is $V=E\ell=1.1\unit{V}$ and its resistance $R=V/I=0.11\unit{\Omega}$. A field of a tenth of a volt per metre is enough to drive a large current, because the metal holds so many carriers.
 
 Now join one metre of this wire to one metre of iron wire of the same section. The current is the same, and so is $J$. The field is $0.11\unit{V/m}$ in the copper and $\rho_\text{Fe}J=0.65\unit{V/m}$ in the iron. Almost all of the total voltage of $0.76\unit{V}$ drops along the iron, as on the right of the figure.
 
@@ -95,13 +95,13 @@ $$
 V=\int_a^\infty\frac{I}{2\pi\sigma r^2}\,\dd r=\frac{I}{2\pi\sigma a},\qquad R=\frac{1}{2\pi\sigma a}=32\unit{\Omega}.
 $$
 
-Although the soil extends for ever, the resistance is finite: far away the current has so much area available that it meets almost no resistance. Close in, the voltage is steep. Between $r=0.50\unit{m}$ and $r=1.0\unit{m}$ it is $\frac{I}{2\pi\sigma}\left(\frac1{0.50\unit{m}}-\frac1{1.0\unit{m}}\right)=159\unit{V}$.
+Although the soil extends for ever, the resistance is finite: far away the current has so much area available that it meets almost no resistance. Close to the electrode the potential falls steeply. Between $r=0.50\unit{m}$ and $r=1.0\unit{m}$ it is $\frac{I}{2\pi\sigma}\left(\frac1{0.50\unit{m}}-\frac1{1.0\unit{m}}\right)=159\unit{V}$.
 
 ## Checks and limiting cases
 
-**Dimensions.** $\rho L/A$ has units $\mathrm{\Omega\,m\cdot m/m^2=\Omega}$, and $1/(2\pi\sigma a)$ has units $\mathrm{1/((S/m)\,m)=\Omega}$.
+**Dimensions.** $\rho\ell/A$ has units $\mathrm{\Omega\,m\cdot m/m^2=\Omega}$, and $1/(2\pi\sigma a)$ has units $\mathrm{1/((S/m)\,m)=\Omega}$.
 
-**Series and parallel.** Doubling $L$ doubles $R$, as for two equal wires end to end. Doubling $A$ halves it, as for two wires side by side.
+**Series and parallel.** Doubling $\ell$ doubles $R$, as for two equal wires end to end. Doubling $A$ halves it, as for two wires side by side.
 
 **Perfect conductor.** As $\sigma\to\infty$ with $J$ finite, $E=J/\sigma\to0$. This is why connecting wires in circuit diagrams are drawn as lines of constant potential. **Perfect insulator.** As $\sigma\to0$, $J\to0$ for any finite field.
 
@@ -109,7 +109,7 @@ Although the soil extends for ever, the resistance is finite: far away the curre
 
 ## What keeps a current going
 
-In electrostatics the circulation $\oint\vec E\cdot\dd\vec\ell$ round any closed path is zero. Around a closed circuit of resistive wire, however, $\vec E=\vec J/\sigma$ always points along the current, so its circulation would be positive. An electrostatic field alone cannot drive a steady current round a loop. Somewhere another agent must push charges against the field: the chemistry of a battery, or a changing magnetic flux. If $\vec f$ is its force per unit charge, the law becomes $\vec J=\sigma(\vec E+\vec f)$, and the circulation of $\vec f$ is the **electromotive force** of the source.
+In electrostatics the circulation $\oint\vec E\cdot\dd\vec\ell$ round any closed path is zero. Around a closed circuit of resistive wire, however, $\vec E=\vec J/\sigma$ always points along the current, so its circulation would be positive. An electrostatic field alone cannot drive a steady current round a loop. Somewhere another agent must push charges against the field: the chemistry of a battery, or a changing magnetic flux. If $\vec f$ is its force per unit charge, the law becomes $\vec J=\sigma(\vec E+\vec f)$, with $\vec E$ the electrostatic field, and the circulation of $\vec f$ is the **electromotive force** of the source.
 
 ## Common mistakes
 

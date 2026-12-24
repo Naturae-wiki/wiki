@@ -43,7 +43,7 @@ $$
 
 ## Derivation
 
-**The two waves.** By the [Huygens-Fresnel principle](huygens-fresnel-principle.md), each illuminated slit sends out secondary waves. A long narrow slit is a line of wavelets in step along its length, and all of it acts together as one source with a definite phase. With $k = 2\pi/\lambda$, the complex amplitudes that arrive at $P$ are $A_1e^{ikr_1}$ and $A_2e^{ikr_2}$, where $A_1$ and $A_2$ are positive because the slits are lit in phase. They vary slowly with position; the phases do not.
+**The two waves.** By the [Huygens-Fresnel principle](huygens-fresnel-principle.md), each illuminated slit sends out secondary waves. A long narrow slit is a line of wavelets in step along its length, and all of it acts together as one source with a definite phase. With $k = 2\pi/\lambda$, the complex amplitudes that arrive at $P$ are $A_1e^{ikr_1}$ and $A_2e^{ikr_2}$, apart from a constant factor common to both, where $A_1$ and $A_2$ are positive because the slits are lit in phase. They vary slowly with position; the phases do not.
 
 **The path difference.** Put the slits at $x = +d/2$ and $x = -d/2$. Pythagoras gives
 

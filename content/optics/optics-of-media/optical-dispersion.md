@@ -145,7 +145,7 @@ All the values come from the Sellmeier coefficients in the reference.
 - **Thinking that the frequency changes.** Colours separate because the speeds differ. Each keeps its frequency.
 - **Mixing two meanings of "anomalous".** In fibre optics the word often refers to the sign of $D$: silica at $1.55\unit{\mu m}$, with $D > 0$, is said to have anomalous *group-velocity* dispersion, although $\dd n/\dd\lambda$ is still negative there.
 - **Seeing a conflict with relativity.** Inside an absorption line $n$ can be less than 1, and even $n_g$ can be less than 1 or negative. The pulse is then strongly absorbed and deformed, and $v_g$ no longer describes the arrival of a signal, which never travels faster than $c$.
-- **Extending fitted formulas.** Cauchy's equation is reliable only in the visible range. For BK7, a fit to the visible lines gives $1.5065$ at $1.5\unit{\mu m}$ instead of $1.5013$. The Sellmeier equation fails close to absorption lines.
+- **Extending fitted formulas.** Cauchy's equation is reliable only in the visible range. For BK7, a fit to the visible lines gives $1.5064$ at $1.5\unit{\mu m}$ instead of $1.5013$. The Sellmeier equation fails close to absorption lines.
 
 ## Connections
 

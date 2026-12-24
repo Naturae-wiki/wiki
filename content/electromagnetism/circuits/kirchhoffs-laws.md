@@ -115,7 +115,7 @@ Therefore $I_1 = 2\unit A$, $I_2 = -\tfrac23\unit A$ and $I_3 = \tfrac43\unit A$
 Kirchhoff's laws are exact for steady currents. For changing ones they rest on the **lumped-element model**, in which every electric or magnetic effect is confined inside a component.
 
 - **Charge that accumulates.** One plate of a charging capacitor gains charge, so KCL fails for a surface enclosing that plate alone. It holds for the whole capacitor, whose total charge stays zero.
-- **Changing magnetic fields.** A changing magnetic flux makes $\oint\vec E\cdot\dd\vec\ell\neq0$. If the flux is confined to a coil, KVL survives by counting the voltage across the coil as one more term. If it crosses the loop itself, the sum depends on the path.
+- **Changing magnetic fields.** A changing magnetic flux makes $\oint\vec E\cdot\dd\vec\ell\neq0$. If the flux is confined to a coil, KVL survives by counting the voltage across the coil as one more term. If it crosses the area of the loop itself, the sum of the voltages is no longer zero, and the voltage between two points depends on the path along which it is measured.
 - **High frequency.** Signals travel at a finite speed, at most $c = 3.0\times10^8\unit{m/s}$. The circuit must be much smaller than the wavelength $c/f$: $6000\unit{km}$ at $50\unit{Hz}$, but only $30\unit{cm}$ at $1\unit{GHz}$.
 
 ## Common mistakes

@@ -16,6 +16,11 @@ references:
     url: https://en.wikipedia.org/wiki/Standard_Solar_Model
     license: CC-BY-SA-4.0
     note: Checked that solar models adjust the helium abundance and mixing length to match the Sun's luminosity and radius, and that the core is radiative with convection near the surface.
+  - title: Kramers' opacity law
+    author: Wikipedia contributors
+    url: https://en.wikipedia.org/wiki/Kramers%27_opacity_law
+    license: CC-BY-SA-4.0
+    note: Checked the bound-free and electron scattering opacities used in the example, their coefficients, and the correction factor t between 1 and 100.
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -98,9 +103,23 @@ Because the conditions sit at both ends, one cannot simply start at the centre a
 
 ## Worked example: a computed star
 
-The figure was made in this way, for hydrogen mass fraction $0.70$ and heavy elements $0.02$, with simple formulas for $\varepsilon$ and $\kappa$. One constant in the opacity was tuned to give $L = 1\,L_\odot$ at $1\,M_\odot$. The solution has $R = 0.86\,R_\odot$, $T_c = 1.46\times10^7\unit{K}$ and $P_c = 1.8\times10^{16}\unit{Pa}$.
+The figure was made in this way, for a gas with mass fractions $X = 0.70$ of hydrogen and $Z = 0.02$ of elements heavier than helium. The matter is described by textbook approximations. With $T_9 = T/10^9\unit{K}$, $\rho$ in $\mathrm{kg/m^3}$ and $T$ in kelvins,
 
-**Checking one layer.** Where half the mass is enclosed, the solution gives $r = 1.75\times10^8\unit{m}$, $P = 2.70\times10^{15}\unit{Pa}$, $T = 8.0\times10^6\unit{K}$, $\rho = 2.5\times10^4\unit{kg/m^3}$, $\kappa = 0.283\unit{m^2/kg}$ and $L = 0.983\,L_\odot = 3.76\times10^{26}\unit{W}$. The transport equation gives
+$$
+\varepsilon = \rho\,T_9^{-2/3}\left[2.4\times10^{-3}X^2e^{-3.38/T_9^{1/3}} + 4.4\times10^{18}XZ\,e^{-15.2/T_9^{1/3}}\right]\unit{W/kg},
+$$
+
+$$
+\kappa = 0.02\,(1 + X) + \frac{4.34\times10^{21}}{t}\,Z(1 + X)\,\rho\,T^{-7/2}\quad\text{in }\mathrm{m^2/kg}.
+$$
+
+The two terms of $\varepsilon$ are the ways of fusing hydrogen: the proton-proton chain, and the CNO cycle, in which carbon, nitrogen and oxygen act as catalysts. The two terms of $\kappa$ are scattering on free electrons and absorption by the electrons still bound to heavy ions (*Kramers' law*).
+
+**What was tuned.** The factor $t$ corrects Kramers' law for details of the atoms. It varies between about 1 and 100 with density and temperature. Here it is replaced by a single number, chosen so that the model of $1\,M_\odot$ shines with exactly $1\,L_\odot$, which takes $t = 10.2$. The model therefore does not predict the Sun's luminosity: that was put in. Everything else is a result.
+
+**The solution.** It has $R = 0.86\,R_\odot$, $T_c = 1.46\times10^7\unit{K}$ and $P_c = 1.8\times10^{16}\unit{Pa}$. The radius is too small partly because the model leaves out the changes that burning has made to the Sun's core and the convection in its outer layers.
+
+**Checking one layer.** Where half the mass is enclosed, the solution gives $r = 1.75\times10^8\unit{m}$, $P = 2.69\times10^{15}\unit{Pa}$, $T = 8.0\times10^6\unit{K}$, $\rho = 2.5\times10^4\unit{kg/m^3}$, $\kappa = 0.283\unit{m^2/kg}$ and $L = 0.983\,L_\odot = 3.76\times10^{26}\unit{W}$. The transport equation gives
 
 $$
 \left|\frac{\dd T}{\dd r}\right| = \frac{3\times0.283\times2.5\times10^4\times3.76\times10^{26}}{16\pi\times7.566\times10^{-16}\times2.998\times10^8\times(1.75\times10^8)^2\times(8.0\times10^6)^3} = 0.045\unit{K/m}.
@@ -108,7 +127,7 @@ $$
 
 This is a gentle slope: over one mean free path, $1/\kappa\rho = 0.14\unit{mm}$, the temperature changes by $6\times10^{-6}\unit{K}$, so treating the radiation as locally blackbody is well justified. In logarithmic form $\nabla_\text{rad} = 0.28 < 0.4$, and the layer is radiative.
 
-**Changing the mass.** At $5\,M_\odot$ the same program gives $L = 800\,L_\odot$, $R = 2.1\,R_\odot$ and $T_c = 2.8\times10^7\unit{K}$. At that temperature the CNO cycle, whose rate rises very steeply with $T$, dominates. Energy release is concentrated near the centre, $L/m$ is large there, and the core convects.
+**Changing the mass.** At $5\,M_\odot$ the same program, with the same $t$, gives $L = 800\,L_\odot$, $R = 2.1\,R_\odot$ and $T_c = 2.7\times10^7\unit{K}$. At that temperature the CNO cycle, whose rate rises very steeply with $T$, dominates. Energy release is concentrated near the centre, $L/m$ is large there, and the core convects.
 
 ## Why massive stars are so bright
 
@@ -118,14 +137,16 @@ $$
 L \propto \frac{R\,T^4}{\kappa\rho} \propto \frac{R\,(\mu M/R)^4}{\kappa\,M/R^3} = \frac{\mu^4M^3}{\kappa}.
 $$
 
-The radius cancels, and so does any mention of nuclear reactions. The luminosity is set by how fast radiation leaks out; the core adjusts its temperature until burning supplies it. With constant $\kappa$, $5\,M_\odot$ would give a factor $125$. The computed factor of $800$ is larger because hotter gas is also more transparent.
+The radius cancels, and so does any mention of nuclear reactions. The luminosity is set by how fast radiation leaks out; the core adjusts its temperature until burning supplies it. With constant $\kappa$, $5\,M_\odot$ would give a factor $125$. The computed factor of $800$ is larger mainly because hotter gas is also more transparent: the Kramers term falls as $T^{-7/2}$.
+
+The program confirms the point about nuclear reactions. Doubling both burning rates in the model of $1\,M_\odot$ does not double $L$; it lowers it by $5\%$. The star simply settles with a cooler centre, $1.32\times10^7\unit{K}$. Halving the Kramers term, by contrast, raises $L$ by $83\%$.
 
 ## Checks and limits
 
 - **Dimensions.** $\kappa\rho$ is $\mathrm{m^{-1}}$, $L/r^2$ is $\mathrm{W/m^2}$ and $a_\text{rad}cT^3$ is $\mathrm{W\,m^{-2}K^{-1}}$, so the transport equation gives $\mathrm{K/m}$.
 - **Transparent gas.** As $\kappa \to 0$ the gradient vanishes. The derivation itself fails once the mean free path is no longer small, as in the atmosphere.
 - **Outside the core.** Where $\varepsilon = 0$, $L$ is constant, as the figure shows.
-- **What the example leaves out.** Its rates and opacity are approximate, its composition is uniform and its surface is simplified. In particular it misses the Sun's convective envelope, caused by the high opacity of partly ionised gas in the cool outer layers.
+- **What the example leaves out.** Its rates and opacity are approximate, one opacity constant is fitted to the Sun, its composition is uniform and its surface is simplified. In particular it misses the Sun's convective envelope, caused by the high opacity of partly ionised gas in the cool outer layers.
 
 ## Common mistakes
 

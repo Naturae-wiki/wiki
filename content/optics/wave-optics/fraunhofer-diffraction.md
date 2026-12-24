@@ -107,7 +107,7 @@ $$
 
 The bright spot inside it, the **Airy disc**, receives $83.8\%$ of the light. The first bright ring reaches only $1.75\%$ of the central intensity.
 
-![Left, why the first dark direction of a slit is dark: the two halves of the slit are paired, and each pair of wavelets, solid and dashed, differs in path by half a wavelength. Right, computed far-field intensities on a logarithmic scale. Solid: a slit of width w, with zeros at whole multiples of λ/w. Dashed: a circular hole of diameter w, whose first zero is at 1.22 and whose side maxima are weaker](../../../figures/optics/wave-optics/slit-and-airy-far-field.svg)
+![Left, why the first dark direction of a slit is dark: the two halves of the slit are paired, and each pair of wavelets, solid and dashed, differs in path by half a wavelength. Right, computed far-field intensities on a logarithmic scale. Solid: a slit of width a, with zeros at whole values of a sin θ/λ. Dashed: a circular hole whose diameter is also a, with its first zero at 1.22 and weaker side maxima](../../../figures/optics/wave-optics/slit-and-airy-far-field.svg)
 
 ## Worked examples
 
@@ -125,7 +125,7 @@ No lens of this aperture and focal length can make it smaller.
 
 - **Dimensions.** $a\sin\theta/\lambda$ is a ratio of lengths, so $\beta$ and $u$ are pure numbers. In the Fraunhofer integral, area divided by $\lambda R$ is dimensionless, so $U$ keeps its units.
 - **Wide opening.** As $a/\lambda \to \infty$ all the angles shrink to zero and the beam goes straight on: geometrical optics.
-- **Narrow opening.** At $a = \lambda$ the first minimum is at $90^\circ$. For a smaller slit there is no dark direction, and the slit radiates like a single line source.
+- **Narrow opening.** At $a = \lambda$ the first minimum is at $90^\circ$. For a smaller slit there is no dark direction, and as $a/\lambda \to 0$ the intensity becomes nearly the same in all directions, as for a single line of wavelets.
 - **Intensity on the axis.** Doubling $a$ doubles the amplitude straight ahead and makes $I_0$ four times larger. Twice the light goes through, into a pattern half as wide, so energy is conserved.
 
 ## Common mistakes

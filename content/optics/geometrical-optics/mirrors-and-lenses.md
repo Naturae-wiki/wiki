@@ -118,7 +118,7 @@ Two of the three **principal rays** of the figure are enough to find the image; 
 | $s > 2f$ | real, inverted, $f < s' < 2f$ | reduced |
 | $s = 2f$ | real, inverted, $s' = 2f$ | $M = -1$ |
 | $f < s < 2f$ | real, inverted, $s' > 2f$ | enlarged |
-| $s = f$ | at infinity | none |
+| $s = f$ | at infinity | not defined |
 | $s < f$ | virtual, upright, $s' < 0$ | enlarged |
 
 A diverging lens or a convex mirror always gives a virtual, upright and reduced image of a real object, because $1/s' = 1/f - 1/s$ is negative and larger in modulus than $1/s$.

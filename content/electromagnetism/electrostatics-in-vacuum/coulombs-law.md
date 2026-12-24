@@ -62,7 +62,7 @@ Coulomb's law is not derived from anything simpler within electrostatics; it is 
 What *can* be derived is how much of the form is forced by general requirements, and how little is left to measure.
 
 1. **Direction.** Rotate the whole apparatus about the line joining the charges. Two point charges look exactly the same afterwards, so the force must too. The only vectors unchanged by every such rotation are those along the line. Hence $\vec F_{1\to2} = f\,\vers r_{12}$ for some number $f$.
-2. **Dependence on the charges.** Split $q_2$ into two parts at the same place. By superposition the force on the whole is the sum of the forces on the parts, so $f$ is additive, and therefore proportional, in $q_2$. The same argument applied to the source charges makes it proportional to $q_1$. So $f = q_1q_2\,g(r)$.
+2. **Dependence on the charges.** Split $q_2$ into two parts at the same place. By superposition the force on the whole is the sum of the forces on the parts, so $f$ is additive in $q_2$, and therefore proportional to it. The same argument applied to the source charges makes it proportional to $q_1$. So $f = q_1q_2\,g(r)$.
 3. **Action and reaction.** Exchanging the labels reverses the unit vector, $\vers r_{21} = -\vers r_{12}$, and leaves $q_1q_2\,g(r)$ alone, so $\vec F_{2\to1} = q_2q_1\,g(r)\,\vers r_{21} = -\vec F_{1\to2}$, which is [Newton's third law](../../mechanics/newtonian-dynamics/newtons-laws.md).
 4. **Dependence on distance.** Symmetry says nothing about $g(r)$. Experiment supplies it: $g(r) = k_e/r^2$, a form that has been upheld from about $10^{-16}\unit{m}$ to $10^{8}\unit{m}$.
 
@@ -119,7 +119,7 @@ about $24\unit{nC}$, or $1.5\times10^{11}$ elementary charges. The angle does no
 - **Dimensions.** $q_1q_2/(\varepsilon_0r^2)$ has units $\mathrm{C^2}/[\mathrm{C^2/(N\,m^2)}\cdot\mathrm{m^2}] = \mathrm{N}$.
 - **Limits.** As $r \to \infty$ the force vanishes, but slowly, with no distance beyond which it is strictly zero. If either charge goes to zero, so does the force.
 - **A coulomb is huge.** Two charges of $1\unit{C}$ a kilometre apart would repel with $k_e/(10^3\unit{m})^2\times1\unit{C^2} \approx 9.0\times10^{3}\unit{N}$, the weight of almost a tonne. Laboratory static charges are measured in nanocoulombs.
-- **Comparison with gravity.** [Universal gravitation](../../mechanics/gravitation-and-central-forces/universal-gravitation.md) has the same inverse-square form, so for a proton and an electron the ratio of the two forces does not depend on distance: $k_ee^2/(Gm_pm_e) \approx 2.3\times10^{39}$. At $5.29\times10^{-11}\unit{m}$, the size of a hydrogen atom, the electric force is $8.2\times10^{-8}\unit{N}$. Gravity wins on the scale of planets only because planets are almost perfectly neutral.
+- **Comparison with gravity.** [Universal gravitation](../../mechanics/gravitation-and-central-forces/universal-gravitation.md) has the same inverse-square form, so for a proton and an electron the ratio of the two forces does not depend on distance: $k_ee^2/(Gm_pm_e) \approx 2.3\times10^{39}$. At $5.29\times10^{-11}\unit{m}$, the radius of a hydrogen atom, the electric force is $8.2\times10^{-8}\unit{N}$. Gravity wins on the scale of planets only because planets are almost perfectly neutral.
 
 ## Common mistakes and limits of the model
 

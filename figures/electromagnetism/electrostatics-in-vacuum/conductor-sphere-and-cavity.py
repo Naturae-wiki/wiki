@@ -86,8 +86,8 @@ for y0 in (0, 0.45, 0.9, 1.35, 1.8, 2.2):
             u, v = sphere_field(x, y)
             e = hypot(u, v)
             head(CX + R * x, CY - R * y, u / e, -v / e)
-for deg in range(0, 181, 24):
-    for t in {deg, -deg}:
+for deg in (0, 22.5, 45, 67.5, 112.5, 135, 157.5, 180):  # as many minus as plus signs: the sphere is neutral
+    for t in ((deg,) if deg in (0, 180) else (deg, -deg)):
         c = cos(radians(t))
         if abs(c) > 0.15:
             sign(CX + 0.84 * R * c, CY - 0.84 * R * sin(radians(t)), 1.6 + 3.4 * abs(c), c > 0, RED if c > 0 else BLUE)

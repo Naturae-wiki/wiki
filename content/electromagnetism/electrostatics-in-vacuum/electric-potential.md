@@ -36,7 +36,7 @@ $$
 \oint\vec E\cdot\dd\vec\ell = 0\qquad\text{and, by Stokes' theorem,}\qquad \nabla\times\vec E = 0
 $$
 
-where the second form uses [Stokes' theorem](../../geometry/vector-and-tensor-calculus/stokes-theorem.md) on arbitrarily small loops. Note that the argument needs only a central force; the inverse square decides the *form* of the potential, not its existence.
+where the second form uses [Stokes' theorem](../../geometry/vector-and-tensor-calculus/stokes-theorem.md) on arbitrarily small loops. Note that the argument needs only a field that points along $\vers r$ with a size depending on $r$ alone; the inverse square decides the *form* of the potential, not its existence.
 
 ## Precise statement
 

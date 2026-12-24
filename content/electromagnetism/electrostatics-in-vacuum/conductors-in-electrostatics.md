@@ -121,7 +121,7 @@ The surface density is $\varepsilon_0E = 2.7\times10^{-5}\unit{C/m^2}$, or $1.7\
 ## Common mistakes and limits
 
 - **Taking "equipotential" for "at zero potential".** A conductor can be at any potential; only the differences within it vanish. A connection to earth fixes the value at that of the earth.
-- **Assuming a uniform surface charge.** It is uniform only for an isolated sphere. In general $\sigma$ varies, even in sign, while $\phi$ does not.
+- **Assuming a uniform surface charge.** It is uniform on an isolated sphere, thanks to the symmetry. In general $\sigma$ varies, even in sign, while $\phi$ does not.
 - **Using $\sigma/\varepsilon_0$ with only the local charge in mind.** The formula contains the effect of all charges, near and far.
 - **Thinking that a neutral conductor feels nothing.** Charge separates in it, and the nearer, opposite charge is pulled more strongly than the farther one is pushed. It is attracted.
 - **Extending this to currents.** A wire carrying current is not in equilibrium: there is a field inside it, which drives the charges.

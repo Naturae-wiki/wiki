@@ -53,8 +53,8 @@ out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W
        f'font-family="DejaVu Sans, Verdana, sans-serif" font-size="13" fill="{INK}">']
 T_MAX, C_MAX = 7.0, 10.0
 for x0, vmax, step, title, label in (
-        (XL, T_MAX, 1, "Four pendulums", "period T (s)"),
-        (XR, C_MAX, 2, "One curve", "T √(g/l), a pure number")):
+        (XL, T_MAX, 1, "Four pendulums", "period (s)"),
+        (XR, C_MAX, 2, "One curve", "period × √(g/l), a pure number")):
     out.append(f'<path d="M{x0} {Y1 - 6}V{Y0}H{x0 + WIDTH + 6}" fill="none" stroke="{INK}"/>')
     values = range(0, int(vmax) + 1, step)
     ticks = "".join(f"M{x0} {row(v, vmax):.1f}h-5" for v in values)

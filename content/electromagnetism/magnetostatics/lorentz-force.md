@@ -87,7 +87,7 @@ $$
 
 Using $(\vec a\times\vec b)\times\vec c=\vec b(\vec a\cdot\vec c)-\vec a(\vec b\cdot\vec c)$ and $\vec E\cdot\vec B=0$, we get $\vec v_E\times\vec B=-\vec E$, as needed. A particle with this velocity goes straight, whatever its charge or mass. Its speed is $E/B$. A pair of slits behind such a region therefore picks out one speed, which makes a **velocity selector**.
 
-For any other particle, write $\vec v=\vec v_E+\vec u$. The electric force cancels against $q\vec v_E\times\vec B$, leaving $m\dot{\vec u}=q\,\vec u\times\vec B$: circular motion, seen from a frame that moves with $\vec v_E$. The path is a circle carried along at the drift velocity. A charge released from rest traces the cycloid on the right of the figure. On average it moves neither along $\vec E$ nor along $\vec B$, but at right angles to both.
+For any other particle, write $\vec v=\vec v_E+\vec u$. The electric force cancels against $q\vec v_E\times\vec B$, leaving $m\dot{\vec u}=q\,\vec u\times\vec B$: circular motion (plus a steady motion along $\vec B$ if there is any), seen from a frame that moves with $\vec v_E$. The path is a circle carried along at the drift velocity. A charge released from rest traces the cycloid on the right of the figure. On average it moves neither along $\vec E$ nor along $\vec B$, but at right angles to both.
 
 ## The force on a current
 

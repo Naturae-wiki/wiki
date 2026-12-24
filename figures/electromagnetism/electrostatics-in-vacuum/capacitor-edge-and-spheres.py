@@ -3,8 +3,8 @@
 Left: Maxwell's conformal map z = d/(2 pi) (1 + w + exp(w)), with w = u + iv, takes the strip
 |v| < pi to the space around two half-infinite plates at y = +-d/2, x < 0. Curves of constant u
 are field lines, curves of constant v are equipotentials.
-Right: C/(4 pi eps0 a) = 1 + a/g for spheres of radii a and a + g, with its two limits
-a/g (parallel plates) and 1 (isolated sphere).
+Right: C/(4 pi eps0 a) = 1 + a/d for spheres of radii a and a + d, with its two limits
+a/d (parallel plates) and 1 (isolated sphere).
 Used by content/electromagnetism/electrostatics-in-vacuum/capacitance.md.
 
 Writes a small hand-built SVG (no matplotlib) next to this script.
@@ -88,14 +88,14 @@ out.append(f'<path d="M{X0} {YT}V{YB}H{X1}' + "".join(f"M{px(g):.1f} {YB}v4" for
 out.append(poly([(X0, py(1)), (X1, py(1))], f'stroke="{INK}" stroke-width="2" stroke-dasharray="2 4"'))
 out.append(poly(curve(lambda g: 1 / g, 1 / CMAX), f'stroke="{BLUE}" stroke-width="2" stroke-dasharray="7 4"'))
 out.append(poly(curve(lambda g: 1 + 1 / g, 1 / (CMAX - 1)), f'stroke="{RED}" stroke-width="2.4"'))
-out.append(text(px(0.75), py(2.55), "two spheres: 1 + a/g", RED, "start"))
-out.append(text(px(0.95), py(0.13), "plates: a/g", BLUE, "start"))
+out.append(text(px(0.75), py(2.55), "two spheres: 1 + a/d", RED, "start"))
+out.append(text(px(0.95), py(0.13), "plates: a/d", BLUE, "start"))
 out.append(text(px(2.15), py(0.72), "isolated sphere", anchor="start"))
 for g in range(5):
     out.append(text(px(g), YB + 18, str(g)))
 for c in range(6):
     out.append(text(X0 - 8, py(c) + 4.5, str(c), anchor="end"))
-out.append(text((X0 + X1) / 2, YB + 40, "gap over inner radius, g / a"))
+out.append(text((X0 + X1) / 2, YB + 40, "gap over inner radius, d / a"))
 out.append(f'<text transform="translate(378 {(YB + YT) / 2}) rotate(-90)" text-anchor="middle">'
            'capacitance C / (4πε₀a)</text>')
 out.append("</svg>")

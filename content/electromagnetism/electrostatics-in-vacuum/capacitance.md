@@ -78,7 +78,7 @@ $$
 \Delta\phi = \frac{\lambda}{2\pi\varepsilon_0}\int_a^b\frac{\dd r}{r} = \frac{\lambda}{2\pi\varepsilon_0}\ln\frac ba\quad\Rightarrow\quad \frac C\ell = \frac{2\pi\varepsilon_0}{\ln(b/a)}
 $$
 
-![Left: exact field lines near the edge of a parallel-plate capacitor, drawn at equal steps along the middle of the gap; the field is uniform inside and bulges out at the edge. Right: capacitance of two concentric spheres against the gap between them, in units of that of the isolated inner sphere. For a small gap it follows the parallel-plate formula (dashed), for a large gap it tends to the isolated sphere (dotted)](../../../figures/electromagnetism/electrostatics-in-vacuum/capacitor-edge-and-spheres.svg)
+![Left: exact field lines near the edge of a parallel-plate capacitor, drawn at equal steps along the middle of the gap; the field is uniform inside and bulges out at the edge. Right: capacitance of two concentric spheres against the gap d between them, in units of that of the isolated inner sphere. For a small gap it follows the parallel-plate formula (dashed), for a large gap it tends to the isolated sphere (dotted)](../../../figures/electromagnetism/electrostatics-in-vacuum/capacitor-edge-and-spheres.svg)
 
 ## Capacitors together
 
