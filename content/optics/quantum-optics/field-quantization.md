@@ -112,7 +112,13 @@ Even with no photons the field has a non-zero mean square: these are the **vacuu
 A cavity has length $L = 1.20\unit{cm}$ and cross-section $A = 1.00\unit{mm^2}$, so $V = 1.20\times10^{-8}\unit{m^3}$. Its mode $j = 40\,000$ has wavelength $2L/j = 600\unit{nm}$ (orange light), $k = j\pi/L = 1.047\times10^{7}\unit{m^{-1}}$ and $\omega = ck = 3.139\times10^{15}\unit{rad/s}$.
 
 - One photon has energy $\hbar\omega = 1.0546\times10^{-34}\unit{J\,s}\times3.139\times10^{15}\unit{s^{-1}} = 3.31\times10^{-19}\unit{J} = 2.07\unit{eV}$.
-- The vacuum field is $\mathcal E_0 = \sqrt{3.31\times10^{-19}\unit{J}/(8.854\times10^{-12}\unit{F/m}\times1.20\times10^{-8}\unit{m^3})} = 1.77\unit{V/m}$. With one photon the root-mean-square field at an antinode is $\sqrt3\,\mathcal E_0 = 3.06\unit{V/m}$.
+- The vacuum field is
+
+  $$
+  \mathcal E_0 = \sqrt{\frac{3.31\times10^{-19}\unit{J}}{8.854\times10^{-12}\unit{F/m}\times1.20\times10^{-8}\unit{m^3}}} = 1.77\unit{V/m}.
+  $$
+
+  With one photon the root-mean-square field at an antinode is $\sqrt3\,\mathcal E_0 = 3.06\unit{V/m}$.
 - With $n = 10^{10}$ photons the energy above the vacuum is $n\hbar\omega = 3.31\unit{nJ}$ and the root-mean-square field is $\mathcal E_0\sqrt{2n + 1} = 2.50\times10^{5}\unit{V/m}$.
 - At $T = 300\unit{K}$ the ratio $\hbar\omega/k_\text BT$ is $79.9$, and the mean thermal photon number of the Planck distribution (see [thermal radiation](../../thermodynamics/temperature-and-heat/thermal-radiation.md)), $1/(e^{\hbar\omega/k_\text BT} - 1)$, is $1.9\times10^{-35}$. An optical mode at room temperature is in its vacuum state unless a source fills it.
 

@@ -20,7 +20,7 @@ references:
     url: "https://en.wikipedia.org/wiki/Second_law_of_thermodynamics"
     license: "CC-BY-SA-4.0"
     note: "Wording of the Kelvin–Planck statement (one reservoir, a cycle) and perpetual motion of the second kind."
-aliases: [enunciato di Kelvin-Planck]
+aliases: [enunciato di Kelvin-Planck, second law of thermodynamics, secondo principio della termodinamica]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []
