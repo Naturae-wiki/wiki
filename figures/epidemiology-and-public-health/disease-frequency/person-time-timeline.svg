@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 400" width="660" height="400" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<text x="540" y="24" text-anchor="middle" font-weight="bold">person-years</text>
+<text x="46" y="50" text-anchor="end" font-weight="bold">A</text>
+<path d="M60 46H470" stroke="#2b2724" stroke-opacity="0.2"/>
+<path d="M60 46H224" stroke="#5B7F3A" stroke-width="8"/>
+<circle cx="224" cy="46" r="6" fill="#8C3B2E"/>
+<text x="540" y="50" text-anchor="middle">2</text>
+<text x="46" y="80" text-anchor="end" font-weight="bold">B</text>
+<path d="M60 76H470" stroke="#2b2724" stroke-opacity="0.2"/>
+<path d="M60 76H470" stroke="#5B7F3A" stroke-width="8"/>
+<path d="M470 69v14" stroke="#2F5D7C" stroke-width="3"/>
+<text x="540" y="80" text-anchor="middle">5</text>
+<text x="46" y="110" text-anchor="end" font-weight="bold">C</text>
+<path d="M60 106H470" stroke="#2b2724" stroke-opacity="0.2"/>
+<path d="M142 106H347" stroke="#5B7F3A" stroke-width="8"/>
+<rect x="342" y="101" width="10" height="10" fill="white" stroke="#B07A2A" stroke-width="2.5"/>
+<text x="540" y="110" text-anchor="middle">2.5</text>
+<text x="46" y="140" text-anchor="end" font-weight="bold">D</text>
+<path d="M60 136H470" stroke="#2b2724" stroke-opacity="0.2"/>
+<path d="M60 136H388" stroke="#5B7F3A" stroke-width="8"/>
+<circle cx="388" cy="136" r="6" fill="#8C3B2E"/>
+<text x="540" y="140" text-anchor="middle">4</text>
+<text x="46" y="170" text-anchor="end" font-weight="bold">E</text>
+<path d="M60 166H470" stroke="#2b2724" stroke-opacity="0.2"/>
+<path d="M224 166H470" stroke="#5B7F3A" stroke-width="8"/>
+<path d="M470 159v14" stroke="#2F5D7C" stroke-width="3"/>
+<text x="540" y="170" text-anchor="middle">3</text>
+<text x="46" y="200" text-anchor="end" font-weight="bold">F</text>
+<path d="M60 196H470" stroke="#2b2724" stroke-opacity="0.2"/>
+<path d="M60 196H183" stroke="#5B7F3A" stroke-width="8"/>
+<path d="M178 191l10 10m0 -10l-10 10" stroke="#2b2724" stroke-width="2.5"/>
+<text x="540" y="200" text-anchor="middle">1.5</text>
+<text x="46" y="230" text-anchor="end" font-weight="bold">G</text>
+<path d="M60 226H470" stroke="#2b2724" stroke-opacity="0.2"/>
+<path d="M101 226H306" stroke="#5B7F3A" stroke-width="8"/>
+<circle cx="306" cy="226" r="6" fill="#8C3B2E"/>
+<text x="540" y="230" text-anchor="middle">2.5</text>
+<text x="46" y="260" text-anchor="end" font-weight="bold">H</text>
+<path d="M60 256H470" stroke="#2b2724" stroke-opacity="0.2"/>
+<path d="M60 256H470" stroke="#5B7F3A" stroke-width="8"/>
+<path d="M470 249v14" stroke="#2F5D7C" stroke-width="3"/>
+<text x="540" y="260" text-anchor="middle">5</text>
+<path d="M500 274h80" stroke="#2b2724"/>
+<text x="540" y="292" text-anchor="middle" font-weight="bold">25.5</text>
+<path d="M60 276H470" stroke="#2b2724"/>
+<path d="M60 276v5" stroke="#2b2724"/>
+<text x="60" y="295" text-anchor="middle">0</text>
+<path d="M142 276v5" stroke="#2b2724"/>
+<text x="142" y="295" text-anchor="middle">1</text>
+<path d="M224 276v5" stroke="#2b2724"/>
+<text x="224" y="295" text-anchor="middle">2</text>
+<path d="M306 276v5" stroke="#2b2724"/>
+<text x="306" y="295" text-anchor="middle">3</text>
+<path d="M388 276v5" stroke="#2b2724"/>
+<text x="388" y="295" text-anchor="middle">4</text>
+<path d="M470 276v5" stroke="#2b2724"/>
+<text x="470" y="295" text-anchor="middle">5</text>
+<text x="265" y="313" text-anchor="middle">years since the study began</text>
+<circle cx="40" cy="374" r="6" fill="#8C3B2E"/>
+<text x="52" y="378">onset (a case)</text>
+<rect x="185" y="369" width="10" height="10" fill="white" stroke="#B07A2A" stroke-width="2.5"/>
+<text x="202" y="378">lost to follow-up</text>
+<path d="M356 369l10 10m0 -10l-10 10" stroke="#2b2724" stroke-width="2.5"/>
+<text x="373" y="378">died, other cause</text>
+<path d="M532 367v14" stroke="#2F5D7C" stroke-width="3"/>
+<text x="544" y="378">end of study</text>
+<text x="540" y="320" text-anchor="middle">3 cases</text>
+<text x="540" y="338" text-anchor="middle">rate = 3/25.5</text>
+<text x="540" y="356" text-anchor="middle">= 0.118 per person-year</text>
+</svg>
