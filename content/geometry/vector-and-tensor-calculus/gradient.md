@@ -44,6 +44,10 @@ so the integral depends only on the endpoints. In physics a conservative force i
 
 **Example.** Take $f(x,y,z)=x^2y+z$. Then $\nabla f = 2xy\,\uI + x^2\,\uJ + \uK$. At the point $(1,2,0)$ this is $4\,\uI+\uJ+\uK$, of magnitude $\sqrt{18}\approx 4.24$. The rate of change along the unit vector $\vers n = (\uI+\uJ)/\sqrt2$ is $(4+1)/\sqrt2\approx 3.54$, smaller than the maximum $4.24$, as it must be.
 
+The figure shows this example in the plane $z = 0$, where $f = x^2y$. The level curves $x^2y = c$ are drawn for several values of $c$, and the in-plane part $(4, 1)$ of the gradient at $(1,2)$ is perpendicular to the level curve through that point. Its projection on $\vers n$ is the directional derivative $3.54$. The $\uK$ component of $\nabla f$, equal to $1$, points out of the plane and is not drawn.
+
+![Level curves of x²y in the plane z = 0, with grey arrows along the gradient direction. At the point (1, 2) the in-plane part (4, 1) of the gradient is perpendicular to the level curve x²y = 2; its projection on n = (1, 1)/√2 has length 3.54, less than the full magnitude √18 ≈ 4.24](../../../figures/geometry/vector-and-tensor-calculus/gradient-level-curves.svg)
+
 **Limiting case.** For a field depending only on $x$, $f=f(x)$, the gradient reduces to $f'(x)\,\uI$, the ordinary derivative.
 
 For the next operators built from $\nabla$, see the [divergence](divergence.md) and the [curl](curl.md).
