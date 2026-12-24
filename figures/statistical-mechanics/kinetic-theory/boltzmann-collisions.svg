@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 296" width="660" height="296" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12">
+<circle cx="170" cy="128" r="88" fill="none" stroke="#2b2724" stroke-dasharray="2 3"/>
+<path d="M40 252L170 128" stroke="#2b2724"/>
+<path d="M87.3 158.1L252.7 97.9" stroke="#8C3B2E" stroke-width="2"/>
+<path d="M214.0 204.2L126.0 51.8" stroke="#2F5D7C" stroke-width="2" stroke-dasharray="6 4"/>
+<circle cx="87.3" cy="158.1" r="5" fill="#8C3B2E"/>
+<text x="71.3" y="167.9" text-anchor="middle" fill="#8C3B2E"><tspan font-style="italic">v</tspan></text>
+<circle cx="252.7" cy="97.9" r="5" fill="#8C3B2E"/>
+<text x="268.7" y="96.1" text-anchor="middle" fill="#8C3B2E"><tspan font-style="italic">v₁</tspan></text>
+<rect x="121.5" y="47.3" width="9" height="9" fill="#2F5D7C"/>
+<text x="117.5" y="41.1" text-anchor="middle" fill="#2F5D7C"><tspan font-style="italic">v′</tspan></text>
+<rect x="209.5" y="199.7" width="9" height="9" fill="#2F5D7C"/>
+<text x="222.5" y="222.9" text-anchor="middle" fill="#2F5D7C"><tspan font-style="italic">v₁′</tspan></text>
+<polyline points="157.0,105.5 153.3,108.1 150.1,111.3 147.5,115.0 145.6,119.1 144.4,123.5 144.0,128.0 144.4,132.5 145.6,136.9" fill="none" stroke="#2b2724"/>
+<text x="132.0" y="119.0" text-anchor="middle" fill="#2b2724"><tspan font-style="italic">χ</tspan></text>
+<circle cx="170" cy="128" r="3.5" fill="#2b2724"/><circle cx="40" cy="252" r="3" fill="#2b2724"/>
+<text x="190.0" y="143.0" text-anchor="start" fill="#2b2724"><tspan font-style="italic">V</tspan></text>
+<text x="48.0" y="256.0" text-anchor="start" fill="#2b2724">zero velocity</text>
+<path d="M20 274h26" stroke="#8C3B2E" stroke-width="2"/>
+<text x="52.0" y="278.0" text-anchor="start" fill="#8C3B2E">before</text>
+<path d="M110 274h26" stroke="#2F5D7C" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="142.0" y="278.0" text-anchor="start" fill="#2F5D7C">after</text>
+<text x="190.0" y="278.0" text-anchor="start" fill="#2b2724">diameter = <tspan font-style="italic">g</tspan></text>
+<path d="M370 24V250H650" fill="none" stroke="#2b2724"/>
+<path d="M385.6 250v4" stroke="#2b2724"/>
+<text x="385.6" y="267.0" text-anchor="middle" fill="#2b2724">−800</text>
+<path d="M447.8 250v4" stroke="#2b2724"/>
+<text x="447.8" y="267.0" text-anchor="middle" fill="#2b2724">−400</text>
+<path d="M510.0 250v4" stroke="#2b2724"/>
+<text x="510.0" y="267.0" text-anchor="middle" fill="#2b2724">0</text>
+<path d="M572.2 250v4" stroke="#2b2724"/>
+<text x="572.2" y="267.0" text-anchor="middle" fill="#2b2724">400</text>
+<path d="M634.4 250v4" stroke="#2b2724"/>
+<text x="634.4" y="267.0" text-anchor="middle" fill="#2b2724">800</text>
+<path d="M370 250.0h-4" stroke="#2b2724"/>
+<text x="363.0" y="254.0" text-anchor="end" fill="#2b2724">0</text>
+<path d="M370 198.6h-4" stroke="#2b2724"/>
+<text x="363.0" y="202.6" text-anchor="end" fill="#2b2724">0.5</text>
+<path d="M370 147.3h-4" stroke="#2b2724"/>
+<text x="363.0" y="151.3" text-anchor="end" fill="#2b2724">1</text>
+<path d="M370 95.9h-4" stroke="#2b2724"/>
+<text x="363.0" y="99.9" text-anchor="end" fill="#2b2724">1.5</text>
+<path d="M370 44.5h-4" stroke="#2b2724"/>
+<text x="363.0" y="48.5" text-anchor="end" fill="#2b2724">2</text>
+<text x="510.0" y="286.0" text-anchor="middle" fill="#2b2724">velocity component vₓ (m/s)</text>
+<text transform="translate(332 137) rotate(-90)" text-anchor="middle">probability density (10⁻³ s/m)</text>
+<polyline points="370.0,249.9 374.7,249.9 379.3,249.8 384.0,249.7 388.7,249.5 393.3,249.3 398.0,248.9 402.7,248.3 407.3,247.5 412.0,246.3 416.7,244.7 421.3,242.6 426.0,239.7 430.7,235.9 435.3,231.2 440.0,225.2 444.7,218.0 449.3,209.3 454.0,199.2 458.7,187.7 463.3,175.0 468.0,161.3 472.7,146.9 477.3,132.2 482.0,117.8 486.7,104.3 491.3,92.2 496.0,82.1 500.7,74.5 505.3,69.8 510.0,68.2 514.7,69.8 519.3,74.5 524.0,82.1 528.7,92.2 533.3,104.3 538.0,117.8 542.7,132.2 547.3,146.9 552.0,161.3 556.7,175.0 561.3,187.7 566.0,199.2 570.7,209.3 575.3,218.0 580.0,225.2 584.7,231.2 589.3,235.9 594.0,239.7 598.7,242.6 603.3,244.7 608.0,246.3 612.7,247.5 617.3,248.3 622.0,248.9 626.7,249.3 631.3,249.5 636.0,249.7 640.7,249.8 645.3,249.9 650.0,249.9" fill="none" stroke="#2b2724" stroke-width="2"/>
+<polyline points="373.1,250.0 379.3,249.9 385.6,249.7 391.8,249.0 398.0,248.0 404.2,245.8 410.4,241.0 416.7,233.9 422.9,221.2 429.1,204.8 435.3,184.6 441.6,163.2 447.8,138.6 454.0,119.9 460.2,107.9 466.4,108.0 472.7,119.7 478.9,139.2 485.1,161.8 491.3,182.8 497.6,200.9 503.8,212.5 510.0,217.3 516.2,214.1 522.4,201.9 528.7,182.2 534.9,159.6 541.1,137.0 547.3,119.7 553.6,108.6 559.8,110.0 566.0,119.7 572.2,137.8 578.4,161.6 584.7,185.1 590.9,206.2 597.1,222.1 603.3,234.1 609.6,240.7 615.8,245.7 622.0,248.1 628.2,249.0 634.4,249.6 640.7,249.9 646.9,250.0" fill="none" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="7 4"/>
+<polyline points="373.1,250.0 379.3,249.9 385.6,249.8 391.8,249.5 398.0,248.8 404.2,247.7 410.4,245.0 416.7,241.0 422.9,234.2 429.1,224.3 435.3,211.1 441.6,194.6 447.8,175.0 454.0,155.9 460.2,140.4 466.4,130.1 472.7,125.9 478.9,126.8 485.1,131.4 491.3,139.1 497.6,145.7 503.8,149.6 510.0,150.7 516.2,149.9 522.4,144.9 528.7,138.3 534.9,131.7 541.1,126.5 547.3,125.3 553.6,130.1 559.8,140.3 566.0,157.4 572.2,174.8 578.4,194.7 584.7,211.0 590.9,224.0 597.1,234.1 603.3,241.2 609.6,245.2 615.8,247.6 622.0,249.0 628.2,249.6 634.4,249.8 640.7,249.9 646.9,250.0" fill="none" stroke="#2F5D7C" stroke-width="2" stroke-dasharray="2 3"/>
+<circle cx="373.1" cy="250.0" r="3" fill="none" stroke="#5B7F3A" stroke-width="1.5"/>
+<circle cx="385.6" cy="249.7" r="3" fill="none" stroke="#5B7F3A" stroke-width="1.5"/>
+<circle cx="398.0" cy="249.0" r="3" fill="none" stroke="#5B7F3A" stroke-width="1.5"/>
+<circle cx="410.4" cy="246.9" r="3" fill="none" stroke="#5B7F3A" stroke-width="1.5"/>
+<circle cx="422.9" cy="240.9" r="3" fill="none" stroke="#5B7F3A" stroke-width="1.5"/>
+<circle cx="435.3" cy="230.4" r="3" fill="none" stroke="#5B7F3A" stroke-width="1.5"/>
+<circle cx="447.8" cy="209.9" r="3" fill="none" stroke="#5B7F3A" stroke-width="1.5"/>
+<circle cx="460.2" cy="179.6" r="3" fill="none" stroke="#5B7F3A" stroke-width="1.5"/>
+<circle cx="472.7" cy="143.3" r="3" fill="none" stroke="#5B7F3A" stroke-width="1.5"/>
+<circle cx="485.1" cy="108.7" r="3" fill="none" stroke="#5B7F3A" stroke-width="1.5"/>
+<circle cx="497.6" cy="84.4" r="3" fill="none" stroke="#5B7F3A" stroke-width="1.5"/>
+<circle cx="510.0" cy="76.6" r="3" fill="none" stroke="#5B7F3A" stroke-width="1.5"/>
+<circle cx="522.4" cy="84.7" r="3" fill="none" stroke="#5B7F3A" stroke-width="1.5"/>
+<circle cx="534.9" cy="109.6" r="3" fill="none" stroke="#5B7F3A" stroke-width="1.5"/>
+<circle cx="547.3" cy="143.2" r="3" fill="none" stroke="#5B7F3A" stroke-width="1.5"/>
+<circle cx="559.8" cy="180.2" r="3" fill="none" stroke="#5B7F3A" stroke-width="1.5"/>
+<circle cx="572.2" cy="210.9" r="3" fill="none" stroke="#5B7F3A" stroke-width="1.5"/>
+<circle cx="584.7" cy="230.6" r="3" fill="none" stroke="#5B7F3A" stroke-width="1.5"/>
+<circle cx="597.1" cy="241.5" r="3" fill="none" stroke="#5B7F3A" stroke-width="1.5"/>
+<circle cx="609.6" cy="246.9" r="3" fill="none" stroke="#5B7F3A" stroke-width="1.5"/>
+<circle cx="622.0" cy="249.0" r="3" fill="none" stroke="#5B7F3A" stroke-width="1.5"/>
+<circle cx="634.4" cy="249.7" r="3" fill="none" stroke="#5B7F3A" stroke-width="1.5"/>
+<circle cx="646.9" cy="249.9" r="3" fill="none" stroke="#5B7F3A" stroke-width="1.5"/>
+<path d="M386 32h26" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="7 4"/>
+<text x="418.0" y="36.0" text-anchor="start" fill="#8C3B2E"><tspan font-style="italic">t</tspan> = 0</text>
+<path d="M386 50h26" stroke="#2F5D7C" stroke-width="2" stroke-dasharray="2 3"/>
+<text x="418.0" y="54.0" text-anchor="start" fill="#2F5D7C"><tspan font-style="italic">t</tspan> = <tspan font-style="italic">τ</tspan></text>
+<circle cx="543" cy="32" r="3" fill="none" stroke="#5B7F3A" stroke-width="1.5"/>
+<text x="562.0" y="36.0" text-anchor="start" fill="#5B7F3A"><tspan font-style="italic">t</tspan> = 5<tspan font-style="italic">τ</tspan></text>
+<path d="M530 50h26" stroke="#2b2724" stroke-width="2"/>
+<text x="562.0" y="54.0" text-anchor="start" fill="#2b2724">Maxwell</text>
+</svg>
