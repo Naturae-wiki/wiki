@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" font-family="sans-serif">
+<path d="M65 80 L735 80" fill="none" stroke="#8a837c" stroke-width="1.5"/>
+<path d="M65 190 L735 190" fill="none" stroke="#8a837c" stroke-width="1.5"/>
+<path d="M65 300 L735 300" fill="none" stroke="#8a837c" stroke-width="1.5"/>
+<path d="M297.2 91.4 Q340 135 382.8 178.6" fill="none" stroke="#2F5D7C" stroke-width="2"/>
+<path d="M299.2 291 Q448 190 596.8 89" fill="none" stroke="#2F5D7C" stroke-width="2"/>
+<path d="M515.2 199 Q583 245 650.8 291" fill="none" stroke="#2F5D7C" stroke-width="2"/>
+<path d="M735 80 L726.7 76.5 L726.7 83.5 Z" fill="#8a837c"/>
+<path d="M735 190 L726.7 186.5 L726.7 193.5 Z" fill="#8a837c"/>
+<path d="M735 300 L726.7 296.5 L726.7 303.5 Z" fill="#8a837c"/>
+<circle cx="178" cy="80" r="16" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="286" cy="80" r="16" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="232" cy="190" r="16" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="286" cy="300" r="16" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M382.8 178.6 L379.5 170.2 L374.5 175.1 Z" fill="#2F5D7C"/>
+<circle cx="394" cy="190" r="16" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="502" cy="190" r="16" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M596.8 89 L587.9 90.7 L591.9 96.5 Z" fill="#2F5D7C"/>
+<circle cx="610" cy="80" r="16" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M650.8 291 L645.9 283.5 L641.9 289.3 Z" fill="#2F5D7C"/>
+<circle cx="664" cy="300" r="16" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="80" cy="366" r="8" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="190" cy="366" r="8" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="360" cy="366" r="8" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<text x="40" y="85.2" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">P1</text>
+<text x="40" y="195.2" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">P2</text>
+<text x="40" y="305.2" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">P3</text>
+<text x="178" y="84.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">a</text>
+<text x="178" y="37.5" font-size="13" fill="#2b2724" text-anchor="middle">L = 1</text>
+<text x="178" y="54.5" font-size="13" fill="#8C3B2E" text-anchor="middle">(1, 0, 0)</text>
+<text x="286" y="84.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">b</text>
+<text x="286" y="37.5" font-size="13" fill="#2b2724" text-anchor="middle">L = 2</text>
+<text x="286" y="54.5" font-size="13" fill="#8C3B2E" text-anchor="middle">(2, 0, 0)</text>
+<text x="232" y="194.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">d</text>
+<text x="232" y="147.6" font-size="13" fill="#2b2724" text-anchor="middle">L = 1</text>
+<text x="232" y="164.6" font-size="13" fill="#8C3B2E" text-anchor="middle">(0, 1, 0)</text>
+<text x="286" y="304.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">g</text>
+<text x="286" y="334.6" font-size="13" fill="#2b2724" text-anchor="middle">L = 1</text>
+<text x="286" y="351.6" font-size="13" fill="#8C3B2E" text-anchor="middle">(0, 0, 1)</text>
+<text x="394" y="194.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">e</text>
+<text x="414" y="147.6" font-size="13" fill="#2b2724" text-anchor="middle">L = 3</text>
+<text x="414" y="164.6" font-size="13" fill="#8C3B2E" text-anchor="middle">(2, 2, 0)</text>
+<text x="502" y="194.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">f</text>
+<text x="502" y="224.6" font-size="13" fill="#2b2724" text-anchor="middle">L = 4</text>
+<text x="502" y="241.6" font-size="13" fill="#8C3B2E" text-anchor="middle">(2, 3, 0)</text>
+<text x="610" y="84.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">c</text>
+<text x="610" y="37.5" font-size="13" fill="#2b2724" text-anchor="middle">L = 3</text>
+<text x="610" y="54.5" font-size="13" fill="#8C3B2E" text-anchor="middle">(3, 0, 1)</text>
+<text x="664" y="304.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">h</text>
+<text x="664" y="334.6" font-size="13" fill="#2b2724" text-anchor="middle">L = 5</text>
+<text x="664" y="351.6" font-size="13" fill="#8C3B2E" text-anchor="middle">(2, 3, 2)</text>
+<text x="95" y="370.2" font-size="12" fill="#2b2724">event f</text>
+<text x="205" y="370.2" font-size="12" fill="#2b2724">happened before f</text>
+<text x="375" y="370.2" font-size="12" fill="#2b2724">not before f</text>
+<text x="735" y="370.2" font-size="12" fill="#2F5D7C" text-anchor="end">arrows: messages</text>
+</svg>

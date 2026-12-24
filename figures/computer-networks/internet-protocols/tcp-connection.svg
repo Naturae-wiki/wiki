@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 610" width="760" height="610" font-family="sans-serif">
+<path d="M190 34 L190 600" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M570 34 L570 600" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M190 50 L570 68" fill="none" stroke="#2F5D7C" stroke-width="1.8"/>
+<path d="M570 98 L190 116" fill="none" stroke="#5B7F3A" stroke-width="1.8"/>
+<path d="M190 146 L570 164" fill="none" stroke="#2F5D7C" stroke-width="1.8"/>
+<path d="M190 194 L570 212" fill="none" stroke="#2F5D7C" stroke-width="1.8"/>
+<path d="M570 242 L190 260" fill="none" stroke="#5B7F3A" stroke-width="1.8"/>
+<path d="M190 290 L570 308" fill="none" stroke="#2F5D7C" stroke-width="1.8"/>
+<path d="M570 338 L190 356" fill="none" stroke="#5B7F3A" stroke-width="1.8"/>
+<path d="M570 386 L190 404" fill="none" stroke="#5B7F3A" stroke-width="1.8"/>
+<path d="M190 434 L570 452" fill="none" stroke="#2F5D7C" stroke-width="1.8"/>
+<path d="M570 482 L190 500" fill="none" stroke="#5B7F3A" stroke-width="1.8"/>
+<path d="M190 530 L570 548" fill="none" stroke="#2F5D7C" stroke-width="1.8"/>
+<path d="M570 68 L561.9 64.1 L561.6 71.1 Z" fill="#2F5D7C"/>
+<path d="M190 116 L198.4 119.1 L198.1 112.1 Z" fill="#5B7F3A"/>
+<path d="M570 164 L561.9 160.1 L561.6 167.1 Z" fill="#2F5D7C"/>
+<path d="M570 212 L561.9 208.1 L561.6 215.1 Z" fill="#2F5D7C"/>
+<path d="M190 260 L198.4 263.1 L198.1 256.1 Z" fill="#5B7F3A"/>
+<path d="M570 308 L561.9 304.1 L561.6 311.1 Z" fill="#2F5D7C"/>
+<path d="M190 356 L198.4 359.1 L198.1 352.1 Z" fill="#5B7F3A"/>
+<path d="M190 404 L198.4 407.1 L198.1 400.1 Z" fill="#5B7F3A"/>
+<path d="M570 452 L561.9 448.1 L561.6 455.1 Z" fill="#2F5D7C"/>
+<path d="M190 500 L198.4 503.1 L198.1 496.1 Z" fill="#5B7F3A"/>
+<path d="M570 548 L561.9 544.1 L561.6 551.1 Z" fill="#2F5D7C"/>
+<text x="190" y="22.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">client (port 50000)</text>
+<text x="570" y="22.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">server (port 80)</text>
+<text x="180" y="54.2" font-size="12" fill="#2b2724" text-anchor="end">opens</text>
+<text x="580" y="54.2" font-size="12" fill="#2b2724">listening</text>
+<text x="380" y="46.5" font-size="13" fill="#2b2724" text-anchor="middle">SYN  seq=1000</text>
+<text x="380" y="94.5" font-size="13" fill="#2b2724" text-anchor="middle">SYN+ACK  seq=5000   ack=1001   win=600</text>
+<text x="180" y="136.2" font-size="12" fill="#2b2724" text-anchor="end">established</text>
+<text x="380" y="142.6" font-size="13" fill="#2b2724" text-anchor="middle">ACK  seq=1001   ack=5001</text>
+<text x="580" y="184.2" font-size="12" fill="#2b2724">established</text>
+<text x="380" y="190.6" font-size="13" fill="#2b2724" text-anchor="middle">ACK  seq=1001   ack=5001   (400 bytes)</text>
+<text x="580" y="226.2" font-size="12" fill="#2b2724">buffer: 400/600</text>
+<text x="380" y="238.6" font-size="13" fill="#2b2724" text-anchor="middle">ACK  seq=5001   ack=1401   win=200</text>
+<text x="380" y="286.6" font-size="13" fill="#2b2724" text-anchor="middle">ACK  seq=1401   ack=5001   (200 bytes)</text>
+<text x="580" y="322.2" font-size="12" fill="#2b2724">buffer: 600/600</text>
+<text x="380" y="334.6" font-size="13" fill="#2b2724" text-anchor="middle">ACK  seq=5001   ack=1601   win=0</text>
+<text x="180" y="376.2" font-size="12" fill="#2b2724" text-anchor="end">must stop: win=0</text>
+<text x="580" y="390.2" font-size="12" fill="#2b2724">program reads 600</text>
+<text x="380" y="382.6" font-size="13" fill="#2b2724" text-anchor="middle">ACK  seq=5001   ack=1601   win=600</text>
+<text x="180" y="424.2" font-size="12" fill="#2b2724" text-anchor="end">may send again</text>
+<text x="380" y="430.6" font-size="13" fill="#2b2724" text-anchor="middle">FIN+ACK  seq=1601   ack=5001</text>
+<text x="580" y="472.2" font-size="12" fill="#2b2724">end of stream</text>
+<text x="380" y="478.6" font-size="13" fill="#2b2724" text-anchor="middle">FIN+ACK  seq=5001   ack=1602</text>
+<text x="380" y="526.5" font-size="13" fill="#2b2724" text-anchor="middle">ACK  seq=1602   ack=5002</text>
+<text x="180" y="542.2" font-size="12" fill="#2b2724" text-anchor="end">waits, then</text>
+<text x="180" y="558.2" font-size="12" fill="#2b2724" text-anchor="end">forgets</text>
+<text x="580" y="568.2" font-size="12" fill="#2b2724">closed</text>
+</svg>
