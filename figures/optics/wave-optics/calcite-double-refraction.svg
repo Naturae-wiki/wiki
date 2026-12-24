@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 330" width="660" height="330" font-family="DejaVu Sans, Verdana, sans-serif" font-size="13" fill="#2b2724" stroke-linejoin="round">
+<rect x="90" y="60" width="170" height="200" fill="#2b2724" fill-opacity=".07" stroke="#2b2724"/>
+<g fill="none">
+<path d="M15 165H90" stroke="#2b2724" stroke-width="2.5"/>
+<path d="M90 165H345" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="8 3"/>
+<path d="M90 165L260 183.5H345" stroke="#2F5D7C" stroke-width="2"/>
+<path d="M112 138l48 -48" stroke="#5B7F3A" stroke-width="2"/>
+<path d="M160 90l-9 3.500l5.500 5.500zM112 138l9 -3.500l-5.500 -5.500z" fill="#5B7F3A"/>
+</g>
+<path d="M62.0 165.0l-9 -4v8z" fill="#2b2724" stroke="none"/>
+<path d="M350.0 165.0l-9 -4v8z" fill="#8C3B2E" stroke="none"/>
+<path d="M350.0 183.5l-9 -4v8z" fill="#2F5D7C" stroke="none"/>
+<circle cx="150" cy="165" r="3.5" fill="#8C3B2E"/>
+<circle cx="195" cy="165" r="3.5" fill="#8C3B2E"/>
+<circle cx="240" cy="165" r="3.5" fill="#8C3B2E"/>
+<circle cx="285" cy="165" r="3.5" fill="#8C3B2E"/>
+<circle cx="315" cy="165" r="3.5" fill="#8C3B2E"/>
+<path d="M172.8 167.0L171.2 180.9" stroke="#2F5D7C" stroke-width="2.5"/>
+<path d="M215.8 171.7L214.2 185.6" stroke="#2F5D7C" stroke-width="2.5"/>
+<path d="M300.0 176.5L300.0 190.5" stroke="#2F5D7C" stroke-width="2.5"/>
+<path d="M328.0 176.5L328.0 190.5" stroke="#2F5D7C" stroke-width="2.5"/>
+<text x="168" y="92" fill="#5B7F3A">optic axis</text>
+<text x="345" y="153" text-anchor="end" fill="#8C3B2E">ordinary</text>
+<text x="348" y="208.5" text-anchor="end" fill="#2F5D7C">extraord.</text>
+<text x="100" y="210">walk-off 6.2°</text>
+<text x="175" y="282" text-anchor="middle">calcite</text>
+<text x="15" y="153">light</text>
+<g fill="none" stroke="#2b2724"><path d="M420 35V275H652M420 210.0h-4M485.0 275v4M420 145.0h-4M550.0 275v4M420 80.0h-4M615.0 275v4"/>
+<polyline points="420.0,59.5 428.5,59.6 436.9,60.1 445.3,61.0 453.7,62.1 462.0,63.6 470.3,65.4 478.5,67.6 486.6,70.0 494.6,72.8 502.5,75.9 510.2,79.3 517.9,83.0 525.3,86.9 532.6,91.2 539.7,95.8 546.7,100.6 553.4,105.7 560.0,111.1 566.3,116.7 572.4,122.6 578.3,128.7 583.9,135.0 589.3,141.6 594.4,148.3 599.2,155.3 603.8,162.4 608.1,169.7 612.0,177.1 615.7,184.8 619.1,192.5 622.2,200.4 625.0,208.4 627.4,216.5 629.6,224.7 631.4,233.0 632.9,241.3 634.0,249.7 634.9,258.1 635.4,266.5 635.5,275.0" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="8 3"/>
+<polyline points="420.0,59.5 428.5,59.7 436.9,60.3 445.3,61.3 453.6,62.7 461.9,64.6 470.0,66.8 478.0,69.4 485.8,72.4 493.5,75.7 501.0,79.3 508.4,83.3 515.5,87.6 522.4,92.2 529.0,97.1 535.5,102.2 541.6,107.6 547.6,113.2 553.3,119.0 558.7,125.0 563.9,131.1 568.8,137.5 573.4,144.0 577.8,150.6 581.9,157.4 585.7,164.3 589.3,171.2 592.7,178.3 595.7,185.5 598.5,192.7 601.1,200.0 603.4,207.3 605.5,214.7 607.3,222.2 608.9,229.7 610.2,237.2 611.3,244.7 612.1,252.3 612.7,259.8 613.1,267.4 613.2,275.0" stroke="#2F5D7C" stroke-width="2"/>
+<path d="M420 275L563.9 131.1"/>
+<path d="M420 230A45 45 0 0 1 451.8 243.2"/></g>
+<circle cx="563.9" cy="131.1" r="4" fill="#2F5D7C"/>
+<text x="443" y="222" text-anchor="middle">θ</text>
+<text x="498" y="220">k at 45°</text>
+<text x="549.9" y="133.1" text-anchor="end" fill="#2F5D7C">n = 1.565</text>
+<text x="548" y="60" fill="#8C3B2E">nₒ = 1.658</text>
+<text x="605.2" y="265" text-anchor="end" fill="#2F5D7C">nₑ = 1.486</text>
+<text x="414" y="24" fill="#5B7F3A">optic axis</text>
+<text x="412" y="215.0" text-anchor="end">0.5</text>
+<text x="485.0" y="294" text-anchor="middle">0.5</text>
+<text x="412" y="150.0" text-anchor="end">1</text>
+<text x="550.0" y="294" text-anchor="middle">1</text>
+<text x="412" y="85.0" text-anchor="end">1.5</text>
+<text x="615.0" y="294" text-anchor="middle">1.5</text>
+<text x="535" y="317" text-anchor="middle">refractive index</text>
+</svg>

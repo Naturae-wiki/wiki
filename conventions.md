@@ -91,6 +91,15 @@ Medicine pages explain how the body, disease and drugs work. They are not medica
 - **Electrochemistry:** electrode potentials are reduction potentials against the standard hydrogen electrode, and $E_\text{cell} = E_\text{cathode} - E_\text{anode}$.
 - **Safety:** explain principles, structures and mechanisms. No preparation procedures for toxic, explosive or controlled substances.
 
+## Biology
+
+- **Names of organisms:** the scientific name in italics, genus with a capital, in full at first mention (*Drosophila melanogaster*, then *D. melanogaster*), with the common name when there is one. Groups above the genus are not in italics.
+- **Genes and proteins:** gene symbols in italics (*bicoid*), proteins upright (Bicoid). Alleles in formulas as `$A$`, `$a$`, with frequencies $p$ and $q$.
+- **Ages:** `Ma` and `Ga` for dates in millions and billions of years before present, `Myr` for durations.
+- **Evolution:** no goals and no ladder: living species are not "more evolved" than one another, and traits do not arise "in order to" do something.
+- **Uncertainty:** where biologists disagree (origin of life, branches of the tree, causes of extinctions) the page says so and gives the main positions.
+- **Safety:** principles and mechanisms only, no laboratory protocols.
+
 ## Figures
 
 - Generated from code in `figures/` (see `figures/README.md`), never hand-drawn or downloaded from the web. One exception: Medicine pages may use an image from an open source, under the rules in [figures/README.md](figures/README.md#images-from-open-sources-medicine).

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="340" viewBox="0 0 660 340" font-family="Helvetica, Arial, sans-serif">
+<text x="165" y="24" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">Distances a bat can judge</text>
+<line x1="30" y1="50" x2="30" y2="270" stroke="#cfc7ba" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 4"/>
+<text x="30" y="288" font-size="13" fill="#2b2724" text-anchor="middle">0.1</text>
+<line x1="147.3" y1="50" x2="147.3" y2="270" stroke="#cfc7ba" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 4"/>
+<text x="147.3" y="288" font-size="13" fill="#2b2724" text-anchor="middle">1</text>
+<line x1="264.7" y1="50" x2="264.7" y2="270" stroke="#cfc7ba" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 4"/>
+<text x="264.7" y="288" font-size="13" fill="#2b2724" text-anchor="middle">10</text>
+<line x1="30" y1="270" x2="300" y2="270" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="165" y="310" font-size="13" fill="#2b2724" text-anchor="middle">distance to target (m)</text>
+<rect x="32" y="65" width="287.1" height="14.9" rx="0" fill="#fbf8f2" stroke="none" stroke-width="1.5"/>
+<text x="34" y="76" font-size="13" fill="#2F5D7C" text-anchor="start">search: 12 calls per s, 8 ms each</text>
+<rect x="163.5" y="90" width="119.4" height="13" rx="0" fill="#2F5D7C" stroke="none" stroke-width="1.5"/>
+<rect x="123.1" y="90" width="38.3" height="14.9" rx="0" fill="#fbf8f2" stroke="none" stroke-width="1.5"/>
+<text x="159.5" y="101" font-size="13" fill="#2b2724" text-anchor="end">1.37</text>
+<rect x="284.9" y="90" width="38.3" height="14.9" rx="0" fill="#fbf8f2" stroke="none" stroke-width="1.5"/>
+<text x="286.9" y="101" font-size="13" fill="#2b2724" text-anchor="start">14.3</text>
+<rect x="32" y="134.9" width="209.9" height="14.9" rx="0" fill="#fbf8f2" stroke="none" stroke-width="1.5"/>
+<text x="34" y="146" font-size="13" fill="#B07A2A" text-anchor="start">approach: 40 per s, 3 ms</text>
+<rect x="113.5" y="160" width="108" height="13" rx="0" fill="#B07A2A" stroke="none" stroke-width="1.5"/>
+<rect x="73.2" y="159.9" width="38.3" height="14.9" rx="0" fill="#fbf8f2" stroke="none" stroke-width="1.5"/>
+<text x="109.5" y="171" font-size="13" fill="#2b2724" text-anchor="end">0.51</text>
+<rect x="223.5" y="159.9" width="29.7" height="14.9" rx="0" fill="#fbf8f2" stroke="none" stroke-width="1.5"/>
+<text x="225.5" y="171" font-size="13" fill="#2b2724" text-anchor="start">4.3</text>
+<rect x="32" y="204.9" width="235.7" height="14.9" rx="0" fill="#fbf8f2" stroke="none" stroke-width="1.5"/>
+<text x="34" y="216" font-size="13" fill="#8C3B2E" text-anchor="start">final buzz: 160 per s, 1 ms</text>
+<rect x="57.5" y="230" width="93.4" height="13" rx="0" fill="#8C3B2E" stroke="none" stroke-width="1.5"/>
+<rect x="17.2" y="229.9" width="38.3" height="14.9" rx="0" fill="#fbf8f2" stroke="none" stroke-width="1.5"/>
+<text x="53.5" y="241" font-size="13" fill="#2b2724" text-anchor="end">0.17</text>
+<rect x="152.9" y="229.9" width="29.7" height="14.9" rx="0" fill="#fbf8f2" stroke="none" stroke-width="1.5"/>
+<text x="154.9" y="241" font-size="13" fill="#2b2724" text-anchor="start">1.1</text>
+<text x="517" y="24" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">How fast signals fade</text>
+<line x1="395" y1="270" x2="395" y2="275" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="395" y="288" font-size="13" fill="#2b2724" text-anchor="middle">0.1</text>
+<line x1="463.8" y1="270" x2="463.8" y2="275" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="463.8" y="288" font-size="13" fill="#2b2724" text-anchor="middle">0.3</text>
+<line x1="539.2" y1="270" x2="539.2" y2="275" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="539.2" y="288" font-size="13" fill="#2b2724" text-anchor="middle">1</text>
+<line x1="608" y1="270" x2="608" y2="275" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="608" y="288" font-size="13" fill="#2b2724" text-anchor="middle">3</text>
+<line x1="390" y1="50" x2="395" y2="50" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="387" y="54" font-size="13" fill="#2b2724" text-anchor="end">1</text>
+<line x1="390" y1="123.3" x2="395" y2="123.3" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="387" y="127.3" font-size="13" fill="#2b2724" text-anchor="end">10<tspan font-size="9.4" dy="-4.9">−2</tspan><tspan font-size="0.1" dy="4.9">​</tspan></text>
+<line x1="390" y1="196.7" x2="395" y2="196.7" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="387" y="200.7" font-size="13" fill="#2b2724" text-anchor="end">10<tspan font-size="9.4" dy="-4.9">−4</tspan><tspan font-size="0.1" dy="4.9">​</tspan></text>
+<line x1="390" y1="270" x2="395" y2="270" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="387" y="274" font-size="13" fill="#2b2724" text-anchor="end">10<tspan font-size="9.4" dy="-4.9">−6</tspan><tspan font-size="0.1" dy="4.9">​</tspan></text>
+<line x1="395" y1="160" x2="640" y2="160" stroke="#a79f92" stroke-width="1" stroke-linecap="round" stroke-dasharray="2 4"/>
+<line x1="395" y1="50" x2="395" y2="270" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="395" y1="270" x2="640" y2="270" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="517" y="310" font-size="13" fill="#2b2724" text-anchor="middle">distance (m)</text>
+<text transform="translate(352 160) rotate(-90)" font-size="13" fill="#2b2724" text-anchor="middle">relative amplitude</text>
+<path d="M395,50L399.1,52.1L403.2,54.2L407.2,56.3L411.3,58.4L415.4,60.6L419.5,62.7L423.6,64.8L427.7,66.9L431.8,69.1L435.8,71.2L439.9,73.3L444,75.5L448.1,77.6L452.2,79.8L456.2,81.9L460.3,84.1L464.4,86.3L468.5,88.4L472.6,90.6L476.7,92.8L480.8,95L484.8,97.2L488.9,99.4L493,101.6L497.1,103.9L501.2,106.1L505.2,108.4L509.3,110.6L513.4,112.9L517.5,115.2L521.6,117.5L525.7,119.8L529.8,122.1L533.8,124.5L537.9,126.9L542,129.3L546.1,131.7L550.2,134.1L554.2,136.6L558.3,139.1L562.4,141.6L566.5,144.1L570.6,146.7L574.7,149.3L578.8,151.9L582.8,154.6L586.9,157.3L591,160.1L595.1,162.9L599.2,165.8L603.2,168.7L607.3,171.6L611.4,174.7L615.5,177.8L619.6,180.9L623.7,184.2L627.8,187.5L631.8,190.9L635.9,194.4L640,197.9" fill="none" stroke="#2F5D7C" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M395,50L399.1,53.1L403.2,56.2L407.2,59.3L411.3,62.5L415.4,65.6L419.5,68.7L423.6,71.8L427.7,74.9L431.8,78L435.8,81.1L439.9,84.3L444,87.4L448.1,90.5L452.2,93.6L456.2,96.7L460.3,99.8L464.4,103L468.5,106.1L472.6,109.2L476.7,112.3L480.8,115.4L484.8,118.5L488.9,121.6L493,124.8L497.1,127.9L501.2,131L505.2,134.1L509.3,137.2L513.4,140.3L517.5,143.4L521.6,146.6L525.7,149.7L529.8,152.8L533.8,155.9L537.9,159L542,162.1L546.1,165.2L550.2,168.4L554.2,171.5L558.3,174.6L562.4,177.7L566.5,180.8L570.6,183.9L574.7,187.1L578.8,190.2L582.8,193.3L586.9,196.4L591,199.5L595.1,202.6L599.2,205.7L603.2,208.9L607.3,212L611.4,215.1L615.5,218.2L619.6,221.3L623.7,224.4L627.8,227.5L631.8,230.7L635.9,233.8L640,236.9" fill="none" stroke="#5B7F3A" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="8 4"/>
+<path d="M395,50L399.1,56.2L403.2,62.5L407.2,68.7L411.3,74.9L415.4,81.1L419.5,87.4L423.6,93.6L427.7,99.8L431.8,106.1L435.8,112.3L439.9,118.5L444,124.8L448.1,131L452.2,137.2L456.2,143.4L460.3,149.7L464.4,155.9L468.5,162.1L472.6,168.4L476.7,174.6L480.8,180.8L484.8,187.1L488.9,193.3L493,199.5L497.1,205.7L501.2,212L505.2,218.2L509.3,224.4L513.4,230.7L517.5,236.9L521.6,243.1L525.7,249.3L529.8,255.6L533.8,261.8L537.9,268" fill="none" stroke="#8C3B2E" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="2 4"/>
+<text x="550" y="98" font-size="13" fill="#2F5D7C" text-anchor="start">echo in air</text>
+<text x="546" y="226" font-size="13" fill="#5B7F3A" text-anchor="start">passive</text>
+<text x="546" y="241" font-size="13" fill="#5B7F3A" text-anchor="start">electric</text>
+<text x="402" y="206" font-size="13" fill="#8C3B2E" text-anchor="start">active</text>
+<text x="402" y="221" font-size="13" fill="#8C3B2E" text-anchor="start">electric</text>
+</svg>

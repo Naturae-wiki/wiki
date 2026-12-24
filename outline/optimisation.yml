@@ -1,0 +1,65 @@
+area: optimisation
+title: Optimisation
+sections:
+- id: optimisation/convex-optimisation
+  title: "Convex optimisation"
+  pages:
+  - id: optimisation/convex-optimisation/convex-sets
+    title: "Convex sets"
+    summary: "Sets that contain the segment between any two of their points, separating hyperplanes, hulls and extreme points."
+    prerequisites: [geometry/vector-algebra/dot-product, algebra/linear-algebra/bases-and-dimension]
+  - id: optimisation/convex-optimisation/convex-functions
+    title: "Convex functions"
+    summary: "Functions that lie below their chords, tests with derivatives, Jensen's inequality and why local minima are global."
+    prerequisites: [optimisation/convex-optimisation/convex-sets, calculus/multivariable-calculus/extrema-of-functions-of-several-variables]
+  - id: optimisation/convex-optimisation/karush-kuhn-tucker-conditions
+    title: "Karush-Kuhn-Tucker conditions"
+    summary: "Conditions for an optimum under inequality constraints, extending Lagrange multipliers, with complementary slackness."
+    prerequisites: [optimisation/convex-optimisation/convex-functions, analysis/variational-and-asymptotic-methods/lagrange-multipliers]
+  - id: optimisation/convex-optimisation/duality-in-optimisation
+    title: "Duality in optimisation"
+    summary: "A second problem that bounds the first, when the bound is exact, and multipliers as prices."
+    prerequisites: [optimisation/convex-optimisation/karush-kuhn-tucker-conditions]
+  - id: optimisation/convex-optimisation/simplex-method
+    title: "Simplex method"
+    summary: "Solving a linear program by walking along the edges of its feasible region, with tableau, degeneracy and worst case."
+    prerequisites: [algorithms-and-data-structures/design-techniques/linear-programming, algebra/linear-algebra/systems-of-linear-equations]
+  - id: optimisation/convex-optimisation/newton-and-quasi-newton-methods
+    title: "Newton and quasi-Newton methods"
+    summary: "Minimising with second derivatives or an estimate of them, their fast local convergence and line search."
+    prerequisites: [machine-learning/learning-foundations/gradient-descent, calculus/multivariable-calculus/extrema-of-functions-of-several-variables]
+  - id: optimisation/convex-optimisation/conjugate-gradient-method
+    title: "Conjugate gradient method"
+    summary: "Minimising a quadratic, or solving a linear system, in at most as many steps as unknowns."
+    prerequisites: [machine-learning/learning-foundations/gradient-descent, algebra/linear-algebra/gram-schmidt-process]
+  - id: optimisation/convex-optimisation/interior-point-methods
+    title: "Interior-point methods"
+    summary: "Following a path through the inside of the feasible region with a barrier, and why it takes polynomial time."
+    prerequisites: [optimisation/convex-optimisation/duality-in-optimisation, optimisation/convex-optimisation/newton-and-quasi-newton-methods]
+  - id: optimisation/convex-optimisation/integer-programming
+    title: "Integer programming"
+    summary: "Linear programs with whole-number unknowns, their relaxation, cutting planes and branch and bound."
+    prerequisites: [optimisation/convex-optimisation/simplex-method, algorithms-and-data-structures/design-techniques/backtracking-and-branch-and-bound]
+- id: optimisation/control-and-games
+  title: "Optimal control and games"
+  pages:
+  - id: optimisation/control-and-games/pontryagins-maximum-principle
+    title: "Pontryagin's maximum principle"
+    summary: "Necessary conditions for the best control of a system over time, with bang-bang control as an example."
+    prerequisites: [analysis/variational-and-asymptotic-methods/euler-lagrange-equation, differential-equations/ordinary-differential-equations/linear-systems-of-odes]
+  - id: optimisation/control-and-games/hamilton-jacobi-bellman-equation
+    title: "Hamilton-Jacobi-Bellman equation"
+    summary: "Dynamic programming in continuous time: a partial differential equation for the best achievable cost."
+    prerequisites: [optimisation/control-and-games/pontryagins-maximum-principle, algorithms-and-data-structures/design-techniques/dynamic-programming]
+  - id: optimisation/control-and-games/nash-equilibrium
+    title: "Games and Nash equilibrium"
+    summary: "Strategies from which no player gains by deviating alone, dominated strategies, and mixed strategies."
+    prerequisites: [probability-and-statistics/probability/random-variables]
+  - id: optimisation/control-and-games/minimax-theorem
+    title: "Minimax theorem"
+    summary: "In a zero-sum game both players can guarantee the same value, proved through duality."
+    prerequisites: [optimisation/control-and-games/nash-equilibrium, optimisation/convex-optimisation/duality-in-optimisation]
+  - id: optimisation/control-and-games/cooperative-games-and-shapley-value
+    title: "Cooperative games and the Shapley value"
+    summary: "Sharing the gains of a coalition fairly, from axioms to a formula."
+    prerequisites: [optimisation/control-and-games/nash-equilibrium, discrete-mathematics/combinatorics/permutations-and-combinations]

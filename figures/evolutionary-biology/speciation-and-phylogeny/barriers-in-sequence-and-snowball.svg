@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="390" viewBox="0 0 660 390" font-family="Helvetica, Arial, sans-serif">
+<text x="15" y="24" font-size="13" fill="#2b2724" text-anchor="start" font-weight="bold">Exchange left after each barrier</text>
+<rect x="125" y="48" width="160" height="24" rx="0" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1"/>
+<text x="117" y="65" font-size="13" fill="#2b2724" text-anchor="end">no barrier</text>
+<text x="293" y="65" font-size="13" fill="#2b2724" text-anchor="start">100%</text>
+<rect x="125" y="94" width="64" height="24" rx="0" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1"/>
+<rect x="189" y="94" width="96" height="24" rx="0" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="117" y="111" font-size="13" fill="#2b2724" text-anchor="end">habitat</text>
+<text x="293" y="111" font-size="13" fill="#2b2724" text-anchor="start">40%</text>
+<rect x="125" y="140" width="32" height="24" rx="0" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1"/>
+<rect x="157" y="140" width="32" height="24" rx="0" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="117" y="157" font-size="13" fill="#2b2724" text-anchor="end">season</text>
+<text x="197" y="157" font-size="13" fill="#2b2724" text-anchor="start">20%</text>
+<rect x="125" y="186" width="9.6" height="24" rx="0" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1"/>
+<rect x="134.6" y="186" width="22.4" height="24" rx="0" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="117" y="203" font-size="13" fill="#2b2724" text-anchor="end">pollinator</text>
+<text x="165" y="203" font-size="13" fill="#2b2724" text-anchor="start">6%</text>
+<rect x="125" y="232" width="6.7" height="24" rx="0" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1"/>
+<rect x="131.7" y="232" width="2.9" height="24" rx="0" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="117" y="249" font-size="13" fill="#2b2724" text-anchor="end">pollen on stigma</text>
+<text x="142.6" y="249" font-size="13" fill="#2b2724" text-anchor="start">4.2%</text>
+<rect x="125" y="296" width="4" height="24" rx="0" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1"/>
+<rect x="129" y="296" width="2.7" height="24" rx="0" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="117" y="313" font-size="13" fill="#2b2724" text-anchor="end">hybrid sterility</text>
+<text x="139.7" y="313" font-size="13" fill="#2b2724" text-anchor="start">2.52%</text>
+<line x1="15" y1="272.5" x2="300" y2="272.5" stroke="#2b2724" stroke-width="1" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="300" y="266" font-size="13" fill="#8C3B2E" text-anchor="end">before fertilisation</text>
+<text x="300" y="289" font-size="13" fill="#8C3B2E" text-anchor="end">after</text>
+<text x="15" y="365" font-size="13" fill="#2b2724" text-anchor="start">blue: left; empty: stopped by this barrier</text>
+<text x="345" y="24" font-size="13" fill="#2b2724" text-anchor="start" font-weight="bold">Expected incompatible pairs</text>
+<line x1="385" y1="310" x2="635" y2="310" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="385" y1="310" x2="385" y2="58" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="380" y1="310" x2="385" y2="310" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="376" y="314" font-size="13" fill="#2b2724" text-anchor="end">0</text>
+<line x1="380" y1="250" x2="385" y2="250" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="376" y="254" font-size="13" fill="#2b2724" text-anchor="end">0.5</text>
+<line x1="380" y1="190" x2="385" y2="190" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="376" y="194" font-size="13" fill="#2b2724" text-anchor="end">1</text>
+<line x1="380" y1="130" x2="385" y2="130" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="376" y="134" font-size="13" fill="#2b2724" text-anchor="end">1.5</text>
+<line x1="380" y1="70" x2="385" y2="70" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="376" y="74" font-size="13" fill="#2b2724" text-anchor="end">2</text>
+<line x1="385" y1="310" x2="385" y2="315" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="385" y="330" font-size="13" fill="#2b2724" text-anchor="middle">0</text>
+<line x1="447.5" y1="310" x2="447.5" y2="315" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="447.5" y="330" font-size="13" fill="#2b2724" text-anchor="middle">50</text>
+<line x1="510" y1="310" x2="510" y2="315" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="510" y="330" font-size="13" fill="#2b2724" text-anchor="middle">100</text>
+<line x1="572.5" y1="310" x2="572.5" y2="315" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="572.5" y="330" font-size="13" fill="#2b2724" text-anchor="middle">150</text>
+<line x1="635" y1="310" x2="635" y2="315" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="635" y="330" font-size="13" fill="#2b2724" text-anchor="middle">200</text>
+<path d="M386.2,310L390,309.9L393.8,309.7L397.5,309.5L401.2,309.1L405,308.6L408.8,307.9L412.5,307.2L416.2,306.4L420,305.5L423.8,304.4L427.5,303.3L431.2,302L435,300.6L438.8,299.2L442.5,297.6L446.2,295.9L450,294.1L453.8,292.2L457.5,290.2L461.2,288L465,285.8L468.8,283.5L472.5,281L476.2,278.5L480,275.8L483.8,273L487.5,270.1L491.2,267.2L495,264.1L498.8,260.9L502.5,257.5L506.2,254.1L510,250.6L513.8,247L517.5,243.2L521.2,239.4L525,235.4L528.8,231.3L532.5,227.2L536.2,222.9L540,218.5L543.8,214L547.5,209.4L551.2,204.7L555,199.8L558.8,194.9L562.5,189.9L566.2,184.7L570,179.5L573.8,174.1L577.5,168.6L581.2,163L585,157.4L588.8,151.6L592.5,145.7L596.2,139.6L600,133.5L603.8,127.3L607.5,121L611.2,114.5L615,108L618.8,101.3L622.5,94.5L626.2,87.7L630,80.7L633.8,73.6L635,71.2" fill="none" stroke="#8C3B2E" stroke-width="2.4" stroke-linejoin="round"/>
+<line x1="385" y1="310" x2="635" y2="191.2" stroke="#2F5D7C" stroke-width="2" stroke-linecap="round" stroke-dasharray="7 4"/>
+<circle cx="510" cy="250.6" r="4" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="635" cy="71.2" r="4" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<text x="506" y="238.6" font-size="13" fill="#2b2724" text-anchor="end">0.50</text>
+<text x="625" y="73.2" font-size="13" fill="#2b2724" text-anchor="end">1.99</text>
+<text x="553.8" y="154" font-size="13" fill="#8C3B2E" text-anchor="end">pairs</text>
+<text x="635" y="235.6" font-size="13" fill="#2F5D7C" text-anchor="end">straight line</text>
+<text x="510" y="365" font-size="13" fill="#2b2724" text-anchor="middle">substitutions K separating the two</text>
+</svg>

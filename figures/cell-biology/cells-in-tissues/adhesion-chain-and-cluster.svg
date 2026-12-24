@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="400" viewBox="0 0 660 400" font-family="Helvetica, Arial, sans-serif">
+<text x="170" y="22" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">The chain through a junction</text>
+<rect x="20" y="34" width="120" height="214" rx="0" fill="#e9eff3" stroke="none" stroke-width="1.5"/>
+<rect x="200" y="34" width="120" height="214" rx="0" fill="#e9eff3" stroke="none" stroke-width="1.5"/>
+<line x1="140" y1="34" x2="140" y2="248" stroke="#2b2724" stroke-width="3" stroke-linecap="round"/>
+<line x1="200" y1="34" x2="200" y2="248" stroke="#2b2724" stroke-width="3" stroke-linecap="round"/>
+<text x="26" y="50" font-size="13" fill="#2b2724" text-anchor="start">cell 1</text>
+<text x="314" y="50" font-size="13" fill="#2b2724" text-anchor="end">cell 2</text>
+<line x1="118" y1="88" x2="167" y2="88" stroke="#5B7F3A" stroke-width="4" stroke-linecap="round"/>
+<rect x="94" y="75" width="24" height="26" rx="4" fill="#ffffff" stroke="#5B7F3A" stroke-width="2"/>
+<path d="M94,79L88,79L82,79L76,79L70,79L64,79L58,79L52,79L46,79L40,79L34,79" fill="none" stroke="#5B7F3A" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M94,88L88,88L82,88L76,88L70,88L64,88L58,88L52,88L46,88L40,88L34,88" fill="none" stroke="#5B7F3A" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M94,97L88,97L82,97L76,97L70,97L64,97L58,97L52,97L46,97L40,97L34,97" fill="none" stroke="#5B7F3A" stroke-width="1.8" stroke-linejoin="round"/>
+<line x1="222" y1="88" x2="173" y2="88" stroke="#5B7F3A" stroke-width="4" stroke-linecap="round"/>
+<rect x="222" y="75" width="24" height="26" rx="4" fill="#ffffff" stroke="#5B7F3A" stroke-width="2"/>
+<path d="M246,79L252,79L258,79L264,79L270,79L276,79L282,79L288,79L294,79L300,79L306,79" fill="none" stroke="#5B7F3A" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M246,88L252,88L258,88L264,88L270,88L276,88L282,88L288,88L294,88L300,88L306,88" fill="none" stroke="#5B7F3A" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M246,97L252,97L258,97L264,97L270,97L276,97L282,97L288,97L294,97L300,97L306,97" fill="none" stroke="#5B7F3A" stroke-width="1.8" stroke-linejoin="round"/>
+<rect x="66" y="107" width="208" height="36" rx="5" fill="#ffffff" stroke="#5B7F3A" stroke-width="1"/>
+<text x="170" y="121" font-size="13" fill="#5B7F3A" text-anchor="middle" font-weight="bold">adherens junction</text>
+<text x="170" y="137" font-size="13" fill="#2b2724" text-anchor="middle">cadherins; catenins; actin</text>
+<line x1="118" y1="176" x2="167" y2="176" stroke="#B07A2A" stroke-width="4" stroke-linecap="round"/>
+<rect x="94" y="163" width="24" height="26" rx="4" fill="#ffffff" stroke="#B07A2A" stroke-width="2"/>
+<path d="M94,167L88,170L82,167L76,170L70,167L64,170L58,167L52,170L46,167L40,170L34,167" fill="none" stroke="#B07A2A" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M94,176L88,179L82,176L76,179L70,176L64,179L58,176L52,179L46,176L40,179L34,176" fill="none" stroke="#B07A2A" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M94,185L88,188L82,185L76,188L70,185L64,188L58,185L52,188L46,185L40,188L34,185" fill="none" stroke="#B07A2A" stroke-width="1.8" stroke-linejoin="round"/>
+<line x1="222" y1="176" x2="173" y2="176" stroke="#B07A2A" stroke-width="4" stroke-linecap="round"/>
+<rect x="222" y="163" width="24" height="26" rx="4" fill="#ffffff" stroke="#B07A2A" stroke-width="2"/>
+<path d="M246,167L252,170L258,167L264,170L270,167L276,170L282,167L288,170L294,167L300,170L306,167" fill="none" stroke="#B07A2A" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M246,176L252,179L258,176L264,179L270,176L276,179L282,176L288,179L294,176L300,179L306,176" fill="none" stroke="#B07A2A" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M246,185L252,188L258,185L264,188L270,185L276,188L282,185L288,188L294,185L300,188L306,185" fill="none" stroke="#B07A2A" stroke-width="1.8" stroke-linejoin="round"/>
+<rect x="66" y="195" width="208" height="36" rx="5" fill="#ffffff" stroke="#B07A2A" stroke-width="1"/>
+<text x="170" y="209" font-size="13" fill="#B07A2A" text-anchor="middle" font-weight="bold">desmosome</text>
+<text x="170" y="225" font-size="13" fill="#2b2724" text-anchor="middle">cadherins; desmoplakin; keratin</text>
+<rect x="20" y="282" width="300" height="60" rx="0" fill="#e9eff3" stroke="none" stroke-width="1.5"/>
+<line x1="20" y1="342" x2="320" y2="342" stroke="#2b2724" stroke-width="3" stroke-linecap="round"/>
+<line x1="20" y1="370" x2="320" y2="370" stroke="#B07A2A" stroke-width="6" stroke-linecap="round"/>
+<line x1="60" y1="326" x2="60" y2="367" stroke="#2F5D7C" stroke-width="4" stroke-linecap="round"/>
+<line x1="74" y1="326" x2="74" y2="367" stroke="#2F5D7C" stroke-width="4" stroke-linecap="round"/>
+<line x1="88" y1="326" x2="88" y2="367" stroke="#2F5D7C" stroke-width="4" stroke-linecap="round"/>
+<rect x="50" y="306" width="48" height="20" rx="4" fill="#ffffff" stroke="#2F5D7C" stroke-width="2"/>
+<line x1="98" y1="309" x2="124" y2="309" stroke="#2F5D7C" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="98" y1="316" x2="124" y2="316" stroke="#2F5D7C" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="98" y1="323" x2="124" y2="323" stroke="#2F5D7C" stroke-width="1.8" stroke-linecap="round"/>
+<text x="134" y="302" font-size="13" fill="#2F5D7C" text-anchor="start" font-weight="bold">integrin adhesion</text>
+<text x="134" y="320" font-size="13" fill="#2b2724" text-anchor="start">talin; then actin</text>
+<text x="134" y="361" font-size="13" fill="#2b2724" text-anchor="start">integrins</text>
+<text x="170" y="391" font-size="13" fill="#2b2724" text-anchor="middle">extracellular matrix</text>
+<text x="520" y="22" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">A cluster under load</text>
+<text x="362" y="44" font-size="13" fill="#2b2724" text-anchor="start">fraction of bonds closed</text>
+<line x1="400" y1="330" x2="400" y2="60" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="400" y1="330" x2="640" y2="330" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="395" y1="330" x2="400" y2="330" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="391" y="334" font-size="13" fill="#2b2724" text-anchor="end">0</text>
+<line x1="395" y1="195" x2="400" y2="195" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="391" y="199" font-size="13" fill="#2b2724" text-anchor="end">0.5</text>
+<line x1="395" y1="60" x2="400" y2="60" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="391" y="64" font-size="13" fill="#2b2724" text-anchor="end">1</text>
+<line x1="400" y1="330" x2="400" y2="335" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="400" y="349" font-size="13" fill="#2b2724" text-anchor="middle">0</text>
+<line x1="485.7" y1="330" x2="485.7" y2="335" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="485.7" y="349" font-size="13" fill="#2b2724" text-anchor="middle">0.5</text>
+<line x1="571.4" y1="330" x2="571.4" y2="335" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="571.4" y="349" font-size="13" fill="#2b2724" text-anchor="middle">1</text>
+<text x="520" y="370" font-size="13" fill="#2b2724" text-anchor="middle">force per bond, F / (N f<tspan font-size="9.4" dy="3.6">b</tspan><tspan font-size="0.1" dy="-3.6">​</tspan>)</text>
+<path d="M400,84.5L411.3,86.2L421.8,87.9L431.6,89.6L440.8,91.3L449.5,92.9L457.6,94.6L465.3,96.3L472.5,98L479.4,99.6L485.9,101.3L492.1,103L497.9,104.7L503.5,106.3L508.8,108L513.8,109.7L518.6,111.4L523.2,113.1L527.6,114.7L531.7,116.4L535.7,118.1L539.5,119.8L543.1,121.4L546.5,123.1L549.8,124.8L553,126.5L555.9,128.2L558.8,129.8L561.5,131.5L564.1,133.2L566.6,134.9L568.9,136.5L571.2,138.2L573.3,139.9L575.3,141.6L577.2,143.2L579,144.9L580.8,146.6L582.4,148.3L583.9,150L585.3,151.6L586.7,153.3L588,155L589.1,156.7L590.2,158.3L591.3,160L592.2,161.7L593.1,163.4L593.9,165.1L594.6,166.7L595.3,168.4L595.9,170.1L596.4,171.8L596.9,173.4L597.3,175.1L597.6,176.8L597.9,178.5L598.1,180.1L598.2,181.8L598.3,183.5L598.3,185.2" fill="none" stroke="#8C3B2E" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M598.3,184.9L598.3,187.8L598,190.7L597.6,193.6L597.1,196.5L596.3,199.4L595.5,202.3L594.5,205.2L593.3,208.1L592,211L590.5,213.9L588.9,216.8L587.2,219.7L585.3,222.6L583.3,225.5L581.2,228.4L578.9,231.3L576.5,234.1L573.9,237L571.2,239.9L568.4,242.8L565.5,245.7L562.4,248.6L559.2,251.5L555.8,254.4L552.3,257.3L548.7,260.2L545,263.1L541.1,266L537,268.9L532.8,271.8L528.5,274.7L524,277.6L519.3,280.5L514.5,283.4L509.5,286.3L504.4,289.2L499.1,292.1L493.5,295L487.8,297.9L481.9,300.8L475.7,303.7L469.3,306.6L462.6,309.5L455.6,312.4L448.3,315.2L440.5,318.1L432.3,321L423.4,323.9L413.5,326.8L401.6,329.7" fill="none" stroke="#8C3B2E" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<circle cx="598.3" cy="185.2" r="5" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<path d="M400,150L403,151.6L405.8,153.2L408.7,154.7L411.4,156.3L414.1,157.9L416.7,159.5L419.2,161L421.6,162.6L424,164.2L426.4,165.8L428.6,167.3L430.9,168.9L433,170.5L435.1,172.1L437.1,173.6L439.1,175.2L441,176.8L442.9,178.4L444.7,179.9L446.5,181.5L448.2,183.1L449.8,184.7L451.4,186.2L453,187.8L454.5,189.4L455.9,191L457.3,192.5L458.7,194.1L460,195.7L461.3,197.3L462.5,198.8L463.6,200.4L464.8,202L465.9,203.6L466.9,205.2L467.9,206.7L468.8,208.3L469.7,209.9L470.6,211.5L471.4,213L472.2,214.6L473,216.2L473.7,217.8L474.3,219.3L474.9,220.9L475.5,222.5L476,224.1L476.5,225.6L477,227.2L477.4,228.8L477.8,230.4L478.1,231.9L478.4,233.5L478.7,235.1L478.9,236.7L479.1,238.2L479.2,239.8L479.3,241.4L479.4,243L479.4,244.5" fill="none" stroke="#2F5D7C" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M479.4,244.3L479.4,246L479.3,247.7L479.2,249.4L479,251.1L478.8,252.8L478.6,254.5L478.3,256.2L477.9,257.9L477.5,259.7L477.1,261.4L476.6,263.1L476.1,264.8L475.5,266.5L474.9,268.2L474.2,269.9L473.4,271.6L472.6,273.3L471.8,275L470.9,276.7L469.9,278.5L468.9,280.2L467.9,281.9L466.8,283.6L465.6,285.3L464.3,287L463,288.7L461.7,290.4L460.3,292.1L458.8,293.8L457.2,295.5L455.6,297.3L453.9,299L452.1,300.7L450.2,302.4L448.3,304.1L446.3,305.8L444.1,307.5L441.9,309.2L439.6,310.9L437.2,312.6L434.6,314.3L431.9,316.1L429.1,317.8L426,319.5L422.8,321.2L419.4,322.9L415.7,324.6L411.6,326.3L407,328L401.3,329.7" fill="none" stroke="#2F5D7C" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<circle cx="479.4" cy="244.5" r="5" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="506.3" y="97.8" font-size="13" fill="#8C3B2E" text-anchor="start">rebinding ratio 10</text>
+<text x="485.7" y="216.6" font-size="13" fill="#2F5D7C" text-anchor="start">ratio 2</text>
+<text x="640" y="303" font-size="13" fill="#2b2724" text-anchor="end">dot: cluster tears</text>
+</svg>

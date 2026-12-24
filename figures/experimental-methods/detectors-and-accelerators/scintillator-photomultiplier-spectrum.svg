@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 430" width="660" height="430" font-family="DejaVu Sans, Verdana, sans-serif" font-size="13" fill="#2b2724">
+<rect x="60" y="45" width="130" height="90" fill="#B07A2A" fill-opacity="0.2" stroke="#2b2724"/>
+<path d="M190 45H470V135H190" fill="none" stroke="#2b2724" stroke-width="1.0"/>
+<path d="M193 47V133" fill="none" stroke="#8C3B2E" stroke-width="4"/>
+<text x="125.0" y="36.0" text-anchor="middle" fill="#2b2724" font-size="13">scintillator</text>
+<text x="330.0" y="36.0" text-anchor="middle" fill="#2b2724" font-size="13">photomultiplier (vacuum)</text>
+<path d="M8.0 70.0L82.5 84.9" fill="none" stroke="#2b2724" stroke-width="1.8"/>
+<polygon points="88.0,86.0 81.4,81.5 80.2,87.6" fill="#2b2724"/>
+<text x="30.0" y="62.0" text-anchor="middle" fill="#2b2724" font-size="13">gamma</text>
+<circle cx="92" cy="87" r="4" fill="#2b2724"/>
+<path d="M97 86.6L188 60" fill="none" stroke="#B07A2A" stroke-width="1.8" stroke-dasharray="3 3"/>
+<path d="M97 88.1L188 90" fill="none" stroke="#B07A2A" stroke-width="1.8" stroke-dasharray="3 3"/>
+<path d="M97 89.7L188 122" fill="none" stroke="#B07A2A" stroke-width="1.8" stroke-dasharray="3 3"/>
+<path d="M92 87L62 60" fill="none" stroke="#B07A2A" stroke-width="1.8" stroke-dasharray="3 3"/>
+<path d="M92 87L80 133" fill="none" stroke="#B07A2A" stroke-width="1.8" stroke-dasharray="3 3"/>
+<path d="M92 87L120 47" fill="none" stroke="#B07A2A" stroke-width="1.8" stroke-dasharray="3 3"/>
+<path d="M234 120Q250 110 266 120" fill="none" stroke="#2F5D7C" stroke-width="3"/>
+<path d="M196.0 90.0L250.0 114.0" fill="none" stroke="#2F5D7C" stroke-width="1"/>
+<path d="M279 60Q295 70 311 60" fill="none" stroke="#2F5D7C" stroke-width="3"/>
+<path d="M247.5 114.0L292.5 66.0" fill="none" stroke="#2F5D7C" stroke-width="1"/>
+<path d="M252.5 114.0L297.5 66.0" fill="none" stroke="#2F5D7C" stroke-width="1"/>
+<path d="M324 120Q340 110 356 120" fill="none" stroke="#2F5D7C" stroke-width="3"/>
+<path d="M290.0 66.0L335.0 114.0" fill="none" stroke="#2F5D7C" stroke-width="1"/>
+<path d="M295.0 66.0L340.0 114.0" fill="none" stroke="#2F5D7C" stroke-width="1"/>
+<path d="M300.0 66.0L345.0 114.0" fill="none" stroke="#2F5D7C" stroke-width="1"/>
+<path d="M369 60Q385 70 401 60" fill="none" stroke="#2F5D7C" stroke-width="3"/>
+<path d="M332.5 114.0L377.5 66.0" fill="none" stroke="#2F5D7C" stroke-width="1"/>
+<path d="M337.5 114.0L382.5 66.0" fill="none" stroke="#2F5D7C" stroke-width="1"/>
+<path d="M342.5 114.0L387.5 66.0" fill="none" stroke="#2F5D7C" stroke-width="1"/>
+<path d="M347.5 114.0L392.5 66.0" fill="none" stroke="#2F5D7C" stroke-width="1"/>
+<path d="M440 62V120" fill="none" stroke="#2b2724" stroke-width="4"/>
+<path d="M375 66L438 80" fill="none" stroke="#2F5D7C" stroke-width="1"/>
+<path d="M380 66L438 87" fill="none" stroke="#2F5D7C" stroke-width="1"/>
+<path d="M385 66L438 94" fill="none" stroke="#2F5D7C" stroke-width="1"/>
+<path d="M390 66L438 101" fill="none" stroke="#2F5D7C" stroke-width="1"/>
+<path d="M395 66L438 108" fill="none" stroke="#2F5D7C" stroke-width="1"/>
+<path d="M440 91H500" fill="none" stroke="#2b2724" stroke-width="1.0"/>
+<text x="505.0" y="95.0" text-anchor="start" fill="#2b2724" font-size="13">charge pulse</text>
+<text x="505.0" y="112.0" text-anchor="start" fill="#2b2724" font-size="13">to electronics</text>
+<text x="196.0" y="152.0" text-anchor="middle" fill="#8C3B2E" font-size="13">photocathode</text>
+<text x="318.0" y="152.0" text-anchor="middle" fill="#2F5D7C" font-size="13">dynodes</text>
+<text x="440.0" y="152.0" text-anchor="middle" fill="#2b2724" font-size="13">anode</text>
+<path d="M70 190V385H630" fill="none" stroke="#2b2724" stroke-width="1.0"/>
+<path d="M70.0 385v5" fill="none" stroke="#2b2724" stroke-width="1.0"/>
+<text x="70.0" y="404.0" text-anchor="middle" fill="#2b2724" font-size="13">0</text>
+<path d="M140.0 385v5" fill="none" stroke="#2b2724" stroke-width="1.0"/>
+<text x="140.0" y="404.0" text-anchor="middle" fill="#2b2724" font-size="13">100</text>
+<path d="M210.0 385v5" fill="none" stroke="#2b2724" stroke-width="1.0"/>
+<text x="210.0" y="404.0" text-anchor="middle" fill="#2b2724" font-size="13">200</text>
+<path d="M280.0 385v5" fill="none" stroke="#2b2724" stroke-width="1.0"/>
+<text x="280.0" y="404.0" text-anchor="middle" fill="#2b2724" font-size="13">300</text>
+<path d="M350.0 385v5" fill="none" stroke="#2b2724" stroke-width="1.0"/>
+<text x="350.0" y="404.0" text-anchor="middle" fill="#2b2724" font-size="13">400</text>
+<path d="M420.0 385v5" fill="none" stroke="#2b2724" stroke-width="1.0"/>
+<text x="420.0" y="404.0" text-anchor="middle" fill="#2b2724" font-size="13">500</text>
+<path d="M490.0 385v5" fill="none" stroke="#2b2724" stroke-width="1.0"/>
+<text x="490.0" y="404.0" text-anchor="middle" fill="#2b2724" font-size="13">600</text>
+<path d="M560.0 385v5" fill="none" stroke="#2b2724" stroke-width="1.0"/>
+<text x="560.0" y="404.0" text-anchor="middle" fill="#2b2724" font-size="13">700</text>
+<path d="M630.0 385v5" fill="none" stroke="#2b2724" stroke-width="1.0"/>
+<text x="630.0" y="404.0" text-anchor="middle" fill="#2b2724" font-size="13">800</text>
+<path d="M91.0 355.6L94.5 355.7L98.0 355.9L101.5 356.1L105.0 356.3L108.5 356.4L112.0 356.6L115.5 356.8L119.0 357.0L122.5 357.1L126.0 357.3L129.5 357.5L133.0 357.6L136.5 357.8L140.0 358.0L143.5 358.2L147.0 358.3L150.5 358.5L154.0 358.6L157.5 358.8L161.0 359.0L164.5 359.1L168.0 359.3L171.5 359.4L175.0 359.6L178.5 359.7L182.0 359.9L185.5 360.0L189.0 360.2L192.5 360.3L196.0 360.5L199.5 360.6L203.0 360.7L206.5 360.9L210.0 361.0L213.5 361.1L217.0 361.2L220.5 361.3L224.0 361.4L227.5 361.5L231.0 361.6L234.5 361.7L238.0 361.8L241.5 361.8L245.0 361.9L248.5 362.0L252.0 362.0L255.5 362.0L259.0 362.1L262.5 362.1L266.0 362.1L269.5 362.1L273.0 362.0L276.5 362.0L280.0 362.0L283.5 361.9L287.0 361.8L290.5 361.7L294.0 361.6L297.5 361.4L301.0 361.2L304.5 361.0L308.0 360.8L311.5 360.5L315.0 360.2L318.5 359.9L322.0 359.5L325.5 359.1L329.0 358.6L332.5 358.1L336.0 357.6L339.5 356.9L343.0 356.2L346.5 355.5L350.0 354.7L353.5 353.7L357.0 352.7L360.5 351.6L364.0 350.4L367.5 349.1L371.0 347.8L374.5 346.4L378.0 345.2L381.5 344.2L385.0 343.9L388.5 344.5L392.0 346.3L395.5 349.4L399.0 353.8L402.5 359.0L406.0 364.6L409.5 370.0L413.0 374.7L416.5 378.4L420.0 381.1L423.5 382.9L427.0 383.9L430.5 384.5L434.0 384.8L437.5 384.9L441.0 385.0L444.5 385.0L448.0 385.0L451.5 385.0L455.0 385.0L458.5 385.0L462.0 385.0L465.5 385.0L469.0 385.0L472.5 385.0L476.0 385.0L479.5 384.9L483.0 384.8L486.5 384.4L490.0 383.7L493.5 382.2L497.0 379.3L500.5 374.2L504.0 365.9L507.5 353.3L511.0 335.7L514.5 313.1L518.0 286.8L521.5 259.1L525.0 233.7L528.5 214.6L532.0 205.1L535.5 207.0L539.0 219.8L542.5 241.3L546.0 267.9L549.5 295.5L553.0 320.9L556.5 341.9L560.0 357.9L563.5 369.0L567.0 376.1L570.5 380.4L574.0 382.8L577.5 384.0L581.0 384.6L584.5 384.8L588.0 384.9L591.5 385.0L595.0 385.0L598.5 385.0L602.0 385.0L605.5 385.0L609.0 385.0L612.5 385.0L616.0 385.0L619.5 385.0L623.0 385.0" fill="none" stroke="#8C3B2E" stroke-width="2.2"/>
+<path d="M91.0 336.0L94.5 336.3L98.0 336.6L101.5 336.9L105.0 337.2L108.5 337.5L112.0 337.8L115.5 338.1L119.0 338.4L122.5 338.7L126.0 339.0L129.5 339.2L133.0 339.5L136.5 339.8L140.0 340.1L143.5 340.4L147.0 340.6L150.5 340.9L154.0 341.2L157.5 341.4L161.0 341.7L164.5 342.0L168.0 342.2L171.5 342.5L175.0 342.7L178.5 343.0L182.0 343.2L185.5 343.5L189.0 343.7L192.5 343.9L196.0 344.2L199.5 344.4L203.0 344.6L206.5 344.8L210.0 345.0L213.5 345.2L217.0 345.3L220.5 345.5L224.0 345.7L227.5 345.8L231.0 346.0L234.5 346.1L238.0 346.2L241.5 346.3L245.0 346.4L248.5 346.5L252.0 346.5L255.5 346.5L259.0 346.6L262.5 346.5L266.0 346.5L269.5 346.5L273.0 346.4L276.5 346.3L280.0 346.1L283.5 346.0L287.0 345.8L290.5 345.5L294.0 345.2L297.5 344.9L301.0 344.5L304.5 344.1L308.0 343.6L311.5 343.1L315.0 342.5L318.5 341.8L322.0 341.1L325.5 340.3L329.0 339.4L332.5 338.4L336.0 337.4L339.5 336.4L343.0 335.3L346.5 334.2L350.0 333.1L353.5 332.1L357.0 331.2L360.5 330.4L364.0 329.9L367.5 329.6L371.0 329.6L374.5 330.0L378.0 330.8L381.5 332.0L385.0 333.7L388.5 335.8L392.0 338.4L395.5 341.4L399.0 344.6L402.5 348.1L406.0 351.8L409.5 355.5L413.0 359.1L416.5 362.7L420.0 366.1L423.5 369.2L427.0 372.0L430.5 374.4L434.0 376.6L437.5 378.4L441.0 379.9L444.5 381.2L448.0 382.1L451.5 382.9L455.0 383.5L458.5 383.9L462.0 384.3L465.5 384.5L469.0 384.7L472.5 384.8L476.0 384.9L479.5 384.9L483.0 384.9L486.5 385.0L490.0 385.0L493.5 385.0L497.0 385.0L500.5 385.0L504.0 385.0L507.5 385.0L511.0 385.0L514.5 385.0L518.0 385.0L521.5 385.0L525.0 385.0L528.5 385.0L532.0 385.0L535.5 385.0L539.0 385.0L542.5 385.0L546.0 385.0L549.5 385.0L553.0 385.0L556.5 385.0L560.0 385.0L563.5 385.0L567.0 385.0L570.5 385.0L574.0 385.0L577.5 385.0L581.0 385.0L584.5 385.0L588.0 385.0L591.5 385.0L595.0 385.0L598.5 385.0L602.0 385.0L605.5 385.0L609.0 385.0L612.5 385.0L616.0 385.0L619.5 385.0L623.0 385.0" fill="none" stroke="#2F5D7C" stroke-width="2.2" stroke-dasharray="7 4"/>
+<path d="M404.2 255V385" fill="none" stroke="#2b2724" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="404.2" y="248.0" text-anchor="middle" fill="#2b2724" font-size="13">Compton edge</text>
+<text x="404.2" y="232.0" text-anchor="middle" fill="#2b2724" font-size="13">478 keV</text>
+<text x="505.2" y="205.0" text-anchor="end" fill="#8C3B2E" font-size="13">full-energy peak</text>
+<text x="147.0" y="325.0" text-anchor="middle" fill="#2F5D7C" font-size="13">plastic</text>
+<text x="147.0" y="372.0" text-anchor="middle" fill="#8C3B2E" font-size="13">NaI(Tl) crystal</text>
+<text x="350.0" y="423.0" text-anchor="middle" fill="#2b2724" font-size="13">energy deposited in the scintillator (keV)</text>
+<text transform="translate(48 287.5) rotate(-90)" text-anchor="middle">counts per keV</text>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 670 358" width="670" height="358" font-family="DejaVu Sans, Verdana, sans-serif" font-size="13" fill="#2b2724">
+<clipPath id="map"><rect x="50" y="40" width="270" height="270"/></clipPath>
+<path d="M50 40H320V310H50Z" fill="none" stroke="#2b2724" stroke-width="1.0"/>
+<g clip-path="url(#map)">
+<circle cx="95.0" cy="265.0" r="91.8" fill="none" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="275.0" cy="265.0" r="146.2" fill="none" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="7 4"/>
+<circle cx="203.0" cy="67.0" r="138.2" fill="none" stroke="#5B7F3A" stroke-width="2" stroke-dasharray="2 4"/>
+</g>
+<polygon points="95.0,257.0 88.0,270.0 102.0,270.0" fill="#2F5D7C"/>
+<text x="95.0" y="286.0" text-anchor="middle" fill="#2F5D7C" font-size="13">A: 6.22 s</text>
+<polygon points="275.0,257.0 268.0,270.0 282.0,270.0" fill="#8C3B2E"/>
+<text x="275.0" y="286.0" text-anchor="middle" fill="#8C3B2E" font-size="13">B: 9.91 s</text>
+<polygon points="203.0,59.0 196.0,72.0 210.0,72.0" fill="#5B7F3A"/>
+<text x="203.0" y="53.0" text-anchor="middle" fill="#5B7F3A" font-size="13">C: 9.37 s</text>
+<path d="M143.0 187.0l12 12M155.0 187.0l-12 12" fill="none" stroke="#2b2724" stroke-width="2.5"/>
+<text x="135.0" y="198.0" text-anchor="end" fill="#2b2724" font-size="13">epicentre</text>
+<path d="M95.0 310v5M50 265.0h-5" fill="none" stroke="#2b2724" stroke-width="1.0"/>
+<text x="95.0" y="329.0" text-anchor="middle" fill="#2b2724" font-size="13">0</text>
+<text x="41.0" y="269.0" text-anchor="end" fill="#2b2724" font-size="13">0</text>
+<path d="M185.0 310v5M50 175.0h-5" fill="none" stroke="#2b2724" stroke-width="1.0"/>
+<text x="185.0" y="329.0" text-anchor="middle" fill="#2b2724" font-size="13">50</text>
+<text x="41.0" y="179.0" text-anchor="end" fill="#2b2724" font-size="13">50</text>
+<path d="M275.0 310v5M50 85.0h-5" fill="none" stroke="#2b2724" stroke-width="1.0"/>
+<text x="275.0" y="329.0" text-anchor="middle" fill="#2b2724" font-size="13">100</text>
+<text x="41.0" y="89.0" text-anchor="end" fill="#2b2724" font-size="13">100</text>
+<text x="185.0" y="348.0" text-anchor="middle" fill="#2b2724" font-size="13">east (km)</text>
+<text transform="translate(13 175) rotate(-90)" text-anchor="middle">north (km)</text>
+<text x="185.0" y="24.0" text-anchor="middle" fill="#2b2724" font-size="13">distances from S-minus-P times</text>
+<path d="M500.0 175.0L518.2 173.4L535.4 168.8L550.7 161.4L563.4 151.9L572.9 141.0L578.8 129.5L580.8 118.4L579.2 108.5L574.2 100.8L566.5 95.8L556.6 94.2L545.5 96.2L534.0 102.1L523.1 111.6L513.6 124.3L506.2 139.6L501.6 156.8L500.0 175.0Z" fill="#2F5D7C" fill-opacity="0.15" stroke="#2F5D7C" stroke-width="1.6" stroke-dasharray="6 4"/>
+<path d="M598.3 76.7L583.4 91.6" fill="none" stroke="#2F5D7C" stroke-width="2.2"/>
+<polygon points="578.5,96.5 587.8,92.8 582.2,87.2" fill="#2F5D7C"/>
+<text x="546.0" y="134.0" text-anchor="middle" fill="#2F5D7C" font-size="13">pull</text>
+<path d="M500.0 175.0L498.4 156.8L493.8 139.6L486.4 124.3L476.9 111.6L466.0 102.1L454.5 96.3L443.4 94.2L433.5 95.8L425.8 100.8L420.8 108.5L419.2 118.4L421.2 129.5L427.1 141.0L436.6 151.9L449.3 161.4L464.6 168.8L481.8 173.4L500.0 175.0Z" fill="#8C3B2E" fill-opacity="0.15" stroke="#8C3B2E" stroke-width="1.6"/>
+<path d="M421.5 96.5L406.7 81.7" fill="none" stroke="#8C3B2E" stroke-width="2.2"/>
+<polygon points="401.7,76.7 405.5,86.0 411.0,80.5" fill="#8C3B2E"/>
+<text x="454.0" y="134.0" text-anchor="middle" fill="#8C3B2E" font-size="13">push</text>
+<path d="M500.0 175.0L481.8 176.6L464.6 181.2L449.3 188.6L436.6 198.1L427.1 209.0L421.2 220.5L419.2 231.6L420.8 241.5L425.8 249.2L433.5 254.2L443.4 255.8L454.5 253.8L466.0 247.9L476.9 238.4L486.4 225.7L493.8 210.4L498.4 193.2L500.0 175.0Z" fill="#2F5D7C" fill-opacity="0.15" stroke="#2F5D7C" stroke-width="1.6" stroke-dasharray="6 4"/>
+<path d="M401.7 273.3L416.6 258.4" fill="none" stroke="#2F5D7C" stroke-width="2.2"/>
+<polygon points="421.5,253.5 412.2,257.2 417.8,262.8" fill="#2F5D7C"/>
+<text x="454.0" y="226.0" text-anchor="middle" fill="#2F5D7C" font-size="13">pull</text>
+<path d="M500.0 175.0L501.6 193.2L506.2 210.4L513.6 225.7L523.1 238.4L534.0 247.9L545.5 253.8L556.6 255.8L566.5 254.2L574.2 249.2L579.2 241.5L580.8 231.6L578.8 220.5L572.9 209.0L563.4 198.1L550.7 188.6L535.4 181.2L518.2 176.6L500.0 175.0Z" fill="#8C3B2E" fill-opacity="0.15" stroke="#8C3B2E" stroke-width="1.6"/>
+<path d="M578.5 253.5L593.3 268.3" fill="none" stroke="#8C3B2E" stroke-width="2.2"/>
+<polygon points="598.3,273.3 594.5,264.0 589.0,269.5" fill="#8C3B2E"/>
+<text x="546.0" y="226.0" text-anchor="middle" fill="#8C3B2E" font-size="13">push</text>
+<path d="M500 48V302" fill="none" stroke="#2b2724" stroke-width="2.6"/>
+<path d="M372 175H628" fill="none" stroke="#2b2724" stroke-width="1" stroke-dasharray="2 4"/>
+<path d="M489.0 207.0L489.0 150.7" fill="none" stroke="#2b2724" stroke-width="2.4"/>
+<polygon points="489.0,143.0 484.7,153.1 493.3,153.1" fill="#2b2724"/>
+<path d="M511.0 143.0L511.0 199.3" fill="none" stroke="#2b2724" stroke-width="2.4"/>
+<polygon points="511.0,207.0 515.3,196.9 506.7,196.9" fill="#2b2724"/>
+<text x="500.0" y="24.0" text-anchor="middle" fill="#2b2724" font-size="13">first P motion around a fault</text>
+<text x="500.0" y="322.0" text-anchor="middle" fill="#2b2724" font-size="13">fault</text>
+<text x="660.0" y="169.0" text-anchor="end" fill="#2b2724" font-size="13">auxiliary</text>
+<text x="660.0" y="192.0" text-anchor="end" fill="#2b2724" font-size="13">plane</text>
+</svg>

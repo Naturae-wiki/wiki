@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="390" viewBox="0 0 660 390" font-family="Helvetica, Arial, sans-serif">
+<text x="150" y="24" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">A turgid cell (not to scale)</text>
+<rect x="18" y="48" width="184" height="300" rx="10" fill="#c9b98f" stroke="#B07A2A" stroke-width="3"/>
+<rect x="32" y="62" width="156" height="272" rx="8" fill="#dfe8cf" stroke="#5B7F3A" stroke-width="2"/>
+<rect x="48" y="78" width="124" height="240" rx="14" fill="#dbe7ef" stroke="#2F5D7C" stroke-width="2"/>
+<line x1="110" y1="130" x2="110" y2="90" stroke="#8C3B2E" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="110,84 106.4,92 113.6,92" fill="#8C3B2E"/>
+<line x1="110" y1="266" x2="110" y2="306" stroke="#8C3B2E" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="110,312 113.6,304 106.4,304" fill="#8C3B2E"/>
+<line x1="84" y1="198" x2="60" y2="198" stroke="#8C3B2E" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="54,198 62,201.6 62,194.4" fill="#8C3B2E"/>
+<line x1="136" y1="198" x2="160" y2="198" stroke="#8C3B2E" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="166,198 158,194.4 158,201.6" fill="#8C3B2E"/>
+<text x="110" y="194" font-size="13" fill="#8C3B2E" text-anchor="middle">turgor</text>
+<text x="110" y="211" font-size="14" fill="#8C3B2E" text-anchor="middle" font-style="italic">P</text>
+<line x1="200" y1="56" x2="222" y2="56" stroke="#2b2724" stroke-width="1" stroke-linecap="round"/>
+<circle cx="200" cy="56" r="2" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<text x="226" y="60.5" font-size="13" fill="#B07A2A" text-anchor="start">middle lamella</text>
+<line x1="195" y1="90" x2="222" y2="90" stroke="#2b2724" stroke-width="1" stroke-linecap="round"/>
+<circle cx="195" cy="90" r="2" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<text x="226" y="94.5" font-size="13" fill="#2b2724" text-anchor="start">primary wall</text>
+<line x1="188" y1="130" x2="222" y2="130" stroke="#2b2724" stroke-width="1" stroke-linecap="round"/>
+<circle cx="188" cy="130" r="2" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<text x="226" y="134.5" font-size="13" fill="#5B7F3A" text-anchor="start">plasma membrane</text>
+<line x1="180" y1="170" x2="222" y2="170" stroke="#2b2724" stroke-width="1" stroke-linecap="round"/>
+<circle cx="180" cy="170" r="2" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<text x="226" y="174.5" font-size="13" fill="#2b2724" text-anchor="start">cytoplasm</text>
+<line x1="172" y1="240" x2="222" y2="240" stroke="#2b2724" stroke-width="1" stroke-linecap="round"/>
+<circle cx="172" cy="240" r="2" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<text x="226" y="244.5" font-size="13" fill="#2F5D7C" text-anchor="start">tonoplast</text>
+<line x1="150" y1="290" x2="222" y2="290" stroke="#2b2724" stroke-width="1" stroke-linecap="round"/>
+<circle cx="150" cy="290" r="2" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<text x="226" y="294.5" font-size="13" fill="#2F5D7C" text-anchor="start">vacuole</text>
+<text x="110" y="372" font-size="13" fill="#2b2724" text-anchor="middle">wall tension balances the pressure</text>
+<text x="520" y="24" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">What sets the growth rate</text>
+<line x1="398" y1="320" x2="640" y2="320" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="398" y1="320" x2="398" y2="80" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="398" y1="320" x2="398" y2="325" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="398" y="339" font-size="13" fill="#2b2724" text-anchor="middle">0.3</text>
+<line x1="446.4" y1="320" x2="446.4" y2="325" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="446.4" y="339" font-size="13" fill="#2b2724" text-anchor="middle">0.4</text>
+<line x1="494.8" y1="320" x2="494.8" y2="325" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="494.8" y="339" font-size="13" fill="#2b2724" text-anchor="middle">0.5</text>
+<line x1="543.2" y1="320" x2="543.2" y2="325" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="543.2" y="339" font-size="13" fill="#2b2724" text-anchor="middle">0.6</text>
+<line x1="591.6" y1="320" x2="591.6" y2="325" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="591.6" y="339" font-size="13" fill="#2b2724" text-anchor="middle">0.7</text>
+<line x1="640" y1="320" x2="640" y2="325" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="640" y="339" font-size="13" fill="#2b2724" text-anchor="middle">0.8</text>
+<line x1="393" y1="320" x2="398" y2="320" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="390" y="324.5" font-size="13" fill="#2b2724" text-anchor="end">0</text>
+<line x1="393" y1="245" x2="398" y2="245" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="390" y="249.5" font-size="13" fill="#2b2724" text-anchor="end">0.05</text>
+<line x1="393" y1="170" x2="398" y2="170" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="390" y="174.5" font-size="13" fill="#2b2724" text-anchor="end">0.1</text>
+<line x1="393" y1="95" x2="398" y2="95" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="390" y="99.5" font-size="13" fill="#2b2724" text-anchor="end">0.15</text>
+<text x="519" y="360" font-size="13" fill="#2b2724" text-anchor="middle">turgor P (MPa)</text>
+<text x="368" y="62" font-size="13" fill="#2b2724" text-anchor="start">growth rate (per hour)</text>
+<path d="M552.9,80L591.6,320" fill="none" stroke="#2F5D7C" stroke-width="2.4" stroke-linejoin="round"/>
+<text x="548" y="98" font-size="13" fill="#2F5D7C" text-anchor="end">water uptake</text>
+<path d="M446.4,320L640,200" fill="none" stroke="#2b2724" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="578.4" cy="238.2" r="5" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M446.4,320L640,80" fill="none" stroke="#8C3B2E" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7 4"/>
+<circle cx="567.4" cy="170" r="5" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<text x="499.6" y="236" font-size="13" fill="#8C3B2E" text-anchor="end">loosened wall</text>
+<text x="516.6" y="299" font-size="13" fill="#2b2724" text-anchor="start">stiffer wall</text>
+<text x="446.4" y="293" font-size="13" fill="#2b2724" text-anchor="middle">Y</text>
+</svg>
