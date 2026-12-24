@@ -15,7 +15,7 @@ references:
     author: "J. Köhrle"
     url: "https://doi.org/10.3390/ijms24043393"
     license: "CC-BY-4.0"
-    note: "Iodide transport, peroxide and thyroperoxidase, iodination and coupling, deiodinases as selenoproteins, iodine intake and deficiency, control by TSH."
+    note: "Iodide transport, peroxide and thyroperoxidase, iodination and coupling, deiodinases as selenoproteins, iodine deficiency, harm from excess iodine, control and growth of the gland by TSH."
   - title: "Thermogenesis in Adipose Tissue Activated by Thyroid Hormone"
     author: "Winifred W. Yau, Paul M. Yen"
     url: "https://doi.org/10.3390/ijms21083020"
@@ -93,9 +93,9 @@ $$
 \frac{4 \times 126.9}{776.9} = 0.653 .
 $$
 
-Two thirds of the hormone's mass is iodine. An adult intake of $150\unit{\mu g}$ of iodine a day, the lower end of the usual recommendation, could supply at most $150/0.653 \approx 230\unit{\mu g}$ of T4, and only if none were lost. This is a ceiling, not the actual production.
+Two thirds of the hormone's mass is iodine. An adult intake of $150\unit{\mu g}$ of iodine a day, a figure commonly recommended for adults, could supply at most $150/0.653 \approx 230\unit{\mu g}$ of T4, and only if none were lost. This is a ceiling, not the actual production.
 
-**Where does T3 come from?** Suppose the gland releases T4 and T3 in the ratio $14:1$, and that the one part of T3 is $20\,\%$ of the body's total T3. Then the total is $5$ parts, of which $4$ came from T4. So $4/14 \approx 29\,\%$ of the T4 is turned into T3, and the rest leaves by other routes, reverse T3 among them.
+**Where does T3 come from?** Suppose the gland releases T4 and T3 in the ratio $14:1$, counted in molecules, and that the one part of T3 is $20\,\%$ of the body's total T3. Then the total is $5$ parts, of which $4$ came from T4. So $4/14 \approx 29\,\%$ of the T4 is turned into T3, and the rest leaves by other routes, reverse T3 among them.
 
 **How slowly does the level change?** After any lasting change in supply, the distance from the new steady state halves every half-life, here about $7$ days. After $n$ half-lives a fraction $2^{-n}$ of the change is still to come. After one week $50\,\%$ remains, after four weeks $1/16 \approx 6\,\%$. To come within $10\,\%$ takes $\log_2 10 \approx 3.3$ half-lives, or $23$ days.
 

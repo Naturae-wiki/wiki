@@ -71,7 +71,7 @@ $$
 
 **Numbers.** For green light, $\lambda = 510\unit{nm}$, and an oil-immersion objective with $\text{NA} = 1.4$ and $n = 1.52$: $d = 182\unit{nm}$, a dark ring at $222\unit{nm}$, and $d_z = 0.55\unit{\mu m}$. *Check:* for small $\theta$, $1-\cos\theta \approx \tfrac12\sin^2\theta$, so $d_z \approx 2n\lambda/\text{NA}^2$. Depth resolution worsens faster than sideways resolution when a weaker lens is used. With $\text{NA} = 0.4$ in air the two are $0.64$ and $6.1\unit{\mu m}$.
 
-A [membrane](biological-membranes.md) is $4\unit{nm}$ thick. In such an image it is a line some $200\unit{nm}$ wide, whatever the magnification.
+A [membrane](biological-membranes.md) is about $5\unit{nm}$ thick. In such an image it is a line some $200\unit{nm}$ wide, whatever the magnification.
 
 ## Seeing one plane: confocal and other ways
 

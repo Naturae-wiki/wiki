@@ -1,4 +1,5 @@
-Sources opened (via PubMed): Zhu & Zhu 2020 doi 10.3390/ijms21218011 (CC BY 4.0, full text) for the subset table, mutual repression, plasticity, history and the inherited disorders; Gottschalk 2015 doi 10.3389/fimmu.2015.00379 (CC BY 4.0) for licensing of dendritic cells.
-Toy model: two mutually repressing factors, all parameters invented and labelled so. Numbers computed by the figure script and a separate run (2.20/0.08; 2.00/0.118; b=6 resists, b=8 flips, limit about 6.8 by bisection); steady state at a=b=2 checked by hand in the text.
-To check: "loss of function" for STAT1 is my addition. Same for eosinophil/IgE wording beyond the review. "Changes to the packing of DNA" (epigenetic stabilisation) is textbook knowledge.
-hypersensitivity is named in italics as a future page.
+Independent check. Reopened: Zhu & Zhu 2020 and Gottschalk 2015 (full texts, CC BY 4.0 confirmed).
+Confirmed in Zhu & Zhu: products and master factors, STAT4/STAT1, STAT3 for Th17 and Tfh, mutual repression of T-bet, GATA3 and RORgt, 1986 and 2005, TGF-beta-independent route, Th9/Th22 debated, cytotoxic CD4 cells, CXCR5 up and CCR7 down, CD40L and IL-21, mycobacterial infections with IFNGR1/2, STAT1, IL12RB1, IL12B; STAT1 loss of function (gain of function gives candidiasis instead); STAT3 in hyper-IgE syndrome; CD40L and ICOS; more Tfh-like cells in lupus. Gottschalk: CD40L-CD40, CD80/CD86 and IL-12.
+Recomputed with a separate program: 2.20/0.082 (27-fold), 2.00/0.118, 1.96 at b = 6, flip between 6.7 and 6.8. No factual error found; page unchanged.
+The toy model is invented and labelled so.
+IgE, eosinophils and mucus, epigenetic differences between subsets and IL-17F, IL-17RA deficiency are in Zhu & Zhu too. Not opened in a source: effect of HIV on all arms (textbook).

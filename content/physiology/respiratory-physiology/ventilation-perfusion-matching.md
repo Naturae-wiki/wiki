@@ -12,10 +12,10 @@ references:
     license: "CC-BY-SA-4.0"
     note: "Whole-lung value near 0.8, higher ratio at the apex and lower at the base, extremes of shunt and dead space, conditions that lower or raise the ratio."
   - title: "Pathophysiology and Clinical Meaning of Ventilation-Perfusion Mismatch in the Acute Respiratory Distress Syndrome"
-    author: "A. Slobod, F. Damia, M. Leali, E. Spinelli, T. Mauri"
+    author: "D. Slobod, A. Damia, M. Leali, E. Spinelli, T. Mauri"
     url: "https://doi.org/10.3390/biology12010067"
     license: "CC-BY-4.0"
-    note: "Shunt and dead space equations, hypoxic vasoconstriction, constriction of airways when carbon dioxide is low, use of pure oxygen to tell shunt from low ratios."
+    note: "Shunt and dead space equations, hypoxic vasoconstriction, constriction of airways when carbon dioxide is low, worsening of shunt when much oxygen washes out nitrogen."
   - title: "Hypoxic Pulmonary Vasoconstriction in Humans"
     author: "P. Ariyaratnam, M. Loubani, A. H. Morice"
     url: "https://doi.org/10.1155/2013/623684"
@@ -89,7 +89,7 @@ Compare two lungs, each made of two units with equal blood flow and an average r
 
 The streams mix by *content*, not by pressure: $(182+208)/2 = 195\unit{mL/L}$. A content of $195$ corresponds to only about $69\unit{mmHg}$. Meanwhile the alveolar gas mixes in proportion to ventilation, mostly from B, and has $(0.2\times53+1.5\times119)/1.7 = 111\unit{mmHg}$. Nothing is wrong with the walls, yet a gap of $42\unit{mmHg}$ has opened between alveolar gas and arterial blood.
 
-The reason is the shape of the oxygen curve of the blood, which *Oxygen transport by haemoglobin* derives. Unit B sits on the flat part. Its extra ventilation raises the pressure but adds hardly any oxygen, because the haemoglobin was already almost full: only about $3\unit{mL/L}$ more than at the ideal ratio, against the $24$ that A lacks. **High-ratio units cannot repay the debt of low-ratio ones.**
+The reason is the shape of the oxygen curve of the blood, which *Oxygen transport by haemoglobin* derives. Unit B sits on the flat part. Its extra ventilation raises the pressure but adds hardly any oxygen, because the haemoglobin was already almost full: only about $2.5\unit{mL/L}$ more than at the ideal ratio, against the $24$ that A lacks. **High-ratio units cannot repay the debt of low-ratio ones.**
 
 ## Why carbon dioxide behaves differently
 
@@ -113,10 +113,10 @@ Low ratios and true shunt look alike on room air, but part ways on pure oxygen. 
 
 ## How the lung restores the match
 
-- **Hypoxic pulmonary vasoconstriction.** Small arteries of the lung narrow where alveolar oxygen is low, which steers blood to better-ventilated regions. Systemic arteries do the opposite and widen. In healthy volunteers, giving one lung a gas poor in oxygen reduced its share of the blood flow. The size of the effect in humans varies between studies, and its mechanism is still debated.
+- **Hypoxic pulmonary vasoconstriction.** Small arteries of the lung narrow where alveolar oxygen is low, which steers blood to better-ventilated regions. Systemic arteries do the opposite and widen. In a study of 12 healthy volunteers, giving one lung a gas poor in oxygen lowered its share of the blood flow from 55 to 33 %. An earlier study, in six anaesthetised patients, had found no shift, and the size and the exact site of the response in humans are still debated.
 - **Local airway tone.** Where blood flow stops, carbon dioxide falls and the small airways narrow, which turns air away from dead space.
 
-The first response helps when the lack of oxygen is local. When the whole lung is short of it, as at high altitude, narrowing everywhere cannot redirect anything and raises pulmonary arterial pressure instead.
+The first response helps when the lack of oxygen is local. When the whole lung is short of it, as at high altitude, narrowing everywhere redirects little and usually raises pulmonary arterial pressure instead. Populations differ: Tibetans living at high altitude show no such rise.
 
 ## In disease
 

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 350" width="690" height="350" font-family="DejaVu Sans, Verdana, sans-serif" font-size="11" fill="#2b2724" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<marker id="e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2b2724"/></marker>
+<marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5B7F3A"/></marker>
+<marker id="y" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#B07A2A"/></marker>
+</defs>
+<text x="8" y="18" text-anchor="start" fill="#2b2724" font-weight="bold" font-size="12">Inside one clock cell</text>
+<rect x="8" y="30" width="294" height="246" rx="26" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="20" y="42" width="270" height="122" rx="20" fill="#2F5D7C" fill-opacity=".08" stroke="#2F5D7C" stroke-dasharray="5 3"/>
+<text x="278" y="156" text-anchor="end" fill="#2F5D7C">nucleus</text>
+<rect x="36" y="64" width="92" height="40" rx="6" fill="white" stroke="#5B7F3A" stroke-width="1.8"/>
+<text x="82" y="81" text-anchor="middle" fill="#5B7F3A">CLOCK +</text>
+<text x="82" y="95" text-anchor="middle" fill="#5B7F3A">BMAL1</text>
+<rect x="186" y="64" width="92" height="40" rx="6" fill="white" stroke="#2b2724" stroke-width="1.8"/>
+<text x="232" y="81" text-anchor="middle" fill="#2b2724">genes</text>
+<text x="232" y="95" text-anchor="middle" fill="#2b2724">PER, CRY</text>
+<path d="M130 84H182" fill="none" stroke="#5B7F3A" stroke-width="2" marker-end="url(#g)"/>
+<text x="156" y="58" text-anchor="middle" fill="#5B7F3A">switch on</text>
+<path d="M232 106V198" fill="none" stroke="#2b2724" stroke-width="2" marker-end="url(#e)"/>
+<text x="226" y="180" text-anchor="end" fill="#2b2724">hours</text>
+<rect x="166" y="202" width="124" height="40" rx="6" fill="white" stroke="#2b2724" stroke-width="1.8"/>
+<text x="228" y="219" text-anchor="middle" fill="#2b2724">proteins PER, CRY</text>
+<text x="228" y="233" text-anchor="middle" fill="#2b2724">accumulate</text>
+<path d="M162 222H82V114" fill="none" stroke="#8C3B2E" stroke-width="2"/>
+<path d="M68 110H96" fill="none" stroke="#8C3B2E" stroke-width="3"/>
+<text x="88" y="130" text-anchor="start" fill="#8C3B2E">block it</text>
+<path d="M228 244V258H172" fill="none" stroke="#2b2724" stroke-width="1.5" marker-end="url(#e)" stroke-dasharray="4 3"/>
+<text x="166" y="262" text-anchor="end" fill="#2b2724">broken down: restart</text>
+<path d="M300 312Q322 200 284 100" fill="none" stroke="#B07A2A" stroke-width="2" marker-end="url(#y)"/>
+<text x="8" y="300" text-anchor="start" fill="#B07A2A">Light at night: eye (melanopsin cells)</text>
+<text x="8" y="316" text-anchor="start" fill="#B07A2A">to suprachiasmatic nucleus: more PER made</text>
+<text x="8" y="340" text-anchor="start" fill="#2b2724">One turn takes about 24 h.</text>
+<text x="336" y="18" text-anchor="start" fill="#2b2724" font-weight="bold" font-size="12">Effect of light at each body time (model)</text>
+<rect x="378" y="80" width="24" height="192" fill="#2b2724" fill-opacity=".1"/>
+<rect x="594" y="80" width="72" height="192" fill="#2b2724" fill-opacity=".1"/>
+<path d="M378 80V272M378 176H672" fill="none" stroke="#2b2724"/>
+<path d="M378 88h-4" stroke="#2b2724"/>
+<text x="371" y="92" text-anchor="end" fill="#2b2724">+1 h</text>
+<path d="M378 176h-4" stroke="#2b2724"/>
+<text x="371" y="180" text-anchor="end" fill="#2b2724">0</text>
+<path d="M378 264h-4" stroke="#2b2724"/>
+<text x="371" y="268" text-anchor="end" fill="#2b2724">−1 h</text>
+<path d="M378 272v4" stroke="#2b2724"/>
+<text x="378" y="289" text-anchor="middle" fill="#2b2724">0</text>
+<path d="M450 272v4" stroke="#2b2724"/>
+<text x="450" y="289" text-anchor="middle" fill="#2b2724">6</text>
+<path d="M522 272v4" stroke="#2b2724"/>
+<text x="522" y="289" text-anchor="middle" fill="#2b2724">12</text>
+<path d="M594 272v4" stroke="#2b2724"/>
+<text x="594" y="289" text-anchor="middle" fill="#2b2724">18</text>
+<path d="M666 272v4" stroke="#2b2724"/>
+<text x="666" y="289" text-anchor="middle" fill="#2b2724">24</text>
+<path d="M378 272H666" stroke="#2b2724"/>
+<text x="522" y="306" text-anchor="middle" fill="#2b2724">hours after the minimum of body temperature</text>
+<path d="M378 176L384 165L390 153L396 142L402 132L408 122L414 114L420 106L426 100L432 95L438 91L444 89L450 88L456 89L462 91L468 95L474 100L480 106L486 114L492 122L498 132L504 142L510 153L516 165L522 176L528 187L534 199L540 210L546 220L552 230L558 238L564 246L570 252L576 257L582 261L588 263L594 264L600 263L606 261L612 257L618 252L624 246L630 238L636 230L642 220L648 210L654 199L660 187L666 176" fill="none" stroke="#2F5D7C" stroke-width="2.5"/>
+<path d="M378 163H666" fill="none" stroke="#8C3B2E" stroke-width="1.4" stroke-dasharray="5 3"/>
+<text x="666" y="157" text-anchor="end" fill="#8C3B2E">needed: +0.15 h</text>
+<text x="450" y="80" text-anchor="middle" fill="#2F5D7C">clock moves earlier</text>
+<text x="529" y="242" text-anchor="end" fill="#2F5D7C">clock moves later</text>
+<circle cx="515" cy="163" r="5" fill="#5B7F3A"/>
+<circle cx="385" cy="163" r="5" fill="white" stroke="#8C3B2E" stroke-width="2"/>
+<text x="336" y="326" text-anchor="start" fill="#2b2724">Filled dot: stable balance, light at hour 11.4. Open dot: unstable.</text>
+<text x="336" y="341" text-anchor="start" fill="#2b2724">Grey: usual sleep.</text>
+</svg>

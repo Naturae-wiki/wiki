@@ -1,0 +1,5 @@
+Sources opened: Vidarsson 2014 (all IgG numbers: chain masses, subclass serum levels, half-life, C1q, FcRn, hexamers), Wikipedia "Antibody" (domains, classes, valency, history), Silveira 2018 (Fc receptors, ADCC).
+Consulted, licence not confirmed by the tool and so not listed: Vattepu 2022, PMC9021442 (IgE 50-100 ng/mL, IgM without Fc-gamma receptor binding, serum IgA mostly monomeric, J chain).
+Derived: 150 and 145 kDa, 11.85 g/L -> 81 umol/L (146 kDa used for all; IgG3 is 170), 59 %, IgE ratio 120 000-240 000, 1/8 after 63 days, dwell time formula (two-state first-passage time). Rates k_off = 1/s and k_r = 100/s are invented.
+IgG3 half-life is about 7 days in many allotypes; the text says "most IgG".
+Not verified in a source: mouse and human subclasses not corresponding one to one; "IgM leaves vessels poorly"; maternal antibodies lasting months (follows from the half-life computed); cross-reaction and test statements are general knowledge.

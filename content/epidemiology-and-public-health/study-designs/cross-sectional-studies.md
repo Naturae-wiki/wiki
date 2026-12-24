@@ -93,7 +93,7 @@ The estimate applies to a population only if the sample represents it. Three poi
 
 **Sampling.** Large surveys rarely draw names at random from one list. They sample districts, then households, and often take more people from small groups in order to describe them well. The results must then be weighted back. Suppose 90 % of a population lives in towns, with a prevalence of 10 %, and 10 % in the country, with a prevalence of 20 %. A sample of 1000 people from each gives 300 cases in 2000, or 15 %. The true value is $0.9 \times 0.10 + 0.1 \times 0.20 = 11\,\%$.
 
-**Non-response.** If the ill are too ill to answer, or the healthy cannot be bothered, prevalence is wrong whatever the size of the sample. A letter that went to an old address merely loses precision.
+**Non-response.** If the ill are too ill to answer, or the healthy cannot be bothered, prevalence is wrong whatever the size of the sample. A letter that went to a wrong address probably costs only precision, provided that the reason has nothing to do with health.
 
 **Size.** For a simple random sample of $n$ people the standard error of a prevalence is $\sqrt{P(1-P)/n}$. In the example it is $\sqrt{0.13 \times 0.87/2000} = 0.0075$, giving a 95 % interval of roughly 11.5 to 14.5 %. For a rare disease the design is wasteful: at a prevalence of 1 in 10 000, two thousand people would usually contain no case at all.
 
@@ -101,7 +101,7 @@ The estimate applies to a population only if the sample represents it. Three poi
 
 **Calling the result a risk.** "The exposed have twice the risk" claims something about the future that was not observed. "The condition was twice as prevalent" is what was found.
 
-**Dismissing the design.** For the questions "how many people need care?" and "is the vaccine reaching everyone?" a survey is the best design, and causation is not the issue.
+**Dismissing the design.** For the questions "how many people need care?" and "is the vaccine reaching everyone?" a survey is a natural design, and causation is not the issue.
 
 **Reading age patterns as life histories.** If 70-year-olds are shorter than 30-year-olds, people may shrink, but the generations also grew up in different conditions. A survey mixes the effect of age with that of year of birth.
 

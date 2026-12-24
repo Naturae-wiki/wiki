@@ -15,7 +15,7 @@ references:
     author: "Wikipedia contributors"
     url: "https://en.wikipedia.org/wiki/Gas_exchange"
     license: "CC-BY-SA-4.0"
-    note: "Oxygen content of arterial blood, about 20 mL per 100 mL, and typical arterial and venous oxygen pressures."
+    note: "Oxygen content of arterial blood, about 20 mL per 100 mL, oxygen pressure of arterial blood, 100 mmHg, and of blood returning to the lung, 45 mmHg."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -43,7 +43,7 @@ $$
 S = \frac{P}{P + P_{50}},
 $$
 
-where $P$ is the oxygen pressure and $P_{50}$ the pressure at which half of the sites are full. This curve rises steeply at first and then flattens. It is never S-shaped.
+where $P$ is the oxygen pressure and $P_{50}$ the pressure at which half of the sites are full. This curve rises steeply at first and then flattens. Against $P$ on an ordinary linear axis it is never S-shaped.
 
 Now imagine the opposite extreme, $n$ sites that fill all together or not at all:
 
@@ -104,7 +104,7 @@ Several conditions change the affinity. A **shift to the right** means a higher 
 - **higher temperature**, which weakens the binding of oxygen;
 - **more 2,3-bisphosphoglycerate** (BPG), a by-product of glucose breakdown in red cells, which binds to haemoglobin without oxygen and stabilises it.
 
-The opposite changes shift it to the left. The Bohr effect has a simple measured form: with carbon dioxide as the acid, $\log_{10}P_{50}$ changes by about $-0.5$ for each unit of pH. If a hard-working muscle brings the local pH down to $7.2$, then
+The opposite changes shift it to the left. The Bohr effect has a simple measured form: with carbon dioxide as the acid, $\log_{10}P_{50}$ changes by about $-0.5$ for each unit by which the pH rises (somewhat less when the acid is lactic acid). If carbon dioxide from a hard-working muscle brought the local pH down to $7.2$, then
 
 $$
 P_{50} = 27\times10^{-0.5\times(7.2-7.4)} = 27\times10^{0.1} = 34\unit{mmHg}.

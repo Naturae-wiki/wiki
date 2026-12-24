@@ -48,11 +48,11 @@ No single artery feeds the ureter. Small branches reach it on the way from the r
 
 Textbooks list three places where a ureter is narrow and a kidney stone may stick: the outlet of the renal pelvis, the crossing of the iliac vessels, and the passage through the bladder wall. The last is the narrowest.
 
-The list is useful as a map of landmarks, but it has been challenged. In a review of CT images, stones were found mostly in two places, the upper ureter and the end at the bladder; the pelvic brim did not stand out. The authors proposed that the upper site is not a fixed narrowing. It is the place where the ureter leaves the loose fat around the kidney and becomes tied to the psoas, so that it can kink when the kidney moves with breathing. A learner should know the classical three and also that the evidence for the middle one is weak.
+The list is useful as a map of landmarks, but it has been challenged. In several studies of CT images, summarised in one review, stones were found mostly in two places, the upper ureter and the end at the bladder; the pelvic brim did not stand out. The authors proposed that the upper site is not a fixed narrowing. It is the place where the ureter leaves the loose fat around the kidney and becomes tied to the psoas, so that it can kink when the kidney moves with breathing. A learner should know the classical three and also that the evidence for the middle one is weak.
 
 ## The bladder
 
-The **bladder** lies in the front of the pelvis, behind the pubic symphysis. Peritoneum covers only its upper surface. Behind it are the uterus and vagina in women, the seminal glands and rectum in men. When empty it is a flattened pyramid with four regions: *apex* in front, *body*, *fundus* or base behind, and *neck* below. As it fills it becomes rounded and rises above the pubic bone, where it can be felt or tapped out through the abdominal wall.
+The **bladder** lies in the front of the pelvis, behind the pubic symphysis. Peritoneum covers mainly its upper surface. Behind it are the uterus and vagina in women, the seminal glands and rectum in men. When empty it is a flattened pyramid with four regions: *apex* in front, *body*, *fundus* or base behind, and *neck* below. As it fills it becomes rounded and rises above the pubic bone, where it can be felt or tapped out through the abdominal wall.
 
 Most of its wall is a mesh of smooth muscle, the **detrusor**. The lining is thrown into folds, which flatten out during filling. One area is different: the **trigone**, a smooth triangle on the inside of the base. Its upper corners are the two ureteric openings and its lower corner the **internal urethral orifice**. It does not fold, and it is sensitive to stretch.
 
@@ -60,7 +60,7 @@ Most of its wall is a mesh of smooth muscle, the **detrusor**. The lining is thr
 
 ## The urethra and its sphincters
 
-The **female urethra** is short. In one ultrasound study it measured on average $2.6\unit{cm}$ in women without incontinence. It runs downwards and forwards, embedded in the front wall of the vagina, and opens in front of the vaginal opening.
+The **female urethra** is short, some $3$ to $4\unit{cm}$, though the result depends on the method. In one ultrasound study it measured on average $2.6\unit{cm}$ in women aged 40 to 80 without incontinence; the same paper quotes means of $2.8$ to $4.1\unit{cm}$ from other methods. It runs downwards and forwards, embedded in the front wall of the vagina, and opens in front of the vaginal opening.
 
 The **male urethra** is about $20\unit{cm}$ long, with considerable variation, and is shared with the reproductive tract. Its parts are named after what surrounds them: a short stretch at the bladder neck, the **prostatic** part, where the ejaculatory ducts open, the short **membranous** part through the pelvic floor, and the long **spongy** part inside the penis.
 
@@ -73,7 +73,7 @@ During storage the detrusor is relaxed and the outlet closed. During emptying th
 
 ## Worked example: filling a sphere
 
-At $1\unit{mL/min}$, a bladder that starts empty holds $400\unit{mL}$ after $400\unit{min}$, a little under seven hours. This is why most people can sleep through the night, and why a large drink, which raises the flow several times, soon wakes them.
+At $1\unit{mL/min}$, a bladder that starts empty holds $400\unit{mL}$ after $400\unit{min}$, a little under seven hours. At night the kidneys usually make less urine than by day, which stretches the interval further; a large drink, which raises the flow, shortens it.
 
 Treat the bladder as a sphere, $V = \tfrac{4}{3}\pi r^3$. Since $1\unit{mL} = 1\unit{cm^3}$,
 

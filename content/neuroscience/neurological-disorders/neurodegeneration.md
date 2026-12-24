@@ -35,7 +35,7 @@ status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
 ---
-Skin replaces its cells every few weeks. Most neurons have to last a lifetime. They cannot divide to fill a gap, they use a great deal of energy, and some of them must supply an [axon](../neurons-and-synapses/neuron-structure.md) a metre long. Small failures of upkeep can therefore accumulate for decades. **Neurodegeneration** is the progressive loss of the structure and function of neurons, ending in their death. This page describes the processes behind it, why they strengthen one another, and why disease can be silent for so long.
+The outer layer of the skin is replaced within weeks. Most neurons have to last a lifetime. They cannot divide to fill a gap, they use a great deal of energy, and some of them must supply an [axon](../neurons-and-synapses/neuron-structure.md) a metre long. Small failures of upkeep can therefore accumulate for decades. **Neurodegeneration** is the progressive loss of the structure and function of neurons, ending in their death. This page describes the processes behind it, why they strengthen one another, and why disease can be silent for so long.
 
 ## What it is
 
@@ -52,9 +52,9 @@ Neurodegeneration is a process, not a single disease. It differs from the sudden
 | Amyotrophic lateral sclerosis | TDP-43, in about 95 % of non-inherited cases | inside neurons and glia | motor neurons |
 | Huntington's disease | huntingtin, lengthened by a gene repeat | inside neurons | medium spiny neurons of the striatum |
 
-Most cases of the first three have no single inherited cause. Rare families carry a mutation strong enough to cause the disease, and these showed which proteins matter. Huntington's disease always comes from one gene.
+Most cases of the first three have no single inherited cause. Rare families carry a mutation strong enough to cause the disease, and these helped to show which proteins matter. Huntington's disease always comes from one gene.
 
-The loss has an order. **Synapses** withdraw first, then the **axon** degenerates, and the **cell body** dies last. Function therefore suffers before cells disappear, and counting dead neurons underestimates the damage.
+The loss usually follows an order. **Synapses** withdraw first, then the **axon** degenerates, and the **cell body** dies last. Function therefore suffers before cells disappear, and counting dead neurons underestimates the damage.
 
 ![Left: four boxes, aggregates of misfolded protein, failing mitochondria, excitotoxicity and inflammation, linked in a ring by arrows in both directions, a simplification, around a neuron that loses synapses first, then the axon, then the cell body. Right: two S-shaped curves of the share of protein aggregated against years, for an assumed rate. With a starting seed of 1 in 1000 half is aggregated after 13.8 years; with 1 in 1 000 000, after 27.6 years.](../../../figures/neuroscience/neurological-disorders/vicious-circle-and-seeding.svg)
 

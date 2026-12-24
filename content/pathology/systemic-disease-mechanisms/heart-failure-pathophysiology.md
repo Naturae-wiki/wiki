@@ -113,18 +113,18 @@ The output at rest is back to normal. But the filling pressure, read from the re
 - *Volume load* (leaking valve, fluid retention) adds units end to end. The chamber widens.
 - *Fibrosis* replaces dead muscle with scar, for instance after an infarct, or spreads between living cells. Scar does not contract, stiffens the wall and disturbs electrical conduction.
 
-Every one of these changes lowers $E$ or steepens the filling curve, and the circle begins again.
+In the long run these changes tend to lower $E$, to stiffen the wall or to enlarge the chamber and so raise its wall stress, and the circle begins again.
 
 ## What the mechanism predicts for treatment
 
-If the responses did only good, blocking them would do harm. In fact blockers of beta receptors, of angiotensin II and of aldosterone are among the basic drugs for heart failure with reduced ejection fraction. The case of preserved ejection fraction shows that the circle is not the same in everyone. A meta-analysis of 19 randomised trials in people with ejection fraction of 40 % or more found that no drug class clearly lowered mortality; SGLT2 inhibitors gave the largest reduction in admissions to hospital for heart failure (hazard ratio $0.71$, 95 % interval $0.60$ to $0.83$).
+If the responses did only good, blocking them would do harm. In fact blockers of beta receptors, of angiotensin II and of aldosterone are among the basic drugs for heart failure with reduced ejection fraction. The case of preserved ejection fraction shows that the circle is not the same in everyone. A meta-analysis of 19 randomised trials in people with ejection fraction of 40 % or more found that no drug class clearly lowered mortality; SGLT2 inhibitors gave the largest reduction in admissions to hospital for heart failure (hazard ratio $0.71$ against placebo, 95 % credible interval $0.60$ to $0.83$).
 
 ## Misconceptions and limits
 
 - **"The heart has stopped."** That is cardiac arrest. A failing heart beats, but with less output or at higher pressure.
 - **"A normal ejection fraction excludes heart failure."** EF is a ratio. A small, stiff ventricle can eject $60\,\%$ of too little.
 - **"Swelling means too much blood in the arteries."** Total extracellular fluid is raised, yet the arteries are sensed as underfilled.
-- **"Retained fluid always helps."** On the flat part of the filling curve, extra volume raises pressure far more than output.
+- **"Retained fluid always helps."** In a ventricle that is already full, on the steep part of its filling curve, extra volume raises the filling pressure a great deal and the output little.
 - The model leaves out the right ventricle, the pericardium and valve leaks, and the numbers are chosen for illustration. Failure that begins suddenly, as after a large infarct, leaves no time for retention or remodelling.
 
 ## Place in the wiki

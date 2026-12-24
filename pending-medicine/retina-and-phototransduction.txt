@@ -1,5 +1,6 @@
-Sources opened: Wen 2014 (full text; Table 2 gives monkey rod/cone amplitude, time to peak, integration time, half-saturating flash), Michalakis 2018 (full text), Wikipedia 'Visual system' (via WebFetch). Also consulted, not listed because not openly licensed: book chapter doi 10.1016/B978-0-443-22193-4.00008-1 (PMC13248563), which is the source for foveola 0.35 mm cones only, 1:1:1 midget chain, mGluR6/TRPM1 in ON cells, ionotropic receptors in OFF cells, horizontal/amacrine cells building the surround, rod bipolar cell to AII amacrine.
-Derived: 1.2 million charges per photon in a rod = peak x integration time / e; about 11 000 for a cone; ratio 110; convergence 126/1.2 = 105.
-Assumed for teaching: surround weight 0.8, 1-D edge.
-Not checked against an opened source (standard textbook facts): each cone type responds to a broad band (univariance argument), rods saturated in daylight, faint star seen better off-centre, pumps supply the energy.
-Figure: left traces schematic, right computed.
+Independent check. Full text searched claim by claim: Wen 2014 (CC BY 3.0; Table 2 monkey values confirmed), Michalakis 2018 (CC BY 4.0), chapter PMC13248563 (not listed: foveola, 1:1:1 midget chain, mGluR6/TRPM1, AII). Wikipedia "Visual system" via WebFetch: 120 million rods, 6-7 million cones, 1.2 million axons.
+Changed: Curcio 1990 (10.1002/cne.902920402, abstract; not openly licensed, so named in the text only) counted 92 million rods and 4.6 million cones in 8 retinas. The page now leads with these; convergence is about 80 to one, with 105 for the higher figures. Ganglion cells range 0.7-1.5 million (10.1002/cne.903000103, abstract).
+Changed: rods recover part of their response in long bright light in mice (10.1038/s41467-017-01816-6, abstract), so "nothing left to report" softened; achromatopsia "little or no" colour; ON and OFF private lines at the fovea.
+Recomputed: 1.2 million and 10,700 charges, ratio 112 (page: about 110) = 20 x 5.6; edge model.
+Assumed: surround weight 0.8. Left half of the figure is schematic; figure looked at, correct.
+Not checked in a source (textbook): breadth of cone tuning, faint star off-centre, pumps supplying the energy.

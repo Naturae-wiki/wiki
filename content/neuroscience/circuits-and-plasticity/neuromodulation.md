@@ -36,16 +36,16 @@ These are tendencies, not a strict border. Nicotinic receptors for acetylcholine
 
 | Modulator | Where the cells are | Where the axons go |
 |---|---|---|
-| **Noradrenaline** | locus coeruleus, in the brainstem | most of the brain except the basal ganglia; only source for the cortex |
+| **Noradrenaline** | mainly the locus coeruleus, in the brainstem | most of the brain except the basal ganglia; the locus coeruleus is the only source for the cortex |
 | **Serotonin** | raphe nuclei, in the brainstem | almost everywhere |
-| **Dopamine** | substantia nigra and ventral tegmental area, in the midbrain | striatum, prefrontal cortex and other areas |
+| **Dopamine** | mainly the substantia nigra and ventral tegmental area, in the midbrain | striatum, prefrontal cortex and other areas |
 | **Acetylcholine** | basal forebrain; groups in the brainstem | cortex; thalamus and other areas |
 
 *Histamine*, from the tuberomammillary nucleus of the hypothalamus, forms a fifth system.
 
 How much reach? Mice have about $28\,000$ serotonin neurons, and people have some hundreds of thousands. Take $3\times10^5$ as a round figure and compare it with the roughly $8.6\times10^{10}$ neurons of a human brain. There is one serotonin neuron for about $290\,000$ others. Such a system cannot send a private message to each target. It can broadcast.
 
-The transmitter is often broadcast in a literal sense. Much of it leaves from swellings along the axon, *varicosities*, that do not face a particular postsynaptic site. It then spreads through the fluid between cells to receptors some distance away. This is **volume transmission**. For serotonin in the cortex it seems to be the main mode, though its share is still debated. Extracellular diffusion slows as the square of the distance, so even here "broadcast" means a neighbourhood around each swelling. The wide reach comes from the branching of the axons.
+The transmitter is often broadcast in a literal sense. Much of it leaves from swellings along the axon, *varicosities*, that do not face a particular postsynaptic site. It then spreads through the fluid between cells to receptors some distance away. This is **volume transmission**. For serotonin in the cortex it seems to be the main mode, though its share is still debated. The time that diffusion needs grows as the square of the distance, so even here "broadcast" means a neighbourhood around each swelling. The wide reach comes from the branching of the axons.
 
 ![Left, two ways of signalling: three separate cells each contact one target at a synapse, while one modulatory cell sends a branched axon whose swellings release transmitter that spreads around them to many targets. Right, computed firing rate against input for three gains; at inputs of 4 and 6 the rates are 38 and 62 with low gain, 27 and 73 with medium gain, and 5 and 95 with high gain, and all curves cross at an input of 5 and level off at 100](../../../figures/neuroscience/circuits-and-plasticity/neuromodulation.svg)
 
@@ -55,7 +55,7 @@ What a modulator does depends on the receptor and on the cell.
 
 - **Different receptors, opposite signals.** Dopamine receptors form two families. The D1 family generally raises the second messenger *cyclic AMP* in the cell, and the D2 family lowers it.
 - **Different cells, different roles.** In a circuit, a modulator that excites an inhibitory interneuron quiets the cells downstream; one that quiets it releases them. This is the disinhibition of [Neural circuits](neural-circuits.md).
-- **Different states, different results.** The same substance applied to the visual cortex can have different effects in anaesthetised and in awake animals.
+- **Different states, different results.** Studies that applied the same substance to the sensory cortex have disagreed, probably in part because some animals were awake and others were under various anaesthetics.
 
 So "dopamine excites" or "serotonin inhibits" are not statements about a molecule. They are, at best, statements about one receptor on one cell in one state.
 

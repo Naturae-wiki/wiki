@@ -20,7 +20,7 @@ status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
 ---
-A door needs a hinge, a drawer needs runners, a camera on a tripod needs a ball head. In each case the engineer first asks which movements are wanted, and then shapes the parts so that those movements are free and the others blocked. A joint, or **articulation**, is any place where two bones meet, and it can be read in the same way. Some joints exist to hold bones together, some to give a little, and some to move widely. What lies between the bones tells you which.
+A door needs a hinge, a drawer needs runners, a camera on a tripod needs a ball head. In each case the engineer first asks which movements are wanted, and then shapes the parts so that those movements are free and the others blocked. A joint, or **articulation**, is any place where two bones, or a bone and a tooth, meet, and it can be read in the same way. Some joints exist to hold bones together, some to give a little, and some to move widely. What lies between the bones tells you which.
 
 The rule behind this page is a trade: **the more a joint can move, the less its own structure holds it, and the more it depends on ligaments and muscles.**
 
@@ -71,7 +71,7 @@ A joint with two articulating surfaces is **simple** (the hip). With more than t
 
 ## Shape decides movement
 
-A free rigid body can move in six independent ways: it can shift along three directions and turn about three axes. Each is a **degree of freedom**. In a synovial joint the surfaces are pressed together, which practically removes the three shifts. The shape of the surfaces decides how many of the three rotations survive.
+A free rigid body can move in six independent ways: it can shift along three directions and turn about three axes. Each is a **degree of freedom**. In most synovial joints the curved surfaces are pressed together, which practically removes the three shifts; plane joints, which slide, are the exception. The shape of the surfaces decides how many of the three rotations survive.
 
 | Shape | Rotations | Movements | Example |
 | --- | --- | --- | --- |
@@ -107,10 +107,10 @@ The same count of freedoms can therefore go with very different ranges. How far 
 
 ## Common misconceptions
 
-- **"Joints are where bones touch."** In a healthy synovial joint, bone never touches bone, and in the other two classes tissue fills the gap.
+- **"Joints are where bones touch."** In a healthy synovial joint the bones are normally kept apart by cartilage and fluid, and in the other two classes tissue fills the gap.
 - **"Immovable joints are useless."** Sutures let a skull grow while protecting the brain, and growth plates lengthen the limbs.
 - **"The knee is a simple hinge."** It mainly flexes and extends, but the femur also rolls and slides on the tibia, and with the knee bent the leg can rotate a little. Ideal shapes are models, and real joints depart from them.
-- **"Arthritis means worn cartilage."** Arthritis is inflammation of a joint and has many causes, including autoimmune disease, infection and crystals of urate. Osteoarthritis, the most common disorder of joints, involves the whole joint and not only the cartilage.
+- **"Arthritis means worn cartilage."** Arthritis is inflammation of a joint and has many causes, including autoimmune disease, infection and crystals of urate. Osteoarthritis, the most common form, involves the whole joint and not only the cartilage.
 
 ## Limits, and where this leads
 

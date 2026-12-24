@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 384" width="680" height="384" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724" stroke-linejoin="round">
+<rect width="680" height="384" fill="white"/>
+<text x="20" y="20" font-weight="bold" font-size="13">Potency and efficacy are different</text>
+<path d="M60 62V312H320" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M60 312v5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="60" y="330" text-anchor="middle" font-size="11">0.1</text>
+<path d="M103 312v5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="103" y="330" text-anchor="middle" font-size="11">1</text>
+<path d="M147 312v5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="147" y="330" text-anchor="middle" font-size="11">10</text>
+<path d="M190 312v5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="190" y="330" text-anchor="middle" font-size="11">100</text>
+<path d="M233 312v5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="233" y="330" text-anchor="middle" font-size="11">1000</text>
+<path d="M277 312v5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="277" y="330" text-anchor="middle" font-size="11">10000</text>
+<path d="M320 312v5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="320" y="330" text-anchor="middle" font-size="11">100000</text>
+<path d="M60 312h-5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="52" y="316" text-anchor="end" font-size="11">0</text>
+<path d="M60 250h-5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="52" y="254" text-anchor="end" font-size="11">25</text>
+<path d="M60 187h-5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="52" y="191" text-anchor="end" font-size="11">50</text>
+<path d="M60 124h-5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="52" y="128" text-anchor="end" font-size="11">75</text>
+<path d="M60 62h-5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="52" y="66" text-anchor="end" font-size="11">100</text>
+<text x="190" y="348" text-anchor="middle">concentration, nmol/L</text>
+<text x="20" y="52">effect, %</text>
+<path d="M60 310L65 309L71 308L76 306L82 304L87 302L92 299L98 295L103 289L109 283L114 274L120 264L125 252L130 238L136 222L141 205L147 187L152 169L158 152L163 136L168 122L174 110L179 100L185 91L190 85L195 79L201 75L206 72L212 70L217 68L222 66L228 65L233 64L239 64L244 63L250 63L255 63L260 63L266 62L271 62L277 62L282 62L288 62L293 62L298 62L304 62L309 62L315 62L320 62" fill="none" stroke="#8C3B2E" stroke-width="2.2"/>
+<text x="180" y="80" text-anchor="end" fill="#8C3B2E">drug A</text>
+<path d="M147 187V312" fill="none" stroke="#8C3B2E" stroke-width="1" stroke-dasharray="2 4"/>
+<circle cx="147" cy="187" r="4" fill="white" stroke="#8C3B2E" stroke-width="2"/>
+<path d="M60 312L65 312L71 312L76 312L82 312L87 312L92 312L98 312L103 312L109 312L114 312L120 311L125 311L130 311L136 311L141 310L147 310L152 309L158 308L163 306L168 304L174 302L179 299L185 295L190 289L195 283L201 274L206 264L212 252L217 238L222 222L228 205L233 187L239 169L244 152L250 136L255 122L260 110L266 100L271 91L277 85L282 79L288 75L293 72L298 70L304 68L309 66L315 65L320 64" fill="none" stroke="#2F5D7C" stroke-width="2.2" stroke-dasharray="7 4"/>
+<text x="275" y="112" fill="#2F5D7C">drug B</text>
+<path d="M233 187V312" fill="none" stroke="#2F5D7C" stroke-width="1" stroke-dasharray="2 4"/>
+<circle cx="233" cy="187" r="4" fill="white" stroke="#2F5D7C" stroke-width="2"/>
+<path d="M60 311L65 311L71 310L76 310L82 309L87 308L92 307L98 305L103 303L109 300L114 297L120 293L125 288L130 282L136 276L141 269L147 262L152 255L158 248L163 242L168 236L174 231L179 227L185 224L190 221L195 219L201 217L206 216L212 215L217 214L222 214L228 213L233 213L239 213L244 213L250 212L255 212L260 212L266 212L271 212L277 212L282 212L288 212L293 212L298 212L304 212L309 212L315 212L320 212" fill="none" stroke="#B07A2A" stroke-width="2.2" stroke-dasharray="12 4 2 4"/>
+<text x="290" y="232" fill="#B07A2A">drug C</text>
+<path d="M147 262V312" fill="none" stroke="#B07A2A" stroke-width="1" stroke-dasharray="2 4"/>
+<circle cx="147" cy="262" r="4" fill="white" stroke="#B07A2A" stroke-width="2"/>
+<text x="138" y="185" text-anchor="end" fill="#8C3B2E">EC50 = 10</text>
+<text x="242" y="191" fill="#2F5D7C">EC50 = 1000</text>
+<text x="370" y="20" font-weight="bold" font-size="13">Schild plot of an antagonist</text>
+<path d="M420 62V312" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M420 237H650" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M420 287h-5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="412" y="291" text-anchor="end" font-size="11">−0.5</text>
+<path d="M420 237h-5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="412" y="241" text-anchor="end" font-size="11">0</text>
+<path d="M420 187h-5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="412" y="191" text-anchor="end" font-size="11">0.5</text>
+<path d="M420 137h-5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="412" y="141" text-anchor="end" font-size="11">1</text>
+<path d="M420 87h-5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="412" y="91" text-anchor="end" font-size="11">1.5</text>
+<path d="M420 237v5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="430" y="255" text-anchor="middle" font-size="11">−9</text>
+<path d="M512 237v5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="512" y="255" text-anchor="middle" font-size="11">−8</text>
+<path d="M604 237v5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="604" y="255" text-anchor="middle" font-size="11">−7</text>
+<text x="374" y="52">log(r − 1)</text>
+<text x="650" y="273" text-anchor="end">log of antagonist in mol/L</text>
+<path d="M438 287L627 82" fill="none" stroke="#5B7F3A" stroke-width="2.2"/>
+<circle cx="512" cy="207" r="5" fill="#5B7F3A" stroke="#2b2724"/>
+<text x="502" y="201" text-anchor="end">r = 3</text>
+<circle cx="556" cy="159" r="5" fill="#5B7F3A" stroke="#2b2724"/>
+<text x="546" y="153" text-anchor="end">r = 7</text>
+<circle cx="604" cy="107" r="5" fill="#5B7F3A" stroke="#2b2724"/>
+<text x="594" y="101" text-anchor="end">r = 21</text>
+<circle cx="484" cy="237" r="5" fill="white" stroke="#8C3B2E" stroke-width="2"/>
+<text x="650" y="292" text-anchor="end" fill="#8C3B2E">open circle: line crosses</text>
+<text x="650" y="307" text-anchor="end" fill="#8C3B2E">zero at −pA2 = −8.30</text>
+<text x="572" y="195" fill="#5B7F3A">slope 1</text>
+<text x="340" y="372" text-anchor="middle" font-size="11">Invented values throughout.</text>
+</svg>

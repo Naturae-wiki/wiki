@@ -1,7 +1,6 @@
-Sources: Walley and Magder (full text), Sequeira (full text), Fecher (section 2, oxygen transport); all CC BY confirmed with the licence tool.
-Derived and recomputed by script: SV = E(EDV-V0)/(E+Ea) (standard ventriculo-arterial coupling), table 89.5 / 103.1 / 81.7 / 100.0 mL, pressures 116/134/138/130, exercise factors 2.40, 1.22, 2.93, CO 6.75.
-E, V0, EDV and the relaxed curve are the rounded parameters of the model used on the cardiac-cycle page; Ea = 1.3 chosen so that end-ejection pressure is about 116. Fick contents 200 and 150 mL/L, Rv = 1 and the exercise numbers are illustrative.
-Walley warns that aortic compliance alone gives a much lower elastance than Ea, which also reflects resistance: stated in the limits.
-The drawn loops have schematic shoulders (opening pressure = 0.7 of end pressure).
-Fivefold output in exercise: Magder, normal young males.
-Not separately sourced: cardiac index definition; equal output of both ventricles "over more than a few beats"; catecholamines act by calcium (Walley mentions adrenergic agents and calcium).
+INDEPENDENT CHECK. Opened in full text (PMC), licence CC BY 4.0 confirmed: Walley 2016, Magder 2016 (has a published correction, PMC5267454, not read), Sequeira 2017, Fecher 2021.
+Confirmed there: fivefold output in exercise (Magder: young males; page now says men), right atrial pressure hardly changing at peak exercise, gradient 4 to 8 mmHg, Frank-Starling as fine adjustment; strengthening a healthy heart adds little, afterload matters in the failing one (Walley); titin and lattice spacing (Sequeira); 5-6 L/min and 250 mL/min (Fecher).
+Recomputed: table 89.5 / 103.1 / 81.7 / 100.0 mL, pressures 116/134/138/130, exercise 19.8 L/min and factors 2.4, 1.22, 2.93, Fick example.
+Model values: E, V0, EDV and Ea are rounded or chosen; Fick contents, Rv = 1 and the exercise numbers are illustrative. Shoulders of the loops in the figure are schematic. Figure looked at.
+Changed: opening question no longer says the heart has no measuring device (it has stretch receptors).
+Textbook knowledge, not looked up: cardiac index, catecholamines and calcium, pericardium in the intact heart, near-equal output of the two ventricles.

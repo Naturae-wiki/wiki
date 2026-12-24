@@ -46,7 +46,7 @@ A Pacinian corpuscle is about $1\unit{mm}$ long and built in layers, like an oni
 
 The figure uses a deliberately simple rule for each type: Merkel follows the *depth* of the skin, Meissner its *speed*, Pacinian its *acceleration*. Real fibres overlap more than this. Still, the picture shows why several types are useful: no single one could tell a firm grip from a slip.
 
-A slip matters in daily life. When a held object starts to slide, rapidly adapting fibres in the fingertips signal the onset, and the grip is tightened. People who lose the feeling in their fingers drop things even when they squeeze harder than necessary.
+A slip matters in daily life. When a held object starts to slide, fibres in the fingertips signal the onset, above all the rapidly adapting type I, and the grip can be tightened. When thumb and index finger of ten healthy volunteers were numbed for an experiment, they dropped the object in about a third of the trials, although they held it at first with a larger safety margin than usual.
 
 In hairy skin, which covers more than $90\,\%$ of the body, endings wrapped around the hair roots do much of this work: a hair is a lever that reports the lightest contact.
 
@@ -63,7 +63,7 @@ Take a body surface of $1.8\unit{m^2} = 18\,000\unit{cm^2}$ and suppose that the
 
 The palms are about $15/2 = 7.5$ times as dense as the average. If $n$ fibres serve each square centimetre, their centres are roughly $1/\sqrt{n}$ apart: $1.0\unit{mm}$ on the palm against $2.8\unit{mm}$ on average. The spacing within a *single* type is wider, since the count includes all of them, and the fingertip is denser than the rest of the palm.
 
-**Check.** Detail much finer than the spacing should be lost. The experiment agrees in size: with ridged plates pressed on the resting index finger, 100 children and adolescents could tell the direction of the grooves when these were about $1.5\unit{mm}$ wide.
+**Check.** Detail much finer than the spacing should be lost. The experiment agrees in size: with ridged plates pressed on the resting index finger, 100 children and adolescents could tell the direction of the grooves when these were, on average, about $1.5\unit{mm}$ wide.
 
 **A prediction.** Suppose the number of fibres is fixed early in life. From the age of six to adulthood the area of the fingertip roughly doubles, from about $200$ to $400\unit{mm^2}$, so the spacing should grow by $\sqrt2 \approx 1.4$ and touch should become coarser. Among people of the same age, those with larger fingertips do have poorer acuity. Yet acuity does not fall with age in childhood. The authors of the study suggest that the maturing brain uses the coarser message better.
 
@@ -92,7 +92,7 @@ Touch on the face takes a parallel route through the *trigeminal* nerve. Proprio
 
 **Reading a lesion.** In the figure, cut A interrupts the first neuron, *before* the crossing: fine touch and position sense fail on the *same* side, the left. Cut B lies *after* the crossing: they fail on the *opposite* side, which is again the left. The side of the loss is therefore not enough to find the place. Pain helps, because its fibres cross at a different level, in the cord.
 
-**Speed.** At $60\unit{m/s}$ a signal needs about $1.0/60 \approx 17\unit{ms}$ over the metre from hand to brain and about $30\unit{ms}$ from the foot, plus a millisecond or so at each synapse.
+**Speed.** At $60\unit{m/s}$ a signal needs about $1.0/60 \approx 17\unit{ms}$ over the metre from hand to brain and about $28\unit{ms}$ over the $1.7\unit{m}$ from the foot, plus a millisecond or so at each synapse.
 
 ## In the cortex
 

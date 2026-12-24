@@ -70,7 +70,7 @@ The eight **carpals** form two rows, named here from the thumb side:
 1. near row: *scaphoid*, *lunate*, *triquetrum*, *pisiform*;
 2. far row: *trapezium*, *trapezoid*, *capitate*, *hamate*.
 
-The far row is bound almost rigidly to the bases of the metacarpals. Movement of the wrist takes place mainly between the radius and the near row, and less between the two rows. The pisiform is a **sesamoid**, a bone lying inside a tendon.
+The far row is bound almost rigidly to the bases of the metacarpals. The wrist therefore moves at two levels, between the radius and the near row and between the two rows; bending and straightening are shared about evenly between them. The pisiform is a **sesamoid**, a bone lying inside a tendon.
 
 ## The lower limb
 

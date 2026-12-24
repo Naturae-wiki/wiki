@@ -6,11 +6,11 @@ prerequisites: [epidemiology-and-public-health/study-designs/cohort-studies]
 tags: [epidemiology, study-design, randomised-trial, allocation-concealment, blinding, intention-to-treat]
 aliases: [studi clinici controllati randomizzati, sperimentazione clinica randomizzata, trial clinico randomizzato]
 references:
-  - title: "CONSORT 2025 explanation and elaboration: updated guideline for reporting randomised trials"
+  - title: "CONSORT 2025 statement: Updated guideline for reporting randomised trials"
     author: "S. Hopewell, A.-W. Chan, G. S. Collins, A. Hróbjartsson, D. Moher, K. F. Schulz, et al."
-    url: "https://doi.org/10.1136/bmj-2024-081124"
+    url: "https://doi.org/10.1371/journal.pmed.1004587"
     license: "CC-BY-4.0"
-    note: "Boxes 5 to 7 and items 17 to 26: randomisation, concealment, blocking, stratification, minimisation, blinding, intention to treat, baseline tests, relative and absolute effects."
+    note: "Checklist items 17 to 28: sequence, blocking and stratification, concealment mechanism, blinding, who is analysed in which group, missing data, relative and absolute effects."
   - title: "Understanding the Intention-to-treat Principle in Randomized Controlled Trials"
     author: "C. E. McCoy"
     url: "https://doi.org/10.5811/westjem.2017.8.35985"
@@ -60,9 +60,9 @@ A significance test of the differences between the arms at the start is therefor
 
 **Allocation concealment** acts *before* assignment. The person who enrols participants must not be able to foresee the next assignment. If they can, a frail patient may be sent away or asked to return tomorrow when the next slot is "treatment". The sequence is then still random but the arms are no longer comparable. Alternation, dates of birth and lists on a wall fail for this reason. Central allocation by telephone or computer solves the problem, and so do sequentially numbered, opaque, sealed envelopes if they are well managed. Concealment is always possible.
 
-**Blinding** acts *after* assignment. Participants, staff, outcome assessors or data analysts are kept unaware of who receives what. Knowledge of the treatment can change reported symptoms, additional care, drop-out and the judgement of the outcome. Blinding is not always possible, as when surgery is compared with exercise, although the assessor can often still be blinded. It matters less for an outcome such as death from any cause. "Double blind" has been used for many different combinations of blinded people, so a report should say who was blinded.
+**Blinding** acts *after* assignment. Participants, staff, outcome assessors or data analysts are kept unaware of who receives what. Knowledge of the treatment can change reported symptoms, additional care, drop-out and the judgement of the outcome. Blinding is not always possible, as when surgery is compared with exercise, although the assessor can often still be blinded. It is expected to matter less for an outcome such as death from any cause. "Double blind" has been used for many different combinations of blinded people, so a report should say who was blinded.
 
-**Does it matter in practice?** The ROBES study compared, within 228 meta-analyses, trials judged to be at low risk of bias with the others, 2443 trials in all. Odds ratios were coded so that values below 1 mean benefit. Where concealment was inadequate or unclear they were on average lower by a factor of 0.92 (95 % credible interval 0.86 to 0.98), and where blinding was, by 0.87 (0.80 to 0.93). The first association weakened once the other flaws were taken into account. The exaggeration is modest on average, but many real treatment effects are modest too.
+**Does it matter in practice?** The ROBES study compared, within 228 meta-analyses, trials judged to be at low risk of bias with the others, 2443 trials in all. Odds ratios were coded so that values below 1 mean benefit. Where concealment was inadequate or unclear they were on average lower by a factor of 0.92 (95 % credible interval 0.86 to 0.98), and where blinding was, by 0.87 (0.80 to 0.93). The first association weakened once the other flaws were taken into account (0.96, interval 0.88 to 1.03), the second hardly changed. Contrary to expectation, the bias was not clearly smaller for deaths than for subjective outcomes. The exaggeration is modest on average, but many real treatment effects are modest too.
 
 ## Intention to treat
 

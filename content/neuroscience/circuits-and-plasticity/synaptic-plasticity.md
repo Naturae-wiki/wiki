@@ -48,7 +48,7 @@ The guiding idea is due to Donald Hebb, in 1949: if one cell repeatedly takes pa
 
 ## What the experiments found
 
-LTP was described in 1973 by Tim Bliss and Terje Lømo in the hippocampus of the rabbit. A brief burst of high-frequency stimulation made the responses to later single stimuli larger, and they stayed larger. In living animals the effect can last days or weeks. Low-frequency stimulation tends to do the opposite and gives LTD.
+LTP was described in 1973 by Tim Bliss and Terje Lømo in the hippocampus of anaesthetised rabbits. A brief burst of high-frequency stimulation made the responses to later single stimuli larger, and they stayed larger. In living animals the effect can last days or weeks. Low-frequency stimulation tends to do the opposite and gives LTD.
 
 Three properties make LTP a plausible memory mechanism.
 
@@ -115,7 +115,7 @@ $$
 \frac{\dd w}{\dd t} = \eta x^2 w \quad\Longrightarrow\quad w(t) = w(0)\,e^{\eta x^2 t}.
 $$
 
-The synapse grows without limit: a stronger synapse gives more output, which strengthens it further. This is positive feedback. Every purely Hebbian rule has this tendency, and something must oppose it.
+The synapse grows without limit: a stronger synapse gives more output, which strengthens it further. This is positive feedback. Simple Hebbian rules in general have this tendency, and something must oppose it.
 
 One answer is **synaptic scaling**. When a neuron's activity stays too high or too low for a long time, *all* its synapses are turned down or up. This is negative feedback, as in [homeostasis](../../physiology/homeostasis/homeostasis-and-feedback.md). If the change is by a common factor, memory survives. Take two synapses of strength $10$ each. Learning doubles the first, and the total rises from $20$ to $30$. Scaling both by $20/30$ gives $13.3$ and $6.7$. The total is back at $20$, and the ratio of $2$ to $1$ that learning created is kept.
 

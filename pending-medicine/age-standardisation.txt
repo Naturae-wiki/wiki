@@ -1,4 +1,6 @@
-Opened: Gianicolo, Blettner, Stang 2026 (full text; Table 1 data, crude rates 21.5 and 22.9, SIR 1.91; the paper spells the country "Columbia") and Pouw et al. 2013 (full text; hospital example, comparability conditions). Both CC BY 4.0 by get_copyright_status.
-Computed by script from Table 1: rates by age, standardised rates 41.5/21.6 (sum as standard), 44.1/22.9 (NRW), 21.5/11.2 (Cali), ratio 2.11 with equal weights, E = 635.25. These standardised rates are OURS, only the SIR is in the paper.
-The hospital data are that paper's hypothetical example (136 and 61 on its scale; 0.615 rounds to 0.62).
-Not verified in an opened source: names and values of official standard populations are therefore not given beyond saying one must state the standard. "Disease of later life" is read off the table. No confidence intervals: left to the page on random error.
+INDEPENDENT CHECK, no error found. Gianicolo 2026 and Pouw 2013 opened in full text, CC BY 4.0 confirmed, titles and authors right.
+Checked against the first: every count and person-year of Table 1, crude rates 21.5 and 22.9, SIR 1.91, 2013-2017, men, that the two methods differ only in the source of the weights (the paper spells "Columbia"). Against the second: hospital example, 3 and 4 %, 6 and 2 %, 1000/4000, ratios 136 and 61 on its scale (0.615, rounded to 0.62 here); it is hypothetical, as the page says.
+Recomputed: rates by age, ratios 1.77 to 3.20, standardised rates 41.5/21.6, 44.1/22.9, 21.5/11.2, ratios 1.93, 1.93, 1.91 and 2.11 with equal weights, E = 635.25, age shares in the figure.
+The standardised rates are OURS, only the SIR is in the paper.
+Figure looked at, agrees with the text.
+Not covered: names of official standard populations and confidence intervals. "Disease of later life" is read off the table. General remarks on use (planning, residual effect of broad age groups) are textbook knowledge.

@@ -1,5 +1,6 @@
-Opened: Li 2021, Qiu & Mueller 2018, Voorn & Vogl 2020 (listed). Consulted, not listed for lack of an open licence: Fettiplace review 10.1002/cphy.c160049 (middle ear, ion concentrations, +80 to +100 mV, -60 mV, 40-60 dB, prestin mice, 2 kHz corner, emissions, noise, hidden loss), Goel 2020 10.3389/fncir.2020.599600 (time and level cues, superior olive), Henry 2014 10.3766/jaaa.25.1.2 (cochlear nucleus, inferior colliculus, medial geniculate), ageing review 10.1002/jnr.24439.
-Constants A=165.4, a=2.1, K=0.88 are the usual Greenwood values; not quoted in Li, but they reproduce its 20 677 Hz, 4.9 mm (8-16 kHz) and 1.8 mm (16-20.7 kHz).
-Assumed: 150 mM K+ inside the cell, ears 0.2 m apart, 340 m/s. Derived: all places, 150 mV, -97 mV, 0.6 ms.
-Not checked in an opened source (textbook): reflection of sound at air-fluid boundary, "seldom deaf in one ear" after central damage on one side, broader peak for loud sounds, limits of human hearing.
-Figure: peak places computed, wave shapes schematic.
+Checked independently in full text (by passage): Li 2021 (34.6 mm, 31.5 to 36.9, 4.9 and 1.8 mm bands), Qiu & Mueller 2018 (tip links, endolymph 154 mM K+, speed of the channels), Voorn & Vogl 2020 (5 to 30 contacts, 95 %, no regeneration). CC BY 4.0 confirmed. Consulted, not open: Fettiplace, 10.1002/cphy.c160049 (EP, -60 mV, 40 to 60 dB, 50 dB in mice without prestin, 2 kHz corner, hidden hearing loss).
+Recomputed: every place, octave and semitone, 20 677 and 20 Hz, 150 mV, x 2.5, -97 mV, 0.59 ms. Figure agrees.
+Corrected: speed of the channels ("tens of microseconds" was not in the source: microseconds in turtles, not resolved in mammals); 2 kHz is a corner frequency, not a cut-off; semitone length holds near 1 kHz; "always from base to apex" softened.
+Constants 165.4, 2.1 and 0.88 are the usual Greenwood values; they reproduce Li's 20 677 Hz.
+Assumed: 150 mM K+ in the cell, ears 0.2 m apart, 340 m/s.
+NOT verified in an opened source: reflection at air-fluid boundary, brainstem route and superior olive, rarity of one-sided deafness after central damage, broader peak for loud sounds. Wave shapes in the figure are schematic.

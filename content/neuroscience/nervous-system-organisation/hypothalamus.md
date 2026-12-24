@@ -30,7 +30,7 @@ references:
     license: "CC-BY-4.0"
     note: "Preoptic area as integrator of skin and core signals, effectors against cold and heat, prostaglandin E2 in fever."
 ---
-A piece of tissue about the size of an almond, below the thalamus and just above the pituitary, watches over the rest of the body. It notices that the blood has become one or two per cent too concentrated and makes you want water. It notices a falling core temperature and makes you shiver and look for a coat. This is the **hypothalamus**.
+A piece of tissue about the size of an almond, below the thalamus and just above the pituitary, watches over the rest of the body. It notices that the blood has become a few per cent too concentrated and makes you want water. It notices a falling core temperature and makes you shiver and look for a coat. This is the **hypothalamus**.
 
 It has two advantages for the job. It can *sense* the blood directly, and it commands *three* kinds of output at once: hormones, the autonomic nerves and behaviour. Few other parts of the brain combine them.
 
@@ -75,7 +75,7 @@ With these inputs it acts as the *integrator* of several [feedback loops](../../
 3. They excite the supraoptic and paraventricular nuclei, and vasopressin is released. The kidney returns water to the blood, and the urine becomes scanty and concentrated.
 4. If the osmolality climbs a further $5$ to $10\unit{mOsm/kg}$, **thirst** appears and grows in proportion to the excess.
 
-The order is economical. The kidney acts first and without disturbing anyone. Behaviour is recruited when saving water is no longer enough, since the kidney can only slow the loss: *the only way to replace water is to drink it.*
+The order is economical. The kidney acts first and without disturbing anyone. Behaviour is recruited when saving water is no longer enough, since the kidney can only slow the loss: *lost water is replaced only by taking it in*, mostly by drinking.
 
 A loss of blood volume or pressure greater than about $10$ to $15\,\%$ also releases vasopressin, even when osmolality is normal.
 
@@ -122,7 +122,7 @@ The loop is not symmetrical, and it is not alone. Mice born without ghrelin do n
 
 The combination of functions explains the combination of symptoms. Damage near the midline may disturb growth, puberty, temperature, sleep and body weight together. In experimental animals, damage to the ventromedial region leads to overeating and obesity.
 
-Two situations show how the parts of the water loop can be separated. If only the *posterior lobe* is damaged, vasopressin may still be released, because the cell bodies that make it are intact in the hypothalamus. If the *osmoreceptors* are destroyed, both defences fail: the person does not save water **and** does not feel thirst, even with very concentrated plasma. This rare condition, *adipsic diabetes insipidus*, is particularly dangerous because the warning itself is missing.
+Two situations show how the parts of the water loop can be separated. If only the *posterior lobe* is damaged, vasopressin may still be released, because the cell bodies that make it are intact in the hypothalamus. If the *osmoreceptors* are destroyed, both defences against concentrated plasma fail: rising osmolality no longer releases vasopressin **and** no longer causes thirst. This rare condition, *adipsic diabetes insipidus*, is particularly dangerous because the warning itself is missing.
 
 ## Common mistakes and limits
 

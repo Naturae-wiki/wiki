@@ -8,7 +8,7 @@ Used by content/epidemiology-and-public-health/bias-and-causation/bradford-hill-
 Writes a small hand-built SVG next to this script.
 Run: python figures/epidemiology-and-public-health/bias-and-causation/confounder-strength-needed.py
 """
-from math import log10, sqrt
+from math import exp, log, log10, sqrt
 from pathlib import Path
 
 INK, RED, BLUE, GREEN, OCHRE = "#2b2724", "#8C3B2E", "#2F5D7C", "#5B7F3A", "#B07A2A"
@@ -34,11 +34,14 @@ text((X0 + X1) // 2, 412, "risk ratio of the confounder for the disease, γ", "m
 text(22, (Y0 + Y1) // 2, "times commoner among the exposed, k", "middle",
      extra=f' transform="rotate(-90 22 {(Y0 + Y1) // 2})"')
 for i, (rr, c, dash) in enumerate(((249 / 17, RED, ""), (3, OCHRE, "9 4"), (1.3, BLUE, "3 3"))):
-    lo = rr * (TOP - 1) / (TOP - rr)          # gamma at which k = TOP
+    c0 = sqrt(rr * (rr - 1))                  # the curve is (gamma - rr)(k - rr) = rr(rr - 1)
+    span = log((TOP - rr) / c0)
     pts = []
     for j in range(41):
-        g = lo * (TOP / lo) ** (j / 40)
-        pts.append(f"{X(g)} {Y(min(TOP, rr * (g - 1) / (g - rr)))}")
+        u = exp(span * (j / 20 - 1))
+        p = f"{X(rr + c0 * u)} {Y(rr + c0 / u)}"
+        if p not in pts:
+            pts.append(p)
     d = f' stroke-dasharray="{dash}"' if dash else ""
     o.append(f'<path d="M{"L".join(pts)}" fill="none" stroke="{c}" stroke-width="2.5"{d}/>')
     e = rr + sqrt(rr * (rr - 1))

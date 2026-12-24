@@ -32,7 +32,7 @@ def mark(kind, x, y):
 
 
 B = ' font-weight="bold"'
-text(10, 16, "Cranial nerves and where they leave the skull", extra=B)
+text(10, 16, "Cranial nerves and where they leave the cranial cavity", extra=B)
 GROUPS = [
     ("cribriform plate", [("I olfactory", "S", "smell")]),
     ("optic canal", [("II optic", "S", "sight")]),

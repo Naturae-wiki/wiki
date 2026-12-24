@@ -30,7 +30,7 @@ status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
 ---
-Several glands take their orders from the brain, but not directly. The thyroid, the outer part of the adrenal gland and the gonads each obey a hormone from the anterior pituitary, a gland the size of a pea. The pituitary in turn obeys the **hypothalamus**, a small region of brain just above it. The hypothalamus knows the time of day, the temperature, the state of the energy stores and whether the body is under threat, and it translates all this into chemical signals.
+Several glands take their orders from the brain, but not directly. The thyroid, the outer part of the adrenal gland and the gonads each obey, largely or wholly, a hormone from the anterior pituitary, a gland the size of a pea. The pituitary in turn obeys the **hypothalamus**, a small region of brain just above it. The hypothalamus knows the time of day, the temperature, the state of the energy stores and whether the body is under threat, and it translates all this into chemical signals.
 
 The arrangement resembles a chain of command with a report sent back. An order passes down through three ranks and grows on the way: tiny amounts of hypothalamic hormone release larger amounts of pituitary hormone, which make the target gland release larger amounts still. The final hormone then travels in the blood to the two upper ranks and quietens them. This is [negative feedback](../homeostasis/homeostasis-and-feedback.md), and the whole loop is called an **axis**.
 
@@ -62,10 +62,10 @@ The last two rows break the pattern. Growth hormone has a brake as well as an ac
 
 Take cortisol.
 
-1. Nerve cells in the *paraventricular nucleus* of the hypothalamus release CRH into the portal capillaries. Many also release vasopressin, which strengthens the effect of CRH.
+1. Nerve cells in the *paraventricular nucleus* of the hypothalamus release CRH into the portal capillaries. Many also release vasopressin, which strengthens the effect of CRH, above all under stress.
 2. CRH binds receptors on the *corticotroph* cells of the pituitary, which release ACTH.
 3. ACTH reaches the adrenal cortex in the general blood and makes it produce cortisol. Cortisol is a steroid, so it is made on demand and appears some minutes later.
-4. Cortisol acts on its target cells, and also on the corticotrophs and on the hypothalamus, where it lowers the release of ACTH and CRH. In rodents one part of this feedback acts within seconds to minutes; another part, which works by changing which genes are read, takes hours to days.
+4. Cortisol acts on its target cells, and also on the corticotrophs and on the hypothalamus, where it lowers the release of ACTH and CRH. In rodents one part of this feedback acts within seconds to minutes; another part, which works by changing which genes are read, develops over hours to days.
 
 ## A model: where the loop settles
 
@@ -111,7 +111,8 @@ The normal gland now contributes only $gP = 0.5$: the loop has halved its output
 |---|---|---|---|
 | gland fails | low | high | *primary* deficiency |
 | pituitary or hypothalamus fails | low | low, or not raised | *secondary* or *central* deficiency |
-| gland acts on its own, or hormone is added | high | low | *primary* excess |
+| gland acts on its own | high | low | *primary* excess |
+| hormone is taken from outside | high, if the test detects it | low | *exogenous* excess |
 | pituitary makes too much | high | high, or not lowered | *secondary* excess |
 
 The same value of $T = 0.5$ appears in the first two cases. Only the pair of measurements tells them apart, and that is the reason for measuring both. In central hypothyroidism, for instance, TSH is often within the usual range. Such a "normal" TSH is abnormal when thyroid hormone is low, because a healthy pituitary would have raised it.

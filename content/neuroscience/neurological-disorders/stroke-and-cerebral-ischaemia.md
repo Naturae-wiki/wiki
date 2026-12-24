@@ -59,7 +59,7 @@ If the flow returns by itself and the signs vanish, classically within 24 hours,
 
 **Haemorrhagic stroke** comes from a burst vessel. In *intracerebral* haemorrhage, some 10 to 15 % of strokes, blood tears into the tissue. Deep bleeds are linked above all to long-standing high blood pressure. Bleeds near the surface, in older people, are often linked to amyloid deposits in the vessel walls. In *subarachnoid* haemorrhage blood spreads over the surface of the brain, often from a burst aneurysm. Here damage comes not only from missing oxygen but also from pressure, swelling and the breakdown products of blood.
 
-From the outside the two kinds can look the same. Brain imaging is needed to tell them apart, and it matters: a drug that dissolves clots would worsen a bleed.
+From the outside the two kinds can look the same. Brain imaging is needed to tell them apart, and it matters: a drug that dissolves clots could worsen a bleed.
 
 ## From falling flow to dying cells
 
@@ -70,7 +70,7 @@ Flow is measured as volume of blood per mass of tissue and time. A typical value
 3. **Near 20 units, neurons fall silent.** Signals cost energy, and the cortex stops producing them. The cells are alive but the function is gone.
 4. **Near 10 units, the pumps stop.** Without ATP, sodium and water enter, potassium leaves and the cells swell. This is the sequence described under [cell injury](../../pathology/cell-injury/cell-injury-and-death.md).
 
-At this last stage neurons add a danger of their own. As the membrane depolarises, they release the transmitter **glutamate**, and less of it is cleared. It opens NMDA receptors on neighbouring cells, calcium pours in, and enzymes begin to digest the cell. This is **excitotoxicity**. Free radicals, inflammation and a leaking blood–brain barrier follow over hours and days.
+Neurons add a danger of their own, which begins already near 20 units and becomes massive when the pumps fail. As the membrane depolarises, they release the transmitter **glutamate**, and less of it is cleared. It opens NMDA receptors on neighbouring cells, calcium pours in, and enzymes begin to digest the cell. This is **excitotoxicity**. Free radicals, inflammation and a leaking blood–brain barrier follow over hours and days.
 
 ## Core and penumbra
 
@@ -125,12 +125,12 @@ Remember that each hemisphere serves the opposite side of the body, and that the
 
 | Artery | Main territory | Typical loss |
 |---|---|---|
-| **Middle cerebral** | side of the frontal, parietal and temporal lobes; deep nuclei | weakness and numbness of the opposite face and arm more than leg; *aphasia*, usually if the left side is hit; *neglect* of the opposite side, more often if the right side is hit |
+| **Middle cerebral** | side of the frontal, parietal and temporal lobes; deep nuclei | weakness and numbness of the opposite face and arm more than leg; *aphasia*, usually if the left side is hit; *neglect* of the opposite side, about twice as often if the right side is hit |
 | **Anterior cerebral** | inner surface and upper rim of the frontal and parietal lobes | weakness of the opposite leg |
 | **Posterior cerebral** | occipital lobe, lower temporal lobe, thalamus | loss of the opposite half of the visual field; trouble recognising or reading |
-| **Vertebral and basilar** | brainstem, cerebellum | vertigo, unsteadiness, double vision; signs on one side of the face and the other side of the body; coma if the basilar artery closes |
+| **Vertebral and basilar** | brainstem, cerebellum | vertigo, unsteadiness, double vision; signs on one side of the face and the other side of the body; often coma if the basilar artery closes |
 
-*Why face and arm?* The middle cerebral artery covers the side of the hemisphere, where they are mapped. In 926 people with infarcts in its territory, many of them small, 71 % had facial weakness, 59 % weakness of the limbs on one side and 27 % aphasia. In a small study, 23 of 31 people examined long after a posterior cerebral stroke had a visual field defect.
+*Why face and arm?* The middle cerebral artery covers the side of the hemisphere, where they are mapped. In 926 people with infarcts in its territory, many of them small and none caused by a clot from the heart, 71 % had facial weakness, 59 % weakness of the limbs on one side and 27 % aphasia. In a small study, 23 of 31 people examined long after a posterior cerebral stroke had a visual field defect.
 
 At the borders between territories, tissue is far from every supply. When pressure falls or a neck artery is narrow, these **watershed** zones suffer first.
 

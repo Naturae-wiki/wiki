@@ -28,7 +28,7 @@ These are the **cytotoxic T lymphocytes**, or CTLs, most of which carry the co-r
 
 The receptor of a CTL reads a peptide held by an **MHC class I** molecule. As described in [antigen processing and presentation](../antigen-presentation/antigen-processing-and-presentation.md), class I molecules carry samples of the proteins made *inside* a cell, and nearly every cell with a nucleus displays them. An infected cell thus reports its own infection. Tumour cells can do so too, when a mutation has altered one of their proteins.
 
-CD8 binds class I beside the peptide and strengthens the signal. Very little is needed: as few as about three matching complexes on a target have been estimated to be enough to trigger killing.
+CD8 binds class I beside the peptide and strengthens the signal. Very little is needed: as few as about three matching complexes on a target were enough to trigger killing in one study that counted single molecules, with T cells from mice.
 
 ## From naive cell to killer
 
@@ -44,19 +44,19 @@ The activated cell divides many times and fills with **lytic granules**, which i
 ![Left: section through the contact between a cytotoxic T cell, above, and an infected cell, below. The T cell receptor and CD8 meet a peptide on MHC class I. Granules move to the contact and release their contents into the gap; perforin forms a pore in the membrane of the infected cell, granzyme B enters and acts on caspase 3 and the mitochondrion, leading to apoptosis. At the side, FasL on the T cell binds Fas, which leads through caspase 8 to apoptosis. Right: damage against time with a half-life of 57 minutes. With a hit every 18 minutes it passes the invented limit of 2.2 at the third hit; with a hit every 60 minutes it stays below 1.9 in the four hits shown.](../../../figures/immunology/adaptive-immunity/cytotoxic-killing.svg)
 
 1. **Contact.** Receptor and adhesion molecules gather in an *immunological synapse*. A ring of adhesion molecules such as LFA-1 surrounds the centre.
-2. **Aiming.** The organising centre of the microtubules swings round to face the target, and the granules travel along the microtubules to the synapse. The weapon is pointed before it is fired.
+2. **Aiming.** The organising centre of the microtubules swings round to face the target, and the granules travel along the microtubules to the synapse. This was long thought to be a condition for firing. In human CTLs, however, some granules were seen to be released within the first minute, before the centre had turned, and killing continued when the turning was blocked.
 3. **Release.** Calcium rises, the granules fuse with the membrane, and their contents enter the narrow gap between the cells.
 4. **Opening.** **Perforin** binds to the membrane of the target, and many copies join into a ring-shaped pore.
 5. **Entry.** **Granzymes**, enzymes that cut proteins, pass into the target. They enter through pores in the outer membrane or, by another account, after being taken up in vesicles that perforin then opens.
 6. **Execution.** Granzyme B cuts and activates **caspase 3**, and cuts **Bid**, a protein that makes the mitochondria leaky. Both lead to *apoptosis*, a death in which the cell is packaged for removal and spills little.
 
-A second route needs no granules. The CTL displays **FasL**, which binds the death receptor **Fas** on the target and activates **caspase 8**. This route is generally slower. It also helps to remove activated lymphocytes that are no longer needed.
+A second route needs no granules. The CTL displays **FasL**, which binds the death receptor **Fas** on the target and activates **caspase 8**. This route is usually described as slower. It also helps to remove activated lymphocytes that are no longer needed.
 
 CTLs release interferon gamma and tumour necrosis factor as well. Interferon gamma makes the neighbouring cells display more MHC and resist viruses, so the effect of a CTL is wider than its list of victims.
 
 ## Why the killer survives
 
-The contents of the granules are released against the CTL's own membrane too. Several protections have been described. In the granule the acid pH keeps perforin inactive. After fusion, the enzyme **cathepsin B**, now on the surface of the CTL, can cut perforin that lands there. The membrane of the CTL at the synapse is also tightly packed and hard for perforin to enter. Finally, CTLs contain **serpins** that block granzyme B. No single one of these seems to be indispensable.
+The contents of the granules reach the CTL's own membrane too. Several protections have been described. In the granule the acid pH keeps perforin inactive. After fusion, the enzyme **cathepsin B**, now on the surface of the CTL, can cut perforin that lands there. The membrane of the CTL at the synapse is also tightly packed and hard for perforin to enter. Finally, CTLs contain **serpins** that block granzyme B. No single one of these seems to be indispensable.
 
 ## Worked example: hits that add up
 
@@ -88,7 +88,7 @@ Hits every 18 min kill at the third, every 30 min at the fourth. Hits every hour
 
 **Checks.** If $\tau \gg h$, then $r \to 0$ and $D = 1$: every hit starts afresh. If there is no repair, $r = 1$ and $D_n = n$: hits simply add, and even rare ones kill in the end.
 
-The lesson is cooperation. One CTL that returns once an hour fails in this model, while three that strike the same cell within the hour succeed. The same films indeed showed that most kills followed contacts with several CTLs. Killing in tissue is therefore sensitive to the *density* of CTLs, not just to their quality.
+The lesson is cooperation. One CTL that returns once an hour fails in this model, while three that strike the same cell at intervals of 20 min succeed ($D_3 = 2.40$). The same films indeed showed that most kills followed contacts with several CTLs. Killing in tissue is therefore sensitive to the *density* of CTLs, not just to their quality.
 
 ## When killing fails
 

@@ -68,9 +68,9 @@ $$
 F = -\kappa x ,
 $$
 
-with $\kappa$ the **trap stiffness**, in $\mathrm{pN/nm}$. For a bead of $2\unit{\mu m}$ in one published experiment $\kappa = 0.118\unit{pN/nm}$. The spring was close to linear up to about $450\unit{nm}$, which corresponds to some $50\unit{pN}$.
+with $\kappa$ the **trap stiffness**, in $\mathrm{pN/nm}$. For a bead of $2\unit{\mu m}$ in one published experiment $\kappa = 0.118\unit{pN/nm}$. For a bead of this size the authors computed that the force is roughly linear up to about $450\unit{nm}$ from the centre. Even there the stiffness varies somewhat, so the spring is an approximation.
 
-The bead moves in water, where friction dominates. Its Stokes drag coefficient is $\gamma = 6\pi\eta a$, with $\eta$ the viscosity. For $a = 0.5\unit{\mu m}$ and $\eta = 0.89\unit{mPa\,s}$, $\gamma = 8.4\times10^{-9}\unit{kg/s}$. Inertia is lost in $m_\text{bead}/\gamma\approx 0.1\unit{\mu s}$, so mass can be dropped and
+The bead moves in water, where friction dominates. Its Stokes drag coefficient is $\gamma = 6\pi\eta a$, with $\eta$ the viscosity. For $a = 0.5\unit{\mu m}$ and $\eta = 0.89\unit{mPa\,s}$, $\gamma = 8.4\times10^{-9}\unit{kg/s}$. Inertia is lost in $m_\text{bead}/\gamma\approx 0.07\unit{\mu s}$, so mass can be dropped and
 
 $$
 \gamma\dot x + \kappa x = \xi(t),

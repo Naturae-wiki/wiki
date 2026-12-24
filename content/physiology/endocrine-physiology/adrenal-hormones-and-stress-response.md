@@ -31,6 +31,11 @@ references:
     url: "https://doi.org/10.1080/10253890.2018.1470238"
     license: "CC-BY-4.0"
     note: "ACTH and cortisol, occupancy of the two receptors at rest and in stress, fast and slow feedback, daily rhythm."
+  - title: "Adrenal fatigue does not exist: a systematic review"
+    author: "F. A. Cadegiani, C. E. Kater"
+    url: "https://doi.org/10.1186/s12902-016-0128-4"
+    license: "CC-BY-4.0"
+    note: "Abstract read: 58 studies of cortisol and fatigue, conflicting results, no substantiation of adrenal fatigue as a medical condition."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -41,7 +46,7 @@ It helps to think of three time scales. Adrenaline acts in *seconds*: it spends 
 
 ## Who makes what
 
-![Left: the adrenal gland as a strip from outside to centre. Under the capsule the glomerulosa makes aldosterone, driven by angiotensin II and potassium; the fasciculata makes cortisol and the reticularis makes androgens such as DHEA, both driven by ACTH; the medulla makes adrenaline and noradrenaline, driven by sympathetic nerves. Right: a model of a 10-minute stress. Adrenaline rises at once and is gone within about 20 minutes of the end; cortisol starts later, peaks at 35 minutes and is still a third of its peak after two hours.](../../../figures/physiology/endocrine-physiology/adrenal-layers-and-two-waves.svg)
+![Left: the adrenal gland as a strip from outside to centre. Under the capsule the glomerulosa makes aldosterone, driven by angiotensin II and potassium; the fasciculata makes cortisol and the reticularis makes androgens such as DHEA, both driven by ACTH; the medulla makes adrenaline and noradrenaline, driven by sympathetic nerves. Right: a model of a 10-minute stress. Adrenaline rises at once and is gone within about 20 minutes of the end; cortisol starts later, peaks at 35 minutes and is still at 37 percent of its peak after two hours.](../../../figures/physiology/endocrine-physiology/adrenal-layers-and-two-waves.svg)
 
 The three zones of the cortex start from the same raw material and share most of their enzymes. They differ in the last steps.
 
@@ -53,11 +58,11 @@ The three zones of the cortex start from the same raw material and share most of
 
 The arrangement explains the commonest form of *congenital adrenal hyperplasia*. The enzyme 21-hydroxylase, needed for both cortisol and aldosterone, is defective. Cortisol falls, [feedback](hypothalamic-pituitary-axis.md) weakens, ACTH rises and enlarges the gland, and the blocked precursors spill over into androgens.
 
-The **medulla** starts from the amino acid tyrosine and makes dopamine, then noradrenaline, then adrenaline. About $80\,\%$ of its output is adrenaline. The last enzyme is induced by cortisol, which reaches the medulla in blood that has first passed through the cortex: here the two glands do cooperate. Release is not hormonal but nervous. Sympathetic fibres excite the cells, calcium enters, and granules empty within seconds.
+The **medulla** starts from the amino acid tyrosine and makes dopamine, then noradrenaline, then adrenaline. About $80\,\%$ of its output is adrenaline. The last enzyme is induced by cortisol, which reaches the medulla in blood that has first passed through the cortex: here the two glands do cooperate. Release is controlled mainly by nerves, not by a pituitary hormone. Sympathetic fibres excite the cells, calcium enters, and granules empty within seconds.
 
 ## Cortisol: the long view
 
-Cortisol is under the [hypothalamic–pituitary axis](hypothalamic-pituitary-axis.md): CRH, then ACTH, then cortisol, which inhibits both. It is highest in the early morning and lowest late in the evening. Its receptor is found in nearly every cell, and most of its actions go through genes.
+Cortisol is under the [hypothalamic–pituitary axis](hypothalamic-pituitary-axis.md): CRH, then ACTH, then cortisol, which inhibits both. In people who sleep at night it is highest in the early morning and lowest around midnight. Its receptor is found in nearly every cell, and most of its actions go through genes.
 
 - **Fuel.** Protein is broken down in muscle, fat is released, and the liver makes new glucose from the products. Blood glucose rises.
 - **Circulation.** Vessels and heart respond fully to adrenaline and noradrenaline only when some cortisol is present. This is called a *permissive* effect: cortisol does not itself give the order, but without it the order is poorly heard.
@@ -68,7 +73,7 @@ Cortisol is under the [hypothalamic–pituitary axis](hypothalamic-pituitary-axi
 
 Aldosterone acts on the last parts of the kidney tubule. It increases the reabsorption of sodium and the excretion of potassium and hydrogen ions. Water follows sodium, so the volume of the blood is maintained.
 
-Its two controllers match its two effects. **Angiotensin II** signals that the kidney is short of blood flow or salt. **Potassium** acts directly, and with remarkable sensitivity. At rest the membrane of a glomerulosa cell lets through hardly anything but potassium, so its voltage follows the potassium equilibrium. A slight rise of potassium outside depolarises it, voltage-gated calcium channels open, and calcium starts the synthesis. ACTH has only a minor part. For this reason, disease of the pituitary usually spares aldosterone, whereas destruction of the cortex removes it.
+Its two controllers match its two effects. **Angiotensin II** signals that the kidney is short of blood flow or salt. **Potassium** acts directly, and with remarkable sensitivity. At rest the membrane of a glomerulosa cell lets through hardly anything but potassium, so its voltage follows the potassium equilibrium. A slight rise of potassium outside depolarises it, voltage-gated calcium channels open, and calcium starts the synthesis. ACTH stimulates it too, but has a smaller part in its long-term control. For this reason, disease of the pituitary usually spares aldosterone, whereas destruction of the cortex removes it.
 
 ## The stress response in order
 
@@ -100,7 +105,7 @@ The value inside the cell has cancelled. A change of only $1\unit{mmol/L}$ shift
 |---|---|---|---|
 | primary insufficiency (*Addison's disease*) | low | high | low |
 | secondary insufficiency (pituitary) | low | low or not raised | mostly kept |
-| *Cushing's syndrome* from a pituitary tumour | high | high or not lowered | usually normal |
+| *Cushing's syndrome* from a pituitary tumour | high | high or not lowered | normal or low |
 | primary aldosteronism (*Conn's syndrome*) | normal | normal | high, with low renin |
 
 In primary insufficiency salt and water are lost, potassium rises and blood pressure falls. An illness that a healthy person would withstand can then become an emergency, because the expected rise of cortisol cannot happen.
@@ -109,7 +114,7 @@ In primary insufficiency salt and water are lost, potassium rises and blood pres
 
 - **"Cortisol is the stress hormone, so it is harmful."** Its absence is more quickly dangerous than its excess. Harm comes from levels that stay high or lose their rhythm.
 - **"Adrenaline comes only in danger."** Standing up, exercise and a falling blood glucose release it too.
-- **"The gland gets tired after long stress."** The picture of a worn-out adrenal should not be confused with adrenal insufficiency, a measurable disease with definite causes.
+- **"The gland gets tired after long stress."** The picture of a worn-out adrenal has no good support: a systematic review of 58 studies of cortisol and fatigue found conflicting results and no proof that "adrenal fatigue" is a disease. Adrenal insufficiency is something else, a measurable disease with definite causes.
 - **"A single cortisol value tells how stressed someone is."** The value depends on the hour, on pulses and on carrier protein.
 - The curves in the figure are a model with assumed half-lives ($2\unit{min}$ for adrenaline, $60\unit{min}$ for cortisol). They show order, not amounts. The equal-binding calculation is also an idealisation.
 

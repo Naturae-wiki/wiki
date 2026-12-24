@@ -1,5 +1,6 @@
-Opened: Hölzen 2024, Cochrane & Shyng 2019 (introduction), Martinez 2021, Lotosky 2025, Bergman 2022 (CC BY 4.0). Order of defences and the 3.9/3.0 mmol/L levels from Hölzen. Blood content 4 g, fasting range and 7.8 follow the page on homeostasis.
-Resting use of 2 mg/kg/min: from van Albada 2023 (PMC10471981: children 6-7 mg/kg/min, about 3 times adults). Its licence could not be confirmed, so it is not a reference.
-ASSUMED: glucose space 14 L (0.2 L/kg) and hence about 12 g; the 10 % shortfall is an illustration. The figure is a minimal model with my own parameters (p1 0.02/min, p2 0.05/min, insulin effect 0.022, absorption time 25 min), not a fit; peaks 7.8 and 13.1 come from the script.
-No open source found for the size of the liver glycogen store or the share of gluconeogenesis: no figure is given.
-Not verified in a source this session: absence of glucose-6-phosphatase in muscle (only the enzyme's role in export, abstract of Adeva-Andany 2016), kidney's share, glucagon's weak effect on human fat, insulin-independent uptake by working muscle and red cells.
+Independent fact-check. Licences (all CC BY 4.0), titles and authors confirmed for the five references. Hölzen read in full; the other four searched for the claims used.
+Checked in sources: insulin falls first, levels 3.9 and 3.0 mmol/L, growth hormone from 3.7 (Hölzen); glucagon and adrenaline from 3.8, autonomic symptoms from 3.2, cognitive decline from 2.7 mmol/L in 10 volunteers (Mitrakou 1991, abstract, 10.1152/ajpendo.1991.260.1.E67); KATP chain; islet inhibition of glucagon; AKT and glycogen enzymes; portal route. 4 g in blood at 70 kg (Wasserman 2009, abstract). Kidney about 25 % of release (Buczkowska 2004, abstract; Cano 2002). Glucagon has little effect on human fat at usual levels (Gravholt 2001, Pereira 2020, abstracts).
+Recomputed: 29 min, about 86 min, 84 g, 7 %/h, 1.5 mmol/L.
+ASSUMED: glucose space 14 L; 10 % shortfall; the model in the figure (own parameters, not a fit).
+Writer's source, not reopened: 2 mg/kg/min (van Albada 2023, PMC10471981).
+Not checked in a source: missing glucose-6-phosphatase in muscle, insulin-independent uptake by working muscle and red cells, cortisol acting over hours (Hölzen calls its role unclear).

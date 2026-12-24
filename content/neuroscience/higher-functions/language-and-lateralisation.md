@@ -25,7 +25,7 @@ references:
     license: "CC-BY-4.0"
     note: "Naming and matching across the midline after section of the corpus callosum, abilities of each hemisphere, what remains unified."
 ---
-The two halves of the brain look almost like mirror images. Yet an injury to the left half often leaves a person struggling to speak, while the same injury on the right usually does not. Language was the first mental ability to be traced to a part of the brain, and it is still the clearest case of **lateralisation**: a function that relies more on one hemisphere than on the other.
+The two halves of the brain look almost like mirror images. Yet an injury to the left half often leaves a person struggling to speak, while the same injury on the right usually does not. Language was one of the first mental abilities to be traced to a part of the brain, and it is still the clearest case of **lateralisation**: a function that relies more on one hemisphere than on the other.
 
 The words "more on" matter. Lateralisation is a matter of degree, it varies between people, and it does not split the mind into two characters.
 
@@ -98,7 +98,7 @@ In one study $297$ healthy people produced sentences silently in a scanner. Left
 
 ## What the right hemisphere does
 
-The right side is not silent. It contributes to the *melody* of speech, which carries irony and mood, and to following a story or a joke. It has advantages of its own: in many people it leads in recognising faces, in judging spatial relations and in directing attention. Severe neglect of one half of space follows damage on the right far more often than on the left.
+The right side is not silent. It contributes to the *melody* of speech, which carries irony and mood, and to following a story or a joke. It has advantages of its own: in many people it leads in recognising faces, in judging spatial relations and in directing attention. After a stroke, neglect of one half of space is about twice as common with damage on the right as on the left (38 % against 18 % in a systematic review).
 
 ## When the bridge is cut
 
@@ -119,7 +119,7 @@ When the left hemisphere is damaged around the time of birth, language often dev
 - **"Aphasia is a problem of the mouth or the ears."** Signers can have it too, with similar lesions on the left. Slurred speech from weak muscles is a different thing, *dysarthria*.
 - **"Broca's area produces speech."** Damage limited to it often causes only a passing disturbance.
 - **"Left-handers have language on the right."** About one in fifteen did in the study above.
-- **Limits.** Textbook types of aphasia are often mixed. A scan shows which regions take part, not which are indispensable. Three groups are drawn on a scale that is in fact continuous.
+- **Limits.** Textbook types of aphasia are often mixed. A scan shows which regions take part, not which are indispensable. The three groups come from a statistical model of a continuous index, and other rules for the borders give other shares: when the same study simply split the scale at zero, 94 % of right-handers and 84 % of left-handers counted as typical.
 
 ## Place in the wiki
 

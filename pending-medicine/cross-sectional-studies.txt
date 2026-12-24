@@ -1,4 +1,7 @@
-Opened: STROBE explanation (Box 1 text on cross-sectional studies, items 12d, 13, participation) and Fonseca Martinez et al. 2017 (full text, CC BY 4.0): PR vs OR, 31 of 47 articles with prevalence above 10 % using risk language.
-Derived here: POR = IRR x D1/D0 from the steady-state relation P/(1-P) = I D already proved on incidence-and-prevalence.
-Invented and labelled: the skin-condition survey, durations 18 and 6 months in the figure, the town/country sampling example (obvious illustration). Recomputed by script: PR 2.0, POR 2.25, standard error 0.0075.
-Not verified in an opened source: the name "prevalence-incidence bias" is confirmed in Khosravi & Mansournia 2019 but not its details; age versus year of birth, and examples such as joint pain and exercise, are textbook illustrations, not findings.
+Independent check. Full text searched claim by claim: STROBE explanation (10.1371/journal.pmed.0040297) and Martinez 2017 (10.3389/fvets.2017.00193), both CC BY 4.0, authors confirmed.
+Confirmed: definition, time order sometimes clear, non-participation; a wrongly addressed letter "will probably not introduce bias" (page softened to match); 31 of the 47 articles with prevalence above 10 % read odds ratios as risks.
+Recomputed: PR 2.0, PD 0.10, POR 2.25, IRR 1.125 and 4.5, standard error 0.0075, interval 11.5-14.5 %, town/country 11 against 15 %, 82 % chance of no case in 2000 at 1 in 10 000, averages 4.5 and 1.5 in the figure. POR = IRR x D1/D0 follows from P/(1-P) = I D.
+Changed: survey "the best design" to "a natural design".
+Invented and labelled: skin-condition survey, durations 18 and 6 months. Town/country, joint pain and height examples are illustrations.
+Figure looked at: 5 and 2 episodes cross the line, as stated.
+Not checked in a source: the name "prevalence-incidence bias" (read by the writer in Khosravi and Mansournia 2019), age against year of birth (textbook).

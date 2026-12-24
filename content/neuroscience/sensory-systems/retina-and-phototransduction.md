@@ -20,7 +20,7 @@ references:
     author: "Wikipedia contributors"
     url: "https://en.wikipedia.org/wiki/Visual_system"
     license: "CC-BY-SA-4.0"
-    note: "Numbers of rods, cones and optic nerve axons, change of retinal from cis to trans, three cone types, photosensitive ganglion cells."
+    note: "Higher, often quoted numbers of rods and cones, number of optic nerve axons, change of retinal from cis to trans, three cone types, photosensitive ganglion cells."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -33,9 +33,9 @@ The basic chain has three neurons, described first because everything else modif
 
 **photoreceptor → bipolar cell → ganglion cell → brain.**
 
-- **Photoreceptors** are the receptor cells. A human eye has about 120 million **rods**, which work in dim light, and 6 to 7 million **cones**, which work in daylight and give colour and fine detail.
+- **Photoreceptors** are the receptor cells. **Rods** work in dim light; **cones** work in daylight and give colour and fine detail. Counts in eight human retinas (C. A. Curcio and colleagues, 1990) averaged 92 million rods and 4.6 million cones. Higher figures, 120 million and 6 to 7 million, are often quoted.
 - **Bipolar cells** carry the signal across the retina.
-- **Ganglion cells** are the output. Their axons, about 1.2 million per eye, form the optic nerve.
+- **Ganglion cells** are the output. Their axons, about 1.2 million per eye with wide differences between people, form the optic nerve.
 
 Two further classes work sideways. **Horizontal cells** connect photoreceptors with their neighbours, and **amacrine cells** act where bipolar cells meet ganglion cells. Both are mainly inhibitory.
 
@@ -72,9 +72,9 @@ Both use the same scheme, with different settings. Recordings from monkey photor
 | Integration time | $275\unit{ms}$ | $49\unit{ms}$ |
 | Flash giving half the maximum response | $16$ photons per $\mathrm{\mu m^2}$ | $1744$ photons per $\mathrm{\mu m^2}$ |
 
-Rods are slow and sensitive, cones fast and insensitive. In daylight rods are saturated: nearly all their channels are closed and they have nothing left to report.
+Rods are slow and sensitive, cones fast and insensitive. In bright light rods saturate: nearly all their channels are closed and they have little left to report. The limit is not sharp, and in mice rods recover some of their response during long exposure to daylight levels.
 
-**Colour** needs more than one kind of cone. Humans have three, most sensitive to short, medium and long wavelengths. A single photoreceptor cannot tell a dim light at its favourite wavelength from a bright one at a poorer wavelength, since either can close the same number of channels. Only by *comparing* types can the retina separate colour from brightness. Rods come in one type, and this is why colours fade at night. Faults in the genes for the cone channel, *CNGA3* or *CNGB3*, cause *achromatopsia*: people with this inherited condition lack working cones and see no colour.
+**Colour** needs more than one kind of cone. Humans have three, most sensitive to short, medium and long wavelengths. A single photoreceptor cannot tell a dim light at its favourite wavelength from a bright one at a poorer wavelength, since either can close the same number of channels. Only by *comparing* types can the retina separate colour from brightness. Rods come in one type, and this is why colours fade at night. Faults in the genes for the cone channel, *CNGA3* or *CNGB3*, cause *achromatopsia*: people with this inherited condition have little or no cone function and see little or no colour.
 
 ### Worked example: what one photon achieves
 
@@ -118,9 +118,9 @@ The light itself steps by $1$ at the edge, and so does the output; but the two u
 
 ## Convergence: sensitivity against detail
 
-On average $126$ million photoreceptors share $1.2$ million axons, about $105$ to one. The average hides two extremes.
+With the counts above, about $97$ million photoreceptors share $1.2$ million axons, about $80$ to one (the higher figures would give about $105$). The average hides two extremes.
 
-- **At the fovea** a cone can have a private line: one cone, one *midget* bipolar cell, one midget ganglion cell. Detail is preserved.
+- **At the fovea** a cone can have a private line: one cone, one *midget* bipolar cell, one midget ganglion cell, with separate lines for ON and OFF. Detail is preserved.
 - **In the periphery** many receptors feed one ganglion cell. Weak signals add up, at the cost of position.
 
 Rods also take a different route: their own type of bipolar cell passes the signal to an amacrine cell (*AII*), which hands it to the cone bipolar cells. Night vision thus borrows the day circuits. The price is familiar: a faint star is easier to notice slightly to one side of the gaze, where there are rods.
@@ -134,7 +134,7 @@ A small population of ganglion cells contains its own pigment, *melanopsin*, and
 - **"Rods are for the edge of the image, cones for the centre."** That describes where they are common. What differs in function is sensitivity and speed.
 - **"The three cones see blue, green and red."** Each responds to a broad band. The names mark the most effective wavelengths, not the only ones.
 - **"The retina is a passive film."** There are many types of ganglion cell, each reporting a different feature, such as contrast, colour or motion.
-- The photocurrent values come from isolated monkey cells and vary between cells and methods. The edge model has one dimension, one weight and no time course.
+- The photocurrent values come from monkeys and vary between cells and methods. The edge model has one dimension, one weight and no time course.
 
 ## Place in the wiki
 

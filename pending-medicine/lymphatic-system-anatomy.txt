@@ -1,5 +1,8 @@
-Sources opened: Wikipedia "Lymphatic system"; two CC BY papers through PubMed (thoracic duct meta-analysis; pleural lymphatics review). Also read, not openly licensed, so not listed: PMC4267889 (lymph transport), PMC6464380 (node), PMC6495537 (spleen).
-Meta-analysis numbers: cisterna 55 % (CI 27-83), ending at the venous angle 45 % (CI 26-66), jugular 24 %, subclavian 16 %; single 78 %, two 14 %, three or more 9 %; mean diameter CT 3.79 mm, MRI 3.37, US 1.7, cadaver 5.3. A published comment (10.3390/jcm13195663) says one cadaver series was missed (5 of 12 branched).
-Derived: 2.1 mL/min, 35 mm3/s, 3 mm/s. The example sends all lymph through the thoracic duct, which overestimates a little. Assumed from general knowledge: duct length 40 cm, plasma 3 L, cardiac output 5 L/min.
-NOT checked in an opened source, please check: names of the five trunks, course beside the aorta, B cells in follicles / T cells in paracortex, white pulp around small arteries, "fluid stays" account of lymphoedema.
-The 20/17/3 L split is a rounded textbook estimate; newer work argues that most filtered fluid returns through lymphatics and nodes, the page only says it is an estimate.
+Independent check: Plutecki 2024 (cisterna 55.5 %, CI 27-83; venous angle 45.3 %; jugular 24 %, subclavian 16 %; single ending 78.4 %, two 14 %, three or more 9 %); Solari 2022 (primary valves, filaments, lymphangions); Wikipedia "Lymphatic system" (20/17/3 L, about 800 nodes, 300 in head and neck, thymus, pulp). Node zones and venules: PMC6464380; splenic pulp: PMC6495537 (neither listed, licence not confirmed).
+Note: Wikipedia puts immature T cells in the node cortex; the page follows PMC6464380 (B cells in follicles, T cells in the paracortex).
+Changed: direct return of most filtered fluid is now called the classical account and marked as debated.
+Recomputed: 2.1 mL/min, ratio 2400, 3 mm/s, 130 s.
+Assumed: duct length 40 cm, plasma 3 L, cardiac output 5 L/min.
+Diameter by method: CT mean 3.79 mm seen in Plutecki; its ultrasound and cadaver values are single, unpooled results.
+NOT verified by the checker: names of the five trunks, course beside the aorta, meningeal lymphatics (textbook).
+All listed licences confirmed with get_copyright_status (Wikipedia: CC BY-SA). Figure rendered and looked at.

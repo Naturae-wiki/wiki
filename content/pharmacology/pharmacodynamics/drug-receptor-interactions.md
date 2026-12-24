@@ -85,7 +85,7 @@ The number of receptors has dropped out. A tissue with many receptors and one wi
 
 **A gentle curve.** Solve for the concentration: $[\mathrm L] = K_d\,\theta/(1-\theta)$. For 10 % we need $K_d/9$, for 90 % we need $9K_d$. The ratio is $9 \times 9 = 81$. This is why concentrations are usually plotted on a logarithmic axis.
 
-**Selectivity.** Suppose that a drug has $K_d = 1$ nmol/L at receptor A and 100 nmol/L at receptor B (invented values). At 10 nmol/L it occupies 90.9 % of A and 9.1 % of B. At 1000 nmol/L it occupies 99.9 % of A and 90.9 % of B. The drug has not changed, but its selectivity has all but vanished. Selectivity is a window of concentrations and not a fixed property of the molecule.
+**Selectivity.** Suppose that a drug has $K_d = 1$ nmol/L at receptor A and 100 nmol/L at receptor B (invented values). At 10 nmol/L it occupies 90.9 % of A and 9.1 % of B. At 1000 nmol/L it occupies 99.9 % of A and 90.9 % of B. The drug has not changed, nor has the ratio of its two $K_d$ values, but the difference in occupancy has all but vanished. In use, selectivity holds only within a window of concentrations.
 
 ## Worked example: same affinity, different speed
 

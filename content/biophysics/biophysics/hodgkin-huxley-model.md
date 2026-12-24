@@ -19,11 +19,6 @@ references:
     url: "https://doi.org/10.1088/1741-2552/ab131b"
     license: "CC-BY-3.0"
     note: "Base temperature 6.3 degrees C and Q10 of 3 for all rate constants in the original model; thermal block; later refinements."
-  - title: "Improved Hodgkin & Huxley-type model for action potentials in squid"
-    author: "P. J. Stiles, C. G. Gray"
-    url: "https://arxiv.org/abs/1908.05086"
-    license: "CC-BY-4.0"
-    note: "Axon radius 0.238 mm, axial resistivity 35.4 ohm cm and measured speed 21.2 m/s at 18.5 degrees C, quoted from Hodgkin and Huxley; failure of the model for maintained currents."
   - title: "The What and Where of Adding Channel Noise to the Hodgkin-Huxley Equations"
     author: "J. H. Goldwyn, E. Shea-Brown"
     url: "https://doi.org/10.1371/journal.pcbi.1002247"
@@ -112,7 +107,7 @@ $$
 g_\text{Na} = 120(0.960)^3(0.227) = 24.1, \qquad g_\text{K} = 36(0.587)^4 = 4.3\unit{mS/cm^2}.
 $$
 
-The sodium current is $24.1\times(0-50) = -1200\unit{\mu A/cm^2}$, inwards; the potassium current is $4.3\times77 = +330$, outwards. A few milliseconds later the sign of the total has reversed. The impulse is contained in this reversal.
+The sodium current is $24.1\times(0-50) = -1200\unit{\mu A/cm^2}$, inwards; the potassium current is $4.3\times77 = +330$, outwards. About $1.6\unit{ms}$ after the step the total passes through zero and turns outward. The impulse is contained in this reversal.
 
 ## Releasing the clamp
 
@@ -120,7 +115,7 @@ With $V$ free, the time constants decide the order of events. Near rest $\tau_m 
 
 No formula gives $V(t)$; the four equations must be [integrated numerically](../../numerical-analysis/differential-equations/numerical-integration-of-odes.md). For a $0.5\unit{ms}$ pulse the threshold is $13.3\unit{\mu A/cm^2}$. Above it, a pulse $1.5$ times as strong produces a peak of $+39\unit{mV}$, an undershoot to $-76\unit{mV}$, just above $E_\text{K}$, and peak conductances of about $32$ for sodium and $12.6\unit{mS/cm^2}$ for potassium. The page on the *Action potential* shows these curves, with the threshold and the refractory periods.
 
-A steady current gives something new. Below about $6.3\unit{\mu A/cm^2}$ the computed membrane fires at most a few impulses and falls silent. Above it, it fires for as long as the current lasts, and starts at once at about $54$ impulses per second. It cannot fire arbitrarily slowly.
+A steady current gives something new. Below about $6.3\unit{\mu A/cm^2}$ the computed membrane fires at most a few impulses and falls silent. Above it, it fires for as long as the current lasts, and starts at once at a little over $50$ impulses per second. It cannot fire arbitrarily slowly.
 
 ## Propagation: a test with nothing left to adjust
 
@@ -138,7 +133,7 @@ $$
 
 The size of the axon enters only through the combination $a/(2R\theta^2)$. For a given membrane this must take one definite value, so $\theta \propto \sqrt{a/R}$: **an unmyelinated axon four times as thick conducts twice as fast.** This is an advantage of a giant axon.
 
-Take $a = 0.238\unit{mm}$, $R = 35.4\unit{\Omega\,cm}$ and $18.5\unit{^\circ C}$. Temperature enters by multiplying all rates by $\phi = 3^{(T-6.3)/10} = 3.82$, a factor of three per ten degrees. Solving the equation on a computer for this page gives $\theta = 18.8\unit{m/s}$. The speed quoted from the experiment is $21.2\unit{m/s}$. Every constant came from clamped, motionless patches, and the model predicts the speed of a travelling impulse to within about $11\,\%$. With a quarter of the radius the same program gives $9.4\unit{m/s}$, half as much, as the scaling law demands.
+Take $a = 0.238\unit{mm}$, $R = 35.4\unit{\Omega\,cm}$ and $18.5\unit{^\circ C}$. Temperature enters by multiplying all rates by $\phi = 3^{(T-6.3)/10} = 3.82$, a factor of three per ten degrees. Solving the equation on a computer for this page gives $\theta = 18.8\unit{m/s}$. The speed quoted from the experiment is $21.2\unit{m/s}$. The conductances and rates came from clamped axons, in which no impulse travelled, and the model predicts the speed of a travelling impulse to within about $11\,\%$. With a quarter of the radius the same program gives $9.4\unit{m/s}$, half as much, as the scaling law demands.
 
 ## Common mistakes and limits
 
@@ -146,7 +141,7 @@ Take $a = 0.238\unit{mm}$, $R = 35.4\unit{\Omega\,cm}$ and $18.5\unit{^\circ C}$
 - **"$m^3h$ is the conductance of a channel."** It is the *fraction* of channels open. One channel is open or shut; the smooth equations are the limit of very many.
 - **"The sodium that enters just charges the membrane."** The computed inflow at $6.3\unit{^\circ C}$ is $1.4\unit{\mu C/cm^2}$, some $13$ times the minimum $C\,\Delta V$, because potassium leaves at the same time. At $18.5\unit{^\circ C}$ the overlap is shorter and the ratio is $4$.
 - **"The parameters are constants of nature."** They are fits to scattered data from a few axons, and values differ slightly between texts (for example $C = 0.91$).
-- **It is a model of one axon.** Real squid axons under a maintained current often do not fire repeatedly as the equations do. Other neurons need further channels, though usually in the same mathematical form.
+- **It is a model of one axon.** Real squid axons under a maintained current often fire once and fall silent, where the equations fire repeatedly. Other neurons need further channels, though usually in the same mathematical form.
 - **Concentrations are fixed.** There is no pump and no accumulation of ions, so the model cannot describe long activity or lack of energy.
 
 ## Where this leads

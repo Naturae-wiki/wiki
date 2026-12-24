@@ -20,7 +20,7 @@ status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
 ---
-In the United States, life expectancy at birth was 78.4 years in 2023. Nobody waited for the babies of 2023 to die in order to find out. The number was calculated from the deaths of *that one year*, at all ages, by a piece of bookkeeping called a **life table**. Imagine 100 000 newborn babies who go through life under the death rates of 2023: in their first year they die at the rate of infants in 2023, at 40 at the rate of 40-year-olds in 2023, and so on until none is left. Life expectancy is the average age at which these imaginary people die.
+In the United States, life expectancy at birth was 78.4 years in 2023. Nobody waited for the babies of 2023 to die in order to find out. The number was calculated from the deaths and the population of *that one year*, at all ages, by a piece of bookkeeping called a **life table**. Imagine 100 000 newborn babies who go through life under the death rates of 2023: in their first year they die at the rate of infants in 2023, at 40 at the rate of 40-year-olds in 2023, and so on until none is left. Life expectancy is the average age at which these imaginary people die.
 
 ## From death rates to probabilities of dying
 
@@ -44,7 +44,7 @@ $$
 q_x = \frac{n\,m_x}{1 + n\,(1-a)\,m_x} .
 $$
 
-**Checks.** $m_x$ has dimension $[T]^{-1}$ and $n$ has dimension $[T]$, so $q_x$ is a pure number. When $n\,m_x$ is small, $q_x \approx n\,m_x$: risk is rate times time, as for any [incidence rate](../disease-frequency/incidence-rate-and-person-time.md). If deaths are spread evenly, $a = \tfrac12$. In the first year of life most deaths fall in the first weeks, so $a$ is much smaller.
+**Checks.** $m_x$ has dimension $[T]^{-1}$ and $n$ has dimension $[T]$, so $q_x$ is a pure number. When $n\,m_x$ is small, $q_x \approx n\,m_x$: risk is rate times time, as for any [incidence rate](../disease-frequency/incidence-rate-and-person-time.md). If deaths are spread evenly, $a = \tfrac12$. In the first year of life deaths crowd towards the beginning, so $a$ is much smaller.
 
 ## Building the table
 
@@ -111,11 +111,11 @@ The difference explains sudden jumps. Life expectancy in the United States rose 
 
 **Comparing deaths instead of using a table.** The average age of the people who died this year depends on how many old people the population contains. Life expectancy does not depend on the age structure, which is why it can be compared between countries without choosing a standard population, unlike rates treated by *age standardisation*.
 
-**Quoting $e_0$ to an adult.** In Ontario, a study found $e_{20} = 62.2$ years, an expected age at death of 82, for the general population. At any age the relevant figure is $e_x$ and not $e_0 - x$.
+**Quoting $e_0$ to an adult.** In Ontario, a study of the years 2005 to 2012 found $e_{20} = 62.2$ years, an expected age at death of 82, for the general population. At any age the relevant figure is $e_x$ and not $e_0 - x$.
 
 **Reading it as a personal forecast.** It is a mean over people whose health and circumstances differ. In the United States in 2023 it was 81.1 years for females and 75.8 for males, and other groups differ too.
 
-**Opening the last group too early.** In the same Ontario data, for people living with HIV, replacing the detailed older ages by a single group "55 and over" raised the estimate at age 20 from 47.5 to 58.6 years. The members of that broad group were younger than those of the general population over 55, so their death rate was too low to represent old age.
+**Opening the last group too early.** In the same Ontario data, for people who had entered care for HIV, replacing the detailed older ages by a single group "55 and over" raised the estimate at age 20 from 47.5 to 58.6 years. The members of that broad group were younger than those of the general population over 55, so their death rate was too low to represent old age.
 
 **Small populations.** With few deaths the $m_x$, and all that follows from them, are uncertain, and a confidence interval is needed.
 

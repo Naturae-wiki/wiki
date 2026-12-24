@@ -33,7 +33,7 @@ A car runs away for one of two reasons: the accelerator is jammed down, or the b
 - An **oncogene** is the altered version, with a **gain of function**. It acts when, or as strongly as, it should not.
 - A **tumour suppressor gene** is one whose product holds growth back or protects the genome. Cancer is favoured by its **loss of function**.
 
-Every cell has two copies, or **alleles**, of most genes. A jammed accelerator works even if a second, sound one sits beside it, so one altered allele is enough: at the level of the cell, an oncogene is *dominant*. If one brake fails, the other still stops the car, so as a rule both alleles must be lost: at the level of the cell, a tumour suppressor is *recessive*.
+Most cells of the body have two copies, or **alleles**, of most genes. A jammed accelerator works even if a second, sound one sits beside it, so one altered allele is enough: at the level of the cell, an oncogene is *dominant*. If one brake fails, the other still stops the car, so as a rule both alleles must be lost: at the level of the cell, a tumour suppressor is *recessive*.
 
 ![Above left, oncogene: a cell with two working copies receives one hit, one copy is stuck on, and the signal is always on. Above right, tumour suppressor: after the first hit the brake still holds, after the second there is no brake. Below left, retinoblastoma: if the first hit is inherited every cell carries it, one more hit is enough and several tumours arise early; without an inherited hit both must fall in one cell line, and there is almost always one tumour, later. Below right, bars for carriers of the inherited hit, calculated for a mean of 3 tumours: 5 % no tumour, 35 % one eye, 60 % both eyes.](../../../figures/pathology/neoplasia/one-hit-two-hits.svg)
 
@@ -51,11 +51,11 @@ Every cell has two copies, or **alleles**, of most genes. A jammed accelerator w
 2. RAS passes the message to a chain of kinases (RAF, MEK, ERK), which carries it to the nucleus.
 3. RAS cuts its GTP to GDP, helped by proteins called GAPs, and is off again.
 
-The common mutations block step 3. The switch stays on, and the cell behaves as though the growth factor were always present. One of the GAPs, neurofibromin, is itself the product of a tumour suppressor gene, *NF1*: losing the helper and jamming the switch have similar effects. RAS genes are mutated in about a quarter of human cancers.
+The common mutations block step 3. The switch stays on, and the cell behaves as though the growth factor were always present. One of the GAPs, neurofibromin, is itself the product of a tumour suppressor gene, *NF1*: losing the helper and jamming the switch have similar effects. RAS genes are mutated in about a fifth of human cancers; one survey of the large databases puts the figure at 19 %.
 
 ## Two brakes: RB and p53
 
-**RB** guards the entry to DNA replication. In a resting cell it holds the transcription factors called **E2F**, and the genes for copying DNA stay silent. When growth signals arrive, cyclin-dependent kinases 4 and 6 attach phosphate to RB, which lets E2F go. Without RB, E2F is always free, and the cell enters replication without waiting for a signal.
+**RB** guards the entry to DNA replication. In a resting cell it holds the transcription factors called **E2F**, and the genes for copying DNA stay silent. When growth signals arrive, cyclin-dependent kinases 4 and 6 attach phosphate to RB, which lets E2F go. Without RB this hold is lost, and the cell can enter replication without waiting for a signal.
 
 **p53** answers to damage. Normally the protein MDM2 has it destroyed as fast as it is made. Broken DNA and other stresses stabilise it. It then switches on genes that stop the cycle, so that repair can take place, or that lead to permanent arrest or to [apoptosis](../cell-injury/apoptosis.md). *TP53* is altered in some 40 to 50 % of human cancers, depending on the collection of tumours studied. A tumour can also disable p53 without touching its gene, by making too much MDM2.
 
@@ -85,7 +85,7 @@ $$
 N\,(3\times10^{-7})^2 = 9\times10^{-7},
 $$
 
-about 1 child in a million. The true figure for the non-hereditary form is near 1 in 20 000 to 35 000, some forty times higher. The simple sum omits that a cell hit early multiplies, and all its descendants need only one more hit. But it makes the main point: two separate tumours in a child without the inherited hit are most improbable, so several tumours suggest that the first hit was present from the start.
+about 1 child in a million. The true figure for the non-hereditary form is near 1 in 20 000 to 35 000, some 30 to 50 times higher. The simple sum omits that a cell hit early multiplies, and all its descendants need only one more hit. But it makes the main point: two separate tumours in a child without the inherited hit are most improbable, so several tumours suggest that the first hit was present from the start.
 
 The example also resolves a paradox. *RB1* is recessive in the cell, yet the disease is passed on as a dominant trait, to half the children on average. With so many cells at risk, a second hit somewhere is nearly certain.
 

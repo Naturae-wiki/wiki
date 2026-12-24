@@ -77,7 +77,7 @@ $$
 \text{RERI} = \text{RR}_{11}-\text{RR}_{10}-\text{RR}_{01}+1 ,
 $$
 
-and it is zero when effects simply add. Suppose, as an illustration, a baseline of 1 thrombosis per 10 000 women a year. The figures are then 1, 3.7, 6.9 and 34.7 per 10 000. Oral contraceptives go with 2.7 additional cases per 10 000 in women without the variant and with $34.7-6.9 = 27.8$ in women with it. The departure from multiplication is slight and may be due to chance; the departure from addition is large. RERI can be calculated from ratios alone, so it is available even in case-control studies, which give no risks.
+and it is zero when effects simply add. Suppose, as an illustration, a baseline of 1 thrombosis per 10 000 women a year. The figures are then 1, 3.7, 6.9 and 34.7 per 10 000. Oral contraceptives go with 2.7 additional cases per 10 000 in women without the variant and with $34.7-6.9 = 27.8$ in women with it. The departure from multiplication is modest, and these figures alone do not show whether it exceeds chance; the departure from addition is large. RERI can be calculated from ratios alone, so it is available even in case-control studies, which give no risks.
 
 These numbers show how risks combine. They do not settle what any person should do, since that also depends on how small the absolute risks are and on the alternatives.
 

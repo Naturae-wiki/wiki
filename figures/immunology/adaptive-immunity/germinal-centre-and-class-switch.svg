@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 432" width="680" height="432" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724" stroke-linejoin="round">
+<text x="12" y="18" font-weight="bold" font-size="13">The germinal centre cycle</text>
+<path d="M160 40A145 175 0 0 0 160 390Z" fill="#d3e0ea" stroke="#2F5D7C" stroke-width="2"/>
+<path d="M176 40A145 175 0 0 1 176 390Z" fill="#eadfc8" stroke="#B07A2A" stroke-width="2"/>
+<text x="118" y="88" text-anchor="middle" fill="#2F5D7C" font-weight="bold">dark zone</text>
+<text x="218" y="88" text-anchor="middle" fill="#B07A2A" font-weight="bold">light zone</text>
+<circle cx="70" cy="120" r="11" fill="white" stroke="#8C3B2E" stroke-width="2"/>
+<circle cx="100" cy="112" r="11" fill="white" stroke="#2b2724" stroke-width="2"/>
+<circle cx="128" cy="124" r="11" fill="white" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="58" cy="146" r="11" fill="white" stroke="#2b2724" stroke-width="2"/>
+<circle cx="92" cy="142" r="11" fill="white" stroke="#8C3B2E" stroke-width="2"/>
+<path d="M70 109v-6M92 131l4-5M128 113l5-4" fill="none" stroke="#8C3B2E" stroke-width="2"/>
+<text x="86" y="178" text-anchor="middle">divide and</text>
+<text x="86" y="194" text-anchor="middle">mutate the V</text>
+<text x="86" y="210" text-anchor="middle">regions at random</text>
+<path d="M134 132L204 132" fill="none" stroke="#2b2724" stroke-width="1.8"/>
+<path d="M204 132L197 135L197 129Z" fill="#2b2724" stroke="#2b2724" stroke-width="1"/>
+<circle cx="222" cy="128" r="12" fill="white" stroke="#2F5D7C" stroke-width="2"/>
+<path d="M234 128h10" fill="none" stroke="#2F5D7C" stroke-width="3"/>
+<path d="M246 108L262 128L246 148M262 128H288M274 128V108M274 128V148" fill="none" stroke="#5B7F3A" stroke-width="2.5"/>
+<circle cx="247" cy="128" r="4" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<circle cx="276" cy="106" r="4" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<circle cx="276" cy="150" r="4" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<text x="244" y="172" text-anchor="middle">take antigen from</text>
+<text x="244" y="188" text-anchor="middle" fill="#5B7F3A">follicular</text>
+<text x="244" y="203" text-anchor="middle" fill="#5B7F3A">dendritic cells</text>
+<path d="M236 212L236 236" fill="none" stroke="#2b2724" stroke-width="1.8"/>
+<path d="M236 236L233 229L239 229Z" fill="#2b2724" stroke="#2b2724" stroke-width="1"/>
+<circle cx="220" cy="258" r="13" fill="white" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="254" cy="258" r="13" fill="#eadfc8" stroke="#B07A2A" stroke-width="2"/>
+<text x="254" y="262" text-anchor="middle" fill="#B07A2A" font-weight="bold">T</text>
+<path d="M233 258h8" fill="none" stroke="#5B7F3A" stroke-width="3"/>
+<text x="236" y="290" text-anchor="middle">compete for help</text>
+<path d="M204 262L110 230" fill="none" stroke="#2b2724" stroke-width="1.8"/>
+<path d="M110 230L118 229L116 236Z" fill="#2b2724" stroke="#2b2724" stroke-width="1"/>
+<text x="94" y="270" text-anchor="middle">chosen cells</text>
+<text x="100" y="286" text-anchor="middle">go round again</text>
+<path d="M220 300L200 326" fill="none" stroke="#8C3B2E" stroke-width="1.8"/>
+<path d="M200 326L202 318L207 322Z" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1"/>
+<text x="180" y="342" fill="#8C3B2E">no help:</text>
+<text x="180" y="357" fill="#8C3B2E">cell dies</text>
+<path d="M258 300L282 402" fill="none" stroke="#5B7F3A" stroke-width="1.8"/>
+<path d="M282 402L277 396L284 394Z" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1"/>
+<text x="330" y="420" text-anchor="end" fill="#5B7F3A">leave as memory B cells or plasma cells</text>
+<path d="M340 12V424" fill="none" stroke="#2b2724" stroke-width="0.8" stroke-dasharray="4 4"/>
+<text x="354" y="18" font-weight="bold" font-size="13">Class switch in the DNA (simplified)</text>
+<text x="354" y="44">before: IgM</text>
+<path d="M354 66H672" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="358" y="54" width="38" height="24" rx="3" fill="#f2dcd7" stroke="#8C3B2E" stroke-width="1.8"/>
+<text x="377" y="70" text-anchor="middle" fill="#8C3B2E" font-weight="bold">VDJ</text>
+<rect x="422" y="54" width="34" height="24" rx="3" fill="#d3e0ea" stroke="#2F5D7C" stroke-width="1.8"/>
+<text x="439" y="70" text-anchor="middle" fill="#2F5D7C" font-weight="bold">Cμ</text>
+<rect x="512" y="54" width="34" height="24" rx="3" fill="#dfe8d3" stroke="#5B7F3A" stroke-width="1.8"/>
+<text x="529" y="70" text-anchor="middle" fill="#5B7F3A" font-weight="bold">Cγ</text>
+<rect x="572" y="54" width="34" height="24" rx="3" fill="#eadfc8" stroke="#B07A2A" stroke-width="1.8"/>
+<text x="589" y="70" text-anchor="middle" fill="#B07A2A" font-weight="bold">Cε</text>
+<rect x="632" y="54" width="34" height="24" rx="3" fill="white" stroke="#2b2724" stroke-width="1.8"/>
+<text x="649" y="70" text-anchor="middle" font-weight="bold">Cα</text>
+<circle cx="409" cy="66" r="6" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="499" cy="66" r="6" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="559" cy="66" r="6" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="619" cy="66" r="6" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M409 78V92H499V78" fill="none" stroke="#8C3B2E" stroke-width="1.8"/>
+<text x="454" y="107" text-anchor="middle" fill="#8C3B2E">cut out as DNA</text>
+<text x="530" y="100" font-size="11">black dots: switch regions</text>
+<path d="M380 86L380 124" fill="none" stroke="#2b2724" stroke-width="1.8"/>
+<path d="M380 124L377 117L383 117Z" fill="#2b2724" stroke="#2b2724" stroke-width="1"/>
+<text x="354" y="144">after: IgG, same VDJ</text>
+<path d="M354 166H550" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="358" y="154" width="38" height="24" rx="3" fill="#f2dcd7" stroke="#8C3B2E" stroke-width="1.8"/>
+<text x="377" y="170" text-anchor="middle" fill="#8C3B2E" font-weight="bold">VDJ</text>
+<circle cx="409" cy="166" r="6" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="422" y="154" width="34" height="24" rx="3" fill="#dfe8d3" stroke="#5B7F3A" stroke-width="1.8"/>
+<text x="439" y="170" text-anchor="middle" fill="#5B7F3A" font-weight="bold">Cγ</text>
+<rect x="472" y="154" width="34" height="24" rx="3" fill="#eadfc8" stroke="#B07A2A" stroke-width="1.8"/>
+<text x="489" y="170" text-anchor="middle" fill="#B07A2A" font-weight="bold">Cε</text>
+<rect x="522" y="154" width="34" height="24" rx="3" fill="white" stroke="#2b2724" stroke-width="1.8"/>
+<text x="539" y="170" text-anchor="middle" font-weight="bold">Cα</text>
+<path d="M340 196H668" fill="none" stroke="#2b2724" stroke-width="0.8" stroke-dasharray="4 4"/>
+<text x="354" y="218" font-weight="bold" font-size="13">Share of a better clone, from 1 %</text>
+<path d="M400 240V384H656" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M396 384H400" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="392" y="388" text-anchor="end" font-size="11">0 %</text>
+<path d="M396 312H400" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="392" y="316" text-anchor="end" font-size="11">50 %</text>
+<path d="M396 240H400" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="392" y="244" text-anchor="end" font-size="11">100 %</text>
+<path d="M400 384v4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="400" y="402" text-anchor="middle">0</text>
+<path d="M464 384v4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="464" y="402" text-anchor="middle">4</text>
+<path d="M528 384v4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="528" y="402" text-anchor="middle">8</text>
+<path d="M592 384v4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="592" y="402" text-anchor="middle">12</text>
+<path d="M656 384v4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="656" y="402" text-anchor="middle">16</text>
+<text x="528" y="419" text-anchor="middle">rounds of selection</text>
+<path d="M400 383L416 381L432 378L448 373L464 364L480 349L496 327L512 303L528 280L544 263L560 253L576 247L592 243L608 242L624 241L640 240L656 240" fill="none" stroke="#8C3B2E" stroke-width="2.2"/>
+<path d="M400 383L416 382L432 382L448 382L464 381L480 380L496 380L512 379L528 378L544 377L560 376L576 374L592 372L608 370L624 367L640 365L656 361" fill="none" stroke="#2F5D7C" stroke-width="2.2" stroke-dasharray="6 4"/>
+<path d="M400 383L416 383L432 383L448 383L464 383L480 383L496 383L512 383L528 383L544 383L560 383L576 383L592 383L608 383L624 383L640 383L656 383" fill="none" stroke="#2b2724" stroke-width="2.2" stroke-dasharray="2 4"/>
+<path d="M400 312H506V384" fill="none" stroke="#2b2724" stroke-width="1" stroke-dasharray="2 3"/>
+<circle cx="506" cy="312" r="4" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<text x="544" y="283" fill="#8C3B2E" font-size="11">advantage 2 per round</text>
+<text x="528" y="358" fill="#2F5D7C" font-size="11">advantage 1.2</text>
+<text x="656" y="378" text-anchor="end" font-size="11">none</text>
+</svg>

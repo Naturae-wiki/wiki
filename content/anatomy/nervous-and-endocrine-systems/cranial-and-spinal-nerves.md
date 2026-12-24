@@ -25,11 +25,11 @@ status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
 ---
-The brain and spinal cord sit in closed bony boxes. Everything they know of the world, and everything they do to it, passes along cables that leave the boxes through holes. There are $43$ pairs of such cables: $12$ pairs of **cranial nerves**, which leave through the skull, and $31$ pairs of **spinal nerves**, which leave between the vertebrae. The two groups follow different rules. Spinal nerves are built alike and are simply numbered from top to bottom. Cranial nerves are individuals: some only sense, some only move, some do both, and each has its own job. This page gives the map for both.
+The brain and spinal cord sit in closed bony boxes. Everything they know of the world, and everything they do to it, passes along cables that leave the boxes through holes. There are $43$ pairs of such cables: $12$ pairs of **cranial nerves**, which pass through openings in the skull, and $31$ pairs of **spinal nerves**, which leave between the vertebrae. The two groups follow different rules. Spinal nerves are built alike and are simply numbered from top to bottom. Cranial nerves are individuals: some only sense, some only move, some do both, and each has its own job. This page gives the map for both.
 
 ## Cranial nerves
 
-Cranial nerves are numbered with Roman numerals in the order in which they are attached to the brain, from front to back. Numbers I and II belong to the forebrain and are really extensions of the central nervous system. The other ten are attached to the [brainstem](brain-gross-anatomy.md); only the accessory nerve is an exception in part, since its fibres arise from the upper cervical cord and climb into the skull through the foramen magnum.
+Cranial nerves are numbered with Roman numerals in the order in which they are attached to the brain, from front to back. Numbers I and II belong to the forebrain and are really extensions of the central nervous system. The other ten are attached to the [brainstem](brain-gross-anatomy.md); only the accessory nerve is an exception in part, since the fibres for its two muscles arise from the upper cervical cord and climb into the skull through the foramen magnum.
 
 - **I, olfactory**: smell. **II, optic**: sight.
 - **III, oculomotor** (midbrain): four of the six muscles that move the eye and the one that lifts the upper lid; its parasympathetic fibres narrow the pupil and focus the lens.
@@ -45,7 +45,7 @@ Cranial nerves are numbered with Roman numerals in the order in which they are a
 
 Four of them, III, VII, IX and X, carry parasympathetic fibres.
 
-![Left: chart of the cranial nerves grouped by the opening through which they leave the skull, with symbols for sensory, motor and parasympathetic fibres. The superior orbital fissure passes nerves III, IV, V1 and VI, the internal acoustic meatus VII and VIII, and the jugular foramen IX, X and XI. Right: a column of 31 boxes for the spinal nerves. Brackets mark the cervical plexus, C1 to C4, the brachial plexus, C5 to T1, the thoracic nerves without plexus, the lumbar plexus, L1 to L4, and the sacral plexus, L4 to S4.](../../../figures/anatomy/nervous-and-endocrine-systems/cranial-and-spinal-nerves.svg)
+![Left: chart of the cranial nerves grouped by the opening through which they leave the cranial cavity, with symbols for sensory, motor and parasympathetic fibres. The superior orbital fissure passes nerves III, IV, V1 and VI, the internal acoustic meatus VII and VIII, and the jugular foramen IX, X and XI. Right: a column of 31 boxes for the spinal nerves. Brackets mark the cervical plexus, C1 to C4, the brachial plexus, C5 to T1, the thoracic nerves without plexus, the lumbar plexus, L1 to L4, and the sacral plexus, L4 to S4.](../../../figures/anatomy/nervous-and-endocrine-systems/cranial-and-spinal-nerves.svg)
 
 **The holes matter.** Several nerves share an opening, and a single small lesion there damages them together. The number of the nerve and the opening are therefore worth learning as pairs.
 
@@ -55,8 +55,8 @@ There are $8$ cervical, $12$ thoracic, $5$ lumbar, $5$ sacral and $1$ coccygeal 
 
 Just outside the foramen the nerve divides into two mixed branches.
 
-- The **dorsal ramus** is small. It turns backwards to the deep muscles of the back and the skin over them.
-- The **ventral ramus** is large. It supplies the front and sides of the trunk and the limbs.
+- The **dorsal ramus** is usually the smaller. It turns backwards to the deep muscles of the back and the skin over them.
+- The **ventral ramus** is usually the larger. It supplies the front and sides of the trunk and the limbs.
 
 Mind the words: *roots* lie before the junction and are pure, *rami* lie after it and are mixed.
 
@@ -71,7 +71,7 @@ In the chest the pattern stays simple: each ventral ramus runs round the body wa
 | Lumbar | L1–L4 | femoral, obturator (both L2–L4) | front and inner thigh |
 | Sacral | L4–S4 | sciatic (L4–S3), gluteal, pudendal (S2–S4) | buttock, back of thigh, leg, foot, pelvic floor |
 
-The **brachial plexus** shows how the sorting works. Five roots, here meaning ventral rami, form three *trunks*: C5 and C6 the upper, C7 the middle, C8 and T1 the lower. Each trunk splits into an anterior and a posterior *division*, which makes six. The divisions recombine into three *cords* named after their position around the axillary artery. All three posterior divisions form the **posterior cord**. The anterior divisions of the upper and middle trunks form the **lateral cord**, and that of the lower trunk continues as the **medial cord**. Five main nerves result. The posterior cord gives the radial and axillary nerves; the lateral and medial cords each give a branch to the median nerve.
+The **brachial plexus** shows how the sorting works. Five roots, here meaning ventral rami, form three *trunks*: C5 and C6 the upper, C7 the middle, C8 and T1 the lower. Each trunk splits into an anterior and a posterior *division*, which makes six. The divisions recombine into three *cords* named after their position around the axillary artery. All three posterior divisions form the **posterior cord**. The anterior divisions of the upper and middle trunks form the **lateral cord**, and that of the lower trunk continues as the **medial cord**. Five main nerves result. The posterior cord gives the radial and axillary nerves, the lateral cord the musculocutaneous and the medial cord the ulnar; the lateral and medial cords each give a branch to the median nerve.
 
 The result is a two-way sharing: one spinal nerve feeds several named nerves, and one named nerve contains fibres from several spinal nerves.
 
@@ -100,7 +100,7 @@ These cases show the logic of the map. They are not a method for diagnosing ones
 - **"There are as many cervical nerves as vertebrae."** There are eight nerves and seven vertebrae.
 - **"The optic nerve is a peripheral nerve."** By origin and structure it is part of the brain.
 - **"A plexus mixes signals."** Fibres change their neighbours, but each keeps its own signal, like a wire changing cable.
-- **Plexuses vary.** A contribution from C4 or T2 to the brachial plexus, for example, is a recognised variant.
+- **Plexuses vary.** The brachial plexus may take in a contribution from C4 or, more rarely, T2, and T12 may join the lumbar plexus.
 
 ## Place in the wiki
 

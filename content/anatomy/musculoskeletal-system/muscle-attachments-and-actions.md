@@ -44,7 +44,7 @@ Neighbouring tissues can help. At the Achilles tendon, further pads of fibrocart
 
 By convention the **origin** is the attachment that usually moves less, in the limbs the proximal one, and the **insertion** is the one that usually moves more. The words describe habit, not anatomy. In a pull-up the hand is fixed and the trunk rises: the same elbow flexors now move their "origin" towards their "insertion". The tension is the same at both ends in any case. For this reason many texts simply say *proximal* and *distal* attachment.
 
-A muscle acts on **every joint it crosses**, and on no other. Brachialis runs from humerus to ulna and only flexes the elbow. Biceps brachii begins on the scapula and ends mainly on the radius, so it also helps to flex the shoulder, and it turns the palm up. To predict an action, look at the side on which the muscle passes: in front of the elbow axis means flexion, behind it extension.
+A muscle exerts a moment on **every joint it crosses**, and directly on no other. (Because the bones are linked, it can still set distant joints in motion.) Brachialis runs from humerus to ulna and only flexes the elbow. Biceps brachii begins on the scapula and ends mainly on the radius, so it also helps to flex the shoulder, and it turns the palm up. To predict an action, look at the side on which the muscle passes: in front of the elbow axis means flexion, behind it extension.
 
 ## The muscle as the effort of a lever
 
@@ -88,7 +88,7 @@ The architecture of the muscle makes the opposite trade. Long parallel fibres sh
 
 ## Working in groups
 
-No movement is made by one muscle.
+Hardly any movement is made by one muscle.
 
 - **Agonist** (prime mover): produces the movement. In elbow flexion, brachialis and biceps.
 - **Antagonist**: crosses the joint on the other side and would produce the opposite movement. Here, triceps. Because muscles only pull, every movement needs a partner to undo it.
@@ -97,7 +97,7 @@ No movement is made by one muscle.
 
 These are **roles, not names of muscles**. When the elbow is pushed straight, triceps is the agonist and biceps the antagonist.
 
-Often the nervous system relaxes the antagonist when the agonist contracts. At other times it activates both, which is called **coactivation**: the moments partly cancel, the compression adds, and the joint is expected to become stiffer. This is useful for precise or uncertain tasks but costs energy. Its benefit depends on the task. In one experiment with 13 young adults, tensing the ankle muscles beforehand did not make the standing body resist a push of the floor any better at first, but it did allow a quicker corrective moment.
+Often the nervous system relaxes the antagonist when the agonist contracts. At other times it activates both, which is called **coactivation**: the moments partly cancel, the compression adds, and the joint is expected to become stiffer. This is useful for precise or uncertain tasks but costs energy. Its benefit depends on the task. In one experiment with 13 young adults, tensing the ankle muscles beforehand did not make the standing body resist a sudden shift of the floor any better at first, but it did allow a quicker corrective moment.
 
 A muscle also need not shorten to act. In the example it held still (*isometric* contraction). It shortens under load when lifting (*concentric*), and lengthens under tension when lowering (*eccentric*). Lowering a cup slowly is done by the elbow **flexors**, which yield, not by triceps: gravity already supplies the extension.
 

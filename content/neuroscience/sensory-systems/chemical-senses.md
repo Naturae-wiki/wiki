@@ -109,7 +109,7 @@ It also explains a common mismatch. People who report that they have lost their 
 
 ## Cells that are replaced
 
-Both senses expose their cells to the outside world, and both renew them. Taste cells last on the order of ten days in mice, with a similar estimate for humans. Olfactory neurons are replaced throughout life from *basal cells*, which is rare for neurons, and each new axon has to find the right glomerulus. Recovery after damage is therefore possible, but it is not assured: severe injury, chronic inflammation and age all limit it.
+Both senses expose their cells to the outside world, and both renew them. In adult mice taste cells are replaced in roughly 8 to 22 days, depending on the papilla. Olfactory neurons are replaced throughout life from *basal cells*, which is rare for neurons, and each new axon has to find the right glomerulus. Recovery after damage is therefore possible, but it is not assured: severe injury, chronic inflammation and age all limit it.
 
 ## Common mistakes and limits
 

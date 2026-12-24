@@ -48,7 +48,7 @@ Follow the fibres in the figure and predict the loss for each cut.
 - **B, middle of the chiasm.** Only crossing fibres pass here, those of both nasal halves. The left eye loses the left half of its field and the right eye loses the right half: the two *outer* halves. This is **bitemporal hemianopia**. The pituitary gland lies just below the chiasm, so an enlarging gland can produce this pattern.
 - **C, left optic tract.** The fibres are already sorted. Both eyes lose the *right* half: **homonymous hemianopia**.
 
-**Check.** A loss in one eye only must arise in front of the chiasm; a loss of the same half in both eyes must arise behind it. A person can test the first statement by covering one eye: with cut A closing the *left* eye changes nothing, while with cut C the right half stays missing whichever eye is closed. The rule is a first approximation, since real damage is rarely a clean cut.
+**Check.** A loss in one eye only must arise in front of the chiasm; a loss of the same half in both eyes must arise behind it. Covering one eye tells the two apart: with cut A, closing the *left* eye changes nothing, while with cut C the right half stays missing whichever eye is closed. The rule is a first approximation, since real damage is rarely a clean cut.
 
 ## The relay: lateral geniculate nucleus
 
@@ -62,7 +62,7 @@ In humans the LGN has six main layers, and the sorting continues here. Each laye
 | **Parvocellular** (P), smaller cells | 3 to 6 | fine detail, red-green differences | fast flicker |
 | **Koniocellular** (K), small cells | between the layers | colour signals from short-wavelength cones, among others | less well known |
 
-About $80\,\%$ of the cells are P and $10\,\%$ are M. The evidence is not only from recordings. In monkeys, damage to the P layers severely impairs fine detail and colour discrimination, while damage to the M layers impairs the detection of rapid flicker. The two overlap widely in the middle of their ranges.
+About $80\,\%$ of the cells of the LGN are P and $10\,\%$ are M. The evidence is not only from recordings. In monkeys, damage to the P layers severely impairs fine detail and colour discrimination, while damage to the M layers impairs the detection of rapid flicker. The two overlap widely in the middle of their ranges.
 
 The LGN is more than a relay station: the cortex sends many fibres back to it.
 

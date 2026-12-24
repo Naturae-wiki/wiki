@@ -1,4 +1,6 @@
-Opened and listed: Lodovichi 2021, Olender 2016, Risso 2020, Yi 2025, Jo 2026. Consulted, not listed (no open licence): Taruno 2021 taste transduction review PMC9386877 (receptors, OTOP1, TRPM5, CALHM1/3, ENaC, cell types); Malnic 1999 10.1016/S0092-8674(00)80581-4, abstract only (combinatorial code, change with concentration).
-Derived: 76 245 and 9 886 435 patterns; sqrt(n) for independent noise. Sensitivities in figure A are invented.
-Taruno says a bitter cell expresses about 25 receptor types; other work finds subsets, so the text says "a large part".
-Not checked in an opened source (textbook): solitary nucleus, thalamus and insula as taste stations; retronasal route in the fruit sweet experiment; trigeminal origin of the burn of peppers; "bulb less strictly organised in humans"; smell and memory (given as a proposal). No figure is given for the number of odours people can distinguish, because it is disputed.
+Independent check by passages of the full texts: Olender 2016 (857 genes, 391 intact), Lodovichi 2021 (one receptor per neuron, over 1000 in rodents, glomeruli), Risso 2020 (no tongue map, about 5 % true taste disorders, TAS2R38), Yi 2025 (renewal, route that bypasses the thalamus), Jo 2026 (50-100 cells, turnover, nerves), Taruno 2021 (PMC9386877, not listed: OTOP1, TRPM5, CALHM1/3, about 25 bitter receptors).
+Corrected: taste cell turnover is 8-12 days in fungiform and up to 22 days in circumvallate papillae of adult mice (Jo), not "about ten days"; the human estimate was removed, no source found.
+Taruno says each human bitter cell expresses about 25 types; the page keeps "a large part".
+Recomputed: 76 245 and 9.9 million. Sensitivities in figure A are invented.
+NOT verified in a source: solitary nucleus, thalamus and insula as taste stations, trigeminal origin of the burn of peppers, human bulb less strictly organised, smell and memory (given as a proposal).
+All listed licences confirmed with get_copyright_status (Wikipedia: CC BY-SA). Figure rendered and looked at.

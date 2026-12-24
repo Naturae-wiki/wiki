@@ -53,7 +53,7 @@ Further links multiply in the same way. If only 90 % of those with a positive te
 
 ## When is it worthwhile?
 
-In 1968 James Wilson and Gunnar Jungner set out ten principles in a report for the World Health Organization. In our words, grouped by subject:
+In 1968 J. M. G. Wilson and G. Jungner set out ten principles in a report for the World Health Organization. In our words, grouped by subject:
 
 **The disease**
 1. It is an important health problem.
@@ -82,7 +82,7 @@ The principles are questions, not a score. A disease may be grave, and the test 
 
 ## Does it work? Evidence from trials
 
-Screening is judged by whether it reduces death or serious illness *in the whole group invited*, compared with a similar group not invited. Counting cases found, or how long they survive after diagnosis, will not do. Both improve even when nobody lives longer, for reasons explained under *lead-time, length and overdiagnosis bias*. *Randomised controlled trials* avoid the problem.
+Screening is judged by whether it reduces death or serious illness *in the whole group invited*, compared with a similar group not invited. Counting cases found, or how long they survive after diagnosis, will not do. Both can improve even when nobody lives longer, for reasons explained under *lead-time, length and overdiagnosis bias*. *Randomised controlled trials* avoid the problem.
 
 Bowel cancer shows how the evidence is read. In a British trial, 57 098 people were invited to a single examination of the lower bowel (flexible sigmoidoscopy) and 112 936 were not. After a median of 17 years:
 
@@ -91,7 +91,7 @@ Bowel cancer shows how the evidence is read. In a British trial, 57 098 people w
 | invited | 353 | 902 198 | 39.1 |
 | not invited | 996 | 1 780 738 | 55.9 |
 
-The *rate ratio* is $39.1/55.9 = 0.70$. In absolute terms the difference is 16.8 per 100 000 person-years. Over 17 years that amounts to about $17 \times 16.8 = 286$ deaths avoided per 100 000 invited, or one for every 350 invited. Both numbers describe the same result.
+The *rate ratio* is $39.1/55.9 = 0.70$. In absolute terms the difference is 16.8 per 100 000 person-years. Counted per person, $353/57\,098 = 0.62\,\%$ of those invited died of bowel cancer during the follow-up, and $996/112\,936 = 0.88\,\%$ of the others. The difference is 264 deaths per 100 000 invited, or one for every 380 or so. The relative and the absolute figures describe the same result.
 
 **Invited is not screened.** Only 71 % of those invited were examined. If screening multiplies the death rate of those who attend by $r$, does nothing for the others, and the two kinds of people would otherwise have had equal rates, then
 
@@ -107,7 +107,7 @@ Benefits go to a few, harms can reach anyone tested.
 
 - **False positives** bring anxiety and further tests, some with complications. Over repeated rounds they accumulate: with $\text{Sp} = 0.95$ and independent errors, the chance of at least one in ten rounds is $1 - 0.95^{10} = 40\,\%$.
 - **False negatives** may reassure someone who then ignores symptoms.
-- **Overdiagnosis** is the detection of disease that would never have caused trouble. These people are treated and cannot benefit. In Japan, screening of infants for neuroblastoma, a childhood tumour, was stopped after a review found overdiagnosis without evidence of fewer deaths.
+- **Overdiagnosis** is the detection of disease that would never have caused trouble. These people are treated and cannot benefit. In Japan, screening of infants for neuroblastoma, a childhood tumour, was stopped after a committee concluded in 2003 that it caused overdiagnosis and that evidence of fewer deaths was lacking.
 
 ## Misconceptions
 

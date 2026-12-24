@@ -1,6 +1,7 @@
-Sources listed: Böning et al. 2014, https://doi.org/10.1371/journal.pone.0097932 (P50, Hill n, Bohr coefficient, BPG); Wikipedia "Gas exchange" (content, pressures).
-Read via PubMed but not listed because the licence was not confirmed: Webb et al. 2022, https://doi.org/10.3389/fphys.2021.763933 (tetramer, T and R states, temperature, BPG, altitude); Arora and Tantia 2019, https://doi.org/10.5005/jp-journals-10071-23246 (1.39 mL/g, dissolved oxygen, CO and oximetry).
-Derived: Hill equation and its log form; saturations, contents, venous pressure in anaemia, content on pure oxygen (alveolar 663 mmHg), P50 at pH 7.2. All recomputed by script with P50 27, n 2.7, Hb 150 g/L.
-Assumed: cardiac output 5 L/min, uptake 250 mL/min, pH 7.2 in working muscle (illustrative).
-From general knowledge, not found in an opened source: the 1.34 to 1.39 range, methaemoglobin, fetal haemoglobin binding BPG less strongly, Hill slope tending to one at the extremes.
-The Bohr coefficient is smaller for lactic acid (-0.40 to -0.45 in Böning) than for CO2; the example uses -0.5.
+INDEPENDENT CHECK. Boening 2014 opened in full text, CC BY 4.0 confirmed: P50 26.7 and 27.0 mmHg, n about 2.6 (usual 2.7), Bohr coefficient about -0.5 for CO2, -0.40 to -0.45 for lactic acid, BPG binds deoxyhaemoglobin, high affinity of fetal haemoglobin. Wikipedia "Gas exchange" read through a WebFetch extract: 20 mL per 100 mL, 100 mmHg arterial; it gives 45 mmHg for blood reaching the lung, the page uses the usual textbook 40.
+Fecher 2021 (10.3390/jcm10204793) agrees with 20.7 mL/dL in men.
+Recomputed: all saturations, contents 206, 156, 104, 229 mL/L, 28 mmHg in the anaemia case, P50 34 and 61 % at pH 7.2, 78 mL/L, 80 L/min, 79 % and 93 % for the curve without cooperation.
+Corrected: "never S-shaped" now limited to a linear axis (it is S-shaped on a logarithmic one); the pH example is tied to carbon dioxide, since lactic acid shifts less; reference note.
+Figure looked at, agrees with the page.
+Textbook knowledge, not found in an opened source: 1.34 to 1.39 mL/g and 0.0314, methaemoglobin, weaker BPG binding by fetal haemoglobin, carbon monoxide and pulse oximetry, slope tending to one at the extremes.
+Assumed: 5 L/min, 250 mL/min, pH 7.2.

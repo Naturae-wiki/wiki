@@ -42,7 +42,7 @@ $$
 \text{OR} = \frac{a/c}{b/d} = \frac{ad}{bc} .
 $$
 
-The number of cases and controls is fixed by the investigator, so $a/(a+b)$ is not a risk and the study cannot tell how common the disease is.
+The number of cases and controls is fixed by the investigator, so $a/(a+b)$ is not a risk and the table alone cannot tell how common the disease is.
 
 ## What the controls stand for
 
@@ -57,7 +57,7 @@ $$
 $T_1$ and $T_0$ are the person-years at risk. So the meaning of the result depends on how the controls are sampled:
 
 - from **everybody present at the start**, whether or not they fall ill later (*case-cohort* sampling), the odds of exposure in the controls estimate $N_1/N_0$, and the study gives the risk ratio;
-- from **the people still at risk while the cases occur** (*density* sampling), they estimate $T_1/T_0$, and the study gives the rate ratio;
+- from **the people still at risk while the cases occur**, in proportion to the time each spends at risk (*density* sampling), they estimate $T_1/T_0$, and the study gives the rate ratio;
 - from **those still free of the disease at the end** (*cumulative* sampling), they estimate $(N_1-A)/(N_0-C)$, and the study gives the ratio of the odds of disease.
 
 None of the three needs the disease to be rare. Rarity is needed only to say that the three numbers are nearly the same.

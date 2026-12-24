@@ -29,6 +29,11 @@ references:
     url: "https://doi.org/10.3390/cells10040922"
     license: "CC-BY-4.0"
     note: "Beta-1 as the main beta receptor of heart muscle, coupled to Gs; M2 receptors coupled to Gi, slowing the heart."
+  - title: "A healthy heart is not a metronome: an integrative review of the heart's anatomy and heart rate variability"
+    author: "F. Shaffer, R. McCraty, C. L. Zerr"
+    url: "https://doi.org/10.3389/fpsyg.2014.01040"
+    license: "CC-BY-4.0"
+    note: "Almost immediate vagal effect and sympathetic delay of up to 5 s on heart rate; pacemaker rate above resting rate; transplanted heart beats without nerves."
   - title: "Nerve conduction velocity"
     author: "Wikipedia contributors"
     url: "https://en.wikipedia.org/wiki/Nerve_conduction_velocity"
@@ -94,7 +99,7 @@ The last rows matter. **Many targets have only one supply.** Vessels are widened
 
 ## Worked example: what the heart does when left alone
 
-The heart makes its own rhythm. How do the two divisions share the control at rest? In a study of ten professional cyclists, the transmitters of both divisions were blocked. The rate that remained, the **intrinsic rate**, was on average $90$ beats per minute. Without blockade the same athletes had a resting rate of $49$.
+The heart makes its own rhythm. How do the two divisions share the control at rest? In a study of ten professional male cyclists, in the less intense phase of their training year, the transmitters of both divisions were blocked. The rate that remained, the **intrinsic rate**, was on average $90$ beats per minute. Without blockade the same athletes had a resting rate of $49$.
 
 A simple model multiplies the intrinsic rate by one factor for each division:
 
@@ -122,7 +127,7 @@ Most autonomic activity consists of **reflexes**. Sensors in the great arteries,
 
 Above the brainstem, the *hypothalamus* fits these reflexes to the needs of the body, such as temperature or water, and the *limbic system* adds emotion. Blushing and a dry mouth before a speech are autonomic events with a cortical cause.
 
-Speed is modest. Preganglionic axons conduct at about $3$ to $15\unit{m/s}$, postganglionic ones at $0.5$ to $2\unit{m/s}$. Over $0.5\unit{m}$, the second kind needs $0.25$ to $1\unit{s}$. Together with the slow receptors this explains why autonomic responses take about a second or more, where a tendon reflex takes hundredths of a second. The vagus, whose postganglionic axons are very short, is the quicker of the two at the heart.
+Speed is modest. Preganglionic axons conduct at about $3$ to $15\unit{m/s}$, postganglionic ones at $0.5$ to $2\unit{m/s}$. Over $0.5\unit{m}$, the second kind needs $0.25$ to $1\unit{s}$. Together with the slow receptors this explains why many autonomic responses take a second or more, where a tendon reflex takes hundredths of a second. At the heart the vagus is the quicker of the two: its effect is almost immediate, whereas sympathetic stimulation begins to raise the rate only after a delay of up to $5\unit{s}$.
 
 ## Common mistakes and limits
 
@@ -131,7 +136,7 @@ Speed is modest. Preganglionic axons conduct at about $3$ to $15\unit{m/s}$, pos
 - **"Sympathetic means noradrenaline, parasympathetic means acetylcholine."** True at the organ, with exceptions. In the ganglia both use acetylcholine, so a substance that blocks ganglionic transmission affects both.
 - **"Sympathetic means excitation."** It inhibits the gut.
 - **"It is beyond influence."** Breathing and attention alter it, and the bladder comes under voluntary control in childhood.
-- **Limits.** By the classical definition the system is purely efferent, but its nerves also carry many sensory fibres. The table shows the main direction of each effect, not its size.
+- **Limits.** By the classical definition the system is purely efferent, but its nerves also carry many sensory fibres. Studies of mouse embryos suggest that the sacral outflow develops like the sympathetic one, so its place in the parasympathetic division is debated. The table shows the main direction of each effect, not its size.
 
 ## Place in the wiki
 

@@ -25,7 +25,7 @@ status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
 ---
-A garden watered through leaky hoses needs a drain, or it turns into a swamp. Blood capillaries are leaky hoses by design: fluid must leave them to reach the cells. Most of it finds its way back into the blood directly, but not all. The **lymphatic system** is the drain. It collects the remainder, now called **lymph**, and carries it back to the large veins at the base of the neck. On the way the fluid is inspected at checkpoints, the lymph nodes, so the same pipes serve both the balance of fluid and the defence of the body.
+A garden watered through leaky hoses needs a drain, or it turns into a swamp. Blood capillaries are leaky hoses by design: fluid must leave them to reach the cells. In the classical account most of it finds its way back into the blood directly, but not all. The **lymphatic system** is the drain. It collects the remainder, now called **lymph**, and carries it back to the large veins at the base of the neck. On the way the fluid is inspected at checkpoints, the lymph nodes, so the same pipes serve both the balance of fluid and the defence of the body.
 
 The system differs from the circulation in one basic respect. Blood goes round in a circle. Lymph travels one way only: the vessels begin blind in the tissues and end in a vein. There is no lymphatic artery and no central pump.
 
@@ -79,7 +79,7 @@ Thymus and bone marrow, where lymphocytes are formed, are called *primary* lymph
 
 ## Worked example: how fast does lymph flow?
 
-A common textbook estimate is that $20\unit{L}$ of fluid leave the capillaries each day and $17\unit{L}$ return directly. That leaves $3\unit{L}$ for the lymphatics. The figures are rounded and vary with activity.
+A common textbook estimate is that $20\unit{L}$ of fluid leave the capillaries each day and $17\unit{L}$ return directly. That leaves $3\unit{L}$ for the lymphatics. The figures are rounded and vary with activity, and how much really returns directly is still debated.
 
 There are $1440$ minutes in a day, so the mean flow is
 

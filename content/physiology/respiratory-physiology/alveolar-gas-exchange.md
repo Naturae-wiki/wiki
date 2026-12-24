@@ -99,7 +99,7 @@ Two people each move $6.0\unit{L/min}$ and make $200\unit{mL/min}$ of carbon dio
 | $P_{A\mathrm{CO_2}}$ | $41\unit{mmHg}$ | $72\unit{mmHg}$ |
 | $P_{A\mathrm{O_2}}$ | $150-1.20\times41 = 101\unit{mmHg}$ | $150-1.20\times72 = 64\unit{mmHg}$ |
 
-The same total ventilation gives very different alveolar gas. Taken to the limit, breaths of $150\unit{mL}$ would ventilate nothing but the dead space, however fast they came. The shallow column is a steady state calculated for unchanged production. Real people sense rising carbon dioxide and breathe more, which is the subject of *Control of breathing*.
+The same total ventilation gives very different alveolar gas. Taken to the limit of this simple model, breaths of $150\unit{mL}$ would ventilate nothing but the dead space, however fast they came. The shallow column is a steady state calculated for unchanged production. Real people sense rising carbon dioxide and breathe more, which is the subject of *Control of breathing*.
 
 ## Crossing the wall
 
@@ -109,7 +109,7 @@ $$
 \dot V_{\text{gas}} = \frac{A}{T}\,D\alpha\,(P_A - P_c) = D_L\,(P_A - P_c),
 $$
 
-where $A$ is the area, $T$ the thickness, $D$ the diffusion coefficient, $\alpha$ the solubility and $P_c$ the pressure in capillary blood. The lung excels in the first factor: an area of the order of $100\unit{m^2}$ over a thickness of about a micrometre (published averages vary with the method). All the lung-dependent factors are lumped into the **diffusing capacity** $D_L$.
+where $A$ is the area, $T$ the thickness, $D$ the diffusion coefficient, $\alpha$ the solubility and $P_c$ the pressure in capillary blood. The lung excels in the first factor: an area of the order of $100\unit{m^2}$ over a thickness of the order of a micrometre (published averages vary with the method). All the lung-dependent factors are lumped into the **diffusing capacity** $D_L$.
 
 Carbon dioxide is a slightly heavier molecule than oxygen but, in watery tissue, more than twenty times as soluble, so for equal pressure differences it crosses about twenty times faster. This is why a small step, from about $45$ to $40\unit{mmHg}$, is enough to clear it, while oxygen has a step of about $100-40 = 60\unit{mmHg}$ at the start of the capillary. It is also why a thickened wall hinders oxygen first.
 
@@ -124,7 +124,7 @@ When blood reaches balance before it leaves, uptake is **perfusion-limited**: on
 ## Common misconceptions
 
 - **"Oxygen is pumped into the blood."** No transporter is involved. If the alveolar pressure fell below that of the blood, oxygen would flow back into the lung.
-- **"Breathing harder greatly enriches the blood."** Doubling alveolar ventilation at rest raises $P_{A\mathrm{O_2}}$ from about $100$ to $126\unit{mmHg}$ and halves $P_{A\mathrm{CO_2}}$. Blood leaving a healthy lung was already almost full of oxygen, so the main effect is on carbon dioxide.
+- **"Breathing harder greatly enriches the blood."** Doubling alveolar ventilation at rest raises $P_{A\mathrm{O_2}}$ from about $101$ to $125\unit{mmHg}$ and halves $P_{A\mathrm{CO_2}}$. Blood leaving a healthy lung was already almost full of oxygen, so the main effect is on carbon dioxide.
 - **"Hyperventilation means breathing fast."** It means more alveolar ventilation than carbon dioxide production requires, and is recognised by a low $P_{\mathrm{CO_2}}$. Fast shallow breathing can be the opposite.
 - **"Arterial blood has exactly the alveolar pressure."** It is a little lower for oxygen even in health, because not all blood meets well-ventilated alveoli.
 

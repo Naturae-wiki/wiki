@@ -1,6 +1,6 @@
-Sources: Bianchetti 2009 (Part I) and Peruzzo 2010 (Part II), full texts read, doi 10.1186/1824-7288-35-36 and -36-78: CC BY 2.0, which the schema does not accept, so not listed as references; Wikipedia "Fluid compartments" (WebFetch extraction).
-Conflict noticed: Part I puts one third of the ECF in "blood volume" (paediatric rule of three); I used the 10.5/3.5 L split of Wikipedia (plasma a quarter).
-Model numbers recomputed by script: +3 L water 270.7 mOsm/L, 30/15 L; +3 L isotonic 290, 28/17; -3 L water 312.3, 26/13; -3 L isotonic 290, 28/11; +290 mOsm salt 296.9, 27.35/14.65.
-Ion values 145/12 and 4/140 are the textbook-type ones already used on the membrane-transport page; plasma sodium range from Part II.
-Heavy water example is modelled on Tinsley 2023 (doi 10.3389/fnut.2023.1221774: 10.9 g, sample at 4 h, mean 44.7 L in men, 32.6 L in women); not listed because the licence tool did not confirm its licence.
-Not sourced this session: markers for ECF and plasma volume in general terms, low water content of fat, harm from rapid correction, slowly mixing water of bone and dense connective tissue.
+Independent check. Reopened: Wikipedia "Fluid compartments" (page extraction: 28, 10.5, 3.5 L, CSF 150 mL, third space); Bianchetti 2009 (10.1186/1824-7288-35-36) and Peruzzo 2010 (-36-78), full texts; Tinsley 2023 (10.3389/fnut.2023.1221774), full text. The first two are CC BY 2.0 (confirmed), not accepted by the schema; for Tinsley the licence tool gives none. So none is listed.
+Confirmed there: water share 75/60/50 %, sodium 135-145, 90 % of effective osmolality, albumin 40 and 10 g/L, urea ineffective, glucose without insulin, brain swelling and shrinkage with adaptation over hours to days, heavy water 10.9 g and 44.7 L in men, correction for exchange.
+Corrected: sex difference in water content (men 2 to 10 per cent higher, not "a few"); reason for the sensitivity of the brain softened.
+Recomputed: all four 3-litre cases and the added-salt case.
+Conflict: Bianchetti gives the intravascular share of ECF as one third (paediatric rule of 3); the page uses 10.5/3.5 L.
+Not opened in a source: markers for ECF and plasma volume, low water content of fat, slowly mixing water of bone and dense tissue, intracellular ion values (textbook).

@@ -30,7 +30,7 @@ status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
 ---
-A bus line can carry more people in two ways: send more buses, or put more passengers on each. The heart has the same two choices. The volume of blood that one ventricle pumps in a minute, the **cardiac output**, is the number of beats per minute multiplied by the volume of each. Behind this simple product lies a subtler question. How does a muscular bag, with no measuring device inside it, "decide" how much to eject at each beat? The answer depends on how full it is, how hard it is to empty, and how strongly it contracts.
+A bus line can carry more people in two ways: send more buses, or put more passengers on each. The heart has the same two choices. The volume of blood that one ventricle pumps in a minute, the **cardiac output**, is the number of beats per minute multiplied by the volume of each. Behind this simple product lies a subtler question. How does a muscular bag, even without instructions from the nerves, "decide" how much to eject at each beat? The answer depends on how full it is, how hard it is to empty, and how strongly it contracts.
 
 ## Definition
 
@@ -134,7 +134,7 @@ Haemorrhage lowers $P_\text{ms}$ and hence the output of a perfectly healthy hea
 
 ## Exercise
 
-During hard exercise a healthy young person can increase cardiac output about fivefold. As an illustration, let the rate go from 75 to 180 and the stroke volume from 90 to $110\unit{mL}$: the output becomes $180 \times 0.110 = 19.8\unit{L/min}$, nearly three times $6.8$. Of this factor of $2.9$, the rate supplies $2.4$ and the stroke volume $1.2$. Meanwhile the pressure in the right atrium hardly changes, so stretch is not the main cause. Higher rate, stronger contraction and vessels that open in working muscles, so that blood returns more easily, act together.
+During hard exercise healthy young men can increase cardiac output about fivefold. As an illustration, let the rate go from 75 to 180 and the stroke volume from 90 to $110\unit{mL}$: the output becomes $180 \times 0.110 = 19.8\unit{L/min}$, nearly three times $6.8$. Of this factor of $2.9$, the rate supplies $2.4$ and the stroke volume $1.2$. Meanwhile the pressure in the right atrium hardly changes, so stretch is not the main cause. Higher rate, stronger contraction and vessels that open in working muscles, so that blood returns more easily, act together.
 
 ## Misconceptions and limits
 

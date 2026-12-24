@@ -37,7 +37,7 @@ For an average man of $70\unit{kg}$ the usual round figures are:
 
 (One litre of water is counted as $1\unit{kg}$.) Blood is more than its plasma: it also contains the water inside blood cells, which belongs to the ICF.
 
-The share of water varies a great deal, from about 75 % in a newborn to 50 % in an elderly man. Fat tissue contains little water, so people with more fat have a smaller share, and after puberty women have on average a few per cent less than men. The numbers in the table are a model, not a norm.
+The share of water varies a great deal, from about 75 % in a newborn to 50 % in an elderly man. Fat tissue contains little water, so people with more fat have a smaller share, and after puberty men generally have a water content 2 to 10 per cent higher than women. The numbers in the table are a model, not a norm.
 
 ![Top, a bar of 42 litres to scale: 28 litres inside cells, rich in potassium, 10.5 litres of interstitial fluid, rich in sodium, and 3.5 litres of plasma with the same ions and proteins, all at 290 milliosmoles per litre. Bottom, four boxes against a dashed normal outline. Gain of 3 litres of pure water: cells 30, outside 15 litres, 271 milliosmoles. Gain of isotonic salt water: cells 28, outside 17, 290. Loss of pure water: cells 26, outside 13, 312. Loss of isotonic salt water: cells 28, outside 11, 290.](../../../figures/physiology/renal-physiology/fluid-compartments.svg)
 
@@ -99,7 +99,7 @@ These are results before the kidney acts. In reality the kidney begins to correc
 
 Since sodium and its partner ions make up nearly all effective solute outside the cells, $c \approx 2[\mathrm{Na^+}]$. So the sodium *concentration* reports the ratio of solute to water in the whole body, not the *amount* of sodium. In the example of isotonic loss, sodium concentration is normal although $870\unit{mOsm}$ of salt are missing. The amount of sodium shows in the *volume* of the ECF instead.
 
-When osmolarity changes, the brain is the most sensitive organ, because it is enclosed in the skull. If sodium falls quickly, brain cells swell; if it rises quickly, they shrink. Over hours to days they adapt by losing or gaining solute, and from then on a *rapid* return to normal may itself be harmful.
+When osmolarity changes, the brain is the organ most at risk, partly because the rigid skull leaves little room for swelling. If sodium falls quickly, brain cells swell; if it rises quickly, they shrink. Over hours to days they adapt by losing or gaining solute, and from then on a *rapid* return to normal may itself be harmful.
 
 ## Misconceptions and limits
 

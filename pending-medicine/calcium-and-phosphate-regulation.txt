@@ -1,5 +1,7 @@
-Opened: Wikipedia "Calcium metabolism"; Papadopoulou 2021; Fleet 2022; Lombardi 2020; Babic Leko 2021; Pons-Belda 2023 (consulted, not listed).
-Ionised calcium: Papadopoulou gives 1.12-1.23, Wikipedia 1.3-1.5 mmol/L; the page says "roughly 1.1 to 1.3". Adult phosphate 1.12-1.45 (Papadopoulou).
-Derived by me: 5 -> 3 mmol phosphate from hydroxyapatite; 180 L x 0.55 x 2.4 = 238 mmol against 250 in the sources (180 L/day is the usual textbook GFR, not checked here); 97/98/99 % exercise; 23 % a day; 7 % a year; albumin example 1.86.
-ASSUMED: PTH curve is a Hill function with half-point 1.05 mmol/L and exponent 15, chosen for a steep curve (source: half-maximal near 1 mmol/L, steep). 33 % and 12 % follow from it.
-NOT verified in a source this session: that calcium stays normal after thyroidectomy without calcitonin, calcitonin's phosphate effect, the rows "lack of vitamin D" and "advanced kidney failure" of the table, and "within minutes" for PTH. Please check these.
+Independent check, by passages of the PubMed full texts: Papadopoulou 2021 (total and ionised calcium, 45/10/45 % fractions, PTH response within seconds to minutes, vitamin D defects giving low calcium, low phosphate, high PTH), Lombardi 2020 (RANKL/OPG, intermittent PTH), Fleet 2022 (TRPV6, calbindin), Babic Leko 2021 (calcitonin inhibits osteoclasts). Wikipedia "Calcium metabolism" was not reopened by the checker, so the daily fluxes rest on the writer's reading.
+Corrected: adult phosphate lower limit 1.1 -> 0.8 mmol/L (Papadopoulou prints 1.12-1.45; the usual threshold for low phosphate is 0.81, Wikipedia "Hypophosphatemia"); calcitonin sentence softened (one small study, PMID 15258552, found lower mean calcium after thyroidectomy).
+Kidney-failure row of the table: supported by the abstract of Habas 2021 (10.7759/cureus.16388).
+Recomputed: 238 mmol filtered, 23 % a day, 7 % a year.
+ASSUMED: PTH curve is a Hill function, half-point 1.05 mmol/L, exponent 15 (33 % and 12 % follow).
+NOT verified: phosphate effect of calcitonin; 180 L/day filtered (textbook).
+All listed licences confirmed with get_copyright_status (Wikipedia: CC BY-SA). Figure rendered and looked at.

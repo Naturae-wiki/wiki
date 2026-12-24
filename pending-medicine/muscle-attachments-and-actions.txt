@@ -1,6 +1,5 @@
-Sources listed: Vigotsky et al. 2015, https://doi.org/10.7717/peerj.1462 (a model study); Crombé et al. 2025, https://doi.org/10.3390/jcm14155251 (Achilles enthesis); Martino et al. 2023, https://doi.org/10.1152/jn.00458.2022 (coactivation).
-Read via PubMed, not listed because the licence was not confirmed: Tits and Ruffoni 2021, https://doi.org/10.1016/j.bonr.2020.100742 (fibrous and fibrocartilaginous entheses).
-Derived: elbow example (19.4 N m, 431 N, 367 N, checked by moments about the insertion), ratio of movement 7.8, cos 20 deg.
-Assumed: forearm and hand 15 N at 15 cm, load at 35 cm.
-Simplification: biceps and brachialis moments use the attachment distance as moment arm (tendon at a right angle); the model itself gives smaller arms near extension.
-Standard anatomy NOT checked against an opened source: attachments and actions of biceps and brachialis, kneecap as spacer, lever class examples (the class of the foot is debated), roles of synergists and fixators, relaxation of the antagonist, extra heads of biceps "not rare".
+Checked independently in full text (by passage): Vigotsky 2015 (attachments 4.51 and 3.17 cm, 11 cm2 each, 30.75 N/cm2; anatomical cross-section, a model), Crombe 2025 (fibrocartilages, bursa; stress at the interface), Martino 2023 (13 young adults, no greater initial resistance, faster ankle torque). CC BY 4.0 confirmed for all three.
+Recomputed: 19.4 N m, 431 N, 367 N, moments about the insertion, 15 and 11 N m, 7.8, cos 20 deg. Figure agrees.
+Corrected: a muscle acts "on no other" joint (it exerts no direct moment there, but can move distant joints through the linked bones); "no movement" by one muscle softened; "push" of the floor is a shift.
+Assumed: forearm and hand 15 N at 15 cm, load at 35 cm; tendon at a right angle.
+NOT verified in an opened source (standard anatomy): attachments and actions of biceps and brachialis, kneecap as spacer, lever class examples, two kinds of enthesis, synergists and fixators, extra heads of biceps "not rare".

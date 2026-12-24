@@ -54,7 +54,7 @@ The recovery of the atria makes a small wave too, but it is mostly buried under 
 | QRS | spread through the ventricles | $100\unit{ms}$ |
 | QT (start of QRS to end of T) | excitation *and* recovery of the ventricles | $385\unit{ms}$ |
 
-The means come from a control group whose heart rate averaged 68. Individuals differ by tens of milliseconds, and limits differ between sources. A PR interval of 120 to $200\unit{ms}$ is usually called normal, and a QRS above $120\unit{ms}$ wide. QT shortens as the rate rises, so it has to be corrected for rate before it is compared.
+The means come from the control group of a Polish study, 56 women and 13 men with a mean age of 59 and a mean heart rate of 68 per minute. They were not all healthy: 39 % had high blood pressure. Individuals differ by tens of milliseconds, and limits differ between sources. A PR interval of 120 to $200\unit{ms}$ is usually called normal, and a QRS above $120\unit{ms}$ wide. QT shortens as the rate rises, so it has to be corrected for rate before it is compared.
 
 ## Why the T wave is upright
 

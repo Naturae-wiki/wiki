@@ -81,7 +81,7 @@ $$
 
 The dimensionless **loop gain** $G$ measures the strength of the feedback. With $G = 0$ the output is $gI$. With $G$ much larger than $1$ it approaches $I/(wc)$, in which $g$ has disappeared: the output no longer depends on how excitable the principal cell is. For $wc = 1$ and $I = 20$ spikes per second, doubling $g$ from $4$ to $8$ raises $E$ only from $16.0$ to $17.8$.
 
-**Delay matters.** The interneuron responds to what the cell did a moment ago. In the crudest description, one step per trip round the loop, $E_{n+1} = gI - G E_n$. Subtracting the steady value shows that every trip multiplies the deviation by $-G$. With $gI = 30$ and $G = 0.5$ the sequence is $30, 15, 22.5, 18.8, 20.6\dots$, closing on $30/1.5 = 20$. With $G > 1$ the deviations grow until something else limits them, and the cell alternates between firing and silence. Membrane time constants smooth the real process, so this threshold is not exact, but the lesson holds: strong, delayed inhibition makes rhythms. Parvalbumin interneurons are important for the *gamma* oscillations of the cortex.
+**Delay matters.** The interneuron responds to what the cell did a moment ago. In the crudest description, one step per trip round the loop, $E_{n+1} = gI - G E_n$. Subtracting the steady value shows that every trip multiplies the deviation by $-G$. With $gI = 30$ and $G = 0.5$ the sequence is $30, 15, 22.5, 18.8, 20.6\dots$, closing on $30/1.5 = 20$. With $G > 1$ the deviations grow until something else limits them, and the cell alternates between firing and silence. Membrane time constants smooth the real process, so this threshold is not exact, but the lesson holds: strong, delayed inhibition can make rhythms. Parvalbumin interneurons are important for the *gamma* oscillations of the cortex.
 
 ## Worked example: lateral inhibition at an edge
 
@@ -108,7 +108,7 @@ The plateaus differ by $6$, but the two channels at the edge differ by $10$. The
 
 If one inhibitory cell inhibits another, exciting the first *releases* the target of the second. In signs, $(-)\times(-) = +$. **Disinhibition** does not itself drive the target. It opens a gate for excitation that comes from elsewhere.
 
-In **recurrent excitation** neurons excite each other, so activity can outlast its cause. This is positive feedback: with weak coupling it amplifies, with strong coupling it runs away unless inhibition keeps up. The balance is not a detail. In healthy mice, silencing the parvalbumin interneurons that provide feedforward inhibition in the circuits between cortex and thalamus was enough to produce seizures like those of absence epilepsy.
+In **recurrent excitation** neurons excite each other, so activity can outlast its cause. This is positive feedback: with weak coupling it amplifies, with strong coupling it runs away unless inhibition keeps up. The balance is not a detail. In mice without epilepsy, silencing the parvalbumin interneurons that provide feedforward inhibition in one region of the circuits between cortex and thalamus was enough to produce seizures like those of absence epilepsy.
 
 ## Common mistakes and limits
 

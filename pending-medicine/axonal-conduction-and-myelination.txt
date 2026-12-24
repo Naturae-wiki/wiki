@@ -1,6 +1,7 @@
-Sources opened: Arancibia-Cárcamo 2017 (eLife, full text), Schmidt & Knösche 2019 (PLoS Comput Biol, intro, discussion, passages by keyword), Wikipedia "Nerve conduction velocity" (via WebFetch extraction). CC BY confirmed for both papers.
-Derived here: D = d/(4 Ri C); v = sqrt(D/T); 13.6-fold lower capacitance; 3.7-fold speed; optimum g = exp(-1/2) = 0.61 from the classical sqrt(ln 1/g) law (Schmidt & Knösche find an exponent nearer 0.7 than 0.5).
-Assumed: T = 0.1 ms (chosen for illustration; it makes the estimate agree with the model), circumference growth of the sheath ignored.
-Figure: own cable model with Hodgkin-Huxley squid channels at 18.5 C, node density 20 times bare axon, bared internodes without voltage-gated channels. Block at 7 internodes is a property of this model, not a clinical number.
-Not verified against a source opened: first and second pain timing (textbook), Latin origin of "saltatory", squid axon of half a millimetre (taken from the Action potential page).
-The fibre table comes from Wikipedia only.
+Independent check. Reopened: Arancibia-Cárcamo 2017 and Schmidt & Knösche 2019 (full texts, CC BY 4.0 confirmed), Wikipedia "Nerve conduction velocity" (page extraction).
+Confirmed: 7 wraps, internode 139.3 µm, node 1.02 µm, axon 0.82 µm, 70 ohm cm, 0.9 µF/cm2 (page rounds to 1), modelled 2.95 m/s, measured range 2.5-15 m/s, optimum internode length; near-linear speed with myelin, square root without, g-ratio 0.6-0.7 in humans; all rows of the fibre table, temperature, below 20 m/s in Guillain-Barré syndrome.
+Recomputed: D, 0.6 m/s, 28 000 times, 13.6, 3.7, 2.2 m/s, 19 internodes, optimum g = 0.61. No factual error found; page unchanged.
+Schmidt & Knösche fit an exponent 0.68 instead of the classical 0.5 for ln(1/g).
+Assumed: T = 0.1 ms (illustrative); growth in circumference of the sheath ignored.
+Figure: cable model with squid channels, looked at but not re-derived; block at 7 bared internodes belongs to this model and is not a clinical number.
+Not opened in a source: delay of second pain in people (consistent with the table), squid axon width, Latin origin of "saltatory".

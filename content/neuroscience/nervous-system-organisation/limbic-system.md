@@ -62,7 +62,7 @@ The amygdala receives almost every kind of sensory signal and has direct access 
 3. **Output.** The **central-medial** part projects to the hypothalamus and the brainstem. From there come the faster heart, the released hormones, the startle and the frozen posture.
 4. **Return.** The changed state of the body is sensed in turn, with the insula as an important cortical station, and the hippocampus stores the episode.
 
-The parts do different jobs, and this has been seen in people. A very rare genetic condition, *Urbach–Wiethe disease*, can calcify the amygdala. In one study five people had damage limited to the **basolateral** part. They were not fearless. Compared with 12 control participants they were *over*-sensitive to threat, as if the reflex path had lost a regulator that also signals safety. "The amygdala is the fear centre" would have predicted the opposite.
+The parts do different jobs, and this has been seen in people. A very rare genetic condition, *Urbach–Wiethe disease*, can calcify the amygdala. In one study five women had damage limited to the **basolateral** part. They were not fearless. Compared with 12 matched control participants, their brain responses to threatening postures differed, and the three of them tested earlier had found it hard to ignore threatening postures that had nothing to do with their task. The authors read this as *over*-sensitivity to threat, as if the reflex path had lost a regulator that also signals safety. "The amygdala is the fear centre" would have predicted the opposite, although five people are few.
 
 ## Body or brain first?
 

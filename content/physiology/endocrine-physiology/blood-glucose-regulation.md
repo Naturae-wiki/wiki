@@ -10,7 +10,7 @@ references:
     author: "Laura Hölzen, Bernd Schultes, Sebastian M. Meyhöfer, Svenja Meyhöfer"
     url: "https://doi.org/10.3390/biomedicines12020391"
     license: "CC-BY-4.0"
-    note: "Order of the defences against falling glucose, levels that define hypoglycaemia, warning symptoms and how they are lost."
+    note: "Insulin falls first, growth hormone from about 3.7 mmol/L; levels that define hypoglycaemia, warning symptoms and how they are lost."
   - title: "Leptin-induced Trafficking of KATP Channels: A Mechanism to Regulate Pancreatic β-cell Excitability and Insulin Secretion"
     author: "V. Cochrane, S.-L. Shyng"
     url: "https://doi.org/10.3390/ijms20112660"
@@ -35,7 +35,7 @@ status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
 ---
-We eat a few times a day, but the brain uses glucose every minute and can neither make nor store a useful amount of it. The blood has to bridge the gap, and it carries surprisingly little: about $4\unit{g}$ in an adult, roughly a teaspoonful of sugar. A meal delivers more than ten times that amount within an hour or two. A long night without food uses about twenty times that amount. Yet the fasting level stays near $4$ to $5.5\unit{mmol/L}$, and in most healthy people it does not go much above $7.8\unit{mmol/L}$ after food.
+We eat a few times a day, but the brain uses glucose every minute and can neither make nor store a useful amount of it. The blood has to bridge the gap, and it carries surprisingly little: about $4\unit{g}$ in an adult, roughly a teaspoonful of sugar. A meal can deliver more than ten times that amount within an hour or two. A long night without food uses about twenty times that amount. Yet the fasting level stays near $4$ to $5.5\unit{mmol/L}$, and in most healthy people it does not go much above $7.8\unit{mmol/L}$ after food.
 
 The blood is thus a corridor, not a warehouse. The warehouse is the **liver**, and two hormones from the pancreas give it opposite instructions. **Insulin** says *store*. **Glucagon** says *release*. The level holds steady because glucose itself controls the two hormones, a clear case of [negative feedback](../homeostasis/homeostasis-and-feedback.md).
 
@@ -49,7 +49,7 @@ The beta cells of the [islets](../../anatomy/nervous-and-endocrine-systems/endoc
 4. With potassium held in, the membrane depolarises.
 5. Voltage-gated calcium channels open, calcium enters, and granules release insulin.
 
-No receptor for glucose is involved: the chain counts *fuel*. When glucose is low the channels reopen and secretion fades.
+No receptor on the cell surface is needed for this: the chain counts *fuel*. When glucose is low the channels reopen and secretion fades.
 
 Food in the gut adds a signal in advance. The **incretins** GLP-1 and GIP, released by the intestine, strengthen the response of the beta cell to glucose. The same glucose therefore releases more insulin when swallowed than when given into a vein.
 
@@ -59,7 +59,7 @@ The neighbouring **alpha cells** do the reverse. They release glucagon when gluc
 
 | | insulin (after a meal) | glucagon (between meals) |
 |---|---|---|
-| liver | takes up glucose, makes glycogen; stops releasing glucose | breaks down glycogen, makes new glucose |
+| liver | takes up glucose, makes glycogen; releases less glucose | breaks down glycogen, makes new glucose |
 | muscle | takes up glucose, makes glycogen | little effect |
 | fat tissue | takes up glucose, keeps its fat | little effect in people at usual levels |
 | blood glucose | falls | rises |
@@ -72,15 +72,15 @@ In the **liver** the two hormones pull on the same enzymes through [second messe
 
 ## The defences against a fall
 
-A fall is the more urgent danger, since the brain fails within minutes when glucose is very low. The defences are layered, and they come in order as glucose falls.
+A fall is the more urgent danger, since the brain fails within minutes when glucose is very low. The defences are layered. They start in roughly this order as glucose falls.
 
 1. **Insulin secretion falls**, while glucose is still in the normal range. This alone lets the liver release glucose.
 2. **Glucagon rises**, a little below that range.
-3. **Adrenaline rises** at about the same point. It acts on the liver like glucagon, restrains insulin and causes the *warning symptoms*: tremor, a pounding heart, sweating.
-4. **Growth hormone and cortisol** rise too. Their effect on glucose takes hours, so they matter in a long fast more than in a sudden fall.
+3. **Adrenaline rises** at about the same point. It acts on the liver like glucagon and restrains insulin. When glucose falls further, to about $3.2\unit{mmol/L}$ in one study of ten healthy volunteers, adrenaline and the sympathetic nerves together cause the *warning symptoms*: tremor, a pounding heart, sweating.
+4. **Growth hormone and cortisol** rise too, growth hormone at nearly the same level as glucagon. Their effect on glucose takes hours, so they matter in a long fast more than in a sudden fall.
 5. **Behaviour**: hunger, and eating.
 
-A value below $3.9\unit{mmol/L}$ is called level 1 *hypoglycaemia* in people with diabetes, and below $3.0\unit{mmol/L}$ level 2, at which the brain itself begins to suffer: confusion, odd behaviour, in the end seizures and coma. After repeated episodes the hormonal answer and the warning symptoms start at lower values or fail. This is *hypoglycaemia unawareness*. The layers explain why hypoglycaemia is rare in healthy people but common under insulin treatment: injected insulin does not fall when glucose does, so the first defence is lost.
+A value below $3.9\unit{mmol/L}$ is called level 1 *hypoglycaemia* in people with diabetes, and below $3.0\unit{mmol/L}$ level 2. Near this value the brain itself begins to suffer: confusion, odd behaviour, in the end seizures and coma. After repeated episodes the hormonal answer and the warning symptoms start at lower values or fail. This is *hypoglycaemia unawareness*. The layers explain why hypoglycaemia is rare in healthy people but common under insulin treatment: injected insulin does not fall when glucose does, so the first defence is lost.
 
 ## Worked example: a night without food
 
@@ -92,7 +92,7 @@ $$
 
 **How long would the blood last alone?** Its $4\unit{g}$ divided by $0.14\unit{g/min}$ gives $29$ minutes. Even with the glucose dissolved in the fluid between the cells, perhaps $12\unit{g}$ in all, the supply would be used up in about an hour and a half.
 
-**What must the liver deliver?** In ten hours, $84\unit{g}$, or $21$ times the content of the blood. Part comes from glycogen, part from gluconeogenesis.
+**What must the liver deliver?** With some help from the kidney, in ten hours $84\unit{g}$, or $21$ times the content of the blood. Part comes from glycogen, part from gluconeogenesis.
 
 **How exact must the balance be?** Suppose release falls short of use by only $10\,\%$, which is $14\unit{mg/min}$ or $0.84\unit{g/h}$. From a pool of $12\unit{g}$ at $5\unit{mmol/L}$, that takes $7\,\%$ per hour, about $0.35\unit{mmol/L}$ each hour. By morning the level would be near $1.5\unit{mmol/L}$. No fixed setting could be accurate enough. Only continuous correction can hold the level.
 
@@ -107,7 +107,7 @@ When insulin is lacking, or the tissues respond poorly, the real curve moves tow
 ## Misconceptions and limits
 
 - **"Insulin is needed for glucose to enter any cell."** Brain, liver and red cells take it up without. Muscle at work also takes up more without extra insulin.
-- **"Sugar in the blood comes from the last meal."** After a night's fast nearly all of it has been released by the liver, with a smaller share from the kidney.
+- **"Sugar in the blood comes from the last meal."** After a night's fast most of it has been released by the liver, and a smaller share, about a quarter by some estimates, by the kidney.
 - **"Glucagon is insulin's exact mirror."** It acts almost only on the liver, and it shares its task with adrenaline.
 - **"Glucose is constant."** It moves all day; what is narrow is the range.
 - Threshold values, rates and peaks differ with age, pregnancy, meal, activity and method. The numbers here serve to show proportions, not to judge a result.

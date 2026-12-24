@@ -1,0 +1,6 @@
+Sources opened in full text: PRISMA 2020 explanation (searched for the points cited, not read end to end), Zheng 2023, Dwan 2013 (searched).
+REAL data: the five stool-test trials (Zheng, Table 2). Standard errors, weights, Q, I2, tau2, intervals recomputed by the figure script; my DerSimonian-Laird result 0.878 (0.803-0.961), I2 59 % equals the published 0.88 (0.80-0.96), 59 %. Funen appears in the paper as "Shaukat Finland, 2021" in one table, but its programme is the Funen trial (Denmark).
+Derived here: inverse-variance weights, mean of Q, tau2 estimator, mean of a truncated normal (2.338).
+Prediction interval: t with k-2 degrees of freedom (some authors use k-1); formula from textbook knowledge, PRISMA only names it.
+SIMULATED: the 50 trials of the funnel plot (seed fixed; the rule for hiding trials is invented and stated).
+Not verified in an opened source: names "forest plot" conventions; "about ten studies" comes from an example quoted in PRISMA. The Minnesota explanation is labelled as post hoc; the paper reports a subgroup difference by adherence (0.78 against 0.92).

@@ -1,4 +1,6 @@
-Sources opened in full: STROBE explanation (Box 8, items 12b, 16, 17), CONSORT 2025 explanation (item 26; its licence line is ambiguous, see the notes of randomised-controlled-trials).
-Thrombosis: odds ratios 3.7, 6.9 and 34.7 as quoted in STROBE from the original study, which was not opened. STROBE prints 3.7 x 6.9 = 25.7 (unrounded ORs); the page gives 25.5 from the rounded values; the ratio is 1.4 either way. "May be due to chance" for this ratio is a judgement: no interval was found in the source. The baseline of 1 in 10 000 is STROBE's own illustration.
-DERIVED: the identity between the scales, RERI, ratio of risk ratios with its interval. Other examples INVENTED, recomputed by script (2.95 standard errors, 1.6 to 10; 0.93, 0.56 to 1.55).
-Not checked in a source: odds ratios varying where risk ratios do not (follows from the definitions).
+Checked independently in full text (by passage): STROBE explanation (Box 8, items 12b, 16, 17: 3.7, 6.9, 34.7, ratio 1.4, additive 9.6, RERI 25.1; errors in comparing P-values), CONSORT 2025 (report relative and absolute effects). STROBE: CC BY 4.0 confirmed.
+OPEN: the licence of CONSORT 2025 is returned as CC BY 4.0, but its copyright line also says "No commercial re-use"; please decide whether to keep it.
+Recomputed: identity between the scales, both tables, average RR 2 and 3, standard errors, 1.6 to 10, 0.93 (0.56 to 1.55). Figure agrees.
+Corrected: "slight and may be due to chance" for the departure from multiplication, which no source supported; the page now says these figures do not show it.
+STROBE prints 25.7 for the product (unrounded odds ratios); the page has 25.5 from the rounded ones.
+The original thrombosis study was not opened. All other examples are invented and labelled so. That odds ratios can vary where risk ratios do not follows from the definitions.

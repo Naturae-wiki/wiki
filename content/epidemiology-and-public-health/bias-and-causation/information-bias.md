@@ -131,7 +131,7 @@ Prevention is worth more than repair. Useful measures are records written before
 
 **"A larger study will average the errors out."** $\text{Se}$ and $\text{Sp}$ do not depend on the size of the study. The estimate becomes a more precise version of the wrong value.
 
-**"Only exposure and outcome matter."** If a confounder is misclassified, adjusting for it removes only part of the *confounding*.
+**"Only exposure and outcome matter."** If a confounder is misclassified, adjusting for it usually removes only part of the *confounding*.
 
 **"Information bias and selection bias are the same thing."** *Selection bias* concerns who is in the table, information bias in which cell they are put.
 

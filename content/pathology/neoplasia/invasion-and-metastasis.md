@@ -54,7 +54,7 @@ Invasion comes first, but does not guarantee metastasis. Together they are the a
 
 **1. Loosening contacts.** Epithelial cells are tied to one another by junctions, in which the protein **E-cadherin** of one cell grips that of the next. Many invading cells have less of it. They may pass through a partial **epithelial-mesenchymal transition** (EMT), a programme also used in the embryo: transcription factors such as Snail, Twist and ZEB1 turn down E-cadherin and turn up proteins of mobile cells, such as N-cadherin and vimentin.
 
-**2. Crossing the basement membrane and matrix.** Under every epithelium lies a **basement membrane**, a dense sheet of matrix. Tumour cells push actin-filled protrusions, **invadopodia**, into it. These carry and release enzymes that cut matrix proteins, the **matrix metalloproteinases** (MMPs). Beyond it, cells move singly or as connected groups. Some squeeze through gaps with little digestion.
+**2. Crossing the basement membrane and matrix.** Under an epithelium lies a **basement membrane**, a dense sheet of matrix. Tumour cells push actin-filled protrusions, **invadopodia**, into it. These carry and release enzymes that cut matrix proteins, the **matrix metalloproteinases** (MMPs). Beyond it, cells move singly or as connected groups. Some squeeze through gaps with little digestion.
 
 **3. Entering a vessel (intravasation).** The vessels of a tumour are tortuous and leaky, with an abnormal basement membrane, so cells can enter actively or be shed passively.
 
@@ -98,7 +98,7 @@ For $N = 1000$ it is 9.5 %; for $N = 10\,000$, 63 %; for $N = 100\,000$, more th
 | Route | Path | Typical consequence |
 |---|---|---|
 | **Lymphatic** | into lymphatic vessels, then the nodes that drain the region | breast cancer in the nodes of the armpit |
-| **Blood (haematogenous)** | mostly into veins and capillaries, then to the next capillary bed | tumours of the bowel in the liver, through the portal vein; many others in the lung |
+| **Blood (haematogenous)** | mostly into veins and capillaries, then to the next capillary bed | most tumours of the bowel in the liver, through the portal vein; many others, and those of the lowest rectum, in the lung |
 | **Transcoelomic** | across a body cavity, carried by its fluid | ovarian cancer on the peritoneum and omentum |
 
 The first node to receive lymph from the tumour is the **sentinel node**. If it holds no tumour cells, spread to the others is unlikely. The routes are connected: lymph returns to the blood, and in experiments cells can pass from a node directly into its small veins.
@@ -112,7 +112,7 @@ Two explanations complement each other.
 - **Anatomy.** Cells tend to be trapped in the first capillary bed downstream. This accounts for much spread to the liver and the lung.
 - **Seed and soil.** In 1889 Stephen Paget argued that the seed grows only in a suitable soil. Bone is affected in over 70 % of people with advanced breast or prostate cancer, far more than its place in the circulation would suggest. In marrow the vessel walls have wide gaps, and the local cells offer signals that help growth. Breast cancer there often provokes loss of bone, prostate cancer formation of new bone.
 
-For the spine a third idea was proposed: spread through a valveless network of vertebral veins described by Oscar Batson. Experiments have since questioned its importance. There is also evidence, mainly from animals, that a tumour can send out signals that prepare the distant soil before any cell arrives.
+For the spine a third idea was proposed: spread through a valveless network of vertebral veins described by Oscar Batson. Later work has questioned its importance. There is also evidence, mainly from animals, that a tumour can send out signals that prepare the distant soil before any cell arrives.
 
 ## Misconceptions and limits
 

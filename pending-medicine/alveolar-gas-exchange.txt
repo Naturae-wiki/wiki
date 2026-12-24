@@ -1,5 +1,6 @@
-Sources: Wikipedia "Gas exchange" (typical pressures, tidal volume, dead space, resting lung volume, barrier, area); Slobod et al. 2022 (dead space). Also read via PubMed but not listed because the licence was not confirmed: Miserocchi et al. 2022, https://doi.org/10.3389/fphys.2022.811129 (transit time = capillary volume/flow, equilibration at rest and not at work in hypoxia).
-Derived on the page: constant 863, P_CO2 equation, full alveolar gas equation (nitrogen balance), dead-space example, mean diffusion gradient. Numbers recomputed by script; the figure script integrates the capillary uptake with a Hill curve (P50 27, n 2.7, Hb 150 g/L).
-Assumed round values, NOT checked against a source: CO2 production 200 mL/min, R 0.8, water vapour 47 mmHg at 37 C, capillary volume 75 mL, diffusing capacity 25 (normal) and 6 (slowed), venous PO2 32 mmHg in the thin-air case.
-From general knowledge, not found in an opened source: CO2 more than twenty times as soluble as O2 and about twenty times faster per mmHg (Graham factor 0.85 computed).
-Wikipedia gives a barrier of 2.2 um and areas from 70 to 145 m2; the page says "about a micrometre" and "order of 100 m2" and that averages vary, in line with the lower respiratory tract page.
+Independent check: Wikipedia "Gas exchange" (tidal volume, dead space, resting lung volume, pressures, barrier 2-2.2 um, area 70-145 m2) and "Alveolar gas equation" (47 mmHg, ratio 0.8). Slobod 2022 opened, only its use of dead space seen. Miserocchi 2022 (licence not confirmed, not listed): transit time = capillary volume / cardiac output, incomplete equilibration in hypoxic work.
+Recomputed: PCO2 41.1 and 71.9, PO2 100.5 and 63.6 mmHg, capillary uptake within 1 mmHg of alveolar at 0.31 s.
+Corrected: doubling ventilation gives 101 -> 125 mmHg, not 126; barrier thickness worded as an order of magnitude; the zero-ventilation limit is stated as a limit of the simple model.
+Assumed round values: CO2 production 200 mL/min, capillary volume 75 mL, diffusing capacity 25 and 6, venous PO2 32 mmHg in thin air.
+NOT verified in an opened source: CO2 more than twenty times as soluble as O2 and about twenty times faster per mmHg (undisputed textbook values).
+All listed licences confirmed with get_copyright_status (Wikipedia: CC BY-SA). Figure rendered and looked at.

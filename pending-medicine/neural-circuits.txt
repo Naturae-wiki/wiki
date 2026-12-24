@@ -1,6 +1,5 @@
-Sources opened in full text (PMC): Leitch 2024, Cenedese et al. 2017, Kingdom 2014 (all CC BY 4.0). Also read, not listed because the licence could not be confirmed: Luhmann 2023 (Pflugers Arch, 10.1007/s00424-023-02830-y), which supports disinhibition (VIP cells inhibiting somatostatin cells) and recurrent excitation prolonging activity.
-Derived here and recomputed by script: averaging sigma/sqrt(N); coincidence window tau ln(A/(theta-A)) = 13.9 ms; feedback E = gI/(1+G) and the one-step-delay sequence; the lateral inhibition example (6, 4, 14, 12).
-Assumed, illustrative: A = 10 mV, tau = 20 ms, 15 mV to threshold (same as Synaptic integration), inhibition delay 2 ms, k = 0.2, all rate values. The assumption that inhibition cancels the depolarisation completely is a simplification.
-The table of motifs is general textbook knowledge; "motifs recur in the spinal cord" was checked only in an abstract (Renshaw cells, recurrent inhibition).
-The seizure statement is from mice (absence-like, spike-wave discharges, when feedforward PV cells were silenced), as reported by the review, not checked in the primary paper.
-Figure hand-built; lateral inhibition is drawn with direct inhibitory lines, and says that the inhibitory cells are omitted.
+Checked independently in full text (by passage): Leitch 2024 (feedforward and feedback inhibition, targets of parvalbumin cells, gamma, focal silencing in non-epileptic mice giving absence seizures), Cenedese 2017 (horizontal cells, lateral inhibition, contrast, redundancy; zebrafish study), Kingdom 2014 (Mach bands absent at step edges). CC BY 4.0 confirmed.
+Recomputed: 13.9 ms and its limits, 16.0 and 17.8, the delay sequence, the edge values 6, 4, 14, 12. Figure agrees.
+Corrected: the mouse experiment silenced cells focally, in one region, in mice without epilepsy; delayed inhibition "can make" rhythms.
+Illustrative values: A 10 mV, threshold 15 mV, tau 20 ms, delay 2 ms, k 0.2, all rates; complete cancellation by inhibition is a simplification.
+NOT verified in an opened source (textbook): the table of motifs in general, disinhibition, recurrent excitation, motifs in the spinal cord. The seizure result comes from the review, not from the primary paper.

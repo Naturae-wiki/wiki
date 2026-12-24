@@ -1058,5 +1058,676 @@
    "figures/microbiology/bacteria/bacterial-growth-curve.svg"
   ],
   "notes": "Independent check. Searched in full text: Westphal 2016 (CC BY 4.0 confirmed): doubling 18 and 23.5 min, 8-16 h early stationary phase, death phase after about 48 h, about 10^7 CFU/ml later, K-12 strain, turnover of mutants. Wikipedia Bacterial growth was NOT reopened in this check.\nRecomputed: 16.6 doublings and 8.3 h; mu 2.3 and 1.39 per h; g and lag of the worked example; 7.66 generations, 202 v 1024; 4.7e6 kg and 2.2e28 kg; 16.1 h for D = 0.043 per h. All correct. No text changed.\nThe 1024 v 202 comparison is calculated from published doubling times, not measured.\nInvented: counts of the worked example and all parameters of the figure.\nAssumed: cell mass 1 pg; Earth about 6e24 kg.\nNot sourced: growth in tissue differs from broth, turbidity follows mass (textbook), stated without numbers.\nFigure viewed: correct; 10.3 h end of growth agrees with the text."
+ },
+ {
+  "page": "physiology/endocrine-physiology/hypothalamic-pituitary-axis",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/physiology/endocrine-physiology/hypothalamic-pituitary-axis.md",
+   "figures/physiology/endocrine-physiology/pituitary-axis.py",
+   "figures/physiology/endocrine-physiology/pituitary-axis.svg"
+  ],
+  "notes": "Independent check. Full text searched claim by claim: the four listed reviews (CC BY 4.0 and authors confirmed); also Persani 2019 (10.1530/EC-18-0515, CC BY-NC per writer, not listed).\nConfirmed: CRH/vasopressin into portal blood; fast (seconds-minutes) and delayed (hours-days) feedback, rodents; hourly pulses under constant low-dose CRH in rats (a high dose gave constant secretion); GnRH in portal, not peripheral blood; loss of response to continuous GnRH (cell culture); TRH up in cold, down in fasting; IGF-1 inhibits GH and GHRH; raised prolactin after stalk damage, and low or normal TSH as the hallmark of central hypothyroidism (Persani).\nRecomputed: model values 0.5, 2, 1.5 -> T = 2, P = 0.5. The model T = gP, P = h/T is the writer's, for teaching only.\nChanged: hormone taken from outside is now its own table row, since a test may not detect a synthetic hormone; vasopressin mainly under stress.\nNot checked in a source (textbook): size of a pea, amplification from level to level, the \"secondary excess\" row, settling in hours to weeks."
+ },
+ {
+  "page": "physiology/endocrine-physiology/thyroid-hormone-physiology",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/physiology/endocrine-physiology/thyroid-hormone-physiology.md",
+   "figures/physiology/endocrine-physiology/thyroid-hormone-synthesis.py",
+   "figures/physiology/endocrine-physiology/thyroid-hormone-synthesis.svg"
+  ],
+  "notes": "Independent check. Reopened: Wikipedia \"Thyroid hormones\" (page extraction), Köhrle 2023, Yau & Yen 2020, Ren & Zhu 2022, Rodríguez-Rodríguez 2019 (full texts); CC BY 4.0 of the four papers confirmed.\nConfirmed: 30-fold iodide gradient, tyrosine and hormone counts per thyroglobulin, 14:1 release, 70 % on TBG, 0.03/0.3 % free, T4 half-life about a week, potency 3-5 times, 1 in 1600-3400; TSH stimulates all steps and growth of the gland; outer/inner ring for D1-D3; high T4 and TSH in D2 knockout mice; receptor repression and activation.\nCorrected: 150 µg iodine is the usual adult recommendation, not its lower end (abstract of Koukkou 2017, doi 10.23736/S0026-4806.17.04923-0, licence not checked, so not listed). That abstract also supports the statement on excess iodine.\nRecomputed: 0.653, 230 µg, 4/14, 3.3 half-lives. The 14:1 ratio is taken as molecules (stated); the source does not say. By mass the result would be about 34 % instead of 29 %.\nSources disagree on T4:T3 secretion (14:1 against 80:20).\nNot opened in a source: symptoms in the table and reversibility of adult effects (textbook)."
+ },
+ {
+  "page": "physiology/endocrine-physiology/adrenal-hormones-and-stress-response",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/physiology/endocrine-physiology/adrenal-hormones-and-stress-response.md",
+   "figures/physiology/endocrine-physiology/adrenal-layers-and-two-waves.py",
+   "figures/physiology/endocrine-physiology/adrenal-layers-and-two-waves.svg"
+  ],
+  "notes": "Checked independently. Kater 2022 read in full; Szczepanska-Sadowska 2024, Rossier 2016 and Gjerstad 2018 searched by passage in full text: zones and enzymes, cortisol about 1000 x aldosterone, 11b-HSD2 and liquorice, small depolarisation opening T-type channels, occupancy of the two receptors. Licences CC BY 4.0 confirmed.\nAdded: Cadegiani & Kater 2016 (CC BY 4.0), abstract read, for the \"adrenal fatigue\" bullet.\nRecomputed: 6.0 and 10.8 mV, 1/1001, 9000-fold, 37 % of peak at 2 h in the figure.\nCorrected: nervous control of the medulla not absolute; ACTH also stimulates aldosterone; aldosterone in Cushing's \"normal or low\"; cortisol rhythm limited to people who sleep at night; figure text (37 %, not a third).\nSources differ: another listed review gives aldosterone as \"hundreds of times\" lower than cortisol.\nNOT verified in a source: half-lives in the figure (2 and 60 min, labelled as a model); the table row by row; airway effect; standing and exercise as triggers; emergency in intercurrent illness. The Wikipedia article (80 % adrenaline) was not reopened in this check."
+ },
+ {
+  "page": "physiology/endocrine-physiology/blood-glucose-regulation",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/physiology/endocrine-physiology/blood-glucose-regulation.md",
+   "figures/physiology/endocrine-physiology/glucose-two-responses.py",
+   "figures/physiology/endocrine-physiology/glucose-two-responses.svg"
+  ],
+  "notes": "Independent fact-check. Licences (all CC BY 4.0), titles and authors confirmed for the five references. Hölzen read in full; the other four searched for the claims used.\nChecked in sources: insulin falls first, levels 3.9 and 3.0 mmol/L, growth hormone from 3.7 (Hölzen); glucagon and adrenaline from 3.8, autonomic symptoms from 3.2, cognitive decline from 2.7 mmol/L in 10 volunteers (Mitrakou 1991, abstract, 10.1152/ajpendo.1991.260.1.E67); KATP chain; islet inhibition of glucagon; AKT and glycogen enzymes; portal route. 4 g in blood at 70 kg (Wasserman 2009, abstract). Kidney about 25 % of release (Buczkowska 2004, abstract; Cano 2002). Glucagon has little effect on human fat at usual levels (Gravholt 2001, Pereira 2020, abstracts).\nRecomputed: 29 min, about 86 min, 84 g, 7 %/h, 1.5 mmol/L.\nASSUMED: glucose space 14 L; 10 % shortfall; the model in the figure (own parameters, not a fit).\nWriter's source, not reopened: 2 mg/kg/min (van Albada 2023, PMC10471981).\nNot checked in a source: missing glucose-6-phosphatase in muscle, insulin-independent uptake by working muscle and red cells, cortisol acting over hours (Hölzen calls its role unclear)."
+ },
+ {
+  "page": "physiology/endocrine-physiology/calcium-and-phosphate-regulation",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/physiology/endocrine-physiology/calcium-and-phosphate-regulation.md",
+   "figures/physiology/endocrine-physiology/calcium-balance-and-pth.py",
+   "figures/physiology/endocrine-physiology/calcium-balance-and-pth.svg"
+  ],
+  "notes": "Independent check, by passages of the PubMed full texts: Papadopoulou 2021 (total and ionised calcium, 45/10/45 % fractions, PTH response within seconds to minutes, vitamin D defects giving low calcium, low phosphate, high PTH), Lombardi 2020 (RANKL/OPG, intermittent PTH), Fleet 2022 (TRPV6, calbindin), Babic Leko 2021 (calcitonin inhibits osteoclasts). Wikipedia \"Calcium metabolism\" was not reopened by the checker, so the daily fluxes rest on the writer's reading.\nCorrected: adult phosphate lower limit 1.1 -> 0.8 mmol/L (Papadopoulou prints 1.12-1.45; the usual threshold for low phosphate is 0.81, Wikipedia \"Hypophosphatemia\"); calcitonin sentence softened (one small study, PMID 15258552, found lower mean calcium after thyroidectomy).\nKidney-failure row of the table: supported by the abstract of Habas 2021 (10.7759/cureus.16388).\nRecomputed: 238 mmol filtered, 23 % a day, 7 % a year.\nASSUMED: PTH curve is a Hill function, half-point 1.05 mmol/L, exponent 15 (33 % and 12 % follow).\nNOT verified: phosphate effect of calcitonin; 180 L/day filtered (textbook).\nAll listed licences confirmed with get_copyright_status (Wikipedia: CC BY-SA). Figure rendered and looked at."
+ },
+ {
+  "page": "physiology/cardiovascular-physiology/cardiac-output",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/physiology/cardiovascular-physiology/cardiac-output.md",
+   "figures/physiology/cardiovascular-physiology/cardiac-output.py",
+   "figures/physiology/cardiovascular-physiology/cardiac-output.svg"
+  ],
+  "notes": "INDEPENDENT CHECK. Opened in full text (PMC), licence CC BY 4.0 confirmed: Walley 2016, Magder 2016 (has a published correction, PMC5267454, not read), Sequeira 2017, Fecher 2021.\nConfirmed there: fivefold output in exercise (Magder: young males; page now says men), right atrial pressure hardly changing at peak exercise, gradient 4 to 8 mmHg, Frank-Starling as fine adjustment; strengthening a healthy heart adds little, afterload matters in the failing one (Walley); titin and lattice spacing (Sequeira); 5-6 L/min and 250 mL/min (Fecher).\nRecomputed: table 89.5 / 103.1 / 81.7 / 100.0 mL, pressures 116/134/138/130, exercise 19.8 L/min and factors 2.4, 1.22, 2.93, Fick example.\nModel values: E, V0, EDV and Ea are rounded or chosen; Fick contents, Rv = 1 and the exercise numbers are illustrative. Shoulders of the loops in the figure are schematic. Figure looked at.\nChanged: opening question no longer says the heart has no measuring device (it has stretch receptors).\nTextbook knowledge, not looked up: cardiac index, catecholamines and calcium, pericardium in the intact heart, near-equal output of the two ventricles."
+ },
+ {
+  "page": "physiology/cardiovascular-physiology/electrocardiogram-waves",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/physiology/cardiovascular-physiology/electrocardiogram-waves.md",
+   "figures/physiology/cardiovascular-physiology/ecg-waves.py",
+   "figures/physiology/cardiovascular-physiology/ecg-waves.svg"
+  ],
+  "notes": "Independent check. Dykiert 2024 full text searched claim by claim (CC BY 4.0): Table 4 controls P 102, PQ 156, QRS 100, QT 385 ms, rate 68, all confirmed. Added to the page: 56 women and 13 men, mean age 59, 39 % with hypertension, so not a healthy reference group.\nWikipedia \"Electrocardiography\" (WebFetch extract, first 100,000 characters) confirms 10 electrodes/12 leads, paper scale, sign of deflection, septum left to right, S wave, epicardium recovering first, atrial recovery hidden in QRS, PR 0.12-0.2 s, QRS limit 0.11-0.12 s, axis -30 to 105 degrees.\nRecomputed: axis 49.1 degrees, 0.917 mV, lead II 0.900; 300 rule.\nFigure looked at: projections and labels correct. Wave heights and the two-cell action potentials (onset 40/75 ms, end 340/305 ms) are assumed.\nNot checked in a source (textbook): \"about a millivolt\", ventricular contraction between QRS and end of T, pulseless electrical activity, how much transmural and apex-base differences add to T."
+ },
+ {
+  "page": "physiology/renal-physiology/body-fluid-compartments",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/physiology/renal-physiology/body-fluid-compartments.md",
+   "figures/physiology/renal-physiology/fluid-compartments.py",
+   "figures/physiology/renal-physiology/fluid-compartments.svg"
+  ],
+  "notes": "Independent check. Reopened: Wikipedia \"Fluid compartments\" (page extraction: 28, 10.5, 3.5 L, CSF 150 mL, third space); Bianchetti 2009 (10.1186/1824-7288-35-36) and Peruzzo 2010 (-36-78), full texts; Tinsley 2023 (10.3389/fnut.2023.1221774), full text. The first two are CC BY 2.0 (confirmed), not accepted by the schema; for Tinsley the licence tool gives none. So none is listed.\nConfirmed there: water share 75/60/50 %, sodium 135-145, 90 % of effective osmolality, albumin 40 and 10 g/L, urea ineffective, glucose without insulin, brain swelling and shrinkage with adaptation over hours to days, heavy water 10.9 g and 44.7 L in men, correction for exchange.\nCorrected: sex difference in water content (men 2 to 10 per cent higher, not \"a few\"); reason for the sensitivity of the brain softened.\nRecomputed: all four 3-litre cases and the added-salt case.\nConflict: Bianchetti gives the intravascular share of ECF as one third (paediatric rule of 3); the page uses 10.5/3.5 L.\nNot opened in a source: markers for ECF and plasma volume, low water content of fat, slowly mixing water of bone and dense tissue, intracellular ion values (textbook)."
+ },
+ {
+  "page": "pathology/systemic-disease-mechanisms/heart-failure-pathophysiology",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/pathology/systemic-disease-mechanisms/heart-failure-pathophysiology.md",
+   "figures/pathology/systemic-disease-mechanisms/heart-failure.py",
+   "figures/pathology/systemic-disease-mechanisms/heart-failure.svg"
+  ],
+  "notes": "Checked independently in full text (by passage): Profire 2025 (EF classes, survival 87 and 57 %, angiotensin II, apoptosis, catecholamine toxicity, basic drug classes), Walley 2016, Magder 2016 (blood collects in the lungs when the left side is weaker), Xiang 2022 (19 trials, no lower mortality, HR 0.71, credible interval 0.60 to 0.83). All CC BY 4.0, confirmed.\nRecomputed: all stroke volumes, EF, outputs, filling pressures 7.3, 19.6 and 16.3 mmHg, afterload 12 and 7 %, wall stress x 3.0.\nCorrected: \"every one of these changes lowers E or steepens the curve\" (volume load widens the chamber instead); interval is a Bayesian credible interval against placebo; \"flat part of the filling curve\" was the wrong curve.\nIllustrative, not patient data: E 0.9, EDV 190 mL, rate 90, Ea 1.6.\nNOT verified in an opened source: narrowing of veins by sympathetic nerves, neck veins and leg swelling, side-by-side against end-to-end growth (textbook). Survival figures come from a secondary source. No mortality claim is made for reduced ejection fraction."
+ },
+ {
+  "page": "pathology/haemodynamic-disorders/circulatory-shock",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/pathology/haemodynamic-disorders/circulatory-shock.md",
+   "figures/pathology/haemodynamic-disorders/shock.py",
+   "figures/pathology/haemodynamic-disorders/shock.svg"
+  ],
+  "notes": "Independent fact-check. Licences (CC BY 4.0), titles and authors confirmed for the four papers; texts searched for the claims used.\nChecked: extraction plateau 60-70 %, organ values heart 60 %, kidney 15 %, consumption about 250 mL/min, stages, endothelial injury (Fecher 2021, haemorrhage only); stressed volume 25-30 % (Magder); lactate in sepsis (Garcia-Alvarez); septic cardiomyopathy (Ehrman); four stages, adenosine to uric acid, septic about 60 % of cases, warm skin and slow heart in neurogenic shock, gut bacteria \"may enter\" (Wikipedia). Pressure at 20-30 % blood loss inconstant, low at 30 % (PMC9821021), so \"up to 30 % hidden\" was softened.\nRecomputed: mean pressures 93/75/82/59, deliveries, extractions, critical delivery 385 (357-417), 68 mL/min, 4.1 L/h.\nIllustrative choices: outputs, contents, resistances, the sharp 65 % limit.\nNot checked in a source: weakening of the heart by low coronary pressure; the pattern table (textbook).\nNo treatment and no mortality figure is given."
+ },
+ {
+  "page": "physiology/respiratory-physiology/alveolar-gas-exchange",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/physiology/respiratory-physiology/alveolar-gas-exchange.md",
+   "figures/physiology/respiratory-physiology/alveolar-pressures-and-diffusion.py",
+   "figures/physiology/respiratory-physiology/alveolar-pressures-and-diffusion.svg"
+  ],
+  "notes": "Independent check: Wikipedia \"Gas exchange\" (tidal volume, dead space, resting lung volume, pressures, barrier 2-2.2 um, area 70-145 m2) and \"Alveolar gas equation\" (47 mmHg, ratio 0.8). Slobod 2022 opened, only its use of dead space seen. Miserocchi 2022 (licence not confirmed, not listed): transit time = capillary volume / cardiac output, incomplete equilibration in hypoxic work.\nRecomputed: PCO2 41.1 and 71.9, PO2 100.5 and 63.6 mmHg, capillary uptake within 1 mmHg of alveolar at 0.31 s.\nCorrected: doubling ventilation gives 101 -> 125 mmHg, not 126; barrier thickness worded as an order of magnitude; the zero-ventilation limit is stated as a limit of the simple model.\nAssumed round values: CO2 production 200 mL/min, capillary volume 75 mL, diffusing capacity 25 and 6, venous PO2 32 mmHg in thin air.\nNOT verified in an opened source: CO2 more than twenty times as soluble as O2 and about twenty times faster per mmHg (undisputed textbook values).\nAll listed licences confirmed with get_copyright_status (Wikipedia: CC BY-SA). Figure rendered and looked at."
+ },
+ {
+  "page": "physiology/respiratory-physiology/oxygen-transport-by-haemoglobin",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/physiology/respiratory-physiology/oxygen-transport-by-haemoglobin.md",
+   "figures/physiology/respiratory-physiology/oxygen-dissociation-curve.py",
+   "figures/physiology/respiratory-physiology/oxygen-dissociation-curve.svg"
+  ],
+  "notes": "INDEPENDENT CHECK. Boening 2014 opened in full text, CC BY 4.0 confirmed: P50 26.7 and 27.0 mmHg, n about 2.6 (usual 2.7), Bohr coefficient about -0.5 for CO2, -0.40 to -0.45 for lactic acid, BPG binds deoxyhaemoglobin, high affinity of fetal haemoglobin. Wikipedia \"Gas exchange\" read through a WebFetch extract: 20 mL per 100 mL, 100 mmHg arterial; it gives 45 mmHg for blood reaching the lung, the page uses the usual textbook 40.\nFecher 2021 (10.3390/jcm10204793) agrees with 20.7 mL/dL in men.\nRecomputed: all saturations, contents 206, 156, 104, 229 mL/L, 28 mmHg in the anaemia case, P50 34 and 61 % at pH 7.2, 78 mL/L, 80 L/min, 79 % and 93 % for the curve without cooperation.\nCorrected: \"never S-shaped\" now limited to a linear axis (it is S-shaped on a logarithmic one); the pH example is tied to carbon dioxide, since lactic acid shifts less; reference note.\nFigure looked at, agrees with the page.\nTextbook knowledge, not found in an opened source: 1.34 to 1.39 mL/g and 0.0314, methaemoglobin, weaker BPG binding by fetal haemoglobin, carbon monoxide and pulse oximetry, slope tending to one at the extremes.\nAssumed: 5 L/min, 250 mL/min, pH 7.2."
+ },
+ {
+  "page": "physiology/respiratory-physiology/ventilation-perfusion-matching",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/physiology/respiratory-physiology/ventilation-perfusion-matching.md",
+   "figures/physiology/respiratory-physiology/ventilation-perfusion-ratio.py",
+   "figures/physiology/respiratory-physiology/ventilation-perfusion-ratio.svg"
+  ],
+  "notes": "Independent check. Full text searched claim by claim: Slobod 2022 (CC BY 4.0; author initials corrected to D. Slobod, A. Damia), Ariyaratnam 2013 (CC BY 3.0), Berg 2022 (10.1113/EP089405, not listed). Wikipedia article via WebFetch: whole lung about 0.8, apex higher, base lower, shunt/dead space.\nConfirmed: Berggren and Bohr equations, narrowing of airways at low CO2, nitrogen washout with collapse, pleural gradient with ventilation and perfusion rising towards the base. One-lung hypoxia: 55 to 33 % in 12 volunteers, no shift in 6 anaesthetised patients (now stated). Tibetans lack the rise in pulmonary pressure (added).\nThe reference note claimed that Slobod uses pure oxygen to tell shunt from low ratios; not found there, note corrected. That test stays as textbook knowledge.\nRecomputed from the script: 53/119 mmHg, 182/208/195 mL/L, 69 mmHg, gap 42, CO2 40 to 37, shunt 56 and 114, 663 ideal, 23 mmHg column. The gain of unit B is 2.5, not 3 mL/L (corrected).\nModel: venous PO2 40, PCO2 45, Hill P50 27, n 2.7, Hb 150 g/L; the CO2 curve is an ASSUMED fit.\nNot checked in a source: mean arterial pressure 14 mmHg, \"a few mmHg\" cost in the young, embolism lowering oxygen by crowding of flow."
+ },
+ {
+  "page": "anatomy/musculoskeletal-system/joint-classification",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/anatomy/musculoskeletal-system/joint-classification.md",
+   "figures/anatomy/musculoskeletal-system/joint-classes-and-types.py",
+   "figures/anatomy/musculoskeletal-system/joint-classes-and-types.svg"
+  ],
+  "notes": "Independent check. Reopened: Wikipedia \"Joint\" (page extraction: classes, six shapes, axes, simple/compound/complex, osteoarthritis the most common form of arthritis). Yamada 2022: metadata and CC BY 4.0 confirmed, used only for the fibrous tooth joint.\nAbstracts read: Dodson 2008 (10.1016/j.ocl.2008.06.001): the shoulder is the most mobile and most commonly dislocated diarthrodial joint. Not listed (licence not checked).\nCorrected: a joint may also join bone and tooth; plane joints are an exception to \"shifts removed\"; \"bone never touches bone\" softened; osteoarthritis is the most common form of arthritis, not \"disorder of joints\".\nChecked by reasoning: count of seven freedoms, one spare; six with the elbow locked.\nStandard anatomy NOT found in an opened source, please check: examples of hinge, pivot, condyloid and plane joints, first rib and sternum as synchondrosis, radius-ulna membrane as syndesmosis, partial ossification of sutures, labrum of shoulder and hip, mixed structure of the sacroiliac joint (review 10.1111/j.1469-7580.2012.01564.x found, full text not available), knee rotation when bent.\nThe figure is schematic: joint space exaggerated, saddle joint simplified."
+ },
+ {
+  "page": "anatomy/musculoskeletal-system/muscle-attachments-and-actions",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/anatomy/musculoskeletal-system/muscle-attachments-and-actions.md",
+   "figures/anatomy/musculoskeletal-system/elbow-and-lever-classes.py",
+   "figures/anatomy/musculoskeletal-system/elbow-and-lever-classes.svg"
+  ],
+  "notes": "Checked independently in full text (by passage): Vigotsky 2015 (attachments 4.51 and 3.17 cm, 11 cm2 each, 30.75 N/cm2; anatomical cross-section, a model), Crombe 2025 (fibrocartilages, bursa; stress at the interface), Martino 2023 (13 young adults, no greater initial resistance, faster ankle torque). CC BY 4.0 confirmed for all three.\nRecomputed: 19.4 N m, 431 N, 367 N, moments about the insertion, 15 and 11 N m, 7.8, cos 20 deg. Figure agrees.\nCorrected: a muscle acts \"on no other\" joint (it exerts no direct moment there, but can move distant joints through the linked bones); \"no movement\" by one muscle softened; \"push\" of the floor is a shift.\nAssumed: forearm and hand 15 N at 15 cm, load at 35 cm; tendon at a right angle.\nNOT verified in an opened source (standard anatomy): attachments and actions of biceps and brachialis, kneecap as spacer, lever class examples, two kinds of enthesis, synergists and fixators, extra heads of biceps \"not rare\"."
+ },
+ {
+  "page": "anatomy/musculoskeletal-system/appendicular-skeleton",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/anatomy/musculoskeletal-system/appendicular-skeleton.md",
+   "figures/anatomy/musculoskeletal-system/appendicular-skeleton.py",
+   "figures/anatomy/musculoskeletal-system/appendicular-skeleton.svg"
+  ],
+  "notes": "Independent fact-check. Licences (CC BY 4.0), titles and authors confirmed for the three papers; texts searched for the claims used.\nChecked: Warrener means (64.9 kg, 17.4 cm, 5.6 cm; women/men 17.6/17.2 and 12.8/11.3 cm; walking R 5.5 and 4.8 cm; 26 people, age 20-35, equal cost); Eschweiler (carpal rows, pisiform sesamoid, far row nearly rigid with metacarpals, flexion and extension shared evenly by the two joints: the page said mainly the upper one, corrected); Wikipedia (region counts summing to 126, hip fusion, endochondral origin).\nRecomputed: 32 + 31 a side, 106 in hands and feet, 990 N, 1630 N, 570 N. The lever model is a simple sum of near-vertical forces.\nTextbook statements NOT checked in a source: sternoclavicular joint as the only bony link, glenoid and acetabulum, ends of radius and ulna, roles of fibula and patella, names of the tarsals, trunk lean with a painful hip, terms arm and leg.\nFigure: simplified schematic; toe phalanges reduced to one stroke per toe; hip lever to scale horizontally only."
+ },
+ {
+  "page": "anatomy/cardiorespiratory-system/lymphatic-system-anatomy",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/anatomy/cardiorespiratory-system/lymphatic-system-anatomy.md",
+   "figures/anatomy/cardiorespiratory-system/lymphatic-system.py",
+   "figures/anatomy/cardiorespiratory-system/lymphatic-system.svg"
+  ],
+  "notes": "Independent check: Plutecki 2024 (cisterna 55.5 %, CI 27-83; venous angle 45.3 %; jugular 24 %, subclavian 16 %; single ending 78.4 %, two 14 %, three or more 9 %); Solari 2022 (primary valves, filaments, lymphangions); Wikipedia \"Lymphatic system\" (20/17/3 L, about 800 nodes, 300 in head and neck, thymus, pulp). Node zones and venules: PMC6464380; splenic pulp: PMC6495537 (neither listed, licence not confirmed).\nNote: Wikipedia puts immature T cells in the node cortex; the page follows PMC6464380 (B cells in follicles, T cells in the paracortex).\nChanged: direct return of most filtered fluid is now called the classical account and marked as debated.\nRecomputed: 2.1 mL/min, ratio 2400, 3 mm/s, 130 s.\nAssumed: duct length 40 cm, plasma 3 L, cardiac output 5 L/min.\nDiameter by method: CT mean 3.79 mm seen in Plutecki; its ultrasound and cadaver values are single, unpooled results.\nNOT verified by the checker: names of the five trunks, course beside the aorta, meningeal lymphatics (textbook).\nAll listed licences confirmed with get_copyright_status (Wikipedia: CC BY-SA). Figure rendered and looked at."
+ },
+ {
+  "page": "anatomy/urogenital-system/urinary-tract-anatomy",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/anatomy/urogenital-system/urinary-tract-anatomy.md",
+   "figures/anatomy/urogenital-system/urinary-tract.py",
+   "figures/anatomy/urogenital-system/urinary-tract.svg"
+  ],
+  "notes": "INDEPENDENT CHECK. Full texts opened, CC BY 4.0 confirmed: Kamo 2021 (two sites where stones lodge, psoas, gonadal vessels in front, kinking, intravesical part narrowest), Kupec 2016 (2.63 cm in controls aged 40 to 80; quotes 2.78 to 4.1 cm from other methods), Muniz Neto 2018 (pudendal nerve S2 to S4, external urethral sphincter).\nAbstracts read, not listed: Ojewola 2023 (10.1186/s12894-023-01360-0), male urethra mean 21.3 cm, 16.5 to 28; Negoro 2013 (10.1016/j.juro.2013.02.024), less urine and larger capacity during sleep.\nCorrected: the 400 min sum was given as the reason people sleep through the night; female urethra now given as a range with method and age; \"a review of CT images\" was a summary of several studies; peritoneum \"mainly\" on the upper surface.\nRecomputed: radii 2.88 and 4.57 cm, factors 1.6 and 2.5, tensions 14 and 22 N/m, 408 cm3.\nAssumed: 1 mL/min, 10 cmH2O, spherical bladder. Figure looked at.\nFrom the writer, not re-opened by me: Selcuk 2018 (ureter 23-30 cm, uterine artery, blood supply).\nNOT checked in a source: regions of the empty bladder, relations in men, weak internal sphincter in women, short urethra as a main reason for infections, ureter width, order of events in voiding."
+ },
+ {
+  "page": "anatomy/urogenital-system/female-reproductive-anatomy",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/anatomy/urogenital-system/female-reproductive-anatomy.md",
+   "figures/anatomy/urogenital-system/female-internal-organs.py",
+   "figures/anatomy/urogenital-system/female-internal-organs.svg"
+  ],
+  "notes": "Independent check. Full text searched claim by claim: Kelsey 2013, Scioscia 2021, Roch 2021, Gridneva 2025 (all CC BY 4.0), Haylen 2022 (not listed); Wikipedia \"Uterus\" via WebFetch.\nConfirmed: ovary 0.7, 7.7 and 2.8 mL, n = 59,994, limits 3.7-15.0 mL at age 20; uterus 7.6 x 4.5 x 3.0 cm, 60 g, layers, pelvic floor, cardinal and uterosacral ligaments; openings of the vestibule (Haylen); rectouterine pouch; breast volume unrelated to 24 h milk production (Gridneva, which also cites a study finding a positive relation).\nWikipedia contradicts itself on position (50 % and 90 %), so no percentage is given.\nRecomputed: 54 cm3, 56 g, 2.45 cm (page 2.5). Density 1.05 g/cm3 assumed.\nNo factual error found; page text unchanged. Figure looked at: positions and labels consistent with the text; schematic, cavity exaggerated.\nRead only by the writer, not reopened by me: Briceag 2015 (tube length, parts, cilia), Selcuk 2018 (uterine artery and ureter), Ramsay 2005 (fat about a third in lactation).\nNot checked in a source (textbook): ovary cortex/medulla and ligaments, fertilisation in the ampulla, fornix, labia, axillary drainage, pouch lowest when standing."
+ },
+ {
+  "page": "anatomy/nervous-and-endocrine-systems/cranial-and-spinal-nerves",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/anatomy/nervous-and-endocrine-systems/cranial-and-spinal-nerves.md",
+   "figures/anatomy/nervous-and-endocrine-systems/cranial-and-spinal-nerves.py",
+   "figures/anatomy/nervous-and-endocrine-systems/cranial-and-spinal-nerves.svg"
+  ],
+  "notes": "Independent check. Reopened (full texts, CC BY 4.0 confirmed): Romano 2019 (openings, attachment, territories, spinal roots of XI, optic nerve as extension of the CNS), Hsu 2020 (trunks, divisions, cords, five main nerves), Muniz Neto 2018 (lumbar plexus L1-L4 with or without T12; femoral, obturator, sciatic, gluteal, pudendal roots).\nCorrected: figure heading and alt text said the nerves \"leave the skull\", untrue for VIII; now \"cranial cavity\". Added the origin of the musculocutaneous and ulnar nerves; dorsal ramus \"usually\" the smaller; C4/T2 variants worded by frequency; T12 variant added.\nVariants: abstract of a meta-analysis (Benes 2021, 10.1016/j.aanat.2021.151751): prefixed 11 %, postfixed 1 %. Dermatome overlap and disagreement of maps: abstract of Lee 2008 (10.1002/ca.20636). Neither listed (licence not checked).\nMuniz Neto gives the sacral plexus as L4-S3 but the pudendal nerve as S2-S4, hence L4-S4 here. Hsu names the cords after the subclavian artery; the page uses the axillary artery (standard anatomy).\nCases A and B are constructed; count 8+12+5+5+1 = 31 checked.\nNot opened in a source: C1-C4 and C3-C5 for cervical plexus and phrenic nerve, two of three salivary gland pairs for VII, root-versus-nerve argument for L4 (textbook)."
+ },
+ {
+  "page": "neuroscience/circuits-and-plasticity/neural-circuits",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/neuroscience/circuits-and-plasticity/neural-circuits.md",
+   "figures/neuroscience/circuits-and-plasticity/neural-circuits.py",
+   "figures/neuroscience/circuits-and-plasticity/neural-circuits.svg"
+  ],
+  "notes": "Checked independently in full text (by passage): Leitch 2024 (feedforward and feedback inhibition, targets of parvalbumin cells, gamma, focal silencing in non-epileptic mice giving absence seizures), Cenedese 2017 (horizontal cells, lateral inhibition, contrast, redundancy; zebrafish study), Kingdom 2014 (Mach bands absent at step edges). CC BY 4.0 confirmed.\nRecomputed: 13.9 ms and its limits, 16.0 and 17.8, the delay sequence, the edge values 6, 4, 14, 12. Figure agrees.\nCorrected: the mouse experiment silenced cells focally, in one region, in mice without epilepsy; delayed inhibition \"can make\" rhythms.\nIllustrative values: A 10 mV, threshold 15 mV, tau 20 ms, delay 2 ms, k 0.2, all rates; complete cancellation by inhibition is a simplification.\nNOT verified in an opened source (textbook): the table of motifs in general, disinhibition, recurrent excitation, motifs in the spinal cord. The seizure result comes from the review, not from the primary paper."
+ },
+ {
+  "page": "neuroscience/circuits-and-plasticity/synaptic-plasticity",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/neuroscience/circuits-and-plasticity/synaptic-plasticity.md",
+   "figures/neuroscience/circuits-and-plasticity/synaptic-plasticity.py",
+   "figures/neuroscience/circuits-and-plasticity/synaptic-plasticity.svg"
+  ],
+  "notes": "Independent fact-check. Licences (CC BY 4.0), titles and authors confirmed for all six references; texts searched for the claims used.\nChecked: discovery 1973, early phase about 60 min, late phase, days to weeks in vivo, CaMKII with calmodulin, exocytosis and lateral diffusion, mossy fibres (Park); cooperative, associative, frequency, scaling (Stampanoni Bassi); window under 80 ms, anti-Hebbian forms, neuromodulators (Foncelle); conditions for calcium entry, dispute on LTD (Dore); 3.57 and 1/62 (Evans); instability (Babadi & Abbott).\nRecomputed: B = 0.044, 0.51, 0.78; currents 3.1 and 10.2; factors per pairing; +52/-34 %, +10/-9 %; scaling 13.3 and 6.7.\nWriter's sources, not reopened: Markram 2011 (Hebb 1949, rabbits), Froemke 2010 (size of the timing effect).\nAssumed: standard form of the block equation, 1 mmol/L Mg, 20 ms time constant, multiplicative law.\nFrom general knowledge: rabbits anaesthetised in the 1973 study.\nFigure: schematic receptor; curves computed by the script."
+ },
+ {
+  "page": "neuroscience/circuits-and-plasticity/neural-coding",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/neuroscience/circuits-and-plasticity/neural-coding.md",
+   "figures/neuroscience/circuits-and-plasticity/neural-coding.py",
+   "figures/neuroscience/circuits-and-plasticity/neural-coding.svg"
+  ],
+  "notes": "Independent check by passages of the full texts: Brette 2015 (Adrian and Zotterman 1926, frog muscle; millisecond reproducibility with fluctuating current, Mainen and Sejnowski 1995), Shamir 2009 (latency depends on the stimulus, first-spike readout), Lebedev 2017 (population vector, Georgopoulos), Montijn 2014 (template matching beats the population vector; literature divided on whether noise correlations help or harm).\nRecomputed: 63 % and 84 % with exact Poisson counts, d' 0.63, 1.45, 1.92 and ceiling 2.0, population vector 60 degrees, log2(10). No error found; page unchanged.\nAssumed, illustrative: rates 20 and 30, b = 20, m = 15, rho = 0.1.\nNOT verified in a source: phase coding, attention or movement as causes of variability, refractory period making high rates more regular (textbook points).\nFigure: simulated trains, not recordings.\nAll listed licences confirmed with get_copyright_status (Wikipedia: CC BY-SA). Figure rendered and looked at."
+ },
+ {
+  "page": "neuroscience/circuits-and-plasticity/neuromodulation",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/neuroscience/circuits-and-plasticity/neuromodulation.md",
+   "figures/neuroscience/circuits-and-plasticity/neuromodulation.py",
+   "figures/neuroscience/circuits-and-plasticity/neuromodulation.svg"
+  ],
+  "notes": "INDEPENDENT CHECK. Full texts opened, CC BY 4.0 confirmed: Jacob and Nienborg 2018 (28 000 serotonin neurons in mouse, several 100 000 in humans, volume transmission, locus coeruleus sole source for cortex and not to basal ganglia, serotonin as multiplicative decrease in V1 of awake macaques, dopamine gain in prefrontal cortex, receptor families); Foncelle 2018 (dopamine and acetylcholine on hippocampal plasticity, eligibility traces, opposite action of D1 and D2 classes on cAMP).\nRecomputed: gain table, differences 15, 10 and 0.2, slope, d' 0.45 and 0.83, one in about 290 000.\nCorrected: diffusion wording (time grows with the square of distance); noradrenaline and dopamine cells are \"mainly\" in the nuclei named; the anaesthesia sentence now says what the review says (studies disagree, probably partly for this reason).\nAssumed: 3x10^5 human serotonin neurons for \"several 100 000\"; 8.6x10^10 neurons from Brain: gross anatomy. The logistic curve is illustrative.\nFigure looked at: left side is a scheme, not to scale.\nNot checked by me in an opened source: histamine nucleus, acetylcholine nuclei and targets, co-release, nicotinic and 5-HT3 channels (the writer used van den Brink 2019, licence unconfirmed), general remarks about drugs."
+ },
+ {
+  "page": "neuroscience/motor-systems/motor-units",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/neuroscience/motor-systems/motor-units.md",
+   "figures/neuroscience/motor-systems/motor-units.py",
+   "figures/neuroscience/motor-systems/motor-units.svg"
+  ],
+  "notes": "Independent check. Full text searched claim by claim: Raikova 2021 (CC BY 4.0), Bawa 2014 (CC BY 3.0), Piasecki 2016 (CC BY 4.0), Hug 2022 (10.1113/JP283698, not listed).\nRecomputed from Raikova Table 1: 8 S, 23 FR, 26 FF; 6.4, 30.0, 63.6 % of force; total 7226 mN; 6.8, 14.3, 40.9 % after 10, 20, 40 units, half at 45; steps 3.0-9.9 % from the twelfth; ripple 0.99, 0.68, 0.30 P; 11 mN at 38 per second. The order is by twitch force and assumes that forces add.\nConfirmed: innervation ratios 340 and 1934 (Feinstein 1955 via Piasecki), under 50 % of units over 75 in one set of estimates, sprouting, Henneman 1957 in cats (species added), no convincing selective recruitment (Bawa), size principle through input resistance, and reported exceptions (Hug; added).\nChanged: the unsupported egg example removed; \"all fibres of the same type\" softened.\nAssumed, illustrative: 4 and 1 megohm, 15 mV, twitch shape.\nNot checked in a source (textbook): units leaving in reverse order, asynchronous firing as the reason for smooth force, units enlarged after nerve injury and in motor neuron disease."
+ },
+ {
+  "page": "neuroscience/neurons-and-synapses/axonal-conduction-and-myelination",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/neuroscience/neurons-and-synapses/axonal-conduction-and-myelination.md",
+   "figures/neuroscience/neurons-and-synapses/axonal-conduction-and-myelination.py",
+   "figures/neuroscience/neurons-and-synapses/axonal-conduction-and-myelination.svg"
+  ],
+  "notes": "Independent check. Reopened: Arancibia-Cárcamo 2017 and Schmidt & Knösche 2019 (full texts, CC BY 4.0 confirmed), Wikipedia \"Nerve conduction velocity\" (page extraction).\nConfirmed: 7 wraps, internode 139.3 µm, node 1.02 µm, axon 0.82 µm, 70 ohm cm, 0.9 µF/cm2 (page rounds to 1), modelled 2.95 m/s, measured range 2.5-15 m/s, optimum internode length; near-linear speed with myelin, square root without, g-ratio 0.6-0.7 in humans; all rows of the fibre table, temperature, below 20 m/s in Guillain-Barré syndrome.\nRecomputed: D, 0.6 m/s, 28 000 times, 13.6, 3.7, 2.2 m/s, 19 internodes, optimum g = 0.61. No factual error found; page unchanged.\nSchmidt & Knösche fit an exponent 0.68 instead of the classical 0.5 for ln(1/g).\nAssumed: T = 0.1 ms (illustrative); growth in circumference of the sheath ignored.\nFigure: cable model with squid channels, looked at but not re-derived; block at 7 bared internodes belongs to this model and is not a clinical number.\nNot opened in a source: delay of second pain in people (consistent with the table), squid axon width, Latin origin of \"saltatory\"."
+ },
+ {
+  "page": "neuroscience/nervous-system-organisation/limbic-system",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/neuroscience/nervous-system-organisation/limbic-system.md",
+   "figures/neuroscience/nervous-system-organisation/limbic-system.py",
+   "figures/neuroscience/nervous-system-organisation/limbic-system.svg"
+  ],
+  "notes": "Checked independently in full text (by passage): Roxo 2011 (Broca, Papez 1937, MacLean's additions, James-Lange, Cannon-Bard, Kluever-Bucy), Hortensius 2017 (parts and connections of the amygdala, 5 women and 12 controls), Acosta-Cabronero & Nestor 2014 (stations of the circuit, amnesia, early Alzheimer's disease). CC BY confirmed. Abstracts: Sergerie 2008, 10.1016/j.neubiorev.2007.12.002 (amygdala responds to positive and negative stimuli and faces); Steffen 2022, 10.3389/fpsyt.2022.802606 (triune brain rejected); neither listed.\nCorrected: the lesion study was a scanning study; the behavioural finding came from three of the five women in an earlier test, and \"over-sensitive\" is the authors' reading.\nRecomputed: 1/3, factor 36, 2.2 %. All probabilities are illustrative.\nNOT verified in an opened source: direction anterior thalamus - cingulate - hippocampus (standard); sham rage; the list under Motivation; insula as station for body signals; the comparative anatomy behind the triune-brain bullet; genetic nature of Urbach-Wiethe disease.\nThe source dates the main Kluever-Bucy report 1939."
+ },
+ {
+  "page": "neuroscience/nervous-system-organisation/hypothalamus",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/neuroscience/nervous-system-organisation/hypothalamus.md",
+   "figures/neuroscience/nervous-system-organisation/hypothalamus.py",
+   "figures/neuroscience/nervous-system-organisation/hypothalamus.svg"
+  ],
+  "notes": "Independent fact-check. Licences (CC BY 4.0), titles and authors confirmed for the three papers; texts searched for the claims used.\nChecked: osmolality 280-295, thirst 5-10 mOsm/kg above the vasopressin threshold, volume loss over 10-15 %, osmoreceptors outside the barrier, adipsic diabetes insipidus (Tran); threshold about 280 (D'Acierno 2025, PMC11960738); POMC, AgRP, MC4, leptin, ghrelin-deficient mice (Ramasamy); preoptic area, effectors, fever (Morrison); size, nuclei, ventromedial lesions (Wikipedia). Sweat is hypotonic (PMC6773238).\nRecomputed: 41.3 and 40.6 L, 0.7-1.4 L, 1.8-3.4 %.\nAssumed: 42 L body water, 1 L = 1 kg, loss of pure water. Figure: illustrative slopes.\nNot checked in a source: old hunger-centre lesions also cut passing fibres; set point as an emergent property; feeling cold while a fever rises; symptoms of midline damage as a group; vasopressin release after damage to the posterior lobe alone."
+ },
+ {
+  "page": "neuroscience/nervous-system-organisation/autonomic-nervous-system",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/neuroscience/nervous-system-organisation/autonomic-nervous-system.md",
+   "figures/neuroscience/nervous-system-organisation/autonomic-nervous-system.py",
+   "figures/neuroscience/nervous-system-organisation/autonomic-nervous-system.svg"
+  ],
+  "notes": "Independent check by passages of the full texts: Azevedo 2016 (10 male cyclists, transition training: rest 49, intrinsic 90, m 1.10, n 0.50; in competitive training 51, 84, 1.10, 0.55), Ernsberger and Rohrer 2018 (separate pathways, warming drives sweat neurons and cooling skin-vessel neurons, sacral debate), Colombe 2021 (beta-1 and Gs), Shaffer 2014, added (vagal effect almost immediate, sympathetic delay up to 5 s).\nCorrected: the page explained the faster vagus by its short axons, which no source supported; the cause was removed and measured delays given. Autonomic responses are no longer all \"a second or more\". Training phase and sex of the cyclists added. Debate on the sacral outflow added.\nRecomputed: 49.5, 99, delays over 0.5 m.\nNOT verified by the checker: the two Wikipedia pages (table of effects, fibre speeds) were not reopened; dependence of the factors on order of blockade; raised resting rate of a transplanted heart; vagal withdrawal at the start of exercise.\nAll listed licences confirmed with get_copyright_status (Wikipedia: CC BY-SA). Figure rendered and looked at."
+ },
+ {
+  "page": "neuroscience/higher-functions/language-and-lateralisation",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/neuroscience/higher-functions/language-and-lateralisation.md",
+   "figures/neuroscience/higher-functions/language-and-lateralisation.py",
+   "figures/neuroscience/higher-functions/language-and-lateralisation.svg"
+  ],
+  "notes": "INDEPENDENT CHECK. Full texts opened, CC BY 4.0 confirmed: Nasios 2019 (Broca 1861, Wernicke dated 1873 there, two subregions, Dronkers' re-examination, dual streams, early damage), Mazoyer 2014 (counts 130/14/0 and 120/23/10; its abstract gives 88 and 12 % for right-handers because it quotes the fitted mixture, not the counts), de Haan 2020 (naming, left hand, detection and location over the whole field).\nAbstracts read, not openly licensed: Esposito 2021 (10.1016/j.rehab.2020.10.010), neglect in 38 % after right and 18 % after left damage; Hickok 2002 (10.1016/s0093-934x(02)00013-5), sign comprehension worse after left damage.\nCorrected: neglect \"far more often\" after right damage is now \"about twice\", with the figures; \"first mental ability\" softened; the limits now say that the three groups come from a model and that a split at zero gives 94 and 84 % typical.\nRecomputed: 78 %, 0.65, 10.3, 89.1, 85 %, five times, 2.1 %.\nIllustrative: LI example. Brain outline in the figure is schematic; looked at.\nTextbook knowledge, not looked up: details of the aphasia table, conduction aphasia deduced from the model, melody of speech and stories on the right, faces, dysarthria, passing deficit after small Broca lesions, right-handers with language on the right known from stroke."
+ },
+ {
+  "page": "neuroscience/sensory-systems/retina-and-phototransduction",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/neuroscience/sensory-systems/retina-and-phototransduction.md",
+   "figures/neuroscience/sensory-systems/retina-and-phototransduction.py",
+   "figures/neuroscience/sensory-systems/retina-and-phototransduction.svg"
+  ],
+  "notes": "Independent check. Full text searched claim by claim: Wen 2014 (CC BY 3.0; Table 2 monkey values confirmed), Michalakis 2018 (CC BY 4.0), chapter PMC13248563 (not listed: foveola, 1:1:1 midget chain, mGluR6/TRPM1, AII). Wikipedia \"Visual system\" via WebFetch: 120 million rods, 6-7 million cones, 1.2 million axons.\nChanged: Curcio 1990 (10.1002/cne.902920402, abstract; not openly licensed, so named in the text only) counted 92 million rods and 4.6 million cones in 8 retinas. The page now leads with these; convergence is about 80 to one, with 105 for the higher figures. Ganglion cells range 0.7-1.5 million (10.1002/cne.903000103, abstract).\nChanged: rods recover part of their response in long bright light in mice (10.1038/s41467-017-01816-6, abstract), so \"nothing left to report\" softened; achromatopsia \"little or no\" colour; ON and OFF private lines at the fovea.\nRecomputed: 1.2 million and 10,700 charges, ratio 112 (page: about 110) = 20 x 5.6; edge model.\nAssumed: surround weight 0.8. Left half of the figure is schematic; figure looked at, correct.\nNot checked in a source (textbook): breadth of cone tuning, faint star off-centre, pumps supplying the energy."
+ },
+ {
+  "page": "neuroscience/sensory-systems/central-visual-pathways",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/neuroscience/sensory-systems/central-visual-pathways.md",
+   "figures/neuroscience/sensory-systems/central-visual-pathways.py",
+   "figures/neuroscience/sensory-systems/central-visual-pathways.svg"
+  ],
+  "notes": "Independent check. Reopened (full texts): Kaas & Baldwin 2019 and Whitwell 2014 (CC BY 4.0 confirmed); Benson 2021 (10.7554/eLife.67685) and Edwards 2021 (10.3758/s13423-020-01874-w), for which the licence tool gives no licence, so not listed.\nConfirmed: M and P inputs of the two streams, blindsight and the collicular route; DF: carbon monoxide, bilateral ventral damage, dorsal damage, imperfect grasping; M 10 % and P 80 % of LGN cells; Horton-Hoyt formula, 163 people, 2.2 cm2, asymmetries.\nRecomputed: 530 and 2.6 mm2 per square degree, ratio about 200, integral, 1630 and 3200 mm2, half the map for the inner 10 degrees, and the 2.2 cm2 wedge.\nChanged: covering one eye is no longer worded as a test for the reader; the 80/10 % are tied to the LGN.\nFigure looked at: crossing, sides and the three field losses are right. Macular sparing and quadrant losses left out.\nNot reopened: Wikipedia \"Visual system\" (90 % of axons to the LGN, layer numbers). Not in an opened source: image reversal, binocular and orientation-selective cells in V1, pituitary below the chiasm (textbook)."
+ },
+ {
+  "page": "neuroscience/sensory-systems/cochlea-and-auditory-transduction",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/neuroscience/sensory-systems/cochlea-and-auditory-transduction.md",
+   "figures/neuroscience/sensory-systems/cochlea-and-auditory-transduction.py",
+   "figures/neuroscience/sensory-systems/cochlea-and-auditory-transduction.svg"
+  ],
+  "notes": "Checked independently in full text (by passage): Li 2021 (34.6 mm, 31.5 to 36.9, 4.9 and 1.8 mm bands), Qiu & Mueller 2018 (tip links, endolymph 154 mM K+, speed of the channels), Voorn & Vogl 2020 (5 to 30 contacts, 95 %, no regeneration). CC BY 4.0 confirmed. Consulted, not open: Fettiplace, 10.1002/cphy.c160049 (EP, -60 mV, 40 to 60 dB, 50 dB in mice without prestin, 2 kHz corner, hidden hearing loss).\nRecomputed: every place, octave and semitone, 20 677 and 20 Hz, 150 mV, x 2.5, -97 mV, 0.59 ms. Figure agrees.\nCorrected: speed of the channels (\"tens of microseconds\" was not in the source: microseconds in turtles, not resolved in mammals); 2 kHz is a corner frequency, not a cut-off; semitone length holds near 1 kHz; \"always from base to apex\" softened.\nConstants 165.4, 2.1 and 0.88 are the usual Greenwood values; they reproduce Li's 20 677 Hz.\nAssumed: 150 mM K+ in the cell, ears 0.2 m apart, 340 m/s.\nNOT verified in an opened source: reflection at air-fluid boundary, brainstem route and superior olive, rarity of one-sided deafness after central damage, broader peak for loud sounds. Wave shapes in the figure are schematic."
+ },
+ {
+  "page": "neuroscience/sensory-systems/somatosensation",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/neuroscience/sensory-systems/somatosensation.md",
+   "figures/neuroscience/sensory-systems/somatosensation.py",
+   "figures/neuroscience/sensory-systems/somatosensation.svg"
+  ],
+  "notes": "Independent fact-check. Licences (CC BY 4.0), titles and authors confirmed for the three references; texts searched for the claims used.\nChecked: receptor types, Pacinian 1 mm, hairy skin over 90 % (Cobo); spindles, tendon organs, joints, Piezo2, 70-115 Hz illusion, areas 3a and 2 (Marasco); 100 participants, thresholds 1.45 and 1.63 mm, fingertip 200 to 400 mm2 (Peters). Abstracts only: fibre counts, 15 %, 5-8 % per decade, weak link with map (Corniani 2020, 10.1152/jn.00313.2020); slip signals, FA-I above all (Delhaye 2021, 10.7554/eLife.64679); numbed fingers, 10 people, 36 % of trials dropped (Augurelle 2003, 10.1152/jn.00249.2002).\nRecomputed: 96 and 13 per cm2, 1.0 and 2.8 mm, factor 1.4, 17 and 28 ms.\nAssumed: 1.8 m2, palms 2 %, 60 m/s, paths 1 and 1.7 m.\nNot checked in a source: touch mainly to 3b and 1, crude touch with the pain route, spindles parallel and tendon organs in series, comparison of neighbouring fibres, trigeminal route, crossing of pain fibres.\nFigure A: illustrative rules, not recordings. Figure B schematic."
+ },
+ {
+  "page": "neuroscience/sensory-systems/chemical-senses",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/neuroscience/sensory-systems/chemical-senses.md",
+   "figures/neuroscience/sensory-systems/chemical-senses.py",
+   "figures/neuroscience/sensory-systems/chemical-senses.svg"
+  ],
+  "notes": "Independent check by passages of the full texts: Olender 2016 (857 genes, 391 intact), Lodovichi 2021 (one receptor per neuron, over 1000 in rodents, glomeruli), Risso 2020 (no tongue map, about 5 % true taste disorders, TAS2R38), Yi 2025 (renewal, route that bypasses the thalamus), Jo 2026 (50-100 cells, turnover, nerves), Taruno 2021 (PMC9386877, not listed: OTOP1, TRPM5, CALHM1/3, about 25 bitter receptors).\nCorrected: taste cell turnover is 8-12 days in fungiform and up to 22 days in circumvallate papillae of adult mice (Jo), not \"about ten days\"; the human estimate was removed, no source found.\nTaruno says each human bitter cell expresses about 25 types; the page keeps \"a large part\".\nRecomputed: 76 245 and 9.9 million. Sensitivities in figure A are invented.\nNOT verified in a source: solitary nucleus, thalamus and insula as taste stations, trigeminal origin of the burn of peppers, human bulb less strictly organised, smell and memory (given as a proposal).\nAll listed licences confirmed with get_copyright_status (Wikipedia: CC BY-SA). Figure rendered and looked at."
+ },
+ {
+  "page": "epidemiology-and-public-health/study-designs/case-control-studies",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/epidemiology-and-public-health/study-designs/case-control-studies.md",
+   "figures/epidemiology-and-public-health/study-designs/control-sampling.py",
+   "figures/epidemiology-and-public-health/study-designs/control-sampling.svg"
+  ],
+  "notes": "INDEPENDENT CHECK. STROBE explanation (PMC2020496) opened in full, CC BY 4.0 confirmed: what the odds ratio estimates by sampling, most published studies sample open cohorts, hospital and neighbour controls, bias towards one when matching is ignored, discordant pairs, matching on a consequence cannot be repaired, recall bias, refusals among controls. Wikipedia and the CDC lesson read through WebFetch extracts: independence from exposure, about 4 to 1, designs without the rare-disease assumption, salsa in Pennsylvania 2003.\nRecomputed: table, 2.49 / 3.00 / 3.71, rare case 2.99 / 3.00 / 3.01, 38.4, 20.0, 17.2 and 14.4 % exposed, shares 50, 67, 80, 91 %, 2.5 and 2.21.\nCorrected: density sampling now says \"in proportion to the time each spends at risk\", which the formula needs; \"the study cannot tell how common the disease is\" limited to the table alone.\nAll examples are INVENTED and labelled. Figure looked at.\nCDC gives salsa as 94 % and 39 %; the overview page quotes 91 % and 35 % (final report). No figure is given here.\nThe names \"density\" and \"cumulative\" sampling are standard but not in STROBE."
+ },
+ {
+  "page": "epidemiology-and-public-health/study-designs/randomised-controlled-trials",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/epidemiology-and-public-health/study-designs/randomised-controlled-trials.md",
+   "figures/epidemiology-and-public-health/study-designs/intention-to-treat.py",
+   "figures/epidemiology-and-public-health/study-designs/intention-to-treat.svg"
+  ],
+  "notes": "Independent check. Full text searched claim by claim: McCoy 2017, ROBES 2018 (both CC BY 4.0), CONSORT 2025 statement (PLoS Med, CC BY) and CONSORT 2025 explanation (10.1136/bmj-2024-081124).\nLICENCE: the explanation carries \"CC BY. No commercial re-use\", which is contradictory, so it was REPLACED in the references by the PLoS Med statement. The statement holds only the checklist; the reasoning on concealment (always possible), blinding, minimisation, baseline tests and \"double blind\" was checked in the explanation, consulted but not listed. PubMed gives the statement's licence as CC BY without a version; PLOS uses 4.0.\nConfirmed in ROBES: 2443 trials, 228 meta-analyses, 0.92 (0.86-0.98), 0.87 (0.80-0.93); adjusted 0.96 (0.88-1.03) and 0.88. ROBES found no consistent difference between deaths and subjective outcomes, against the CONSORT view; the page now says so.\nRecomputed: SDs, binomial probabilities (0.604, 0.326, 0.033, 1.2e-6), all risk ratios, one in 42. The adherence trial is INVENTED and labelled.\nIntention to treat not cautious in non-inferiority trials: abstracts 10.1002/sim.3987, 10.1136/bmjopen-2014-006531.\nNot checked in a source: patients sent away when the next slot is known, ethics of equipoise (textbook)."
+ },
+ {
+  "page": "epidemiology-and-public-health/bias-and-causation/information-bias",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/epidemiology-and-public-health/bias-and-causation/information-bias.md",
+   "figures/epidemiology-and-public-health/bias-and-causation/misclassification-of-exposure.py",
+   "figures/epidemiology-and-public-health/bias-and-causation/misclassification-of-exposure.svg"
+  ],
+  "notes": "Independent check. Reopened (full texts): STROBE explanation 2007 (CC BY 4.0 confirmed), De Smedt 2018 (CC0 confirmed), Burstyn 2014 (CC BY 4.0 confirmed).\nConfirmed: definitions of recall, interviewer and detection bias, the gastroscopy example (STROBE); differential errors bias in either direction, lower disease sensitivity alone leaves the ratio unchanged, validation studies (De Smedt); power about 90 % falling to 36 % with 1500 cases and 1500 controls, OR 1.3, Se 0.5, Sp 0.9, exposure prevalence 30 %, and more false positives (Burstyn).\nDerivations followed line by line. Recomputed: 2.16, 1.31, 1.28, back-correction, three-category example (4 and 1.5), more than half of recorded cases false.\nChanged: adjusting for a misclassified confounder \"usually\" removes only part of the confounding (exceptions exist).\nAll examples are invented and labelled so; the opening scene is an illustration, not a cited finding. How large recall bias is in real studies was not checked and no figure is given.\nLinks to sensitivity-and-specificity, on main but not a prerequisite."
+ },
+ {
+  "page": "epidemiology-and-public-health/bias-and-causation/effect-modification",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/epidemiology-and-public-health/bias-and-causation/effect-modification.md",
+   "figures/epidemiology-and-public-health/bias-and-causation/additive-and-multiplicative-scale.py",
+   "figures/epidemiology-and-public-health/bias-and-causation/additive-and-multiplicative-scale.svg"
+  ],
+  "notes": "Checked independently in full text (by passage): STROBE explanation (Box 8, items 12b, 16, 17: 3.7, 6.9, 34.7, ratio 1.4, additive 9.6, RERI 25.1; errors in comparing P-values), CONSORT 2025 (report relative and absolute effects). STROBE: CC BY 4.0 confirmed.\nOPEN: the licence of CONSORT 2025 is returned as CC BY 4.0, but its copyright line also says \"No commercial re-use\"; please decide whether to keep it.\nRecomputed: identity between the scales, both tables, average RR 2 and 3, standard errors, 1.6 to 10, 0.93 (0.56 to 1.55). Figure agrees.\nCorrected: \"slight and may be due to chance\" for the departure from multiplication, which no source supported; the page now says these figures do not show it.\nSTROBE prints 25.7 for the product (unrounded odds ratios); the page has 25.5 from the rounded ones.\nThe original thrombosis study was not opened. All other examples are invented and labelled so. That odds ratios can vary where risk ratios do not follows from the definitions."
+ },
+ {
+  "page": "epidemiology-and-public-health/bias-and-causation/causal-diagrams",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/epidemiology-and-public-health/bias-and-causation/causal-diagrams.md",
+   "figures/epidemiology-and-public-health/bias-and-causation/dag-and-adjustment.py",
+   "figures/epidemiology-and-public-health/bias-and-causation/dag-and-adjustment.svg"
+  ],
+  "notes": "Independent fact-check; no change to the text was needed. Licences (CC BY 4.0), titles and authors confirmed for both references; texts searched for the claims used.\nChecked: meaning of present and missing arrows, the three traditional criteria and their failure, blocking back-door paths (Suzuki 2020); colliders, sampling, M-bias (Griffith 2020).\nRecomputed: the four slopes 0.6, 0.3, 0.1, -0.35 by simulating a million cases; M-bias -0.149 by hand; standardised ratio 0.11/0.22 agrees with the page on confounding.\nStrengths of the arrows are INVENTED.\nThe justification of the back-door rule is an outline in words, not a proof. Excluding consequences of E and needing exposed and unexposed people in every group are textbook, not checked in an opened source.\nThat M-bias is often moderate rests only on the example.\nSalt and stroke, birth order and Down syndrome are illustrations taken from the confounding page."
+ },
+ {
+  "page": "epidemiology-and-public-health/measures-of-association/attributable-risk",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/epidemiology-and-public-health/measures-of-association/attributable-risk.md",
+   "figures/epidemiology-and-public-health/measures-of-association/excess-cases-and-nnt.py",
+   "figures/epidemiology-and-public-health/measures-of-association/excess-cases-and-nnt.svg"
+  ],
+  "notes": "Independent check by passages of the full texts: STROBE explanation 2007 (doctors' rates 249/17 and 1001/619, 50 years, differences 232 and 382), Khosravi and Mansournia 2019 (Levin and Miettinen formulas, confounding), Mendes 2017 (NNT formula from RR, baseline risk, time), Suissa 2015 (cumulative incidence, extrapolation in time).\nSTROBE prints the coronary ratio as 1.61; 1001/619 = 1.617, so the page says 1.62.\nRecomputed: both fractions, PAF 0.43 by three routes, confounded example (true 0.43, Miettinen 0.43, Levin adjusted 0.33, Levin crude 0.71 with RR 5.86), NNT 400/40/10, interval -0.01 to 0.05. No error found; page unchanged.\nInvented and labelled: the 10 000 population, RR 0.75, the two strata, the interval.\nNOT verified in an opened source: that a treatment which delays events can have the same NNT as one that prevents them (reasoning).\nAll listed licences confirmed with get_copyright_status (Wikipedia: CC BY-SA). Figure rendered and looked at."
+ },
+ {
+  "page": "epidemiology-and-public-health/disease-frequency/age-standardisation",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/epidemiology-and-public-health/disease-frequency/age-standardisation.md",
+   "figures/epidemiology-and-public-health/disease-frequency/standardised-stomach-cancer.py",
+   "figures/epidemiology-and-public-health/disease-frequency/standardised-stomach-cancer.svg"
+  ],
+  "notes": "INDEPENDENT CHECK, no error found. Gianicolo 2026 and Pouw 2013 opened in full text, CC BY 4.0 confirmed, titles and authors right.\nChecked against the first: every count and person-year of Table 1, crude rates 21.5 and 22.9, SIR 1.91, 2013-2017, men, that the two methods differ only in the source of the weights (the paper spells \"Columbia\"). Against the second: hospital example, 3 and 4 %, 6 and 2 %, 1000/4000, ratios 136 and 61 on its scale (0.615, rounded to 0.62 here); it is hypothetical, as the page says.\nRecomputed: rates by age, ratios 1.77 to 3.20, standardised rates 41.5/21.6, 44.1/22.9, 21.5/11.2, ratios 1.93, 1.93, 1.91 and 2.11 with equal weights, E = 635.25, age shares in the figure.\nThe standardised rates are OURS, only the SIR is in the paper.\nFigure looked at, agrees with the text.\nNot covered: names of official standard populations and confidence intervals. \"Disease of later life\" is read off the table. General remarks on use (planning, residual effect of broad age groups) are textbook knowledge."
+ },
+ {
+  "page": "epidemiology-and-public-health/study-designs/cross-sectional-studies",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/epidemiology-and-public-health/study-designs/cross-sectional-studies.md",
+   "figures/epidemiology-and-public-health/study-designs/survey-and-duration.py",
+   "figures/epidemiology-and-public-health/study-designs/survey-and-duration.svg"
+  ],
+  "notes": "Independent check. Full text searched claim by claim: STROBE explanation (10.1371/journal.pmed.0040297) and Martinez 2017 (10.3389/fvets.2017.00193), both CC BY 4.0, authors confirmed.\nConfirmed: definition, time order sometimes clear, non-participation; a wrongly addressed letter \"will probably not introduce bias\" (page softened to match); 31 of the 47 articles with prevalence above 10 % read odds ratios as risks.\nRecomputed: PR 2.0, PD 0.10, POR 2.25, IRR 1.125 and 4.5, standard error 0.0075, interval 11.5-14.5 %, town/country 11 against 15 %, 82 % chance of no case in 2000 at 1 in 10 000, averages 4.5 and 1.5 in the figure. POR = IRR x D1/D0 follows from P/(1-P) = I D.\nChanged: survey \"the best design\" to \"a natural design\".\nInvented and labelled: skin-condition survey, durations 18 and 6 months. Town/country, joint pain and height examples are illustrations.\nFigure looked at: 5 and 2 episodes cross the line, as stated.\nNot checked in a source: the name \"prevalence-incidence bias\" (read by the writer in Khosravi and Mansournia 2019), age against year of birth (textbook)."
+ },
+ {
+  "page": "epidemiology-and-public-health/public-health/life-expectancy-and-life-tables",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/epidemiology-and-public-health/public-health/life-expectancy-and-life-tables.md",
+   "figures/epidemiology-and-public-health/public-health/survival-curves-two-populations.py",
+   "figures/epidemiology-and-public-health/public-health/survival-curves-two-populations.svg"
+  ],
+  "notes": "Independent check. Reopened: abstract of United States Life Tables, 2023 (78.4; 77.5 in 2022; males 75.8, females 81.1; no full text from PMC; US government work, the licence tool was not asked) and full text of Schanzer 2018 (62.2; 47.5 against 58.6 with a 55+ group; lower death rate of that group because of its age distribution).\nRecomputed by an independent script: every cell of the table, e0 = 45.7, +4.3 and +0.8 years on halving the first and last rates. Derivations of q, the open interval and e0 as area followed.\nCorrected: population data as well as deaths enter the table; the Ontario values are for 2005-2012 and for people who had entered care for HIV; \"most deaths in the first weeks\" softened, since no source was found for populations with high mortality.\nInvented and labelled: both sets of death rates and the fractions a. Population B recomputed too: 79.4 at birth, 84.2 at 65, 87 % reach 65, gaps 33.8 and 6.5 years.\nNot opened in a source: the terms radix, complete and cohort table (textbook). CC BY 4.0 of Schanzer confirmed."
+ },
+ {
+  "page": "epidemiology-and-public-health/diagnostic-tests-and-screening/screening-programmes",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/epidemiology-and-public-health/diagnostic-tests-and-screening/screening-programmes.md",
+   "figures/epidemiology-and-public-health/diagnostic-tests-and-screening/screening-cascade.py",
+   "figures/epidemiology-and-public-health/diagnostic-tests-and-screening/screening-cascade.svg"
+  ],
+  "notes": "Checked independently: Zheng 2023 in full text (by passage): 57 098 and 112 936 people, 353 and 996 deaths, person-years, 71.1 % attendance, pooled ratios 0.76, 0.59, 0.88, 1.02 and 1.00; CC BY 4.0 confirmed. Wikipedia \"Screening (medicine)\" through a fetch that returns a summary: ten principles, 2008 additions, neuroblastoma in Japan (committee 2003), universal and targeted screening.\nRecomputed: cascade 180/60/2988/56 772, predictive values 5.7 and 2.9 %, 40 % after ten rounds, rates 39.1 and 55.9, 0.58. Figure agrees.\nCorrected: \"one death avoided per 350 invited\" multiplied a rate by the median follow-up; the direct count of deaths per person gives 264 per 100 000, or 1 per 379. First names of Wilson and Jungner replaced by initials (sources differ). Wording on Japan.\nInvented and labelled: the whole programme, I and S. The principles are paraphrased and regrouped, so the numbering is not that of 1968.\nNOT verified in an opened source: the terms \"detectable preclinical phase\" and \"sojourn time\"; opportunistic against organised screening; that attenders tend to be healthier.\nNo advice on being screened is given."
+ },
+ {
+  "page": "epidemiology-and-public-health/bias-and-causation/bradford-hill-criteria",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/epidemiology-and-public-health/bias-and-causation/bradford-hill-criteria.md",
+   "figures/epidemiology-and-public-health/bias-and-causation/confounder-strength-needed.py",
+   "figures/epidemiology-and-public-health/bias-and-causation/confounder-strength-needed.svg"
+  ],
+  "notes": "Sources opened in full text: Fedak 2015, Phillips & Goodman 2004, Lee 2012 (Tables 15, 18, 19), Kordiak 2022; STROBE (British doctors 249/17). Wikipedia \"Bradford Hill criteria\" read through a summarising fetch, not listed.\nLee (doi 10.1186/1471-2407-12-385) and Phillips & Goodman (10.1186/1742-5573-1-3) are CC BY 2.0, which the schema does not accept, so they are named here and not in references.\nHill's 1965 paper itself could NOT be opened (PMC gives no text): its content is taken from the two papers above.\nDerived here: monotonicity in p1, bound gamma*k/(gamma+k-1), E-value formula; recomputed 1.92, 5.45, 28.8 by the figure script. The bound is derived for one binary confounder with multiplicative effect.\n\"E-value\" as the name of that number: textbook knowledge, no source opened.\nLee 2012 was sponsored by Philip Morris (stated in the page); numbers are random-effects pooled ratios.\nKordiak: 1.21 reproduced from the paper's Table 2 (ATBC and the two CARET arms: 1.207, 1.08-1.35). Its overall 1.16 can be reproduced only without the Chinese trial, so it is not quoted. The trials also gave other substances (tocopherol, retinol).\nThe gene hypothesis is presented as a thought experiment; its history (Fisher) was not checked.\nFigure from an earlier writer, checked; curve sampling made smoother."
+ },
+ {
+  "page": "pathology/inflammation-and-repair/tissue-regeneration-and-repair",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/pathology/inflammation-and-repair/tissue-regeneration-and-repair.md",
+   "figures/pathology/inflammation-and-repair/regeneration-or-scar.py",
+   "figures/pathology/inflammation-and-repair/regeneration-or-scar.svg"
+  ],
+  "notes": "Independent fact-check; no change to the text was needed. Licences (CC BY 4.0), titles and authors confirmed for all five references; texts searched for the claims used.\nChecked: 70 % removal in rodents, 7-10 days, about 3 months in humans, about half of hepatocytes dividing, IL-6 and TNF (Yagi); progenitor cells, 50 % threshold (Van Haele); 39 % in 75 years, 0.3 % at 70, zebrafish, newts, newborn mice and the doubt about them (Becker); scar, cross-linking, overlapping phases (Venugopal); uptake of dead cells, TGF-beta, VEGF, scarless healing (Sim).\nRecomputed: 3.3, 1.7 divisions, 2.2-fold size, 0.66 %/year, 83 years.\nAssumed and labelled: infarct of a quarter of the cells, 20 %/day renewal, constant density.\nNOT checked in a source (textbook): examples in the table of labile, stable and permanent tissues, satellite cells, kidney tubules on an intact basement membrane, scar after a liver abscess, wording on cirrhosis.\nFigure: original schematic, looked at after rendering."
+ },
+ {
+  "page": "pathology/systemic-disease-mechanisms/atherosclerosis",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/pathology/systemic-disease-mechanisms/atherosclerosis.md",
+   "figures/pathology/systemic-disease-mechanisms/plaque-stages-and-flow.py",
+   "figures/pathology/systemic-disease-mechanisms/plaque-stages-and-flow.svg"
+  ],
+  "notes": "Independent check by passages of the full texts: Checkouri 2021 (disturbed flow, LDL receptor turned down by cholesterol but scavenger receptors not, at least 50 % of human coronary foam cells from smooth muscle), van Veelen 2022 (forks and bends, cap under 65 um, outward remodelling, later events from lesions with mean 32 % diameter stenosis), Theofilis 2024 (erosion about 40 %; it also gives rupture about 75 %, so shares do not add up), Kloc 2022, Gencer 2021. Glagov 1987, abstract only, not listed (lumen kept up to 40 % of the elastic lamina area). Healed plaques: abstract of a meta-analysis, 10.3389/fcvm.2021.761208.\nRecomputed: areas, flow table, limits 67 % and 81 %, segment share 0.001 from Poiseuille. No error found; page unchanged.\nAssumed: resistance split 0.999/0.249, flow reserve 4.\nNOT verified in a source: \"outer\" edge of forks and \"inner\" side of bends, angina and claudication wording, mouse plaques seldom rupturing (textbook). No treatment claims.\nAll listed licences confirmed with get_copyright_status (Wikipedia: CC BY-SA). Figure rendered and looked at."
+ },
+ {
+  "page": "pathology/neoplasia/oncogenes-and-tumour-suppressor-genes",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/pathology/neoplasia/oncogenes-and-tumour-suppressor-genes.md",
+   "figures/pathology/neoplasia/one-hit-two-hits.py",
+   "figures/pathology/neoplasia/one-hit-two-hits.svg"
+  ],
+  "notes": "INDEPENDENT CHECK. Full texts opened, CC BY 4.0 confirmed: Singh 2025 (ways of activation, KRAS about 90 % of pancreatic cancers, TP53 42 %, RB/E2F/CDK4/6, MDM2, neurofibromin as a GAP, BRCA1 as caretaker, methylation), Abu-Amero 2025 (1 in 15 000 to 20 000, penetrance over 90 %, 80 % bilateral, MYCN 1-3 % of unilateral cases), Billant 2021 (tetramer, about half of tumours, dominant negative).\nCorrected: RAS \"about a quarter\" was not in the listed sources; Prior 2020 (10.1158/0008-5472.CAN-19-3682, abstract, not openly licensed) gives 19 %. \"Some forty times\" is now 30 to 50, as the page's own range gives 32 to 56. \"Every cell\" has two copies: most cells. Loss of RB no longer said to leave E2F \"always free\" (related proteins remain).\nRecomputed: 5 / 35 / 60 %, 60 to 64 %, 75 to 84 % for a mean of 4 to 5, 9e-7, 1/16.\nDerived: 1 in 20 000 to 35 000 for the non-hereditary form, from incidence and its 60-70 % share. Assumed: 10^7 cells at risk, random mixing of p53.\nKnudson 1971: read by the writer as abstract only, not by me.\nNOT verified in an opened source: haploinsufficiency, viral proteins against RB and p53. Figure looked at."
+ },
+ {
+  "page": "pathology/neoplasia/invasion-and-metastasis",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/pathology/neoplasia/invasion-and-metastasis.md",
+   "figures/pathology/neoplasia/metastatic-cascade.py",
+   "figures/pathology/neoplasia/metastatic-cascade.svg"
+  ],
+  "notes": "Independent check. The six reviews: full text searched claim by claim; CC BY 4.0 and authors confirmed.\nConfirmed: EMT factors, no effect of Snail or Twist loss on metastases in a pancreatic mouse model, invadopodia, movement without proteolysis, anoikis, platelets and NK cells, clusters rarer but more metastatic in mice, capillaries 5-10 um, under 1 % of intravasated cells succeed, dormancy for years to decades, bone in over 70 % of advanced breast/prostate cancer, exit through node venules (preclinical), transcoelomic route, premetastatic niche.\nVertebral veins: one source says \"disproved\", another still cites the idea; page says \"questioned\".\nPaget 1889 confirmed (abstracts 10.1038/nrc1098, 10.1016/j.biocel.2009.01.015). Bowel: autopsy data show liver first for upper rectum, lungs first for lower rectum (abstract 10.1002/ijc.2910410323); lowest rectum added.\nRecomputed: 1e-4, 9.5 %, 63 %, 99.995 %, 17 %. All step probabilities, 1 % clusters and 20-fold advantage are INVENTED and labelled.\nInjection of cells into mice is documented for spinal models; \"much of the cascade\" is a general statement. Axillary nodes and \"sentinel node clear, others unlikely\" are textbook.\nFigure looked at: correct, not to scale. No treatment claims."
+ },
+ {
+  "page": "neuroscience/neurological-disorders/neurodegeneration",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/neuroscience/neurological-disorders/neurodegeneration.md",
+   "figures/neuroscience/neurological-disorders/vicious-circle-and-seeding.py",
+   "figures/neuroscience/neurological-disorders/vicious-circle-and-seeding.svg"
+  ],
+  "notes": "Independent check. Reopened: the five listed papers (full texts, CC BY 4.0 and authors confirmed).\nConfirmed: 20 % of oxygen, NMDA and calcium-permeable AMPA receptors, transition pore, PINK1/PRKN, driver in Parkinson's and genetic ALS but early amplifier in sporadic Alzheimer's and Huntington's disease, selective vulnerability, no clinical success of mitochondrial drugs so far; TDP-43 in about 95 % of sporadic ALS, no clear evidence of natural human-to-human transmission; early loss of synapses and axons; TNF and glutamate; nucleation, seeding, small oligomers probably the toxic form.\nMixed deposits in older people, and deposits without dementia: abstract of Schneider 2007 (10.1212/01.wnl.0000271090.28148.24), not listed.\nThe TNF paper argues for a hypothesis; only the TNF-glutamate link is used.\nChanged: only the outer layer of skin is renewed in weeks; order of loss \"usually\"; inherited forms \"helped to show\" the proteins.\nRecomputed: all times of the logistic model (k and seeds are assumed).\nNot opened in a source: brain about 2 % of body weight, age as strongest risk factor, TDP-43 in glia, decline of protein quality control with age, axon loss in multiple sclerosis (textbook).\nRing arrows in the figure are a simplification: not every direction is equally well shown."
+ },
+ {
+  "page": "biophysics/biophysics/hodgkin-huxley-model",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/biophysics/biophysics/hodgkin-huxley-model.md",
+   "figures/biophysics/biophysics/hodgkin-huxley.py",
+   "figures/biophysics/biophysics/hodgkin-huxley.svg"
+  ],
+  "notes": "Checked independently by my own scripts: resting gates, leak potential, clamp values, threshold 13.3 uA/cm2, peak +39, undershoot -76 mV, conductances 32 and 12.6, sodium charge 1.4 uC/cm2 (ratios 13 and 4), onset of firing near 6.3 uA/cm2, and speed: a cable simulation gives 18.7 m/s (page 18.8) and 9.3 at a quarter of the radius. Figure agrees.\nFull text (by passage): Korngreen 2026 (120 mS/cm2, 35.4 ohm cm, phasic firing), Ganguly 2019 (6.3 C, Q10 of 3), Goldwyn & Shea-Brown 2011 (subunits, later sodium scheme). CC BY confirmed.\nCorrected: the total clamp current reverses at 1.6 ms, not \"a few milliseconds later\"; firing starts at a little over 50 per second (52 at 6.3, 54 at 6.4 uA/cm2); constants came from clamped axons, not \"every constant\".\nRemoved from references: Stiles & Gray, arXiv 1908.05086, because no licence could be confirmed. It remains the source, through a summarised fetch, of 0.238 mm and the measured 21.2 m/s at 18.5 C; it also reports that some freshly dissected fibres did fire repeatedly.\nNOT verified: the 1952 paper itself (sign convention, sodium replacement)."
+ },
+ {
+  "page": "biophysics/biophysics/optical-tweezers",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/biophysics/biophysics/optical-tweezers.md",
+   "figures/biophysics/biophysics/optical-tweezers.py",
+   "figures/biophysics/biophysics/optical-tweezers.svg"
+  ],
+  "notes": "Independent fact-check. Licences (CC BY 4.0, Lavelle 3.0), titles and authors confirmed; texts searched for the claims used.\nChecked: 1064 nm, NA 1.27, corner frequency, stage driving, heating (Kumar); 118 pN/um and 6942 per s for a 2 um bead (Stilgoe); Ashkin, late 1980s, 20 pN, 12 pN, clamps (Lavelle).\nCorrected: the 450 nm linear range is a computation in Stilgoe, not part of the measurement, and the 50 pN derived from it was removed; the inertial time is 0.07 us, not 0.1.\nRecomputed: 44 pN, 25 and 3 kT, drag 8.4e-9, 0.17 ms, 9.1 nm, 380 Hz, 1.70e-8 against 1.68e-8, 0.41 pN, 1.7 nm, 0.08 pN.\nAssumed for the examples: bead size, power, Q = 0.1, motor trap stiffness, water viscosity.\nStep 8.2 nm and stall force 7.5 pN come from the page Molecular motors.\nNOT checked in a source: extra drag near a surface, typical refractive index of water, the dipole formulas (textbook physics)."
+ },
+ {
+  "page": "biophysics/biophysics/fluorescence-microscopy",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/biophysics/biophysics/fluorescence-microscopy.md",
+   "figures/biophysics/biophysics/fluorescence-microscopy.py",
+   "figures/biophysics/biophysics/fluorescence-microscopy.svg"
+  ],
+  "notes": "Independent check by passages of the full texts: Perfilov 2021 (antibodies over 10 nm and usually fixed cells, fluorescent proteins about 5 nm), Qi 2024 (200 nm limit, STED formula, 230 to about 50 nm with 12 nm quantum dots), Dumur 2019 (Abbe formula, about 200 nm at NA 1.4, pinhole).\nRecomputed: 182, 222 and 549 nm, 0.64 and 6.1 um at NA 0.4, cross-section, excitation and photon rates, 0.31 collected, 80 nm, 2.5 and 0.65 nm, about 60 ms, FRAP 32 ms.\nCorrected: membrane thickness 4 -> about 5 nm, to agree with the page Biological membranes (core 3-4 nm plus two head layers).\nAssumed for the worked case: molar absorption, 3 ns lifetime, quantum yield 0.6, 1e5 photons before bleaching, 50 % detection.\nNOT verified in a source: photophysics of any named dye, TIRF and FRAP basics (textbook).\nAll listed licences confirmed with get_copyright_status (Wikipedia: CC BY-SA). Figure rendered and looked at."
+ },
+ {
+  "page": "pathology/haemodynamic-disorders/oedema",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/pathology/haemodynamic-disorders/oedema.md",
+   "figures/pathology/haemodynamic-disorders/oedema.py",
+   "figures/pathology/haemodynamic-disorders/oedema.svg"
+  ],
+  "notes": "INDEPENDENT CHECK, no error found that needed a change. Full texts opened; licences confirmed CC BY 4.0, Barber CC BY 3.0: Ellis 2015 (24 of 26 mmHg, 6 mmHg per g/dL, at least 15 mmHg before oedema is detectable, below 2 g/dL, 81 % with congenital analbuminaemia, interstitial oncotic pressure 12-15, eyelids and ankles, underfill/overfill, transudate), Bihari 2022 (original and revised Starling principle, frogs and rats, objections in humans, tissue pressure -1, venous oedema worse during the day, calcium channel blockers, anti-inflammatory drugs), Duhon 2022 (lymphoedema, pitting lost late, lipoedema spares the feet), Russell 2019 (venous pressure and lymph outflow), Barber 2013 (cytotoxic, vasogenic).\nRecomputed: all net pressures (1.95, 11.95, 5.1, 16.2, 8.4, 16.0), factors, 26 g/L, 94 mmHg, 8 g of salt.\nAssumed: round resting pressures and the adapted tissue values. Figure looked at.\nBihari reports a symposium on a venoactive product; no treatment claim was taken from it.\nNOT verified in an opened source, standard textbook statements: allergy and burns, reduced albumin in liver disease, swelling of the lower back in bed, 3.5 L of plasma, names of the effusions, protein and cells of exudates."
+ },
+ {
+  "page": "neuroscience/neurological-disorders/stroke-and-cerebral-ischaemia",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/neuroscience/neurological-disorders/stroke-and-cerebral-ischaemia.md",
+   "figures/neuroscience/neurological-disorders/stroke-and-cerebral-ischaemia.py",
+   "figures/neuroscience/neurological-disorders/stroke-and-cerebral-ischaemia.svg"
+  ],
+  "notes": "Independent check. All seven references: full text searched claim by claim (CC BY 3.0/4.0, authors confirmed), plus Emberson 2014 (PMC4441266, CC BY without version, so named in the text only).\nConfirmed: thresholds near 20 and 10, extraction maximal near 20, 96 % / 40 % rule (experimental), 87 % ischaemic (USA), haemorrhage 10-15 %, deep/hypertension and lobar/amyloid, 23 of 31 field defects, 1.9 million neurons per minute (cited as preclinical), five pooled thrombectomy trials, up to 24 h by imaging, all alteplase numbers.\nChanged: transmitter release starts near 20 units, not only at pump failure (Barber); the 926 people had strokes not caused by a clot from the heart (Zhang; 70.5, 59.1, 27.4 %); neglect 38 % after right and 18 % after left damage (systematic review, abstract 10.1016/j.rehab.2020.10.010); basilar closure \"often\" coma; figure label \"anterior\" moved off the outline.\nRecomputed: 3.0 mL, threshold 18.8, 53 %, 1.1e8 per hour, differences 9.8, 5.2, 2.0. Hb 150 g/L, 1.34 mL/g, 98 % are textbook values.\nNot reopened: Schneider 2023 (vertebrobasilar row, four in ten missed). Not checked in a source: lacunar definition, causes of subarachnoid bleeding, leg weakness in anterior strokes. Failed neuroprotection trials: Barber.\nTerritory drawing is schematic; a neurologist should look at it."
+ },
+ {
+  "page": "immunology/adaptive-immunity/helper-t-cell-subsets",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/immunology/adaptive-immunity/helper-t-cell-subsets.md",
+   "figures/immunology/adaptive-immunity/helper-t-cell-fates.py",
+   "figures/immunology/adaptive-immunity/helper-t-cell-fates.svg"
+  ],
+  "notes": "Independent check. Reopened: Zhu & Zhu 2020 and Gottschalk 2015 (full texts, CC BY 4.0 confirmed).\nConfirmed in Zhu & Zhu: products and master factors, STAT4/STAT1, STAT3 for Th17 and Tfh, mutual repression of T-bet, GATA3 and RORgt, 1986 and 2005, TGF-beta-independent route, Th9/Th22 debated, cytotoxic CD4 cells, CXCR5 up and CCR7 down, CD40L and IL-21, mycobacterial infections with IFNGR1/2, STAT1, IL12RB1, IL12B; STAT1 loss of function (gain of function gives candidiasis instead); STAT3 in hyper-IgE syndrome; CD40L and ICOS; more Tfh-like cells in lupus. Gottschalk: CD40L-CD40, CD80/CD86 and IL-12.\nRecomputed with a separate program: 2.20/0.082 (27-fold), 2.00/0.118, 1.96 at b = 6, flip between 6.7 and 6.8. No factual error found; page unchanged.\nThe toy model is invented and labelled so.\nIgE, eosinophils and mucus, epigenetic differences between subsets and IL-17F, IL-17RA deficiency are in Zhu & Zhu too. Not opened in a source: effect of HIV on all arms (textbook)."
+ },
+ {
+  "page": "immunology/adaptive-immunity/cytotoxic-t-lymphocytes",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/immunology/adaptive-immunity/cytotoxic-t-lymphocytes.md",
+   "figures/immunology/adaptive-immunity/cytotoxic-killing.py",
+   "figures/immunology/adaptive-immunity/cytotoxic-killing.svg"
+  ],
+  "notes": "Checked independently in full text (by passage): Pattu 2013 (synapse, pH, cathepsin B, serpins, FHL genes; CC BY 3.0), Gottschalk 2015 (licensing, cross-presentation, contraction; CC BY 4.0). Not listed, licence not confirmed: Weigelin 2021, 10.1038/s41467-021-25282-3 (half-life 56.7 min, 33.1 to 112.2; 1 to 20 kills a day; >90 % of kills after several CTLs), Tuomela 2022, 10.3389/fimmu.2022.867098. Abstracts: Purbhoo 2004, 10.1038/ni1058 (three complexes, mouse cells); Bertrand 2013, 10.1073/pnas.1218640110; Iannacone 2007, 10.1016/j.jhep.2007.01.007 (hepatitis B).\nCorrected: \"pointed before it is fired\": Bertrand found release before the centrosome turned, and killing without the turn; the example \"three within the hour\" fails at 30 min intervals (2.18 < 2.2), now 20 min (2.40); species given for the three complexes.\nRecomputed: table, 49.8 min. The limit 2.2 is invented. Figure agrees; it shows entry through a pore only.\nNOT verified in an opened source: exhaustion, evasion through PD-L1, failed removal of stimulating cells as the cause of inflammation in familial HLH, Fas in removing lymphocytes, slower Fas route."
+ },
+ {
+  "page": "immunology/immune-tolerance/central-tolerance",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/immunology/immune-tolerance/central-tolerance.md",
+   "figures/immunology/immune-tolerance/thymic-selection.py",
+   "figures/immunology/immune-tolerance/thymic-selection.svg"
+  ],
+  "notes": "Independent fact-check. Licences (CC BY 3.0 for Yates and Laan, 4.0 for the others), titles and authors confirmed; texts searched for the claims used.\nChecked: 75-80 % fail, 20-50 % survive, 5 % or less mature, stay in the medulla 4.4-4.6 days or about 12 (Yates, mice); AIRE, thousands of antigens, candidiasis with antibodies to IL-17 and IL-22 (Laan); editing, deletion or anergy (Collins); 10-20 % (Soni). Not listed: Shirafkan 2024, 10.3389/fimmu.2024.1339714 (1-5 % of mTECs per antigen, contacts of 1-2 minutes with dendritic cells, regulatory cells at medium affinity); parathyroid and adrenal in APECED (Bjørklund 2022, abstract); thymus removal in adults, more deaths and cancers, autoimmune disease only in part of the analysis (Kooshesh 2023, 10.1056/NEJMoa2302892, abstract). The page had implied that this loss is harmless; corrected.\nRecomputed: funnel 4 to 11, table of P_miss, n = 228, 2.7 a day. Values of n and the 20 cells per day are invented and labelled.\nNot checked in a source: common autoimmune diseases as multifactorial; B cells held in check by lack of T help; more deletion in the cortex in some mouse counts."
+ },
+ {
+  "page": "immunology/transplant-immunology/allorecognition",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/immunology/transplant-immunology/allorecognition.md",
+   "figures/immunology/transplant-immunology/allorecognition-routes.py",
+   "figures/immunology/transplant-immunology/allorecognition-routes.svg"
+  ],
+  "notes": "Independent check by passages of the full texts: Marino 2016 (1-10 % responders, two models, HLA-B8/EBV/B44:02, skin and cornea in rodents), Siu 2018 (about 150 complexes per cell, crystal structures, direct CD4 response limited to first weeks, thin evidence for the acute/chronic split, linked help).\nAdded: some mouse work suggests that much \"direct\" recognition is really semi-direct, through vesicles (Siu 2018, which calls this unsettled).\nRecomputed: 6.6 and 10.0 rounds, 2.2 to 5 days.\nAssumed and labelled: 8-12 h per division, a node of 1e6 T cells.\nThe 1 in 10 000 frequency for the indirect route comes from the writer's reading of Charmetant 2024 (10.3389/ti.2024.13523, not listed); not reopened by the checker.\nNOT verified in a source: near absence of rejection between identical twins, blood group antibodies, thymus never having tested foreign MHC (textbook).\nAll listed licences confirmed with get_copyright_status (Wikipedia: CC BY-SA). Figure rendered and looked at."
+ },
+ {
+  "page": "pharmacology/pharmacodynamics/drug-receptor-interactions",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/pharmacology/pharmacodynamics/drug-receptor-interactions.md",
+   "figures/pharmacology/pharmacodynamics/receptor-occupancy.py",
+   "figures/pharmacology/pharmacodynamics/receptor-occupancy.svg"
+  ],
+  "notes": "INDEPENDENT CHECK. Full texts opened, CC BY 4.0 confirmed: Bosma 2017, Table 2 (25 C, homogenate of HEK293T cells with human H1 receptor): triprolidine 36e6 /M/min and 0.30 /min, levocetirizine 1.2e6 and 0.008; Fenouillet 2019: 40 % and 4 % occupancy of A1 receptors in guinea pig atrium, spare receptors, Clark.\nRecomputed: Kd 8.3 and 6.7 nmol/L, half-lives 2.3 and 87 min, 0.66 and 0.020 /min, 55, 60 and 58 % at three hours, 62 % after one hour, 81-fold, selectivity example, quadratic 49, 38 and 9 %.\nThe paper gives a mean residence time of 140 min for levocetirizine; 1/0.008 = 125 min, a difference of averaging and rounding.\nCorrected: selectivity \"not a fixed property of the molecule\": the ratio of the two Kd is fixed, the difference in occupancy depends on concentration.\n10 nmol/L and the selectivity example are invented and labelled so; they are not plasma levels or doses. Figure looked at.\nTextbook knowledge, not looked up: kinds of weak bond, covalent drugs, dependence of Kd on salts and temperature, plasma protein binding, ligand depletion (the writer read Jarmoskaite 2020, 10.7554/eLife.57264, licence unconfirmed)."
  }
 ]

@@ -35,7 +35,7 @@ The nervous system then has two controls: **recruitment**, how many units are ac
 
 The number of fibres in a unit is its **innervation ratio**. It differs widely, between muscles and also within one muscle. Classic estimates in people give averages of about $340$ in the first dorsal interosseous, a small muscle of the hand, and about $1900$ in the medial head of the gastrocnemius in the calf. A small ratio suits fine control, a large one strength. The estimates are difficult to make and vary between studies.
 
-The fibres of one unit are scattered among those of others, so even a small unit pulls over a wide region of the muscle. All fibres of a unit are of the same type.
+The fibres of one unit are scattered among those of others, so even a small unit pulls over a wide region of the muscle. The fibres of a unit are essentially of one type.
 
 | | Slow (S) | Fast, fatigue-resistant (FR) | Fast, fatigable (FF) |
 |---|---|---|---|
@@ -51,7 +51,7 @@ The last two rows come from a set of $57$ units measured in the medial gastrocne
 
 ## Recruitment: small units first
 
-In 1957 Elwood Henneman found that motor neurons join a contraction in a nearly fixed order, from small to large. This **size principle** was later confirmed in voluntary contractions in people. As force falls, units generally drop out in the reverse order.
+In 1957 Elwood Henneman, working on cats, found that motor neurons join a contraction in a nearly fixed order, from small to large. This **size principle** was later confirmed in voluntary contractions in people. As force falls, units generally drop out in the reverse order.
 
 The main reason is Ohm's law. Let a neuron have surface area $A$ and a membrane resistance $R_\text{m}$ for unit area (in $\Omega\,\text{m}^2$). Its input resistance is
 
@@ -67,14 +67,14 @@ $$
 
 *Units:* $\text{V}\,\text{m}^2/(\Omega\,\text{m}^2) = \text{A}$. If $R$ is $4\unit{M\Omega}$ in a small neuron and $1\unit{M\Omega}$ in one with four times the area, and $\theta = 15\unit{mV}$, the thresholds are $3.75\unit{nA}$ and $15\unit{nA}$ (illustrative values). When the same input to both slowly grows, the small neuron fires first. No supervisor needs to choose.
 
-The model is simplified. Neurons also differ in membrane properties other than area, and unequal inputs can shift the order.
+The model is simplified. Neurons also differ in membrane properties other than area, and unequal inputs can shift the order. Exceptions, including reversed order, have been reported.
 
 ## Worked example: why this order is useful
 
 Small neurons generally control few and weak fibres. The rat data show what follows. Tetanic forces range from $18$ to $511\unit{mN}$, and all $57$ units add up to $7226\unit{mN}$.
 
 - **Smallest first** (in order of twitch force). The first $10$ units give only $7\,\%$ of the total, the first $20$ give $14\,\%$ and the first $40$ give $41\,\%$. Half of the maximum needs $45$ units.
-- **Largest first.** One unit alone would give $382\unit{mN}$, $5\,\%$ of the maximum, and ten would give $44\,\%$. Holding an egg would be impossible: the smallest order available would already be twenty times the force of the weakest unit.
+- **Largest first** (the same order reversed). The first unit alone would give $382\unit{mN}$, $5\,\%$ of the maximum, and ten would give $44\,\%$. Delicate forces would be out of reach: the first step available would already be about twenty times the force of the weakest unit.
 
 Compare each step with the force already present. The eleventh unit adds $67\unit{mN}$ to $490$, which is $14\,\%$. Later the units are larger, but so is the force: from the twelfth on, each adds between $3$ and $10\,\%$ of what is there. (A few steps depend on the exact order.) Control is therefore fine when force is small and coarse when it is large, and the *relative* precision stays similar.
 

@@ -43,7 +43,7 @@ There is a complication. Calcium and phosphate together tend to form a solid, wh
 
 ## What is measured
 
-Total calcium in plasma is about $2.2$ to $2.6\unit{mmol/L}$. It has three parts: about $45\,\%$ is bound to protein, mainly albumin; about $10\,\%$ is joined to small ions such as phosphate and citrate; and about $45\,\%$ is free, **ionised** calcium, roughly $1.1$ to $1.3\unit{mmol/L}$. Only the ionised part is sensed and acts on cells. Phosphate in adults is about $1.1$ to $1.5\unit{mmol/L}$; it is higher in children and moves more freely with meals and time of day. Ranges differ between laboratories and with age.
+Total calcium in plasma is about $2.2$ to $2.6\unit{mmol/L}$. It has three parts: about $45\,\%$ is bound to protein, mainly albumin; about $10\,\%$ is joined to small ions such as phosphate and citrate; and about $45\,\%$ is free, **ionised** calcium, roughly $1.1$ to $1.3\unit{mmol/L}$. Only the ionised part is sensed and acts on cells. Phosphate in adults is about $0.8$ to $1.5\unit{mmol/L}$; it is higher in children and moves more freely with meals and time of day. Ranges differ between laboratories and with age.
 
 ## The sensor
 
@@ -67,7 +67,7 @@ It also switches on, in the kidney, the enzyme that makes calcitriol.
 
 **FGF23**, a hormone from osteocytes, is the manager on the phosphate side. When phosphate is plentiful for days it makes the kidney excrete more phosphate and make *less* calcitriol, so that less is absorbed. It needs a partner protein, Klotho, to act.
 
-**Calcitonin**, from the C cells of the thyroid, rises when calcium is high and inhibits osteoclasts. People who have lost these cells with the thyroid usually keep a normal calcium, so its role in adults is thought to be minor.
+**Calcitonin**, from the C cells of the thyroid, rises when calcium is high and inhibits osteoclasts. People who have lost these cells with the thyroid do not develop a high calcium for that reason, so its role in adults is thought to be minor.
 
 | | plasma calcium | plasma phosphate |
 |---|---|---|

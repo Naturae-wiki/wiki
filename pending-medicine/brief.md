@@ -15,3 +15,13 @@ Facts: every clinical fact, number and drug statement must be checked against a 
 
 Finish: run `python3 /tmp/chk.py <page-id> ...` for your pages until CLEAN (validation errors about other agents' files are not yours). Reread each page once as a hostile specialist reviewer. Reply with, per page: id, words, one line on anything unverified. No long report.
 Before writing a page, check with `ls content/<id>.md` that nobody already wrote it. To find what a source really says, open PMC full texts rather than relying on abstracts; several earlier pages had claims that the cited paper did not contain. If a safety stop interrupts a page, do not retry or reword it: skip that page, go on with the others, and say so in your reply.
+
+Most frequent errors found in earlier checks of this wiki; look for each one:
+1. Absolute words ("only", "all", "never", "the same", "not X but Y"): look for one counterexample.
+2. Prose that contradicts the page's own numbers; recompute every comparison ("X times", "a few percent").
+3. Loose size words written from memory: look up or compute the number.
+4. The wrong cause for a right number. 5. A condition left out (species, age group, sex, awake or anaesthetised, model or measurement).
+6. Signs and conventions inconsistent within the page. 7. Decorative everyday or clinical examples nobody checked.
+8. History: who was first, dates. 9. Rounding, and values repeated differently in caption, alt text and figure label.
+10. A number attributed to a cited paper that does not contain it, or that measured something else.
+If a safety stop interrupts work on a page, do not retry or reword it: leave that page, go on with the others, and say so in your reply.

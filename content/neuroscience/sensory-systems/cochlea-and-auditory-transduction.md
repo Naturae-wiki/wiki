@@ -33,7 +33,7 @@ Sound moves the eardrum. Three small bones in the middle ear pass the movement o
 
 Inside, the coiled tube is divided lengthwise by the **basilar membrane**. In ten human cochleae measured with X-rays it was $34.6\unit{mm}$ long on average, ranging from $31.5$ to $36.9\unit{mm}$. At the **base**, near the middle ear, it is narrow and stiff. Towards the **apex**, at the far end of the coil, it becomes wider and more flexible.
 
-A tone sends a **travelling wave** along the membrane, always from base to apex. The wave grows, reaches a peak at one place and then quickly dies. High frequencies peak near the stiff base, low ones near the apex. This ordered map of frequency onto place is called **tonotopy**.
+A tone sends a **travelling wave** along the membrane, from base to apex. The wave grows, reaches a peak at one place and then quickly dies. High frequencies peak near the stiff base, low ones near the apex. This ordered map of frequency onto place is called **tonotopy**.
 
 ![Left, the basilar membrane uncoiled, base on the left. Travelling waves of three tones peak at places computed from the frequency map: 8 kilohertz at 7 millimetres from the base, 1 kilohertz at 21, 125 hertz at 31. Right, an inner hair cell. Its hairs stand in endolymph, at about plus 90 millivolts and rich in potassium; its body, at about minus 60, lies in perilymph at zero. Potassium enters through the hairs and leaves through the side; ribbon synapses at the bottom contact auditory nerve fibres](../../../figures/neuroscience/sensory-systems/cochlea-and-auditory-transduction.svg)
 
@@ -51,7 +51,7 @@ where $F$ is the frequency that peaks at a place and $x$ is the distance of that
 
 Where does a $1000\unit{Hz}$ tone peak? $F/A + K = 6.046 + 0.88 = 6.926$, whose logarithm is $0.8405$, so $x = 0.400$. On a membrane of $34.6\unit{mm}$ this is $13.8\unit{mm}$ from the apex, or $20.8\unit{mm}$ from the base.
 
-For $2000\unit{Hz}$ the same steps give $x = 0.530$. The octave from $1$ to $2\unit{kHz}$ therefore covers $0.130 \times 34.6 \approx 4.5\unit{mm}$. One semitone, a frequency ratio of $2^{1/12}$, covers about $0.36\unit{mm}$.
+For $2000\unit{Hz}$ the same steps give $x = 0.530$. The octave from $1$ to $2\unit{kHz}$ therefore covers $0.130 \times 34.6 \approx 4.5\unit{mm}$. One semitone, a frequency ratio of $2^{1/12}$, covers about $0.36\unit{mm}$ just above $1\unit{kHz}$.
 
 **Checks.** At $x = 1$ the formula gives $20\,700\unit{Hz}$ and at $x = 0$ it gives $20\unit{Hz}$, close to the usual limits of human hearing. When $F$ is much larger than $AK \approx 146\unit{Hz}$, $K$ can be neglected and every octave takes the same length, $\log_{10}2/a = 0.143$ of the membrane or $5.0\unit{mm}$. Equal *ratios* of frequency then occupy equal *lengths*, as on a piano keyboard. Near the apex the octaves are squeezed together.
 
@@ -63,7 +63,7 @@ On the basilar membrane sits the **organ of Corti**, with one row of **inner hai
 
 When the membrane moves up and down, the bundles are pushed to and fro:
 
-1. **Deflection towards the tallest hairs** stretches the tip links, and channels near the lower ends of the links open. No enzyme is involved, so this takes only tens of microseconds.
+1. **Deflection towards the tallest hairs** stretches the tip links, and channels near the lower ends of the links open. No enzyme is involved, so this is very fast: microseconds in the cells where it could be measured, and in mammals too fast to be timed accurately.
 2. **$\text{K}^+$ enters** (with some $\text{Ca}^{2+}$) and depolarises the cell.
 3. **$\text{Ca}^{2+}$ channels open** at the base of the cell, and glutamate is released onto nerve endings. Structures called *ribbons* hold vesicles ready, so that release can be fast and can continue.
 4. **Deflection the other way** slackens the links, the channels close and release falls.
@@ -90,7 +90,7 @@ Without the endocochlear potential it would be $60\unit{mV}$, so the battery rai
 
 ## Two codes, and the route to the cortex
 
-The nerve carries frequency in two ways. The **place code** says which fibre fires. The **time code** uses the moment of firing: at low frequencies the voltage of the inner hair cell follows each cycle, and impulses keep to a fixed part of the cycle (**phase locking**). Above about $2\unit{kHz}$ the membrane of the cell is too slow to follow. The voltage then rises steadily while the tone lasts, and place must do the work.
+The nerve carries frequency in two ways. The **place code** says which fibre fires. The **time code** uses the moment of firing: at low frequencies the voltage of the inner hair cell follows each cycle, and impulses keep to a fixed part of the cycle (**phase locking**). Towards higher frequencies the membrane of the cell becomes too slow to follow: the ripple in its voltage is already much reduced at about $2\unit{kHz}$. Well above that, the voltage simply stays raised while the tone lasts, and place must do the work.
 
 The fibres end in the **cochlear nucleus** of the brainstem. From there signals pass through the **inferior colliculus** in the midbrain and the **medial geniculate body** of the thalamus to the **auditory cortex** in the temporal lobe.
 

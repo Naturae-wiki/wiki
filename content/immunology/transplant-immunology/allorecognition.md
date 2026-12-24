@@ -95,7 +95,7 @@ The tissue matters too. The cornea normally contains no dendritic cells rich in 
 - *"A perfect HLA match means no recognition."* Minor antigens remain.
 - *"Only T cells recognise foreign tissue."* Antibodies against blood groups or HLA may be present beforehand. *Natural killer cells* can react when a donor cell lacks the class I molecules that hold them back.
 - *"Recognition always runs from recipient to graft."* If the graft contains many mature T cells, as a bone marrow graft does, they can recognise the recipient: *graft-versus-host disease*.
-- **Limits.** The share of 1 to 10 % comes from laboratory tests and varies with the method and the pair of individuals. The three routes were worked out largely in rodents kept in clean surroundings, which have far fewer memory T cells than adult humans. How much the semi-direct route contributes in patients is not known.
+- **Limits.** The share of 1 to 10 % comes from laboratory tests and varies with the method and the pair of individuals. The three routes were worked out largely in rodents kept in clean surroundings, which have far fewer memory T cells than adult humans. How much the semi-direct route contributes in patients is not known; some mouse studies suggest that much of what is called direct recognition is in fact semi-direct.
 
 ## Place in the wiki
 

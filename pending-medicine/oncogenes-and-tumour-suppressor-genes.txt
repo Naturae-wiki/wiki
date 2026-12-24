@@ -1,7 +1,6 @@
-Sources opened: the three CC BY reviews in the references. Wikipedia was not consulted (fetches refused by an hourly limit).
-Knudson 1971: abstract only read (PMID 5279523; mean of 3 tumours), not openly licensed, so not in references.
-From sources: KRAS about 90 % of pancreatic cancers, RAS about a quarter of cancers, TP53 42 % or about half, incidence, penetrance, 80 % bilateral in heritable cases, MYCN 1-3 % of unilateral cases.
-Derived: 5/35/60 % (Poisson, two independent eyes), 9e-7, 1/16 for tetramers. Assumed: 10^7 cells at risk, random mixing of p53.
-The Poisson model gives fewer bilateral cases than the review reports; the page says so.
-NOT verified from an opened source: the detail of GAPs and neurofibromin, genes for which half the product is not enough (haploinsufficiency), BRCA1 as the example of a caretaker, viral proteins against RB and p53 in the last line.
-No advice on testing is given. Figure: original hand-built SVG, looked at after rendering.
+INDEPENDENT CHECK. Full texts opened, CC BY 4.0 confirmed: Singh 2025 (ways of activation, KRAS about 90 % of pancreatic cancers, TP53 42 %, RB/E2F/CDK4/6, MDM2, neurofibromin as a GAP, BRCA1 as caretaker, methylation), Abu-Amero 2025 (1 in 15 000 to 20 000, penetrance over 90 %, 80 % bilateral, MYCN 1-3 % of unilateral cases), Billant 2021 (tetramer, about half of tumours, dominant negative).
+Corrected: RAS "about a quarter" was not in the listed sources; Prior 2020 (10.1158/0008-5472.CAN-19-3682, abstract, not openly licensed) gives 19 %. "Some forty times" is now 30 to 50, as the page's own range gives 32 to 56. "Every cell" has two copies: most cells. Loss of RB no longer said to leave E2F "always free" (related proteins remain).
+Recomputed: 5 / 35 / 60 %, 60 to 64 %, 75 to 84 % for a mean of 4 to 5, 9e-7, 1/16.
+Derived: 1 in 20 000 to 35 000 for the non-hereditary form, from incidence and its 60-70 % share. Assumed: 10^7 cells at risk, random mixing of p53.
+Knudson 1971: read by the writer as abstract only, not by me.
+NOT verified in an opened source: haploinsufficiency, viral proteins against RB and p53. Figure looked at.

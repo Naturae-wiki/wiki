@@ -83,7 +83,7 @@ $$
 | 2 % | 0.13 | 0.018 | 0.0023 |
 | 5 % | 0.0059 | 0.000035 | 0.0000002 |
 
-The range of $p$ is taken from published estimates; the values of $n$ are chosen for illustration. To push the chance of a miss below 1 % for $p = 2\,\%$, we need $n = \ln 0.01/\ln 0.98 \approx 228$ inspections. T cells stay in the medulla for about 4 to 5 days, and contacts have been reported to last only minutes, so numbers of this order are conceivable.
+The range of $p$ is taken from published estimates; the values of $n$ are chosen for illustration. To push the chance of a miss below 1 % for $p = 2\,\%$, we need $n = \ln 0.01/\ln 0.98 \approx 228$ inspections. In mice, estimates of the stay in the medulla range from about 4 to 5 days up to 12, and short contacts of a minute or two with dendritic cells have been reported, so numbers of this order are conceivable.
 
 **What a miss means.** Suppose that 20 cells per day, an invented number, reach the medulla with a receptor for this antigen. With $P_\text{miss} = 0.13$, between 2 and 3 of them leave every day. Deletion reduces the danger greatly and does not abolish it.
 
@@ -102,7 +102,7 @@ This control is far from complete. In healthy people about 10 to 20 % of mature 
 - *"Self-reactive cells are eliminated completely."* They are reduced. Healthy people have some self-reactive T cells and many self-reactive B cells in their blood.
 - *"All binding to self is forbidden."* Weak binding to self MHC is *required* of every T cell. Only strong binding is punished.
 - *"Negative selection happens only in the medulla."* Much of it occurs already in the cortex, against antigens present everywhere. In mice some counts even find more deletion there. The medulla is specialised in the rarer, tissue-specific antigens. How the work is divided is still debated.
-- *"A person without a thymus loses tolerance at once."* The thymus shrinks from early life onwards, and its loss in adulthood does not abolish the tolerance of cells already tested.
+- *"A person without a thymus loses tolerance at once."* The thymus shrinks from early life onwards, and T cells already tested remain in the body. Its loss in adulthood is not harmless, however: in one large hospital study, adults whose thymus had been removed had more deaths and cancers than comparable patients, and autoimmune disease was also more frequent in part of the analysis.
 - *"Autoimmune disease means that the thymus has failed."* It may, as in APECED. In the common autoimmune diseases, inherited variants, environment and failures of peripheral control act together.
 - **Limits.** Most measurements are from mice, often with a single artificial receptor in all T cells. The formula for $P_\text{miss}$ assumes independent contacts and certain recognition at each one, whereas real recognition is itself a matter of chance.
 

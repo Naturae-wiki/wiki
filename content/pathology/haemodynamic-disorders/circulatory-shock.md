@@ -20,7 +20,7 @@ references:
     author: "S. Magder"
     url: "https://doi.org/10.1186/s13054-016-1438-7"
     license: "CC-BY-4.0"
-    note: "Stressed volume as a quarter to a third of the blood; recruitment of volume from the veins by sympathetic nerves."
+    note: "Stressed volume as 25 to 30 % of the blood; recruitment of volume from the veins by sympathetic nerves."
   - title: "Sepsis-associated hyperlactatemia"
     author: "M. Garcia-Alvarez, P. Marik, R. Bellomo"
     url: "https://doi.org/10.1186/s13054-014-0503-3"
@@ -98,7 +98,7 @@ In B a third of the delivery is gone and consumption is intact. In C there is no
 
 ## Stage by stage
 
-**Compensated.** Pressure sensors in the arteries report less stretch, and within seconds sympathetic activity rises. The heart beats faster and harder. Arterioles narrow in the skin, gut and kidneys, which saves flow for heart and brain. Veins narrow too and push blood towards the heart: only about a quarter to a third of the blood stretches the vessel walls at rest, and part of the rest can be mobilised. Renin, angiotensin II, aldosterone and vasopressin constrict vessels and make the kidney hold back salt and water. The signs of this stage are signs of the *response*: a fast pulse, cold and pale skin, little urine. A loss of up to about 30 % of the blood volume may be hidden in this way.
+**Compensated.** Pressure sensors in the arteries report less stretch, and within seconds sympathetic activity rises. The heart beats faster and harder. Arterioles narrow in the skin, gut and kidneys, which saves flow for heart and brain. Veins narrow too and push blood towards the heart: only about 25 to 30 % of the blood stretches the vessel walls at rest, and part of the rest can be mobilised. Renin, angiotensin II, aldosterone and vasopressin constrict vessels and make the kidney hold back salt and water. The signs of this stage are signs of the *response*: a fast pulse, cold and pale skin, little urine. A loss of a fifth of the blood volume, and in some people of nearly 30 %, may be hidden behind a normal pressure in this way.
 
 **Progressive, or decompensated.** The reserve is used up. Cells short of ATP can no longer drive their ion pumps; they take up sodium and water and swell, as described under [ischaemic and reperfusion injury](../cell-injury/ischaemic-and-reperfusion-injury.md). Several vicious circles start:
 
@@ -110,7 +110,7 @@ In B a third of the delivery is gone and consumption is intact. In C there is no
 
 Now the pressure falls and consciousness becomes clouded.
 
-**Irreversible, or refractory.** Organs have failed and the damage goes on even if flow is restored. One reason is biochemical: ATP is broken down to adenosine, which leaks out of the cells and is converted to uric acid. The building blocks are gone, and making new ones is slow. Restored flow may even add reperfusion injury. No single measurement marks the start of this stage; it is recognised with certainty only afterwards.
+**Irreversible, or refractory.** Organs have failed and the damage goes on even if flow is restored. One reason given is biochemical: ATP is broken down to adenosine, which leaks out of the cells and is converted to uric acid. The building blocks are gone, and making new ones is slow. Restored flow may even add reperfusion injury. No single measurement marks the start of this stage; it is recognised with certainty only afterwards.
 
 The course is not inevitable. Its lesson is that time matters, because the debt grows with every minute below the critical point.
 

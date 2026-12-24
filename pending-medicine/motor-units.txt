@@ -1,6 +1,6 @@
-Opened in full text (PMC): Raikova 2021 (CC BY 4.0), Bawa, Jones, Stein 2014 (CC BY 3.0), Piasecki 2016 (CC BY 4.0). Read, not listed (licence not confirmed): Hug et al. 2022 (10.1113/JP283698: size principle through Ohm's law and input resistance; exceptions).
-Computed by script from Table 1 of Raikova: totals, shares by type, cumulative curves, step sizes. The order used is by twitch force; tetanic forces do not rise strictly in that order. The sum assumes that units add linearly.
-Derived here: threshold current from input resistance; twitch area e P tau; ripple values.
-Assumed, illustrative: input resistances 4 and 1 megohm, 15 mV to threshold; the twitch shape (the real one decays more slowly).
-Innervation ratios (340, 1934) are from a 1955 study as quoted by Piasecki. "Fewer than half the units over 75" is one set of electrical estimates; anatomical counts give a smaller loss (about 30%).
-Not verified in a source: units leaving in reverse order, sprouting after nerve injury and in motor neuron disease, asynchronous firing as the reason for smoothness (textbook statements). Some researchers argue that orderly recruitment is a by-product of neuron size rather than an adaptation (10.1113/jphysiol.2013.262477, abstract); the page speaks only of usefulness.
+Independent check. Full text searched claim by claim: Raikova 2021 (CC BY 4.0), Bawa 2014 (CC BY 3.0), Piasecki 2016 (CC BY 4.0), Hug 2022 (10.1113/JP283698, not listed).
+Recomputed from Raikova Table 1: 8 S, 23 FR, 26 FF; 6.4, 30.0, 63.6 % of force; total 7226 mN; 6.8, 14.3, 40.9 % after 10, 20, 40 units, half at 45; steps 3.0-9.9 % from the twelfth; ripple 0.99, 0.68, 0.30 P; 11 mN at 38 per second. The order is by twitch force and assumes that forces add.
+Confirmed: innervation ratios 340 and 1934 (Feinstein 1955 via Piasecki), under 50 % of units over 75 in one set of estimates, sprouting, Henneman 1957 in cats (species added), no convincing selective recruitment (Bawa), size principle through input resistance, and reported exceptions (Hug; added).
+Changed: the unsupported egg example removed; "all fibres of the same type" softened.
+Assumed, illustrative: 4 and 1 megohm, 15 mV, twitch shape.
+Not checked in a source (textbook): units leaving in reverse order, asynchronous firing as the reason for smooth force, units enlarged after nerve injury and in motor neuron disease.

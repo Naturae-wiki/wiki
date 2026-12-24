@@ -1,4 +1,6 @@
-Sources opened: Wikipedia 'Visual system' (WebFetch), Kaas & Baldwin 2019, Whitwell 2014 (full texts). Consulted but NOT listed because the licence tool returned no licence: Benson 2021 eLife 10.7554/eLife.67685 (magnification formula of Horton & Hoyt 1991, 2.2 cm2 wedge, asymmetries; eLife is normally CC BY, so a reviewer may add it) and Edwards 2021 10.3758/s13423-020-01874-w (M/P shares 10 % and 80 %, layers, lesion studies in monkeys). Barton 2025 abstract only (bitemporal loss, pituitary).
-Derived: integral of the formula, 1630 and 3200 mm2, about half of the map for the inner 10 deg; assumes a half-disc field out to 60 deg.
-Not checked against an opened source (textbook): image reversal by the eye's optics, orientation selectivity and binocular cells in V1 as described, pituitary just below the chiasm. DF's pronoun follows the source.
-Figure: schematic; losses computed in the script from the fibres in each cut. Macular sparing and quadrant losses left out.
+Independent check. Reopened (full texts): Kaas & Baldwin 2019 and Whitwell 2014 (CC BY 4.0 confirmed); Benson 2021 (10.7554/eLife.67685) and Edwards 2021 (10.3758/s13423-020-01874-w), for which the licence tool gives no licence, so not listed.
+Confirmed: M and P inputs of the two streams, blindsight and the collicular route; DF: carbon monoxide, bilateral ventral damage, dorsal damage, imperfect grasping; M 10 % and P 80 % of LGN cells; Horton-Hoyt formula, 163 people, 2.2 cm2, asymmetries.
+Recomputed: 530 and 2.6 mm2 per square degree, ratio about 200, integral, 1630 and 3200 mm2, half the map for the inner 10 degrees, and the 2.2 cm2 wedge.
+Changed: covering one eye is no longer worded as a test for the reader; the 80/10 % are tied to the LGN.
+Figure looked at: crossing, sides and the three field losses are right. Macular sparing and quadrant losses left out.
+Not reopened: Wikipedia "Visual system" (90 % of axons to the LGN, layer numbers). Not in an opened source: image reversal, binocular and orientation-selective cells in V1, pituitary below the chiasm (textbook).
