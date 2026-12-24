@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 330" width="780" height="330" font-family="sans-serif">
+<path d="M400 234 L440 234 L440 64 L402 64" fill="none" stroke="#2F5D7C" stroke-width="2.5"/>
+<path d="M400 154 L420 154 L420 84 L402 84" fill="none" stroke="#8a837c" stroke-width="1.2"/>
+<path d="M680 234 L700 234 L700 164 L682 164" fill="none" stroke="#8C3B2E" stroke-width="2.5" stroke-dasharray="6 4"/>
+<path d="M680 154 L700 154 L700 84 L682 84" fill="none" stroke="#8a837c" stroke-width="1.2" stroke-dasharray="6 4"/>
+<rect x="16" y="48" width="166" height="200" fill="none" stroke="#8a837c" stroke-width="1.5" rx="5"/>
+<rect x="230" y="48" width="170" height="52" fill="#f0e3cc" stroke="#2b2724" stroke-width="2.5"/>
+<rect x="230" y="128" width="170" height="52" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="230" y="208" width="170" height="52" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M402 64 L410.3 67.5 L410.3 60.5 Z" fill="#2F5D7C"/>
+<path d="M402 84 L410.3 87.5 L410.3 80.5 Z" fill="#8a837c"/>
+<rect x="510" y="48" width="170" height="52" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="510" y="128" width="170" height="52" fill="#f0e3cc" stroke="#2b2724" stroke-width="2.5"/>
+<rect x="510" y="208" width="170" height="52" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M682 164 L690.3 167.5 L690.3 160.5 Z" fill="#8C3B2E"/>
+<path d="M682 84 L690.3 87.5 L690.3 80.5 Z" fill="#8a837c"/>
+<text x="16" y="29.2" font-size="15" fill="#2b2724" font-weight="bold">program</text>
+<text x="28" y="74.9" font-size="14" fill="#2b2724" font-family="monospace" xml:space="preserve">let x = 1</text>
+<text x="28" y="100.9" font-size="14" fill="#2b2724" font-family="monospace" xml:space="preserve">function g():</text>
+<text x="28" y="126.9" font-size="14" fill="#2b2724" font-family="monospace" xml:space="preserve">    return x</text>
+<text x="28" y="152.9" font-size="14" fill="#2b2724" font-family="monospace" xml:space="preserve">function f():</text>
+<text x="28" y="178.9" font-size="14" fill="#2b2724" font-family="monospace" xml:space="preserve">    let x = 2</text>
+<text x="28" y="204.9" font-size="14" fill="#2b2724" font-family="monospace" xml:space="preserve">    return g()</text>
+<text x="28" y="230.9" font-size="14" fill="#2b2724" font-family="monospace" xml:space="preserve">print f()</text>
+<text x="315" y="29.2" font-size="15" fill="#2F5D7C" text-anchor="middle" font-weight="bold">static links</text>
+<text x="315" y="70.4" font-size="13" fill="#2b2724" text-anchor="middle">global</text>
+<text x="315" y="86.7" font-size="13" fill="#2b2724" text-anchor="middle">x = 1, g, f</text>
+<text x="315" y="150.4" font-size="13" fill="#2b2724" text-anchor="middle">call of f</text>
+<text x="315" y="166.7" font-size="13" fill="#2b2724" text-anchor="middle">x = 2</text>
+<text x="315" y="230.4" font-size="13" fill="#2b2724" text-anchor="middle">call of g</text>
+<text x="315" y="246.7" font-size="13" fill="#2b2724" text-anchor="middle">x is free here</text>
+<text x="315" y="289.2" font-size="15" fill="#2F5D7C" text-anchor="middle" font-weight="bold">g finds x = 1</text>
+<text x="595" y="29.2" font-size="15" fill="#8C3B2E" text-anchor="middle" font-weight="bold">dynamic links</text>
+<text x="595" y="70.4" font-size="13" fill="#2b2724" text-anchor="middle">global</text>
+<text x="595" y="86.7" font-size="13" fill="#2b2724" text-anchor="middle">x = 1, g, f</text>
+<text x="595" y="150.4" font-size="13" fill="#2b2724" text-anchor="middle">call of f</text>
+<text x="595" y="166.7" font-size="13" fill="#2b2724" text-anchor="middle">x = 2</text>
+<text x="595" y="230.4" font-size="13" fill="#2b2724" text-anchor="middle">call of g</text>
+<text x="595" y="246.7" font-size="13" fill="#2b2724" text-anchor="middle">x is free here</text>
+<text x="595" y="289.2" font-size="15" fill="#8C3B2E" text-anchor="middle" font-weight="bold">g finds x = 2</text>
+<text x="390" y="320.6" font-size="13" fill="#2b2724" text-anchor="middle">Thick links are followed in the search for x; the shaded box is where the search ends.</text>
+</svg>

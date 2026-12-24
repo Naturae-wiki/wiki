@@ -51,3 +51,19 @@ sections:
         title: "Non-relational databases"
         summary: "Key-value, document, column and graph stores, and the trade-offs that make each one useful."
         prerequisites: [databases/database-systems/transactions, computer-networks/distributed-systems/cap-theorem]
+      - id: databases/database-systems/join-algorithms
+        title: "Join algorithms"
+        summary: "Combining two tables by nested loops, hashing or merging, and when each is cheapest."
+        prerequisites: [databases/database-systems/query-optimisation, algorithms-and-data-structures/searching-and-sorting/merge-sort]
+      - id: databases/database-systems/log-structured-storage
+        title: "Log-structured storage"
+        summary: "Turning random writes into sequential ones with sorted runs that are merged later."
+        prerequisites: [algorithms-and-data-structures/data-structures/b-trees, databases/database-systems/write-ahead-logging-and-recovery, algorithms-and-data-structures/data-structures/bloom-filters]
+      - id: databases/database-systems/column-stores-and-data-warehouses
+        title: "Column stores and data warehouses"
+        summary: "Storing tables by column to analyse them fast, with compression and star schemas."
+        prerequisites: [databases/database-systems/database-indexes, databases/database-systems/query-optimisation]
+      - id: databases/database-systems/full-text-search
+        title: "Full-text search"
+        summary: "Finding documents by their words with an inverted index, and ranking them by relevance."
+        prerequisites: [databases/database-systems/database-indexes, algorithms-and-data-structures/data-structures/tries]

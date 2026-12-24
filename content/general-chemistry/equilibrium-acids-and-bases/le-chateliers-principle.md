@@ -116,7 +116,7 @@ This is negative, as the rule suggests, only while nitrogen is less than half of
 
 ## Common mistakes and limits
 
-- **Thinking the disturbance is cancelled.** In simple cases such as the compression above, the new equilibrium lies between the disturbed state and the old one; the original concentrations do not return.
+- **Thinking the disturbance is cancelled.** In the compression above, the total pressure ends between its disturbed value and the old one, and the pressure of $\mathrm{N_2O_4}$ even moves further from where it started ($0.68$, then $1.36$, then $1.45\unit{bar}$); the original concentrations do not return.
 - **Saying that adding reactant "increases $K$".** At constant temperature $K$ is unchanged; the composition moves until $Q$ equals $K$ again.
 - **Asking what pressure does without saying what is held constant.** The two cases of argon differ only in this.
 - **Expecting speed.** The principle gives a direction. Cooling an exothermic reaction favours the products and also slows the reaction down.
