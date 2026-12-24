@@ -79,7 +79,7 @@ The figure contrasts the arrangement of cells in each type. Only in connective t
 The four types follow from four jobs: forming barriers and exchange surfaces, giving mechanical support and transport, producing movement, and carrying fast signals. They also trace back to the three germ layers of the embryo:
 
 - **ectoderm** gives the epidermis of the skin and, through the neural tube and neural crest, the nervous tissue;
-- **mesoderm**, through the loose embryonic tissue called mesenchyme, gives connective tissue in all its forms and all three kinds of muscle;
+- **mesoderm**, through the loose embryonic tissue called mesenchyme, gives nearly all muscle and most connective tissue (much of the skeleton and connective tissue of the face comes from the neural crest instead);
 - **endoderm** gives the epithelial lining of the digestive tract and of glands such as the liver and pancreas, and of the lungs.
 
 Epithelium is thus the only type that arises from all three layers: the linings of the body cavities, for instance, are epithelia of mesodermal origin.

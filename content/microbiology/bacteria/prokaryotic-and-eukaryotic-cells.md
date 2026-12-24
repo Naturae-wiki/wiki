@@ -50,7 +50,7 @@ status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []
 ---
-Every cell is a bag of watery cytoplasm wrapped in a lipid membrane, carrying DNA, making proteins on ribosomes and dividing in two. Beyond that shared plan, living cells come in two architectures. A **prokaryotic** cell is a single open compartment: its DNA lies in the cytoplasm, and its chemistry happens in one shared space or on its outer membrane. A **eukaryotic** cell is divided into many compartments by internal membranes, with its DNA closed inside a nucleus. The picture to keep in mind is a one-room workshop against a factory with separate departments.
+Every cell is a bag of watery cytoplasm wrapped in a lipid membrane, carrying DNA, making proteins on ribosomes and dividing in two. Beyond that shared plan, living cells come in two architectures. A **prokaryotic** cell is a single open compartment: its DNA lies in the cytoplasm, and its chemistry happens in one shared space or on its plasma membrane. A **eukaryotic** cell is divided into many compartments by internal membranes, with its DNA closed inside a nucleus. The picture to keep in mind is a one-room workshop against a factory with separate departments.
 
 The distinction matters in medicine because the [three domains of life](microbial-diversity-and-classification.md) fall on either side of it: bacteria and archaea are prokaryotes, while fungi, protozoa, helminths and our own cells are eukaryotes. Much of what makes an antibiotic useful is that it attacks a part present only in the prokaryotic plan.
 
@@ -84,7 +84,7 @@ The upper half of the figure shows the two plans; the lower half shows why the s
 
 **Compartments as a way round the limit.** Eukaryotes escape the limit with internal membranes. The folded inner membranes of mitochondria carry out respiration, the endoplasmic reticulum and Golgi make and sort proteins and lipids, and the cytoskeleton with its motor proteins moves cargo actively instead of waiting for diffusion. Separation also lets incompatible processes coexist: the digestive enzymes of a lysosome work in an acidic space that would damage the cytoplasm.
 
-**The origin of the organelles.** According to the theory of endosymbiosis, outlined by Konstantin Mereschkowski in 1905 and supported with microbiological evidence by Lynn Margulis in 1967, mitochondria descend from bacteria related to today's alphaproteobacteria that came to live inside an ancestral host cell, and chloroplasts from cyanobacteria. The evidence is that these organelles still look partly bacterial: they keep their own small circular DNA, they divide by fission and arise only from existing organelles, their ribosomes are of the 70S type, and their proteins start with N-formylmethionine, as bacterial proteins do. A eukaryotic cell is therefore partly a merger of prokaryotes.
+**The origin of the organelles.** According to the theory of endosymbiosis, outlined by Konstantin Mereschkowski in 1905 and supported with microbiological evidence by Lynn Margulis in 1967, mitochondria descend from bacteria related to today's alphaproteobacteria that came to live inside an ancestral host cell, and chloroplasts from cyanobacteria. The evidence is that these organelles still look partly bacterial: they keep their own small circular DNA, they divide by fission and arise only from existing organelles, their ribosomes resemble the bacterial 70S type, and their proteins start with N-formylmethionine, as bacterial proteins do. A eukaryotic cell is therefore partly a merger of prokaryotes.
 
 ## Worked example: surface-to-volume ratio
 
@@ -120,7 +120,7 @@ The output is a bacterial volume of $0.68\unit{\mu m^3}$ and surface of $4.40\un
 ## Common mistakes and limits
 
 - **"Prokaryotes have no internal structure."** They have a cytoskeleton that shapes the cell and helps it divide, protein-shelled microcompartments and, in some, gas vesicles. What they lack are compartments bounded by lipid membranes. Planctomycetes were once thought to have a membrane around their nucleoid; later work found their membranes are folds of one continuous system.
-- **"Prokaryote" as a clade.** It names a cell plan, not a natural group: archaea are as distant from bacteria as from us, and eukaryotes probably branch from within the archaea.
+- **"Prokaryote" as a clade.** It names a cell plan, not a natural group: archaea are more closely related to us than to bacteria, and eukaryotes probably branch from within the archaea.
 - **"Small means prokaryote."** Sizes overlap. *Mycoplasma genitalium* is about $0.2\unit{\mu m}$ across, but the bacterium *Thiomargarita magnifica* reaches $2\unit{cm}$, while some eukaryotes, the picozoans, are under $3\unit{\mu m}$.
 - **"Every eukaryote has mitochondria."** *Giardia* and *Trichomonas* have reduced organelles derived from mitochondria (mitosomes and hydrogenosomes) instead.
 - **"All prokaryotes have a cell wall."** *Mycoplasma* and its relatives have none, which is why drugs that block wall synthesis do not affect them.
@@ -128,6 +128,6 @@ The output is a bacterial volume of $0.68\unit{\mu m^3}$ and surface of $4.40\un
 
 ## Connections
 
-The differences listed here are the targets of antimicrobial drugs. Bacterial 70S ribosomes can be blocked by drugs that leave cytoplasmic 80S ribosomes untouched; the price of their bacterial ancestry is that mitochondrial ribosomes, also 70S, can be hit too, as with chloramphenicol. Drugs against fungi and protozoa are harder to make selective because those organisms share the eukaryotic plan with their host.
+The differences listed here are the targets of antimicrobial drugs. Bacterial 70S ribosomes can be blocked by drugs that leave cytoplasmic 80S ribosomes untouched; the price of their bacterial ancestry is that mitochondrial ribosomes, which resemble bacterial ones (though they are 55S in mammals), can be hit too, as with chloramphenicol. Drugs against fungi and protozoa are harder to make selective because those organisms share the eukaryotic plan with their host.
 
 Later pages build on this one: *Bacterial cell structure* takes the bacterial envelope, appendages and spores in detail; *Virus structure and replication* explains particles that have neither plan and use the host's ribosomes; *Fungal structure and growth*, *Pathogenic protozoa* and *Helminths* describe the eukaryotic pathogens. For the human side, the [levels of organisation](../../anatomy/body-organization/levels-of-organization.md) start from eukaryotic cells and build up to tissues and organs.
