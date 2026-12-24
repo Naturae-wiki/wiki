@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" width="680" height="330" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<marker id="r" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L8 4L0 8z" fill="#8C3B2E"/></marker>
+<marker id="b" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L8 4L0 8z" fill="#2F5D7C"/></marker>
+<marker id="g" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L8 4L0 8z" fill="#5B7F3A"/></marker>
+<marker id="o" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L8 4L0 8z" fill="#B07A2A"/></marker>
+<marker id="i" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L8 4L0 8z" fill="#2b2724"/></marker>
+<rect x="8" y="50" width="360" height="172" fill="#2F5D7C" fill-opacity=".08"/>
+<text x="68" y="20" text-anchor="middle" font-weight="bold">hypertonic</text>
+<text x="68" y="38" text-anchor="middle">580 mOsm/L</text>
+<text x="188" y="20" text-anchor="middle" font-weight="bold">isotonic</text>
+<text x="188" y="38" text-anchor="middle">290 mOsm/L</text>
+<text x="308" y="20" text-anchor="middle" font-weight="bold">hypotonic</text>
+<text x="308" y="38" text-anchor="middle">145 mOsm/L</text>
+<path d="M128 50V222" fill="none" stroke="#2b2724" stroke-width="1" stroke-dasharray="2 4"/>
+<path d="M248 50V222" fill="none" stroke="#2b2724" stroke-width="1" stroke-dasharray="2 4"/>
+<path d="M68 104l7 9 9-7 1 11 12-3-5 11 11 3-10 7 9 8-12 1 3 11-11-4-3 11-8-8-6 9-4-11-10 5 2-11-12-1 8-8-10-7 11-4-5-10 12 2 0-11 8 6z" fill="#8C3B2E" fill-opacity=".35" stroke="#8C3B2E" stroke-width="2" stroke-linejoin="round"/>
+<path d="M150 136c0-26 20-24 38-13 18-11 38-13 38 13s-20 24-38 13c-18 11-38 13-38-13z" fill="#8C3B2E" fill-opacity=".35" stroke="#8C3B2E" stroke-width="2"/>
+<circle cx="308" cy="136" r="33" fill="#8C3B2E" fill-opacity=".35" stroke="#8C3B2E" stroke-width="2"/>
+<path d="M40 120l-18 -14" fill="none" stroke="#2F5D7C" stroke-width="1.8" marker-end="url(#b)" />
+<path d="M98 120l18 -14" fill="none" stroke="#2F5D7C" stroke-width="1.8" marker-end="url(#b)" />
+<path d="M42 152l-18 14" fill="none" stroke="#2F5D7C" stroke-width="1.8" marker-end="url(#b)" />
+<path d="M96 152l18 14" fill="none" stroke="#2F5D7C" stroke-width="1.8" marker-end="url(#b)" />
+<path d="M264 92l16 16" fill="none" stroke="#2F5D7C" stroke-width="1.8" marker-end="url(#b)" />
+<path d="M352 92l-16 16" fill="none" stroke="#2F5D7C" stroke-width="1.8" marker-end="url(#b)" />
+<path d="M264 180l16 -16" fill="none" stroke="#2F5D7C" stroke-width="1.8" marker-end="url(#b)" />
+<path d="M352 180l-16 -16" fill="none" stroke="#2F5D7C" stroke-width="1.8" marker-end="url(#b)" />
+<path d="M174 84V112" fill="none" stroke="#2F5D7C" stroke-width="1.8" marker-end="url(#b)" />
+<path d="M202 112V84" fill="none" stroke="#2F5D7C" stroke-width="1.8" marker-end="url(#b)" />
+<text x="68" y="212" text-anchor="middle" fill="#2F5D7C">water leaves</text>
+<text x="188" y="212" text-anchor="middle" fill="#2F5D7C">equal exchange</text>
+<text x="308" y="212" text-anchor="middle" fill="#2F5D7C">water enters</text>
+<text x="68" y="244" text-anchor="middle">volume × 0.7</text>
+<text x="188" y="244" text-anchor="middle">volume × 1.0</text>
+<text x="308" y="244" text-anchor="middle">volume × 1.6</text>
+<text x="188" y="276" text-anchor="middle">Solutes that cannot cross the membrane decide;</text>
+<text x="188" y="292" text-anchor="middle">computed for a cell that is 40 % solid volume.</text>
+<path d="M430 40V270H664" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<path d="M430 270v5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="430" y="289" text-anchor="middle">100</text>
+<path d="M477 270v5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="477" y="289" text-anchor="middle">200</text>
+<path d="M524 270v5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="524" y="289" text-anchor="middle">300</text>
+<path d="M570 270v5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="570" y="289" text-anchor="middle">400</text>
+<path d="M617 270v5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="617" y="289" text-anchor="middle">500</text>
+<path d="M664 270v5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="664" y="289" text-anchor="middle">600</text>
+<path d="M430 270h-5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="422" y="274" text-anchor="end">0</text>
+<path d="M430 218h-5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="422" y="222" text-anchor="end">0.5</text>
+<path d="M430 165h-5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="422" y="169" text-anchor="end">1</text>
+<path d="M430 113h-5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="422" y="117" text-anchor="end">1.5</text>
+<path d="M430 61h-5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="422" y="65" text-anchor="end">2</text>
+<path d="M430 89H664" fill="none" stroke="#8C3B2E" stroke-width="1.8" stroke-dasharray="6 4"/>
+<text x="664" y="81" text-anchor="end" fill="#8C3B2E">red cell is a sphere: bursts beyond</text>
+<path d="M430 228H664" fill="none" stroke="#B07A2A" stroke-width="1.8" stroke-dasharray="2 3"/>
+<text x="664" y="244" text-anchor="end" fill="#B07A2A">solid part, cannot leave</text>
+<path d="M430 165H519V270" fill="none" stroke="#2b2724" stroke-width="1" stroke-dasharray="2 4"/>
+<polyline points="435,63 439,77 444,88 449,98 453,107 458,114 463,121 467,127 472,132 477,137 481,142 486,145 491,149 496,152 500,155 505,158 510,161 514,163 519,165 524,168 528,170 533,171 538,173 542,175 547,176 552,178 556,179 561,180 566,182 570,183 575,184 580,185 584,186 589,187 594,188 598,189 603,189 608,190 613,191 617,192 622,193 627,193 631,194 636,194 641,195 645,196 650,196 655,197 659,197 664,198" fill="none" stroke="#2F5D7C" stroke-width="2.4" />
+<circle cx="451" cy="103" r="4" fill="#2F5D7C"/>
+<circle cx="519" cy="165" r="4" fill="#2F5D7C"/>
+<circle cx="655" cy="197" r="4" fill="#2F5D7C"/>
+<text x="547" y="308" text-anchor="middle">impermeant solutes outside (mOsm/L)</text>
+<text x="0" y="0" text-anchor="middle" transform="translate(396 155) rotate(-90)">volume / normal volume</text>
+</svg>

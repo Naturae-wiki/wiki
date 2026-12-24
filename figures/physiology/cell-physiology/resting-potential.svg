@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" width="680" height="330" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<marker id="r" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L8 4L0 8z" fill="#8C3B2E"/></marker>
+<marker id="b" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L8 4L0 8z" fill="#2F5D7C"/></marker>
+<marker id="g" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L8 4L0 8z" fill="#5B7F3A"/></marker>
+<marker id="o" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L8 4L0 8z" fill="#B07A2A"/></marker>
+<marker id="i" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L8 4L0 8z" fill="#2b2724"/></marker>
+<path d="M118 64V314" fill="none" stroke="#2b2724" stroke-width="2" />
+<path d="M112 295H118" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="106" y="299" text-anchor="end">−100</text>
+<path d="M112 270H118" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="106" y="274" text-anchor="end">−80</text>
+<path d="M112 245H118" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="106" y="249" text-anchor="end">−60</text>
+<path d="M112 220H118" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="106" y="224" text-anchor="end">−40</text>
+<path d="M112 195H118" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="106" y="199" text-anchor="end">−20</text>
+<path d="M112 170H118" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="106" y="174" text-anchor="end">0</text>
+<path d="M112 145H118" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="106" y="149" text-anchor="end">20</text>
+<path d="M112 120H118" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="106" y="124" text-anchor="end">40</text>
+<path d="M112 95H118" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="106" y="99" text-anchor="end">60</text>
+<path d="M112 70H118" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="106" y="74" text-anchor="end">80</text>
+<text x="0" y="0" text-anchor="middle" transform="translate(60 180) rotate(-90)">membrane potential (mV), inside minus outside</text>
+<path d="M118 87H176" fill="none" stroke="#8C3B2E" stroke-width="2.4" />
+<text x="182" y="91" fill="#8C3B2E">sodium equilibrium, +67</text>
+<path d="M118 170H176" fill="none" stroke="#2b2724" stroke-width="2.4" stroke-dasharray="2 4"/>
+<text x="182" y="174" fill="#2b2724">no voltage</text>
+<path d="M118 254H176" fill="none" stroke="#5B7F3A" stroke-width="2.4" />
+<text x="182" y="258" fill="#5B7F3A">resting potential, −67</text>
+<path d="M118 289H176" fill="none" stroke="#2F5D7C" stroke-width="2.4" />
+<text x="182" y="293" fill="#2F5D7C">potassium equilibrium, −95</text>
+<path d="M147 180V92" fill="none" stroke="#8C3B2E" stroke-width="1.6" marker-end="url(#r)" stroke-dasharray="5 3"/>
+<text x="182" y="136" fill="#8C3B2E">weak pull: few sodium</text>
+<text x="182" y="151" fill="#8C3B2E">channels are open</text>
+<path d="M147 180V250" fill="none" stroke="#2F5D7C" stroke-width="4" marker-end="url(#b)" />
+<text x="182" y="218" fill="#2F5D7C">strong pull: many</text>
+<text x="182" y="233" fill="#2F5D7C">potassium channels open</text>
+<path d="M420 30V280H660" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<path d="M420 280v5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="420" y="299" text-anchor="middle">1</text>
+<path d="M465 280v5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="465" y="299" text-anchor="middle">2</text>
+<path d="M510 280v5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="510" y="299" text-anchor="middle">4</text>
+<path d="M555 280v5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="555" y="299" text-anchor="middle">8</text>
+<path d="M615 280v5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="615" y="299" text-anchor="middle">20</text>
+<path d="M660 280v5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="660" y="299" text-anchor="middle">40</text>
+<path d="M420 280h-5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="411" y="284" text-anchor="end">−140</text>
+<path d="M420 238h-5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="411" y="242" text-anchor="end">−120</text>
+<path d="M420 197h-5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="411" y="201" text-anchor="end">−100</text>
+<path d="M420 155h-5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="411" y="159" text-anchor="end">−80</text>
+<path d="M420 113h-5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="411" y="117" text-anchor="end">−60</text>
+<path d="M420 72h-5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="411" y="76" text-anchor="end">−40</text>
+<path d="M420 30h-5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="411" y="34" text-anchor="end">−20</text>
+<text x="540" y="318" text-anchor="middle">potassium outside (mmol/L, log scale)</text>
+<text x="0" y="0" text-anchor="middle" transform="translate(374 155) rotate(-90)">resting potential (mV)</text>
+<path d="M510 280V30" fill="none" stroke="#2b2724" stroke-width="1" stroke-dasharray="2 4"/>
+<polyline points="420,263 428,257 436,250 444,243 452,236 460,229 468,222 476,216 484,209 492,202 500,195 508,188 516,181 524,174 532,168 540,161 548,154 556,147 564,140 572,133 580,127 588,120 596,113 604,106 612,99 620,92 628,85 636,79 644,72 652,65 660,58" fill="none" stroke="#2F5D7C" stroke-width="2.4" stroke-dasharray="7 4"/>
+<polyline points="420,214 428,211 436,208 444,204 452,201 460,197 468,193 476,189 484,185 492,180 500,175 508,170 516,165 524,160 532,155 540,149 548,144 556,138 564,132 572,126 580,120 588,114 596,108 604,101 612,95 620,89 628,82 636,76 644,69 652,63 660,56" fill="none" stroke="#B07A2A" stroke-width="2.4" stroke-dasharray="2 3"/>
+<polyline points="420,146 428,145 436,144 444,143 452,142 460,141 468,139 476,138 484,136 492,134 500,132 508,130 516,127 524,124 532,122 540,118 548,115 556,112 564,108 572,104 580,100 588,96 596,91 604,86 612,82 620,76 628,71 636,66 644,60 652,55 660,49" fill="none" stroke="#5B7F3A" stroke-width="2.4" />
+<text x="428" y="130" fill="#5B7F3A">ratio 0.05</text>
+<text x="426" y="196" fill="#B07A2A">0.01</text>
+<text x="518" y="236" fill="#2F5D7C">0: only potassium</text>
+<text x="540" y="20" text-anchor="middle">curves: sodium/potassium permeability</text>
+</svg>

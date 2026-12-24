@@ -1,0 +1,4 @@
+Sources opened: Wikipedia "Resting potential" and "Action potential"; PMC8396510 (K2P, CC BY 4.0). GHK flux and voltage equations and the pump-corrected version (Mullins-Noda form) are derived on the page, not copied.
+Numbers recomputed by script at 37 C, RT/F = 26.725 mV, with the concentrations of membrane-transport and ion-channels (Na 145/12, K 4/140): E_K -95.0, E_Na +66.6, V(alpha 0.01) -86.8, V(0.05) -67.5, with pump -73.9; K_out 8: -59.4, E_K -76.5; sphere 10 um: 12.6 pF, 0.88 pC, 5.5e6 of 3.5e11 K ions.
+Assumed: membrane capacitance 0.01 F/m2, permeability ratio 0.05 (from Wikipedia's "about 5 % or less").
+Could NOT verify in a primary source: the resting values listed per cell type (Wikipedia table only); that K2P channels carry "much of" the leak in every cell type (page says proportions vary); "the pump runs faster than the leak after a burst" is standard teaching, not checked in a paper this session; the original papers of 1943 and 1949 not opened.
