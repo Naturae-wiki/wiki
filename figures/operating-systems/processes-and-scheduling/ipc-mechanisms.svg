@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" width="720" height="330" font-family="sans-serif">
+<path d="M75 119 L75 230 L119 230" fill="none" stroke="#2F5D7C" stroke-width="2"/>
+<path d="M231 230 L275 230 L275 120" fill="none" stroke="#2F5D7C" stroke-width="2"/>
+<path d="M445 119 L525 211" fill="none" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="5 4"/>
+<path d="M645 119 L565 211" fill="none" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="10" y="40" width="130" height="100" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="210" y="40" width="130" height="100" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="380" y="40" width="130" height="100" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="580" y="40" width="130" height="100" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="30" y="85" width="90" height="34" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="230" y="85" width="90" height="34" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="10" y="195" width="330" height="100" fill="none" stroke="#2b2724" stroke-width="2.5"/>
+<rect x="120" y="214" width="110" height="32" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M119 230 L110.7 226.5 L110.7 233.5 Z" fill="#2F5D7C"/>
+<path d="M275 120 L271.5 128.3 L278.5 128.3 Z" fill="#2F5D7C"/>
+<rect x="400" y="85" width="90" height="34" fill="none" stroke="#2b2724" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="600" y="85" width="90" height="34" fill="none" stroke="#2b2724" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="380" y="195" width="330" height="100" fill="none" stroke="#2b2724" stroke-width="2.5"/>
+<rect x="500" y="212" width="90" height="36" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M525 211 L522.2 202.4 L516.9 207 Z" fill="#8C3B2E"/>
+<path d="M565 211 L573.1 207 L567.8 202.4 Z" fill="#8C3B2E"/>
+<text x="175" y="23.2" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">Pipe</text>
+<text x="75" y="61.5" font-size="13" fill="#2b2724" text-anchor="middle">process P</text>
+<text x="275" y="61.5" font-size="13" fill="#2b2724" text-anchor="middle">process Q</text>
+<text x="545" y="23.2" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">Shared memory</text>
+<text x="445" y="61.5" font-size="13" fill="#2b2724" text-anchor="middle">process P</text>
+<text x="645" y="61.5" font-size="13" fill="#2b2724" text-anchor="middle">process Q</text>
+<text x="75" y="106.5" font-size="13" fill="#2b2724" text-anchor="middle">red green</text>
+<text x="275" y="106.5" font-size="13" fill="#2b2724" text-anchor="middle">red</text>
+<text x="175" y="284.6" font-size="13" fill="#2b2724" text-anchor="middle">kernel</text>
+<text x="175" y="234.6" font-size="13" fill="#2b2724" text-anchor="middle">green</text>
+<text x="175" y="262.2" font-size="12" fill="#2b2724" text-anchor="middle">buffer</text>
+<text x="84" y="170.6" font-size="13" fill="#2F5D7C">write: copy</text>
+<text x="284" y="170.6" font-size="13" fill="#2F5D7C">read: copy</text>
+<text x="445" y="106.5" font-size="13" fill="#2b2724" text-anchor="middle">same page</text>
+<text x="645" y="106.5" font-size="13" fill="#2b2724" text-anchor="middle">same page</text>
+<text x="545" y="284.6" font-size="13" fill="#2b2724" text-anchor="middle">physical memory</text>
+<text x="545" y="234.6" font-size="13" fill="#2b2724" text-anchor="middle">red green</text>
+<text x="545" y="166.6" font-size="13" fill="#8C3B2E" text-anchor="middle">both addresses</text>
+<text x="545" y="182.6" font-size="13" fill="#8C3B2E" text-anchor="middle">lead here</text>
+</svg>

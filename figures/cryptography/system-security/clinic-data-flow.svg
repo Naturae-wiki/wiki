@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" width="720" height="330" font-family="sans-serif">
+<path d="M130 88 L268 88" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M270 110 L132 110" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M400 98 L588 158" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M400 248 L588 188" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M165 40 L165 300" fill="none" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M555 40 L555 300" fill="none" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="7 5"/>
+<rect x="20" y="70" width="110" height="56" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="270" y="70" width="130" height="56" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5" rx="14"/>
+<rect x="270" y="220" width="130" height="56" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5" rx="14"/>
+<rect x="590" y="140" width="110" height="66" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M268 88 L259.7 84.5 L259.7 91.5 Z" fill="#2b2724"/>
+<path d="M132 110 L140.3 113.5 L140.3 106.5 Z" fill="#2b2724"/>
+<path d="M588 158 L581.2 152.1 L579 158.8 Z" fill="#2b2724"/>
+<path d="M588 188 L579 187.2 L581.2 193.9 Z" fill="#2b2724"/>
+<text x="75" y="94.2" font-size="14" fill="#2b2724" text-anchor="middle">Browser</text>
+<text x="75" y="111.7" font-size="14" fill="#2b2724" text-anchor="middle">(patient)</text>
+<text x="335" y="102.9" font-size="14" fill="#2b2724" text-anchor="middle">Web server</text>
+<text x="335" y="244.2" font-size="14" fill="#2b2724" text-anchor="middle">Reminder</text>
+<text x="335" y="261.6" font-size="14" fill="#2b2724" text-anchor="middle">service</text>
+<text x="645" y="169.2" font-size="14" fill="#2b2724" text-anchor="middle">Appointments</text>
+<text x="645" y="186.7" font-size="14" fill="#2b2724" text-anchor="middle">database</text>
+<text x="200" y="76.5" font-size="13" fill="#2b2724" text-anchor="middle">request</text>
+<text x="200" y="131.6" font-size="13" fill="#2b2724" text-anchor="middle">reply</text>
+<text x="410" y="86.5" font-size="13" fill="#2b2724">read and write rows</text>
+<text x="410" y="268.6" font-size="13" fill="#2b2724">read 2 columns only</text>
+<text x="165" y="28.6" font-size="13" fill="#8C3B2E" text-anchor="middle">trust boundary 1</text>
+<text x="555" y="28.6" font-size="13" fill="#8C3B2E" text-anchor="middle">trust boundary 2</text>
+</svg>

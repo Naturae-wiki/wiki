@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 520" width="760" height="520" font-family="sans-serif">
+<path d="M190 48 L190 496.2" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M520 48 L520 496.2" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M190 70 L520 138.8" fill="none" stroke="#8a837c" stroke-width="1.6" stroke-dasharray="4 4"/>
+<path d="M520 138.8 L190 207.5" fill="none" stroke="#8a837c" stroke-width="1.6" stroke-dasharray="4 4"/>
+<path d="M190 207.5 L520 276.2" fill="none" stroke="#B07A2A" stroke-width="1.6"/>
+<path d="M520 276.2 L190 345" fill="none" stroke="#B07A2A" stroke-width="1.6"/>
+<path d="M190 345 L520 413.8" fill="none" stroke="#2F5D7C" stroke-width="2.4"/>
+<path d="M520 413.8 L190 482.5" fill="none" stroke="#2F5D7C" stroke-width="2.4"/>
+<path d="M520 138.8 L512.6 133.6 L511.2 140.5 Z" fill="#8a837c"/>
+<path d="M190 207.5 L198.8 209.2 L197.4 202.4 Z" fill="#8a837c"/>
+<path d="M520 276.2 L512.6 271.1 L511.2 278 Z" fill="#B07A2A"/>
+<path d="M190 345 L198.8 346.7 L197.4 339.9 Z" fill="#B07A2A"/>
+<path d="M520 413.8 L512.6 408.6 L511.2 415.5 Z" fill="#2F5D7C"/>
+<path d="M190 482.5 L198.8 484.2 L197.4 477.4 Z" fill="#2F5D7C"/>
+<text x="190" y="35.2" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">browser</text>
+<text x="520" y="35.2" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">server</text>
+<text x="355" y="81.9" font-size="13" fill="#2b2724" text-anchor="middle">TCP: SYN</text>
+<text x="178" y="74.5" font-size="13" fill="#2b2724" text-anchor="end">0 ms</text>
+<text x="355" y="150.7" font-size="13" fill="#2b2724" text-anchor="middle">TCP: SYN, ACK</text>
+<text x="355" y="219.4" font-size="13" fill="#B07A2A" text-anchor="middle">ClientHello: key share</text>
+<text x="178" y="212.1" font-size="13" fill="#2b2724" text-anchor="end">50 ms</text>
+<text x="355" y="288.2" font-size="13" fill="#B07A2A" text-anchor="middle">ServerHello: key share</text>
+<text x="355" y="356.9" font-size="13" fill="#2F5D7C" text-anchor="middle" font-weight="bold">Finished, HTTP request</text>
+<text x="178" y="349.6" font-size="13" fill="#2b2724" text-anchor="end">100 ms</text>
+<text x="355" y="425.7" font-size="13" fill="#2F5D7C" text-anchor="middle" font-weight="bold">HTTP response</text>
+<text x="178" y="487.1" font-size="13" fill="#2b2724" text-anchor="end">150 ms</text>
+<text x="534" y="280.8" font-size="13" fill="#2F5D7C" font-weight="bold">then encrypted:</text>
+<text x="534" y="298.8" font-size="13" fill="#2F5D7C" font-weight="bold">Certificate</text>
+<text x="534" y="316.8" font-size="13" fill="#2F5D7C" font-weight="bold">CertificateVerify</text>
+<text x="534" y="334.8" font-size="13" fill="#2F5D7C" font-weight="bold">Finished</text>
+<text x="178" y="367.2" font-size="12" fill="#2b2724" text-anchor="end">checks certificate,</text>
+<text x="178" y="384.2" font-size="12" fill="#2b2724" text-anchor="end">signature and</text>
+<text x="178" y="401.2" font-size="12" fill="#2b2724" text-anchor="end">Finished</text>
+<text x="380" y="510.6" font-size="13" fill="#2b2724" text-anchor="middle">dashed: TCP;  thin: readable by anyone;  thick, bold: encrypted</text>
+</svg>

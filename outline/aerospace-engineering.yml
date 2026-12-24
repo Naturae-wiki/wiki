@@ -1,0 +1,118 @@
+area: aerospace-engineering
+title: "Aerospace engineering"
+sections:
+  - id: aerospace-engineering/aerodynamics
+    title: "Aerodynamics"
+    pages:
+      - id: aerospace-engineering/aerodynamics/standard-atmosphere
+        title: "Standard atmosphere"
+        summary: "The model of pressure, density and temperature against altitude that aircraft performance refers to."
+        prerequisites: [fluid-dynamics/fluid-statics/hydrostatic-pressure, thermodynamics/temperature-and-heat/ideal-gas-law]
+      - id: aerospace-engineering/aerodynamics/airfoils
+        title: "Airfoils"
+        summary: "Lift, drag and moment coefficients of wing sections, angle of attack, circulation, the Kutta condition and stall."
+        prerequisites: [fluid-dynamics/viscous-fluids/lift-and-drag, fluid-dynamics/ideal-fluids/potential-flow]
+      - id: aerospace-engineering/aerodynamics/thin-airfoil-theory
+        title: "Thin airfoil theory"
+        summary: "Replacing a wing section by a sheet of vortices, the lift slope of 2 pi per radian, and the effect of camber."
+        prerequisites: [aerospace-engineering/aerodynamics/airfoils, fluid-dynamics/ideal-fluids/vorticity]
+      - id: aerospace-engineering/aerodynamics/finite-wings-and-induced-drag
+        title: "Finite wings and induced drag"
+        summary: "Wing-tip vortices, downwash, Prandtl's lifting line, and why gliders have long narrow wings."
+        prerequisites: [aerospace-engineering/aerodynamics/thin-airfoil-theory]
+      - id: aerospace-engineering/aerodynamics/high-lift-devices
+        title: "Stall and high-lift devices"
+        summary: "Maximum lift, separation, slats and flaps, and the stall speed that sets take-off and landing."
+        prerequisites: [aerospace-engineering/aerodynamics/airfoils, fluid-dynamics/viscous-fluids/boundary-layer]
+      - id: aerospace-engineering/aerodynamics/transonic-flight
+        title: "Transonic flight and swept wings"
+        summary: "Compressibility corrections, critical Mach number, drag rise, and why airliners have swept wings."
+        prerequisites: [aerospace-engineering/aerodynamics/finite-wings-and-induced-drag, fluid-dynamics/compressible-flow/supersonic-flow]
+      - id: aerospace-engineering/aerodynamics/wind-tunnels
+        title: "Wind tunnels"
+        summary: "Testing models at the right Reynolds and Mach numbers, tunnel types, and the corrections the walls require."
+        prerequisites: [aerospace-engineering/aerodynamics/airfoils, fluid-dynamics/viscous-fluids/reynolds-number]
+
+  - id: aerospace-engineering/flight-mechanics
+    title: "Aircraft and flight mechanics"
+    pages:
+      - id: aerospace-engineering/flight-mechanics/steady-level-flight
+        title: "Steady flight performance"
+        summary: "Lift equals weight and thrust equals drag, the drag polar, best glide, minimum power and climb rate."
+        prerequisites: [aerospace-engineering/aerodynamics/finite-wings-and-induced-drag, aerospace-engineering/aerodynamics/standard-atmosphere]
+      - id: aerospace-engineering/flight-mechanics/breguet-range-equation
+        title: "Breguet range equation"
+        summary: "How far an aircraft flies on its fuel, from lift-to-drag ratio, engine efficiency and mass fractions."
+        prerequisites: [aerospace-engineering/flight-mechanics/steady-level-flight, mechanics/newtonian-dynamics/rocket-equation]
+      - id: aerospace-engineering/flight-mechanics/aircraft-stability
+        title: "Stability and control of aircraft"
+        summary: "Centre of gravity, neutral point and static margin, control surfaces, and the natural modes of flight."
+        prerequisites: [aerospace-engineering/flight-mechanics/steady-level-flight, mechanics/rigid-body/eulers-equations]
+      - id: aerospace-engineering/flight-mechanics/propellers
+        title: "Propellers"
+        summary: "Actuator disc and blade element theory, advance ratio, and efficiency of propellers."
+        prerequisites: [aerospace-engineering/aerodynamics/airfoils, mechanics/newtonian-dynamics/momentum]
+      - id: aerospace-engineering/flight-mechanics/helicopter-flight
+        title: "Helicopter flight"
+        summary: "Hover power, blade flapping, collective and cyclic control, and autorotation."
+        prerequisites: [aerospace-engineering/flight-mechanics/propellers]
+      - id: aerospace-engineering/flight-mechanics/aircraft-structures-and-flutter
+        title: "Aircraft structures and flutter"
+        summary: "Load factors and the flight envelope, spars, ribs and stressed skins, and the coupling of bending and twist that causes flutter."
+        prerequisites: [aerospace-engineering/flight-mechanics/steady-level-flight, structural-engineering/strength-of-materials/stresses-in-beams, structural-engineering/strength-of-materials/torsion-of-shafts, mechanics/oscillations/coupled-oscillators]
+
+  - id: aerospace-engineering/propulsion
+    title: "Propulsion"
+    pages:
+      - id: aerospace-engineering/propulsion/converging-diverging-nozzles
+        title: "Converging-diverging nozzles"
+        summary: "Choked flow at the throat, supersonic expansion, and shocks inside a nozzle at the wrong back pressure."
+        prerequisites: [fluid-dynamics/compressible-flow/supersonic-flow, thermodynamics/first-law/adiabatic-process]
+      - id: aerospace-engineering/propulsion/jet-engines
+        title: "Jet engines"
+        summary: "Thrust from momentum change, turbojets and turbofans, bypass ratio, propulsive and thermal efficiency."
+        prerequisites: [energy-engineering/thermal-power-and-refrigeration/gas-turbines-and-combined-cycles, mechanics/newtonian-dynamics/momentum]
+      - id: aerospace-engineering/propulsion/rocket-engines
+        title: "Rocket engines"
+        summary: "Thrust chamber, characteristic velocity, thrust coefficient and specific impulse, with solid and liquid propellants."
+        prerequisites: [aerospace-engineering/propulsion/converging-diverging-nozzles, mechanics/newtonian-dynamics/rocket-equation]
+      - id: aerospace-engineering/propulsion/rocket-staging
+        title: "Rocket staging"
+        summary: "Why single stages struggle to reach orbit, mass ratios and structural fractions, and how to share velocity between stages."
+        prerequisites: [mechanics/newtonian-dynamics/rocket-equation, aerospace-engineering/propulsion/rocket-engines]
+      - id: aerospace-engineering/propulsion/electric-propulsion
+        title: "Electric propulsion"
+        summary: "Ion and Hall thrusters: very high exhaust speed, tiny thrust, and the best exhaust speed for a given power."
+        prerequisites: [aerospace-engineering/propulsion/rocket-engines, electromagnetism/magnetostatics/lorentz-force]
+
+  - id: aerospace-engineering/spaceflight
+    title: "Spaceflight"
+    pages:
+      - id: aerospace-engineering/spaceflight/orbital-elements
+        title: "Orbital elements"
+        summary: "The six numbers that fix an orbit, how to get them from position and velocity, and time along the orbit from Kepler's equation."
+        prerequisites: [mechanics/gravitation-and-central-forces/orbit-equation, mechanics/gravitation-and-central-forces/keplers-laws]
+      - id: aerospace-engineering/spaceflight/orbital-manoeuvres
+        title: "Orbital manoeuvres"
+        summary: "Hohmann transfers, plane changes and rendezvous phasing, and the velocity change each costs."
+        prerequisites: [aerospace-engineering/spaceflight/orbital-elements, mechanics/gravitation-and-central-forces/orbital-energy]
+      - id: aerospace-engineering/spaceflight/interplanetary-trajectories
+        title: "Interplanetary trajectories and gravity assists"
+        summary: "Patched conics, launch windows, departure energy, and how a planet's flyby changes a spacecraft's speed."
+        prerequisites: [aerospace-engineering/spaceflight/orbital-manoeuvres]
+      - id: aerospace-engineering/spaceflight/orbital-perturbations
+        title: "Orbital perturbations"
+        summary: "How the flattened Earth, air drag, the Moon and sunlight change an orbit, and orbits designed to use it."
+        prerequisites: [aerospace-engineering/spaceflight/orbital-elements]
+      - id: aerospace-engineering/spaceflight/spacecraft-attitude-control
+        title: "Spacecraft attitude control"
+        summary: "Pointing a satellite: gravity gradient, spin stabilisation, reaction wheels and their desaturation."
+        prerequisites: [mechanics/rigid-body/eulers-equations, control-engineering/classical-control/pid-control]
+      - id: aerospace-engineering/spaceflight/spacecraft-thermal-control
+        title: "Spacecraft thermal control"
+        summary: "The balance of sunlight, internal heat and radiation in vacuum, surface coatings, insulation and radiators."
+        prerequisites: [energy-engineering/engineering-heat-transfer/radiation-between-surfaces, aerospace-engineering/spaceflight/orbital-elements]
+      - id: aerospace-engineering/spaceflight/atmospheric-reentry
+        title: "Atmospheric re-entry"
+        summary: "Ballistic deceleration, peak heating, why blunt bodies stay cooler, and heat shields that burn away."
+        prerequisites: [aerospace-engineering/spaceflight/orbital-elements, aerospace-engineering/aerodynamics/standard-atmosphere, fluid-dynamics/compressible-flow/shock-waves]

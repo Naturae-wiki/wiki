@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="370" viewBox="0 0 660 370" font-family="Helvetica, Arial, sans-serif">
+<text x="170" y="20" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">Frost diagram, pH 0</text>
+<line x1="50" y1="308" x2="291.8" y2="308" stroke="#cfc8bb" stroke-width="0.9" stroke-linecap="round"/>
+<text x="43" y="313" font-size="13" fill="#2b2724" text-anchor="end">−4</text>
+<line x1="50" y1="254" x2="291.8" y2="254" stroke="#cfc8bb" stroke-width="0.9" stroke-linecap="round"/>
+<text x="43" y="259" font-size="13" fill="#2b2724" text-anchor="end">−2</text>
+<line x1="50" y1="200" x2="291.8" y2="200" stroke="#cfc8bb" stroke-width="0.9" stroke-linecap="round"/>
+<text x="43" y="205" font-size="13" fill="#2b2724" text-anchor="end">0</text>
+<line x1="50" y1="146" x2="291.8" y2="146" stroke="#cfc8bb" stroke-width="0.9" stroke-linecap="round"/>
+<text x="43" y="151" font-size="13" fill="#2b2724" text-anchor="end">2</text>
+<line x1="50" y1="92" x2="291.8" y2="92" stroke="#cfc8bb" stroke-width="0.9" stroke-linecap="round"/>
+<text x="43" y="97" font-size="13" fill="#2b2724" text-anchor="end">4</text>
+<line x1="50" y1="38" x2="291.8" y2="38" stroke="#cfc8bb" stroke-width="0.9" stroke-linecap="round"/>
+<text x="43" y="43" font-size="13" fill="#2b2724" text-anchor="end">6</text>
+<text x="50" y="328" font-size="13" fill="#2b2724" text-anchor="middle">−2</text>
+<text x="76" y="328" font-size="13" fill="#2b2724" text-anchor="middle">−1</text>
+<text x="102" y="328" font-size="13" fill="#2b2724" text-anchor="middle">0</text>
+<text x="128" y="328" font-size="13" fill="#2b2724" text-anchor="middle">+1</text>
+<text x="154" y="328" font-size="13" fill="#2b2724" text-anchor="middle">+2</text>
+<text x="180" y="328" font-size="13" fill="#2b2724" text-anchor="middle">+3</text>
+<text x="206" y="328" font-size="13" fill="#2b2724" text-anchor="middle">+4</text>
+<text x="232" y="328" font-size="13" fill="#2b2724" text-anchor="middle">+5</text>
+<text x="258" y="328" font-size="13" fill="#2b2724" text-anchor="middle">+6</text>
+<text x="284" y="328" font-size="13" fill="#2b2724" text-anchor="middle">+7</text>
+<line x1="50" y1="316.1" x2="50" y2="32.6" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="50" y1="316.1" x2="291.8" y2="316.1" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M102,200L154,264L206,197.6L284,60.5" fill="none" stroke="#2F5D7C" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M50,266.4L76,218.8L102,200" fill="none" stroke="#8C3B2E" stroke-width="2.4" stroke-linejoin="round"/>
+<line x1="50" y1="266.4" x2="102" y2="200" stroke="#8C3B2E" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="154" y1="264" x2="284" y2="60.5" stroke="#2F5D7C" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4 4"/>
+<circle cx="102" cy="200" r="4" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="154" cy="264" r="4" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="206" cy="197.6" r="4" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="284" cy="60.5" r="4" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<rect x="46" y="262.4" width="8" height="8" rx="0" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<rect x="72" y="214.8" width="8" height="8" rx="0" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<rect x="98" y="196" width="8" height="8" rx="0" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<text x="112" y="192" font-size="14" fill="#2b2724" text-anchor="start">Mn, O<tspan font-size="10.1" dy="3.9">2</tspan><tspan font-size="0.1" dy="-3.9">​</tspan></text>
+<text x="154" y="284" font-size="14" fill="#2F5D7C" text-anchor="middle">Mn<tspan font-size="10.1" dy="-5.3">2+</tspan><tspan font-size="0.1" dy="5.3">​</tspan></text>
+<text x="212" y="220" font-size="14" fill="#2F5D7C" text-anchor="start">MnO<tspan font-size="10.1" dy="3.9">2</tspan><tspan font-size="0.1" dy="-3.9">​</tspan></text>
+<text x="274" y="56.5" font-size="14" fill="#2F5D7C" text-anchor="end">MnO<tspan font-size="10.1" dy="3.9">4</tspan><tspan font-size="0.1" dy="-3.9">​</tspan><tspan font-size="10.1" dy="-5.3">−</tspan><tspan font-size="0.1" dy="5.3">​</tspan></text>
+<text x="78" y="192" font-size="14" fill="#8C3B2E" text-anchor="middle">H<tspan font-size="10.1" dy="3.9">2</tspan><tspan font-size="0.1" dy="-3.9">​</tspan>O<tspan font-size="10.1" dy="3.9">2</tspan><tspan font-size="0.1" dy="-3.9">​</tspan></text>
+<text x="57" y="285.4" font-size="14" fill="#8C3B2E" text-anchor="start">H<tspan font-size="10.1" dy="3.9">2</tspan><tspan font-size="0.1" dy="-3.9">​</tspan>O</text>
+<text x="172" y="350" font-size="13" fill="#2b2724" text-anchor="middle">oxidation number N</text>
+<text transform="translate(14 185) rotate(-90)" font-size="13" text-anchor="middle" fill="#2b2724">nE° / V</text>
+<text x="515" y="20" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">Pourbaix diagram of iron</text>
+<rect x="385" y="34.8" width="259" height="281.8" rx="0" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<line x1="380" y1="305" x2="385" y2="305" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="377" y="310" font-size="13" fill="#2b2724" text-anchor="end">−1</text>
+<line x1="380" y1="247.5" x2="385" y2="247.5" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="377" y="252.5" font-size="13" fill="#2b2724" text-anchor="end">−0.5</text>
+<line x1="380" y1="190" x2="385" y2="190" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="377" y="195" font-size="13" fill="#2b2724" text-anchor="end">0</text>
+<line x1="380" y1="132.5" x2="385" y2="132.5" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="377" y="137.5" font-size="13" fill="#2b2724" text-anchor="end">0.5</text>
+<line x1="380" y1="75" x2="385" y2="75" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="377" y="80" font-size="13" fill="#2b2724" text-anchor="end">1</text>
+<text x="385" y="333" font-size="13" fill="#2b2724" text-anchor="middle">0</text>
+<text x="422" y="333" font-size="13" fill="#2b2724" text-anchor="middle">2</text>
+<text x="459" y="333" font-size="13" fill="#2b2724" text-anchor="middle">4</text>
+<text x="496" y="333" font-size="13" fill="#2b2724" text-anchor="middle">6</text>
+<text x="533" y="333" font-size="13" fill="#2b2724" text-anchor="middle">8</text>
+<text x="570" y="333" font-size="13" fill="#2b2724" text-anchor="middle">10</text>
+<text x="607" y="333" font-size="13" fill="#2b2724" text-anchor="middle">12</text>
+<text x="644" y="333" font-size="13" fill="#2b2724" text-anchor="middle">14</text>
+<line x1="385" y1="101.3" x2="444.2" y2="101.3" stroke="#2b2724" stroke-width="2" stroke-linecap="round"/>
+<line x1="444.2" y1="101.3" x2="444.2" y2="34.8" stroke="#2b2724" stroke-width="2" stroke-linecap="round"/>
+<line x1="444.2" y1="101.3" x2="553.9" y2="222.3" stroke="#2b2724" stroke-width="2" stroke-linecap="round"/>
+<line x1="385" y1="258.4" x2="553.9" y2="258.4" stroke="#2b2724" stroke-width="2" stroke-linecap="round"/>
+<line x1="553.9" y1="258.4" x2="553.9" y2="222.3" stroke="#2b2724" stroke-width="2" stroke-linecap="round"/>
+<line x1="553.9" y1="222.3" x2="644" y2="255.5" stroke="#2b2724" stroke-width="2" stroke-linecap="round"/>
+<line x1="553.9" y1="258.4" x2="644" y2="291.6" stroke="#2b2724" stroke-width="2" stroke-linecap="round"/>
+<line x1="385" y1="48.7" x2="644" y2="143.9" stroke="#2F5D7C" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="7 4"/>
+<line x1="385" y1="190" x2="644" y2="285.2" stroke="#2F5D7C" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="7 4"/>
+<text x="412.8" y="84.2" font-size="14" fill="#2b2724" text-anchor="middle">Fe<tspan font-size="10.1" dy="-5.3">3+</tspan><tspan font-size="0.1" dy="5.3">​</tspan></text>
+<text x="440.5" y="155.5" font-size="14" fill="#2b2724" text-anchor="middle">Fe<tspan font-size="10.1" dy="-5.3">2+</tspan><tspan font-size="0.1" dy="5.3">​</tspan></text>
+<text x="562.6" y="167" font-size="14" fill="#2b2724" text-anchor="middle">Fe(OH)<tspan font-size="10.1" dy="3.9">3</tspan><tspan font-size="0.1" dy="-3.9">​</tspan></text>
+<text x="607" y="204.9" font-size="13" fill="#2b2724" text-anchor="middle">Fe(OH)<tspan font-size="9.4" dy="3.6">2</tspan><tspan font-size="0.1" dy="-3.6">​</tspan></text>
+<line x1="607" y1="213" x2="607" y2="250.7" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="607,256.7 610.6,248.7 603.4,248.7" fill="#2b2724"/>
+<text x="477.5" y="287.8" font-size="14" fill="#2b2724" text-anchor="middle">Fe</text>
+<text x="558.9" y="94.6" font-size="13" fill="#2F5D7C" text-anchor="middle">O<tspan font-size="9.4" dy="3.6">2</tspan><tspan font-size="0.1" dy="-3.6">​</tspan> / H<tspan font-size="9.4" dy="3.6">2</tspan><tspan font-size="0.1" dy="-3.6">​</tspan>O</text>
+<text x="444.2" y="233.7" font-size="13" fill="#2F5D7C" text-anchor="middle">H<tspan font-size="9.4" dy="-4.9">+</tspan><tspan font-size="0.1" dy="4.9">​</tspan> / H<tspan font-size="9.4" dy="3.6">2</tspan><tspan font-size="0.1" dy="-3.6">​</tspan></text>
+<text x="515" y="354" font-size="13" fill="#2b2724" text-anchor="middle">pH</text>
+<text transform="translate(343 185) rotate(-90)" font-size="13" text-anchor="middle" fill="#2b2724">E / V</text>
+</svg>

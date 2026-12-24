@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" width="760" height="330" font-family="sans-serif">
+<path d="M190 36 L190 260" fill="none" stroke="#d8d3cb" stroke-width="1"/>
+<path d="M217 36 L217 260" fill="none" stroke="#d8d3cb" stroke-width="1"/>
+<path d="M244 36 L244 260" fill="none" stroke="#d8d3cb" stroke-width="1"/>
+<path d="M271 36 L271 260" fill="none" stroke="#d8d3cb" stroke-width="1"/>
+<path d="M298 36 L298 260" fill="none" stroke="#d8d3cb" stroke-width="1"/>
+<path d="M325 36 L325 260" fill="none" stroke="#d8d3cb" stroke-width="1"/>
+<path d="M352 36 L352 260" fill="none" stroke="#d8d3cb" stroke-width="1"/>
+<path d="M379 36 L379 260" fill="none" stroke="#d8d3cb" stroke-width="1"/>
+<path d="M406 36 L406 260" fill="none" stroke="#d8d3cb" stroke-width="1"/>
+<path d="M433 36 L433 260" fill="none" stroke="#d8d3cb" stroke-width="1"/>
+<path d="M460 36 L460 260" fill="none" stroke="#d8d3cb" stroke-width="1"/>
+<path d="M487 36 L487 260" fill="none" stroke="#d8d3cb" stroke-width="1"/>
+<path d="M514 36 L514 260" fill="none" stroke="#d8d3cb" stroke-width="1"/>
+<path d="M541 36 L541 260" fill="none" stroke="#d8d3cb" stroke-width="1"/>
+<path d="M568 36 L568 260" fill="none" stroke="#d8d3cb" stroke-width="1"/>
+<path d="M595 36 L595 260" fill="none" stroke="#d8d3cb" stroke-width="1"/>
+<rect x="190" y="42" width="189" height="32" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="379" y="42" width="108" height="32" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="487" y="42" width="27" height="32" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="514" y="42" width="81" height="32" fill="#dfe8d5" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="190" y="100" width="189" height="32" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="379" y="100" width="27" height="32" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="406" y="100" width="81" height="32" fill="#dfe8d5" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="487" y="100" width="108" height="32" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="190" y="158" width="27" height="32" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="217" y="158" width="27" height="32" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="244" y="158" width="27" height="32" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="271" y="158" width="81" height="32" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="352" y="158" width="81" height="32" fill="#dfe8d5" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="433" y="158" width="162" height="32" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="190" y="216" width="54" height="32" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="244" y="216" width="54" height="32" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="298" y="216" width="27" height="32" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="325" y="216" width="54" height="32" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="379" y="216" width="54" height="32" fill="#dfe8d5" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="433" y="216" width="54" height="32" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="487" y="216" width="54" height="32" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="541" y="216" width="27" height="32" fill="#dfe8d5" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="568" y="216" width="27" height="32" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<text x="643" y="28.6" font-size="13" fill="#2b2724" text-anchor="middle">mean wait</text>
+<text x="715" y="28.6" font-size="13" fill="#2b2724" text-anchor="middle">response</text>
+<text x="178" y="62.5" font-size="13" fill="#2b2724" text-anchor="end">First come, first served</text>
+<text x="284.5" y="62.9" font-size="14" fill="#2b2724" text-anchor="middle">A</text>
+<text x="433" y="62.9" font-size="14" fill="#2b2724" text-anchor="middle">B</text>
+<text x="500.5" y="62.9" font-size="14" fill="#2b2724" text-anchor="middle">C</text>
+<text x="554.5" y="62.9" font-size="14" fill="#2b2724" text-anchor="middle">D</text>
+<text x="643" y="62.9" font-size="14" fill="#2b2724" text-anchor="middle">6.00</text>
+<text x="715" y="62.9" font-size="14" fill="#2b2724" text-anchor="middle">6.00</text>
+<text x="178" y="120.5" font-size="13" fill="#2b2724" text-anchor="end">Shortest job first</text>
+<text x="284.5" y="120.9" font-size="14" fill="#2b2724" text-anchor="middle">A</text>
+<text x="392.5" y="120.9" font-size="14" fill="#2b2724" text-anchor="middle">C</text>
+<text x="446.5" y="120.9" font-size="14" fill="#2b2724" text-anchor="middle">D</text>
+<text x="541" y="120.9" font-size="14" fill="#2b2724" text-anchor="middle">B</text>
+<text x="643" y="120.9" font-size="14" fill="#2b2724" text-anchor="middle">5.00</text>
+<text x="715" y="120.9" font-size="14" fill="#2b2724" text-anchor="middle">5.00</text>
+<text x="178" y="178.6" font-size="13" fill="#2b2724" text-anchor="end">Shortest remaining time</text>
+<text x="203.5" y="178.9" font-size="14" fill="#2b2724" text-anchor="middle">A</text>
+<text x="230.5" y="178.9" font-size="14" fill="#2b2724" text-anchor="middle">B</text>
+<text x="257.5" y="178.9" font-size="14" fill="#2b2724" text-anchor="middle">C</text>
+<text x="311.5" y="178.9" font-size="14" fill="#2b2724" text-anchor="middle">B</text>
+<text x="392.5" y="178.9" font-size="14" fill="#2b2724" text-anchor="middle">D</text>
+<text x="514" y="178.9" font-size="14" fill="#2b2724" text-anchor="middle">A</text>
+<text x="643" y="178.9" font-size="14" fill="#2b2724" text-anchor="middle">3.00</text>
+<text x="715" y="178.9" font-size="14" fill="#2b2724" text-anchor="middle">0.75</text>
+<text x="178" y="236.6" font-size="13" fill="#2b2724" text-anchor="end">Round robin, slice 2</text>
+<text x="217" y="236.9" font-size="14" fill="#2b2724" text-anchor="middle">A</text>
+<text x="271" y="236.9" font-size="14" fill="#2b2724" text-anchor="middle">B</text>
+<text x="311.5" y="236.9" font-size="14" fill="#2b2724" text-anchor="middle">C</text>
+<text x="352" y="236.9" font-size="14" fill="#2b2724" text-anchor="middle">A</text>
+<text x="406" y="236.9" font-size="14" fill="#2b2724" text-anchor="middle">D</text>
+<text x="460" y="236.9" font-size="14" fill="#2b2724" text-anchor="middle">B</text>
+<text x="514" y="236.9" font-size="14" fill="#2b2724" text-anchor="middle">A</text>
+<text x="554.5" y="236.9" font-size="14" fill="#2b2724" text-anchor="middle">D</text>
+<text x="581.5" y="236.9" font-size="14" fill="#2b2724" text-anchor="middle">A</text>
+<text x="643" y="236.9" font-size="14" fill="#2b2724" text-anchor="middle">6.00</text>
+<text x="715" y="236.9" font-size="14" fill="#2b2724" text-anchor="middle">1.75</text>
+<text x="190" y="276.2" font-size="12" fill="#2b2724" text-anchor="middle">0</text>
+<text x="217" y="276.2" font-size="12" fill="#2b2724" text-anchor="middle">1</text>
+<text x="244" y="276.2" font-size="12" fill="#2b2724" text-anchor="middle">2</text>
+<text x="271" y="276.2" font-size="12" fill="#2b2724" text-anchor="middle">3</text>
+<text x="325" y="276.2" font-size="12" fill="#2b2724" text-anchor="middle">5</text>
+<text x="460" y="276.2" font-size="12" fill="#2b2724" text-anchor="middle">10</text>
+<text x="595" y="276.2" font-size="12" fill="#2b2724" text-anchor="middle">15</text>
+<text x="190" y="294.6" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">A</text>
+<text x="217" y="294.6" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">B</text>
+<text x="244" y="294.6" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">C</text>
+<text x="271" y="294.6" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">D</text>
+<text x="178" y="294.6" font-size="13" fill="#2b2724" text-anchor="end">arrivals</text>
+<text x="595" y="294.6" font-size="13" fill="#2b2724" text-anchor="middle">time (ms)</text>
+</svg>

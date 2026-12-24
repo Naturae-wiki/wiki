@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" width="760" height="330" font-family="sans-serif">
+<path d="M109 88 Q92.5 107.5 76 127" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M131 88 Q147.5 107.5 164 127" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M164 153 Q147.5 172.5 131 192" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M186 153 Q202.5 172.5 219 192" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M219 218 Q202.5 237.5 186 257" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M241 218 Q257.5 237.5 274 257" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M629 88 Q612.5 107.5 596 127" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M574 153 Q557.5 172.5 541 192" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M519 218 Q502.5 237.5 486 257" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M541 218 Q557.5 237.5 574 257" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M596 153 Q612.5 172.5 629 192" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M651 88 Q667.5 107.5 684 127" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="48" y="125" width="34" height="30" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="103" y="190" width="34" height="30" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="158" y="255" width="34" height="30" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="268" y="255" width="34" height="30" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="230" cy="205" r="17" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="175" cy="140" r="17" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="120" cy="75" r="17" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="458" y="255" width="34" height="30" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="568" y="255" width="34" height="30" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="530" cy="205" r="17" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="623" y="190" width="34" height="30" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="585" cy="140" r="17" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="678" y="125" width="34" height="30" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="640" cy="75" r="17" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<text x="190" y="27.2" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">foldr: 1 − (2 − (3 − 0))</text>
+<text x="570" y="27.2" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">foldl: ((0 − 1) − 2) − 3</text>
+<text x="65" y="144.9" font-size="14" fill="#2b2724" text-anchor="middle">1</text>
+<text x="120" y="209.9" font-size="14" fill="#2b2724" text-anchor="middle">2</text>
+<text x="175" y="274.9" font-size="14" fill="#2b2724" text-anchor="middle">3</text>
+<text x="285" y="274.9" font-size="14" fill="#2b2724" text-anchor="middle">0</text>
+<text x="230" y="210.9" font-size="17" fill="#2b2724" text-anchor="middle">−</text>
+<text x="256" y="205.9" font-size="14" fill="#2F5D7C" font-weight="bold">= 3</text>
+<text x="175" y="145.9" font-size="17" fill="#2b2724" text-anchor="middle">−</text>
+<text x="201" y="140.9" font-size="14" fill="#2F5D7C" font-weight="bold">= −1</text>
+<text x="120" y="81" font-size="17" fill="#2b2724" text-anchor="middle">−</text>
+<text x="146" y="75.9" font-size="14" fill="#2F5D7C" font-weight="bold">= 2</text>
+<text x="475" y="274.9" font-size="14" fill="#2b2724" text-anchor="middle">0</text>
+<text x="585" y="274.9" font-size="14" fill="#2b2724" text-anchor="middle">1</text>
+<text x="530" y="210.9" font-size="17" fill="#2b2724" text-anchor="middle">−</text>
+<text x="504" y="205.9" font-size="14" fill="#2F5D7C" text-anchor="end" font-weight="bold">= −1</text>
+<text x="640" y="209.9" font-size="14" fill="#2b2724" text-anchor="middle">2</text>
+<text x="585" y="145.9" font-size="17" fill="#2b2724" text-anchor="middle">−</text>
+<text x="559" y="140.9" font-size="14" fill="#2F5D7C" text-anchor="end" font-weight="bold">= −3</text>
+<text x="695" y="144.9" font-size="14" fill="#2b2724" text-anchor="middle">3</text>
+<text x="640" y="81" font-size="17" fill="#2b2724" text-anchor="middle">−</text>
+<text x="614" y="75.9" font-size="14" fill="#2F5D7C" text-anchor="end" font-weight="bold">= −6</text>
+<text x="380" y="316.6" font-size="13" fill="#8a837c" text-anchor="middle">shaded square: the starting value 0</text>
+</svg>

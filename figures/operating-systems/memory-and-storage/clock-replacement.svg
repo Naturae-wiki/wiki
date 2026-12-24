@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 290" width="720" height="290" font-family="sans-serif">
+<path d="M120 155 L120 105" fill="none" stroke="#8C3B2E" stroke-width="2.5"/>
+<path d="M360 155 L310 155" fill="none" stroke="#8C3B2E" stroke-width="2.5"/>
+<path d="M600 155 L650 155" fill="none" stroke="#8C3B2E" stroke-width="2.5"/>
+<rect x="93" y="52" width="54" height="42" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="175" y="134" width="54" height="42" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="93" y="216" width="54" height="42" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="11" y="134" width="54" height="42" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="120" cy="155" r="4" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<path d="M120 105 L116.5 113.3 L123.5 113.3 Z" fill="#8C3B2E"/>
+<rect x="333" y="52" width="54" height="42" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="415" y="134" width="54" height="42" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="333" y="216" width="54" height="42" fill="#f0e3cc" stroke="#2b2724" stroke-width="2.5"/>
+<rect x="251" y="134" width="54" height="42" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="360" cy="155" r="4" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<path d="M310 155 L318.3 158.5 L318.3 151.5 Z" fill="#8C3B2E"/>
+<rect x="573" y="52" width="54" height="42" fill="#f0e3cc" stroke="#2b2724" stroke-width="2.5"/>
+<rect x="655" y="134" width="54" height="42" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="573" y="216" width="54" height="42" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="491" y="134" width="54" height="42" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="600" cy="155" r="4" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<path d="M650 155 L641.7 151.5 L641.7 158.5 Z" fill="#8C3B2E"/>
+<text x="120" y="26.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">before</text>
+<text x="120" y="69.4" font-size="13" fill="#2b2724" text-anchor="middle">A</text>
+<text x="120" y="85.7" font-size="13" fill="#2b2724" text-anchor="middle">bit 1</text>
+<text x="202" y="151.4" font-size="13" fill="#2b2724" text-anchor="middle">B</text>
+<text x="202" y="167.7" font-size="13" fill="#2b2724" text-anchor="middle">bit 1</text>
+<text x="120" y="233.4" font-size="13" fill="#2b2724" text-anchor="middle">C</text>
+<text x="120" y="249.7" font-size="13" fill="#2b2724" text-anchor="middle">bit 0</text>
+<text x="38" y="151.4" font-size="13" fill="#2b2724" text-anchor="middle">D</text>
+<text x="38" y="167.7" font-size="13" fill="#2b2724" text-anchor="middle">bit 1</text>
+<text x="360" y="26.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">fault on E: C evicted</text>
+<text x="360" y="69.4" font-size="13" fill="#2b2724" text-anchor="middle">A</text>
+<text x="360" y="85.7" font-size="13" fill="#2b2724" text-anchor="middle">bit 0</text>
+<text x="442" y="151.4" font-size="13" fill="#2b2724" text-anchor="middle">B</text>
+<text x="442" y="167.7" font-size="13" fill="#2b2724" text-anchor="middle">bit 0</text>
+<text x="360" y="233.4" font-size="13" fill="#2b2724" text-anchor="middle">E</text>
+<text x="360" y="249.7" font-size="13" fill="#2b2724" text-anchor="middle">bit 1</text>
+<text x="278" y="151.4" font-size="13" fill="#2b2724" text-anchor="middle">D</text>
+<text x="278" y="167.7" font-size="13" fill="#2b2724" text-anchor="middle">bit 1</text>
+<text x="600" y="26.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">B used, then fault on F</text>
+<text x="600" y="69.4" font-size="13" fill="#2b2724" text-anchor="middle">F</text>
+<text x="600" y="85.7" font-size="13" fill="#2b2724" text-anchor="middle">bit 1</text>
+<text x="682" y="151.4" font-size="13" fill="#2b2724" text-anchor="middle">B</text>
+<text x="682" y="167.7" font-size="13" fill="#2b2724" text-anchor="middle">bit 1</text>
+<text x="600" y="233.4" font-size="13" fill="#2b2724" text-anchor="middle">E</text>
+<text x="600" y="249.7" font-size="13" fill="#2b2724" text-anchor="middle">bit 1</text>
+<text x="518" y="151.4" font-size="13" fill="#2b2724" text-anchor="middle">D</text>
+<text x="518" y="167.7" font-size="13" fill="#2b2724" text-anchor="middle">bit 0</text>
+</svg>
