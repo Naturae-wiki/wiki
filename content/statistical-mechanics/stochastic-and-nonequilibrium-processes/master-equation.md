@@ -59,7 +59,7 @@ Subtracting $P_n(t)$ and dividing by $\dd t$ yields the master equation.
 
 ## Stationary states and detailed balance
 
-A **stationary** distribution has $\dot P_n = 0$ for every $n$: the total gain equals the total loss. For finitely many states, each reachable from every other through a chain of jumps, it exists, is unique, and is approached from any starting distribution.
+A **stationary** distribution has $\dot P_n = 0$ for every $n$: the total gain equals the total loss. For constant rates and finitely many states, each reachable from every other through a chain of jumps, it exists, is unique, and is approached from any starting distribution.
 
 Thermal equilibrium satisfies a stronger condition, **detailed balance**. For ordinary systems without magnetic fields or rotation, it follows from the reversibility of the microscopic motion. The exchange is balanced separately for each pair of states:
 
@@ -130,7 +130,7 @@ When $P_n$ varies slowly from site to site, the bracket is approximately $b^2\,\
 ## Common mistakes
 
 - **Reading a rate as a probability.** $W_{nm}$ has units and can exceed one. Only $W_{nm}\,\dd t$, for small $\dd t$, is a probability.
-- **Assuming that every stationary state is an equilibrium.** Take three states on a ring with clockwise rate $3\unit{s^{-1}}$ and anticlockwise rate $1\unit{s^{-1}}$. By symmetry the stationary probabilities are all $\tfrac13$, but a net current of $(3-1)/3 = 0.67$ jumps per second circulates for ever. Detailed balance fails, and something outside must supply energy.
+- **Assuming that every stationary state is an equilibrium.** Take three states on a ring with clockwise rate $3\unit{s^{-1}}$ and anticlockwise rate $1\unit{s^{-1}}$. By symmetry the stationary probabilities are all $\tfrac13$, but a net current of $(3-1)/3 = 0.67$ jumps per second crosses each link of the ring for ever. Detailed balance fails, and something outside must supply energy.
 - **Confusing constant probabilities with frozen systems.** In equilibrium the jumps continue. Only their averages balance.
 - **Using it when memory matters.** If the waiting times are not exponential, the listed states are not a complete description and further states or a memory term are needed.
 - **Forgetting quantum coherence.** The equation contains probabilities and no phases. When superpositions of the levels matter, one needs an equation for the density matrix.

@@ -95,7 +95,7 @@ $$
 |J,M\rangle=\sum_{m_1+m_2=M}\langle m_1,m_2|J,M\rangle\,|m_1,m_2\rangle ,
 $$
 
-and its numbers are the [Clebsch-Gordan coefficients](../../algebra/lie-groups-and-lie-algebras/clebsch-gordan-coefficients.md), found by starting from the top state $|j_1+j_2,j_1+j_2\rangle=|m_1{=}j_1,m_2{=}j_2\rangle$ and lowering.
+and its numbers are the [Clebsch-Gordan coefficients](../../algebra/lie-groups-and-lie-algebras/clebsch-gordan-coefficients.md), found by starting from the top state $|j_1+j_2,j_1+j_2\rangle=|m_1{=}j_1,m_2{=}j_2\rangle$ and lowering. The top state of each smaller $J$ is then the combination with $M=J$ orthogonal to the ladders already built.
 
 ## Worked examples
 

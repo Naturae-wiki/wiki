@@ -88,7 +88,7 @@ the best width is $s = 48^{-1/6}\,\ell = 0.525\,\ell$ and the bound is $E_\text{
 
 ## Linear families
 
-A very useful choice is a combination of $N$ fixed states, $|\psi\rangle = \sum_jc_j|\phi_j\rangle$, with the coefficients as parameters. Let $H_{ij} = \langle\phi_i|H|\phi_j\rangle$ and $S_{ij} = \langle\phi_i|\phi_j\rangle$. Then $E\sum_{ij}c_i^*S_{ij}c_j = \sum_{ij}c_i^*H_{ij}c_j$. Differentiate with respect to $c_i^*$, treating $c_i^*$ and $c_i$ as independent, and set $\partial E/\partial c_i^* = 0$:
+A very useful choice is a combination of $N$ fixed, linearly independent states, $|\psi\rangle = \sum_jc_j|\phi_j\rangle$, with the coefficients as parameters. Let $H_{ij} = \langle\phi_i|H|\phi_j\rangle$ and $S_{ij} = \langle\phi_i|\phi_j\rangle$. Then $E\sum_{ij}c_i^*S_{ij}c_j = \sum_{ij}c_i^*H_{ij}c_j$. Differentiate with respect to $c_i^*$, treating $c_i^*$ and $c_i$ as independent, and set $\partial E/\partial c_i^* = 0$:
 $$
 \sum_j(H_{ij}-E\,S_{ij})\,c_j = 0
 $$
@@ -116,7 +116,7 @@ The minimum is at $Z = 27/16 = 1.69$, below $2$ as expected from the screening, 
 
 - **Forgetting the denominator.** For a state that is not normalized, $\langle\psi|H|\psi\rangle$ alone is not a bound on anything.
 - **Reading the bound as an error estimate.** The method says that $E_0$ is below the result, not how far below. The usual test is to enlarge the family and see whether the value settles.
-- **Expecting a bound on any excited level.** A trial state gives an upper bound on $E_1$ only if it is orthogonal to the true ground state. Symmetry often ensures this: in a symmetric well every odd function is orthogonal to the even ground state.
+- **Expecting a bound on any excited level.** The mean energy of a single trial state is guaranteed to be an upper bound on $E_1$ only if the state is orthogonal to the true ground state. Symmetry often ensures this: in a symmetric well every odd function is orthogonal to the even ground state.
 - **Trusting other quantities as much as the energy.** The mean of a different observable has an error of order $\eta$ in general, not $\eta^2$.
 - **Using approximate matrix elements.** If $\langle H\rangle$ is computed with further approximations, or $H$ itself is simplified, the result may fall below the true energy.
 - **Choosing functions outside the domain.** A trial function with a jump has infinite kinetic energy. A kink is allowed if the kinetic energy is computed as $\frac{\hbar^2}{2m}\int|\psi'|^2\,\dd x$.

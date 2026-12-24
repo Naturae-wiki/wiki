@@ -22,7 +22,7 @@ generated_by: claude-opus-5-6
 reviews: []
 ---
 
-If conduction electrons were a classical gas, they would show it in two ways. They would add $\frac32k_\text{B}$ each to the heat capacity of a metal, and they would make every metal a strong paramagnet whose magnetism grows on cooling. Neither is seen. Both effects are there, but about a hundred times weaker than expected at room temperature, and both have the wrong temperature dependence for a classical gas. Treating the electrons as a degenerate Fermi gas removes the two puzzles with one idea, and ties the two small numbers to each other.
+If conduction electrons were a classical gas, they would show it in two ways. They would add $\frac32k_\text{B}$ each to the heat capacity of a metal, and they would make every metal a strong paramagnet whose magnetism grows on cooling. Neither is seen. Both effects are there, but tens to hundreds of times weaker than expected at room temperature, and both have the wrong temperature dependence for a classical gas. Treating the electrons as a degenerate Fermi gas removes the two puzzles with one idea, and ties the two small numbers to each other.
 
 ## The idea in words
 

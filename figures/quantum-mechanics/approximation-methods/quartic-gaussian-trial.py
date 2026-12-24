@@ -99,7 +99,7 @@ text(ax.px(0.205), ax.py(0.08), "potential", "start", GREEN)
 text(ax.px(0.21), ax.py(0.56), "true ground energy", "start", RED, 11)
 
 # --- Right: wave functions ---
-bx = Axes((398, 256, 664, 26), (-1.8, 1.8), (0, 1))
+bx = Axes((398, 256, 664, 26), (-1.8, 1.8), (0, 1.15))
 bx.line(xs, psi, RED)
 g = (2 * np.pi * s_best**2) ** -0.25 * np.exp(-(xs**2) / (4 * s_best**2))
 bx.line(xs, g, INK, 2, "6 4")

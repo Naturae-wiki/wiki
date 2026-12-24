@@ -86,7 +86,7 @@ Kinetic theory gives $\Gamma = \tfrac14n\bar v\cdot4\pi a^2$, with $n = p/k_\tex
 - At atmospheric pressure $n = 2.45\times10^{25}\unit{m^{-3}}$, $\Gamma = 3.7\times10^{16}\unit{s^{-1}}$ and $\tau = 2.7\times10^{-17}\unit s$.
 - In an ultra-high vacuum of $10^{-8}\unit{Pa}$, $n = 2.4\times10^{12}\unit{m^{-3}}$ and $\tau = 0.28\unit{ms}$.
 
-These are order-of-magnitude estimates that count only the gas. Light and thermal radiation add their own records, so the true times are shorter.
+These are order-of-magnitude estimates that count only the gas. Light and thermal radiation add their own records, so the true times are shorter. In air at atmospheric pressure the correction is negligible, but in the vacuum it can be large. A perfectly black grain of this size at $300\unit K$ would emit about $5\times10^{11}$ infrared photons per second, with wavelengths around $10\unit{\mu m}$. If the two places are farther apart than that, one photon is a good record, and $\tau$ would be a few picoseconds instead of $0.28\unit{ms}$. A real grain emits fewer photons, because it is smaller than their wavelength, and closer places are recorded less well by each photon. Even so, a better vacuum alone does not protect a warm grain.
 
 ## Why some states survive
 

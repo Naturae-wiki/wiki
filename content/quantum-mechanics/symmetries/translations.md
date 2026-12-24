@@ -26,7 +26,7 @@ To translate a state means to pick up the whole wave function and set it down ag
 
 There is a second way to see this. A state of definite momentum is a plane wave. If you shift a plane wave, you get the same plane wave with a different phase, and the phase grows in proportion to the momentum. So a translation does very different-looking things in the two descriptions: in position it moves the packet, while in momentum it only attaches a phase to each component.
 
-![Left: the real part of a wave packet before (solid) and after (dashed) a translation by a, with its envelope. Right: the momentum density is the same before and after; the translation only multiplies each momentum component by a phase that falls linearly with p](../../../figures/quantum-mechanics/symmetries/translated-packet.svg)
+![Left: the real part of a wave packet before (solid) and after (dashed) a translation by a, with its envelope. Right: the momentum density is the same before and after; the translation only multiplies each momentum component by a phase that falls linearly with p, drawn here for a smaller shift, half the position spread σ](../../../figures/quantum-mechanics/symmetries/translated-packet.svg)
 
 ## Precise statement
 
@@ -92,7 +92,7 @@ $$
 
 If the commutator vanishes, the mean is constant. More is true. The same argument applies to any function of $\hat p$, so the entire probability distribution of momentum is constant in time.
 
-For $H=\hat p^2/2m+V(\hat x)$ the kinetic term commutes with $\hat p$, and $[V(\hat x),\hat p]=\mathrm i\hbar V'(\hat x)$. Therefore $\dd\langle\hat p\rangle/\dd t=-\langle V'(\hat x)\rangle$, the mean force. A single particle is translation invariant only where $V$ is constant. For two particles that interact through $V(\hat x_1-\hat x_2)$, moving both by $a$ leaves the difference alone. The total momentum $\hat p_1+\hat p_2$ is conserved, although $\hat p_1$ and $\hat p_2$ separately are not.
+For $H=\hat p^2/2m+V(\hat x)$ the kinetic term commutes with $\hat p$, and $[V(\hat x),\hat p]=\mathrm i\hbar V'(\hat x)$. Therefore $\dd\langle\hat p\rangle/\dd t=-\langle V'(\hat x)\rangle$, the mean force. A single particle is translation invariant only if $V$ is constant. For two particles that interact through $V(\hat x_1-\hat x_2)$, moving both by $a$ leaves the difference alone. The total momentum $\hat p_1+\hat p_2$ is conserved, although $\hat p_1$ and $\hat p_2$ separately are not.
 
 ## Worked examples
 
@@ -112,7 +112,7 @@ For $a=0.050\unit{nm}$ the overlap is $0.992$, so no measurement can reliably te
 
 **Dimensions.** The exponent $a\hat p/\hbar$ has units $\mathrm{m\cdot kg\,m/s}/(\mathrm{J\,s})=1$, as an exponent must.
 
-**Small shifts.** For small $a$ a state with momentum spread $\Delta p$ has overlap $1-a^2(\Delta p)^2/2\hbar^2$ with its translate. A Gaussian has $\Delta p=\hbar/2\sigma$, which gives $1-a^2/8\sigma^2$, the first terms of the exponential above. In the limit $\Delta p\to0$ the state is a plane wave and is only multiplied by a phase.
+**Small shifts.** For small $a$ a state with momentum spread $\Delta p$ has an overlap of modulus $1-a^2(\Delta p)^2/2\hbar^2$ with its translate. A Gaussian has $\Delta p=\hbar/2\sigma$, which gives $1-a^2/8\sigma^2$, the first terms of the exponential above. In the limit $\Delta p\to0$ the state is a plane wave and is only multiplied by a phase.
 
 **Discrete symmetry.** In a crystal, $V(x+d)=V(x)$ only for one period $d$ and its multiples. Then $H$ commutes with $T(d)$ but not with $\hat p$, and momentum is not conserved. The common eigenstates satisfy $T(d)\psi=\mathrm e^{-\mathrm ikd}\psi$, that is $\psi(x+d)=\mathrm e^{\mathrm ikd}\psi(x)$, which is Bloch's theorem. The number $k$ replaces $p/\hbar$ and is defined only up to multiples of $2\pi/d$.
 

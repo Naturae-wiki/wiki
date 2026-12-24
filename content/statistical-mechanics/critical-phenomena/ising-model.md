@@ -24,7 +24,7 @@ Put an arrow on each site of a lattice and let it point up or down. Neighbouring
 
 The surprising part is how the change happens. In one dimension order is lost at any temperature above zero. In two or more dimensions there is a sharp **critical temperature** $T_\text{c}$: below it a finite fraction of the spins stays aligned over the whole lattice, and above it there is no net alignment.
 
-Wilhelm Lenz proposed the model in 1920 and gave it to his student Ernst Ising, who solved the one-dimensional case in his 1924 thesis. Rudolf Peierls argued in 1936 that the two-dimensional model does order, and Lars Onsager solved it exactly in 1944.
+Wilhelm Lenz proposed the model in 1920 and gave it to his student Ernst Ising, who solved the one-dimensional case in his 1924 thesis. Rudolf Peierls argued in 1936 that the two-dimensional model does order, and Lars Onsager solved the square lattice without field exactly in 1944.
 
 ## Precise statement
 
@@ -70,7 +70,7 @@ $$
 
 The **correlation length** $\xi$, here in lattice spacings, is finite at every $T>0$.
 
-An entropy argument explains why. Reversing all spins beyond a chosen bond creates one *domain wall*, which costs only $2J$. The wall can sit at any of about $N$ bonds, an entropy $k_\text{B}\ln N$. For large $N$ the free energy change $2J - k_\text{B}T\ln N$ is negative, so walls appear and destroy the order.
+An entropy argument explains why. In an open chain, reversing all spins beyond a chosen bond creates one *domain wall*, which costs only $2J$. The wall can sit at any of about $N$ bonds, an entropy $k_\text{B}\ln N$. For large $N$ the free energy change $2J - k_\text{B}T\ln N$ is negative, so walls appear and destroy the order.
 
 ## Two dimensions
 

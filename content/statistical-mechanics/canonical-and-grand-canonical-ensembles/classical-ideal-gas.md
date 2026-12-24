@@ -81,7 +81,7 @@ Take one mole of $\mathrm{N_2}$ at $T = 298.15\unit K$ and $p = 10^5\unit{Pa}$. 
 - **Thermal wavelength:** $\lambda = 1.910\times10^{-11}\unit m = 0.0191\unit{nm}$, smaller than the molecule.
 - **Volume per molecule:** $V/N = k_\text{B}T/p = 4.116\times10^{-26}\unit{m^3}$, so $V/(N\lambda^3) = 5.905\times10^6$. There are almost six million states for each molecule.
 - **Translation:** $S_\text{tr} = R[\ln(5.905\times10^6)+\tfrac52] = 150.42\unit{J/(mol\,K)}$.
-- **Rotation:** $z_\text{rot} = 298.15/(2\times2.863) = 52.08$. From $F_\text{rot} = -Nk_\text{B}T\ln z_\text{rot}$ and $U_\text{rot} = Nk_\text{B}T$, $S_\text{rot} = R(\ln52.08+1) = 41.18\unit{J/(mol\,K)}$.
+- **Rotation:** $z_\text{rot} = 298.15/(2\times2.863) = 52.07$. From $F_\text{rot} = -Nk_\text{B}T\ln z_\text{rot}$ and $U_\text{rot} = Nk_\text{B}T$, $S_\text{rot} = R(\ln52.07+1) = 41.18\unit{J/(mol\,K)}$.
 - **Vibration:** its first excited level lies about $3.4\times10^3\unit K$ above the ground state in units of $k_\text{B}$, and it adds only about $0.001\unit{J/(mol\,K)}$.
 
 The total is $191.60\unit{J/(mol\,K)}$. The CODATA key value for nitrogen is $191.609\unit{J/(mol\,K)}$. Neither number includes the entropy of the nuclear spins, which is conventionally left out. The chemical potential, including rotation, is $k_\text{B}T[\ln(N\lambda^3/V)-\ln z_\text{rot}] = -0.50\unit{eV}$, measured from the energy of a molecule at rest in its lowest state.

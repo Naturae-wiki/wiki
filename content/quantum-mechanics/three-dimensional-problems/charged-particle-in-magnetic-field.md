@@ -6,7 +6,12 @@ prerequisites:
   - quantum-mechanics/postulates-and-formalism/schrodinger-equation
 tags: [quantum-mechanics, minimal-coupling, vector-potential, gauge-invariance]
 aliases: [particella carica in campo magnetico, accoppiamento minimale]
-references: []
+references:
+  - title: Pauli equation
+    author: Wikipedia contributors
+    url: https://en.wikipedia.org/wiki/Pauli_equation
+    license: CC-BY-SA-4.0
+    note: Checked, in the text only, minimal coupling, canonical and kinetic momentum, and the weak uniform field expansion in the symmetric gauge. Gauge invariance is not covered.
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

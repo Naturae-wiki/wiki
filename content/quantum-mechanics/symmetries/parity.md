@@ -80,7 +80,7 @@ $$
 
 If $\pi_a\pi_b\,\eta=-1$, the matrix element equals its own negative and must be zero. An even operator connects only states of equal parity, and an odd operator only states of opposite parity.
 
-The strongest transitions between atomic levels are caused by the electric dipole operator $\hat{\vec d}=-e\hat{\vec r}$ of the electron, with $e$ the elementary charge. It is odd, so an electric dipole transition must change parity. Setting $\vec a=\vec b$ in the rule gives another result: a state of definite parity has $\langle\hat{\vec d}\,\rangle=0$, so it has no permanent electric dipole moment.
+The strongest transitions between atomic levels are caused by the electric dipole operator $\hat{\vec d}=-e\hat{\vec r}$ of the electron, with $e$ the elementary charge. It is odd, so an electric dipole transition must change parity. Setting $|a\rangle=|b\rangle$ in the rule gives another result: a state of definite parity has $\langle\hat{\vec d}\,\rangle=0$, so it has no permanent electric dipole moment.
 
 ## Worked example: an electron in a centred box
 
@@ -111,7 +111,7 @@ In hydrogen the same rule allows $2p\to1s$, from odd to even, where the matrix e
 ## Common mistakes and limits
 
 - **Confusing inversion with reflection in a plane.** In three dimensions a mirror reverses one coordinate. Inversion reverses three, and equals a mirror reflection followed by a turn of $180^\circ$ about the axis perpendicular to the mirror. In two dimensions reversing both coordinates is only a rotation by $180^\circ$.
-- **Assuming that every state has a parity.** Superpositions of even and odd states have none, and so does a plane wave, which $\Pi$ sends to the wave of opposite momentum.
+- **Assuming that every state has a parity.** Superpositions of even and odd states have none, and neither does a plane wave, which $\Pi$ sends to the wave of opposite momentum.
 - **Reading an allowed transition as a strong one.** The rule says which matrix elements vanish. It does not give the size of the others. Conversely, "forbidden" transitions can occur through weaker processes, such as the emission of two photons.
 - **Forgetting intrinsic parity.** When particles are created or destroyed, each kind of particle also carries a sign of its own, which multiplies the spatial one. For a fixed set of particles this is a constant factor and can be ignored.
 - **Taking parity as a law of nature.** It is an excellent symmetry of the electromagnetic interaction, but the weak interaction violates it. In 1956 Tsung-Dao Lee and Chen-Ning Yang noted that it had not been tested there. Chien-Shiung Wu and collaborators then aligned the spins of cobalt-60 nuclei at very low temperature and found, in results published in 1957, that the beta electrons come out preferentially opposite to the nuclear spin. Under inversion the spin stays and the electron velocity reverses, so a parity-symmetric law would give equal rates in both directions.

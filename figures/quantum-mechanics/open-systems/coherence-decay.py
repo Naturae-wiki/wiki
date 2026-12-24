@@ -1,6 +1,6 @@
 """Dephasing of a two-state system coupled to N environment spins.
 
-Left: coherence factor r(t) = product of cos(g_k t) for N = 1, 4 and 20 spins, with the Gaussian
+Left: decoherence factor r(t) = product of cos(g_k t) for N = 1, 4 and 20 spins, with the Gaussian
 approximation for N = 20. Right: probability of the outcome + after a phase phi is applied,
 P = (1 + |r| cos phi) / 2, for three values of |r|.
 Used by content/quantum-mechanics/open-systems/decoherence.md.
@@ -41,7 +41,7 @@ Y0, Y1 = 250, 34
 
 
 def r(t, n):
-    """Coherence factor at time t (in units of 1/g) for the first n spins; one spin has g_1 = g."""
+    """Decoherence factor at time t (in units of 1/g) for the first n spins; one spin has g_1 = g."""
     if n == 1:
         return cos(t)
     result = 1.0
@@ -66,7 +66,7 @@ for t in range(8):
 for v in range(-2, 3):
     text(50, py(v / 2) + 4, f"{v / 2:g}".replace("-", "−"), "end")
 text(195, Y0 + 38, f'time × g')
-vtext(16, 142, f'coherence factor r')
+vtext(16, 142, f'decoherence factor r')
 for n, color, dash, w in ((1, INK, "6 4", 1.5), (4, BLUE, "2 3", 2), (20, RED, "", 2.4)):
     curve([(px(i / 20), py(r(i / 20, n))) for i in range(141)], color, dash, w)
 s2 = sum(g * g for g in COUPLINGS)

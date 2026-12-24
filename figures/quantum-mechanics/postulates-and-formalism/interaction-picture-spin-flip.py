@@ -1,6 +1,6 @@
 """A spin one-half driven on resonance, in the Schrodinger and in the interaction picture.
 
-Left: the spin direction seen from above (along the static field) during the first quarter of the
+Left: the spin direction seen from above (along the static field) during the first half of the
 flip, for a drive 20 times weaker than the static field (Omega = omega / 20).
 Right: exact flip probability sin^2(Omega t / 2) and the first-order estimate (Omega t / 2)^2.
 Used by content/quantum-mechanics/postulates-and-formalism/interaction-picture.md.

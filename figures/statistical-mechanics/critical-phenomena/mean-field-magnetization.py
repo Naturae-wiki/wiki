@@ -63,7 +63,7 @@ out.append(f'<circle cx="{lx(0):.1f}" cy="{y(0):.1f}" r="4" fill="#fff" stroke="
 sub = '<tspan dy="3" font-size="9">c</tspan>'
 Tc = "T" + sub
 out.append(f'<text x="{lx(.09):.1f}" y="{y(.70):.1f}" fill="{BLUE}">0.5 {Tc}</text>')
-out.append(f'<text x="{lx(.95):.1f}" y="{y(.66):.1f}" fill="{RED}">T = {Tc}</text>')
+out.append(f'<text x="{lx(.95):.1f}" y="{y(.87):.1f}" fill="{RED}">T = {Tc}</text>')
 out.append(f'<text x="{lx(.95):.1f}" y="{y(.45):.1f}" fill="{GREEN}">1.5 {Tc}</text>')
 out.append(f'<text x="{lx(1.12):.1f}" y="{y(1.165):.1f}" text-anchor="end">line: left side, m</text>')
 

@@ -27,7 +27,7 @@ Close to a critical point, many quantities either vanish or grow without limit. 
 
 Suppose you measure the magnetization of a magnet ever closer to its critical temperature $T_\text{c}$. A power law means that each time the distance to $T_\text{c}$ is divided by ten, the magnetization is divided by the same factor. There is no special temperature interval at which the behaviour changes. A plot on logarithmic axes is a straight line, and its slope is the exponent.
 
-The size of the magnetization and the value of $T_\text{c}$ depend on the material. The slope turns out not to: chemically unrelated systems share the same exponents. This is why physicists care more about these numbers than about $T_\text{c}$ itself.
+The size of the magnetization and the value of $T_\text{c}$ depend on the material. The slope turns out to be far less specific: chemically unrelated systems, such as a fluid and a magnet with one easy axis, can share the same exponents. This is why physicists care more about these numbers than about $T_\text{c}$ itself.
 
 ## Precise statement
 
@@ -43,7 +43,7 @@ $$
 \lambda=\lim_{t\to0}\frac{\ln|Q(t)|}{\ln|t|}
 $$
 
-This is written $Q\sim|t|^\lambda$. The symbol $\sim$ states only the leading power. It leaves out the prefactor, called the **amplitude**, and corrections that become negligible as $t\to0$.
+This is written $Q\sim|t|^\lambda$. The symbol $\sim$ states only the leading power. It leaves out the prefactor, called the **amplitude**, and corrections that become negligible as $t\to0$. If $Q$ stays finite at the transition but has a singular part that vanishes there, the exponent refers to that part alone.
 
 For a magnet with magnetization per spin $m$, field $h$, susceptibility $\chi=\partial m/\partial h$ at $h=0$, and heat capacity per spin $c$ at $h=0$, six exponents are standard:
 
@@ -102,9 +102,11 @@ Fluctuations change these numbers when $d<4$. For the [Ising model](ising-model.
 
 The value $\beta=\tfrac18$ can be read from the exact magnetization $m=[1-\sinh^{-4}(2J/k_\text{B}T)]^{1/8}$, with $J$ the coupling. The bracket is a smooth function of $T$ that vanishes linearly at $T_\text{c}$, and its eighth root behaves as $(-t)^{1/8}$. The three-dimensional values come from a numerical method called the conformal bootstrap. They are not known in closed form.
 
+The figure compares the three rows. Its points for the cubic lattice come from a small Monte Carlo simulation, with statistical errors below $0.5\%$.
+
 The liquid-gas critical point and magnets with a single easy axis belong to the $d=3$ row. At $d=4$ the exponents take their mean-field values, with extra logarithmic factors, and above four dimensions they are exactly those of mean-field theory.
 
-![Left: magnetization of the Ising model against 1 − T/Tc on logarithmic axes; mean field (solid), exact square lattice (dashed) and simulated cubic lattice (squares) become straight lines of different slope near the transition. Right: the local slopes approach 1/2, 1/8 and 0.326 as the transition is approached](../../../figures/statistical-mechanics/critical-phenomena/order-parameter-exponent.svg)
+![Left: magnetization of the Ising model against 1 − T/Tc on logarithmic axes; mean field (solid), exact square lattice (dashed) and simulated cubic lattice (squares, with a dotted line of slope 0.326) follow straight lines of different slope near the transition. Right: the local slopes rise towards 1/2, 1/8 and 0.326 (dotted lines) as the transition is approached](../../../figures/statistical-mechanics/critical-phenomena/order-parameter-exponent.svg)
 
 ## Worked example
 

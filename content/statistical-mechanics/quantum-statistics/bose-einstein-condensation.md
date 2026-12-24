@@ -17,7 +17,7 @@ generated_by: claude-opus-5-6
 reviews: []
 ---
 
-Cool a gas of bosons at fixed density and at a definite temperature something abrupt happens: a finite fraction of all the particles, which may be millions of atoms, starts to collect in one single quantum state, the lowest one. This is Bose-Einstein condensation. It is unusual among phase transitions because it needs no forces between the particles. It follows from counting alone.
+Cool a gas of bosons at fixed density, and at a definite temperature something abrupt happens: a finite fraction of all the particles, which may be millions of atoms, starts to collect in one single quantum state, the lowest one. This is Bose-Einstein condensation. It is unusual among phase transitions because it needs no forces between the particles. It follows from counting alone.
 
 ## The idea in words
 
@@ -25,7 +25,7 @@ Think of the excited states of the gas as a hotel, and of the ground state as th
 
 In terms of waves, each particle has a thermal wavelength that grows as the gas cools. The transition comes when this wavelength reaches about the distance between neighbours, so that the wave packets overlap and the identity of the particles matters.
 
-It is not simply a matter of particles being too cold to be excited. At the transition the thermal energy $k_\text{B}T$ is typically thousands of times larger than the spacing between the lowest levels, so a classical gas would spread over an enormous number of states.
+It is not simply a matter of particles being too cold to be excited. At the transition the thermal energy $k_\text{B}T$ is much larger than the spacing between the lowest levels, thousands of times larger in the box of the example below, so a classical gas would spread over an enormous number of states.
 
 ## Precise statement
 
@@ -113,7 +113,7 @@ Real experiments hold the atoms in a nearly harmonic trap. The density of states
 
 - **Picturing drops in space.** The particles gather in one state of motion. In a uniform box the condensate fills the whole box; in a trap it does form a narrow peak, because the lowest state is localized there.
 - **Asking for $k_\text{B}T$ below the first level spacing.** Condensation sets in at a much higher temperature.
-- **Applying the result to photons in a cavity.** Their number is not conserved and $\mu = 0$ always, so cooling removes photons instead of condensing them.
+- **Applying the result to thermal radiation in a cavity.** The number of photons is not conserved and $\mu = 0$ always, so cooling removes photons instead of condensing them.
 - **Setting $\mu = 0$ exactly.** For finite $N$ it is slightly negative; its tiny value encodes $N_0$.
 - **Equating condensation with superfluidity.** An ideal condensate is not a superfluid: superfluid flow needs interactions.
 

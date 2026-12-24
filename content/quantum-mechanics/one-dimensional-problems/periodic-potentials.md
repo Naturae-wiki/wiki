@@ -50,7 +50,7 @@ $$
 
 **One step along the lattice.** Before a barrier write $\psi = A\,e^{\mathrm ikx}+B\,e^{-\mathrm ikx}$. Before the next one use $x' = x-d$ and write $\psi = A'e^{\mathrm ikx'}+B'e^{-\mathrm ikx'}$. Since $x-b = x'+w$, the first solution has $(A,B) = (1,r)$ and $(A',B') = (s,0)$, where $s = \tau e^{\mathrm ikw}$. The conjugate has $(A,B) = (r^*,1)$ and $(A',B') = (0,s^*)$.
 
-**States that repeat up to a factor.** Look for a combination $c_1$(first)$\,+\,c_2$(second) for which $(A',B') = \lambda\,(A,B)$. The two components give
+**States that repeat up to a factor.** Look for a combination $c_1$(first)$\,+\,c_2$(second) for which $(A',B') = \lambda\,(A,B)$, where the number $\lambda$ is not the wavelength used above. The two components give
 $$
 c_1s = \lambda(c_1+c_2r^*),\qquad c_2s^* = \lambda(c_1r+c_2)
 $$

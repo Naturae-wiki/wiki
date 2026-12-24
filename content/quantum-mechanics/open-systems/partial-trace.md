@@ -11,7 +11,7 @@ references:
     author: Wikipedia contributors
     url: https://en.wikipedia.org/wiki/Partial_trace
     license: CC-BY-SA-4.0
-    note: Checked basis independence, the uniqueness of the reduced state from the statistics of local observables, its positivity and unit trace, and the analogy with marginals.
+    note: Checked basis independence, the uniqueness of the reduced state from the statistics of local observables, its positivity and unit trace, and the classical analogue.
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -69,7 +69,7 @@ $$
 \rho_A = CC^\dagger,\qquad \rho_B = (C^\dagger C)^T
 $$
 
-where $T$ is the transpose. The matrices $CC^\dagger$ and $C^\dagger C$ have the same nonzero eigenvalues: if $C^\dagger Cv = \lambda v$ with $\lambda\ne0$, then $Cv\neq0$ and $CC^\dagger(Cv) = \lambda\,Cv$, and the same argument works in the other direction. Transposition does not change eigenvalues. So the two halves of a pure state are always equally mixed, even when $A$ is a single spin and $B$ is large.
+where $T$ is the transpose. The matrices $CC^\dagger$ and $C^\dagger C$ have the same nonzero eigenvalues: if $C^\dagger Cv = \lambda v$ with $\lambda\ne0$, then $Cv\neq0$ and $CC^\dagger(Cv) = \lambda\,Cv$, and the same argument works in the other direction. Independent vectors $v$ with the same $\lambda$ give independent vectors $Cv$, so each eigenvalue also appears equally often in both. Transposition does not change eigenvalues. So the two halves of a pure state are always equally mixed, even when $A$ is a single spin and $B$ is large.
 
 The reduced state is pure only if $|\Psi\rangle$ is a product. Indeed, a pure $\rho_A$ has one nonzero eigenvalue, so $C$ has rank one, $c_{ib} = \alpha_i\beta_b$, and $|\Psi\rangle = |\alpha\rangle|\beta\rangle$. A pure state that is not a product is called *entangled*, and mixed reduced states are its signature.
 
@@ -111,4 +111,4 @@ The eigenvalues of both reduced states solve $\lambda^2-\lambda+\tfrac19 = 0$ an
 
 The construction supposes that the whole splits into a tensor product of the two parts. For identical particles the factors carry unphysical labels, so tracing over "particle 2" gives a useful one-particle density matrix but not the state of a separate system.
 
-The partial trace extends the subsystem rule of the [density matrix](density-matrix.md) page. *Decoherence* applies it to a system and its environment, and *completely positive trace-preserving maps* describe every evolution that arises in this way. The spectrum of $\rho_A$ measures *entanglement* through the *von Neumann entropy*. The *EPR paradox* is a question about what $\rho_A$ leaves out.
+The partial trace extends the subsystem rule of the [density matrix](density-matrix.md) page. *Decoherence* applies it to a system and its environment, and *completely positive trace-preserving maps* describe every evolution that arises in this way when the two start uncorrelated. If the whole is in a pure state, the spectrum of $\rho_A$ measures its *entanglement* through the *von Neumann entropy*. The *EPR paradox* is a question about what $\rho_A$ leaves out.

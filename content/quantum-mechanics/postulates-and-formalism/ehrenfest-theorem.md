@@ -83,7 +83,7 @@ An electron is bound by $V = \tfrac12Kx^2+\tfrac14\lambda x^4$. Choose $K = m\om
 $$
 F(\langle\hat x\rangle) = -(0.2625+0.0525) = -0.3150\unit{eV/nm},\qquad \langle F\rangle = F(\langle\hat x\rangle)-3\lambda x_0\Delta x^2 = -0.3300\unit{eV/nm}
 $$
-The mean force is $4.8\%$ stronger than the force at the centre, because the outer side of the packet feels a much larger pull than the inner side loses. The figure shows what follows, from a numerical solution of the Schrödinger equation.
+The mean force is $4.8\%$ stronger than the force at the centre, because the force grows faster than linearly: the outer side of the packet gains more pull than the inner side loses. The figure shows what follows, from a numerical solution of the Schrödinger equation.
 
 ![Mean position of the electron packet against time in units of the small-oscillation period. Left: in the harmonic potential the solid quantum mean and the dashed classical path coincide. Right: with the quartic term the quantum mean runs slightly ahead and its swings shrink, while the classical path keeps returning to 2 nm](../../../figures/quantum-mechanics/postulates-and-formalism/ehrenfest-mean-position.svg)
 

@@ -111,7 +111,7 @@ Helium-3 atoms are fermions of spin one-half and mass $m = 5.01\times10^{-27}\un
 
 $$
 k_\text{F} = (3\pi^2n)^{1/3} = 7.85\times10^9\unit{m^{-1}},\qquad
-\varepsilon_\text{F} = 6.84\times10^{-23}\unit{J} = 0.427\unit{meV},\qquad T_\text{F} = 4.96\unit{K}
+\varepsilon_\text{F} = 6.85\times10^{-23}\unit{J} = 0.428\unit{meV},\qquad T_\text{F} = 4.96\unit{K}
 $$
 
 The Fermi velocity $\hbar k_\text{F}/m$ is $165\unit{m/s}$ and the degeneracy pressure $\frac25n\varepsilon_\text{F}$ is $4.5\times10^5\unit{Pa}$. At $T = 0.05\,T_\text{F} = 0.25\unit{K}$ the linear law gives $C_V = 0.247\,Nk_\text{B}$, and the exact integral $0.245\,Nk_\text{B}$.

@@ -119,6 +119,6 @@ The barrier has a visible effect on the position. The probability of finding the
 
 ## Limits and connections
 
-The separation needs exact rotational symmetry. An external electric or magnetic field, a crystal environment or an interaction between spin and orbital motion modifies it. Potentials more singular than $-1/r^2$ at the origin fall outside the analysis above.
+The separation needs exact rotational symmetry. An external electric or magnetic field, a crystal environment or an interaction between spin and orbital motion modifies it. Potentials that grow like $1/r^2$ or faster at the origin, of either sign, fall outside the analysis above.
 
 The most important case is the *Hydrogen atom*, where the Coulomb potential gives additional degeneracies between different values of $\ell$. For positive energies the same radial equation describes the deflection of particles by a target, the subject of *Scattering cross section* and *Partial wave expansion*. The algebraic origin of $\ell$ and $m$ is explained in *Angular momentum algebra*.

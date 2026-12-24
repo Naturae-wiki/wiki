@@ -136,6 +136,6 @@ $$
 
 ## Limits and connections
 
-The model treats the proton as a point charge and ignores spin and relativity. These effects split the levels with $n\ge2$ into a [fine structure](../../atomic-molecular-optical-physics/one-electron-atoms/fine-structure.md). The interaction with the quantized electromagnetic field adds the much smaller [Lamb shift](../../atomic-molecular-optical-physics/one-electron-atoms/lamb-shift.md). For an ion with one electron and nuclear charge $Ze$, replace $e^2$ by $Ze^2$: lengths shrink by a factor $Z$ and energies grow by $Z^2$.
+The model treats the proton as a point charge and ignores spin and relativity. Spin and relativity together split the levels with $n\ge2$ into a [fine structure](../../atomic-molecular-optical-physics/one-electron-atoms/fine-structure.md). The interaction with the quantized electromagnetic field adds the much smaller [Lamb shift](../../atomic-molecular-optical-physics/one-electron-atoms/lamb-shift.md). For an ion with one electron and nuclear charge $Ze$, replace $e^2$ by $Ze^2$: lengths shrink by a factor $Z$ and energies grow by $Z^2$.
 
 The energies are those of the *Bohr model* of 1913, now without assumed orbits. Wolfgang Pauli obtained them in 1926 by an algebraic method based on the conserved [Runge-Lenz vector](../../mechanics/gravitation-and-central-forces/runge-lenz-vector.md). The hydrogen states are also the starting point for perturbation theory, for the approximate orbitals of heavier atoms and for the chemical bond.

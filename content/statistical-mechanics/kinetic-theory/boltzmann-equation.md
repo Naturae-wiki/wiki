@@ -94,7 +94,7 @@ $$
 
 **Time scale.** With hard spheres of $d = 0.366\unit{nm}$ and $n = 1.0\times10^{25}\unit{m^{-3}}$, the mean speed at $244\unit K$ is $\bar v = 360\unit{m/s}$, and the mean free time is $\tau = 1/(\sqrt2\,n\pi d^2\bar v) = 0.47\unit{ns}$.
 
-**Evolution.** The right panel shows a Monte Carlo solution for hard spheres. The two peaks are still visible after one mean free time and have merged after five. The energy of motion along $x$ initially exceeds that along $y$ or $z$; in the simulation the excess falls to $46\%$ of its initial value after $\tau$ and to $2.5\%$ after $5\tau$. A few collisions per atom are enough.
+**Evolution.** The right panel shows a Monte Carlo solution for hard spheres. The two peaks are still visible after one mean free time and have merged after five. The energy of motion along $x$ initially exceeds that along $y$ or $z$; in the simulation the excess falls to $47\%$ of its initial value after $\tau$ and to $2.5\%$ after $5\tau$. A few collisions per atom are enough.
 
 ## Checks
 
@@ -113,4 +113,4 @@ $$
 
 ## Connections
 
-The equation has the [Maxwell-Boltzmann distribution](maxwell-boltzmann-distribution.md) as its equilibrium. The *H-theorem* proves that a uniform gas approaches it. The page *Relaxation time* replaces $C[f]$ by a simple decay towards a local Maxwellian, the model of Bhatnagar, Gross and Krook (1954), and the *BBGKY hierarchy* shows how the equation emerges from the Liouville equation. Solutions close to equilibrium give the *transport coefficients* of gases.
+The equation has the [Maxwell-Boltzmann distribution](maxwell-boltzmann-distribution.md) as its equilibrium. The *H-theorem* shows why a uniform gas approaches it. The page *Relaxation time* replaces $C[f]$ by a simple decay towards a local Maxwellian, the model of Bhatnagar, Gross and Krook (1954), and the *BBGKY hierarchy* shows how the equation emerges from the Liouville equation. Solutions close to equilibrium give the *transport coefficients* of gases.

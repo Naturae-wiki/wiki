@@ -28,7 +28,7 @@ Many Hamiltonians change with time because something outside the system changes:
 
 Carry a glass of water across a room. If you accelerate gently, the surface tilts slightly and stays calm. If you jerk the glass, the water sloshes. What counts as gentle is set by the natural sloshing period: the acceleration must change little during one period.
 
-A quantum system has natural periods too. Two levels with energies $E_m$ and $E_n$ have a relative phase that turns once in a time $h/|E_m-E_n|$. A change of the Hamiltonian feeds a little amplitude from one level to the other at each instant. If the change takes many of these periods, successive contributions arrive with all possible phases and cancel. If it is over within a fraction of a period, they add up. The gap between levels therefore decides what "slow" means, and no speed is slow enough for levels that touch.
+A quantum system has natural periods too. Two levels with energies $E_m$ and $E_n$ have a relative phase that turns once in a time $h/|E_m-E_n|$. A change of the Hamiltonian feeds a little amplitude from one level to the other at each instant. If the change takes many of these periods, successive contributions arrive with all possible phases and cancel. If it is over within a fraction of a period, they add up. The gap between levels therefore decides what "slow" means, and for levels that touch it sets no safe speed at all.
 
 The word is borrowed from thermodynamics but means something different here. It refers to slowness, not to the absence of heat exchange.
 

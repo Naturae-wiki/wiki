@@ -3,22 +3,25 @@
 Left: magnetization against t = 1 - T/T_c on logarithmic axes for mean-field theory, the exact
 square lattice and the simple cubic lattice. Right: local slope of the same data, which tends to
 beta as t -> 0.
-The cubic-lattice points were computed for this figure with the Wolff cluster algorithm, using the
-published critical coupling J/(k_B T_c) = 0.221654626, on periodic lattices of 16^3 (t = 0.2) to
-96^3 (t = 0.005) spins with 1000 to 4000 lattice updates each; statistical errors are below 0.0006.
+The cubic-lattice points are simulated here with the Metropolis algorithm (fixed seed, start from all
+spins up) on periodic lattices of 16^3 to 48^3 spins, using the published critical coupling
+J/(k_B T_c) = 0.221654626. The script prints each magnetization with its statistical error.
 Used by content/statistical-mechanics/critical-phenomena/critical-exponents.md.
 
-Writes a small hand-built SVG (no matplotlib) next to this script.
+Writes a small hand-built SVG (no matplotlib) next to this script; takes about half a minute.
 Run: python figures/statistical-mechanics/critical-phenomena/order-parameter-exponent.py
 """
 from math import log, log10, sinh, sqrt, tanh
 from pathlib import Path
 
+import numpy as np
+
 INK, RED, BLUE, GREEN = "#2b2724", "#8C3B2E", "#2F5D7C", "#5B7F3A"  # as in figures/naturae.py
 W, H = 680, 300
 Y0, Y1 = 250, 24
 TC2 = 2 / log(1 + sqrt(2))
-CUBIC = [(.005, .29594), (.01, .36789), (.02, .45632), (.05, .59944), (.1, .72698), (.2, .85963)]
+K3 = 0.221654626            # J / (k_B T_c) of the simple cubic lattice
+RUNS = [(.01, 48, 10000), (.02, 40, 7000), (.05, 32, 6000), (.1, 24, 5000), (.2, 16, 5000)]  # t, side, sweeps
 T_LO, T_HI = 1e-3, 0.3
 
 
@@ -32,6 +35,29 @@ def mean_field(t):
         mid = (lo + hi) / 2
         lo, hi = (mid, hi) if tanh(mid / (1 - t)) > mid else (lo, mid)
     return lo
+
+
+def cubic(t, side, sweeps, rng):
+    """Mean |magnetization| of side^3 spins at T = (1 - t) T_c, and its statistical error.
+
+    Checkerboard updates: the two sublattices are stored apart, as arrays of side x side x side/2,
+    because all spins of one sublattice can be updated together.
+    """
+    i, j = np.indices((side, side))
+    odd = ((i + j) % 2 == 1)[:, :, None]
+    spins = [np.ones((side, side, side // 2), np.int8) for _ in range(2)]
+    accept = np.exp(-2 * K3 / (1 - t) * np.arange(-6, 7)).astype(np.float32)  # index: s * (sum of neighbours) + 6
+    m = []
+    for n in range(sweeps + sweeps // 10):
+        for c in (0, 1):
+            s, o = spins[c], spins[1 - c]
+            around = (np.roll(o, 1, 0) + np.roll(o, -1, 0) + np.roll(o, 1, 1) + np.roll(o, -1, 1) + o
+                      + np.where(odd ^ (c == 1), np.roll(o, -1, 2), np.roll(o, 1, 2)))
+            s[rng.random(s.shape, dtype=np.float32) < accept[s * around + 6]] *= -1
+        if n >= sweeps // 10:       # the first tenth lets the lattice reach equilibrium
+            m.append(abs(spins[0].mean() + spins[1].mean()) / 2)
+    blocks = np.reshape(m, (20, -1)).mean(1)
+    return float(blocks.mean()), float(blocks.std(ddof=1) / sqrt(20))
 
 
 def slope(f, t):
@@ -59,6 +85,13 @@ def poly(pts, color, dash="", width=2):
 def square_mark(a, b):
     return f'<rect x="{a - 4:.1f}" y="{b - 4:.1f}" width="8" height="8" fill="{GREEN}"/>'
 
+
+rng = np.random.default_rng(1)
+CUBIC = []
+for t, side, sweeps in RUNS:
+    m, err = cubic(t, side, sweeps, rng)
+    CUBIC.append((t, m))
+    print(f"cubic lattice, t = {t}: m = {m:.4f} +- {err:.4f}")
 
 L, R = 56, 402
 ts = [T_LO * (T_HI / T_LO) ** (i / 40) for i in range(41)]

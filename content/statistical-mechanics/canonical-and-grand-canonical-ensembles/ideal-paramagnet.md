@@ -97,7 +97,7 @@ For $J = \tfrac12$ and $g = 2$, $\mu_\text{eff}^2 = 3\mu_\text{B}^2$ and the two
 
 ## Worked example: a copper salt
 
-In copper sulfate pentahydrate each copper ion carries one unpaired electron, which we treat as a spin $\tfrac12$ with $\mu = \mu_\text{B}$. The density is $2286\unit{kg/m^3}$ and the molar mass $249.7\unit{g/mol}$, so $n = 5.51\times10^{27}\unit{m^{-3}}$.
+In copper sulfate pentahydrate each copper ion carries one unpaired electron, which we treat as an independent spin $\tfrac12$ with $\mu = \mu_\text{B}$. In the real salt this is good at room temperature; the figures at one kelvin below describe an ideal salt with the same density of moments. The density is $2286\unit{kg/m^3}$ and the molar mass $249.7\unit{g/mol}$, so $n = 5.51\times10^{27}\unit{m^{-3}}$.
 
 **Room temperature.** At $T = 300\unit K$ and $B = 1.0\unit T$, $x = 0.672/300 = 0.00224$. A fraction $P_+ = 0.5011$ of the moments points along the field: out of a thousand, about one more than half. The Curie constant is $C_\text{Curie} = 0.0432\unit K$ and $\chi = 1.44\times10^{-4}$. The magnetization is $M = 114\unit{A/m}$, compared with $M_\text{s} = 5.11\times10^4\unit{A/m}$.
 
@@ -105,7 +105,7 @@ In copper sulfate pentahydrate each copper ion carries one unpaired electron, wh
 
 **Cooling by demagnetization.** The entropy depends on field and temperature only through $B/T$. At $1.0\unit K$ and $1.0\unit T$ it is $0.510\,k_\text{B}$ per moment. If the crystal is thermally isolated and the field is lowered slowly to $0.25\unit T$, $S$ stays constant, so $B/T$ stays constant and the spins cool to $0.25\unit K$. The occupation of the levels does not change; the spacing between them shrinks.
 
-**Where the ideal model stops.** Neighbouring moments produce fields on each other of order $\mu_0M_\text{s} = 0.064\unit T$. The corresponding temperature is $0.064\times0.672 = 0.04\unit K$. Above about one kelvin the interactions are a small correction. Near $0.04\unit K$ they are not, and they limit the temperature that demagnetization can reach.
+**Where the ideal model stops.** Neighbouring moments produce fields on each other of order $\mu_0M_\text{s} = 0.064\unit T$. The corresponding temperature is $0.064\times0.672 = 0.04\unit K$. Near it this magnetic interaction is no longer a small correction, and it limits the temperature that demagnetization can reach. Neighbouring ions can also be coupled by quantum exchange, which is often stronger. In copper sulfate half of the ions form chains with an exchange energy of about $0.25\unit{meV}$, or $3\unit K$, so the real salt departs from the ideal model already at a few kelvins. Salts used for cooling are chosen with magnetic ions far apart and weakly coupled.
 
 ## Checks
 

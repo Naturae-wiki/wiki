@@ -83,7 +83,7 @@ An electron occupies the ground state of an infinite well of width $L = 1\unit{n
 
 **Off resonance.** At the same time the peak falls to zero for a photon energy that differs from $1.128\unit{eV}$ by $2\pi\hbar/t = 41.4\unit{meV}$. For a difference of $20\unit{meV}$ the formula gives $0.0081$ and the numerical solution $0.0080$.
 
-**A forbidden transition.** The third state is even about the centre, like the first, so $V_{31} = 0$ and the transition $1\to3$ does not occur at first order. It appears at second order, through $1\to2\to3$. Zeros of this kind are called **selection rules**.
+**A forbidden transition.** The third state is even about the centre, like the first, so $V_{31} = 0$ and the transition $1\to3$ does not occur at first order. It appears at second order, mainly through $1\to2\to3$. Zeros of this kind are called **selection rules**.
 
 ![Left: first-order probability of the transition 1 to 2 against photon energy; after 100 fs the peak is four times higher and half as wide as after 50 fs. Right: probability against time. On resonance the first-order parabola leaves the numerical curve after about 300 fs and exceeds 1, while the numerical curve turns back at 1; with 2 meV detuning first order also overestimates the maximum](../../../figures/quantum-mechanics/approximation-methods/driven-transition-probability.svg)
 

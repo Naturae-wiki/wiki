@@ -17,7 +17,7 @@ generated_by: claude-opus-5-6
 reviews: []
 ---
 
-Sometimes the range of a force is much shorter than the wavelength of the particle that feels it. The shape of the potential then hardly matters, and only its total strength does. The delta potential keeps this strength and shrinks the range to a single point. It can be solved in a few lines, has exactly one bound state when it attracts and none when it repels, and shows what happens to a wave function where the potential is infinite.
+Sometimes the range of a force is much shorter than the wavelength of the particle that feels it. The shape of the potential then hardly matters, and only its total strength does. The delta potential keeps this strength and shrinks the range to a single point. It can be solved in a few lines, has exactly one bound state when it attracts and none when it repels, and shows what happens to a wave function at an infinitely sharp spike of the potential.
 
 ## The idea in words
 
