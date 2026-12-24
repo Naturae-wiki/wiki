@@ -38,6 +38,10 @@ v^i = \langle\vec e_i,\vec v\rangle,\qquad \|\vec v\|^2 = \sum_i |v^i|^2 .
 $$
 Any basis can be turned into an orthonormal one by the Gram–Schmidt procedure: subtract from each vector its projections on the previous ones, then normalize.
 
+The figure carries out the procedure in $\mathbb{R}^2$ with the ordinary dot product. Starting from $\vec v_1 = (3,1)$ and $\vec v_2 = (2,2)$, normalizing gives $\vec e_1 = (3,1)/\sqrt{10}$. The projection of $\vec v_2$ on $\vec e_1$ has length $\langle \vec e_1, \vec v_2\rangle = 8/\sqrt{10} \approx 2.53$; removing it leaves $\vec w_2 = (-0.4, 1.2)$, which is orthogonal to $\vec e_1$, and normalizing $\vec w_2$ gives $\vec e_2 \approx (-0.316, 0.949)$.
+
+![Gram–Schmidt in the plane: v1 = (3, 1) is normalized to e1; the projection of v2 = (2, 2) on e1, of length 2.53, is subtracted, leaving w2 = (−0.4, 1.2) at a right angle to e1; normalizing w2 gives e2. Both e1 and e2 end on the unit circle](../../../figures/algebra/linear-algebra/gram-schmidt.svg)
+
 **Example.** In $\mathbb{C}^2$ take $\vec u = (1, i)$ and $\vec v = (1, 2)$. Then $\langle\vec u,\vec v\rangle = \overline{1}\cdot 1 + \overline{i}\cdot 2 = 1 - 2i$, $\|\vec u\|^2 = 1 + 1 = 2$, $\|\vec v\|^2 = 1+4 = 5$. Check Cauchy–Schwarz: $|1-2i| = \sqrt5 \approx 2.236 \le \sqrt{10}\approx 3.162$.
 
 ## Use in physics

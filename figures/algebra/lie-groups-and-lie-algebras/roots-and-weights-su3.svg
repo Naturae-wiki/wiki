@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 320" width="660" height="320" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<path d="M94 160H406M250 22V298" stroke="#2b2724" stroke-width="0.8" fill="none"/>
+<polygon points="190,264 310,264 370,160 310,56 190,56 130,160" fill="none" stroke="#2b2724" stroke-dasharray="2 4"/>
+<path d="M250 160L359 160" stroke="#2b2724" stroke-width="1.2"/><polygon points="370,160 359,165 359,155" fill="#2b2724"/>
+<path d="M250 160L305 66" stroke="#2b2724" stroke-width="3"/><polygon points="310,56 309,68 300,63" fill="#2b2724"/>
+<path d="M250 160L141 160" stroke="#2b2724" stroke-width="1.2"/><polygon points="130,160 141,155 141,165" fill="#2b2724"/>
+<path d="M250 160L195 66" stroke="#2b2724" stroke-width="1.2"/><polygon points="190,56 200,63 191,68" fill="#2b2724"/>
+<path d="M250 160L195 254" stroke="#2b2724" stroke-width="1.2"/><polygon points="190,264 191,252 200,257" fill="#2b2724"/>
+<path d="M250 160L305 254" stroke="#2b2724" stroke-width="3"/><polygon points="310,264 300,257 309,252" fill="#2b2724"/>
+<polygon points="310,125 190,125 250,229" fill="none" stroke="#8C3B2E" stroke-width="2"/>
+<polygon points="190,195 310,195 250,91" fill="none" stroke="#2F5D7C" stroke-width="2" stroke-dasharray="7 4"/>
+<circle cx="310" cy="125" r="6" fill="#8C3B2E"/>
+<text x="320" y="117" fill="#8C3B2E" font-style="italic" text-anchor="start">u</text>
+<circle cx="190" cy="125" r="6" fill="#8C3B2E"/>
+<text x="180" y="117" fill="#8C3B2E" font-style="italic" text-anchor="end">d</text>
+<circle cx="250" cy="229" r="6" fill="#8C3B2E"/>
+<text x="260" y="245" fill="#8C3B2E" font-style="italic" text-anchor="start">s</text>
+<rect x="185" y="190" width="10" height="10" fill="#2F5D7C"/>
+<text x="180" y="211" fill="#2F5D7C" font-style="italic" text-anchor="end">ū</text>
+<rect x="305" y="190" width="10" height="10" fill="#2F5D7C"/>
+<text x="320" y="211" fill="#2F5D7C" font-style="italic" text-anchor="start">d̄</text>
+<rect x="245" y="86" width="10" height="10" fill="#2F5D7C"/>
+<text x="260" y="83" fill="#2F5D7C" font-style="italic" text-anchor="start">s̄</text>
+<text x="318" y="52">α₁</text>
+<text x="318" y="278">α₂</text>
+<text x="412" y="164" font-style="italic">T₃</text>
+<text x="256" y="26" font-style="italic">T₈</text>
+<path d="M370 160v5M130 160v5" stroke="#2b2724"/>
+<text x="374" y="177">1</text><text x="126" y="177" text-anchor="end">−1</text>
+<path d="M450 60h28" stroke="#2b2724" stroke-width="3"/><text x="486" y="64">simple roots</text>
+<path d="M450 84h28" stroke="#2b2724" stroke-width="1.2"/><text x="486" y="88">other roots</text>
+<circle cx="464" cy="108" r="6" fill="#8C3B2E"/><text x="486" y="112">quarks, 3</text>
+<rect x="459" y="127" width="10" height="10" fill="#2F5D7C"/><text x="486" y="136">antiquarks, 3̄</text>
+<text x="450" y="176">all roots have length 1</text>
+<text x="450" y="194">angle α₁ to α₂: 120°</text>
+<text x="450" y="212">α₁ + α₂ = (1, 0) = <tspan font-style="italic">u</tspan> − <tspan font-style="italic">d</tspan></text>
+</svg>
