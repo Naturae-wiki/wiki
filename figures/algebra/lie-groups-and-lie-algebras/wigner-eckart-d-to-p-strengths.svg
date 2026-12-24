@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 300" width="660" height="300" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<g stroke="#2b2724" stroke-width="3">
+<path d="M96 62h52"/>
+<path d="M200 62h52"/>
+<path d="M304 62h52"/>
+<path d="M408 62h52"/>
+<path d="M512 62h52"/>
+<path d="M200 232h52"/>
+<path d="M304 232h52"/>
+<path d="M408 232h52"/>
+</g>
+<path d="M130 64L218 230" stroke="#2F5D7C" stroke-width="6" stroke-dasharray="8 4"/>
+<path d="M226 64L226 230" stroke="#2b2724" stroke-width="3"/>
+<path d="M234 64L322 230" stroke="#2F5D7C" stroke-width="3" stroke-dasharray="8 4"/>
+<path d="M322 64L234 230" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="2 3"/>
+<path d="M330 64L330 230" stroke="#2b2724" stroke-width="4"/>
+<path d="M338 64L426 230" stroke="#2F5D7C" stroke-width="2" stroke-dasharray="8 4"/>
+<path d="M426 64L338 230" stroke="#8C3B2E" stroke-width="3" stroke-dasharray="2 3"/>
+<path d="M434 64L434 230" stroke="#2b2724" stroke-width="3"/>
+<path d="M530 64L442 230" stroke="#8C3B2E" stroke-width="6" stroke-dasharray="2 3"/>
+<rect x="135" y="95" width="34" height="16" fill="white"/>
+<text x="152" y="108" fill="#2F5D7C" text-anchor="middle">3/5</text>
+<rect x="209" y="138" width="34" height="16" fill="white"/>
+<text x="226" y="151" fill="#2b2724" text-anchor="middle">3/10</text>
+<rect x="239" y="95" width="34" height="16" fill="white"/>
+<text x="256" y="108" fill="#2F5D7C" text-anchor="middle">3/10</text>
+<rect x="239" y="181" width="34" height="16" fill="white"/>
+<text x="256" y="194" fill="#8C3B2E" text-anchor="middle">1/10</text>
+<rect x="313" y="138" width="34" height="16" fill="white"/>
+<text x="330" y="151" fill="#2b2724" text-anchor="middle">2/5</text>
+<rect x="343" y="95" width="34" height="16" fill="white"/>
+<text x="360" y="108" fill="#2F5D7C" text-anchor="middle">1/10</text>
+<rect x="343" y="181" width="34" height="16" fill="white"/>
+<text x="360" y="194" fill="#8C3B2E" text-anchor="middle">3/10</text>
+<rect x="417" y="138" width="34" height="16" fill="white"/>
+<text x="434" y="151" fill="#2b2724" text-anchor="middle">3/10</text>
+<rect x="447" y="181" width="34" height="16" fill="white"/>
+<text x="464" y="194" fill="#8C3B2E" text-anchor="middle">3/5</text>
+<g text-anchor="middle">
+<text x="116" y="36" text-anchor="end" font-style="italic">m</text><text x="120" y="36" text-anchor="start">= −2</text>
+<text x="122" y="52" font-size="10">total 3/5</text>
+<text x="220" y="36" text-anchor="end" font-style="italic">m</text><text x="224" y="36" text-anchor="start">= −1</text>
+<text x="226" y="52" font-size="10">total 3/5</text>
+<text x="324" y="36" text-anchor="end" font-style="italic">m</text><text x="328" y="36" text-anchor="start">= 0</text>
+<text x="330" y="52" font-size="10">total 3/5</text>
+<text x="428" y="36" text-anchor="end" font-style="italic">m</text><text x="432" y="36" text-anchor="start">= 1</text>
+<text x="434" y="52" font-size="10">total 3/5</text>
+<text x="532" y="36" text-anchor="end" font-style="italic">m</text><text x="536" y="36" text-anchor="start">= 2</text>
+<text x="538" y="52" font-size="10">total 3/5</text>
+<text x="220" y="252" text-anchor="end" font-style="italic">m′</text><text x="224" y="252" text-anchor="start">= −1</text>
+<text x="226" y="266" font-size="10">total 1</text>
+<text x="324" y="252" text-anchor="end" font-style="italic">m′</text><text x="328" y="252" text-anchor="start">= 0</text>
+<text x="330" y="266" font-size="10">total 1</text>
+<text x="428" y="252" text-anchor="end" font-style="italic">m′</text><text x="432" y="252" text-anchor="start">= 1</text>
+<text x="434" y="266" font-size="10">total 1</text>
+</g>
+<text x="14" y="66"><tspan font-style="italic">d</tspan>, <tspan font-style="italic">l</tspan> = 2</text>
+<text x="14" y="236"><tspan font-style="italic">p</tspan>, <tspan font-style="italic">l</tspan> = 1</text>
+<path d="M120 288h34" stroke="#2b2724" stroke-width="3"/>
+<text x="162" y="292">Δm = 0 (q = 0)</text>
+<path d="M270 288h34" stroke="#2F5D7C" stroke-width="3" stroke-dasharray="8 4"/>
+<text x="312" y="292">Δm = +1</text>
+<path d="M420 288h34" stroke="#8C3B2E" stroke-width="3" stroke-dasharray="2 3"/>
+<text x="462" y="292">Δm = −1</text>
+</svg>
