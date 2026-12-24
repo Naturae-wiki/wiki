@@ -1,0 +1,166 @@
+area: evolutionary-biology
+title: "Evolutionary biology"
+sections:
+  - id: evolutionary-biology/mechanisms-of-evolution
+    title: "Mechanisms of evolution"
+    pages:
+      - id: evolutionary-biology/mechanisms-of-evolution/evidence-for-evolution
+        title: "Evidence for evolution"
+        summary: "Independent lines of evidence for common descent: fossils, anatomy, distribution, DNA and changes observed directly."
+        prerequisites: [anatomy/body-organization/levels-of-organization]
+      - id: evolutionary-biology/mechanisms-of-evolution/natural-selection
+        title: "Natural selection"
+        summary: "Variation, inheritance and unequal reproduction are enough to change a population: the logic of the argument and measured examples."
+        prerequisites: [evolutionary-biology/mechanisms-of-evolution/evidence-for-evolution]
+      - id: evolutionary-biology/mechanisms-of-evolution/fitness-and-adaptation
+        title: "Fitness and adaptation"
+        summary: "How fitness is defined and measured, what counts as an adaptation, and why organisms are not perfectly adapted."
+        prerequisites: [evolutionary-biology/mechanisms-of-evolution/natural-selection]
+      - id: evolutionary-biology/mechanisms-of-evolution/modes-of-selection
+        title: "Modes of selection"
+        summary: "Directional, stabilising and disruptive selection, their effect on the mean and variance of a trait, and frequency-dependent selection."
+        prerequisites: [evolutionary-biology/mechanisms-of-evolution/fitness-and-adaptation, probability-and-statistics/probability/gaussian-distribution]
+      - id: evolutionary-biology/mechanisms-of-evolution/sexual-selection
+        title: "Sexual selection"
+        summary: "Competition for mates and choice of mates, why costly ornaments can evolve, and what sets the difference between the sexes."
+        prerequisites: [evolutionary-biology/mechanisms-of-evolution/fitness-and-adaptation]
+      - id: evolutionary-biology/mechanisms-of-evolution/kin-selection
+        title: "Kin selection"
+        summary: "Why helping relatives can be favoured: relatedness, Hamilton's rule with its derivation, and social insects."
+        prerequisites: [evolutionary-biology/mechanisms-of-evolution/fitness-and-adaptation, genetics/classical-genetics/mendels-law-of-segregation]
+      - id: evolutionary-biology/mechanisms-of-evolution/evolutionary-game-theory
+        title: "Evolutionary game theory"
+        summary: "Strategies whose success depends on what others do: the hawk–dove game, evolutionarily stable strategies and replicator dynamics."
+        prerequisites: [evolutionary-biology/mechanisms-of-evolution/modes-of-selection, differential-equations/ordinary-differential-equations/stability-of-ode-solutions]
+      - id: evolutionary-biology/mechanisms-of-evolution/coevolution
+        title: "Coevolution"
+        summary: "Species that shape each other's evolution, from arms races between predators and prey to pollination, and the Red Queen."
+        prerequisites: [evolutionary-biology/mechanisms-of-evolution/natural-selection]
+      - id: evolutionary-biology/mechanisms-of-evolution/evolution-of-sex
+        title: "Evolution of sex"
+        summary: "The twofold cost of sexual reproduction and the advantages of recombination that may repay it."
+        prerequisites: [evolutionary-biology/mechanisms-of-evolution/fitness-and-adaptation, cell-biology/cell-division/meiosis]
+
+  - id: evolutionary-biology/population-genetics
+    title: "Population genetics"
+    pages:
+      - id: evolutionary-biology/population-genetics/hardy-weinberg-equilibrium
+        title: "Hardy–Weinberg equilibrium"
+        summary: "The genotype frequencies reached after one generation of random mating, the assumptions behind them, and tests of departure."
+        prerequisites: [genetics/classical-genetics/mendels-law-of-segregation]
+      - id: evolutionary-biology/population-genetics/selection-at-one-locus
+        title: "Selection at one locus"
+        summary: "The recursion for allele frequency under selection, the time an allele takes to spread, and balance by heterozygote advantage."
+        prerequisites: [evolutionary-biology/population-genetics/hardy-weinberg-equilibrium, evolutionary-biology/mechanisms-of-evolution/fitness-and-adaptation]
+      - id: evolutionary-biology/population-genetics/genetic-drift
+        title: "Genetic drift"
+        summary: "Random change of allele frequencies in finite populations: the Wright–Fisher model, loss of variation, effective size and bottlenecks."
+        prerequisites: [evolutionary-biology/population-genetics/hardy-weinberg-equilibrium, probability-and-statistics/probability/binomial-and-poisson-distributions, probability-and-statistics/stochastic-processes/markov-chains]
+      - id: evolutionary-biology/population-genetics/mutation-selection-balance
+        title: "Mutation–selection balance"
+        summary: "Why harmful alleles persist at low frequency: the balance between new mutations and their removal, and the mutation load."
+        prerequisites: [evolutionary-biology/population-genetics/selection-at-one-locus, genetics/mutation-and-repair/mutation-rate]
+      - id: evolutionary-biology/population-genetics/gene-flow-and-population-structure
+        title: "Gene flow and population structure"
+        summary: "Migration that makes populations alike, the island model, and the fixation index that measures how different they are."
+        prerequisites: [evolutionary-biology/population-genetics/genetic-drift]
+      - id: evolutionary-biology/population-genetics/inbreeding
+        title: "Inbreeding"
+        summary: "Mating between relatives, the inbreeding coefficient computed from pedigrees, the excess of homozygotes, and inbreeding depression."
+        prerequisites: [evolutionary-biology/population-genetics/hardy-weinberg-equilibrium]
+      - id: evolutionary-biology/population-genetics/linkage-disequilibrium
+        title: "Linkage disequilibrium"
+        summary: "Alleles at different loci that occur together more often than chance, how recombination breaks the association, and selective sweeps."
+        prerequisites: [evolutionary-biology/population-genetics/hardy-weinberg-equilibrium, genetics/classical-genetics/linkage-and-recombination]
+      - id: evolutionary-biology/population-genetics/neutral-theory
+        title: "Neutral theory of molecular evolution"
+        summary: "Why the rate of neutral substitution equals the mutation rate whatever the population size, and how to test for selection against it."
+        prerequisites: [evolutionary-biology/population-genetics/genetic-drift, genetics/mutation-and-repair/mutation-rate]
+      - id: evolutionary-biology/population-genetics/coalescent-theory
+        title: "Coalescent theory"
+        summary: "Tracing the copies of a gene back to their common ancestor, expected times, and what a sample tells about past population size."
+        prerequisites: [evolutionary-biology/population-genetics/genetic-drift]
+
+  - id: evolutionary-biology/speciation-and-phylogeny
+    title: "Speciation and phylogeny"
+    pages:
+      - id: evolutionary-biology/speciation-and-phylogeny/species-concepts
+        title: "Species concepts"
+        summary: "What biologists mean by a species: biological, morphological and phylogenetic definitions, and the cases each handles badly."
+        prerequisites: [evolutionary-biology/mechanisms-of-evolution/evidence-for-evolution]
+      - id: evolutionary-biology/speciation-and-phylogeny/reproductive-isolation
+        title: "Reproductive isolation"
+        summary: "The barriers before and after fertilisation that keep species apart, and how incompatibilities between genes can accumulate."
+        prerequisites: [evolutionary-biology/speciation-and-phylogeny/species-concepts, evolutionary-biology/mechanisms-of-evolution/natural-selection]
+      - id: evolutionary-biology/speciation-and-phylogeny/speciation
+        title: "Speciation"
+        summary: "How one species becomes two, with and without geographic separation, hybrid zones, and speciation by polyploidy in plants."
+        prerequisites: [evolutionary-biology/speciation-and-phylogeny/reproductive-isolation, evolutionary-biology/population-genetics/gene-flow-and-population-structure, genetics/mutation-and-repair/aneuploidy-and-polyploidy]
+      - id: evolutionary-biology/speciation-and-phylogeny/adaptive-radiation
+        title: "Adaptive radiation"
+        summary: "The rapid split of one lineage into many with different ways of life, with island finches, cichlid fish and other examples."
+        prerequisites: [evolutionary-biology/speciation-and-phylogeny/speciation]
+      - id: evolutionary-biology/speciation-and-phylogeny/biological-classification
+        title: "Biological classification"
+        summary: "Names and ranks from Linnaeus to modern taxonomy, and the change to groups defined by common descent."
+        prerequisites: [evolutionary-biology/mechanisms-of-evolution/evidence-for-evolution]
+      - id: evolutionary-biology/speciation-and-phylogeny/phylogenetic-trees
+        title: "Phylogenetic trees"
+        summary: "How to read a tree of descent: nodes, sister groups, monophyly, homology and shared derived characters."
+        prerequisites: [evolutionary-biology/speciation-and-phylogeny/biological-classification]
+      - id: evolutionary-biology/speciation-and-phylogeny/phylogenetic-inference
+        title: "Phylogenetic inference"
+        summary: "Building trees from sequences: distances corrected for repeated changes, parsimony, likelihood and support for branches."
+        prerequisites: [evolutionary-biology/speciation-and-phylogeny/phylogenetic-trees, genetics/mutation-and-repair/point-mutations, probability-and-statistics/stochastic-processes/markov-chains]
+      - id: evolutionary-biology/speciation-and-phylogeny/molecular-clock
+        title: "Molecular clock"
+        summary: "Dating splits between lineages from the number of sequence differences, the calibration with fossils, and why the clock runs unevenly."
+        prerequisites: [evolutionary-biology/population-genetics/neutral-theory, evolutionary-biology/speciation-and-phylogeny/phylogenetic-trees]
+      - id: evolutionary-biology/speciation-and-phylogeny/convergent-evolution
+        title: "Convergent evolution"
+        summary: "Similar solutions reached independently by distant lineages, and how to tell them from similarity by descent."
+        prerequisites: [evolutionary-biology/speciation-and-phylogeny/phylogenetic-trees, evolutionary-biology/mechanisms-of-evolution/natural-selection]
+
+  - id: evolutionary-biology/history-of-life
+    title: "History of life"
+    pages:
+      - id: evolutionary-biology/history-of-life/geological-time-scale
+        title: "Geological time scale"
+        summary: "How rocks are ordered and dated, the eons, eras and periods, and the depth of time in which life evolved."
+        prerequisites: [nuclear-physics/decays/radioactive-decay-law]
+      - id: evolutionary-biology/history-of-life/fossils-and-taphonomy
+        title: "Fossils and taphonomy"
+        summary: "How remains become fossils, which organisms and places are favoured, and the biases this leaves in the record."
+        prerequisites: [evolutionary-biology/history-of-life/geological-time-scale]
+      - id: evolutionary-biology/history-of-life/origin-of-life
+        title: "Origin of life"
+        summary: "What is known and what is not about the step from chemistry to the first cells: early evidence, building blocks and the RNA world."
+        prerequisites: [evolutionary-biology/history-of-life/geological-time-scale, genetics/genes-and-genomes/dna-as-the-genetic-material]
+      - id: evolutionary-biology/history-of-life/great-oxidation-event
+        title: "Great Oxidation Event"
+        summary: "The rise of oxygen in the atmosphere about 2.4 billion years ago, its evidence in rocks, and its consequences for life."
+        prerequisites: [evolutionary-biology/history-of-life/geological-time-scale]
+      - id: evolutionary-biology/history-of-life/origin-of-eukaryotes
+        title: "Origin of eukaryotes"
+        summary: "The merger of an archaeal host with a bacterium that became the mitochondrion, and the later origin of plastids."
+        prerequisites: [cell-biology/organelles-and-compartments/mitochondria, cell-biology/organelles-and-compartments/chloroplasts-and-plastids, evolutionary-biology/speciation-and-phylogeny/phylogenetic-trees]
+      - id: evolutionary-biology/history-of-life/cambrian-explosion
+        title: "Cambrian explosion"
+        summary: "The appearance of most animal groups in the fossil record within a few tens of millions of years, and the proposed causes."
+        prerequisites: [evolutionary-biology/history-of-life/fossils-and-taphonomy, evolutionary-biology/speciation-and-phylogeny/phylogenetic-trees]
+      - id: evolutionary-biology/history-of-life/colonisation-of-land
+        title: "Colonisation of land"
+        summary: "How plants, arthropods and vertebrates solved the problems of life out of water, and how they changed the land."
+        prerequisites: [evolutionary-biology/history-of-life/fossils-and-taphonomy]
+      - id: evolutionary-biology/history-of-life/mass-extinctions
+        title: "Mass extinctions"
+        summary: "The five great losses of diversity in the fossil record, the evidence for their causes, and the recovery that followed."
+        prerequisites: [evolutionary-biology/history-of-life/fossils-and-taphonomy]
+      - id: evolutionary-biology/history-of-life/dinosaurs-and-the-origin-of-birds
+        title: "Dinosaurs and the origin of birds"
+        summary: "What defines dinosaurs, their main groups, and the fossils that link feathered theropods to living birds."
+        prerequisites: [evolutionary-biology/history-of-life/fossils-and-taphonomy, evolutionary-biology/speciation-and-phylogeny/phylogenetic-trees]
+      - id: evolutionary-biology/history-of-life/human-evolution
+        title: "Human evolution"
+        summary: "The lineage that leads to our species, from early hominins to the spread out of Africa and the mixing with Neanderthals."
+        prerequisites: [evolutionary-biology/history-of-life/fossils-and-taphonomy, evolutionary-biology/speciation-and-phylogeny/phylogenetic-trees]

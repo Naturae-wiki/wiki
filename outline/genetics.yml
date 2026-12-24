@@ -1,0 +1,166 @@
+area: genetics
+title: "Genetics"
+sections:
+  - id: genetics/classical-genetics
+    title: "Classical genetics"
+    pages:
+      - id: genetics/classical-genetics/mendels-law-of-segregation
+        title: "Mendel's law of segregation"
+        summary: "The two alleles of a gene separate into different gametes: monohybrid and test crosses and the three-to-one ratio."
+        prerequisites: [probability-and-statistics/probability/probability-axioms]
+      - id: genetics/classical-genetics/mendels-law-of-independent-assortment
+        title: "Mendel's law of independent assortment"
+        summary: "Genes on different chromosomes are inherited independently: the dihybrid cross, the nine-three-three-one ratio and its limits."
+        prerequisites: [genetics/classical-genetics/mendels-law-of-segregation]
+      - id: genetics/classical-genetics/chi-squared-test-of-genetic-ratios
+        title: "Chi-squared test of genetic ratios"
+        summary: "How to decide whether counts of offspring agree with an expected ratio, with degrees of freedom, p-values and their common misreadings."
+        prerequisites: [genetics/classical-genetics/mendels-law-of-independent-assortment, probability-and-statistics/statistics/chi-squared-and-student-t-distributions]
+      - id: genetics/classical-genetics/dominance-and-multiple-alleles
+        title: "Dominance and multiple alleles"
+        summary: "Complete, incomplete and codominance, genes with more than two alleles, and lethal alleles that distort ratios."
+        prerequisites: [genetics/classical-genetics/mendels-law-of-segregation]
+      - id: genetics/classical-genetics/gene-interaction-and-epistasis
+        title: "Gene interaction and epistasis"
+        summary: "When two genes affect one trait: modified dihybrid ratios, what they say about pathways, and pleiotropy."
+        prerequisites: [genetics/classical-genetics/mendels-law-of-independent-assortment, genetics/classical-genetics/dominance-and-multiple-alleles]
+      - id: genetics/classical-genetics/sex-chromosomes-and-sex-linkage
+        title: "Sex chromosomes and sex linkage"
+        summary: "Genes on the X chromosome and their inheritance, other systems of sex determination, and dosage compensation."
+        prerequisites: [genetics/classical-genetics/mendels-law-of-segregation, cell-biology/cell-division/meiosis]
+      - id: genetics/classical-genetics/pedigree-analysis
+        title: "Pedigree analysis"
+        summary: "Reading a family tree to infer how a trait is inherited, and computing the probability that a relative carries an allele."
+        prerequisites: [genetics/classical-genetics/dominance-and-multiple-alleles, genetics/classical-genetics/sex-chromosomes-and-sex-linkage]
+      - id: genetics/classical-genetics/linkage-and-recombination
+        title: "Linkage and recombination"
+        summary: "Genes on the same chromosome tend to travel together; crossing over separates them at a rate that measures their distance."
+        prerequisites: [genetics/classical-genetics/mendels-law-of-independent-assortment, cell-biology/cell-division/meiosis]
+      - id: genetics/classical-genetics/genetic-maps
+        title: "Genetic maps"
+        summary: "Ordering genes from recombination frequencies: three-point crosses, interference, and mapping functions that correct for hidden crossovers."
+        prerequisites: [genetics/classical-genetics/linkage-and-recombination, probability-and-statistics/probability/binomial-and-poisson-distributions]
+      - id: genetics/classical-genetics/extranuclear-inheritance
+        title: "Extranuclear inheritance"
+        summary: "Traits carried by the DNA of mitochondria and chloroplasts, inherited mostly from one parent, and the sorting of mixed populations of organelles."
+        prerequisites: [cell-biology/organelles-and-compartments/mitochondria, cell-biology/organelles-and-compartments/chloroplasts-and-plastids, genetics/classical-genetics/mendels-law-of-segregation]
+
+  - id: genetics/quantitative-genetics
+    title: "Quantitative genetics"
+    pages:
+      - id: genetics/quantitative-genetics/polygenic-traits
+        title: "Polygenic traits"
+        summary: "How many genes of small effect and the environment add up to a continuous, bell-shaped trait."
+        prerequisites: [genetics/classical-genetics/mendels-law-of-independent-assortment, probability-and-statistics/probability/central-limit-theorem]
+      - id: genetics/quantitative-genetics/heritability
+        title: "Heritability"
+        summary: "The share of the variation of a trait in a population that is due to genetic variation, how it is estimated, and what it does not mean."
+        prerequisites: [genetics/quantitative-genetics/polygenic-traits]
+      - id: genetics/quantitative-genetics/breeders-equation
+        title: "Breeder's equation"
+        summary: "The response of a trait to selection as heritability times the selection differential, with its derivation and limits."
+        prerequisites: [genetics/quantitative-genetics/heritability]
+      - id: genetics/quantitative-genetics/genome-wide-association-studies
+        title: "Genome-wide association studies"
+        summary: "Searching the whole genome for variants associated with a trait: the test, the threshold for many tests, and the traps of population structure."
+        prerequisites: [genetics/quantitative-genetics/polygenic-traits, evolutionary-biology/population-genetics/linkage-disequilibrium, genetics/classical-genetics/chi-squared-test-of-genetic-ratios]
+
+  - id: genetics/genes-and-genomes
+    title: "Genes and genomes"
+    pages:
+      - id: genetics/genes-and-genomes/dna-as-the-genetic-material
+        title: "DNA as the genetic material"
+        summary: "The experiments that showed that genes are made of DNA, and how the double helix explained copying and mutation."
+        prerequisites: [cell-biology/cell-division/chromosomes-and-chromatin]
+      - id: genetics/genes-and-genomes/gene-structure
+        title: "Gene structure"
+        summary: "Exons, introns, promoters, enhancers and untranslated regions: what a gene looks like in eukaryotes and in bacteria."
+        prerequisites: [genetics/genes-and-genomes/dna-as-the-genetic-material]
+      - id: genetics/genes-and-genomes/rna-splicing
+        title: "RNA splicing"
+        summary: "How introns are cut out of messenger RNA precursors, and how alternative splicing makes several proteins from one gene."
+        prerequisites: [genetics/genes-and-genomes/gene-structure, biochemistry/molecular-genetics/transcription]
+      - id: genetics/genes-and-genomes/non-coding-rna
+        title: "Non-coding RNA"
+        summary: "RNA molecules that work without being translated, from ribosomal RNA to the microRNAs that silence messengers."
+        prerequisites: [genetics/genes-and-genomes/gene-structure, biochemistry/molecular-genetics/genetic-code-and-translation]
+      - id: genetics/genes-and-genomes/genome-size-and-composition
+        title: "Genome size and composition"
+        summary: "What genomes contain, why their size does not follow the complexity of the organism, and the share of repeated sequences."
+        prerequisites: [genetics/genes-and-genomes/gene-structure]
+      - id: genetics/genes-and-genomes/transposable-elements
+        title: "Transposable elements"
+        summary: "DNA sequences that move or copy themselves within a genome, how they do it, and what they have done to genomes."
+        prerequisites: [genetics/genes-and-genomes/genome-size-and-composition]
+
+  - id: genetics/mutation-and-repair
+    title: "Mutation and repair"
+    pages:
+      - id: genetics/mutation-and-repair/point-mutations
+        title: "Point mutations"
+        summary: "Changes of one or a few bases: transitions and transversions, silent, missense, nonsense and frameshift, and their effects on the protein."
+        prerequisites: [genetics/genes-and-genomes/gene-structure, biochemistry/molecular-genetics/genetic-code-and-translation]
+      - id: genetics/mutation-and-repair/mutation-rate
+        title: "Mutation rate"
+        summary: "How often new mutations arise, per base and per generation, and how the rate is measured with sequenced families."
+        prerequisites: [genetics/genes-and-genomes/dna-as-the-genetic-material, probability-and-statistics/probability/binomial-and-poisson-distributions]
+      - id: genetics/mutation-and-repair/luria-delbruck-experiment
+        title: "Luria–Delbrück experiment"
+        summary: "The fluctuation test that showed that mutations arise before selection acts, read from the variance between parallel cultures."
+        prerequisites: [genetics/mutation-and-repair/mutation-rate]
+      - id: genetics/mutation-and-repair/dna-repair
+        title: "DNA repair"
+        summary: "The pathways that correct mismatches, damaged bases and broken strands before they become mutations."
+        prerequisites: [genetics/genes-and-genomes/dna-as-the-genetic-material, biochemistry/molecular-genetics/dna-replication]
+      - id: genetics/mutation-and-repair/chromosomal-rearrangements
+        title: "Chromosomal rearrangements"
+        summary: "Deletions, duplications, inversions and translocations: how they pair in meiosis and why they reduce fertility."
+        prerequisites: [cell-biology/cell-division/meiosis, genetics/classical-genetics/linkage-and-recombination]
+      - id: genetics/mutation-and-repair/aneuploidy-and-polyploidy
+        title: "Aneuploidy and polyploidy"
+        summary: "Missing or extra chromosomes and whole extra sets: how they arise, why the first is usually harmful and the second common in plants."
+        prerequisites: [cell-biology/cell-division/meiosis]
+
+  - id: genetics/gene-regulation-and-epigenetics
+    title: "Gene regulation and epigenetics"
+    pages:
+      - id: genetics/gene-regulation-and-epigenetics/transcription-factors-and-enhancers
+        title: "Transcription factors and enhancers"
+        summary: "How proteins that bind DNA switch genes on at a distance, and how combinations of them give each cell type its own pattern."
+        prerequisites: [genetics/genes-and-genomes/gene-structure, biochemistry/molecular-genetics/regulation-of-gene-expression]
+      - id: genetics/gene-regulation-and-epigenetics/dna-methylation
+        title: "DNA methylation"
+        summary: "The marking of cytosines in DNA, how the pattern is copied at each division, and its link with silent genes."
+        prerequisites: [cell-biology/cell-division/chromosomes-and-chromatin, genetics/genes-and-genomes/gene-structure]
+      - id: genetics/gene-regulation-and-epigenetics/histone-modifications
+        title: "Histone modifications"
+        summary: "Chemical marks on histone tails, the proteins that write, read and erase them, and open and closed chromatin."
+        prerequisites: [cell-biology/cell-division/chromosomes-and-chromatin, genetics/genes-and-genomes/gene-structure]
+      - id: genetics/gene-regulation-and-epigenetics/genomic-imprinting
+        title: "Genomic imprinting"
+        summary: "Genes expressed only from the copy of one parent, the methylation that marks them, and why imprinting may have evolved."
+        prerequisites: [genetics/gene-regulation-and-epigenetics/dna-methylation, genetics/classical-genetics/mendels-law-of-segregation]
+      - id: genetics/gene-regulation-and-epigenetics/x-chromosome-inactivation
+        title: "X-chromosome inactivation"
+        summary: "The silencing of one X chromosome in the cells of female mammals, and the mosaic it leaves."
+        prerequisites: [genetics/classical-genetics/sex-chromosomes-and-sex-linkage, genetics/gene-regulation-and-epigenetics/dna-methylation, genetics/gene-regulation-and-epigenetics/histone-modifications]
+
+  - id: genetics/genetic-methods
+    title: "Genetic methods"
+    pages:
+      - id: genetics/genetic-methods/dna-sequencing
+        title: "DNA sequencing"
+        summary: "Reading the order of bases by chain termination, by synthesis on millions of clusters and from single molecules, with their error rates and coverage."
+        prerequisites: [genetics/genes-and-genomes/dna-as-the-genetic-material, probability-and-statistics/probability/binomial-and-poisson-distributions]
+      - id: genetics/genetic-methods/genome-assembly
+        title: "Genome assembly"
+        summary: "Joining short and long reads into chromosomes: coverage, overlaps, repeats, and the statistics that describe the result."
+        prerequisites: [genetics/genetic-methods/dna-sequencing, genetics/genes-and-genomes/genome-size-and-composition]
+      - id: genetics/genetic-methods/sequence-alignment
+        title: "Sequence alignment"
+        summary: "Comparing two sequences by dynamic programming, scoring matches and gaps, and telling a real similarity from chance."
+        prerequisites: [genetics/mutation-and-repair/point-mutations]
+      - id: genetics/genetic-methods/gene-expression-profiling
+        title: "Gene expression profiling"
+        summary: "Measuring which genes are active by counting messenger RNA, from whole tissues to single cells, and how the counts are normalised."
+        prerequisites: [genetics/genetic-methods/dna-sequencing, genetics/gene-regulation-and-epigenetics/transcription-factors-and-enhancers]

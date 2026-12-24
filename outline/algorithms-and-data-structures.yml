@@ -79,6 +79,22 @@ sections:
         title: "Bloom filters"
         summary: "A compact set that may give false positives but no false negatives, and how to choose its size."
         prerequisites: [algorithms-and-data-structures/data-structures/hash-tables]
+      - id: algorithms-and-data-structures/data-structures/skip-lists
+        title: "Skip lists"
+        summary: "Linked lists with random express lanes, which search in logarithmic expected time without rebalancing."
+        prerequisites: [algorithms-and-data-structures/data-structures/arrays-and-linked-lists, algorithms-and-data-structures/design-techniques/randomised-algorithms]
+      - id: algorithms-and-data-structures/data-structures/fenwick-and-segment-trees
+        title: "Fenwick trees and segment trees"
+        summary: "Answering range queries on an array that keeps changing, in logarithmic time."
+        prerequisites: [discrete-mathematics/graph-theory/trees, computer-architecture/digital-logic/binary-and-hexadecimal-numbers, algorithms-and-data-structures/foundations/divide-and-conquer-and-the-master-theorem]
+      - id: algorithms-and-data-structures/data-structures/suffix-arrays
+        title: "Suffix arrays"
+        summary: "All suffixes of a text in sorted order, an index that finds any substring by binary search."
+        prerequisites: [algorithms-and-data-structures/design-techniques/string-matching, algorithms-and-data-structures/searching-and-sorting/binary-search, algorithms-and-data-structures/searching-and-sorting/counting-sort-and-radix-sort]
+      - id: algorithms-and-data-structures/data-structures/sketches-for-data-streams
+        title: "Sketches for data streams"
+        summary: "Counting distinct or frequent items in a stream with a tiny, approximate memory."
+        prerequisites: [algorithms-and-data-structures/data-structures/bloom-filters, probability-and-statistics/probability/expectation-and-variance]
   - id: algorithms-and-data-structures/searching-and-sorting
     title: "Searching and sorting"
     pages:
@@ -157,6 +173,18 @@ sections:
         title: "A* search"
         summary: "Shortest path search guided by an estimate of the remaining distance, exact when the estimate never exceeds it."
         prerequisites: [algorithms-and-data-structures/graph-algorithms/dijkstra-algorithm]
+      - id: algorithms-and-data-structures/graph-algorithms/bridges-and-articulation-points
+        title: "Bridges and articulation points"
+        summary: "Finding the edges and vertices whose loss disconnects a graph, with one depth-first search."
+        prerequisites: [algorithms-and-data-structures/graph-algorithms/depth-first-search]
+      - id: algorithms-and-data-structures/graph-algorithms/stable-matching
+        title: "Stable matching"
+        summary: "Pairing two groups by their preferences so that no pair would rather leave, by the algorithm of Gale and Shapley."
+        prerequisites: [discrete-mathematics/graph-theory/matchings-in-graphs, algorithms-and-data-structures/foundations/loop-invariants-and-correctness]
+      - id: algorithms-and-data-structures/graph-algorithms/pagerank
+        title: "PageRank"
+        summary: "Ranking pages by the long-run behaviour of a random surfer, computed by repeated multiplication."
+        prerequisites: [discrete-mathematics/graph-theory/graphs, probability-and-statistics/stochastic-processes/markov-chains]
   - id: algorithms-and-data-structures/design-techniques
     title: "Design techniques"
     pages:
@@ -192,3 +220,38 @@ sections:
         title: "Linear programming"
         summary: "Optimising a linear objective under linear constraints, the geometry of its solutions, the simplex method and duality."
         prerequisites: [algorithms-and-data-structures/foundations/algorithms, algebra/linear-algebra/linear-operators]
+      - id: algorithms-and-data-structures/design-techniques/fast-multiplication
+        title: "Fast multiplication"
+        summary: "Multiplying numbers and matrices with fewer elementary products, by Karatsuba, Strassen and the Fourier transform."
+        prerequisites: [algorithms-and-data-structures/foundations/divide-and-conquer-and-the-master-theorem, numerical-analysis/core-algorithms/fast-fourier-transform]
+      - id: algorithms-and-data-structures/design-techniques/random-sampling-and-shuffling
+        title: "Random sampling and shuffling"
+        summary: "Shuffling fairly and drawing a uniform sample from a stream of unknown length."
+        prerequisites: [algorithms-and-data-structures/design-techniques/randomised-algorithms, discrete-mathematics/logic-and-proof/mathematical-induction]
+      - id: algorithms-and-data-structures/design-techniques/online-algorithms
+        title: "Online algorithms"
+        summary: "Deciding without knowing the future, and comparing with the best decision in hindsight."
+        prerequisites: [algorithms-and-data-structures/foundations/analysis-of-algorithms, operating-systems/memory-and-storage/page-replacement-algorithms]
+      - id: algorithms-and-data-structures/design-techniques/local-search-and-simulated-annealing
+        title: "Local search and simulated annealing"
+        summary: "Improving a solution step by step, and accepting some worse steps to escape local optima."
+        prerequisites: [theory-of-computation/computational-complexity/np-completeness, probability-and-statistics/stochastic-processes/markov-chains]
+  - id: algorithms-and-data-structures/computational-geometry
+    title: "Computational geometry"
+    pages:
+      - id: algorithms-and-data-structures/computational-geometry/convex-hull
+        title: "Convex hull"
+        summary: "The smallest convex region around a set of points, found by sorting and turning."
+        prerequisites: [algorithms-and-data-structures/searching-and-sorting/merge-sort, geometry/vector-algebra/cross-product]
+      - id: algorithms-and-data-structures/computational-geometry/sweep-line-algorithms
+        title: "Sweep line algorithms"
+        summary: "Solving geometric problems by moving a line across the plane, as for crossings of segments."
+        prerequisites: [algorithms-and-data-structures/computational-geometry/convex-hull, algorithms-and-data-structures/data-structures/balanced-search-trees, algorithms-and-data-structures/data-structures/heaps-and-priority-queues]
+      - id: algorithms-and-data-structures/computational-geometry/closest-pair-of-points
+        title: "Closest pair of points"
+        summary: "Finding the two nearest points without comparing all pairs, by divide and conquer."
+        prerequisites: [algorithms-and-data-structures/foundations/divide-and-conquer-and-the-master-theorem, algorithms-and-data-structures/computational-geometry/convex-hull]
+      - id: algorithms-and-data-structures/computational-geometry/voronoi-diagrams-and-delaunay-triangulation
+        title: "Voronoi diagrams and Delaunay triangulation"
+        summary: "Dividing the plane by nearest site, and the dual triangulation that avoids thin triangles."
+        prerequisites: [algorithms-and-data-structures/computational-geometry/convex-hull, discrete-mathematics/graph-theory/planar-graphs]

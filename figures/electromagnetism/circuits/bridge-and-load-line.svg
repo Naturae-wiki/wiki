@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 308" width="660" height="308" font-family="DejaVu Sans, Verdana, sans-serif" stroke-linejoin="round">
+<path d="M45.0 150.0L45.0 40.0L275.0 40.0L275.0 260.0L45.0 260.0L45.0 150.0" fill="none" stroke="#2b2724" stroke-width="2"/>
+<path d="M145.0 40.0L145.0 260.0" fill="none" stroke="#2b2724" stroke-width="2"/>
+<path d="M145.0 150.0L275.0 150.0" fill="none" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="5 4"/>
+<circle cx="45.0" cy="150.0" r="17" fill="#fff" stroke="#2b2724" stroke-width="2"/>
+<text x="45.0" y="147.0" text-anchor="middle" fill="#2b2724" font-size="13">+</text>
+<text x="45.0" y="161.0" text-anchor="middle" fill="#2b2724" font-size="13">−</text>
+<text x="53.0" y="186.0" text-anchor="start" fill="#2b2724" font-size="13">10 V</text>
+<rect x="137.0" y="72.0" width="16" height="46" fill="#fff" stroke="#2b2724" stroke-width="2"/>
+<text x="131.0" y="93.0" text-anchor="end" fill="#2b2724" font-size="13">R₁</text>
+<text x="131.0" y="110.0" text-anchor="end" fill="#2b2724" font-size="13">100 Ω</text>
+<rect x="267.0" y="72.0" width="16" height="46" fill="#fff" stroke="#2b2724" stroke-width="2"/>
+<text x="289.0" y="93.0" text-anchor="start" fill="#2b2724" font-size="13">R₂</text>
+<text x="289.0" y="110.0" text-anchor="start" fill="#2b2724" font-size="13">300 Ω</text>
+<rect x="137.0" y="182.0" width="16" height="46" fill="#fff" stroke="#2b2724" stroke-width="2"/>
+<text x="131.0" y="203.0" text-anchor="end" fill="#2b2724" font-size="13">R₃</text>
+<text x="131.0" y="220.0" text-anchor="end" fill="#2b2724" font-size="13">200 Ω</text>
+<rect x="267.0" y="182.0" width="16" height="46" fill="#fff" stroke="#2b2724" stroke-width="2"/>
+<text x="289.0" y="203.0" text-anchor="start" fill="#2b2724" font-size="13">R₄</text>
+<text x="289.0" y="220.0" text-anchor="start" fill="#2b2724" font-size="13">150 Ω</text>
+<rect x="187.0" y="142.0" width="46" height="16" fill="#fff" stroke="#8C3B2E" stroke-width="2"/>
+<text x="210.0" y="135.0" text-anchor="middle" fill="#8C3B2E" font-size="13">load</text>
+<circle cx="145.0" cy="150.0" r="4" fill="#2b2724" stroke="#2b2724" stroke-width="1"/>
+<text x="133.0" y="155.0" text-anchor="middle" fill="#2b2724" font-size="15">A</text>
+<circle cx="275.0" cy="150.0" r="4" fill="#2b2724" stroke="#2b2724" stroke-width="1"/>
+<text x="287.0" y="155.0" text-anchor="middle" fill="#2b2724" font-size="15">B</text>
+<path d="M385.0 25.0L385.0 255.0L645.0 255.0" fill="none" stroke="#2b2724" stroke-width="1"/>
+<path d="M385.0 255.0L385.0 260.0" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="385.0" y="275.0" text-anchor="middle" fill="#2b2724" font-size="13">0</text>
+<path d="M438.1 255.0L438.1 260.0" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="438.1" y="275.0" text-anchor="middle" fill="#2b2724" font-size="13">5</text>
+<path d="M491.2 255.0L491.2 260.0" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="491.2" y="275.0" text-anchor="middle" fill="#2b2724" font-size="13">10</text>
+<path d="M544.4 255.0L544.4 260.0" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="544.4" y="275.0" text-anchor="middle" fill="#2b2724" font-size="13">15</text>
+<path d="M597.5 255.0L597.5 260.0" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="597.5" y="275.0" text-anchor="middle" fill="#2b2724" font-size="13">20</text>
+<path d="M380.0 255.0L385.0 255.0" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="376.0" y="260.0" text-anchor="end" fill="#2b2724" font-size="13">0</text>
+<path d="M380.0 200.0L385.0 200.0" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="376.0" y="205.0" text-anchor="end" fill="#2b2724" font-size="13">1</text>
+<path d="M380.0 145.0L385.0 145.0" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="376.0" y="150.0" text-anchor="end" fill="#2b2724" font-size="13">2</text>
+<path d="M380.0 90.0L385.0 90.0" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="376.0" y="95.0" text-anchor="end" fill="#2b2724" font-size="13">3</text>
+<path d="M380.0 35.0L385.0 35.0" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="376.0" y="40.0" text-anchor="end" fill="#2b2724" font-size="13">4</text>
+<path d="M385.0 71.7L597.5 255.0" fill="none" stroke="#2F5D7C" stroke-width="2.6"/>
+<path d="M385.0 255.0L629.4 191.8" fill="none" stroke="#8C3B2E" stroke-width="2.2" stroke-dasharray="7 4"/>
+<circle cx="385.0" cy="71.7" r="4.5" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1"/>
+<circle cx="597.5" cy="255.0" r="4.5" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1"/>
+<circle cx="548.5" cy="212.7" r="4.5" fill="#2b2724" stroke="#2b2724" stroke-width="1"/>
+<text x="393.5" y="62.7" text-anchor="start" fill="#2F5D7C" font-size="13">open circuit, 3.33 V</text>
+<text x="472.1" y="136.8" text-anchor="start" fill="#2F5D7C" font-size="13">slope −167 Ω</text>
+<text x="395.6" y="220.9" text-anchor="start" fill="#8C3B2E" font-size="13">load, 50 Ω</text>
+<text x="552.5" y="168.7" text-anchor="start" fill="#2b2724" font-size="13">working point</text>
+<text x="552.5" y="184.7" text-anchor="start" fill="#2b2724" font-size="13">15.4 mA</text>
+<text x="512.5" y="297.0" text-anchor="middle" fill="#2b2724" font-size="13">current from A to B, mA</text>
+<text transform="translate(352 145.0) rotate(-90)" text-anchor="middle" font-size="13" fill="#2b2724">voltage between A and B, V</text>
+</svg>

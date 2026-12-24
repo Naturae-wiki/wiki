@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 370" width="720" height="370" font-family="DejaVu Sans, Verdana, sans-serif" font-size="13" fill="#2b2724">
+<path d="M50 100H290" stroke="#2b2724"/><path d="M50 42V158M290 42V158" stroke="#2b2724" stroke-width="5"/>
+<polyline points="50.0,100.0 56.0,96.2 62.0,92.5 68.0,88.8 74.0,85.2 80.0,81.6 86.0,78.2 92.0,74.9 98.0,71.8 104.0,68.8 110.0,66.1 116.0,63.5 122.0,61.2 128.0,59.1 134.0,57.2 140.0,55.7 146.0,54.3 152.0,53.3 158.0,52.6 164.0,52.1 170.0,52.0 176.0,52.1 182.0,52.6 188.0,53.3 194.0,54.3 200.0,55.7 206.0,57.2 212.0,59.1 218.0,61.2 224.0,63.5 230.0,66.1 236.0,68.8 242.0,71.8 248.0,74.9 254.0,78.2 260.0,81.6 266.0,85.2 272.0,88.8 278.0,92.5 284.0,96.2 290.0,100.0" fill="none" stroke="#8C3B2E" stroke-width="2.4"/>
+<polyline points="50.0,100.0 56.0,92.5 62.0,85.2 68.0,78.2 74.0,71.8 80.0,66.1 86.0,61.2 92.0,57.2 98.0,54.3 104.0,52.6 110.0,52.0 116.0,52.6 122.0,54.3 128.0,57.2 134.0,61.2 140.0,66.1 146.0,71.8 152.0,78.2 158.0,85.2 164.0,92.5 170.0,100.0 176.0,107.5 182.0,114.8 188.0,121.8 194.0,128.2 200.0,133.9 206.0,138.8 212.0,142.8 218.0,145.7 224.0,147.4 230.0,148.0 236.0,147.4 242.0,145.7 248.0,142.8 254.0,138.8 260.0,133.9 266.0,128.2 272.0,121.8 278.0,114.8 284.0,107.5 290.0,100.0" fill="none" stroke="#2F5D7C" stroke-width="2.4" stroke-dasharray="7 4"/>
+<text x="196" y="45" text-anchor="start" fill="#8C3B2E">TE10</text>
+<text x="188" y="142" text-anchor="end" fill="#2F5D7C">TE20</text>
+<text x="170" y="18" text-anchor="middle" fill="#2b2724">electric field across the guide</text>
+<text x="50" y="178" text-anchor="middle" fill="#2b2724">x = 0</text>
+<text x="290" y="178" text-anchor="middle" fill="#2b2724">x = a</text>
+<path d="M20 218H320M20 308H320" stroke="#2b2724" stroke-width="5"/><path d="M20 263.0H320" stroke="#2b2724" stroke-dasharray="2 4"/>
+<path d="M20.0 305.5L112.4 225.2" stroke="#5B7F3A" stroke-width="2.2"/><polygon points="117.9,220.5 109.3,223.1 114.1,228.7" fill="#5B7F3A"/>
+<path d="M117.9 220.5L210.3 300.8" stroke="#5B7F3A" stroke-width="2.2"/><polygon points="215.7,305.5 211.9,297.3 207.1,302.9" fill="#5B7F3A"/>
+<path d="M215.7 305.5L308.2 225.2" stroke="#5B7F3A" stroke-width="2.2"/><polygon points="313.6,220.5 305.0,223.1 309.8,228.7" fill="#5B7F3A"/>
+<path d="M94.9 263.0A26 26 0 0 0 88.6 246.0" fill="none" stroke="#2b2724"/>
+<text x="99" y="280" text-anchor="start" fill="#2b2724">41°</text>
+<text x="170" y="335" text-anchor="middle" fill="#2b2724">path of the two plane waves at 10 GHz</text>
+<text x="170" y="353" text-anchor="middle" fill="#2b2724">(from above, along the guide)</text>
+<rect x="390" y="146.1" width="250" height="82.0" fill="#8C3B2E" fill-opacity=".10"/>
+<path d="M390 35V310H640M390.0 310v5M452.5 310v5M515.0 310v5M577.5 310v5M640.0 310v5M390 310.0h-5M390 247.5h-5M390 185.0h-5M390 122.5h-5M390 60.0h-5" fill="none" stroke="#2b2724"/>
+<path d="M390 310L640 71.4" stroke="#2b2724" stroke-width="1.8" stroke-dasharray="2 4"/>
+<polyline points="390.0,228.0 398.3,227.7 406.7,226.5 415.0,224.6 423.3,222.1 431.7,218.9 440.0,215.2 448.3,210.9 456.7,206.2 465.0,201.2 473.3,195.8 481.7,190.1 490.0,184.2 498.3,178.1 506.7,171.8 515.0,165.3 523.3,158.6 531.7,151.9 540.0,145.1 548.3,138.1 556.7,131.1 565.0,124.0 573.3,116.8 581.7,109.6 590.0,102.3 598.3,95.0 606.7,87.6 615.0,80.2 623.3,72.7 631.7,65.3 640.0,57.7" fill="none" stroke="#8C3B2E" stroke-width="2.2"/>
+<text x="646" y="57" text-anchor="start" fill="#8C3B2E">TE10</text>
+<polyline points="390.0,146.1 398.3,145.9 406.7,145.3 415.0,144.3 423.3,143.0 431.7,141.3 440.0,139.3 448.3,136.9 456.7,134.2 465.0,131.1 473.3,127.8 481.7,124.2 490.0,120.3 498.3,116.2 506.7,111.8 515.0,107.3 523.3,102.5 531.7,97.5 540.0,92.4 548.3,87.1 556.7,81.6 565.0,76.0 573.3,70.3 581.7,64.4 590.0,58.4 598.3,52.3 606.7,46.1 615.0,39.9 623.3,33.5 631.7,27.1 640.0,20.5" fill="none" stroke="#2F5D7C" stroke-width="2.2" stroke-dasharray="7 4"/>
+<polyline points="390.0,125.6 398.3,125.4 406.7,124.9 415.0,124.0 423.3,122.9 431.7,121.3 440.0,119.5 448.3,117.4 456.7,114.9 465.0,112.2 473.3,109.2 481.7,105.9 490.0,102.4 498.3,98.6 506.7,94.6 515.0,90.4 523.3,85.9 531.7,81.3 540.0,76.5 548.3,71.6 556.7,66.5 565.0,61.2 573.3,55.8 581.7,50.3 590.0,44.6 598.3,38.8 606.7,32.9 615.0,27.0 623.3,20.9" fill="none" stroke="#5B7F3A" stroke-width="2.2" stroke-dasharray="10 3 2 3"/>
+<polyline points="390.0,108.2 398.3,108.0 406.7,107.6 415.0,106.8 423.3,105.7 431.7,104.3 440.0,102.6 448.3,100.7 456.7,98.4 465.0,95.9 473.3,93.1 481.7,90.0 490.0,86.8 498.3,83.2 506.7,79.5 515.0,75.6 523.3,71.4 531.7,67.1 540.0,62.6 548.3,57.9 556.7,53.0 565.0,48.1 573.3,42.9 581.7,37.6 590.0,32.2 598.3,26.7 606.7,21.1" fill="none" stroke="#2b2724" stroke-width="2.2" stroke-dasharray="4 3"/>
+<text x="394" y="141" text-anchor="start" fill="#2F5D7C">TE20</text>
+<text x="394" y="120" text-anchor="start" fill="#5B7F3A">TE01</text>
+<text x="394" y="89" text-anchor="start" fill="#2b2724">TE11, TM11</text>
+<text x="637" y="210" text-anchor="end" fill="#2b2724">only TE10 travels</text>
+<text x="390" y="330" text-anchor="middle" fill="#2b2724">0</text>
+<text x="452" y="330" text-anchor="middle" fill="#2b2724">100</text>
+<text x="515" y="330" text-anchor="middle" fill="#2b2724">200</text>
+<text x="578" y="330" text-anchor="middle" fill="#2b2724">300</text>
+<text x="640" y="330" text-anchor="middle" fill="#2b2724">400</text>
+<text x="381" y="314" text-anchor="end" fill="#2b2724">0</text>
+<text x="381" y="252" text-anchor="end" fill="#2b2724">5</text>
+<text x="381" y="189" text-anchor="end" fill="#2b2724">10</text>
+<text x="381" y="126" text-anchor="end" fill="#2b2724">15</text>
+<text x="381" y="64" text-anchor="end" fill="#2b2724">20</text>
+<text x="515" y="352" text-anchor="middle" fill="#2b2724">wavenumber along the guide (rad/m)</text>
+<text x="365" y="18" text-anchor="start" fill="#2b2724">frequency (GHz)</text>
+<text x="646" y="85" text-anchor="start" fill="#2b2724">light</text>
+</svg>

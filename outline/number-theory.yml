@@ -1,0 +1,88 @@
+area: number-theory
+title: Number theory
+sections:
+- id: number-theory/arithmetic
+  title: "Arithmetic of the integers"
+  pages:
+  - id: number-theory/arithmetic/arithmetic-functions
+    title: "Arithmetic functions"
+    summary: "Divisor counts and sums, Euler's totient, multiplicativity and Möbius inversion."
+    prerequisites: [discrete-mathematics/number-theory/fermat-and-euler-theorems]
+  - id: number-theory/arithmetic/primitive-roots
+    title: "Primitive roots"
+    summary: "Numbers whose powers give every invertible remainder, which moduli have them, and discrete logarithms."
+    prerequisites: [discrete-mathematics/number-theory/fermat-and-euler-theorems]
+  - id: number-theory/arithmetic/quadratic-residues
+    title: "Quadratic residues"
+    summary: "Which remainders are squares, the Legendre symbol and Euler's criterion."
+    prerequisites: [number-theory/arithmetic/primitive-roots]
+  - id: number-theory/arithmetic/quadratic-reciprocity
+    title: "Quadratic reciprocity"
+    summary: "The law linking whether p is a square modulo q to whether q is a square modulo p, with a proof."
+    prerequisites: [number-theory/arithmetic/quadratic-residues]
+  - id: number-theory/arithmetic/diophantine-equations
+    title: "Diophantine equations"
+    summary: "Equations to be solved in integers, from linear ones and Pythagorean triples to proofs that no solution exists."
+    prerequisites: [discrete-mathematics/number-theory/euclidean-algorithm, discrete-mathematics/number-theory/modular-arithmetic]
+  - id: number-theory/arithmetic/continued-fractions
+    title: "Continued fractions"
+    summary: "Expansions of real numbers that give their best rational approximations."
+    prerequisites: [discrete-mathematics/number-theory/euclidean-algorithm, calculus/limits-and-continuity/limits-of-sequences]
+  - id: number-theory/arithmetic/pells-equation
+    title: "Pell's equation"
+    summary: "Infinitely many integer solutions of x squared minus d y squared equals one, all from a single smallest one."
+    prerequisites: [number-theory/arithmetic/continued-fractions, number-theory/arithmetic/diophantine-equations]
+  - id: number-theory/arithmetic/sums-of-squares
+    title: "Sums of squares"
+    summary: "Which integers are sums of two squares, and why four squares always suffice."
+    prerequisites: [number-theory/arithmetic/quadratic-residues, number-theory/arithmetic/diophantine-equations]
+  - id: number-theory/arithmetic/irrational-and-transcendental-numbers
+    title: "Irrational and transcendental numbers"
+    summary: "Proofs that the square root of two and e are irrational, and Liouville's numbers that solve no polynomial equation."
+    prerequisites: [calculus/functions-and-numbers/real-numbers, calculus/series/taylor-series]
+- id: number-theory/analytic-number-theory
+  title: "Analytic number theory"
+  pages:
+  - id: number-theory/analytic-number-theory/riemann-zeta-function
+    title: "Riemann zeta function"
+    summary: "The sum of inverse powers, its Euler product over primes, its continuation and the Riemann hypothesis."
+    prerequisites: [discrete-mathematics/number-theory/divisibility-and-prime-numbers, analysis/complex-analysis/analytic-continuation, calculus/series/convergence-tests]
+  - id: number-theory/analytic-number-theory/prime-number-theorem
+    title: "Prime number theorem"
+    summary: "The number of primes up to x grows like x over log x, and how this follows from the zeros of the zeta function."
+    prerequisites: [number-theory/analytic-number-theory/riemann-zeta-function]
+  - id: number-theory/analytic-number-theory/dirichlets-theorem-on-arithmetic-progressions
+    title: "Dirichlet's theorem on arithmetic progressions"
+    summary: "Every progression whose first term and step share no factor contains infinitely many primes, by characters and L-functions."
+    prerequisites: [number-theory/analytic-number-theory/riemann-zeta-function, algebra/group-theory/character-theory]
+  - id: number-theory/analytic-number-theory/partitions-of-integers
+    title: "Partitions of integers"
+    summary: "The ways to write a number as a sum, Euler's identities, the pentagonal number theorem and how fast the count grows."
+    prerequisites: [discrete-mathematics/combinatorics/counting-with-generating-functions]
+- id: number-theory/algebraic-number-theory
+  title: "Algebraic number theory"
+  pages:
+  - id: number-theory/algebraic-number-theory/gaussian-integers
+    title: "Gaussian integers"
+    summary: "Complex numbers with integer parts, their primes, and which ordinary primes split."
+    prerequisites: [abstract-algebra/rings/unique-factorisation-domains, calculus/functions-and-numbers/complex-numbers]
+  - id: number-theory/algebraic-number-theory/algebraic-number-fields
+    title: "Algebraic number fields"
+    summary: "Finite extensions of the rationals, their rings of integers, norm, trace and discriminant."
+    prerequisites: [number-theory/algebraic-number-theory/gaussian-integers, abstract-algebra/fields-and-galois-theory/field-extensions]
+  - id: number-theory/algebraic-number-theory/ideal-class-group
+    title: "Ideal class group"
+    summary: "Unique factorisation regained with ideals, and a finite group that measures how far numbers fail to have it."
+    prerequisites: [number-theory/algebraic-number-theory/algebraic-number-fields, abstract-algebra/rings/ideals-and-quotient-rings]
+  - id: number-theory/algebraic-number-theory/p-adic-numbers
+    title: "p-adic numbers"
+    summary: "Completing the rationals so that high powers of a prime are small, and lifting solutions with Hensel's lemma."
+    prerequisites: [discrete-mathematics/number-theory/modular-arithmetic, real-analysis/metric-spaces/complete-metric-spaces]
+  - id: number-theory/algebraic-number-theory/elliptic-curves
+    title: "Elliptic curves"
+    summary: "Cubic curves whose points form a group, their rational points and Mordell's theorem."
+    prerequisites: [number-theory/arithmetic/diophantine-equations, abstract-algebra/groups/finitely-generated-abelian-groups]
+  - id: number-theory/algebraic-number-theory/fermats-last-theorem
+    title: "Fermat's last theorem"
+    summary: "No nonzero whole numbers satisfy the equation beyond exponent two: descent for exponent four and the road through elliptic curves."
+    prerequisites: [number-theory/algebraic-number-theory/elliptic-curves, number-theory/algebraic-number-theory/ideal-class-group]

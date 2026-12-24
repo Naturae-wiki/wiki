@@ -154,7 +154,7 @@ The example also carries a warning. A single collision of three molecules would 
 - **Setting the rate of the product to zero as well**, or applying the steady state to a reactant. It applies to species that are consumed fast.
 - **Forgetting a term.** Every step that makes or destroys the intermediate counts, with its stoichiometric number: a step $\mathrm{2I \rightarrow P}$ removes $2k[\mathrm{I}]^2$ per unit time if $k[\mathrm{I}]^2$ is the rate of the step.
 - **Using the results during the induction period**, when the intermediate is still building up and product appears more slowly than the formulas say.
-- **Calling the first step an equilibrium because it is written with a double arrow.** It is close to equilibrium only if the reverse step beats the next one.
+- **Calling the first step an equilibrium because it is written with a double arrow.** It is close to equilibrium only if the next step is slow compared with the relaxation of the first, $k_2 \ll k_1 + k_{-1}$ in the model above.
 
 ## Connections
 

@@ -1,0 +1,85 @@
+area: real-analysis
+title: Real analysis
+sections:
+- id: real-analysis/metric-spaces
+  title: "Metric spaces and sequences of functions"
+  pages:
+  - id: real-analysis/metric-spaces/metric-spaces
+    title: "Metric spaces"
+    summary: "Sets with a distance, their open and closed sets, convergence and continuous maps."
+    prerequisites: [calculus/limits-and-continuity/continuity]
+  - id: real-analysis/metric-spaces/complete-metric-spaces
+    title: "Complete metric spaces"
+    summary: "Spaces in which every Cauchy sequence converges, completion, and Baire's category theorem."
+    prerequisites: [real-analysis/metric-spaces/metric-spaces]
+  - id: real-analysis/metric-spaces/compact-metric-spaces
+    title: "Compact metric spaces"
+    summary: "Spaces where every sequence has a convergent subsequence, equivalent forms and the Heine-Borel theorem."
+    prerequisites: [real-analysis/metric-spaces/complete-metric-spaces]
+  - id: real-analysis/metric-spaces/contraction-mapping-theorem
+    title: "Contraction mapping theorem"
+    summary: "A map that shrinks distances has exactly one fixed point, reached by iteration, with an error estimate."
+    prerequisites: [real-analysis/metric-spaces/complete-metric-spaces]
+  - id: real-analysis/metric-spaces/picard-lindelof-theorem
+    title: "Picard-Lindelöf theorem"
+    summary: "When a differential equation with an initial value has exactly one solution, and what goes wrong without the Lipschitz condition."
+    prerequisites: [real-analysis/metric-spaces/contraction-mapping-theorem, differential-equations/ordinary-differential-equations/first-order-odes]
+  - id: real-analysis/metric-spaces/uniform-convergence
+    title: "Uniform convergence"
+    summary: "Convergence of functions at the same rate everywhere, which allows limits to be exchanged with integrals and continuity."
+    prerequisites: [calculus/limits-and-continuity/continuity, calculus/integrals/riemann-integral, calculus/series/power-series]
+  - id: real-analysis/metric-spaces/arzela-ascoli-theorem
+    title: "Arzelà-Ascoli theorem"
+    summary: "Families of functions that are bounded and equally continuous have uniformly convergent subsequences."
+    prerequisites: [real-analysis/metric-spaces/uniform-convergence, real-analysis/metric-spaces/compact-metric-spaces]
+  - id: real-analysis/metric-spaces/weierstrass-approximation-theorem
+    title: "Weierstrass approximation theorem"
+    summary: "Polynomials come uniformly close to any continuous function on an interval, with Bernstein's proof and Stone's generalisation."
+    prerequisites: [real-analysis/metric-spaces/uniform-convergence]
+  - id: real-analysis/metric-spaces/cantor-set
+    title: "Cantor set"
+    summary: "An uncountable closed set of zero length, built by removing middle thirds, and the staircase function on it."
+    prerequisites: [calculus/series/infinite-series, discrete-mathematics/logic-and-proof/cardinality-and-countability, real-analysis/metric-spaces/metric-spaces]
+- id: real-analysis/measure-theory
+  title: "Measure theory"
+  pages:
+  - id: real-analysis/measure-theory/measures-and-sigma-algebras
+    title: "Measures and sigma-algebras"
+    summary: "Assigning size to sets consistently, countable additivity and which families of sets can be measured."
+    prerequisites: [discrete-mathematics/logic-and-proof/cardinality-and-countability, calculus/series/infinite-series]
+  - id: real-analysis/measure-theory/lebesgue-measure
+    title: "Lebesgue measure"
+    summary: "Length, area and volume extended to very general sets, and a set that has none."
+    prerequisites: [real-analysis/measure-theory/measures-and-sigma-algebras, calculus/functions-and-numbers/real-numbers]
+  - id: real-analysis/measure-theory/measurable-functions
+    title: "Measurable functions"
+    summary: "Functions compatible with a measure, their limits, and approximation by functions with finitely many values."
+    prerequisites: [real-analysis/measure-theory/measures-and-sigma-algebras]
+  - id: real-analysis/measure-theory/lebesgue-integral
+    title: "Lebesgue integral"
+    summary: "Integration by slicing the values instead of the domain, and how it extends the Riemann integral."
+    prerequisites: [real-analysis/measure-theory/measurable-functions, real-analysis/measure-theory/lebesgue-measure, calculus/integrals/riemann-integral]
+  - id: real-analysis/measure-theory/convergence-theorems-for-integrals
+    title: "Convergence theorems for integrals"
+    summary: "Monotone convergence, Fatou's lemma and dominated convergence: when the limit goes under the integral sign."
+    prerequisites: [real-analysis/measure-theory/lebesgue-integral]
+  - id: real-analysis/measure-theory/fubinis-theorem
+    title: "Fubini's theorem"
+    summary: "Product measures and when a double integral can be computed in either order."
+    prerequisites: [real-analysis/measure-theory/convergence-theorems-for-integrals, calculus/multivariable-calculus/multiple-integrals]
+  - id: real-analysis/measure-theory/radon-nikodym-theorem
+    title: "Radon-Nikodym theorem"
+    summary: "When one measure has a density with respect to another, and splitting a measure into continuous and singular parts."
+    prerequisites: [real-analysis/measure-theory/convergence-theorems-for-integrals]
+  - id: real-analysis/measure-theory/lebesgue-differentiation-theorem
+    title: "Lebesgue differentiation theorem"
+    summary: "Almost every point is typical of its neighbourhood, absolute continuity, and the fundamental theorem for the Lebesgue integral."
+    prerequisites: [real-analysis/measure-theory/convergence-theorems-for-integrals, calculus/integrals/fundamental-theorem-of-calculus]
+  - id: real-analysis/measure-theory/lp-spaces
+    title: "Lp spaces"
+    summary: "Spaces of functions with integrable powers, with the Hölder and Minkowski inequalities and completeness."
+    prerequisites: [real-analysis/measure-theory/convergence-theorems-for-integrals, real-analysis/metric-spaces/complete-metric-spaces, calculus/functions-and-numbers/inequalities]
+  - id: real-analysis/measure-theory/hausdorff-measure-and-dimension
+    title: "Hausdorff measure and dimension"
+    summary: "Measuring sets of fractional dimension, computed for the Cantor set and self-similar sets."
+    prerequisites: [real-analysis/measure-theory/lebesgue-measure, real-analysis/metric-spaces/cantor-set]

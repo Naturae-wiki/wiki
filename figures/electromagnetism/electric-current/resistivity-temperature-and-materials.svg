@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" width="680" height="330" font-family="DejaVu Sans, Verdana, sans-serif" font-size="13" fill="#2b2724">
+<g fill="none" stroke="#2b2724">
+<path d="M50 40V270H310M455 270H655"/>
+<path d="M50.0 270v5M115.0 270v5M180.0 270v5M245.0 270v5M310.0 270v5M50 270.0h-5M50 193.3h-5M50 116.7h-5M50 40.0h-5M455.0 270v5M489.8 270v5M524.6 270v5M559.3 270v5M594.1 270v5M628.9 270v5"/>
+<polyline points="50.0,270.0 56.5,270.0 63.0,269.9 69.5,269.6 76.0,268.5 82.5,266.2 89.0,262.9 95.5,258.8 102.0,254.0 108.5,248.9 115.0,243.5 121.5,238.0 128.0,232.5 134.5,227.0 141.0,221.4 147.5,216.0 154.0,210.5 160.5,205.1 167.0,199.7 173.5,194.4 180.0,189.1 186.5,183.8 193.0,178.6 199.5,173.4 206.0,168.2 212.5,163.1 219.0,158.0 225.5,152.9 232.0,147.8 238.5,142.8 245.0,137.8 251.5,132.7 258.0,127.7 264.5,122.8 271.0,117.8 277.5,112.8 284.0,107.9 290.5,102.9 297.0,98.0 303.5,93.1 310.0,88.2" stroke="#2F5D7C" stroke-width="2.5"/>
+<polyline points="50.0,239.3 56.5,239.3 63.0,239.3 69.5,238.9 76.0,237.8 82.5,235.6 89.0,232.3 95.5,228.1 102.0,223.3 108.5,218.2 115.0,212.8 121.5,207.4 128.0,201.8 134.5,196.3 141.0,190.8 147.5,185.3 154.0,179.8 160.5,174.4 167.0,169.0 173.5,163.7 180.0,158.4 186.5,153.2 193.0,147.9 199.5,142.7 206.0,137.6 212.5,132.4 219.0,127.3 225.5,122.2 232.0,117.2 238.5,112.1 245.0,107.1 251.5,102.1 258.0,97.1 264.5,92.1 271.0,87.1 277.5,82.2 284.0,77.2 290.5,72.3 297.0,67.4 303.5,62.4 310.0,57.5" stroke="#8C3B2E" stroke-width="2.5" stroke-dasharray="8 4"/>
+<polyline points="74.2,270.0 310.0,87.4" stroke-dasharray="2 4" stroke-width="1.5"/>
+<path d="M455 54H655" stroke-opacity=".18"/>
+<path d="M455 85H655" stroke-opacity=".18"/>
+<path d="M455 116H655" stroke-opacity=".18"/>
+<path d="M455 147H655" stroke-opacity=".18"/>
+<path d="M455 178H655" stroke-opacity=".18"/>
+<path d="M455 209H655" stroke-opacity=".18"/>
+<path d="M455 240H655" stroke-opacity=".18"/>
+<path d="M620.2 240H655.0" stroke="#2F5D7C" stroke-width="8"/>
+</g>
+<circle cx="240.5" cy="141.2" r="4.5"/>
+<circle cx="456.8" cy="54" r="5" fill="#2F5D7C"/>
+<circle cx="457.0" cy="85" r="5" fill="#2F5D7C"/>
+<circle cx="463.6" cy="116" r="5" fill="#2F5D7C"/>
+<circle cx="472.8" cy="147" r="5" fill="#2F5D7C"/>
+<circle cx="518.7" cy="178" r="5" fill="#2F5D7C"/>
+<circle cx="553.8" cy="209" r="5" fill="#2F5D7C"/>
+<g text-anchor="middle">
+<text x="50.0" y="289">0</text>
+<text x="115.0" y="289">100</text>
+<text x="180.0" y="289">200</text>
+<text x="245.0" y="289">300</text>
+<text x="310.0" y="289">400</text>
+<text x="455.0" y="291">10⁻⁸</text>
+<text x="489.8" y="291">10⁻⁴</text>
+<text x="524.6" y="291">10⁰</text>
+<text x="559.3" y="291">10⁴</text>
+<text x="594.1" y="291">10⁸</text>
+<text x="628.9" y="291">10¹²</text>
+<text x="180.0" y="312">temperature T (K)</text>
+<text x="555.0" y="312">resistivity at 20 °C (Ω m)</text>
+<text transform="translate(16 155.0) rotate(-90)">resistivity ρ (10⁻⁸ Ω m)</text>
+</g><g text-anchor="end">
+<text x="41" y="274.5">0</text>
+<text x="41" y="197.8">1</text>
+<text x="41" y="121.2">2</text>
+<text x="41" y="44.5">3</text>
+<text x="445" y="58.5">silver</text>
+<text x="445" y="89.5">copper</text>
+<text x="445" y="120.5">iron</text>
+<text x="445" y="151.5">nichrome</text>
+<text x="445" y="182.5">sea water</text>
+<text x="445" y="213.5">silicon</text>
+<text x="445" y="244.5">glass</text>
+</g>
+<path d="M62 48h30" fill="none" stroke="#8C3B2E" stroke-width="2.5" stroke-dasharray="8 4"/>
+<text x="100" y="52.5">impure sample</text>
+<path d="M62 68h30" fill="none" stroke="#2F5D7C" stroke-width="2.5"/>
+<text x="100" y="72.5">pure sample</text>
+<path d="M62 88h30" fill="none" stroke="#2b2724" stroke-width="1.5" stroke-dasharray="2 4"/>
+<text x="100" y="92.5">linear formula</text>
+</svg>

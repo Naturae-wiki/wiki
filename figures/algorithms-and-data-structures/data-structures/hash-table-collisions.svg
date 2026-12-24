@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 350" width="700" height="350" font-family="sans-serif">
+<path d="M64 119 L110 119" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M154 119 L194 119" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M238 119 L278 119" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M64 271 L110 271" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M154 271 L194 271" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="44" y="62" width="40" height="38" fill="#e9e5df" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="414" y="62" width="50" height="38" fill="#e9e5df" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="44" y="100" width="40" height="38" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M110 119 L101.7 115.5 L101.7 122.5 Z" fill="#2b2724"/>
+<rect x="110" y="106" width="44" height="26" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M194 119 L185.7 115.5 L185.7 122.5 Z" fill="#2b2724"/>
+<rect x="194" y="106" width="44" height="26" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M278 119 L269.7 115.5 L269.7 122.5 Z" fill="#2b2724"/>
+<rect x="278" y="106" width="44" height="26" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="414" y="100" width="50" height="38" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="44" y="138" width="40" height="38" fill="#e9e5df" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="414" y="138" width="50" height="38" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="44" y="176" width="40" height="38" fill="#e9e5df" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="414" y="176" width="50" height="38" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="44" y="214" width="40" height="38" fill="#e9e5df" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="414" y="214" width="50" height="38" fill="#e9e5df" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="44" y="252" width="40" height="38" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M110 271 L101.7 267.5 L101.7 274.5 Z" fill="#2b2724"/>
+<rect x="110" y="258" width="44" height="26" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M194 271 L185.7 267.5 L185.7 274.5 Z" fill="#2b2724"/>
+<rect x="194" y="258" width="44" height="26" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="414" y="252" width="50" height="38" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="44" y="290" width="40" height="38" fill="#e9e5df" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="414" y="290" width="50" height="38" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<text x="20" y="27.2" font-size="15" fill="#2b2724" font-weight="bold">(a) Chaining</text>
+<text x="390" y="27.2" font-size="15" fill="#2b2724" font-weight="bold">(b) Linear probing</text>
+<text x="545" y="50.5" font-size="13" fill="#8a837c" text-anchor="middle">slots examined on insertion</text>
+<text x="30" y="85.9" font-size="14" fill="#8a837c" text-anchor="middle">0</text>
+<text x="400" y="85.9" font-size="14" fill="#8a837c" text-anchor="middle">0</text>
+<text x="30" y="123.9" font-size="14" fill="#8a837c" text-anchor="middle">1</text>
+<text x="132" y="123.9" font-size="14" fill="#2b2724" text-anchor="middle">15</text>
+<text x="216" y="123.9" font-size="14" fill="#2b2724" text-anchor="middle">22</text>
+<text x="300" y="123.9" font-size="14" fill="#2b2724" text-anchor="middle">8</text>
+<text x="400" y="123.9" font-size="14" fill="#8a837c" text-anchor="middle">1</text>
+<text x="439" y="123.9" font-size="14" fill="#2b2724" text-anchor="middle">15</text>
+<text x="480" y="123.9" font-size="14" fill="#2b2724">1</text>
+<text x="30" y="161.9" font-size="14" fill="#8a837c" text-anchor="middle">2</text>
+<text x="400" y="161.9" font-size="14" fill="#8a837c" text-anchor="middle">2</text>
+<text x="439" y="161.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">22</text>
+<text x="480" y="161.9" font-size="14" fill="#8C3B2E">1, 2  (displaced)</text>
+<text x="30" y="199.9" font-size="14" fill="#8a837c" text-anchor="middle">3</text>
+<text x="400" y="199.9" font-size="14" fill="#8a837c" text-anchor="middle">3</text>
+<text x="439" y="199.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">8</text>
+<text x="480" y="199.9" font-size="14" fill="#8C3B2E">1, 2, 3  (displaced)</text>
+<text x="30" y="237.9" font-size="14" fill="#8a837c" text-anchor="middle">4</text>
+<text x="400" y="237.9" font-size="14" fill="#8a837c" text-anchor="middle">4</text>
+<text x="30" y="275.9" font-size="14" fill="#8a837c" text-anchor="middle">5</text>
+<text x="132" y="275.9" font-size="14" fill="#2b2724" text-anchor="middle">40</text>
+<text x="216" y="275.9" font-size="14" fill="#2b2724" text-anchor="middle">33</text>
+<text x="400" y="275.9" font-size="14" fill="#8a837c" text-anchor="middle">5</text>
+<text x="439" y="275.9" font-size="14" fill="#2b2724" text-anchor="middle">40</text>
+<text x="480" y="275.9" font-size="14" fill="#2b2724">5</text>
+<text x="30" y="313.9" font-size="14" fill="#8a837c" text-anchor="middle">6</text>
+<text x="400" y="313.9" font-size="14" fill="#8a837c" text-anchor="middle">6</text>
+<text x="439" y="313.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">33</text>
+<text x="480" y="313.9" font-size="14" fill="#8C3B2E">5, 6  (displaced)</text>
+</svg>

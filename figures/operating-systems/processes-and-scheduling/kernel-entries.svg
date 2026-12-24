@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" width="720" height="300" font-family="sans-serif">
+<path d="M0 149 L720 149" fill="none" stroke="#2b2724" stroke-width="1.5" stroke-dasharray="5 5"/>
+<path d="M190 114 L190 185" fill="none" stroke="#8C3B2E" stroke-width="2"/>
+<path d="M335 185 L335 114" fill="none" stroke="#2F5D7C" stroke-width="2"/>
+<path d="M450 114 L450 185" fill="none" stroke="#8C3B2E" stroke-width="2"/>
+<path d="M595 185 L595 114" fill="none" stroke="#2F5D7C" stroke-width="2"/>
+<path d="M100 262 L700 262" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="100" y="70" width="90" height="44" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="190" y="185" width="145" height="44" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="335" y="70" width="115" height="44" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="450" y="185" width="145" height="44" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="595" y="70" width="105" height="44" fill="#dfe8d5" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M190 185 L193.5 176.7 L186.5 176.7 Z" fill="#8C3B2E"/>
+<path d="M335 114 L331.5 122.3 L338.5 122.3 Z" fill="#2F5D7C"/>
+<path d="M450 185 L453.5 176.7 L446.5 176.7 Z" fill="#8C3B2E"/>
+<path d="M595 114 L591.5 122.3 L598.5 122.3 Z" fill="#2F5D7C"/>
+<path d="M700 262 L691.7 258.5 L691.7 265.5 Z" fill="#2b2724"/>
+<text x="145" y="96.9" font-size="14" fill="#2b2724" text-anchor="middle">A computes</text>
+<text x="262.5" y="211.9" font-size="14" fill="#2b2724" text-anchor="middle">check, then write</text>
+<text x="392.5" y="96.9" font-size="14" fill="#2b2724" text-anchor="middle">A continues</text>
+<text x="522.5" y="211.9" font-size="14" fill="#2b2724" text-anchor="middle">save A, load B</text>
+<text x="647.5" y="96.9" font-size="14" fill="#2b2724" text-anchor="middle">B runs</text>
+<text x="8" y="96.9" font-size="14" fill="#2b2724" font-weight="bold">user mode</text>
+<text x="8" y="211.9" font-size="14" fill="#2b2724" font-weight="bold">kernel mode</text>
+<text x="198" y="136.6" font-size="13" fill="#8C3B2E">ecall</text>
+<text x="343" y="170.6" font-size="13" fill="#2F5D7C">sret</text>
+<text x="458" y="136.6" font-size="13" fill="#8C3B2E">timer interrupt</text>
+<text x="603" y="170.6" font-size="13" fill="#2F5D7C">sret</text>
+<text x="400" y="284.6" font-size="13" fill="#2b2724" text-anchor="middle">time</text>
+<text x="400" y="34.9" font-size="14" fill="#2b2724" text-anchor="middle">One processor: at any moment it is in exactly one of the two rows</text>
+</svg>

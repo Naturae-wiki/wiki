@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 350" width="660" height="350" font-family="DejaVu Sans, Verdana, sans-serif" font-size="13" fill="#2b2724">
+<path d="M65.0 285.0L159.0 35.0" stroke="#8C3B2E" stroke-width="1.8" stroke-dasharray="7 4"/>
+<path d="M65.0 76.7H300.0" stroke="#2b2724" stroke-dasharray="2 4"/>
+<polyline points="65.0,285.0 68.9,274.6 72.8,264.3 76.8,254.1 80.7,244.1 84.6,234.5 88.5,225.1 92.4,216.2 96.3,207.6 100.2,199.5 104.2,191.8 108.1,184.6 112.0,177.8 115.9,171.5 119.8,165.5 123.8,160.0 127.7,154.9 131.6,150.1 135.5,145.6 139.4,141.5 143.3,137.7 147.2,134.1 151.2,130.8 155.1,127.8 159.0,125.0 162.9,122.3 166.8,119.9 170.8,117.6 174.7,115.5 178.6,113.5 182.5,111.7 186.4,109.9 190.3,108.3 194.2,106.8 198.2,105.4 202.1,104.1 206.0,102.9 209.9,101.7 213.8,100.6 217.8,99.6 221.7,98.7 225.6,97.8 229.5,96.9 233.4,96.1 237.3,95.3 241.2,94.6 245.2,93.9 249.1,93.3 253.0,92.7 256.9,92.1 260.8,91.6 264.8,91.0 268.7,90.6 272.6,90.1 276.5,89.6 280.4,89.2 284.3,88.8 288.2,88.4 292.2,88.0 296.1,87.7 300.0,87.4" fill="none" stroke="#2F5D7C" stroke-width="2.4"/>
+<circle cx="70.2" cy="271.3" r="5" fill="#2b2724"/>
+<rect x="112.3" y="165.6" width="9" height="9" fill="#2b2724"/>
+<path d="M65 35V285H300M65.0 285v5M143.3 285v5M221.7 285v5M300.0 285v5M65 285.0h-5M65 180.8h-5M65 76.7h-5" fill="none" stroke="#2b2724"/>
+<text x="65.0" y="306" text-anchor="middle">0</text>
+<text x="143.3" y="306" text-anchor="middle">1</text>
+<text x="221.7" y="306" text-anchor="middle">2</text>
+<text x="300.0" y="306" text-anchor="middle">3</text>
+<text x="56" y="290.0" text-anchor="end">0</text>
+<text x="56" y="185.8" text-anchor="end">0.5</text>
+<text x="56" y="81.7" text-anchor="end">1</text>
+<text x="162.1" y="51.7" fill="#8C3B2E">constant speed</text>
+<text x="186.4" y="139.2" fill="#2F5D7C">ion wave</text>
+<text x="128.8" y="180.8">1 mm</text>
+<text x="82.2" y="278.8">1 cm</text>
+<text x="182" y="330" text-anchor="middle">wavenumber × Debye length</text>
+<text transform="translate(18 160.0) rotate(-90)" text-anchor="middle">frequency / ion plasma frequency</text>
+<polyline points="410.0,69.7 415.8,80.5 421.5,91.0 427.2,101.3 433.0,111.3 438.8,121.0 444.5,130.5 450.2,139.7 456.0,148.6 461.8,157.3 467.5,165.7 473.2,173.8 479.0,181.6 484.8,189.1 490.5,196.3 496.2,203.2 502.0,209.9 507.8,216.2 513.5,222.2 519.2,228.0 525.0,233.4 530.8,238.5 536.5,243.2 542.2,247.7 548.0,251.8 553.8,255.6 559.5,259.1 565.2,262.3 571.0,265.2 576.8,267.7 582.5,269.9 588.2,271.8 594.0,273.4 599.8,274.8 605.5,275.8 611.2,276.7 617.0,277.3 622.8,277.7 628.5,278.0 634.2,278.2 640.0,278.2" fill="none" stroke="#2F5D7C" stroke-width="2.4"/>
+<path d="M410 35V285H640M410.0 285v5M463.2 285v5M533.6 285v5M586.8 285v5M640.0 285v5M410 285.0h-5M410 235.0h-5M410 185.0h-5M410 135.0h-5M410 85.0h-5M410 35.0h-5" fill="none" stroke="#2b2724"/>
+<text x="410.0" y="306" text-anchor="middle">1</text>
+<text x="463.2" y="306" text-anchor="middle">2</text>
+<text x="533.6" y="306" text-anchor="middle">5</text>
+<text x="586.8" y="306" text-anchor="middle">10</text>
+<text x="640.0" y="306" text-anchor="middle">20</text>
+<text x="401" y="290.0" text-anchor="end">0</text>
+<text x="401" y="240.0" text-anchor="end">0.1</text>
+<text x="401" y="190.0" text-anchor="end">0.2</text>
+<text x="401" y="140.0" text-anchor="end">0.3</text>
+<text x="401" y="90.0" text-anchor="end">0.4</text>
+<text x="401" y="40.0" text-anchor="end">0.5</text>
+<text x="473.9" y="95.0">equal temperatures:</text><text x="473.9" y="112.0">7% left after a period</text>
+<text x="640" y="200.0" text-anchor="end">hot electrons: weak</text>
+<text x="525" y="330" text-anchor="middle">electron / ion temperature</text>
+<text transform="translate(365 160.0) rotate(-90)" text-anchor="middle">damping rate / frequency</text>
+</svg>
