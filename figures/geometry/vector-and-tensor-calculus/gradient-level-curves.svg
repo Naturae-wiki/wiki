@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" width="640" height="330" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724" stroke-linejoin="round" stroke-linecap="round">
+<clipPath id="plot"><rect x="50" y="33" width="255" height="272"/></clipPath>
+<path d="M305 305H50V33M135 305v5M220 305v5M305 305v5M50 220h-5M50 135h-5M50 50h-5" stroke="#2b2724" fill="none"/>
+<text x="50" y="323" fill="#2b2724" text-anchor="middle" font-size="12">0</text>
+<text x="135" y="323" fill="#2b2724" text-anchor="middle" font-size="12">1</text>
+<text x="220" y="323" fill="#2b2724" text-anchor="middle" font-size="12">2</text>
+<text x="305" y="323" fill="#2b2724" text-anchor="middle" font-size="12">3</text>
+<text x="41" y="224" fill="#2b2724" text-anchor="end" font-size="12">1</text>
+<text x="41" y="139" fill="#2b2724" text-anchor="end" font-size="12">2</text>
+<text x="41" y="54" fill="#2b2724" text-anchor="end" font-size="12">3</text>
+<text x="309" y="309" fill="#2b2724" text-anchor="start" font-size="12" font-style="italic">x</text>
+<text x="46" y="25" fill="#2b2724" text-anchor="middle" font-size="12" font-style="italic">y</text>
+<g clip-path="url(#plot)" fill="none">
+<polyline points="98,33 103,84 108,122 113,151 118,173 123,191 129,206 134,218 139,227 144,236 149,243 155,249 160,254 165,259 170,262 175,266 181,269 186,272 191,274 196,276 201,278 206,280 212,281 217,283 222,284 227,285 232,287 238,288 243,288 248,289 253,290 258,291 264,292 269,292 274,293 279,293 284,294 289,294 295,295 300,295 305,296" stroke="#2F5D7C" stroke-width="1.3" stroke-dasharray="2 3"/>
+<polyline points="117,33 122,67 127,96 131,119 136,139 141,156 145,170 150,182 155,193 159,202 164,211 169,218 174,225 178,230 183,235 188,240 192,244 197,248 202,252 206,255 211,258 216,260 220,263 225,265 230,267 235,269 239,271 244,272 249,274 253,275 258,277 263,278 267,279 272,280 277,281 282,282 286,283 291,284 296,285 300,285 305,286" stroke="#2F5D7C" stroke-width="2"/>
+<polyline points="145,33 149,55 153,74 157,91 161,106 165,119 169,132 173,143 177,153 181,162 185,170 189,178 193,185 197,191 201,197 205,203 209,208 213,213 217,217 221,221 225,225 229,228 233,232 237,235 241,238 245,240 249,243 253,245 257,248 261,250 265,252 269,254 273,256 277,257 281,259 285,261 289,262 293,263 297,265 301,266 305,267" stroke="#2F5D7C" stroke-width="1.3" stroke-dasharray="6 3"/>
+<polyline points="184,33 187,45 190,56 193,66 196,76 199,85 202,94 206,102 209,109 212,117 215,124 218,130 221,136 224,142 227,147 230,153 233,158 236,162 239,167 242,171 245,175 248,179 251,183 254,187 257,190 260,193 263,196 266,200 269,202 272,205 275,208 278,210 281,213 284,215 287,217 290,220 293,222 296,224 299,226 302,228 305,229" stroke="#2F5D7C" stroke-width="1.3" stroke-dasharray="8 3 2 3"/>
+<polyline points="240,33 242,38 243,42 245,46 247,51 248,55 250,59 251,63 253,67 255,70 256,74 258,78 260,81 261,85 263,88 264,91 266,94 268,98 269,101 271,104 273,107 274,109 276,112 277,115 279,118 281,120 282,123 284,125 286,128 287,130 289,133 290,135 292,137 294,139 295,142 297,144 299,146 300,148 302,150 303,152 305,154" stroke="#2F5D7C" stroke-width="1.3" stroke-dasharray="4 2"/>
+</g>
+<text x="104" y="47" fill="#2F5D7C" text-anchor="start" font-size="11">1</text>
+<text x="124" y="47" fill="#2F5D7C" text-anchor="start" font-size="11">2</text>
+<text x="153" y="47" fill="#2F5D7C" text-anchor="start" font-size="11">4</text>
+<text x="193" y="47" fill="#2F5D7C" text-anchor="start" font-size="11">8</text>
+<text x="250" y="47" fill="#2F5D7C" text-anchor="start" font-size="11">16</text>
+<path d="M92 262L100 259" stroke="#9a948e" stroke-width="1.2"/><polygon points="105,256 98,256 101,261" fill="#9a948e"/>
+<path d="M92 220L101 218" stroke="#9a948e" stroke-width="1.2"/><polygon points="107,216 101,215 102,220" fill="#9a948e"/>
+<path d="M92 178L101 176" stroke="#9a948e" stroke-width="1.2"/><polygon points="107,175 101,174 102,179" fill="#9a948e"/>
+<path d="M92 92L101 91" stroke="#9a948e" stroke-width="1.2"/><polygon points="107,91 101,89 101,94" fill="#9a948e"/>
+<path d="M135 262L141 256" stroke="#9a948e" stroke-width="1.2"/><polygon points="145,252 139,254 143,258" fill="#9a948e"/>
+<path d="M135 220L143 217" stroke="#9a948e" stroke-width="1.2"/><polygon points="148,214 141,214 144,219" fill="#9a948e"/>
+<path d="M178 262L183 255" stroke="#9a948e" stroke-width="1.2"/><polygon points="186,250 181,254 185,256" fill="#9a948e"/>
+<path d="M178 220L184 215" stroke="#9a948e" stroke-width="1.2"/><polygon points="189,211 183,213 186,217" fill="#9a948e"/>
+<path d="M178 178L185 174" stroke="#9a948e" stroke-width="1.2"/><polygon points="190,171 184,172 186,176" fill="#9a948e"/>
+<path d="M178 92L185 90" stroke="#9a948e" stroke-width="1.2"/><polygon points="191,88 185,87 186,92" fill="#9a948e"/>
+<path d="M220 262L223 255" stroke="#9a948e" stroke-width="1.2"/><polygon points="226,250 221,254 226,256" fill="#9a948e"/>
+<path d="M220 220L226 214" stroke="#9a948e" stroke-width="1.2"/><polygon points="230,210 224,212 228,216" fill="#9a948e"/>
+<path d="M220 178L227 173" stroke="#9a948e" stroke-width="1.2"/><polygon points="232,169 226,171 229,175" fill="#9a948e"/>
+<path d="M220 135L228 132" stroke="#9a948e" stroke-width="1.2"/><polygon points="233,129 226,129 229,134" fill="#9a948e"/>
+<path d="M220 92L227 89" stroke="#9a948e" stroke-width="1.2"/><polygon points="233,87 226,87 228,92" fill="#9a948e"/>
+<path d="M262 262L265 254" stroke="#9a948e" stroke-width="1.2"/><polygon points="268,249 263,253 268,256" fill="#9a948e"/>
+<path d="M262 220L268 213" stroke="#9a948e" stroke-width="1.2"/><polygon points="272,209 266,212 270,215" fill="#9a948e"/>
+<path d="M262 178L269 172" stroke="#9a948e" stroke-width="1.2"/><polygon points="274,168 268,170 271,174" fill="#9a948e"/>
+<path d="M262 135L270 130" stroke="#9a948e" stroke-width="1.2"/><polygon points="275,127 269,128 271,132" fill="#9a948e"/>
+<path d="M262 92L270 89" stroke="#9a948e" stroke-width="1.2"/><polygon points="275,86 268,86 271,91" fill="#9a948e"/>
+<path d="M128 106L142 164" stroke="#2b2724" stroke-width="1" stroke-dasharray="1 3"/>
+<path d="M143 133L145 141L137 143" fill="none" stroke="#2b2724" stroke-width="1"/>
+<path d="M210 116L182 88" stroke="#9a948e" stroke-dasharray="2 2"/>
+<path d="M135 135L174 96" stroke="#5B7F3A" stroke-width="2.5" stroke-dasharray="6 3"/><polygon points="182,88 171,93 177,99" fill="#5B7F3A"/>
+<path d="M135 135L199 119" stroke="#8C3B2E" stroke-width="3"/><polygon points="210,116 198,114 200,123" fill="#8C3B2E"/>
+<circle cx="135" cy="135" r="4" fill="#2b2724"/>
+<text x="127" y="151" fill="#2b2724" text-anchor="end" font-size="12">(1, 2)</text>
+<text x="216" y="120" fill="#8C3B2E" text-anchor="start" font-size="12">∇<tspan font-style="italic">f</tspan></text>
+<text x="132" y="86" fill="#5B7F3A" text-anchor="start" font-size="12"><tspan font-style="italic">n</tspan>·∇<tspan font-style="italic">f</tspan></text>
+<text x="345" y="30" fill="#2b2724" text-anchor="start" font-size="12"><tspan font-style="italic">f</tspan> = <tspan font-style="italic">x</tspan>²<tspan font-style="italic">y</tspan> + <tspan font-style="italic">z</tspan>, plane <tspan font-style="italic">z</tspan> = 0</text>
+<text x="345" y="50" fill="#8C3B2E" text-anchor="start" font-size="12">∇<tspan font-style="italic">f</tspan>(1, 2, 0) = (4, 1, 1),  |∇<tspan font-style="italic">f</tspan>| = √18 ≈ 4.24</text>
+<text x="345" y="70" fill="#8C3B2E" text-anchor="start" font-size="12">drawn: the in-plane part (4, 1), length 4.12</text>
+<text x="345" y="90" fill="#2b2724" text-anchor="start" font-size="12">perpendicular to the level curve through (1, 2)</text>
+<text x="345" y="110" fill="#5B7F3A" text-anchor="start" font-size="12">along <tspan font-style="italic">n</tspan> = (1, 1)/√2:  rate 3.54 &lt; 4.24</text>
+<text x="345" y="130" fill="#2F5D7C" text-anchor="start" font-size="12">blue: level curves <tspan font-style="italic">x</tspan>²<tspan font-style="italic">y</tspan> = <tspan font-style="italic">c</tspan>, <tspan font-style="italic">c</tspan> written at the top</text>
+<text x="345" y="150" fill="#9a948e" text-anchor="start" font-size="12">grey arrows: direction of ∇f only</text>
+</svg>
