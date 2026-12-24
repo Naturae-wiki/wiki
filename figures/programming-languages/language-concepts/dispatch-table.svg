@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 345" width="780" height="345" font-family="sans-serif">
+<path d="M420 79 L558 79" fill="none" stroke="#2F5D7C" stroke-width="2"/>
+<path d="M420 229 L558 229" fill="none" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="6 4"/>
+<path d="M195 47 L286 79" fill="none" stroke="#2F5D7C" stroke-width="2"/>
+<path d="M195 145 L286 229" fill="none" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="6 4"/>
+<path d="M195 243 L286 87" fill="none" stroke="#2F5D7C" stroke-width="2"/>
+<rect x="290" y="64" width="180" height="30" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="290" y="94" width="180" height="30" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="560" y="58" width="200" height="42" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M558 79 L549.7 75.5 L549.7 82.5 Z" fill="#2F5D7C"/>
+<rect x="290" y="214" width="180" height="30" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="290" y="244" width="180" height="30" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="560" y="208" width="200" height="42" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M558 229 L549.7 225.5 L549.7 232.5 Z" fill="#8C3B2E"/>
+<rect x="95" y="34" width="100" height="26" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="95" y="60" width="100" height="26" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="95" y="86" width="100" height="26" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M286 79 L279.3 72.9 L277 79.6 Z" fill="#2F5D7C"/>
+<rect x="95" y="132" width="100" height="26" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="95" y="158" width="100" height="26" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="95" y="184" width="100" height="26" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M286 229 L282.3 220.8 L277.5 226 Z" fill="#8C3B2E"/>
+<rect x="95" y="230" width="100" height="26" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="95" y="256" width="100" height="26" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="95" y="282" width="100" height="26" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M286 87 L278.8 92.4 L284.9 95.9 Z" fill="#2F5D7C"/>
+<text x="20" y="23.2" font-size="15" fill="#2b2724" font-weight="bold">Objects</text>
+<text x="290" y="23.2" font-size="15" fill="#2b2724" font-weight="bold">One table per class</text>
+<text x="560" y="23.2" font-size="15" fill="#2b2724" font-weight="bold">Method bodies</text>
+<text x="290" y="54.5" font-size="13" fill="#2b2724" font-style="italic">table square</text>
+<text x="380" y="83.9" font-size="14" fill="#2b2724" text-anchor="middle">area</text>
+<text x="380" y="113.9" font-size="14" fill="#2b2724" text-anchor="middle">name: "square"</text>
+<text x="660" y="75.4" font-size="13" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">square_area</text>
+<text x="660" y="91.7" font-size="13" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">return a * a</text>
+<text x="290" y="204.6" font-size="13" fill="#2b2724" font-style="italic">table rectangle</text>
+<text x="380" y="233.9" font-size="14" fill="#2b2724" text-anchor="middle">area</text>
+<text x="380" y="263.9" font-size="14" fill="#2b2724" text-anchor="middle">name: "rectangle"</text>
+<text x="660" y="225.4" font-size="13" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">rectangle_area</text>
+<text x="660" y="241.7" font-size="13" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">return a * b</text>
+<text x="20" y="52.5" font-size="13" fill="#2b2724" font-style="italic">shapes[0]</text>
+<text x="20" y="78.5" font-size="13" fill="#2b2724">area 9</text>
+<text x="145" y="51.5" font-size="13" fill="#2b2724" text-anchor="middle">table</text>
+<text x="145" y="77.5" font-size="13" fill="#2b2724" text-anchor="middle">a = 3</text>
+<text x="145" y="103.5" font-size="13" fill="#2b2724" text-anchor="middle">b = 0</text>
+<text x="20" y="150.6" font-size="13" fill="#2b2724" font-style="italic">shapes[1]</text>
+<text x="20" y="176.6" font-size="13" fill="#2b2724">area 10</text>
+<text x="145" y="149.6" font-size="13" fill="#2b2724" text-anchor="middle">table</text>
+<text x="145" y="175.6" font-size="13" fill="#2b2724" text-anchor="middle">a = 2</text>
+<text x="145" y="201.6" font-size="13" fill="#2b2724" text-anchor="middle">b = 5</text>
+<text x="20" y="248.6" font-size="13" fill="#2b2724" font-style="italic">shapes[2]</text>
+<text x="20" y="274.6" font-size="13" fill="#2b2724">area 16</text>
+<text x="145" y="247.6" font-size="13" fill="#2b2724" text-anchor="middle">table</text>
+<text x="145" y="273.6" font-size="13" fill="#2b2724" text-anchor="middle">a = 4</text>
+<text x="145" y="299.6" font-size="13" fill="#2b2724" text-anchor="middle">b = 0</text>
+<text x="20" y="332.6" font-size="13" fill="#2b2724">Sum of the areas: 35. Solid arrows: square; dashed arrows: rectangle.</text>
+</svg>

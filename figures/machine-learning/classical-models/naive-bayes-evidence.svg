@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 370" width="720" height="370" font-family="sans-serif">
+<path d="M190 45 L190 300" fill="none" stroke="#2b2724" stroke-width="1.2"/>
+<path d="M128 300 L128 305" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M190 300 L190 305" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M252 300 L252 305" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M103.2 300 L286.1 300" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M164.9 82 L164.9 106" fill="none" stroke="#8a837c" stroke-width="1" stroke-dasharray="3 2"/>
+<path d="M225.7 130 L225.7 154" fill="none" stroke="#8a837c" stroke-width="1" stroke-dasharray="3 2"/>
+<path d="M243.5 178 L243.5 202" fill="none" stroke="#8a837c" stroke-width="1" stroke-dasharray="3 2"/>
+<path d="M275.2 226 L275.2 250" fill="none" stroke="#8a837c" stroke-width="1" stroke-dasharray="3 2"/>
+<path d="M560 45 L560 300" fill="none" stroke="#2b2724" stroke-width="1.2"/>
+<path d="M498 300 L498 305" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M560 300 L560 305" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M622 300 L622 305" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M473.2 300 L656.1 300" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M534.9 82 L534.9 106" fill="none" stroke="#8a837c" stroke-width="1" stroke-dasharray="3 2"/>
+<path d="M595.7 130 L595.7 154" fill="none" stroke="#8a837c" stroke-width="1" stroke-dasharray="3 2"/>
+<path d="M613.5 178 L613.5 202" fill="none" stroke="#8a837c" stroke-width="1" stroke-dasharray="3 2"/>
+<path d="M545.4 226 L545.4 250" fill="none" stroke="#8a837c" stroke-width="1" stroke-dasharray="3 2"/>
+<rect x="164.9" y="58" width="25.1" height="24" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="164.9" y="106" width="60.8" height="24" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="225.7" y="154" width="17.8" height="24" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="243.5" y="202" width="31.7" height="24" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="190" y="250" width="85.2" height="24" fill="#8C3B2E" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="534.9" y="58" width="25.1" height="24" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="534.9" y="106" width="60.8" height="24" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="595.7" y="154" width="17.8" height="24" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="545.4" y="202" width="68.1" height="24" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="545.4" y="250" width="14.6" height="24" fill="#2F5D7C" stroke="#2b2724" stroke-width="1.5"/>
+<text x="20" y="24.9" font-size="14" fill="#2b2724" font-weight="bold">(a) free, link</text>
+<text x="128" y="320.2" font-size="12" fill="#2b2724" text-anchor="middle">−1</text>
+<text x="190" y="320.2" font-size="12" fill="#2b2724" text-anchor="middle">0</text>
+<text x="252" y="320.2" font-size="12" fill="#2b2724" text-anchor="middle">1</text>
+<text x="20" y="74.5" font-size="13" fill="#2b2724">prior</text>
+<text x="196" y="74.5" font-size="13" fill="#2b2724">−0.41</text>
+<text x="20" y="122.5" font-size="13" fill="#2b2724">free: yes</text>
+<text x="231.7" y="122.5" font-size="13" fill="#2b2724">+0.98</text>
+<text x="20" y="170.6" font-size="13" fill="#2b2724">link: yes</text>
+<text x="249.5" y="170.6" font-size="13" fill="#2b2724">+0.29</text>
+<text x="20" y="218.6" font-size="13" fill="#2b2724">meeting: no</text>
+<text x="281.2" y="218.6" font-size="13" fill="#2b2724">+0.51</text>
+<text x="281.2" y="266.6" font-size="13" fill="#2b2724" font-weight="bold">+1.37</text>
+<text x="20" y="266.6" font-size="13" fill="#2b2724" font-weight="bold">total</text>
+<text x="170" y="344.6" font-size="13" fill="#2b2724" text-anchor="middle">log-odds of spam; P(spam) = 0.80</text>
+<text x="390" y="24.9" font-size="14" fill="#2b2724" font-weight="bold">(b) free, link, meeting</text>
+<text x="498" y="320.2" font-size="12" fill="#2b2724" text-anchor="middle">−1</text>
+<text x="560" y="320.2" font-size="12" fill="#2b2724" text-anchor="middle">0</text>
+<text x="622" y="320.2" font-size="12" fill="#2b2724" text-anchor="middle">1</text>
+<text x="390" y="74.5" font-size="13" fill="#2b2724">prior</text>
+<text x="566" y="74.5" font-size="13" fill="#2b2724">−0.41</text>
+<text x="390" y="122.5" font-size="13" fill="#2b2724">free: yes</text>
+<text x="601.7" y="122.5" font-size="13" fill="#2b2724">+0.98</text>
+<text x="390" y="170.6" font-size="13" fill="#2b2724">link: yes</text>
+<text x="619.5" y="170.6" font-size="13" fill="#2b2724">+0.29</text>
+<text x="390" y="218.6" font-size="13" fill="#2b2724">meeting: yes</text>
+<text x="619.5" y="218.6" font-size="13" fill="#2b2724">−1.10</text>
+<text x="566" y="266.6" font-size="13" fill="#2b2724" font-weight="bold">−0.24</text>
+<text x="390" y="266.6" font-size="13" fill="#2b2724" font-weight="bold">total</text>
+<text x="540" y="344.6" font-size="13" fill="#2b2724" text-anchor="middle">log-odds of spam; P(spam) = 0.44</text>
+</svg>
