@@ -1,5 +1,7 @@
-Sources opened: PMC7408216, PMC8309061, PMC8657947, PMC10610385 (all CC BY 4.0). Read, not listed (licence unverified): doi 10.3389/fphar.2022.837088 (lidocaine pKa 7.6, weaker effect in inflamed tissue), doi 10.3109/00365521.2014.898326 (gut surface about 32 m2; abstract), doi 10.17245/jdapm.2020.20.2.55.
-Computed: ionisation shares 99 %, 0.32 %, 0.04 %; lidocaine 38.7 % and 16.6 %; time constants 2, 30, 467 min; the right-hand curves (Euler integration, final shares checked by hand).
-Assumed: the pKa 4 acid is imaginary; pH 6.9 for inflamed tissue; tissue volumes, flows and Kp are round illustrative values, partly from memory.
-Could NOT verify in an opened source: the "route matters" paragraph and redistribution of intravenous anaesthetics in people (standard teaching; only a rat abstract on thiopental was seen, so no drug is named). The "98 %" figure is quoted widely from one origin and depends on the compounds counted; the page says "often stated".
-No doses or advice are given.
+Independent check (second agent). Full texts searched for the cited points: PMC7408216 (fasting stomach pH 1-3, small intestine 6-8, slower emptying with food), PMC8309061 (P-glycoprotein sites), PMC8657947 (over 98 % of small molecules cannot enter the brain), PMC10610385 (LAT1: large neutral amino acids, thyroid hormones); all CC BY 4.0 confirmed.
+Lidocaine pKa 7.6 and weaker effect in inflamed tissue: doi 10.3389/fphar.2022.837088, not listed (licence not returned). Other published pKa values were not compared.
+Redistribution now supported by abstracts: propofol, PMID 2684471 (to muscle and fat) and 12665397; fentanyl and thiopental, PMID 6226471. Metabolism contributes too, so the page says "some" and names no drug.
+Recomputed: ionised shares, ion ratios, time constants 2, 30, 467 min, final shares 79 % and 17 %; own integration of the three equations gives peaks at 2.6 min (brain) and 16.7 min (muscle, 0.61). Corrected: caption said 16 minutes, now 17.
+Assumed: imaginary acid of pKa 4; pH 6.9 for inflamed tissue; tissue volumes, flows and Kp are illustrative.
+Not verified in a source opened: the paragraph "The route matters"; gut surface of tens of square metres (first writer saw an abstract, about 32 m2, doi 10.3109/00365521.2014.898326).
+No doses or advice.

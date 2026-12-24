@@ -15,7 +15,7 @@ references:
     author: "Z. Hu, J. N. Lancaster, L. I. R. Ehrlich"
     url: "https://doi.org/10.3389/fimmu.2015.00398"
     license: "CC-BY-4.0"
-    note: "Entry of progenitors at the cortico-medullary junction, positive selection in the cortex, removal of strongly self-reactive cells in the medulla, stay of 4 to 5 days there."
+    note: "Entry of progenitors at the cortico-medullary junction, positive selection in the cortex, removal of strongly self-reactive cells in cortex and medulla, stay of about 4 to 5 days in the medulla."
   - title: "High Endothelial Venules and Lymphatic Vessels in Tertiary Lymphoid Organs: Characteristics, Functions, and Regulation"
     author: "N. H. Ruddle"
     url: "https://doi.org/10.3389/fimmu.2016.00491"
@@ -51,8 +51,8 @@ All the lines of blood cells start in the red **bone marrow**. B cells also comp
 T cells begin as progenitors that leave the marrow and enter the **thymus**, an organ behind the upper part of the sternum. Each of its lobules has an outer **cortex**, crowded with developing T cells, and an inner **medulla**. A developing cell passes through them in order:
 
 1. It enters from the blood near the boundary between cortex and medulla and moves outwards into the cortex.
-2. In the cortex it assembles its receptor. It survives only if the receptor binds, weakly, one of the body's own MHC molecules carrying a peptide of the body's own. This is **positive selection**.
-3. It moves to the medulla and stays about 4 to 5 days. Cells there display samples of the proteins of many tissues. A T cell that binds one of them strongly is removed, or turned into a regulatory T cell. This is the main place of **negative selection**.
+2. In the cortex it assembles its receptor. It survives only if the receptor binds, weakly, one of the body's own MHC molecules carrying a peptide of the body's own. This is **positive selection**. Many cells whose receptor binds too strongly are already removed here.
+3. It moves to the medulla and stays about 4 to 5 days. Cells there display samples of the proteins of many tissues. A T cell that binds one of them strongly is removed, or turned into a regulatory T cell. This removal is called **negative selection**. In mice more cells are deleted in the cortex than in the medulla, but the medulla is where the receptor is tested against proteins of other tissues.
 4. The survivors return to the blood.
 
 The result is a set of T cells that can read the body's MHC molecules and has been purged of its most dangerous members. The mechanism is the subject of *central tolerance*. The thymus shrinks with age, and its output of new T cells falls.
@@ -79,10 +79,10 @@ Lymph and lymphocytes leave together by the **efferent** vessel at the hilum. A 
 
 A microbe already in the blood never passes through a lymph node first. The organ that deals with it is the **spleen**, which is inserted in the bloodstream, not in the lymph stream. It has two parts:
 
-- the **red pulp**, spaces filled with blood and lined with macrophages, which remove microbes and worn-out red cells;
+- the **red pulp**, blood-filled spaces with many resident macrophages, which remove microbes and worn-out red cells;
 - the **white pulp**, lymphoid tissue arranged around small arteries, with a T cell sheath next to the vessel and B cell follicles beside it.
 
-The white pulp does the work of a lymph node, but with a different entrance. In the mouse, where it has been studied most, it has no afferent lymphatics, subcapsular sinus or high endothelial venules: lymphocytes and antigen both arrive with the blood, through the zone that borders the white pulp. The general layout is similar in humans, but the border zone differs in detail.
+The white pulp does the work of a lymph node, but with a different entrance. In the mouse, where it has been studied most, it has no afferent lymphatics, subcapsular sinus or high endothelial venules: lymphocytes and antigen both arrive with the blood, through the zone that borders the white pulp. Humans also have red pulp, white pulp, T cell sheaths and follicles, but the sharply defined marginal zone of the mouse is described as absent in the human spleen.
 
 ## Worked example: why lymphocytes must keep moving
 

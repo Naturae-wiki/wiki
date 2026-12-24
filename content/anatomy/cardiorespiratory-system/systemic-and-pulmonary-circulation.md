@@ -89,9 +89,9 @@ The barrier between blood and air is extremely thin, and a high pressure would d
 
 - **"Arteries carry oxygen-rich blood."** True in the systemic circuit and reversed in the pulmonary one.
 - **"The lungs get all their oxygen from the blood they process."** The airways have their own systemic supply.
-- **"Blood passes one capillary bed per lap."** From the gut it passes two before returning to the heart.
+- **"Blood passes only one capillary bed in the body per lap."** Usually, but from the gut it passes two before returning to the heart, and in the kidney it also passes two in a row.
 - **"The branches of the aorta are always the same."** In a pooled analysis of about $24\,000$ people the three-branch pattern of the arch was present in some $81\,\%$.
-- **Before birth the circuits are not in series.** Two openings let most blood bypass the lungs; they normally close after birth.
+- **Before birth the circuits are not in series.** Two passages, the *foramen ovale* between the atria and the *ductus arteriosus* between pulmonary artery and aorta, let most blood bypass the lungs; they normally close after birth.
 
 A short history shows how hard the loop was to see. Ibn al-Nafis described the passage of blood through the lungs in 1242. William Harvey argued in 1628 that blood circulates, partly by calculating that the heart pumps far more than the body could make. The missing link, the capillaries, was seen by Marcello Malpighi in 1661.
 

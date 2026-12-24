@@ -20,7 +20,7 @@ references:
     author: "S. A. Overduin, P. Servos"
     url: "https://doi.org/10.1371/journal.pone.0001505"
     license: "CC-BY-4.0"
-    note: "Finger representation in the human sensory cortex is not a simple ordered row, and fingertips are over-represented."
+    note: "Responses to touch on three fingers are widespread and not in simple somatotopic order; disproportionate response to fingertips."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -97,7 +97,7 @@ A cylinder of cortex $0.5\unit{mm}$ wide, reaching from the surface to the white
 
 - **"We use only part of the cortex."** There is no silent reserve; "association" does not mean "spare".
 - **"One area, one function."** Areas work in networks. Damage to one can disturb several abilities, and activity in an area during a task does not show that the area is necessary for it.
-- **"The body map is a tidy little figure."** The drawing with giant hands and lips is a summary. In detail, finger zones overlap and do not lie in a simple row.
+- **"The body map is a tidy little figure."** The drawing with giant hands and lips is a summary. In one high-resolution imaging study, touching single fingers activated wide areas that did not form a simple ordered row.
 - **"The left half is logical, the right half creative."** Some functions are lopsided, language most clearly, but both hemispheres take part in nearly everything.
 - **Columns are not separate units.** In many areas the change from one to the next is gradual, and their role is debated.
 - **Brodmann's borders** came from very few brains. Position and size of areas vary between people.

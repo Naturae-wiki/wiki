@@ -18,7 +18,7 @@ references:
     author: "L. C. Meyer, N. T. Wright"
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3859903/"
     license: "CC-BY-3.0"
-    note: "Titin as the largest known polypeptide, spanning half a sarcomere from Z disc to M line; nebulin and obscurin."
+    note: "Titin as the largest polypeptide known in 2013, spanning half a sarcomere from Z disc to M line; nebulin and obscurin."
   - title: "Extracellular matrix: an important regulator of cell functions and skeletal muscle development"
     author: "W. Zhang, Y. Liu, H. Zhang"
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8011170/"
@@ -62,7 +62,7 @@ Thin filaments are anchored at the ends of the sarcomere in the **Z line** (or Z
 - the **I band** (light) contains *thin* filaments only, and is shared by two neighbouring sarcomeres, with the Z line in its centre;
 - the **H zone** is the middle of the A band, with *thick* filaments only.
 
-A third filament, **titin**, is the largest known polypeptide chain. One molecule runs from Z line to M line, half a sarcomere. In the I band it behaves as a spring: it keeps the thick filaments centred and resists overstretching.
+A third filament, **titin**, is the largest protein in the human body. One molecule runs from Z line to M line, half a sarcomere. In the I band it behaves as a spring: it keeps the thick filaments centred and resists overstretching.
 
 ![Top, the levels of a muscle: a muscle in its epimysium, cut to show bundles; one fascicle in its perimysium with its fibres; one fibre, a cell 10 to 100 micrometres wide, filled with myofibrils and with nuclei at the edge; a myofibril about 1 micrometre wide with dark and light bands. Bottom, a sarcomere drawn to scale at 3.4 and at 2.8 micrometres: thick filaments in the centre, thin filaments fixed to the Z lines, titin springs between Z line and thick filament. The A band stays 1.66 micrometres while the I band falls from 1.74 to 1.14 and the H zone from 0.80 to 0.20](../../../figures/anatomy/musculoskeletal-system/muscle-to-sarcomere.svg)
 
@@ -99,7 +99,7 @@ of them end to end. If each shortens by only $0.4\unit{\mu m}$, the total is $1.
 
 **In parallel.** A fibre $50\unit{\mu m}$ wide has a cross-section of $1960\unit{\mu m^2}$. If myofibrils of $1\unit{\mu m}$ width, each $0.79\unit{\mu m^2}$, fill $80\,\%$ of it (a round assumption), there are about $2000$ side by side. Their *forces* add, and the shortening does not.
 
-This is the rule that explains most of the design of muscles: **long muscles shorten far and fast, thick muscles pull hard**. Strength training makes fibres thicker, mostly by adding myofibrils in parallel.
+This is the rule that explains most of the design of muscles: **long muscles shorten far and fast, thick muscles pull hard**. Strength training makes fibres thicker, largely by adding contractile material in parallel.
 
 ## Common mistakes and limits
 

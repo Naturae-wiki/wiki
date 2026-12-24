@@ -1,6 +1,8 @@
-All formulas derived on the page. Recomputed with Python: 164/1000, 112/1000, crude RR 1.464; distortion 8.2/2.8 = 2.929; standardised RR 0.11/0.22; Mantel-Haenszel 35.2/70.4 = 0.5. The bounds (distortion <= gamma and <= p1/p0) were checked algebraically.
-The treatment table is INVENTED and labelled so; it refers to no real drug.
-Sources opened: STROBE full text (CC BY 4.0) and Wikipedia "Confounding". One statement in the Wikipedia page, that differing stratum-specific risk ratios indicate a confounder, was judged wrong (that is effect modification) and not used.
-Read, not listed: Rucker and Schumacher 2008, doi 10.1186/1471-2288-8-34 (CC BY 2.0, licence not in the schema), a real case of reversal between pooled and stratified analysis.
-Birth order and Down syndrome: from Wikipedia; no numbers given. Salt, blood pressure and stroke is only an illustration of a causal path, no source checked.
-Not from an opened source: advice against choosing confounders by p-values; colliders are named in Wikipedia.
+Independent check done.
+STROBE explanation (PMC2020496): CC BY 4.0 and authors confirmed; text searched: confusion of effects, residual confounding with broad classes, matched case-control odds ratio biased towards 1, advice against choosing confounders by significance tests: agree.
+Wikipedia "Confounding" reread: criteria and their limits, maternal age and Down syndrome, indication, colliders, randomisation agree. Its remark that differing stratum risk ratios mean confounding is wrong (effect modification) and is not used.
+Recomputed: 0.164, 0.112, 1.46; distortion 8.2/2.8 = 2.93; standardised 0.11/0.22; Mantel-Haenszel 35.2/70.4 = 0.5. Bounds (at most gamma, at most p1/p0) hold for one binary confounder and multiplicative effects, as the page assumes.
+Figure looked at: lines, points and arrows agree with the table.
+No error found, page text unchanged.
+The treatment table is INVENTED and labelled so.
+Remains unverified in an opened source: that Down syndrome is commoner in fourth and fifth children (Wikipedia explains the confounding, gives no figures); salt, blood pressure and stroke (illustration only); change of the odds ratio without confounding (textbook).

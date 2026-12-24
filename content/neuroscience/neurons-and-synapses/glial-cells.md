@@ -13,12 +13,17 @@ references:
     author: "Wikipedia contributors"
     url: "https://en.wikipedia.org/wiki/Glia"
     license: "CC-BY-SA-4.0"
-    note: "Types and shares of glial cells, ratio to neurons near one, up to 15 processes per oligodendrocyte, embryonic origins, Virchow, astrocyte scar, ependymal cells."
+    note: "Types and shares of glial cells, ratio to neurons near one, up to 15 processes per oligodendrocyte (others give more), embryonic origins, Virchow, astrocyte scar, ependymal cells."
   - title: "Glial Cells in Spinal Muscular Atrophy: Speculations on Non-Cell-Autonomous Mechanisms and Therapeutic Implications"
     author: "A. Belančić, T. Janković, E. M. M. Gkrinia, I. Kristić, J. Rajič Bumber, V. Rački, K. Pilipović, D. Vitezić, J. Mršić-Pelčić"
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11944370/"
     license: "CC-BY-4.0"
     note: "Astrocyte end-feet, gap junctions and glutamate, oligodendrocyte precursors, myelinating and Remak Schwann cells, terminal Schwann cells."
+  - title: "Tau in Oligodendrocytes Takes Neurons in Sickness and in Health"
+    author: "P. LoPresti"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6121290/"
+    license: "CC-BY-4.0"
+    note: "Abstract: as many as fifty processes from a single oligodendrocyte, each wrapping one axonal segment."
   - title: "Inwardly Rectifying Potassium Channel Kir4.1 as a Novel Modulator of BDNF Expression in Astrocytes"
     author: "Y. Ohno, M. Kinboshi, S. Shimizu"
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6274740/"
@@ -33,7 +38,7 @@ references:
     author: "H. Koike, M. Katsuno"
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8068327/"
     license: "CC-BY-4.0"
-    note: "Abstract: multiple sclerosis as a central and Guillain-Barré syndrome as a peripheral demyelinating disease, with removal of myelin by macrophages."
+    note: "Multiple sclerosis as a central and Guillain-Barré syndrome as a peripheral demyelinating disease; axonal forms of the latter; removal of myelin by macrophages."
 ---
 A neuron is a specialist that has given up almost everything except signalling. It depends on a steady supply of fuel, on a fluid around it with exactly the right salts, on insulation for its long axon and on somebody to clear away waste and invaders. **Glial cells**, or **glia**, do all this. They do not fire impulses of the kind that travel along axons, but without them the neurons would soon fall silent.
 
@@ -52,7 +57,7 @@ How many are there? Modern counts give the human brain roughly as many glial cel
 
 Neighbouring astrocytes are joined by gap junctions, so that ions and small molecules pass from one to the next in a network.
 
-**Oligodendrocytes** make the **myelin** of the central nervous system. Each sends out up to about $15$ processes, and the tip of each wraps many times around a stretch of axon. One cell therefore insulates several segments, often on *different* axons. They are the most numerous glia in many counts, about half to three quarters. Their precursor cells persist in the adult brain and can make new ones.
+**Oligodendrocytes** make the **myelin** of the central nervous system. Each sends out many processes (sources give upper figures from about $15$ to $50$), and the tip of each wraps many times around a stretch of axon. One cell therefore insulates several segments, often on *different* axons. They are the most numerous glia in many counts, about half to three quarters. Their precursor cells persist in the adult brain and can make new ones.
 
 **Microglia** are the brain's resident immune cells, up to about a tenth of the glia. They do not share the origin of the others. Neurons, astrocytes and oligodendrocytes arise from the embryonic neural tissue; microglia descend from primitive macrophages of the **yolk sac** that move into the brain early in development, and later renew themselves by dividing in place. At rest they are far from idle: their thin branches move constantly, touching synapses and testing the surroundings. When they meet damage or microbes they change shape, gather, engulf debris and release signals of inflammation, which can help or harm.
 
@@ -103,7 +108,7 @@ Neurons nearby would be depolarised and more easily excited, releasing more pota
 
 **What astrocytes do.** Their membrane is highly permeable to potassium, largely through a channel called Kir4.1, and rests close to $E_\text{K}$. Where outside potassium rises, the local $E_\text{K}$ becomes less negative than the cell's voltage, and potassium flows *into* the astrocyte. It spreads through the cell and its neighbours and leaves where the outside concentration is still normal. This is **spatial buffering**: the excess is not destroyed but diluted over a large region. Pumps in neurons and glia then return the potassium to the axons.
 
-**Check.** The estimate is crude but its message is confirmed by people with inherited loss of Kir4.1 function, who have seizures and unsteady movement. *Limiting case:* if the outside space were as large as the inside, the rise would be only $0.046\unit{mmol/L}$ per impulse. The smallness of the space is what creates the problem.
+**Check.** The estimate is crude, but its message fits what is seen in people with inherited loss of Kir4.1 function: they have seizures and unsteady movement, along with deafness and kidney problems, since the channel also works in the inner ear and kidney. *Limiting case:* if the outside space were as large as the inside, the rise would be only $0.046\unit{mmol/L}$ per impulse. The smallness of the space is what creates the problem.
 
 ## A second estimate: patrol speed
 

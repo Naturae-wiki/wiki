@@ -18,7 +18,7 @@ references:
     author: "M. Lengyel, P. Enyedi, G. Czirják"
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8396510/"
     license: "CC-BY-4.0"
-    note: "K2P channels as the background (leak) potassium conductance, 15 human subunits, their part in setting the membrane potential."
+    note: "K2P channels as the molecular basis of background (leak) potassium currents and their part in setting the membrane potential."
   - title: "Action potential"
     author: "Wikipedia contributors"
     url: "https://en.wikipedia.org/wiki/Action_potential"
@@ -95,9 +95,9 @@ $$
 V = (26.7\unit{mV})\ln\frac{4 + 0.05\times145}{140 + 0.05\times12} = (26.7\unit{mV})\ln\frac{11.25}{140.6} = -67\unit{mV}.
 $$
 
-A sodium leak twenty times smaller than the potassium leak shifts the voltage by $28\unit{mV}$, because sodium is both abundant outside and very far from its balance. With $\alpha = 0.01$ the result is $-87\unit{mV}$; with $\alpha = 1$ it is about zero.
+A sodium permeability twenty times smaller than that for potassium shifts the voltage by $28\unit{mV}$, because sodium is both abundant outside and very far from its balance. With $\alpha = 0.01$ the result is $-87\unit{mV}$; with $\alpha = 1$ it is about zero.
 
-![Left, a voltage ladder: the resting potential of minus 67 millivolts lies between the sodium equilibrium at plus 67 and the potassium equilibrium at minus 95, much nearer to potassium, because a thick arrow for many open potassium channels pulls down and a thin dashed arrow for few open sodium channels pulls up. Right, computed resting potential against outside potassium on a logarithmic scale for sodium to potassium permeability ratios 0, 0.01 and 0.05: the ratio 0 gives a straight line, the others flatten at low potassium, and all three rise together at high potassium](../../../figures/physiology/cell-physiology/resting-potential.svg)
+![Left, a voltage ladder: the resting potential of minus 67 millivolts lies between the sodium equilibrium at plus 67 and the potassium equilibrium at minus 95, much nearer to potassium, because a short thick arrow for many open potassium channels pulls it down and a long thin dashed arrow for few open sodium channels pulls it up. Right, computed resting potential against outside potassium on a logarithmic scale for sodium to potassium permeability ratios 0, 0.01 and 0.05: the ratio 0 gives a straight line, the others flatten at low potassium, and all three rise together at high potassium](../../../figures/physiology/cell-physiology/resting-potential.svg)
 
 ## What the pump does
 
@@ -115,7 +115,7 @@ For $\alpha = 0.05$ this gives $-74\unit{mV}$ instead of $-67$. The direct contr
 
 If chloride is not pumped, it has no say in the final voltage. It simply redistributes until its own Nernst potential equals $V$, and then carries no current. Many cells do move chloride actively, and there it must be added to the equation, with inside and outside exchanged because of its negative charge.
 
-Much of the potassium leak passes through **two-pore-domain (K2P) channels**, a family with 15 human members that are open at rest. Other potassium channels contribute, in proportions that depend on the cell. This explains why cells differ. Usual textbook values are about $-95\unit{mV}$ in skeletal muscle fibres, $-80$ to $-90$ in astrocytes, $-60$ to $-70$ in many neurons, near $-60$ in smooth muscle and only about $-8$ in red blood cells. All vary with conditions and method.
+Much of the potassium leak passes through **two-pore-domain (K2P) channels**, a family of which many members are open at rest. Other potassium channels contribute, in proportions that depend on the cell. This explains why cells differ. Usual textbook values are about $-95\unit{mV}$ in skeletal muscle fibres, $-80$ to $-90$ in astrocytes, $-60$ to $-70$ in many neurons, near $-60$ in smooth muscle and only about $-8$ in red blood cells. All vary with conditions and method.
 
 ## Why blood potassium matters
 

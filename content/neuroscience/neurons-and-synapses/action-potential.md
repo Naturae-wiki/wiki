@@ -28,9 +28,9 @@ references:
     author: "L. Solé, M. M. Tamkun"
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7039628/"
     license: "CC-BY-4.0"
-    note: "Sodium channel density at the axon initial segment 30 to 50 times higher than in the cell body, and the lower threshold there."
+    note: "30 to 50 times more Nav1.6 channels at the axon initial segment than in the cell body, and the lower threshold there."
 ---
-A nerve cell can send a signal over a metre of axon without its fading. Ordinary voltage changes cannot do this: they leak away within a millimetre or so. The **action potential**, or nerve impulse, solves the problem by being rebuilt at every point along the way. It is a brief reversal of the membrane voltage, from about $-70\unit{mV}$ to a positive value and back, lasting about a millisecond in a neuron.
+A nerve cell can send a signal over a metre of axon without its fading. Ordinary voltage changes cannot do this: they leak away over a distance of millimetres at most. The **action potential**, or nerve impulse, solves the problem by being rebuilt at every point along the way. It is a brief reversal of the membrane voltage, from about $-70\unit{mV}$ to a positive value and back, lasting about a millisecond in a neuron.
 
 The picture to keep in mind is a fuse, or a row of falling dominoes. A small push does nothing lasting. A push beyond a certain point sets off a process that finishes by itself, always in the same way, and then needs a moment to be set up again. These are the three features to explain: **threshold**, **all-or-none** size and the **refractory period**.
 
@@ -111,7 +111,7 @@ This is a minimum. While sodium enters, potassium is already leaving, so more so
 
 ## Where impulses start, and how they differ
 
-In most neurons the impulse begins in the **axon initial segment**, the first $20$ to $60\unit{\mu m}$ of the axon. Its sodium channels have been estimated to be 30 to 50 times denser than in the cell body, which lowers the threshold there.
+In most neurons the impulse begins in the **axon initial segment**, the first $20$ to $60\unit{\mu m}$ of the axon. Its main type of sodium channel ($\text{Na}_\text{v}1.6$) has been estimated to be 30 to 50 times more abundant there than in the cell body, which lowers the threshold there.
 
 The shape depends on the channels a cell possesses. A neuron's impulse lasts about $1\unit{ms}$, that of a skeletal muscle fibre some $2$ to $4\unit{ms}$, and that of a ventricular heart cell a few hundred milliseconds, because calcium channels hold up a plateau.
 

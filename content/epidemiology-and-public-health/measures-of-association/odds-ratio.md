@@ -123,7 +123,7 @@ Exchange "ill" and "well" in the table: the odds ratio becomes $bc/ad$, exactly 
 
 **"The odds ratio is a poor approximation."** It is an exact measure of a different quantity. The error lies in reading it as a risk ratio.
 
-**"A case-control study always needs a rare disease."** It depends on how controls are chosen. If they are sampled from the people still at risk at the time each case occurs, the odds ratio estimates the rate ratio, whether or not the disease is rare; if they are a sample of the whole cohort at its start, it estimates the risk ratio. The rare-disease condition belongs to controls drawn from those still well at the end.
+**"A case-control study always needs a rare disease."** It depends on how controls are chosen. If they are sampled from the people still at risk at the time each case occurs, the odds ratio estimates the rate ratio, whether or not the disease is rare; if they are a sample of the whole cohort at its start, it estimates the risk ratio. The rare-disease condition matters when the controls are drawn from those still well at the end and the result is to be read as a risk ratio.
 
 **Averaging behaves oddly.** Suppose two equally large strata, the exposure being equally common in both. In one the risks are 0.5 and 0.1, in the other 0.9 and 0.5 (invented). The odds ratio is 9 in each. In the strata taken together the risks are 0.7 and 0.3 and the odds ratio is $(0.7/0.3)/(0.3/0.7) = 5.4$, although nothing is confounded. This is **non-collapsibility**: a change in the odds ratio after stratifying is not by itself proof of *confounding*.
 

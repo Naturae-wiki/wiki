@@ -1,5 +1,9 @@
-Sources: Wikipedia "Circulatory system" and "Lung"; Hilde 2020, Liu 2023 (CC BY 4.0). Abstracts, not listable: Kovacs 2009 10.1183/09031936.00145608 (healthy mean PAP 14.0 +/- 3.3, rarely above 20), Kovacs 2012 10.1183/09031936.00008611 (PVR 69 +/- 28 dyn s cm-5 = 0.86 Wood units, same order as our 1.0), Popieluszko 2018 10.1016/j.jvs.2017.06.097 (23 882 arches, classic pattern 80.9 %).
-Derived: resistances 15 and 1.0, power 1.24 and 0.19 W, 50 s, 4.5 s, 7.5 min.
-Assumed: right atrium 3 mmHg (Hilde reports 5 in patients), left atrium 8 (= wedge), aortic mean 93, stroke volume 100 mL (men, from the heart page).
-Wikipedia gives T10 for the aortic opening of the diaphragm; it is T12 in textbooks, so no level is stated.
-Not checked in an opened source (textbook): parts and branches of the aorta, fetal shunts, Starling balance, capillary recruitment, apex-base gradient, bronchial drainage into pulmonary veins.
+Independent check done.
+Licences confirmed CC BY 4.0: Hilde 2020 (table: wedge 8, right atrium 5, SVR 16 WU, agree), Liu 2023 (mean PAP above 20 mmHg, agrees).
+Abstracts read, not listed: Kovacs 2009 doi 10.1183/09031936.00145608 (14.0 +/- 3.3 mmHg, rarely above 20, steeper exercise rise in older people), Popieluszko 2018 doi 10.1016/j.jvs.2017.06.097 (23 882 arches, 80.9 %): agree.
+Wikipedia "Circulatory system" reread: 1242, 1628, 1661, kidneys 20 %, blood volume, portal vein agree. It does not contain Harvey's calculation, and names the fetal shunt wrongly (truncus arteriosus).
+CORRECTED: the capillary-bed item ignored the lungs and the kidney; the two fetal passages are now named (the ductus is a vessel, not an opening).
+Recomputed: 15 and 1.0 mmHg per L/min, 1240 and 190 mW, ratio 6.6, 50 s, 4.5 s, 7.5 min.
+Figure looked at: flow directions, portal vein and pressures correct.
+Assumed: right atrium 3, left atrium 8, aortic mean 93 mmHg, stroke volume 100 mL.
+Not reopened: Wikipedia "Lung" (450 mL). Remains unverified in an opened source (textbook): aortic branches, fetal passages, Harvey's argument, capillary recruitment, apex-base gradient, bronchial drainage.

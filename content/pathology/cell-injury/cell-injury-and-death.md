@@ -60,7 +60,7 @@ Whatever the cause, four systems matter most. They depend on one another, so tha
 | ATP | depleted | required |
 | Extent | usually groups of neighbouring cells | often single cells |
 | Inflammation | yes | little or none |
-| Occurrence | always pathological | physiological or pathological |
+| Occurrence | almost always pathological | physiological or pathological |
 
 Apoptosis is carried out by proteases called **caspases**, which exist in the cell in inactive form. They are switched on by two routes. In the **intrinsic** route, internal damage makes mitochondria release cytochrome c, which activates caspase 9. In the **extrinsic** route, a signal molecule binds a death receptor on the surface, such as Fas, and activates caspase 8. Both lead to the same executioner caspases, 3 and 7. The details belong to *apoptosis*, and the appearances of dead tissue to *patterns of necrosis*.
 

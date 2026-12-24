@@ -21,6 +21,11 @@ references:
     url: "https://doi.org/10.3390/jcm11175153"
     license: "CC-BY-4.0"
     note: "Reported frequency of transitional vertebrae between the lumbar and sacral regions, 5 to 35.6 %."
+  - title: "The Vertebral Artery: A Systematic Review and a Meta-Analysis of the Current Literature"
+    author: "R. C. Tudose, M. C. Rusu, S. Hostiuc"
+    url: "https://doi.org/10.3390/diagnostics13122036"
+    license: "CC-BY-4.0"
+    note: "Abstract: 92 % of vertebral arteries enter the transverse foramen of C6; the others enter at C3, C4, C5 or C7."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -58,7 +63,7 @@ A typical vertebra has two parts with different jobs.
 
 Between the pedicles of neighbouring vertebrae is an opening on each side, the **intervertebral foramen**, where the spinal nerve leaves.
 
-**Regions can be recognised.** Cervical vertebrae have a hole in each transverse process, through which the vertebral artery usually runs in the upper six. Thoracic ones carry joint surfaces for ribs. Lumbar ones have the largest bodies. The first two are special. The **atlas** (C1) is a ring without a body and holds the skull; nodding takes place there. The **axis** (C2) has an upright peg, the **dens**, around which the atlas turns, as when one shakes the head for "no".
+**Regions can be recognised.** Cervical vertebrae have a hole in each transverse process, through which the vertebral artery usually runs in the upper six; it enters at C6 in about $92\,\%$ of cases. Thoracic ones carry joint surfaces for ribs. Lumbar ones have the largest bodies. The first two are special. The **atlas** (C1) is a ring without a body and holds the skull; nodding takes place there. The **axis** (C2) has an upright peg, the **dens**, around which the atlas turns, as when one shakes the head for "no".
 
 **Discs.** From C2–C3 down to the lumbosacral junction, bodies are joined by $23$ **intervertebral discs**. Each has a soft, water-rich centre, the **nucleus pulposus**, inside a ring of tough layers, the **anulus fibrosus**. Pressed from above, the centre pushes outwards and stretches the ring, so compression is turned into tension, as in a tyre. The adult disc is almost without vessels and lives by diffusion through thin cartilage plates above and below.
 

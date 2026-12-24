@@ -23,7 +23,12 @@ references:
     author: "P. Stein, V. Savy, A. M. Williams, C. J. Williams"
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7574550/"
     license: "CC-BY-4.0"
-    note: "Calcium concentrations inside and outside cells, IP3 and ryanodine receptors, calcium-induced calcium release, pumps and exchanger that remove calcium."
+    note: "Resting calcium in the cytoplasm, IP3 and ryanodine receptors, calcium-induced calcium release, pumps and exchanger that remove calcium."
+  - title: "The Molecular Basis of Calcium and Phosphorus Inherited Metabolic Disorders"
+    author: "A. Papadopoulou, E. Bountouvi, F.-E. Karachaliou"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8153134/"
+    license: "CC-BY-4.0"
+    note: "Calcium in blood: total 2.2 to 2.7 mmol/L, about half of it bound, free ions 1.12 to 1.23 mmol/L."
   - title: "The Biologist's Guide to the Glucocorticoid Receptor's Structure"
     author: "N. Deploey, L. Van Moortel, I. Rogatsky, F. Peelman, K. De Bosscher"
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10297449/"
@@ -63,10 +68,10 @@ Not every G protein stimulates. **Gi** inhibits adenylyl cyclase: acetylcholine 
 
 A third G protein, **Gq**, activates **phospholipase C**. This enzyme cuts a membrane lipid, PIP₂, into two messengers: **diacylglycerol** (DAG), which stays in the membrane and helps to activate protein kinase C, and **inositol trisphosphate** (IP₃), which diffuses to the endoplasmic reticulum and opens calcium channels there.
 
-Calcium suits this role because the cell keeps it extraordinarily scarce. Free calcium is about $2\unit{mmol/L}$ outside and about $100\unit{nmol/L}$ in the resting cytoplasm, a ratio of $20\,000$. Its equilibrium potential at $37\unit{^\circ C}$ is
+Calcium suits this role because the cell keeps it extraordinarily scarce. Free calcium is about $1.2\unit{mmol/L}$ outside (blood holds about twice as much in all, but half of it is bound) and about $100\unit{nmol/L}$ in the resting cytoplasm, a ratio of $12\,000$. Its equilibrium potential at $37\unit{^\circ C}$ is
 
 $$
-E_\text{Ca} = \frac{RT}{2F}\ln\frac{2\times10^{-3}}{1\times10^{-7}} = +132\unit{mV},
+E_\text{Ca} = \frac{RT}{2F}\ln\frac{1.2\times10^{-3}}{1\times10^{-7}} = +126\unit{mV},
 $$
 
 so in a cell at $-70\unit{mV}$ both concentration and voltage drive it inwards. Open a channel, and the level leaps. Released calcium may open further channels in the store, which spreads the signal (calcium-induced calcium release). It acts mostly by binding to proteins, such as calmodulin. Then pumps return it to the store or expel it, and an exchanger trades it for sodium.
@@ -107,7 +112,7 @@ $$
 
 *Checks.* At very short times $m \approx st$, production alone. As $t\to\infty$, $m \to s/k$, where production and removal balance. The unit of $s/k$ is an amount per second divided by $1/\text{second}$, an amount.
 
-The time to reach $90\,\%$ of the steady level is $\ln 10/k = 2.3/k$. It does not contain $s$. Making more messenger raises the level but not the speed; only *faster breakdown* gives a faster response, both on and off. With $k = 1\unit{s^{-1}}$ the level is $90\,\%$ complete in $2.3\unit{s}$; with $k = 0.1\unit{s^{-1}}$ it takes $23\unit{s}$, as the figure shows. A cell that wants quick signals must keep making and destroying the messenger, and pays for speed in energy.
+The time to reach $90\,\%$ of the steady level is $\ln 10/k = 2.3/k$. It does not contain $s$. Making more messenger raises the level but not the speed; only *faster breakdown* gives a faster response, both on and off. With $k = 1\unit{s^{-1}}$ the level is $90\,\%$ complete in $2.3\unit{s}$; with $k = 0.1\unit{s^{-1}}$ it takes $23\unit{s}$. In the figure the signal ends after $10\unit{s}$, when the slow messenger has reached only $63\,\%$. A cell that wants quick signals must keep making and destroying the messenger, and pays for speed in energy.
 
 Blocking a phosphodiesterase lowers $k$. The formula predicts a higher and longer-lasting signal, and this is how phosphodiesterase inhibitors work.
 

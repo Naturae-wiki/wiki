@@ -60,12 +60,11 @@ for v, c, s, d in ((ena, RED, "sodium equilibrium", ""), (0, INK, "no voltage", 
     path(f"M118 {y(v)}H176", c, 2.4, f'stroke-dasharray="{d}"' if d else "")
     t = f"{v:+.0f}".replace("-", "−") if v else "0"
     text(182, y(v) + 4, f"{s}, {t}" if v else s, f'fill="{c}"')
-arrow(f"M147 {y(-8)}V{y(ena) + 5}", "r", 1.6, 'stroke-dasharray="5 3"')
+arrow(f"M147 {y(vm) - 3}V{y(ena) + 5}", "r", 1.6, 'stroke-dasharray="5 3"')
 text(182, y(30) + 4, "weak pull: few sodium", f'fill="{RED}"')
 text(182, y(30) + 19, "channels are open", f'fill="{RED}"')
-arrow(f"M147 {y(-8)}V{y(vm) - 4}", "b", 4)
-text(182, y(-35) + 4, "strong pull: many", f'fill="{BLUE}"')
-text(182, y(-35) + 19, "potassium channels open", f'fill="{BLUE}"')
+arrow(f"M147 {y(vm) + 2}V{y(ek) - 2}", "b", 4)
+text(182, y(-81) + 4, "strong pull: many channels", f'fill="{BLUE}"')
 # right plot
 X0, X1, Y0, Y1 = 420, 660, 280, 30
 px = lambda k: X0 + (X1 - X0) * log(k) / log(40)

@@ -60,7 +60,7 @@ Alongside these lines run **loops**. The cerebellum and basal ganglia do not com
 
 Suppose an injury divides only the **left** half of the spinal cord in the chest region. What does the wiring predict for the legs?
 
-1. **Touch and position from the left leg** climb on the left and have not yet crossed. They are blocked: lost on the left.
+1. **Fine touch and position from the left leg** climb on the left and have not yet crossed. They are blocked: lost on the left.
 2. **Pain and temperature from the left leg** have already crossed and climb on the right. They pass: kept on the left.
 3. **Pain and temperature from the right leg** crossed to the left on entering. They are blocked: lost on the right.
 4. **Commands for the left leg** crossed in the medulla and now descend on the left. They are blocked: the left leg is weak or paralysed.
@@ -77,7 +77,7 @@ $$
 t = \frac{2\times 0.7\unit{m}}{60\unit{m/s}} \approx 23\unit{ms}
 $$
 
-for there and back, leaving out synapses and the muscle's own delay. The fastest stretch reflex recorded in a hand muscle takes about $25$ to $30\unit{ms}$, so there is time for hardly more than one synapse in the cord.
+for there and back, leaving out synapses and the muscle's own delay. The fastest stretch reflex recorded in the long flexor of the thumb, a forearm muscle, takes about $25$ to $30\unit{ms}$, so there is time for hardly more than one synapse in the cord.
 
 A detour to the cortex adds about $2\times0.25\unit{m}$ at the same speed, some $8\unit{ms}$, plus several synapses. A second, later response at about $40$ to $45\unit{ms}$ is therefore *compatible* with a route through the brain. It does not prove it: the same delay could come from slower sensory fibres using a spinal route, and both explanations have been defended. A latency can rule out routes that are too long, but it cannot by itself pick one among those that fit.
 

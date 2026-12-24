@@ -11,11 +11,11 @@ references:
     url: "https://en.wikipedia.org/wiki/Human_brain"
     license: "CC-BY-SA-4.0"
     note: "Mass, lobes, sulci, commissures, diencephalon, brainstem, cerebellum, meninges, ventricles, fluid volume, arteries, venous sinuses, neuron counts."
-  - title: "Identification of a novel path for cerebrospinal fluid (CSF) drainage of the human brain"
-    author: "J. E. Pessa"
-    url: "https://doi.org/10.1371/journal.pone.0285269"
+  - title: "Cerebrospinal fluid outflow: a review of the historical and contemporary evidence for arachnoid villi, perineural routes, and dural lymphatics"
+    author: "S. T. Proulx"
+    url: "https://doi.org/10.1007/s00018-020-03706-5"
     license: "CC-BY-4.0"
-    note: "Accepted model of drainage through arachnoid granulations into the sagittal sinus, and evidence that other routes exist."
+    note: "Outflow by arachnoid granulations, along nerves and by lymphatic vessels; at least 500 mL made a day; volume 140 mL as widely cited, 254 to 331 mL in recent MRI studies."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -91,7 +91,7 @@ $$
 0.35 \times 60 \times 24 \approx 500\unit{mL/day}, \qquad \frac{500}{150} \approx 3.4\ \text{replacements a day}
 $$
 
-The time for one replacement is $150/0.35 \approx 430$ minutes, about $7$ hours. With a smaller volume of $90\unit{mL}$, also found in the literature, it is about $4$ hours. The often quoted figure of $5$ to $6$ hours lies in between. Because the volume inside the skull is nearly fixed, a steady production needs an equally steady outflow.
+The time for one replacement is $150/0.35 \approx 430$ minutes, about $7$ hours. With a smaller volume of $90\unit{mL}$, also found in the literature, it is about $4$ hours. The often quoted figure of $5$ to $6$ hours lies in between. The volume is the weak point: recent MRI studies found averages of about $250$ to $330\unit{mL}$ for brain and spine together, and with $300\unit{mL}$ one replacement would take about $14$ hours. Because the volume inside the skull is nearly fixed, a steady production needs an equally steady outflow.
 
 **How much does floating help?** Assume a brain of $1300\unit{g}$ with a density of $1.04\unit{g/cm^3}$, in fluid of density $1.007\unit{g/cm^3}$. The volume of the brain is $1300/1.04 = 1250\unit{cm^3}$, and it displaces $1250 \times 1.007 \approx 1259\unit{g}$ of fluid. The part of the weight still to be supported is that of about
 

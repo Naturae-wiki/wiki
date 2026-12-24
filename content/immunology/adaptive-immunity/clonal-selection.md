@@ -47,7 +47,7 @@ The logic is that of natural selection. Random variation arises without regard t
 
 ## From one cell to a response
 
-**Generation.** While B and T cells mature, each assembles its receptor gene by cutting and joining segments of DNA at random. That mechanism, *V(D)J recombination*, is what makes statement 2 possible. The number of receptors it could produce is far larger than any body can hold: estimates for T cells start at about $10^{15}$, while a human has $10^{11}$ to $10^{12}$ T cells. A person carries a sample of the possible repertoire, not all of it, and because the draw is random even identical twins carry different samples.
+**Generation.** While B and T cells mature, each assembles its receptor gene by cutting and joining segments of DNA at random. That mechanism, *V(D)J recombination*, is what makes statement 2 possible. The number of receptors it could produce is far larger than any body can hold: estimates for T cells start at about $10^{15}$, while a human has $10^{11}$ to $10^{12}$ T cells. A person carries a sample of the possible repertoire, not all of it, and because the draw is random even identical twins carry largely different samples.
 
 **Selection.** Naive lymphocytes circulate through the lymphoid organs. Nearly all of them meet nothing that fits. The rare cell that binds its epitope receives a signal through its receptor. Binding alone is usually not enough: a second signal, from a dendritic cell or a helper T cell, confirms that there is danger.
 

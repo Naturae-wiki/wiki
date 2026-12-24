@@ -1,5 +1,6 @@
-Sources opened: the five references (PMC full text, licences checked) plus den Haan 2012 (PMC3395021, CC BY-NC, read only, not listed) for the mouse white pulp: no HEVs, no subcapsular sinus, entry through the marginal zone.
-Worked example: frequency 1e-6, 1e6 T cells per node and daily replacement are ASSUMED round numbers, stated as such; Poisson values computed (e^-1 = 0.368, e^-3 = 0.0498).
-Sender figures are the same as on immune-cell-lineages.
-Not verified in a source opened in full: thymic involution with age (abstract only, PMID 31988649); position of the thymus and tonsils; increased blood flow and temporary retention of lymphocytes in a reactive node; long-lived memory and antibody-secreting cells in marrow; difference of the human splenic border zone from the mouse (stated without details). These are standard textbook statements; please check.
-Figure: schematic, not to scale. Medullary cords drawn without naming their cells because no opened source stated them.
+Independent check. All five references searched in full text, CC BY 4.0 confirmed for each. Confirmed: 40 %, 39 % and 2 % of immune cells, 80 % neutrophils in marrow; entry at the cortico-medullary junction, 4 to 5 days in the medulla; cuboidal venule cells, no capsule in tertiary structures; sinus, CXCL13, CCL19, CCL21; red and white pulp.
+Corrected: the medulla was called the main place of negative selection. The cited review (Hu 2015) says the majority occurs in the cortex; Stritesky 2013 (10.1073/pnas.1217532110, abstract) gives 75 % cortex, 25 % medulla in mice. Corrected: the human spleen lacks the marginal zone of the mouse, it does not just "differ in detail" (Steiniger 2015, 10.1111/imm.12469, abstract, licence not open, not listed). Red pulp spaces are lined by endothelium with resident macrophages, not by macrophages alone.
+Thymic involution and falling output: abstract of Brunner 2011 (10.1016/j.arr.2010.08.003).
+Recomputed: e^-1 = 0.37, e^-3 = 0.050; frequency, cell number and daily exchange are assumed.
+Not verified (textbook): more blood flow and brief retention of lymphocytes in a reactive node; memory and antibody-secreting cells in marrow; position of the thymus. den Haan 2012 (mouse white pulp) was read by the writer, not reopened.
+Figure: schematic, no error found.

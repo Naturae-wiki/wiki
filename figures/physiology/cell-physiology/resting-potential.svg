@@ -34,12 +34,11 @@
 <text x="182" y="258" fill="#5B7F3A">resting potential, −67</text>
 <path d="M118 289H176" fill="none" stroke="#2F5D7C" stroke-width="2.4" />
 <text x="182" y="293" fill="#2F5D7C">potassium equilibrium, −95</text>
-<path d="M147 180V92" fill="none" stroke="#8C3B2E" stroke-width="1.6" marker-end="url(#r)" stroke-dasharray="5 3"/>
+<path d="M147 251V92" fill="none" stroke="#8C3B2E" stroke-width="1.6" marker-end="url(#r)" stroke-dasharray="5 3"/>
 <text x="182" y="136" fill="#8C3B2E">weak pull: few sodium</text>
 <text x="182" y="151" fill="#8C3B2E">channels are open</text>
-<path d="M147 180V250" fill="none" stroke="#2F5D7C" stroke-width="4" marker-end="url(#b)" />
-<text x="182" y="218" fill="#2F5D7C">strong pull: many</text>
-<text x="182" y="233" fill="#2F5D7C">potassium channels open</text>
+<path d="M147 256V287" fill="none" stroke="#2F5D7C" stroke-width="4" marker-end="url(#b)" />
+<text x="182" y="275" fill="#2F5D7C">strong pull: many channels</text>
 <path d="M420 30V280H660" fill="none" stroke="#2b2724" stroke-width="1.5" />
 <path d="M420 280v5" fill="none" stroke="#2b2724" stroke-width="1.5" />
 <text x="420" y="299" text-anchor="middle">1</text>

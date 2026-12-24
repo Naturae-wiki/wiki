@@ -1,6 +1,7 @@
-Sources opened: the two references (PMC full text, licences checked). Read but not listed (licence not confirmed): doi 10.3389/fcell.2020.614040 on volume increase in necrosis and decrease in apoptosis; abstract PMID 39577392 on calcium and the reversible phase.
-ATP reserve: 0.1 mol and 100 mol/day come from the wiki page on cellular energy metabolism; 0.001 day = 86.4 s, 80 % of it 69 s (computed, constant use assumed).
-Swelling: osmotic model derived here; 290 mmol/L is a rounded normal osmolarity and the 58 mmol gain is invented (stated).
-Not verified in a source opened: calcium gradient of about 1e4; table rows on nuclear changes, extent and occurrence; neuron vs fibroblast tolerance; heart cell stops contracting in minutes and light-microscope changes after hours; troponin; physiological examples of apoptosis; autolysis. All are standard textbook statements, given without precise figures; please check.
-No statement about treatment is made.
-The brief's model page embolism.md is not in the checkout; thrombosis.md was used for style.
+Independent check done.
+Licences confirmed CC BY 4.0. Simard 2012 full text searched: ATP fall of 80-85 % or more, transition pore, sodium entry, blebs where membrane leaves the cytoskeleton: agree. Vu 2024: caspases 9, 8, 3 and 7, cytochrome c, Fas, necroptosis inflammatory, apoptosis generally not: agree.
+CORRECTED: necrosis "always" pathological is now "almost always": abstracts of reviews describe necroptosis in embryonic development and tissue homeostasis (doi 10.1007/s00109-023-02363-y).
+Recomputed: 86 s, 69 s, 1 + 58/290 = 1.20. ATP pool 0.1 mol and 100 mol/day are the values on the wiki page Cellular energy metabolism. The 58 mmol gain is invented and labelled.
+Figure looked at: agrees with the text.
+Remains unverified in an opened source (standard textbook, no precise figures given): calcium gradient of about 1e4, nuclear changes, groups versus single cells, neuron versus fibroblast, time course in heart muscle, troponin, physiological examples of apoptosis, autolysis.
+No statement about how well a treatment works.

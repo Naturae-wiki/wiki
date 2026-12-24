@@ -497,5 +497,236 @@
    "figures/physiology/homeostasis/heat-balance-zones.svg"
   ],
   "notes": "Independent check. Opened: Wikipedia \"Thermoregulation\" (36.1-37.8 C, 35 C hypothermia, wet bulb 35 C for six hours, 30.55 C in young adults, daily rhythm); Morrison 2016 (PMC4870994: preoptic area, PGE2, dehydration); Scheel 2022 (PMC9103087: UCP1). Titles and authors confirmed. Not listed: Baker 2019 (PMC6773238: 2-4 million glands, 2426 J/g, acclimation, less sweating in older adults); abstract PMID 29675580 (infants: large surface for volume, brown fat important).\nNo error found; page and figure unchanged.\nRecomputed: 17 and 30 C, 800 g/h, 2.2e-3 K/s, 8 K/h.\nAssumed: 100 W, conductances 5 and 14.3 W/K (invented, stated in the text), 800 W, 20 %, 100 W dry loss, 3.5 kJ/(kg K).\nNot re-opened: abstracts of Charkoudian 2003 (skin flow 6-8 L/min, 80-90 %) and Haman and Blondin 2017 (shivering against brown fat).\nNot verified in a source: behaviour as \"often the most powerful\" effector, average specific heat.\nNo treatment or drug statements.\nLicences of all listed journal papers confirmed in PMC (CC BY)."
+ },
+ {
+  "page": "physiology/cell-physiology/resting-membrane-potential",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/physiology/cell-physiology/resting-membrane-potential.md",
+   "figures/physiology/cell-physiology/resting-potential.py",
+   "figures/physiology/cell-physiology/resting-potential.svg"
+  ],
+  "notes": "Independent check. Re-read: Wikipedia \"Resting potential\" and \"Action potential\"; PMC8396510 (full text searched, CC BY 4.0 confirmed). Confirmed there: resting values per cell type, Na permeability about 5 % of K or less, Bernstein 1902, effect of hyperkalaemia, Goldman 1943, Hodgkin and Katz 1949, K2P as leak channels.\nDerivation of the flux and voltage equations and the 3:2 pump form redone by hand. Recomputed at 37 C (RT/F 26.73 mV; Na 145/12, K 4/140): E_K -95.0, E_Na +66.6, V -86.8 (ratio 0.01), -67.5 (0.05), -0.5 (1), -73.9 with pump; K_out 8: -59.4 and E_K -76.5; sphere 12.6 pF, 0.88 pC, 1 in 64 000.\nCorrected: \"sodium leak twenty times smaller\" now says permeability (in the steady state the leaks are 3:2); \"15 human members\" removed, not in the cited paper; \"open at rest\" limited to many K2P members (the paper says TREK channels are rarely open at rest); figure arrows now start at the resting potential and point to each equilibrium potential.\nAssumed: capacitance 0.01 F/m2, permeability ratios.\nNot verified: cell values only from the Wikipedia table; larger pump effect after a burst (textbook); papers of 1943 and 1949 not opened."
+ },
+ {
+  "page": "physiology/cell-physiology/receptors-and-second-messengers",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/physiology/cell-physiology/receptors-and-second-messengers.md",
+   "figures/physiology/cell-physiology/receptors-and-messengers.py",
+   "figures/physiology/cell-physiology/receptors-and-messengers.svg"
+  ],
+  "notes": "Independent check (second agent). Opened: Wikipedia \"Second messenger system\"; full texts searched for the cited points: PMC8073060, PMC7574550, PMC8153134 (added), PMC10297449; all four CC BY 4.0 confirmed.\nCorrected: free calcium outside was 2 mmol/L, now 1.2 (PMC8153134: ionised 1.12-1.23, total 2.2-2.7; PMC7574550 says \"approx. 2 mM\"), so ratio 12 000 and E_Ca +126 mV; the text said the figure shows 90 % at 23 s, but there the signal ends at 10 s, at 63 %.\nConfirmed in sources: PKA with two regulatory and two catalytic subunits and two cAMP sites per regulatory subunit; PKA phosphorylates L-type channels; M2 receptor through Gi; IP3/DAG; calcium-induced release; glucocorticoid receptor, genomic effects \"typically hours\", non-genomic within minutes. Abstracts: calmodulin as ubiquitous calcium sensor (PMID 34760628); phosphodiesterase inhibitors raise cyclic nucleotides (PMID 33662448).\nRecomputed: 2.3e6 ions, 120 000, 50 000, 2.3/k, 63 %. Figure viewed; the receptor crosses the membrane seven times.\nInvented and labelled: amplification numbers, k values.\nNot verified in a source: time scales under the receptor classes (order of magnitude, standard teaching); \"tens of minutes\" as lower limit for steroid effects; role of phosphatases."
+ },
+ {
+  "page": "physiology/cell-physiology/osmosis-and-cell-volume",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/physiology/cell-physiology/osmosis-and-cell-volume.md",
+   "figures/physiology/cell-physiology/cell-volume-tonicity.py",
+   "figures/physiology/cell-physiology/cell-volume-tonicity.svg"
+  ],
+  "notes": "Independent check done.\nLicences confirmed CC BY 4.0: PMC8533553, PMC4519844. Pasquier 2015 full text searched: 150 mOsm/kg, swelling at 2 min, resistant line back in <10 min, ordinary line not by 20 min: agrees. Baturina 2021: RVI/RVD wording and urea entry agree. Wikipedia \"Tonicity\" reread: impermeant solutes, about 290 mOsm/L, urea lysis, 9 g/L agree.\nBrain and falling blood sodium, Donnan effect and pump-leak model: agree with a review (Wilson and Mongin 2018, PMC6416787, doi 10.1016/bs.ctm.2018.07.006); read in part, not listed (licence not checked).\nRecomputed: 2.58 kPa per mOsm/L, 748 kPa, volumes 0.70/1.10/1.60/0.80, sphere 156 um3 and 1.73, lysis 131 mOsm/L, Donnan 294 and 54 mOsm/L = 140 kPa, membrane limit 2.3 kPa. Tension 5.7 mN/m is the value on the wiki page Biological membranes.\nFigure looked at: values and labels agree with the text.\nNo error found, page text unchanged.\nRemains unverified: solid fraction 0.4, red cell 90 um3 and 140 um2 (assumed, labelled); osmotic coefficient behind \"about 290 mOsm/L\" for 154 mmol/L NaCl (textbook, about 0.93). Lysis of a real population is gradual, not at one value."
+ },
+ {
+  "page": "neuroscience/neurons-and-synapses/action-potential",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/neuroscience/neurons-and-synapses/action-potential.md",
+   "figures/neuroscience/neurons-and-synapses/action-potential.py",
+   "figures/neuroscience/neurons-and-synapses/action-potential.svg"
+  ],
+  "notes": "Independent check. Re-read: Wikipedia \"Action potential\"; PMC10137252 and PMC7039628 in full, PMC8307729 (searched); all CC BY 4.0 confirmed. Confirmed: -70/-55 mV, durations (muscle 2 to 4 ms, heart a few hundred ms), tetrodotoxin, inactivation particle, initial segment 20 to 60 um, SCN1A in most Dravet cases, KCNQ2/KCNQ3 in neonatal epilepsy.\nRecomputed: peak +54 mV (ratio 20, assumed); threshold model zeros -68.4, -53.8, +54.5 mV and table; 1.14e-8 mol/m2, 6900 ions/um2, 0.046 mmol/L.\nFigure: Hodgkin-Huxley model re-coded separately: peak near +40 mV; at sampled intervals no second impulse at 5, 5.5 and 6 ms with up to 19 times threshold, about 12 times at 7 ms, 4 at 10, 1.1 at 16, 0.9 at 18. Same shape as the figure; the exact end of the absolute period depends on criterion and pulse strength.\nCorrected: the 30 to 50 fold figure refers to Nav1.6 channels, not to all sodium channels; passive spread now \"millimetres at most\", not \"a millimetre or so\".\nNot verified: passive spread distance and absolute refractory period of about 1 ms in neurons (textbook; Wikipedia gives 1 to 3 ms for muscle); Hodgkin-Huxley 1952 not opened, standard parameters; plug-on-a-string is a simplification."
+ },
+ {
+  "page": "pharmacology/pharmacokinetics/drug-absorption-and-distribution",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/pharmacology/pharmacokinetics/drug-absorption-and-distribution.md",
+   "figures/pharmacology/pharmacokinetics/absorption-distribution.py",
+   "figures/pharmacology/pharmacokinetics/absorption-distribution.svg"
+  ],
+  "notes": "Independent check (second agent). Full texts searched for the cited points: PMC7408216 (fasting stomach pH 1-3, small intestine 6-8, slower emptying with food), PMC8309061 (P-glycoprotein sites), PMC8657947 (over 98 % of small molecules cannot enter the brain), PMC10610385 (LAT1: large neutral amino acids, thyroid hormones); all CC BY 4.0 confirmed.\nLidocaine pKa 7.6 and weaker effect in inflamed tissue: doi 10.3389/fphar.2022.837088, not listed (licence not returned). Other published pKa values were not compared.\nRedistribution now supported by abstracts: propofol, PMID 2684471 (to muscle and fat) and 12665397; fentanyl and thiopental, PMID 6226471. Metabolism contributes too, so the page says \"some\" and names no drug.\nRecomputed: ionised shares, ion ratios, time constants 2, 30, 467 min, final shares 79 % and 17 %; own integration of the three equations gives peaks at 2.6 min (brain) and 16.7 min (muscle, 0.61). Corrected: caption said 16 minutes, now 17.\nAssumed: imaginary acid of pKa 4; pH 6.9 for inflamed tissue; tissue volumes, flows and Kp are illustrative.\nNot verified in a source opened: the paragraph \"The route matters\"; gut surface of tens of square metres (first writer saw an abstract, about 32 m2, doi 10.3109/00365521.2014.898326).\nNo doses or advice."
+ },
+ {
+  "page": "anatomy/musculoskeletal-system/skeletal-muscle-structure",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/anatomy/musculoskeletal-system/skeletal-muscle-structure.md",
+   "figures/anatomy/musculoskeletal-system/muscle-to-sarcomere.py",
+   "figures/anatomy/musculoskeletal-system/muscle-to-sarcomere.svg"
+  ],
+  "notes": "Independent check done.\nLicences confirmed: PMC3859903 CC BY 3.0, PMC8011170 CC BY 4.0. Lieber 1994 abstract (doi 10.1152/jn.1994.71.3.874) gives thick 1.66, thin 1.30, limit 4.26 and range 2.6-3.4 um: agrees. Sheaths and dystrophin agree with PMC8011170; titin span with PMC3859903. About 300 myosins per thick filament: abstract, doi 10.1111/asj.12826.\nCORRECTED: titin is no longer the largest known polypeptide (algal PKZILLA-1, 4.7 MDa, Science 2024, doi 10.1126/science.ado3290; the preprint abstract says it exceeds titin); now \"largest protein in the human body\". Training sentence softened.\nRecomputed: bands at 3.4 and 2.8 um, 35 700 sarcomeres, 1.4 cm, 2000 myofibrils (80 % filling assumed).\nFigure looked at: bands, H zone, Z and M lines and titin correct; top row schematic, sarcomeres to scale lengthwise only.\nWikipedia gives a mammalian A band of 1.85 um; the page uses the human measurements.\nRemains unverified in an opened source (undisputed textbook anatomy): myofibril width about 1 um, fibre dimensions, pennation, membrane systems, six thin filaments round each thick one, how training thickens fibres."
+ },
+ {
+  "page": "neuroscience/neurons-and-synapses/glial-cells",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/neuroscience/neurons-and-synapses/glial-cells.md",
+   "figures/neuroscience/neurons-and-synapses/glial-cells.py",
+   "figures/neuroscience/neurons-and-synapses/glial-cells.svg"
+  ],
+  "notes": "Independent check. Re-read: Wikipedia \"Glia\"; PMC6274740 and PMC6829860 in full; PMC11944370 and PMC8068327 (searched); PMC6121290 (abstract, added). CC BY 4.0 confirmed for all five. Confirmed: about 85 billion glia, oligodendrocytes 45 to 75 %, microglia about 10 % or less, yolk sac origin, 1.47 um/min, Kir4.1 buffering, axonal forms of Guillain-Barre syndrome.\nAbstracts only, not listed: Jessen 2016 (10.1113/JP270874), Schwann cells clear myelin and form tracks after injury; Sykova 2008 (10.1152/physrev.00027.2007), extracellular volume about 20 %; Nimmerjahn 2005 (10.1126/science.1110647), moving microglial branches.\nRecomputed: 0.046 and 0.18 mmol/L per impulse, 7.6 mmol/L after 20, E_K -95 to -78 mV.\nCorrected: oligodendrocyte processes \"up to about 15\" now 15 to 50, since sources disagree; the syndrome of Kir4.1 loss \"fits\" rather than \"confirms\" the estimate, and deafness and kidney signs are mentioned.\nDisagreement: PMC6274740 calls astrocytes the most abundant glia; the page says oligodendrocytes \"in many counts\".\nNot verified: \"dozens of tips, within hours\" (inference); satellite and ependymal cells from Wikipedia only. The worked example ignores removal and assumes all axons fire together."
+ },
+ {
+  "page": "anatomy/nervous-and-endocrine-systems/brain-gross-anatomy",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/anatomy/nervous-and-endocrine-systems/brain-gross-anatomy.md",
+   "figures/anatomy/nervous-and-endocrine-systems/brain-gross-anatomy.py",
+   "figures/anatomy/nervous-and-endocrine-systems/brain-gross-anatomy.svg"
+  ],
+  "notes": "Independent check (second agent). Opened: Wikipedia \"Human brain\" (mass, neuron counts, 150 mL, 5-6 h, 15 % of output, 20 % of oxygen, ten cranial nerves, three openings: confirmed); Proulx 2021, PMC8004496, CC BY 4.0 confirmed, searched for the cited points.\nChanged: Pessa 2023 replaced by Proulx: its CC BY version could not be confirmed, and it is a single-author study of seven cadavers. Added: recent MRI volumes of 254-331 mL, which make the turnover slower (300/0.35 = 14 h).\n0.3-0.4 mL/min and 90-150 mL: PMC4016637 (not listed: CC BY 2.0 per the first writer, not in the schema).\nSource error avoided: Wikipedia puts the aqueduct \"between the pons and the cerebellum\"; it runs through the midbrain, as written.\nRecomputed: 504 mL/day, 3.4 a day, 7.1 and 4.3 h, 41 g (29 g at density 1.03).\nNot verified in a source opened: densities 1.04 and 1.007 (assumed on the page, no source found); falx; no open extradural or subdural space; names of the haemorrhages; which ventricles enlarge in aqueduct obstruction; brainstem \"a few centimetres wide\"; how often the circle of Willis is incomplete (abstract PMID 37209774 confirms only that variants exist). Standard textbook anatomy.\nFigure viewed: positions and order of the fluid path are right; schematic, not to scale."
+ },
+ {
+  "page": "neuroscience/nervous-system-organisation/divisions-of-the-nervous-system",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/neuroscience/nervous-system-organisation/divisions-of-the-nervous-system.md",
+   "figures/neuroscience/nervous-system-organisation/crossing-pathways.py",
+   "figures/neuroscience/nervous-system-organisation/crossing-pathways.svg"
+  ],
+  "notes": "Independent check done.\nKomarowska 2013: CC BY 4.0 confirmed; abstract supports the Brown-Sequard pattern (same-side paralysis and position sense, opposite-side pain and temperature).\nAbstracts read, not listed: Mackel 1988 doi 10.1113/jphysiol.1988.sp017182 (touch afferents 20-60 m/s), Matthews 1984 doi 10.1113/jphysiol.1984.sp015116 (25-30 and about 40 ms, thumb flexor), Marsden 1976 doi 10.1113/jphysiol.1976.sp011481 (about 45 ms, cortical route defended): agree.\nCORRECTED: the muscle recorded is the long flexor of the thumb, in the forearm, not a hand muscle; in the hemisection example \"touch\" is now \"fine touch\", since crude touch also has a crossed route.\nRecomputed: 23 ms and 8 ms (0.7 m and 0.25 m are assumed). 60 m/s is a touch value; spindle and motor axons differ, so it is an order of magnitude.\nFigure looked at: crossings, cut and lost/kept labels agree with the text.\nWikipedia \"Human brain\" NOT reopened in this check.\nRemains unverified in an opened source (standard textbook): detailed course of the tracts, spinal rhythm circuits, midbrain role, same-side cerebellum, bilateral trunk control, corticothalamic feedback."
+ },
+ {
+  "page": "neuroscience/nervous-system-organisation/cerebral-cortex",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/neuroscience/nervous-system-organisation/cerebral-cortex.md",
+   "figures/neuroscience/nervous-system-organisation/cerebral-cortex.py",
+   "figures/neuroscience/nervous-system-organisation/cerebral-cortex.svg"
+  ],
+  "notes": "Independent check. Re-read: Wikipedia \"Cerebral cortex\"; Wagstyl 2020 and Overduin & Servos 2008 (full texts searched). CC BY 4.0 confirmed for both. Confirmed: 0.12 m2 per hemisphere, two thirds buried, 14 to 16 billion neurons, 40 % of brain mass, 90 % neocortex, layer contents and outputs, inside-out order, Brodmann 1909, Mountcastle 1957, 1.8 to 4.5 mm, layer IV thick and sublayered in V1 with a sharp V1/V2 border, layer shares 7.5/5.6/20.8/5.5/14.8/17.8.\nRecomputed: 600 cm3, 6.7 cm, 564 cm2, 4.3, 13.8 cm, 67 000 per mm2, 13 000 per column.\nCorrected: \"finger zones overlap\" was stated as a general fact; now given as the result of one imaging study, which tested three fingers and did not itself show anatomical overlap.\nAssumed: mean thickness 2.5 mm, column width 0.5 mm. Brain volume 1260 cm3 is a typical male value, from the writer's source, not reopened.\nFigure: layer shares are the averaged training examples of the atlas (\"approximate relative thickness\"), not a measured mean. Area borders simplified; the primary visual area is mostly medial.\nNot verified (textbook): layer IV hard to see in motor cortex, \"ten per cent\" and left/right myths, few brains behind Brodmann's map, several-fold density variation."
+ },
+ {
+  "page": "anatomy/musculoskeletal-system/axial-skeleton",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/anatomy/musculoskeletal-system/axial-skeleton.md",
+   "figures/anatomy/musculoskeletal-system/axial-skeleton.py",
+   "figures/anatomy/musculoskeletal-system/axial-skeleton.svg"
+  ],
+  "notes": "Independent check (second agent). Opened: Wikipedia \"Vertebral column\" (33 vertebrae, 7/12/5/5/4, curves and when they appear, about 10 % with another number: confirmed); full texts of Kim 2021 (disc structure, few vessels, radial expansion loading the anulus) and Becker 2022 (transitional vertebrae 5 to 35.6 %). CC BY 4.0 confirmed for both.\nAdded: vertebral artery enters at C6 in 92 % (Tudose 2023, CC BY 4.0 confirmed; abstract read).\nRecomputed: 80 = 22+6+1+26+25; 126; 23 discs (6 cervical, 12 thoracic, 5 lumbar); load ratio 8, width 2.8; 800, 1300, 900 N.\nAssumed and labelled: 5 and 40 kg above the discs, 0.05 m muscle lever, 0.40 m reach.\nSeen by the first writer as abstracts, not reopened: 10.1097/BOT.0000000000002919 (rib classes), 10.1016/j.wneu.2017.11.148 (cervical rib).\nNot verified in a source opened: totals 80/126/206, ossicles and hyoid, list of skull bones, fontanelles, second rib at the sternal angle, calcifying costal cartilage. Undisputed textbook anatomy.\nFigure viewed: curves, rib classes and vertebral parts are right. Schematic: C1 is drawn like the other vertebrae although it has no body, and sizes grow linearly by construction."
+ },
+ {
+  "page": "anatomy/cardiorespiratory-system/systemic-and-pulmonary-circulation",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/anatomy/cardiorespiratory-system/systemic-and-pulmonary-circulation.md",
+   "figures/anatomy/cardiorespiratory-system/two-circuits.py",
+   "figures/anatomy/cardiorespiratory-system/two-circuits.svg"
+  ],
+  "notes": "Independent check done.\nLicences confirmed CC BY 4.0: Hilde 2020 (table: wedge 8, right atrium 5, SVR 16 WU, agree), Liu 2023 (mean PAP above 20 mmHg, agrees).\nAbstracts read, not listed: Kovacs 2009 doi 10.1183/09031936.00145608 (14.0 +/- 3.3 mmHg, rarely above 20, steeper exercise rise in older people), Popieluszko 2018 doi 10.1016/j.jvs.2017.06.097 (23 882 arches, 80.9 %): agree.\nWikipedia \"Circulatory system\" reread: 1242, 1628, 1661, kidneys 20 %, blood volume, portal vein agree. It does not contain Harvey's calculation, and names the fetal shunt wrongly (truncus arteriosus).\nCORRECTED: the capillary-bed item ignored the lungs and the kidney; the two fetal passages are now named (the ductus is a vessel, not an opening).\nRecomputed: 15 and 1.0 mmHg per L/min, 1240 and 190 mW, ratio 6.6, 50 s, 4.5 s, 7.5 min.\nFigure looked at: flow directions, portal vein and pressures correct.\nAssumed: right atrium 3, left atrium 8, aortic mean 93 mmHg, stroke volume 100 mL.\nNot reopened: Wikipedia \"Lung\" (450 mL). Remains unverified in an opened source (textbook): aortic branches, fetal passages, Harvey's argument, capillary recruitment, apex-base gradient, bronchial drainage."
+ },
+ {
+  "page": "anatomy/cardiorespiratory-system/lower-respiratory-tract",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/anatomy/cardiorespiratory-system/lower-respiratory-tract.md",
+   "figures/anatomy/cardiorespiratory-system/lower-airways.py",
+   "figures/anatomy/cardiorespiratory-system/lower-airways.svg"
+  ],
+  "notes": "Independent check. Re-read: Wikipedia \"Lung\"; Pietras 2021 (searched, CC BY 4.0 confirmed): right 30 to 60 %, left 25 to 60 %, trachea 1.5 to 34 %. Confirmed in \"Lung\": 95 % type I, type II replacing type I, barrier 0.5 to 2 um, acinus 10 mm, one sixth of alveoli at birth, surfaces 50 to 75 and 70 to 145 m2, horizontal fissure incomplete in 25 %, apex above the first rib, pneumothorax, bronchial arteries from the aorta.\nAbstracts, not listed: Ochs 2004 10.1164/rccm.200308-1107OC (480 million, 4.2e6 um3, six lungs), Li 2020 10.1159/000509939 (trachea 104 to 109 mm, bronchi 13.2 and 44.2 mm).\nRecomputed: 2.0 L, 200 um, 60 m2, 0.077 m2, ratio about 790; area x1.26 per step, x40 after 16; 98 and 2.4 cm/s. No error found in text or figure.\nAssumed: trachea 1.8 cm, flow 0.25 L/s, ideal symmetric tree. Wikipedia quotes 300 million alveoli (older estimate); the page uses the newer count.\nNot verified (textbook): 2.5 to 3 L left after a quiet breath; eight to ten segments on the left; bronchiole width; film analogy of the pleura; direction of the fissures.\nFigure: schematic; lower-lobe bronchi are drawn behind the other lobes."
+ },
+ {
+  "page": "anatomy/urogenital-system/nephron-structure",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/anatomy/urogenital-system/nephron-structure.md",
+   "figures/anatomy/urogenital-system/nephron-segments-and-vessels.py",
+   "figures/anatomy/urogenital-system/nephron-segments-and-vessels.svg"
+  ],
+  "notes": "Independent check (second agent). Opened: Wikipedia \"Nephron\" (segments, 15 % juxtamedullary, narrower efferent arteriole, one fifth of plasma filtered, juxtaglomerular apparatus, collecting duct from the ureteric bud: confirmed); Savas 2020 full text, CC BY 4.0 confirmed (three-layer barrier, interlocking foot processes, slit diaphragm, nephrin, podocin).\nNephron number (average 0.9-1 million, range about 200,000 to over 2.5 million) and no new nephrons after about 36 weeks: abstract PMID 21604189, reread; not open, so not listed. Wikipedia gives 1-1.5 million.\nWikipedia calls the connecting tubule both the last part of the tubule and the first of the collecting system; the page counts it with the nephron.\nRecomputed: 62.5 nL/min, 0.090 mL/day, 625 and 1136 mL/min. ASSUMED: 1e6 identical nephrons per kidney, plasma 55 % of blood, a drop of about 0.05 mL.\nNot verified in a source opened (searches found none): straight proximal tubule reaching the outer medulla; collecting duct cells becoming columnar; fine structure of the distal tubule; efferent blood losing little oxygen; fenestrae holding back cells. Standard histology, please check.\nNo change to the page was needed.\nFigure viewed: order, macula densa at the vascular pole and flow directions are right. Schematic: a long-loop corpuscle lies closer to the medulla, and peritubular capillaries are left out."
+ },
+ {
+  "page": "pathology/cell-injury/cell-injury-and-death",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/pathology/cell-injury/cell-injury-and-death.md",
+   "figures/pathology/cell-injury/injury-necrosis-apoptosis.py",
+   "figures/pathology/cell-injury/injury-necrosis-apoptosis.svg"
+  ],
+  "notes": "Independent check done.\nLicences confirmed CC BY 4.0. Simard 2012 full text searched: ATP fall of 80-85 % or more, transition pore, sodium entry, blebs where membrane leaves the cytoskeleton: agree. Vu 2024: caspases 9, 8, 3 and 7, cytochrome c, Fas, necroptosis inflammatory, apoptosis generally not: agree.\nCORRECTED: necrosis \"always\" pathological is now \"almost always\": abstracts of reviews describe necroptosis in embryonic development and tissue homeostasis (doi 10.1007/s00109-023-02363-y).\nRecomputed: 86 s, 69 s, 1 + 58/290 = 1.20. ATP pool 0.1 mol and 100 mol/day are the values on the wiki page Cellular energy metabolism. The 58 mmol gain is invented and labelled.\nFigure looked at: agrees with the text.\nRemains unverified in an opened source (standard textbook, no precise figures given): calcium gradient of about 1e4, nuclear changes, groups versus single cells, neuron versus fibroblast, time course in heart muscle, troponin, physiological examples of apoptosis, autolysis.\nNo statement about how well a treatment works."
+ },
+ {
+  "page": "immunology/antigen-presentation/lymphoid-organs",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/immunology/antigen-presentation/lymphoid-organs.md",
+   "figures/immunology/antigen-presentation/lymph-node-structure.py",
+   "figures/immunology/antigen-presentation/lymph-node-structure.svg"
+  ],
+  "notes": "Independent check. All five references searched in full text, CC BY 4.0 confirmed for each. Confirmed: 40 %, 39 % and 2 % of immune cells, 80 % neutrophils in marrow; entry at the cortico-medullary junction, 4 to 5 days in the medulla; cuboidal venule cells, no capsule in tertiary structures; sinus, CXCL13, CCL19, CCL21; red and white pulp.\nCorrected: the medulla was called the main place of negative selection. The cited review (Hu 2015) says the majority occurs in the cortex; Stritesky 2013 (10.1073/pnas.1217532110, abstract) gives 75 % cortex, 25 % medulla in mice. Corrected: the human spleen lacks the marginal zone of the mouse, it does not just \"differ in detail\" (Steiniger 2015, 10.1111/imm.12469, abstract, licence not open, not listed). Red pulp spaces are lined by endothelium with resident macrophages, not by macrophages alone.\nThymic involution and falling output: abstract of Brunner 2011 (10.1016/j.arr.2010.08.003).\nRecomputed: e^-1 = 0.37, e^-3 = 0.050; frequency, cell number and daily exchange are assumed.\nNot verified (textbook): more blood flow and brief retention of lymphocytes in a reactive node; memory and antibody-secreting cells in marrow; position of the thymus. den Haan 2012 (mouse white pulp) was read by the writer, not reopened.\nFigure: schematic, no error found."
+ },
+ {
+  "page": "immunology/antigen-presentation/mhc-molecules",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/immunology/antigen-presentation/mhc-molecules.md",
+   "figures/immunology/antigen-presentation/mhc-class-i-and-ii.py",
+   "figures/immunology/antigen-presentation/mhc-class-i-and-ii.svg"
+  ],
+  "notes": "Independent check (second agent). Full texts: Wieczorek 2017 (searched for the cited points: domains, anchors P2/P-omega and P1, P4, P6, P9, closed and open groove, bulging, 13-25 residues, CLIP, tapasin, HLA-DM, HLA loci) and Sanchez-Trincado 2017 (class I 8-11 or 9-11, class II 9-22, eight-stranded floor). CC BY 4.0 confirmed for both.\nIPD-IMGT/HLA paper (doi 10.1093/nar/gkac1011, licence not returned, not listed): 35,077 alleles in July 2022, 964 in December 1998, 6p21.3, growth through new sequencing: confirmed.\nCross-presentation by dendritic cells: confirmed in abstracts PMID 31143179 and 31652460.\nCorrected: \"the same on every cell\" (class II is not on every cell) now \"the same in every cell that makes them\".\nRecomputed: 0.162, 0.026, 1.3e-8, 0.4375; ratio 6.2. ASSUMED on the page: 2 % binding (as on the page on antigens), 30 candidates, independence.\nNot verified in a source opened: very little class I on red cells (searches found nothing); class II on other cells when stimulated; thousands of self peptides; most carriers of a risk allele staying well; Greek derivation. Standard statements.\nFigure viewed: domains, anchors (2 and 9; 1, 4, 6 and 9 of the core), 9 and 15 residues agree with the text; blocks not to scale."
+ },
+ {
+  "page": "immunology/adaptive-immunity/clonal-selection",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/immunology/adaptive-immunity/clonal-selection.md",
+   "figures/immunology/adaptive-immunity/clonal-selection-steps.py",
+   "figures/immunology/adaptive-immunity/clonal-selection-steps.svg"
+  ],
+  "notes": "Independent check done.\nLicences confirmed: Zarnitsyna and Jackson CC BY 3.0, Deshpande CC BY 4.0. Full texts searched: 1e15 receptors, 1e11-1e12 human T cells, 15-1500 CD8 cells per epitope (mouse spleen), two alpha chains; median 600 and 10.5-fold; probabilities over many orders of magnitude: agree.\nWikipedia \"Clonal selection\" reread: dates 1900, 1955, 1957, 1958 and postulates agree. Nossal and Lederberg 1958 exists (Nature 181:1419, doi 10.1038/1811419a0); no abstract, original not read.\nCORRECTED: identical twins carry \"largely\" different samples: their T cell repertoires overlap about as much as those of unrelated people, though gene usage is shared (abstract, doi 10.1073/pnas.1319389111).\nRecomputed: 13.3, 6.6, 16.0, 9.4 doublings; 6.6 and 3.3 days; 10.5-fold = 3.4 doublings.\nAssumed and labelled: 100 precursors, 1e6 effectors, 12 h per division (no source found), 100-fold more memory cells.\nFigure looked at: consistent; cell numbers symbolic.\nRemains unverified in an opened source: artificial antigens as the reason selection lost favour (not in Wikipedia), second signal, self-reactive clones in healthy people, clonality in lymphoid tumours. Standard statements."
+ },
+ {
+  "page": "pathology/neoplasia/neoplasia-and-tumour-nomenclature",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/pathology/neoplasia/neoplasia-and-tumour-nomenclature.md",
+   "figures/pathology/neoplasia/clonal-and-polyclonal-growth.py",
+   "figures/pathology/neoplasia/clonal-and-polyclonal-growth.svg"
+  ],
+  "notes": "Independent check. Ciebiera 2020: abstract read, CC BY 4.0 confirmed; it supports benign, monoclonal, from myometrial stem cells, steroid-responsive. Wikipedia \"Neoplasm\" and \"Cancer\" were read by the writer and NOT reopened in this check.\nAbstracts read, not listed (not openly licensed or licence not open or not checked): Novelli 2003 10.1073/pnas.0437825100 and Jovanovic 2003 10.1210/jc.2002-021552, large X-inactivation patches in normal colon, breast and thyroid; Drummond 2018 10.1016/j.ccell.2017.12.001, rhabdomyosarcoma at sites without skeletal muscle.\nRecomputed: 2^(1-n) = 0.063 (n = 5), 0.0020 (n = 10); 2^30 = 1.07e9 cells, 1.07 cm3; ten more doublings 1.1 L. Cell size and no cell loss are assumptions.\nCorrected: \"most benign tumours are not cancer\" (none is) reworded; the patch caveat said \"small patch\", but patches are large in some tissues and can mislead the test; caption now says the cell-by-cell mosaic is a simplification.\nFigure: counts 11/14, 43/29 and 25 agree with the drawing.\nNot verified in an opened source (standard nomenclature): table rows for papilloma, chondroma, osteoma, vascular and melanocytic tumours; teratoma, polyp, mesothelioma. Please compare with a current WHO classification."
+ },
+ {
+  "page": "epidemiology-and-public-health/measures-of-association/odds-ratio",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/epidemiology-and-public-health/measures-of-association/odds-ratio.md",
+   "figures/epidemiology-and-public-health/measures-of-association/odds-ratio-against-risk-ratio.py",
+   "figures/epidemiology-and-public-health/measures-of-association/odds-ratio-against-risk-ratio.svg"
+  ],
+  "notes": "Independent check (second agent). Opened: CDC Lesson 3 Section 5 (cross-product, Table 3.15 5.2 against 5.0, prison 28/157 and 4/137, varicella 18/152 and 3/7: confirmed); STROBE full text searched, CC BY 4.0 confirmed (meaning of the OR depends on control sampling; matched OR is the ratio of discordant pairs).\nSampling schemes now supported: Pearce 1993, abstract PMID 8144304, not open, not listed: controls from person-time, from the start or from survivors give the rate ratio, risk ratio or odds ratio, and rarity matters only when one measure is read as another. The sentence on the rare-disease condition was made precise accordingly.\nRecomputed: OR 3.062 and 3.068; 1.99 and 2.34; prison OR 7.217, back to RR 6.108; 0.846 for staying free; varicella 0.179; OR for RR 2: 2.02, 2.25, 3.5, 6.0; OR 3 at 0.3 gives 1.875; collapsed OR 5.44; formulas rederived.\nInvented and labelled: population of 10,000 (3.07 also on the study designs page), two strata.\nNot checked by me in a source: non-collapsibility (the first writer saw abstracts PMID 25867114 and 34119646); the example proves itself by computation. Logistic regression is only named.\nFigure viewed: curves, dashed lines and labels agree with the computed values."
+ },
+ {
+  "page": "epidemiology-and-public-health/bias-and-causation/confounding",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/epidemiology-and-public-health/bias-and-causation/confounding.md",
+   "figures/epidemiology-and-public-health/bias-and-causation/confounding-by-severity.py",
+   "figures/epidemiology-and-public-health/bias-and-causation/confounding-by-severity.svg"
+  ],
+  "notes": "Independent check done.\nSTROBE explanation (PMC2020496): CC BY 4.0 and authors confirmed; text searched: confusion of effects, residual confounding with broad classes, matched case-control odds ratio biased towards 1, advice against choosing confounders by significance tests: agree.\nWikipedia \"Confounding\" reread: criteria and their limits, maternal age and Down syndrome, indication, colliders, randomisation agree. Its remark that differing stratum risk ratios mean confounding is wrong (effect modification) and is not used.\nRecomputed: 0.164, 0.112, 1.46; distortion 8.2/2.8 = 2.93; standardised 0.11/0.22; Mantel-Haenszel 35.2/70.4 = 0.5. Bounds (at most gamma, at most p1/p0) hold for one binary confounder and multiplicative effects, as the page assumes.\nFigure looked at: lines, points and arrows agree with the table.\nNo error found, page text unchanged.\nThe treatment table is INVENTED and labelled so.\nRemains unverified in an opened source: that Down syndrome is commoner in fourth and fifth children (Wikipedia explains the confounding, gives no figures); salt, blood pressure and stroke (illustration only); change of the odds ratio without confounding (textbook)."
  }
 ]

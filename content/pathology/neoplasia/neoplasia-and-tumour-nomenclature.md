@@ -37,7 +37,7 @@ A neoplasm is an abnormal growth of tissue with three properties.
 
 Autonomy is a matter of degree. Many neoplasms still need a blood supply from the host, and some still respond to hormones, as uterine fibroids do to steroid hormones.
 
-**Neoplasia** is the process. **Tumour** originally meant any swelling, and is one of the classical signs of inflammation; today it is used mostly as a synonym of neoplasm. **Cancer** means a *malignant* neoplasm. The three words are not interchangeable: most benign tumours are not cancer and never become so, while a leukaemia is a cancer that forms no lump.
+**Neoplasia** is the process. **Tumour** originally meant any swelling, and is one of the classical signs of inflammation; today it is used mostly as a synonym of neoplasm. **Cancer** means a *malignant* neoplasm. The three words are not interchangeable: benign tumours are not cancer, and most never become so, while a leukaemia is a cancer that forms no lump.
 
 ## What is not a neoplasm
 
@@ -50,7 +50,7 @@ Autonomy is a matter of degree. Many neoplasms still need a blood supply from th
 
 How can one tell that millions of cells had one ancestor? One method uses a natural marker. In the early female embryo every cell with two X chromosomes shuts one of them down, the maternal or the paternal, at random, and its descendants keep the same choice. Normal female tissue is therefore a mosaic of two kinds of cell. A growth that arose from one cell must be all of one kind.
 
-![Three panels of cells drawn as circles, filled if the maternal X chromosome is active and open with a central dot if the paternal one is. Normal tissue is a mosaic, with 11 filled and 14 open cells. Hyperplasia has more cells, 43 filled and 29 open, and is still a mosaic. In the neoplasm, within a mosaic of normal cells, all 25 cells with a red outline are filled, because they descend from one cell.](../../../figures/pathology/neoplasia/clonal-and-polyclonal-growth.svg)
+![Three panels of cells drawn as circles, filled if the maternal X chromosome is active and open with a central dot if the paternal one is. Normal tissue is a mosaic, with 11 filled and 14 open cells. Hyperplasia has more cells, 43 filled and 29 open, and is still a mosaic. In the neoplasm, within a mosaic of normal cells, all 25 cells with a red outline are filled, because they descend from one cell. Simplified: in real tissue, cells of one kind lie together in patches.](../../../figures/pathology/neoplasia/clonal-and-polyclonal-growth.svg)
 
 **Worked example.** Suppose that a growth in fact began from $n$ independent cells, each with a probability of $\tfrac12$ of having the maternal X active. The probability that all $n$ happen to be of the same type, so that the growth falsely looks clonal, is
 
@@ -58,7 +58,7 @@ $$
 P(n) = \left(\tfrac12\right)^n + \left(\tfrac12\right)^n = 2^{\,1-n} .
 $$
 
-For $n = 1$ this gives 1, as it must: one founder always yields one type. For $n = 5$ it is 0.063, for $n = 10$ it is 0.0020. A uniform pattern is thus strong evidence of one founder, or very few. There is a trap, however: a small patch of normal tissue may also be uniform, because neighbouring cells tend to share a recent ancestor. In lymphoid growths the marker is the rearranged receptor gene, which differs in each lymphocyte.
+For $n = 1$ this gives 1, as it must: one founder always yields one type. For $n = 5$ it is 0.063, for $n = 10$ it is 0.0020. A uniform pattern is thus strong evidence of one founder, or very few. There is a trap, however: a patch of normal tissue may also be uniform, because neighbouring cells tend to share an ancestor. In the human colon, breast and thyroid such patches are large, so the test alone can mislead. In lymphoid growths the marker is the rearranged receptor gene, which differs in each lymphocyte.
 
 **How many divisions?** If every daughter survived and divided, one cell would give $2^{30} \approx 1.1 \times 10^9$ cells after 30 doublings. With cells of 10 µm on a side, each occupying $10^{-9}\unit{cm^3}$, that is about $1\unit{cm^3}$. Ten more doublings would give about a litre. Most of the doublings of a tumour lie behind it before it can be felt. Real tumours take more divisions than this, because many of their cells die or stop dividing.
 

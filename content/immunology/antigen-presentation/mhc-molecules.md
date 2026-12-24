@@ -91,7 +91,7 @@ A graft that carries other HLA types is seen by the recipient's T cells as forei
 
 **"MHC molecules recognise foreign antigen."** They bind any peptide that fits. A healthy cell displays thousands of self peptides.
 
-**"The MHC is as variable as antibodies."** Antibody and T cell receptor genes are cut and rejoined in each lymphocyte, so one person has a vast number of receptors. MHC genes are not rearranged: one person has a handful of types, the same on every cell, and the variety is between people.
+**"The MHC is as variable as antibodies."** Antibody and T cell receptor genes are cut and rejoined in each lymphocyte, so one person has a vast number of receptors. MHC genes are not rearranged: one person has a handful of types, the same in every cell that makes them, and the variety is between people.
 
 **"Class I means inside, class II means outside."** This is a good first rule with exceptions. Some dendritic cells load material taken up from outside onto class I, a process called **cross-presentation**.
 
