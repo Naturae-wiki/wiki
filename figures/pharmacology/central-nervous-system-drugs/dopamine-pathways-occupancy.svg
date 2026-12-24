@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 430" width="700" height="430" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724" stroke-linejoin="round">
+<text x="165" y="24" text-anchor="middle" font-weight="bold" font-size="13">One receptor, four pathways</text>
+<rect x="15" y="42" width="300" height="76" rx="6" fill="white" stroke="#5B7F3A" stroke-width="2"/>
+<text x="27" y="62" fill="#5B7F3A" font-weight="bold">mesolimbic</text>
+<text x="27" y="82">ventral midbrain → limbic areas</text>
+<text x="27" y="104">D2 blocked: psychotic symptoms ease</text>
+<rect x="15" y="130" width="300" height="76" rx="6" fill="white" stroke="#B07A2A" stroke-width="2"/>
+<text x="27" y="150" fill="#B07A2A" font-weight="bold">mesocortical</text>
+<text x="27" y="170">ventral midbrain → frontal cortex</text>
+<text x="27" y="192">D2 blocked: role less certain</text>
+<rect x="15" y="218" width="300" height="76" rx="6" fill="white" stroke="#8C3B2E" stroke-width="2"/>
+<text x="27" y="238" fill="#8C3B2E" font-weight="bold">nigrostriatal</text>
+<text x="27" y="258">substantia nigra → striatum</text>
+<text x="27" y="280">D2 blocked: movement disorders</text>
+<rect x="15" y="306" width="300" height="76" rx="6" fill="white" stroke="#2F5D7C" stroke-width="2"/>
+<text x="27" y="326" fill="#2F5D7C" font-weight="bold">tuberoinfundibular</text>
+<text x="27" y="346">hypothalamus → pituitary</text>
+<text x="27" y="368">D2 blocked: prolactin rises</text>
+<text x="530" y="24" text-anchor="middle" font-weight="bold" font-size="13">Occupancy and movement side effects</text>
+<rect x="385" y="126" width="290" height="42" fill="#e6ecdf"/>
+<path d="M385 62V350H675" fill="none" stroke="#2b2724" stroke-width="1.2"/>
+<path d="M385 350v5" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="385" y="369" text-anchor="middle">0</text>
+<path d="M433 350v5" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="433" y="369" text-anchor="middle">2</text>
+<path d="M482 350v5" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="482" y="369" text-anchor="middle">4</text>
+<path d="M530 350v5" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="530" y="369" text-anchor="middle">6</text>
+<path d="M578 350v5" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="578" y="369" text-anchor="middle">8</text>
+<path d="M627 350v5" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="627" y="369" text-anchor="middle">10</text>
+<path d="M675 350v5" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="675" y="369" text-anchor="middle">12</text>
+<path d="M380 350h5" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="376" y="354" text-anchor="end">0 %</text>
+<path d="M380 294h5" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="376" y="298" text-anchor="end">20 %</text>
+<path d="M380 238h5" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="376" y="242" text-anchor="end">40 %</text>
+<path d="M380 182h5" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="376" y="186" text-anchor="end">60 %</text>
+<path d="M380 126h5" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="376" y="130" text-anchor="end">80 %</text>
+<path d="M380 70h5" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="376" y="74" text-anchor="end">100 %</text>
+<text x="530" y="390" text-anchor="middle">drug concentration / Kd</text>
+<text x="345" y="48">D2 receptors occupied</text>
+<path d="M385 350L390 303L395 270L400 245L404 226L409 210L414 197L419 187L424 178L428 170L433 163L438 158L443 152L448 148L453 144L458 140L462 137L467 134L472 131L477 128L482 126L486 124L491 122L496 120L501 118L506 117L511 115L516 114L520 112L525 111L530 110L535 109L540 108L544 107L549 106L554 105L559 104L564 103L569 103L574 102L578 101L583 100L588 100L593 99L598 99L602 98L607 97L612 97L617 96L622 96L627 95L632 95L636 95L641 94L646 94L651 93L656 93L660 93L665 92L670 92L675 92" fill="none" stroke="#2b2724" stroke-width="2.2"/>
+<circle cx="421" cy="182" r="5" fill="#8C3B2E"/>
+<text x="433" y="198" fill="#8C3B2E" font-weight="bold">1.22</text>
+<circle cx="482" cy="126" r="5" fill="#8C3B2E"/>
+<text x="492" y="146" fill="#8C3B2E" font-weight="bold">1.73</text>
+<circle cx="602" cy="98" r="5" fill="#8C3B2E"/>
+<text x="606" y="122" fill="#8C3B2E" font-weight="bold">2.96</text>
+<text x="480" y="250" fill="#8C3B2E">red: odds ratio of movement</text>
+<text x="480" y="265" fill="#8C3B2E">side effects against 0 % occupied</text>
+<text x="480" y="295" fill="#5B7F3A">shaded: 65 to 80 % occupied</text>
+</svg>
