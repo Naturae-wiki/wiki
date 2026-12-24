@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="350" viewBox="0 0 660 350" font-family="Helvetica, Arial, sans-serif">
+<text x="189" y="22" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">Dilution and molar conductivity</text>
+<line x1="58" y1="285" x2="326" y2="285" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="58" y1="285" x2="58" y2="44" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="53" y1="285" x2="58" y2="285" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="50" y="290" font-size="13" fill="#2b2724" text-anchor="end">0</text>
+<line x1="53" y1="232.8" x2="58" y2="232.8" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="50" y="237.8" font-size="13" fill="#2b2724" text-anchor="end">10</text>
+<line x1="53" y1="180.6" x2="58" y2="180.6" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="50" y="185.6" font-size="13" fill="#2b2724" text-anchor="end">20</text>
+<line x1="53" y1="128.3" x2="58" y2="128.3" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="50" y="133.3" font-size="13" fill="#2b2724" text-anchor="end">30</text>
+<line x1="53" y1="76.1" x2="58" y2="76.1" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="50" y="81.1" font-size="13" fill="#2b2724" text-anchor="end">40</text>
+<line x1="58" y1="285" x2="58" y2="290" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="58" y="305" font-size="13" fill="#2b2724" text-anchor="middle">0</text>
+<line x1="110.4" y1="285" x2="110.4" y2="290" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="110.4" y="305" font-size="13" fill="#2b2724" text-anchor="middle">0.02</text>
+<line x1="162.8" y1="285" x2="162.8" y2="290" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="162.8" y="305" font-size="13" fill="#2b2724" text-anchor="middle">0.04</text>
+<line x1="215.2" y1="285" x2="215.2" y2="290" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="215.2" y="305" font-size="13" fill="#2b2724" text-anchor="middle">0.06</text>
+<line x1="267.6" y1="285" x2="267.6" y2="290" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="267.6" y="305" font-size="13" fill="#2b2724" text-anchor="middle">0.08</text>
+<line x1="320" y1="285" x2="320" y2="290" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="320" y="305" font-size="13" fill="#2b2724" text-anchor="middle">0.1</text>
+<text x="189" y="327" font-size="13" fill="#2b2724" text-anchor="middle">√c / (mol/L)<tspan font-size="9.4" dy="-4.9">1/2</tspan><tspan font-size="0.1" dy="4.9">​</tspan></text>
+<text transform="translate(20 168) rotate(-90)" font-size="13" text-anchor="middle" fill="#2b2724">molar conductivity / (mS m² mol⁻¹)</text>
+<path d="M58,62.5L320,70.8" fill="none" stroke="#8C3B2E" stroke-width="2.4" stroke-linejoin="round"/>
+<text x="283.3" y="60.6" font-size="14" fill="#8C3B2E" text-anchor="middle">HCl</text>
+<path d="M58,206.8L320,211.7" fill="none" stroke="#2F5D7C" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="9 4"/>
+<text x="283.3" y="202" font-size="14" fill="#2F5D7C" text-anchor="middle">KCl</text>
+<path d="M58,219L320,223.7" fill="none" stroke="#5B7F3A" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="2 4"/>
+<text x="283.3" y="241" font-size="14" fill="#5B7F3A" text-anchor="middle">NaCl</text>
+<path d="M58,81L58.1,81L58.3,81.2L58.7,81.8L59.2,83.3L59.8,86L60.5,90.2L61.3,96.1L62.2,103.5L63.1,112.2L64.2,121.7L65.4,131.6L66.6,141.6L68,151.2L69.4,160.5L70.9,169.2L72.5,177.3L74.1,184.7L75.9,191.6L77.7,197.9L79.6,203.6L81.6,208.9L83.7,213.7L85.8,218.1L88,222.1L90.3,225.8L92.6,229.2L95.1,232.3L97.6,235.2L100.2,237.8L102.8,240.3L105.6,242.6L108.4,244.7L111.2,246.6L114.2,248.4L117.2,250.1L120.2,251.7L123.4,253.1L126.6,254.5L129.9,255.8L133.2,257L136.7,258.1L140.1,259.2L143.7,260.2L147.3,261.1L151,262L154.8,262.9L158.6,263.7L162.5,264.4L166.4,265.1L170.4,265.8L174.5,266.4L178.7,267L182.9,267.6L187.1,268.2L191.5,268.7L195.9,269.2L200.3,269.7L204.9,270.1L209.5,270.6L214.1,271L218.8,271.4L223.6,271.8L228.4,272.1L233.3,272.5L238.3,272.8L243.3,273.1L248.4,273.4L253.5,273.7L258.8,274L264,274.3L269.4,274.5L274.7,274.8L280.2,275L285.7,275.3L291.3,275.5L296.9,275.7L302.6,275.9L308.3,276.1L314.1,276.3L320,276.5" fill="none" stroke="#B07A2A" stroke-width="2.6" stroke-linejoin="round"/>
+<text x="113" y="177.9" font-size="14" fill="#B07A2A" text-anchor="start">ethanoic acid</text>
+<text x="512" y="22" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">Limiting ionic conductivities</text>
+<text x="444" y="67" font-size="14" fill="#2b2724" text-anchor="end">H<tspan font-size="10.1" dy="-5.3">+</tspan><tspan font-size="0.1" dy="5.3">​</tspan></text>
+<rect x="452" y="52" width="159.9" height="20" rx="0" fill="#d9b8ae" stroke="#2b2724" stroke-width="1"/>
+<text x="617.9" y="67" font-size="13" fill="#2b2724" text-anchor="start"></text>
+<text x="605.9" y="67" font-size="13" fill="#2b2724" text-anchor="end">34.98</text>
+<text x="444" y="101" font-size="14" fill="#2b2724" text-anchor="end">OH<tspan font-size="10.1" dy="-5.3">−</tspan><tspan font-size="0.1" dy="5.3">​</tspan></text>
+<rect x="452" y="86" width="90.8" height="20" rx="0" fill="#b9cbd8" stroke="#2b2724" stroke-width="1"/>
+<text x="548.8" y="101" font-size="13" fill="#2b2724" text-anchor="start">19.86</text>
+<text x="444" y="135" font-size="14" fill="#2b2724" text-anchor="end">Cl<tspan font-size="10.1" dy="-5.3">−</tspan><tspan font-size="0.1" dy="5.3">​</tspan></text>
+<rect x="452" y="120" width="34.9" height="20" rx="0" fill="#b9cbd8" stroke="#2b2724" stroke-width="1"/>
+<text x="492.9" y="135" font-size="13" fill="#2b2724" text-anchor="start">7.63</text>
+<text x="444" y="169" font-size="14" fill="#2b2724" text-anchor="end">K<tspan font-size="10.1" dy="-5.3">+</tspan><tspan font-size="0.1" dy="5.3">​</tspan></text>
+<rect x="452" y="154" width="33.6" height="20" rx="0" fill="#d9b8ae" stroke="#2b2724" stroke-width="1"/>
+<text x="491.6" y="169" font-size="13" fill="#2b2724" text-anchor="start">7.35</text>
+<text x="444" y="203" font-size="14" fill="#2b2724" text-anchor="end">Na<tspan font-size="10.1" dy="-5.3">+</tspan><tspan font-size="0.1" dy="5.3">​</tspan></text>
+<rect x="452" y="188" width="22.9" height="20" rx="0" fill="#d9b8ae" stroke="#2b2724" stroke-width="1"/>
+<text x="480.9" y="203" font-size="13" fill="#2b2724" text-anchor="start">5.01</text>
+<text x="444" y="237" font-size="14" fill="#2b2724" text-anchor="end">CH<tspan font-size="10.1" dy="3.9">3</tspan><tspan font-size="0.1" dy="-3.9">​</tspan>COO<tspan font-size="10.1" dy="-5.3">−</tspan><tspan font-size="0.1" dy="5.3">​</tspan></text>
+<rect x="452" y="222" width="18.7" height="20" rx="0" fill="#b9cbd8" stroke="#2b2724" stroke-width="1"/>
+<text x="476.7" y="237" font-size="13" fill="#2b2724" text-anchor="start">4.09</text>
+<text x="444" y="271" font-size="14" fill="#2b2724" text-anchor="end">Li<tspan font-size="10.1" dy="-5.3">+</tspan><tspan font-size="0.1" dy="5.3">​</tspan></text>
+<rect x="452" y="256" width="17.6" height="20" rx="0" fill="#d9b8ae" stroke="#2b2724" stroke-width="1"/>
+<text x="475.6" y="271" font-size="13" fill="#2b2724" text-anchor="start">3.86</text>
+<text x="512" y="305" font-size="13" fill="#2b2724" text-anchor="middle">mS m² mol<tspan font-size="9.4" dy="-4.9">−1</tspan><tspan font-size="0.1" dy="4.9">​</tspan>, 25 °C</text>
+</svg>
