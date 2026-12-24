@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420" font-family="sans-serif">
+<path d="M330 48 L170 90" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M170 124 L170 164" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M170 198 L170 238" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M170 272 L170 312" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M170 346 L170 370" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M390 48 L550 90" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M550 124 L550 164" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M550 198 L550 238" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M550 272 L550 312" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M550 346 L550 370" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="300" y="14" width="120" height="34" fill="#e9e5df" stroke="#2b2724" stroke-width="1.5" rx="6"/>
+<path d="M170 90 L178.9 91.3 L177.1 84.5 Z" fill="#2b2724"/>
+<rect x="115" y="90" width="110" height="34" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5" rx="6"/>
+<path d="M170 164 L173.5 155.7 L166.5 155.7 Z" fill="#2b2724"/>
+<rect x="115" y="164" width="110" height="34" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5" rx="6"/>
+<path d="M170 238 L173.5 229.7 L166.5 229.7 Z" fill="#2b2724"/>
+<rect x="115" y="238" width="110" height="34" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5" rx="6"/>
+<path d="M170 312 L173.5 303.7 L166.5 303.7 Z" fill="#2b2724"/>
+<rect x="115" y="312" width="110" height="34" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5" rx="6"/>
+<path d="M170 370 L173.5 361.7 L166.5 361.7 Z" fill="#2b2724"/>
+<rect x="45" y="370" width="250" height="34" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5" rx="6" stroke-dasharray="5 3"/>
+<path d="M550 90 L542.9 84.5 L541.1 91.3 Z" fill="#2b2724"/>
+<rect x="495" y="90" width="110" height="34" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5" rx="6"/>
+<path d="M550 164 L553.5 155.7 L546.5 155.7 Z" fill="#2b2724"/>
+<rect x="495" y="164" width="110" height="34" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5" rx="6"/>
+<path d="M550 238 L553.5 229.7 L546.5 229.7 Z" fill="#2b2724"/>
+<rect x="495" y="238" width="110" height="34" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5" rx="6"/>
+<path d="M550 312 L553.5 303.7 L546.5 303.7 Z" fill="#2b2724"/>
+<rect x="495" y="312" width="110" height="34" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5" rx="6"/>
+<path d="M550 370 L553.5 361.7 L546.5 361.7 Z" fill="#2b2724"/>
+<rect x="425" y="370" width="250" height="34" fill="#dfe8d5" stroke="#2b2724" stroke-width="2.5" rx="6"/>
+<text x="360" y="35.9" font-size="14" fill="#2b2724" text-anchor="middle">choose a</text>
+<text x="170" y="111.9" font-size="14" fill="#2b2724" text-anchor="middle">a = false</text>
+<text x="182" y="147.6" font-size="13" fill="#2b2724">a or b</text>
+<text x="170" y="185.9" font-size="14" fill="#2b2724" text-anchor="middle">b = true</text>
+<text x="182" y="221.6" font-size="13" fill="#2b2724">a or ¬b or c</text>
+<text x="170" y="259.9" font-size="14" fill="#2b2724" text-anchor="middle">c = true</text>
+<text x="182" y="295.6" font-size="13" fill="#2b2724">a or ¬c or d</text>
+<text x="170" y="333.9" font-size="14" fill="#2b2724" text-anchor="middle">d = true</text>
+<text x="170" y="391.6" font-size="13" fill="#2b2724" text-anchor="middle">conflict: ¬b or ¬d is violated</text>
+<text x="550" y="111.9" font-size="14" fill="#2b2724" text-anchor="middle">a = true</text>
+<text x="562" y="147.6" font-size="13" fill="#2b2724">¬a or ¬c</text>
+<text x="550" y="185.9" font-size="14" fill="#2b2724" text-anchor="middle">c = false</text>
+<text x="562" y="221.6" font-size="13" fill="#2b2724">¬a or c or d</text>
+<text x="550" y="259.9" font-size="14" fill="#2b2724" text-anchor="middle">d = true</text>
+<text x="562" y="295.6" font-size="13" fill="#2b2724">¬b or ¬d</text>
+<text x="550" y="333.9" font-size="14" fill="#2b2724" text-anchor="middle">b = false</text>
+<text x="550" y="391.6" font-size="13" fill="#2b2724" text-anchor="middle">all six clauses satisfied</text>
+<text x="36" y="111.5" font-size="13" fill="#8a837c" text-anchor="middle">chosen</text>
+<text x="36" y="185.6" font-size="13" fill="#8a837c" text-anchor="middle">forced</text>
+<text x="36" y="259.6" font-size="13" fill="#8a837c" text-anchor="middle">forced</text>
+<text x="36" y="333.6" font-size="13" fill="#8a837c" text-anchor="middle">forced</text>
+</svg>

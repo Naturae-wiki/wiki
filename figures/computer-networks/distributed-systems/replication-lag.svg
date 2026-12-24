@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 350" width="760" height="350" font-family="sans-serif">
+<path d="M194 99 L268 138" fill="none" stroke="#2F5D7C" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M194 99 L564 208" fill="none" stroke="#2F5D7C" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M194 36 L194 67" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M305 266 L305 240" fill="none" stroke="#8C3B2E" stroke-width="1.5"/>
+<path d="M342 186 L342 170" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M453 266 L453 240" fill="none" stroke="#8C3B2E" stroke-width="1.5"/>
+<path d="M638 266 L638 240" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M120 312 L712 312" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M120 312 L120 317" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M194 312 L194 317" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M268 312 L268 317" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M342 312 L342 317" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M416 312 L416 317" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M490 312 L490 317" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M564 312 L564 317" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M638 312 L638 317" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M712 312 L712 317" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="120" y="69" width="74" height="30" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="194" y="69" width="518" height="30" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="120" y="139" width="148" height="30" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="268" y="139" width="444" height="30" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M268 138 L262.3 131 L259 137.2 Z" fill="#2F5D7C"/>
+<rect x="120" y="209" width="444" height="30" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="564" y="209" width="148" height="30" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M564 208 L557 202.3 L555.1 209 Z" fill="#2F5D7C"/>
+<path d="M194 67 L197.5 58.7 L190.5 58.7 Z" fill="#2b2724"/>
+<path d="M305 240 L301.5 248.3 L308.5 248.3 Z" fill="#8C3B2E"/>
+<path d="M342 170 L338.5 178.3 L345.5 178.3 Z" fill="#2b2724"/>
+<path d="M453 240 L449.5 248.3 L456.5 248.3 Z" fill="#8C3B2E"/>
+<path d="M638 240 L634.5 248.3 L641.5 248.3 Z" fill="#2b2724"/>
+<text x="108" y="88.9" font-size="14" fill="#2b2724" text-anchor="end" font-weight="bold">leader L</text>
+<text x="157" y="88.9" font-size="14" fill="#2b2724" text-anchor="middle">x = 0</text>
+<text x="682.4" y="88.9" font-size="14" fill="#2b2724" text-anchor="middle">x = 1</text>
+<text x="108" y="158.9" font-size="14" fill="#2b2724" text-anchor="end" font-weight="bold">follower F1</text>
+<text x="194" y="158.9" font-size="14" fill="#2b2724" text-anchor="middle">x = 0</text>
+<text x="682.4" y="158.9" font-size="14" fill="#2b2724" text-anchor="middle">x = 1</text>
+<text x="108" y="228.9" font-size="14" fill="#2b2724" text-anchor="end" font-weight="bold">follower F2</text>
+<text x="342" y="228.9" font-size="14" fill="#2b2724" text-anchor="middle">x = 0</text>
+<text x="682.4" y="228.9" font-size="14" fill="#2b2724" text-anchor="middle">x = 1</text>
+<text x="194" y="30.6" font-size="13" fill="#2b2724" text-anchor="middle">W writes 1</text>
+<text x="305" y="281.6" font-size="13" fill="#8C3B2E" text-anchor="middle" font-weight="bold">W reads 0</text>
+<text x="305" y="297.2" font-size="12" fill="#8C3B2E" text-anchor="middle">old value</text>
+<text x="350" y="190.6" font-size="13" fill="#2b2724">R reads 1</text>
+<text x="453" y="281.6" font-size="13" fill="#8C3B2E" text-anchor="middle" font-weight="bold">R reads 0</text>
+<text x="453" y="297.2" font-size="12" fill="#8C3B2E" text-anchor="middle">old value</text>
+<text x="638" y="281.6" font-size="13" fill="#2b2724" text-anchor="middle">R reads 1</text>
+<text x="120" y="332.2" font-size="12" fill="#2b2724" text-anchor="middle">0</text>
+<text x="194" y="332.2" font-size="12" fill="#2b2724" text-anchor="middle">10</text>
+<text x="268" y="332.2" font-size="12" fill="#2b2724" text-anchor="middle">20</text>
+<text x="342" y="332.2" font-size="12" fill="#2b2724" text-anchor="middle">30</text>
+<text x="416" y="332.2" font-size="12" fill="#2b2724" text-anchor="middle">40</text>
+<text x="490" y="332.2" font-size="12" fill="#2b2724" text-anchor="middle">50</text>
+<text x="564" y="332.2" font-size="12" fill="#2b2724" text-anchor="middle">60</text>
+<text x="638" y="332.2" font-size="12" fill="#2b2724" text-anchor="middle">70</text>
+<text x="712" y="332.2" font-size="12" fill="#2b2724" text-anchor="middle">80 ms</text>
+</svg>

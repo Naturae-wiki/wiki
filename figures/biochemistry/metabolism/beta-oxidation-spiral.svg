@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="400" viewBox="0 0 660 400" font-family="Helvetica, Arial, sans-serif">
+<text x="165" y="70" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">R–CH<tspan font-size="10.8" dy="4.2">2</tspan><tspan font-size="0.1" dy="-4.2">​</tspan>–CH<tspan font-size="10.8" dy="4.2">2</tspan><tspan font-size="0.1" dy="-4.2">​</tspan>–CO–SCoA</text>
+<text x="165" y="91" font-size="13" fill="#2F5D7C" text-anchor="middle">acyl-CoA, n carbons</text>
+<text x="495" y="70" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">R–CH=CH–CO–SCoA</text>
+<text x="495" y="91" font-size="13" fill="#2F5D7C" text-anchor="middle">trans-enoyl-CoA</text>
+<text x="495" y="215" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">R–CH(OH)–CH<tspan font-size="10.8" dy="4.2">2</tspan><tspan font-size="0.1" dy="-4.2">​</tspan>–CO–SCoA</text>
+<text x="495" y="236" font-size="13" fill="#2F5D7C" text-anchor="middle">3-hydroxyacyl-CoA</text>
+<text x="495" y="340" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">R–CO–CH<tspan font-size="10.8" dy="4.2">2</tspan><tspan font-size="0.1" dy="-4.2">​</tspan>–CO–SCoA</text>
+<text x="495" y="361" font-size="13" fill="#2F5D7C" text-anchor="middle">3-oxoacyl-CoA</text>
+<text x="165" y="215" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">R–CO–SCoA</text>
+<text x="165" y="236" font-size="13" fill="#2F5D7C" text-anchor="middle">acyl-CoA, n − 2 carbons</text>
+<text x="165" y="340" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">CH<tspan font-size="10.8" dy="4.2">3</tspan><tspan font-size="0.1" dy="-4.2">​</tspan>–CO–SCoA</text>
+<text x="165" y="361" font-size="13" fill="#2F5D7C" text-anchor="middle">acetyl-CoA, to the citric acid cycle</text>
+<line x1="272" y1="65" x2="396" y2="65" stroke="#8C3B2E" stroke-width="2" stroke-linecap="round"/>
+<polygon points="402,65 394,61.4 394,68.6" fill="#8C3B2E"/>
+<text x="337" y="38" font-size="14" fill="#8C3B2E" text-anchor="middle" font-weight="bold">1 oxidation</text>
+<text x="337" y="56" font-size="13" fill="#B07A2A" text-anchor="middle">FAD → FADH<tspan font-size="9.4" dy="3.6">2</tspan><tspan font-size="0.1" dy="-3.6">​</tspan></text>
+<line x1="495" y1="102" x2="495" y2="189" stroke="#8C3B2E" stroke-width="2" stroke-linecap="round"/>
+<polygon points="495,195 498.6,187 491.4,187" fill="#8C3B2E"/>
+<text x="507" y="140" font-size="14" fill="#8C3B2E" text-anchor="start" font-weight="bold">2 hydration</text>
+<text x="507" y="159" font-size="13" fill="#B07A2A" text-anchor="start">+ H<tspan font-size="9.4" dy="3.6">2</tspan><tspan font-size="0.1" dy="-3.6">​</tspan>O</text>
+<line x1="495" y1="247" x2="495" y2="314" stroke="#8C3B2E" stroke-width="2" stroke-linecap="round"/>
+<polygon points="495,320 498.6,312 491.4,312" fill="#8C3B2E"/>
+<text x="507" y="275" font-size="14" fill="#8C3B2E" text-anchor="start" font-weight="bold">3 oxidation</text>
+<text x="507" y="294" font-size="13" fill="#B07A2A" text-anchor="start">NAD<tspan font-size="9.4" dy="-4.9">+</tspan><tspan font-size="0.1" dy="4.9">​</tspan> → NADH</text>
+<line x1="402" y1="326" x2="241.3" y2="243.7" stroke="#8C3B2E" stroke-width="2" stroke-linecap="round"/>
+<polygon points="236,241 241.5,247.9 244.8,241.4" fill="#8C3B2E"/>
+<line x1="402" y1="335" x2="234" y2="335" stroke="#8C3B2E" stroke-width="2" stroke-linecap="round"/>
+<polygon points="228,335 236,338.6 236,331.4" fill="#8C3B2E"/>
+<text x="345" y="255" font-size="14" fill="#8C3B2E" text-anchor="start" font-weight="bold">4 cleavage</text>
+<text x="345" y="274" font-size="13" fill="#B07A2A" text-anchor="start">+ CoA–SH</text>
+<line x1="165" y1="195" x2="165" y2="108" stroke="#2b2724" stroke-width="2" stroke-linecap="round" stroke-dasharray="7 4"/>
+<polygon points="165,102 161.4,110 168.6,110" fill="#2b2724"/>
+<text x="153" y="150" font-size="14" fill="#2b2724" text-anchor="end">next round</text>
+</svg>

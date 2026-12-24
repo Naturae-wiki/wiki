@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" width="760" height="340" font-family="sans-serif">
+<path d="M464 60 L526 60" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M574 60 L636 60" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M360 60 L416 60" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M440 152 L440 134 L660 134 L660 152" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M360 170 L416 170" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M440 262 L440 244 L660 244 L660 262" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M330 296 L330 326 L502 326 L502 280 L526 280" fill="none" stroke="#8C3B2E" stroke-width="2"/>
+<rect x="300" y="44" width="60" height="32" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="416" y="42" width="48" height="36" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="526" y="42" width="48" height="36" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="636" y="42" width="48" height="36" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M526 60 L517.7 56.5 L517.7 63.5 Z" fill="#2b2724"/>
+<path d="M636 60 L627.7 56.5 L627.7 63.5 Z" fill="#2b2724"/>
+<path d="M416 60 L407.7 56.5 L407.7 63.5 Z" fill="#2b2724"/>
+<rect x="300" y="154" width="60" height="32" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="416" y="152" width="48" height="36" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="526" y="152" width="48" height="36" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="636" y="152" width="48" height="36" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M660 152 L663.5 143.7 L656.5 143.7 Z" fill="#2b2724"/>
+<path d="M416 170 L407.7 166.5 L407.7 173.5 Z" fill="#2b2724"/>
+<rect x="300" y="264" width="60" height="32" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="416" y="262" width="48" height="36" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="526" y="262" width="48" height="36" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="636" y="262" width="48" height="36" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M660 262 L663.5 253.7 L656.5 253.7 Z" fill="#2b2724"/>
+<path d="M526 280 L517.7 276.5 L517.7 283.5 Z" fill="#8C3B2E"/>
+<text x="16" y="54.9" font-size="14" fill="#2b2724">1. P reads head = A, next = B,</text>
+<text x="16" y="74.9" font-size="14" fill="#2b2724">   and is suspended</text>
+<text x="330" y="64.9" font-size="14" fill="#2b2724" text-anchor="middle">head</text>
+<text x="440" y="64.9" font-size="14" fill="#2b2724" text-anchor="middle">A</text>
+<text x="550" y="64.9" font-size="14" fill="#2b2724" text-anchor="middle">B</text>
+<text x="660" y="64.9" font-size="14" fill="#2b2724" text-anchor="middle">C</text>
+<text x="16" y="164.9" font-size="14" fill="#2b2724">2. Q pops A, pops B, frees B,</text>
+<text x="16" y="184.9" font-size="14" fill="#2b2724">   and pushes A again</text>
+<text x="330" y="174.9" font-size="14" fill="#2b2724" text-anchor="middle">head</text>
+<text x="440" y="174.9" font-size="14" fill="#2b2724" text-anchor="middle">A</text>
+<text x="550" y="174.9" font-size="14" fill="#2b2724" text-anchor="middle">B</text>
+<text x="550" y="206.6" font-size="13" fill="#8C3B2E" text-anchor="middle">freed</text>
+<text x="660" y="174.9" font-size="14" fill="#2b2724" text-anchor="middle">C</text>
+<text x="16" y="274.9" font-size="14" fill="#2b2724">3. P: CAS(head, A, B) succeeds,</text>
+<text x="16" y="294.9" font-size="14" fill="#2b2724">   the head is a freed node</text>
+<text x="330" y="284.9" font-size="14" fill="#2b2724" text-anchor="middle">head</text>
+<text x="440" y="284.9" font-size="14" fill="#2b2724" text-anchor="middle">A</text>
+<text x="550" y="284.9" font-size="14" fill="#2b2724" text-anchor="middle">B</text>
+<text x="550" y="316.6" font-size="13" fill="#8C3B2E" text-anchor="middle">freed</text>
+<text x="660" y="284.9" font-size="14" fill="#2b2724" text-anchor="middle">C</text>
+</svg>

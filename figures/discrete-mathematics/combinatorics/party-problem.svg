@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 320" width="700" height="320" font-family="sans-serif">
+<path d="M174.6 65.6 Q212.3 93 250.1 120.4" fill="none" stroke="#8C3B2E" stroke-width="2.6"/>
+<path d="M165.6 72.1 Q192.3 154.5 219.1 236.9" fill="none" stroke="#2F5D7C" stroke-width="1.8" stroke-dasharray="6 4"/>
+<path d="M259.1 148.1 Q244.6 192.5 230.2 236.9" fill="none" stroke="#8C3B2E" stroke-width="2.6"/>
+<path d="M250.1 141.6 Q180 192.5 109.9 243.4" fill="none" stroke="#2F5D7C" stroke-width="1.8" stroke-dasharray="6 4"/>
+<path d="M206.7 254 Q160 254 113.3 254" fill="none" stroke="#8C3B2E" stroke-width="2.6"/>
+<path d="M210.1 243.4 Q140 192.5 69.9 141.6" fill="none" stroke="#2F5D7C" stroke-width="1.8" stroke-dasharray="6 4"/>
+<path d="M89.8 236.9 Q75.4 192.5 60.9 148.1" fill="none" stroke="#8C3B2E" stroke-width="2.6"/>
+<path d="M100.9 236.9 Q127.7 154.5 154.4 72.1" fill="none" stroke="#2F5D7C" stroke-width="1.8" stroke-dasharray="6 4"/>
+<path d="M69.9 120.4 Q107.7 93 145.4 65.6" fill="none" stroke="#8C3B2E" stroke-width="2.6"/>
+<path d="M73.4 131 Q160 131 246.6 131" fill="none" stroke="#2F5D7C" stroke-width="1.8" stroke-dasharray="6 4"/>
+<path d="M405.9 151.6 Q495 105 584.1 58.4" fill="none" stroke="#8C3B2E" stroke-width="2.6"/>
+<path d="M408 160 Q465 160 522 160" fill="none" stroke="#8C3B2E" stroke-width="2.6"/>
+<path d="M405.9 168.4 Q495 215 584.1 261.6" fill="none" stroke="#8C3B2E" stroke-width="2.6"/>
+<path d="M591.4 65.8 Q570 105 548.6 144.2" fill="none" stroke="#2b2724" stroke-width="1.8" stroke-dasharray="2 4"/>
+<path d="M548.6 175.8 Q570 215 591.4 254.2" fill="none" stroke="#2b2724" stroke-width="1.8" stroke-dasharray="2 4"/>
+<path d="M606.7 66.7 Q644 160 606.7 253.3" fill="none" stroke="#2b2724" stroke-width="1.8" stroke-dasharray="2 4"/>
+<circle cx="160" cy="55" r="18" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="264.6" cy="131" r="18" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="224.7" cy="254" r="18" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="95.3" cy="254" r="18" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="55.4" cy="131" r="18" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="390" cy="160" r="18" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="600" cy="50" r="18" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="540" cy="160" r="18" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="600" cy="270" r="18" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<text x="160" y="59.9" font-size="14" fill="#2b2724" text-anchor="middle">1</text>
+<text x="264.6" y="135.9" font-size="14" fill="#2b2724" text-anchor="middle">2</text>
+<text x="224.7" y="258.9" font-size="14" fill="#2b2724" text-anchor="middle">3</text>
+<text x="95.3" y="258.9" font-size="14" fill="#2b2724" text-anchor="middle">4</text>
+<text x="55.4" y="135.9" font-size="14" fill="#2b2724" text-anchor="middle">5</text>
+<text x="160" y="304.6" font-size="13" fill="#2b2724" text-anchor="middle">five vertices: no triangle in one colour</text>
+<text x="390" y="164.9" font-size="14" fill="#2b2724" text-anchor="middle">v</text>
+<text x="600" y="54.9" font-size="14" fill="#2b2724" text-anchor="middle">a</text>
+<text x="540" y="164.9" font-size="14" fill="#2b2724" text-anchor="middle">b</text>
+<text x="600" y="274.9" font-size="14" fill="#2b2724" text-anchor="middle">c</text>
+<text x="480" y="310.6" font-size="13" fill="#2b2724" text-anchor="middle">three red edges at v</text>
+</svg>

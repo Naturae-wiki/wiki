@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" width="760" height="330" font-family="sans-serif">
+<path d="M100 40 L100 310" fill="none" stroke="#2b2724" stroke-width="1" stroke-dasharray="4 4"/>
+<path d="M380 40 L380 310" fill="none" stroke="#2b2724" stroke-width="1" stroke-dasharray="4 4"/>
+<path d="M660 40 L660 310" fill="none" stroke="#2b2724" stroke-width="1" stroke-dasharray="4 4"/>
+<path d="M100 118 L660 118" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M380 206 L660 206" fill="none" stroke="#8C3B2E" stroke-width="1.5"/>
+<path d="M660 274 L380 274" fill="none" stroke="#8C3B2E" stroke-width="1.5"/>
+<rect x="20" y="48" width="160" height="34" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="570" y="48" width="180" height="34" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M660 118 L651.7 114.5 L651.7 121.5 Z" fill="#2b2724"/>
+<rect x="285" y="140" width="190" height="36" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M660 206 L651.7 202.5 L651.7 209.5 Z" fill="#8C3B2E"/>
+<rect x="570" y="216" width="180" height="30" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M380 274 L388.3 277.5 L388.3 270.5 Z" fill="#8C3B2E"/>
+<rect x="285" y="284" width="190" height="32" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<text x="100" y="27.6" font-size="16" fill="#2b2724" text-anchor="middle" font-weight="bold">Sender</text>
+<text x="380" y="27.6" font-size="16" fill="#2b2724" text-anchor="middle" font-weight="bold">Attacker</text>
+<text x="660" y="27.6" font-size="16" fill="#2b2724" text-anchor="middle" font-weight="bold">Key owner</text>
+<text x="100" y="69.9" font-size="14" fill="#2b2724" text-anchor="middle">message 9</text>
+<text x="660" y="69.9" font-size="14" fill="#2b2724" text-anchor="middle">private exponent 147</text>
+<text x="520" y="109.5" font-size="13" fill="#2b2724" text-anchor="middle">c = 9³ mod 253 = 223</text>
+<text x="380" y="162.6" font-size="13" fill="#2b2724" text-anchor="middle">223 · 2³ mod 253 = 13</text>
+<text x="520" y="197.6" font-size="13" fill="#8C3B2E" text-anchor="middle">please decrypt 13</text>
+<text x="660" y="235.6" font-size="13" fill="#2b2724" text-anchor="middle">13^147 mod 253 = 18</text>
+<text x="520" y="265.6" font-size="13" fill="#8C3B2E" text-anchor="middle">18</text>
+<text x="380" y="304.9" font-size="14" fill="#2b2724" text-anchor="middle">18 · 2⁻¹ = 9</text>
+</svg>

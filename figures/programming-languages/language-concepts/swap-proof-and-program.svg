@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 370" width="800" height="370" font-family="sans-serif">
+<path d="M105 77 L105 128" fill="none" stroke="#8a837c" stroke-width="1.5"/>
+<path d="M295 77 L295 128" fill="none" stroke="#8a837c" stroke-width="1.5"/>
+<path d="M105 162 L176.2 213" fill="none" stroke="#8a837c" stroke-width="1.5"/>
+<path d="M295 162 L223.8 213" fill="none" stroke="#8a837c" stroke-width="1.5"/>
+<path d="M200 247 L200 298" fill="none" stroke="#8a837c" stroke-width="1.5"/>
+<path d="M505 77 L505 128" fill="none" stroke="#8a837c" stroke-width="1.5"/>
+<path d="M695 77 L695 128" fill="none" stroke="#8a837c" stroke-width="1.5"/>
+<path d="M505 162 L576.2 213" fill="none" stroke="#8a837c" stroke-width="1.5"/>
+<path d="M695 162 L623.8 213" fill="none" stroke="#8a837c" stroke-width="1.5"/>
+<path d="M600 247 L600 298" fill="none" stroke="#8a837c" stroke-width="1.5"/>
+<path d="M105 128 L108.5 119.7 L101.5 119.7 Z" fill="#8a837c"/>
+<path d="M295 128 L298.5 119.7 L291.5 119.7 Z" fill="#8a837c"/>
+<path d="M176.2 213 L171.5 205.3 L167.5 211 Z" fill="#8a837c"/>
+<path d="M223.8 213 L232.5 211 L228.5 205.3 Z" fill="#8a837c"/>
+<path d="M200 298 L203.5 289.7 L196.5 289.7 Z" fill="#8a837c"/>
+<rect x="60" y="43" width="90" height="34" fill="#ffffff" stroke="#2b2724" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="250" y="43" width="90" height="34" fill="#ffffff" stroke="#2b2724" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="60" y="128" width="90" height="34" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="250" y="128" width="90" height="34" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="135" y="213" width="130" height="34" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="100" y="298" width="200" height="34" fill="#dfe8d5" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M505 128 L508.5 119.7 L501.5 119.7 Z" fill="#8a837c"/>
+<path d="M695 128 L698.5 119.7 L691.5 119.7 Z" fill="#8a837c"/>
+<path d="M576.2 213 L571.5 205.3 L567.5 211 Z" fill="#8a837c"/>
+<path d="M623.8 213 L632.5 211 L628.5 205.3 Z" fill="#8a837c"/>
+<path d="M600 298 L603.5 289.7 L596.5 289.7 Z" fill="#8a837c"/>
+<rect x="460" y="43" width="90" height="34" fill="#ffffff" stroke="#2b2724" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="650" y="43" width="90" height="34" fill="#ffffff" stroke="#2b2724" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="460" y="128" width="90" height="34" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="650" y="128" width="90" height="34" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="535" y="213" width="130" height="34" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="500" y="298" width="200" height="34" fill="#dfe8d5" stroke="#2b2724" stroke-width="1.5"/>
+<text x="200" y="25.6" font-size="16" fill="#2b2724" text-anchor="middle" font-weight="bold">Proof</text>
+<text x="115" y="107" font-size="13" fill="#2F5D7C">take the right part</text>
+<text x="305" y="107" font-size="13" fill="#2F5D7C">take the left part</text>
+<text x="275.5" y="192.1" font-size="13" fill="#2F5D7C">join both</text>
+<text x="210" y="277.1" font-size="13" fill="#2F5D7C">discharge the assumption</text>
+<text x="105" y="64.9" font-size="14" fill="#2b2724" text-anchor="middle">A and B</text>
+<text x="295" y="64.9" font-size="14" fill="#2b2724" text-anchor="middle">A and B</text>
+<text x="105" y="149.9" font-size="14" fill="#2b2724" text-anchor="middle">B</text>
+<text x="295" y="149.9" font-size="14" fill="#2b2724" text-anchor="middle">A</text>
+<text x="200" y="234.9" font-size="14" fill="#2b2724" text-anchor="middle">B and A</text>
+<text x="200" y="319.9" font-size="14" fill="#2b2724" text-anchor="middle">A and B implies B and A</text>
+<text x="600" y="25.6" font-size="16" fill="#2b2724" text-anchor="middle" font-weight="bold">Program</text>
+<text x="515" y="107" font-size="13" fill="#2F5D7C">snd</text>
+<text x="705" y="107" font-size="13" fill="#2F5D7C">fst</text>
+<text x="675.5" y="192.1" font-size="13" fill="#2F5D7C">make a pair</text>
+<text x="610" y="277.1" font-size="13" fill="#2F5D7C">bind the variable p</text>
+<text x="505" y="64.9" font-size="14" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">p</text>
+<text x="695" y="64.9" font-size="14" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">p</text>
+<text x="505" y="149.9" font-size="14" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">snd p</text>
+<text x="695" y="149.9" font-size="14" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">fst p</text>
+<text x="600" y="234.9" font-size="14" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">(snd p, fst p)</text>
+<text x="600" y="319.9" font-size="14" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">λp. (snd p, fst p)</text>
+<text x="400" y="360.6" font-size="13" fill="#8a837c" text-anchor="middle">dashed boxes: the assumption, and the variable that stands for it</text>
+</svg>

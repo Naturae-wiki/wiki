@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="375" viewBox="0 0 660 375" font-family="Helvetica, Arial, sans-serif">
+<line x1="25" y1="60" x2="475" y2="60" stroke="#2b2724" stroke-width="2" stroke-linecap="round"/>
+<path d="M75,60L75,120L475,120" fill="none" stroke="#2b2724" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M350,120L350,185L475,185" fill="none" stroke="#2b2724" stroke-width="3.5" stroke-linejoin="round"/>
+<line x1="25" y1="255" x2="475" y2="255" stroke="#8C3B2E" stroke-width="2" stroke-linecap="round" stroke-dasharray="8 4"/>
+<line x1="185" y1="255" x2="185" y2="138" stroke="#8C3B2E" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="8 4"/>
+<polygon points="185,132 181.4,140 188.6,140" fill="#8C3B2E"/>
+<line x1="25" y1="315" x2="475" y2="315" stroke="#2f6b3a" stroke-width="2" stroke-linecap="round" stroke-dasharray="2 4"/>
+<line x1="350" y1="315" x2="350" y2="203" stroke="#2f6b3a" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="2 4"/>
+<polygon points="350,197 346.4,205 353.6,205" fill="#2f6b3a"/>
+<circle cx="75" cy="60" r="11" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<text x="75" y="65" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">1</text>
+<circle cx="185" cy="120" r="11" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<text x="185" y="125" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">2</text>
+<circle cx="270" cy="120" r="11" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<text x="270" y="125" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">3</text>
+<circle cx="350" cy="185" r="11" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<text x="350" y="190" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">4</text>
+<text x="194" y="200" font-size="13" fill="#8C3B2E" text-anchor="start">mitochondrion</text>
+<text x="270" y="98" font-size="13" fill="#2b2724" text-anchor="middle">last common ancestor</text>
+<text x="359" y="225" font-size="13" fill="#2f6b3a" text-anchor="start">plastid</text>
+<text x="485" y="65" font-size="13" fill="#2b2724" text-anchor="start">Asgard archaea</text>
+<text x="485" y="125" font-size="13" fill="#2b2724" text-anchor="start">other eukaryotes</text>
+<text x="485" y="190" font-size="13" fill="#2b2724" text-anchor="start">red and green algae,</text>
+<text x="485" y="260" font-size="13" fill="#8C3B2E" text-anchor="start">alphaproteobacteria</text>
+<text x="485" y="320" font-size="13" fill="#2f6b3a" text-anchor="start">cyanobacteria</text>
+<text x="485" y="206" font-size="13" fill="#2b2724" text-anchor="start">plants, glaucophytes</text>
+<text x="25" y="24" font-size="13" fill="#2b2724" text-anchor="start">thick line: host lineage and eukaryotes</text>
+<line x1="25" y1="345" x2="469" y2="345" stroke="#2b2724" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="475,345 467,341.4 467,348.6" fill="#2b2724"/>
+<text x="250" y="366" font-size="13" fill="#2b2724" text-anchor="middle">time (order of events only, not to scale)</text>
+</svg>

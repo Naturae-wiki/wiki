@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="330" viewBox="0 0 660 330" font-family="Helvetica, Arial, sans-serif">
+<line x1="55" y1="275" x2="315" y2="275" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="55" y1="275" x2="55" y2="45" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="55" y1="275" x2="55" y2="280" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="55" y="295" font-size="13" fill="#2b2724" text-anchor="middle">0</text>
+<line x1="120" y1="275" x2="120" y2="280" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="120" y="295" font-size="13" fill="#2b2724" text-anchor="middle">1</text>
+<line x1="185" y1="275" x2="185" y2="280" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="185" y="295" font-size="13" fill="#2b2724" text-anchor="middle">2</text>
+<line x1="250" y1="275" x2="250" y2="280" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="250" y="295" font-size="13" fill="#2b2724" text-anchor="middle">3</text>
+<line x1="315" y1="275" x2="315" y2="280" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="315" y="295" font-size="13" fill="#2b2724" text-anchor="middle">4</text>
+<line x1="50" y1="275" x2="55" y2="275" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="47" y="280" font-size="13" fill="#2b2724" text-anchor="end">0</text>
+<line x1="50" y1="229" x2="55" y2="229" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="47" y="234" font-size="13" fill="#2b2724" text-anchor="end">0.2</text>
+<line x1="50" y1="183" x2="55" y2="183" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="47" y="188" font-size="13" fill="#2b2724" text-anchor="end">0.4</text>
+<line x1="50" y1="137" x2="55" y2="137" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="47" y="142" font-size="13" fill="#2b2724" text-anchor="end">0.6</text>
+<line x1="50" y1="91" x2="55" y2="91" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="47" y="96" font-size="13" fill="#2b2724" text-anchor="end">0.8</text>
+<line x1="50" y1="45" x2="55" y2="45" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="47" y="50" font-size="13" fill="#2b2724" text-anchor="end">1</text>
+<text x="185" y="315" font-size="13" fill="#2b2724" text-anchor="middle">number of slabs crossed</text>
+<text transform="translate(17 160.0) rotate(-90)" font-size="13" text-anchor="middle" fill="#2b2724">transmitted fraction T</text>
+<text x="185" y="22" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">Equal slabs, equal fractions</text>
+<rect x="55" y="45" width="65" height="230" rx="0" fill="#f7f1e2" stroke="none" stroke-width="1.5"/>
+<rect x="120" y="45" width="65" height="230" rx="0" fill="#efe6d2" stroke="none" stroke-width="1.5"/>
+<rect x="185" y="45" width="65" height="230" rx="0" fill="#f7f1e2" stroke="none" stroke-width="1.5"/>
+<rect x="250" y="45" width="65" height="230" rx="0" fill="#efe6d2" stroke="none" stroke-width="1.5"/>
+<path d="M55,45L58.2,50.8L61.5,56.5L64.8,62L68,67.3L71.2,72.6L74.5,77.7L77.8,82.7L81,87.5L84.2,92.2L87.5,96.8L90.8,101.3L94,105.7L97.2,110L100.5,114.1L103.8,118.2L107,122.2L110.2,126L113.5,129.8L116.8,133.4L120,137L123.2,140.5L126.5,143.9L129.8,147.2L133,150.4L136.2,153.5L139.5,156.6L142.8,159.6L146,162.5L149.2,165.3L152.5,168.1L155.8,170.8L159,173.4L162.2,176L165.5,178.5L168.8,180.9L172,183.3L175.2,185.6L178.5,187.9L181.8,190.1L185,192.2L188.2,194.3L191.5,196.3L194.8,198.3L198,200.2L201.2,202.1L204.5,204L207.8,205.8L211,207.5L214.2,209.2L217.5,210.9L220.8,212.5L224,214.1L227.2,215.6L230.5,217.1L233.8,218.6L237,220L240.2,221.4L243.5,222.7L246.8,224L250,225.3L253.2,226.6L256.5,227.8L259.8,229L263,230.1L266.2,231.3L269.5,232.4L272.8,233.5L276,234.5L279.2,235.5L282.5,236.5L285.8,237.5L289,238.4L292.2,239.4L295.5,240.3L298.8,241.1L302,242L305.2,242.8L308.5,243.6L311.8,244.4L315,245.2" fill="none" stroke="#2F5D7C" stroke-width="2.6" stroke-linejoin="round"/>
+<circle cx="55" cy="45" r="4" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="120" cy="137" r="4" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="116" y="123" font-size="13" fill="#2F5D7C" text-anchor="start">0.6</text>
+<text x="87.5" y="61.1" font-size="13" fill="#2b2724" text-anchor="middle">× 0.6</text>
+<circle cx="185" cy="192.2" r="4" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="181" y="178.2" font-size="13" fill="#2F5D7C" text-anchor="start">0.36</text>
+<text x="152.5" y="61.1" font-size="13" fill="#2b2724" text-anchor="middle">× 0.6</text>
+<circle cx="250" cy="225.3" r="4" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="246" y="211.3" font-size="13" fill="#2F5D7C" text-anchor="start">0.216</text>
+<text x="217.5" y="61.1" font-size="13" fill="#2b2724" text-anchor="middle">× 0.6</text>
+<circle cx="315" cy="245.2" r="4" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="309" y="231.2" font-size="13" fill="#2F5D7C" text-anchor="end">0.13</text>
+<text x="282.5" y="61.1" font-size="13" fill="#2b2724" text-anchor="middle">× 0.6</text>
+<line x1="55" y1="275" x2="315" y2="275" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="395" y1="275" x2="635" y2="275" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="395" y1="275" x2="395" y2="45" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="395" y1="275" x2="395" y2="280" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="395" y="295" font-size="13" fill="#2b2724" text-anchor="middle">0</text>
+<line x1="475" y1="275" x2="475" y2="280" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="475" y="295" font-size="13" fill="#2b2724" text-anchor="middle">1</text>
+<line x1="555" y1="275" x2="555" y2="280" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="555" y="295" font-size="13" fill="#2b2724" text-anchor="middle">2</text>
+<line x1="635" y1="275" x2="635" y2="280" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="635" y="295" font-size="13" fill="#2b2724" text-anchor="middle">3</text>
+<line x1="390" y1="275" x2="395" y2="275" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="387" y="280" font-size="13" fill="#2b2724" text-anchor="end">0</text>
+<line x1="390" y1="198.3" x2="395" y2="198.3" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="387" y="203.3" font-size="13" fill="#2b2724" text-anchor="end">1</text>
+<line x1="390" y1="121.7" x2="395" y2="121.7" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="387" y="126.7" font-size="13" fill="#2b2724" text-anchor="end">2</text>
+<line x1="390" y1="45" x2="395" y2="45" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="387" y="50" font-size="13" fill="#2b2724" text-anchor="end">3</text>
+<text x="515" y="315" font-size="13" fill="#2b2724" text-anchor="middle">true absorbance (mean ε × ℓ × c)</text>
+<text transform="translate(357 160.0) rotate(-90)" font-size="13" text-anchor="middle" fill="#2b2724">measured absorbance</text>
+<text x="515" y="22" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">Two instrumental deviations</text>
+<path d="M395,275L635,45" fill="none" stroke="#2b2724" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="3 4"/>
+<path d="M395,275L398.2,272L401.4,268.9L404.6,265.9L407.8,262.9L411,259.9L414.2,256.8L417.4,253.8L420.6,250.8L423.8,247.8L427,244.8L430.2,241.8L433.4,238.9L436.6,235.9L439.8,232.9L443,230L446.2,227L449.4,224.1L452.6,221.2L455.8,218.3L459,215.4L462.2,212.5L465.4,209.6L468.6,206.8L471.8,204L475,201.2L478.2,198.4L481.4,195.6L484.6,192.9L487.8,190.2L491,187.6L494.2,184.9L497.4,182.3L500.6,179.8L503.8,177.3L507,174.8L510.2,172.4L513.4,170L516.6,167.7L519.8,165.4L523,163.2L526.2,161L529.4,158.9L532.6,156.8L535.8,154.9L539,153L542.2,151.1L545.4,149.3L548.6,147.6L551.8,146L555,144.4L558.2,142.9L561.4,141.5L564.6,140.1L567.8,138.8L571,137.6L574.2,136.5L577.4,135.4L580.6,134.4L583.8,133.4L587,132.5L590.2,131.6L593.4,130.9L596.6,130.1L599.8,129.4L603,128.8L606.2,128.2L609.4,127.7L612.6,127.1L615.8,126.7L619,126.2L622.2,125.8L625.4,125.5L628.6,125.1L631.8,124.8L635,124.5" fill="none" stroke="#8C3B2E" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M395,275L398.2,272L401.4,269.1L404.6,266.3L407.8,263.5L411,260.9L414.2,258.4L417.4,256L420.6,253.6L423.8,251.4L427,249.2L430.2,247.1L433.4,245L436.6,243.1L439.8,241.2L443,239.3L446.2,237.5L449.4,235.8L452.6,234.1L455.8,232.5L459,230.9L462.2,229.3L465.4,227.7L468.6,226.2L471.8,224.7L475,223.3L478.2,221.9L481.4,220.4L484.6,219L487.8,217.7L491,216.3L494.2,215L497.4,213.6L500.6,212.3L503.8,211L507,209.7L510.2,208.4L513.4,207.1L516.6,205.8L519.8,204.5L523,203.3L526.2,202L529.4,200.7L532.6,199.5L535.8,198.2L539,197L542.2,195.7L545.4,194.5L548.6,193.2L551.8,192L555,190.7L558.2,189.5L561.4,188.2L564.6,187L567.8,185.8L571,184.5L574.2,183.3L577.4,182.1L580.6,180.8L583.8,179.6L587,178.4L590.2,177.1L593.4,175.9L596.6,174.7L599.8,173.4L603,172.2L606.2,171L609.4,169.8L612.6,168.5L615.8,167.3L619,166.1L622.2,164.8L625.4,163.6L628.6,162.4L631.8,161.2L635,159.9" fill="none" stroke="#B07A2A" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="9 4"/>
+<text x="551" y="87.2" font-size="13" fill="#2b2724" text-anchor="end">ideal</text>
+<text x="633.4" y="118.6" font-size="13" fill="#8C3B2E" text-anchor="end">1% stray</text>
+<text x="633.4" y="209.8" font-size="13" fill="#B07A2A" text-anchor="end">two wavelengths</text>
+</svg>

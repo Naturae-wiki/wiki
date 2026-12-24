@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 390" width="800" height="390" font-family="sans-serif">
+<path d="M190.2 137.1 Q225 115 259.8 92.9" fill="none" stroke="#2b2724" stroke-width="2"/>
+<path d="M190.2 162.9 Q225 185 259.8 207.1" fill="none" stroke="#2b2724" stroke-width="2"/>
+<path d="M300.2 92.9 Q335 115 369.8 137.1" fill="none" stroke="#2b2724" stroke-width="2"/>
+<path d="M300.2 207.1 Q335 185 369.8 162.9" fill="none" stroke="#2b2724" stroke-width="2"/>
+<path d="M522 70.4 Q555 56 588 70.4" fill="none" stroke="#8a837c" stroke-width="1.5"/>
+<path d="M588 89.6 Q555 104 522 89.6" fill="none" stroke="#8a837c" stroke-width="1.5"/>
+<path d="M630.2 92.9 Q665 115 699.8 137.1" fill="none" stroke="#8a837c" stroke-width="1.5"/>
+<path d="M630.2 207.1 Q665 185 699.8 162.9" fill="none" stroke="#8a837c" stroke-width="1.5" stroke-dasharray="3 4"/>
+<path d="M78 150 L146 150" fill="none" stroke="#2b2724" stroke-width="2"/>
+<rect x="110" y="25" width="670" height="250" fill="none" stroke="#8a837c" stroke-width="1" rx="10" stroke-dasharray="4 4"/>
+<path d="M259.8 92.9 L250.9 94.4 L254.6 100.3 Z" fill="#2b2724"/>
+<path d="M259.8 207.1 L254.6 199.7 L250.9 205.6 Z" fill="#2b2724"/>
+<path d="M369.8 137.1 L364.6 129.7 L360.9 135.6 Z" fill="#2b2724"/>
+<path d="M369.8 162.9 L360.9 164.4 L364.6 170.3 Z" fill="#2b2724"/>
+<path d="M588 70.4 L581.8 63.9 L579 70.3 Z" fill="#8a837c"/>
+<path d="M522 89.6 L528.2 96.1 L531 89.7 Z" fill="#8a837c"/>
+<path d="M699.8 137.1 L694.6 129.7 L690.9 135.6 Z" fill="#8a837c"/>
+<path d="M699.8 162.9 L690.9 164.4 L694.6 170.3 Z" fill="#8a837c"/>
+<circle cx="170" cy="150" r="24" fill="#dfe8d5" stroke="#2b2724" stroke-width="2.5"/>
+<circle cx="280" cy="80" r="24" fill="#dfe8d5" stroke="#2b2724" stroke-width="2.5"/>
+<circle cx="280" cy="220" r="24" fill="#dfe8d5" stroke="#2b2724" stroke-width="2.5"/>
+<circle cx="390" cy="150" r="24" fill="#dfe8d5" stroke="#2b2724" stroke-width="2.5"/>
+<circle cx="500" cy="80" r="24" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.2"/>
+<circle cx="610" cy="80" r="24" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.2"/>
+<circle cx="720" cy="150" r="24" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.2"/>
+<circle cx="610" cy="220" r="24" fill="#ffffff" stroke="#2b2724" stroke-width="1.2"/>
+<rect x="42" y="134" width="36" height="32" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="482" y="319" width="36" height="32" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="592" y="319" width="36" height="32" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M146 150 L137.7 146.5 L137.7 153.5 Z" fill="#2b2724"/>
+<circle cx="130" cy="310" r="9" fill="#dfe8d5" stroke="#2b2724" stroke-width="2.5"/>
+<circle cx="130" cy="338" r="9" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.2"/>
+<circle cx="130" cy="366" r="9" fill="#ffffff" stroke="#2b2724" stroke-width="1.2"/>
+<text x="122" y="46.5" font-size="13" fill="#8a837c">heap</text>
+<text x="170" y="155.6" font-size="16" fill="#2b2724" text-anchor="middle" font-weight="bold">A</text>
+<text x="170" y="191.6" font-size="13" fill="#2b2724" text-anchor="middle">count 1</text>
+<text x="280" y="85.6" font-size="16" fill="#2b2724" text-anchor="middle" font-weight="bold">B</text>
+<text x="280" y="121.5" font-size="13" fill="#2b2724" text-anchor="middle">count 1</text>
+<text x="280" y="225.6" font-size="16" fill="#2b2724" text-anchor="middle" font-weight="bold">C</text>
+<text x="280" y="261.6" font-size="13" fill="#2b2724" text-anchor="middle">count 1</text>
+<text x="390" y="155.6" font-size="16" fill="#2b2724" text-anchor="middle" font-weight="bold">D</text>
+<text x="390" y="191.6" font-size="13" fill="#2b2724" text-anchor="middle">count 2</text>
+<text x="500" y="85.6" font-size="16" fill="#2b2724" text-anchor="middle" font-weight="bold">E</text>
+<text x="500" y="121.5" font-size="13" fill="#2b2724" text-anchor="middle">count 1</text>
+<text x="610" y="85.6" font-size="16" fill="#2b2724" text-anchor="middle" font-weight="bold">F</text>
+<text x="610" y="121.5" font-size="13" fill="#2b2724" text-anchor="middle">count 1</text>
+<text x="720" y="155.6" font-size="16" fill="#2b2724" text-anchor="middle" font-weight="bold">G</text>
+<text x="720" y="191.6" font-size="13" fill="#2b2724" text-anchor="middle">count 1</text>
+<text x="610" y="225.6" font-size="16" fill="#2b2724" text-anchor="middle" font-weight="bold">H</text>
+<text x="610" y="261.6" font-size="13" fill="#2b2724" text-anchor="middle">count 0</text>
+<text x="60" y="154.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">p</text>
+<text x="500" y="339.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">q</text>
+<text x="610" y="339.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">s</text>
+<text x="60" y="190.6" font-size="13" fill="#2b2724" text-anchor="middle">root</text>
+<text x="555" y="372.6" font-size="13" fill="#2b2724" text-anchor="middle">q and s have been cleared</text>
+<text x="148" y="314.6" font-size="13" fill="#2b2724">marked from p: live</text>
+<text x="148" y="342.6" font-size="13" fill="#2b2724">not marked, count above 0</text>
+<text x="148" y="370.6" font-size="13" fill="#2b2724">count 0: freed by both methods</text>
+</svg>

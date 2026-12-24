@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" width="800" height="380" font-family="sans-serif">
+<path d="M50 80 L780 80" fill="none" stroke="#8a837c" stroke-width="1"/>
+<path d="M50 190 L780 190" fill="none" stroke="#8a837c" stroke-width="1"/>
+<path d="M50 300 L780 300" fill="none" stroke="#8a837c" stroke-width="1"/>
+<path d="M160 90 L232 172" fill="none" stroke="#2F5D7C" stroke-width="1.5"/>
+<path d="M445 206 L512 282" fill="none" stroke="#2F5D7C" stroke-width="1.5"/>
+<path d="M160 80 L560 80 L690 282" fill="none" stroke="#8C3B2E" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="80" y="64" width="80" height="32" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="80" y="174" width="80" height="32" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="80" y="284" width="80" height="32" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="230" y="174" width="80" height="32" fill="#dfe8d5" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="380" y="174" width="80" height="32" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="500" y="284" width="80" height="32" fill="#dfe8d5" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="670" y="284" width="80" height="32" fill="#dfe8d5" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M232 172 L229.2 163.5 L223.9 168.1 Z" fill="#2F5D7C"/>
+<path d="M512 282 L509.1 273.5 L503.9 278.1 Z" fill="#2F5D7C"/>
+<path d="M690 282 L688.5 273.1 L682.6 276.9 Z" fill="#8C3B2E"/>
+<text x="30" y="86" font-size="17" fill="#2b2724" text-anchor="middle" font-weight="bold">A</text>
+<text x="30" y="195.9" font-size="17" fill="#2b2724" text-anchor="middle" font-weight="bold">B</text>
+<text x="30" y="305.9" font-size="17" fill="#2b2724" text-anchor="middle" font-weight="bold">C</text>
+<text x="120" y="84.9" font-size="14" fill="#2b2724" text-anchor="middle">(2,0,0)</text>
+<text x="120" y="55.5" font-size="13" fill="#2b2724" text-anchor="middle">counts 2</text>
+<text x="120" y="194.9" font-size="14" fill="#2b2724" text-anchor="middle">(0,1,0)</text>
+<text x="120" y="165.6" font-size="13" fill="#2b2724" text-anchor="middle">counts 1</text>
+<text x="120" y="304.9" font-size="14" fill="#2b2724" text-anchor="middle">(0,0,3)</text>
+<text x="120" y="334.6" font-size="13" fill="#2b2724" text-anchor="middle">counts 3</text>
+<text x="270" y="194.9" font-size="14" fill="#2b2724" text-anchor="middle">(2,1,0)</text>
+<text x="270" y="165.6" font-size="13" fill="#2b2724" text-anchor="middle">merge</text>
+<text x="420" y="194.9" font-size="14" fill="#2b2724" text-anchor="middle">(2,2,0)</text>
+<text x="420" y="165.6" font-size="13" fill="#2b2724" text-anchor="middle">counts 1</text>
+<text x="540" y="304.9" font-size="14" fill="#2b2724" text-anchor="middle">(2,2,3)</text>
+<text x="540" y="334.6" font-size="13" fill="#2b2724" text-anchor="middle">merge</text>
+<text x="710" y="304.9" font-size="14" fill="#2b2724" text-anchor="middle">(2,2,3)</text>
+<text x="710" y="334.6" font-size="13" fill="#2b2724" text-anchor="middle">merge again: no change</text>
+<text x="420" y="64.5" font-size="13" fill="#8C3B2E" text-anchor="middle">delayed copy of (2,0,0)</text>
+<text x="400" y="363.2" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">value at C: 2 + 2 + 3 = 7</text>
+</svg>

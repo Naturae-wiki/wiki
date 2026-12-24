@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 410" width="680" height="410" font-family="sans-serif">
+<path d="M300 63 Q300 85 300 107" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M284.7 134.4 Q235 165 185.3 195.6" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M315.3 134.4 Q365 165 414.7 195.6" fill="none" stroke="#8C3B2E" stroke-width="5"/>
+<path d="M430 223 Q430 245 430 267" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M414.7 294.4 Q365 325 315.3 355.6" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M445.3 294.4 Q495 325 544.7 355.6" fill="none" stroke="#8C3B2E" stroke-width="5"/>
+<path d="M173.8 187.4 Q194.6 92.2 283.6 52.4" fill="none" stroke="#2F5D7C" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M303.8 347.4 Q324.6 252.2 413.6 212.4" fill="none" stroke="#2F5D7C" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M283.6 52.4 L274.6 52.6 L277.4 58.9 Z" fill="#2F5D7C"/>
+<path d="M413.6 212.4 L404.6 212.6 L407.4 218.9 Z" fill="#2F5D7C"/>
+<circle cx="300" cy="45" r="18" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="300" cy="125" r="18" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="300" cy="125" r="14" fill="none" stroke="#2b2724"/>
+<circle cx="170" cy="205" r="18" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="430" cy="205" r="18" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="430" cy="205" r="14" fill="none" stroke="#2b2724"/>
+<circle cx="430" cy="285" r="18" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="430" cy="285" r="14" fill="none" stroke="#2b2724"/>
+<circle cx="300" cy="365" r="18" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="560" cy="365" r="18" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<text x="381" y="153.6" font-size="13" fill="#8C3B2E">bridge</text>
+<text x="511" y="313.6" font-size="13" fill="#8C3B2E">bridge</text>
+<text x="165" y="109.5" font-size="13" fill="#2F5D7C" text-anchor="end">back edge</text>
+<text x="300" y="269.6" font-size="13" fill="#2F5D7C" text-anchor="end">back edge</text>
+<text x="300" y="49.9" font-size="14" fill="#2b2724" text-anchor="middle">A</text>
+<text x="328" y="49.5" font-size="13" fill="#2b2724">tin 0, low 0</text>
+<text x="300" y="129.9" font-size="14" fill="#2b2724" text-anchor="middle">B</text>
+<text x="328" y="121.5" font-size="13" fill="#2b2724">tin 1, low 0</text>
+<text x="170" y="209.9" font-size="14" fill="#2b2724" text-anchor="middle">C</text>
+<text x="142" y="209.6" font-size="13" fill="#2b2724" text-anchor="end">tin 2, low 0</text>
+<text x="430" y="209.9" font-size="14" fill="#2b2724" text-anchor="middle">D</text>
+<text x="458" y="201.6" font-size="13" fill="#2b2724">tin 3, low 3</text>
+<text x="430" y="289.9" font-size="14" fill="#2b2724" text-anchor="middle">E</text>
+<text x="458" y="281.6" font-size="13" fill="#2b2724">tin 4, low 3</text>
+<text x="300" y="369.9" font-size="14" fill="#2b2724" text-anchor="middle">F</text>
+<text x="272" y="369.6" font-size="13" fill="#2b2724" text-anchor="end">tin 5, low 3</text>
+<text x="560" y="369.9" font-size="14" fill="#2b2724" text-anchor="middle">G</text>
+<text x="588" y="369.6" font-size="13" fill="#2b2724">tin 6, low 6</text>
+</svg>

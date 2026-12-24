@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="380" viewBox="0 0 660 380" font-family="Helvetica, Arial, sans-serif">
+<text x="180" y="24" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">Migration alone, m = 0.05</text>
+<line x1="50" y1="320" x2="310" y2="320" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="50" y1="320" x2="50" y2="60" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="45" y1="320" x2="50" y2="320" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="41" y="325" font-size="13" fill="#2b2724" text-anchor="end">0</text>
+<line x1="45" y1="190" x2="50" y2="190" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="41" y="195" font-size="13" fill="#2b2724" text-anchor="end">0.5</text>
+<line x1="45" y1="60" x2="50" y2="60" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="41" y="65" font-size="13" fill="#2b2724" text-anchor="end">1</text>
+<line x1="50" y1="320" x2="50" y2="325" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="50" y="340" font-size="13" fill="#2b2724" text-anchor="middle">0</text>
+<line x1="115" y1="320" x2="115" y2="325" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="115" y="340" font-size="13" fill="#2b2724" text-anchor="middle">20</text>
+<line x1="180" y1="320" x2="180" y2="325" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="180" y="340" font-size="13" fill="#2b2724" text-anchor="middle">40</text>
+<line x1="245" y1="320" x2="245" y2="325" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="245" y="340" font-size="13" fill="#2b2724" text-anchor="middle">60</text>
+<line x1="310" y1="320" x2="310" y2="325" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="310" y="340" font-size="13" fill="#2b2724" text-anchor="middle">80</text>
+<text x="180" y="362" font-size="14" fill="#2b2724" text-anchor="middle">generations</text>
+<text x="20" y="46" font-size="13" fill="#2b2724" text-anchor="start">allele frequency</text>
+<path d="M50,86L53.2,91.2L56.5,96.1L59.8,100.8L63,105.3L66.2,109.5L69.5,113.6L72.8,117.4L76,121L79.2,124.5L82.5,127.7L85.8,130.8L89,133.8L92.2,136.6L95.5,139.3L98.8,141.8L102,144.2L105.2,146.5L108.5,148.7L111.8,150.8L115,152.7L118.2,154.6L121.5,156.4L124.8,158L128,159.6L131.2,161.2L134.5,162.6L137.8,164L141,165.3L144.2,166.5L147.5,167.7L150.8,168.8L154,169.9L157.2,170.9L160.5,171.8L163.8,172.7L167,173.6L170.2,174.4L173.5,175.2L176.8,175.9L180,176.6L183.2,177.3L186.5,177.9L189.8,178.5L193,179.1L196.2,179.7L199.5,180.2L202.8,180.7L206,181.1L209.2,181.6L212.5,182L215.8,182.4L219,182.8L222.2,183.1L225.5,183.5L228.8,183.8L232,184.1L235.2,184.4L238.5,184.7L241.8,185L245,185.2L248.2,185.4L251.5,185.7L254.8,185.9L258,186.1L261.2,186.3L264.5,186.5L267.8,186.7L271,186.8L274.2,187L277.5,187.1L280.8,187.3L284,187.4L287.2,187.5L290.5,187.7L293.8,187.8L297,187.9L300.2,188L303.5,188.1L306.8,188.2L310,188.3" fill="none" stroke="#8C3B2E" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M50,138L53.2,140.6L56.5,143.1L59.8,145.4L63,147.6L66.2,149.8L69.5,151.8L72.8,153.7L76,155.5L79.2,157.2L82.5,158.9L85.8,160.4L89,161.9L92.2,163.3L95.5,164.6L98.8,165.9L102,167.1L105.2,168.3L108.5,169.3L111.8,170.4L115,171.4L118.2,172.3L121.5,173.2L124.8,174L128,174.8L131.2,175.6L134.5,176.3L137.8,177L141,177.6L144.2,178.3L147.5,178.8L150.8,179.4L154,179.9L157.2,180.4L160.5,180.9L163.8,181.4L167,181.8L170.2,182.2L173.5,182.6L176.8,183L180,183.3L183.2,183.7L186.5,184L189.8,184.3L193,184.6L196.2,184.8L199.5,185.1L202.8,185.3L206,185.6L209.2,185.8L212.5,186L215.8,186.2L219,186.4L222.2,186.6L225.5,186.7L228.8,186.9L232,187.1L235.2,187.2L238.5,187.3L241.8,187.5L245,187.6L248.2,187.7L251.5,187.8L254.8,187.9L258,188L261.2,188.1L264.5,188.2L267.8,188.3L271,188.4L274.2,188.5L277.5,188.6L280.8,188.6L284,188.7L287.2,188.8L290.5,188.8L293.8,188.9L297,188.9L300.2,189L303.5,189L306.8,189.1L310,189.1" fill="none" stroke="#B07A2A" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="8 4"/>
+<path d="M50,242L53.2,239.4L56.5,236.9L59.8,234.6L63,232.4L66.2,230.2L69.5,228.2L72.8,226.3L76,224.5L79.2,222.8L82.5,221.1L85.8,219.6L89,218.1L92.2,216.7L95.5,215.4L98.8,214.1L102,212.9L105.2,211.7L108.5,210.7L111.8,209.6L115,208.6L118.2,207.7L121.5,206.8L124.8,206L128,205.2L131.2,204.4L134.5,203.7L137.8,203L141,202.4L144.2,201.7L147.5,201.2L150.8,200.6L154,200.1L157.2,199.6L160.5,199.1L163.8,198.6L167,198.2L170.2,197.8L173.5,197.4L176.8,197L180,196.7L183.2,196.3L186.5,196L189.8,195.7L193,195.4L196.2,195.2L199.5,194.9L202.8,194.7L206,194.4L209.2,194.2L212.5,194L215.8,193.8L219,193.6L222.2,193.4L225.5,193.3L228.8,193.1L232,192.9L235.2,192.8L238.5,192.7L241.8,192.5L245,192.4L248.2,192.3L251.5,192.2L254.8,192.1L258,192L261.2,191.9L264.5,191.8L267.8,191.7L271,191.6L274.2,191.5L277.5,191.4L280.8,191.4L284,191.3L287.2,191.2L290.5,191.2L293.8,191.1L297,191.1L300.2,191L303.5,191L306.8,190.9L310,190.9" fill="none" stroke="#5B7F3A" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="2 4"/>
+<path d="M50,294L53.2,288.8L56.5,283.9L59.8,279.2L63,274.7L66.2,270.5L69.5,266.4L72.8,262.6L76,259L79.2,255.5L82.5,252.3L85.8,249.2L89,246.2L92.2,243.4L95.5,240.7L98.8,238.2L102,235.8L105.2,233.5L108.5,231.3L111.8,229.2L115,227.3L118.2,225.4L121.5,223.6L124.8,222L128,220.4L131.2,218.8L134.5,217.4L137.8,216L141,214.7L144.2,213.5L147.5,212.3L150.8,211.2L154,210.1L157.2,209.1L160.5,208.2L163.8,207.3L167,206.4L170.2,205.6L173.5,204.8L176.8,204.1L180,203.4L183.2,202.7L186.5,202.1L189.8,201.5L193,200.9L196.2,200.3L199.5,199.8L202.8,199.3L206,198.9L209.2,198.4L212.5,198L215.8,197.6L219,197.2L222.2,196.9L225.5,196.5L228.8,196.2L232,195.9L235.2,195.6L238.5,195.3L241.8,195L245,194.8L248.2,194.6L251.5,194.3L254.8,194.1L258,193.9L261.2,193.7L264.5,193.5L267.8,193.3L271,193.2L274.2,193L277.5,192.9L280.8,192.7L284,192.6L287.2,192.5L290.5,192.3L293.8,192.2L297,192.1L300.2,192L303.5,191.9L306.8,191.8L310,191.7" fill="none" stroke="#2F5D7C" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="10 3 2 3"/>
+<text x="206" y="148.4" font-size="13" fill="#2b2724" text-anchor="middle">common mean 0.5</text>
+<text x="515" y="24" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">Migration and drift</text>
+<line x1="390" y1="320" x2="640" y2="320" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="390" y1="320" x2="390" y2="60" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="385" y1="320" x2="390" y2="320" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="381" y="325" font-size="13" fill="#2b2724" text-anchor="end">0</text>
+<line x1="385" y1="190" x2="390" y2="190" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="381" y="195" font-size="13" fill="#2b2724" text-anchor="end">0.5</text>
+<line x1="385" y1="60" x2="390" y2="60" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="381" y="65" font-size="13" fill="#2b2724" text-anchor="end">1</text>
+<line x1="390" y1="320" x2="390" y2="325" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="390" y="340" font-size="13" fill="#2b2724" text-anchor="middle">0</text>
+<line x1="440" y1="320" x2="440" y2="325" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="440" y="340" font-size="13" fill="#2b2724" text-anchor="middle">1</text>
+<line x1="490" y1="320" x2="490" y2="325" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="490" y="340" font-size="13" fill="#2b2724" text-anchor="middle">2</text>
+<line x1="540" y1="320" x2="540" y2="325" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="540" y="340" font-size="13" fill="#2b2724" text-anchor="middle">3</text>
+<line x1="590" y1="320" x2="590" y2="325" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="590" y="340" font-size="13" fill="#2b2724" text-anchor="middle">4</text>
+<line x1="640" y1="320" x2="640" y2="325" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="640" y="340" font-size="13" fill="#2b2724" text-anchor="middle">5</text>
+<text x="515" y="362" font-size="14" fill="#2b2724" text-anchor="middle">migrants per generation, Nm</text>
+<text x="360" y="46" font-size="13" fill="#2b2724" text-anchor="start">F<tspan font-size="9.4" dy="3.6">ST</tspan><tspan font-size="0.1" dy="-3.6">​</tspan> at equilibrium</text>
+<path d="M390,60L390,60.8L390.2,63.2L390.4,67.1L390.6,72.4L391,78.8L391.4,86.3L391.9,94.5L392.5,103.3L393.2,112.5L393.9,121.9L394.7,131.3L395.6,140.7L396.6,149.9L397.7,158.8L398.8,167.3L400,175.6L401.3,183.4L402.7,190.8L404.1,197.8L405.6,204.4L407.2,210.7L408.9,216.5L410.7,222L412.5,227.1L414.4,232L416.4,236.5L418.5,240.7L420.6,244.6L422.9,248.3L425.2,251.8L427.5,255.1L430,258.1L432.5,261L435.2,263.6L437.9,266.1L440.6,268.5L443.5,270.7L446.4,272.8L449.4,274.8L452.5,276.7L455.7,278.4L458.9,280.1L462.2,281.6L465.6,283.1L469.1,284.5L472.7,285.8L476.3,287.1L480,288.3L483.8,289.4L487.7,290.5L491.6,291.5L495.6,292.5L499.7,293.4L503.9,294.3L508.2,295.1L512.5,295.9L516.9,296.7L521.4,297.4L526,298.1L530.6,298.8L535.4,299.4L540.2,300L545,300.6L550,301.2L555,301.7L560.2,302.2L565.4,302.7L570.6,303.2L576,303.6L581.4,304.1L586.9,304.5L592.5,304.9L598.2,305.3L603.9,305.6L609.7,306L615.6,306.4L621.6,306.7L627.7,307L633.8,307.3L640,307.6" fill="none" stroke="#2F5D7C" stroke-width="2.6" stroke-linejoin="round"/>
+<circle cx="402.5" cy="190" r="4.5" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<text x="414.5" y="182" font-size="13" fill="#2b2724" text-anchor="start">Nm = 0.25: 0.50</text>
+<circle cx="440" cy="268" r="4.5" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<text x="452" y="260" font-size="13" fill="#2b2724" text-anchor="start">Nm = 1: 0.20</text>
+</svg>
