@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="300" viewBox="0 0 680 300" font-family="Helvetica, Arial, sans-serif">
+<path d="M60 30 V250 H300" fill="none" stroke="#2b2724"/>
+<path d="M56 250 H60" stroke="#2b2724"/>
+<text x="52" y="254" font-size="11" text-anchor="end" fill="#2b2724">1</text>
+<path d="M56 219 H60" stroke="#2b2724"/>
+<text x="52" y="223" font-size="11" text-anchor="end" fill="#2b2724">10¹</text>
+<path d="M56 187 H60" stroke="#2b2724"/>
+<text x="52" y="191" font-size="11" text-anchor="end" fill="#2b2724">10²</text>
+<path d="M56 156 H60" stroke="#2b2724"/>
+<text x="52" y="160" font-size="11" text-anchor="end" fill="#2b2724">10³</text>
+<path d="M56 124 H60" stroke="#2b2724"/>
+<text x="52" y="128" font-size="11" text-anchor="end" fill="#2b2724">10⁴</text>
+<path d="M56 93 H60" stroke="#2b2724"/>
+<text x="52" y="97" font-size="11" text-anchor="end" fill="#2b2724">10⁵</text>
+<path d="M56 61 H60" stroke="#2b2724"/>
+<text x="52" y="65" font-size="11" text-anchor="end" fill="#2b2724">10⁶</text>
+<path d="M56 30 H60" stroke="#2b2724"/>
+<text x="52" y="34" font-size="11" text-anchor="end" fill="#2b2724">10⁷</text>
+<path d="M82 250 V254" stroke="#2b2724"/>
+<text x="82" y="267" font-size="11" text-anchor="middle" fill="#2b2724">4</text>
+<path d="M125 250 V254" stroke="#2b2724"/>
+<text x="125" y="267" font-size="11" text-anchor="middle" fill="#2b2724">8</text>
+<path d="M169 250 V254" stroke="#2b2724"/>
+<text x="169" y="267" font-size="11" text-anchor="middle" fill="#2b2724">12</text>
+<path d="M213 250 V254" stroke="#2b2724"/>
+<text x="213" y="267" font-size="11" text-anchor="middle" fill="#2b2724">16</text>
+<path d="M256 250 V254" stroke="#2b2724"/>
+<text x="256" y="267" font-size="11" text-anchor="middle" fill="#2b2724">20</text>
+<text x="180" y="288" font-size="12" text-anchor="middle" fill="#2b2724">number of sites N</text>
+<text x="180" y="18" font-size="12" text-anchor="middle" fill="#2b2724">dimension of the space</text>
+<polyline points="60,231 82,212 104,193 125,174 147,155 169,136 191,118 213,99 235,80 256,61 278,42" fill="none" stroke="#8C3B2E" stroke-width="2"/>
+<polyline points="60,241 82,226 104,209 125,192 147,175 169,157 191,139 213,121 235,103 256,84 278,66" fill="none" stroke="#2F5D7C" stroke-width="2" stroke-dasharray="7 4"/>
+<circle cx="60" cy="231" r="3.5" fill="#8C3B2E"/>
+<rect x="57" y="238" width="7" height="7" fill="#2F5D7C"/>
+<circle cx="82" cy="212" r="3.5" fill="#8C3B2E"/>
+<rect x="79" y="223" width="7" height="7" fill="#2F5D7C"/>
+<circle cx="104" cy="193" r="3.5" fill="#8C3B2E"/>
+<rect x="101" y="206" width="7" height="7" fill="#2F5D7C"/>
+<circle cx="125" cy="174" r="3.5" fill="#8C3B2E"/>
+<rect x="122" y="189" width="7" height="7" fill="#2F5D7C"/>
+<circle cx="147" cy="155" r="3.5" fill="#8C3B2E"/>
+<rect x="144" y="172" width="7" height="7" fill="#2F5D7C"/>
+<circle cx="169" cy="136" r="3.5" fill="#8C3B2E"/>
+<rect x="166" y="154" width="7" height="7" fill="#2F5D7C"/>
+<circle cx="191" cy="118" r="3.5" fill="#8C3B2E"/>
+<rect x="188" y="136" width="7" height="7" fill="#2F5D7C"/>
+<circle cx="213" cy="99" r="3.5" fill="#8C3B2E"/>
+<rect x="210" y="118" width="7" height="7" fill="#2F5D7C"/>
+<circle cx="235" cy="80" r="3.5" fill="#8C3B2E"/>
+<rect x="232" y="100" width="7" height="7" fill="#2F5D7C"/>
+<circle cx="256" cy="61" r="3.5" fill="#8C3B2E"/>
+<rect x="253" y="81" width="7" height="7" fill="#2F5D7C"/>
+<circle cx="278" cy="42" r="3.5" fill="#8C3B2E"/>
+<rect x="275" y="63" width="7" height="7" fill="#2F5D7C"/>
+<text x="190" y="62" font-size="12" text-anchor="end" fill="#8C3B2E">full space 2ᴺ</text>
+<text x="175" y="210" font-size="12" text-anchor="start" fill="#2F5D7C">zero-magnetization</text>
+<text x="175" y="225" font-size="12" text-anchor="start" fill="#2F5D7C">block</text>
+<path d="M400 30 V250 H660" fill="none" stroke="#2b2724"/>
+<path d="M396 221 H400" stroke="#2b2724"/>
+<text x="392" y="225" font-size="11" text-anchor="end" fill="#2b2724">−0.50</text>
+<path d="M396 162 H400" stroke="#2b2724"/>
+<text x="392" y="166" font-size="11" text-anchor="end" fill="#2b2724">−0.48</text>
+<path d="M396 103 H400" stroke="#2b2724"/>
+<text x="392" y="107" font-size="11" text-anchor="end" fill="#2b2724">−0.46</text>
+<path d="M396 45 H400" stroke="#2b2724"/>
+<text x="392" y="49" font-size="11" text-anchor="end" fill="#2b2724">−0.44</text>
+<path d="M650 250 V254" stroke="#2b2724"/>
+<text x="650" y="267" font-size="11" text-anchor="middle" fill="#2b2724">1/4²</text>
+<path d="M511 250 V254" stroke="#2b2724"/>
+<text x="511" y="267" font-size="11" text-anchor="middle" fill="#2b2724">1/6²</text>
+<path d="M462 250 V254" stroke="#2b2724"/>
+<text x="462" y="267" font-size="11" text-anchor="middle" fill="#2b2724">1/8²</text>
+<text x="400" y="267" font-size="11" text-anchor="middle" fill="#2b2724">0</text>
+<text x="530" y="288" font-size="12" text-anchor="middle" fill="#2b2724">1/N² (N = 4, 6, …, 20)</text>
+<text x="530" y="18" font-size="12" text-anchor="middle" fill="#2b2724">ground-state energy per site E₀/(NJ)</text>
+<path d="M400 54 H660" stroke="#5B7F3A" stroke-width="1.5" stroke-dasharray="2 4"/>
+<text x="655" y="47" font-size="11" text-anchor="end" fill="#5B7F3A">exact chain: 1/4 − ln 2</text>
+<path d="M400 54 L462 92" stroke="#B07A2A" stroke-width="2" stroke-dasharray="7 4"/>
+<circle cx="650" cy="221" r="4" fill="#8C3B2E"/>
+<circle cx="511" cy="124" r="4" fill="#8C3B2E"/>
+<circle cx="462" cy="93" r="4" fill="#8C3B2E"/>
+<circle cx="440" cy="79" r="4" fill="#8C3B2E"/>
+<circle cx="428" cy="71" r="4" fill="#8C3B2E"/>
+<circle cx="420" cy="66" r="4" fill="#8C3B2E"/>
+<circle cx="416" cy="63" r="4" fill="#8C3B2E"/>
+<circle cx="412" cy="61" r="4" fill="#8C3B2E"/>
+<circle cx="410" cy="60" r="4" fill="#8C3B2E"/>
+<text x="646" y="239" font-size="11" text-anchor="end" fill="#8C3B2E">N = 4</text>
+<text x="470" y="200" font-size="11" text-anchor="start" fill="#B07A2A">straight-line fit, N = 14 … 20</text>
+<text x="470" y="215" font-size="11" text-anchor="start" fill="#B07A2A">extrapolates to −0.4431</text>
+</svg>

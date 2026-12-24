@@ -23,7 +23,7 @@ ax.plot(line[:, 0], line[:, 1], color=RED, lw=0.7, ls=":")
 u = F / np.linalg.norm(F)
 foot = r - np.dot(r, u) * u
 ax.plot([0, foot[0]], [0, foot[1]], color=BLUE, lw=1.5)
-ax.text(*(foot / 2 + [-0.3, 0.05]), "$b$", color=BLUE)
+ax.text(*(foot / 2 + [-0.2, -0.22]), "$b$", color=BLUE)
 ax.text(1.1, 0.1, r"$\vec r$")
 ax.text(*(r + F + [0.05, 0]), r"$\vec F$", color=RED)
 ax.set_xlim(-0.6, 3.4)

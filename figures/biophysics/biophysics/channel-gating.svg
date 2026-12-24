@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" width="720" height="340" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724" stroke-linecap="round" stroke-linejoin="round">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2b2724"/></marker></defs>
+<text x="110" y="20" text-anchor="middle" font-weight="bold">closed</text>
+<text x="320" y="20" text-anchor="middle" font-weight="bold">open</text>
+<rect x="15" y="115" width="190" height="100" fill="#B07A2A" fill-opacity="0.28"/>
+<path d="M104 104L68 104L68 226L109 226L108 205L88 182L88 160L104 146Z" fill="white" stroke="#2F5D7C" stroke-width="2"/>
+<rect x="35" y="150" width="18" height="60" rx="8" fill="white" stroke="#8C3B2E" stroke-width="2"/>
+<text x="44" y="167" text-anchor="middle" fill="#8C3B2E" font-weight="bold">+</text>
+<text x="44" y="185" text-anchor="middle" fill="#8C3B2E" font-weight="bold">+</text>
+<text x="44" y="203" text-anchor="middle" fill="#8C3B2E" font-weight="bold">+</text>
+<path d="M116 104L152 104L152 226L111 226L112 205L132 182L132 160L116 146Z" fill="white" stroke="#2F5D7C" stroke-width="2"/>
+<rect x="167" y="150" width="18" height="60" rx="8" fill="white" stroke="#8C3B2E" stroke-width="2"/>
+<text x="176" y="167" text-anchor="middle" fill="#8C3B2E" font-weight="bold">+</text>
+<text x="176" y="185" text-anchor="middle" fill="#8C3B2E" font-weight="bold">+</text>
+<text x="176" y="203" text-anchor="middle" fill="#8C3B2E" font-weight="bold">+</text>
+<circle cx="110" cy="112" r="5" fill="#5B7F3A"/>
+<circle cx="110" cy="138" r="5" fill="#5B7F3A"/>
+<circle cx="110" cy="174" r="5" fill="#5B7F3A"/>
+<rect x="225" y="115" width="190" height="100" fill="#B07A2A" fill-opacity="0.28"/>
+<path d="M314 104L278 104L278 226L307 226L306 205L298 182L298 160L314 146Z" fill="white" stroke="#2F5D7C" stroke-width="2"/>
+<rect x="245" y="118" width="18" height="60" rx="8" fill="white" stroke="#8C3B2E" stroke-width="2"/>
+<text x="254" y="135" text-anchor="middle" fill="#8C3B2E" font-weight="bold">+</text>
+<text x="254" y="153" text-anchor="middle" fill="#8C3B2E" font-weight="bold">+</text>
+<text x="254" y="171" text-anchor="middle" fill="#8C3B2E" font-weight="bold">+</text>
+<path d="M326 104L362 104L362 226L333 226L334 205L342 182L342 160L326 146Z" fill="white" stroke="#2F5D7C" stroke-width="2"/>
+<rect x="377" y="118" width="18" height="60" rx="8" fill="white" stroke="#8C3B2E" stroke-width="2"/>
+<text x="386" y="135" text-anchor="middle" fill="#8C3B2E" font-weight="bold">+</text>
+<text x="386" y="153" text-anchor="middle" fill="#8C3B2E" font-weight="bold">+</text>
+<text x="386" y="171" text-anchor="middle" fill="#8C3B2E" font-weight="bold">+</text>
+<circle cx="320" cy="84" r="5" fill="#5B7F3A"/>
+<circle cx="320" cy="112" r="5" fill="#5B7F3A"/>
+<circle cx="320" cy="138" r="5" fill="#5B7F3A"/>
+<circle cx="320" cy="174" r="5" fill="#5B7F3A"/>
+<circle cx="320" cy="212" r="5" fill="#5B7F3A"/>
+<circle cx="320" cy="246" r="5" fill="#5B7F3A"/>
+<text x="110" y="60" text-anchor="middle">outside</text>
+<text x="320" y="60" text-anchor="middle" fill="#5B7F3A">K⁺ leaves</text>
+<text x="110" y="286" text-anchor="middle">inside strongly negative</text>
+<text x="320" y="286" text-anchor="middle">inside less negative</text>
+<text x="215" y="140" text-anchor="middle">filter</text>
+<path d="M196 136L120 128M234 136L310 128" stroke="#2b2724" stroke-width="0.9"/>
+<text x="110" y="252" text-anchor="middle">gate shut</text>
+<path d="M110 240V231" stroke="#2b2724" marker-end="url(#a)"/>
+<text x="215" y="252" text-anchor="middle" fill="#8C3B2E">S4: charged</text>
+<text x="215" y="268" text-anchor="middle" fill="#8C3B2E">helix</text>
+<path d="M205 238L188 208M225 238L247 182" stroke="#8C3B2E" stroke-width="0.9"/>
+<path d="M402 172V122" stroke="#8C3B2E" stroke-width="2" marker-end="url(#a)"/>
+<text x="590" y="20" text-anchor="middle" font-weight="bold">Open probability (two states)</text>
+<path d="M480 45V265H700M480 265v5M535 265v5M590 265v5M645 265v5M700 265v5M480 265h-5M480 155h-5M480 45h-5" fill="none" stroke="#2b2724"/>
+<text x="480" y="284" text-anchor="middle">−80</text>
+<text x="535" y="284" text-anchor="middle">−40</text>
+<text x="590" y="284" text-anchor="middle">0</text>
+<text x="645" y="284" text-anchor="middle">40</text>
+<text x="700" y="284" text-anchor="middle">80</text>
+<text x="471" y="269" text-anchor="end">0</text>
+<text x="471" y="159" text-anchor="end">0.5</text>
+<text x="471" y="49" text-anchor="end">1</text>
+<text x="590" y="306" text-anchor="middle">voltage minus midpoint (mV)</text>
+<polyline points="480,256 487,254 494,251 501,249 508,246 514,242 521,238 528,232 535,227 542,220 549,213 556,205 562,196 569,186 576,176 583,166 590,155 597,144 604,134 611,124 618,114 624,105 631,97 638,90 645,83 652,78 659,72 666,68 672,64 679,61 686,59 693,56 700,54" fill="none" stroke="#2b2724" stroke-width="2.3" stroke-dasharray="2 5"/>
+<polyline points="480,265 487,265 494,265 501,265 508,265 514,265 521,265 528,265 535,265 542,264 549,263 556,261 562,256 569,246 576,227 583,196 590,155 597,114 604,83 611,64 618,54 624,49 631,47 638,46 645,45 652,45 659,45 666,45 672,45 679,45 686,45 693,45 700,45" fill="none" stroke="#2F5D7C" stroke-width="2.3" stroke-dasharray="8 4"/>
+<polyline points="480,265 483,265 486,265 488,265 491,265 494,265 496,265 499,265 502,265 505,265 508,265 510,265 513,265 516,265 518,265 521,265 524,265 527,265 530,265 532,265 535,265 538,265 540,265 543,265 546,265 549,265 552,265 554,265 557,265 560,265 562,265 565,265 568,265 571,265 574,264 576,264 579,261 582,255 584,239 587,206 590,155 593,104 596,71 598,55 601,49 604,46 606,46 609,45 612,45 615,45 618,45 620,45 623,45 626,45 628,45 631,45 634,45 637,45 640,45 642,45 645,45 648,45 650,45 653,45 656,45 659,45 662,45 664,45 667,45 670,45 672,45 675,45 678,45 681,45 684,45 686,45 689,45 692,45 694,45 697,45 700,45" fill="none" stroke="#8C3B2E" stroke-width="2.3" stroke-dasharray=""/>
+<path d="M590 265V155" stroke="#2b2724" stroke-width="0.8" stroke-dasharray="2 3"/>
+<text x="578" y="60" text-anchor="end" fill="#8C3B2E">charge 13</text>
+<text x="565" y="111" text-anchor="end" fill="#2F5D7C">charge 4</text>
+<text x="628" y="133" >charge 1</text>
+</svg>

@@ -4,6 +4,7 @@ title: Lagrangian and Eulerian descriptions
 summary: Describing a continuum by following material points or by observing fixed points of space, with the material derivative.
 prerequisites: []
 tags: [continuum-mechanics, kinematics, fluid-dynamics, material-derivative]
+aliases: [descrizione lagrangiana ed euleriana]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

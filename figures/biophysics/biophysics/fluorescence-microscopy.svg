@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 370" width="680" height="370" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<marker id="b" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L8 4L0 8z" fill="#2F5D7C"/></marker>
+<marker id="g" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L8 4L0 8z" fill="#5B7F3A"/></marker>
+<text x="105" y="18" text-anchor="middle" font-weight="bold">light path</text>
+<rect x="100" y="38" width="66" height="24" rx="3" fill="white" stroke="#2b2724" stroke-width="1.6"/>
+<text x="133" y="54" text-anchor="middle" >camera</text>
+<path d="M100 96H166" fill="none" stroke="#5B7F3A" stroke-width="6" />
+<text x="92" y="92" text-anchor="end" font-size="11">filter: passes</text>
+<text x="92" y="106" text-anchor="end" font-size="11">long waves</text>
+<path d="M104 196L162 138" fill="none" stroke="#2b2724" stroke-width="3" />
+<text x="174" y="142" text-anchor="start" font-size="11">dichroic</text>
+<text x="174" y="156" text-anchor="start" font-size="11">mirror</text>
+<path d="M98 236Q133 222 168 236Q133 250 98 236z" fill="#e7eef2" stroke="#2b2724" stroke-width="1.6" />
+<text x="174" y="240" text-anchor="start" font-size="11">objective</text>
+<path d="M88 300H178" fill="none" stroke="#2b2724" stroke-width="3" />
+<text x="133" y="320" text-anchor="middle" >labelled sample</text>
+<circle cx="133" cy="296" r="5" fill="#5B7F3A"/>
+<path d="M14 171H129V290" fill="none" stroke="#2F5D7C" stroke-width="2.4" marker-end="url(#b)"/>
+<path d="M139 288V66" fill="none" stroke="#5B7F3A" stroke-width="2.4" stroke-dasharray="7 4" marker-end="url(#g)"/>
+<text x="14" y="146" text-anchor="start" fill="#2F5D7C">exciting light,</text>
+<text x="14" y="161" text-anchor="start" fill="#2F5D7C">short wave</text>
+<text x="8" y="262" text-anchor="start" fill="#5B7F3A">fluorescence,</text>
+<text x="8" y="277" text-anchor="start" fill="#5B7F3A">longer wave</text>
+<text x="346" y="18" text-anchor="middle" font-weight="bold">two points, imaged</text>
+<path d="M266 112H426" fill="none" stroke="#2b2724" stroke-width="1" />
+<path d="M266 112L272 112L279 112L285 111L292 111L298 112L304 112L311 108L317 100L324 87L330 76L336 71L343 76L349 87L356 100L362 108L368 112L375 112L381 111L388 111L394 112L400 112L407 112L413 112L420 112L426 112" fill="none" stroke="#B07A2A" stroke-width="1" stroke-dasharray="3 3"/>
+<path d="M336 112v7" fill="none" stroke="#8C3B2E" stroke-width="2.4" />
+<path d="M266 112L272 112L279 112L285 112L292 112L298 112L304 111L311 111L317 112L324 112L330 108L336 100L343 87L349 76L356 71L362 76L368 87L375 100L381 108L388 112L394 112L400 111L407 111L413 112L420 112L426 112" fill="none" stroke="#B07A2A" stroke-width="1" stroke-dasharray="3 3"/>
+<path d="M356 112v7" fill="none" stroke="#8C3B2E" stroke-width="2.4" />
+<path d="M266 112L269 112L272 112L276 112L279 112L282 111L285 111L288 111L292 111L295 112L298 112L301 112L304 111L308 110L311 108L314 104L317 99L320 94L324 87L327 79L330 72L333 65L336 59L340 54L343 51L346 50L349 51L352 54L356 59L359 65L362 72L365 79L368 87L372 94L375 99L378 104L381 108L384 110L388 111L391 112L394 112L397 112L400 111L404 111L407 111L410 111L413 112L416 112L420 112L423 112L426 112" fill="none" stroke="#2F5D7C" stroke-width="2.4" />
+<text x="346" y="42" text-anchor="middle" >120 nm: one</text>
+<path d="M266 212H426" fill="none" stroke="#2b2724" stroke-width="1" />
+<path d="M266 212L272 211L279 211L285 211L292 212L298 211L304 203L311 188L317 169L324 153L330 150L336 161L343 180L349 197L356 208L362 212L368 212L375 211L381 211L388 212L394 212L400 212L407 212L413 212L420 212L426 212" fill="none" stroke="#B07A2A" stroke-width="1" stroke-dasharray="3 3"/>
+<path d="M328 212v7" fill="none" stroke="#8C3B2E" stroke-width="2.4" />
+<path d="M266 212L272 212L279 212L285 212L292 212L298 212L304 212L311 211L317 211L324 212L330 212L336 208L343 197L349 180L356 161L362 150L368 153L375 169L381 188L388 203L394 211L400 212L407 211L413 211L420 211L426 212" fill="none" stroke="#B07A2A" stroke-width="1" stroke-dasharray="3 3"/>
+<path d="M364 212v7" fill="none" stroke="#8C3B2E" stroke-width="2.4" />
+<path d="M266 212L269 212L272 211L276 211L279 211L282 211L285 211L288 211L292 212L295 212L298 211L301 208L304 203L308 196L311 187L314 177L317 168L320 159L324 153L327 150L330 150L333 153L336 157L340 162L343 165L346 166L349 165L352 162L356 157L359 153L362 150L365 150L368 153L372 159L375 168L378 177L381 187L384 196L388 203L391 208L394 211L397 212L400 212L404 211L407 211L410 211L413 211L416 211L420 211L423 212L426 212" fill="none" stroke="#2F5D7C" stroke-width="2.4" />
+<text x="346" y="142" text-anchor="middle" >222 nm: just two</text>
+<path d="M266 312H426" fill="none" stroke="#2b2724" stroke-width="1" />
+<path d="M266 311L272 311L279 312L285 310L292 301L298 284L304 265L311 252L317 252L324 265L330 284L336 301L343 310L349 312L356 311L362 311L368 311L375 312L381 312L388 312L394 312L400 312L407 312L413 312L420 312L426 312" fill="none" stroke="#B07A2A" stroke-width="1" stroke-dasharray="3 3"/>
+<path d="M314 312v7" fill="none" stroke="#8C3B2E" stroke-width="2.4" />
+<path d="M266 312L272 312L279 312L285 312L292 312L298 312L304 312L311 312L317 312L324 311L330 311L336 311L343 312L349 310L356 301L362 284L368 265L375 252L381 252L388 265L394 284L400 301L407 310L413 312L420 311L426 311" fill="none" stroke="#B07A2A" stroke-width="1" stroke-dasharray="3 3"/>
+<path d="M378 312v7" fill="none" stroke="#8C3B2E" stroke-width="2.4" />
+<path d="M266 311L269 311L272 311L276 312L279 312L282 311L285 310L288 306L292 301L295 293L298 284L301 274L304 265L308 257L311 252L314 250L317 252L320 257L324 264L327 273L330 283L333 292L336 300L340 306L343 310L346 311L349 310L352 306L356 300L359 292L362 283L365 273L368 264L372 257L375 252L378 250L381 252L384 257L388 265L391 274L394 284L397 293L400 301L404 306L407 310L410 311L413 312L416 312L420 311L423 311L426 311" fill="none" stroke="#2F5D7C" stroke-width="2.4" />
+<text x="346" y="242" text-anchor="middle" >400 nm: two</text>
+<path d="M330 334H362" fill="none" stroke="#2b2724" stroke-width="3" />
+<text x="364" y="338" text-anchor="start" font-size="11">200 nm</text>
+<text x="346" y="360" text-anchor="middle" font-size="11">red ticks: true positions</text>
+<text x="585" y="18" text-anchor="middle" font-weight="bold">locating one molecule</text>
+<text x="585" y="34" text-anchor="middle" >(ideal case)</text>
+<path d="M506 60V300H664" fill="none" stroke="#2b2724" stroke-width="1.4" />
+<path d="M506 300v5" fill="none" stroke="#2b2724" stroke-width="1.4" />
+<text x="506" y="320" text-anchor="middle" >10¹</text>
+<path d="M546 300v5" fill="none" stroke="#2b2724" stroke-width="1.4" />
+<text x="546" y="320" text-anchor="middle" >10²</text>
+<path d="M585 300v5" fill="none" stroke="#2b2724" stroke-width="1.4" />
+<text x="585" y="320" text-anchor="middle" >10³</text>
+<path d="M624 300v5" fill="none" stroke="#2b2724" stroke-width="1.4" />
+<text x="624" y="320" text-anchor="middle" >10⁴</text>
+<path d="M664 300v5" fill="none" stroke="#2b2724" stroke-width="1.4" />
+<text x="664" y="320" text-anchor="middle" >10⁵</text>
+<path d="M506 300h-5" fill="none" stroke="#2b2724" stroke-width="1.4" />
+<text x="498" y="304" text-anchor="end" >0.1</text>
+<path d="M506 240h-5" fill="none" stroke="#2b2724" stroke-width="1.4" />
+<text x="498" y="244" text-anchor="end" >1</text>
+<path d="M506 180h-5" fill="none" stroke="#2b2724" stroke-width="1.4" />
+<text x="498" y="184" text-anchor="end" >10</text>
+<path d="M506 120h-5" fill="none" stroke="#2b2724" stroke-width="1.4" />
+<text x="498" y="124" text-anchor="end" >100</text>
+<path d="M506 60h-5" fill="none" stroke="#2b2724" stroke-width="1.4" />
+<text x="498" y="64" text-anchor="end" >1000</text>
+<path d="M506 104H664" fill="none" stroke="#B07A2A" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="512" y="96" text-anchor="start" fill="#B07A2A">width of the image</text>
+<path d="M506 156L664 276" fill="none" stroke="#2F5D7C" stroke-width="2.6" />
+<circle cx="585" cy="216" r="4.5" fill="#2F5D7C"/>
+<text x="583" y="192" text-anchor="start" fill="#2F5D7C">1000 photons:</text>
+<text x="595" y="207" text-anchor="start" fill="#2F5D7C">2.5 nm</text>
+<text x="585" y="342" text-anchor="middle" >photons detected, N</text>
+<text transform="translate(458 180) rotate(-90)" text-anchor="middle">uncertainty (nm)</text>
+</svg>

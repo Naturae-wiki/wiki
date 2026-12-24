@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 445" width="690" height="445" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724" stroke-linejoin="round">
+<text x="165" y="20" text-anchor="middle" fill="#2F5D7C" font-weight="bold" font-size="13">Intrinsic (mitochondrial) route</text>
+<text x="530" y="20" text-anchor="middle" fill="#8C3B2E" font-weight="bold" font-size="13">Extrinsic (death-receptor) route</text>
+<rect x="28" y="32" width="252" height="40" rx="6" fill="white" stroke="#2F5D7C" stroke-width="1.6"/>
+<text x="154" y="49" text-anchor="middle">damage inside the cell: broken DNA,</text>
+<text x="154" y="64" text-anchor="middle">loss of survival signals</text>
+<rect x="420" y="32" width="220" height="40" rx="6" fill="white" stroke="#8C3B2E" stroke-width="1.6"/>
+<text x="530" y="49" text-anchor="middle">signal from another cell:</text>
+<text x="530" y="64" text-anchor="middle">Fas ligand or TNF</text>
+<path d="M165 72L165 98" fill="none" stroke="#2F5D7C" stroke-width="1.8"/>
+<path d="M165 98L162 91L168 91Z" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1"/>
+<rect x="50" y="98" width="230" height="40" rx="6" fill="white" stroke="#2F5D7C" stroke-width="1.6"/>
+<text x="165" y="115" text-anchor="middle">BAX and BAK open pores in the</text>
+<text x="165" y="130" text-anchor="middle">outer mitochondrial membrane</text>
+<path d="M165 138L165 164" fill="none" stroke="#2F5D7C" stroke-width="1.8"/>
+<path d="M165 164L162 157L168 157Z" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1"/>
+<rect x="50" y="164" width="230" height="26" rx="6" fill="white" stroke="#2F5D7C" stroke-width="1.6"/>
+<text x="165" y="181" text-anchor="middle">cytochrome c enters the cytosol</text>
+<path d="M165 190L165 214" fill="none" stroke="#2F5D7C" stroke-width="1.8"/>
+<path d="M165 214L162 207L168 207Z" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1"/>
+<rect x="50" y="214" width="230" height="40" rx="6" fill="white" stroke="#2F5D7C" stroke-width="1.6"/>
+<text x="165" y="231" text-anchor="middle">apoptosome: cytochrome c,</text>
+<text x="165" y="246" text-anchor="middle">APAF-1 and ATP</text>
+<path d="M165 254L165 278" fill="none" stroke="#2F5D7C" stroke-width="1.8"/>
+<path d="M165 278L162 271L168 271Z" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1"/>
+<rect x="80" y="278" width="170" height="26" rx="6" fill="#dbe5ec" stroke="#2F5D7C" stroke-width="1.6"/>
+<text x="165" y="295" text-anchor="middle">caspase 9 active</text>
+<path d="M530 72L530 98" fill="none" stroke="#8C3B2E" stroke-width="1.8"/>
+<path d="M530 98L527 91L533 91Z" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1"/>
+<rect x="420" y="98" width="220" height="40" rx="6" fill="white" stroke="#8C3B2E" stroke-width="1.6"/>
+<text x="530" y="115" text-anchor="middle">receptor gathers FADD and</text>
+<text x="530" y="130" text-anchor="middle">procaspase 8 (the DISC)</text>
+<path d="M530 138L530 278" fill="none" stroke="#8C3B2E" stroke-width="1.8"/>
+<path d="M530 278L527 271L533 271Z" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1"/>
+<rect x="445" y="278" width="170" height="26" rx="6" fill="#ecdcd8" stroke="#8C3B2E" stroke-width="1.6"/>
+<text x="530" y="295" text-anchor="middle">caspase 8 active</text>
+<path d="M470 278V180H350V118H288" fill="none" stroke="#B07A2A" stroke-width="1.8" stroke-dasharray="5 3"/>
+<path d="M300 118L281 118" fill="none" stroke="#B07A2A" stroke-width="1.8"/>
+<path d="M281 118L288 115L288 121Z" fill="#B07A2A" stroke="#B07A2A" stroke-width="1"/>
+<text x="400" y="196" text-anchor="middle" fill="#B07A2A">BID, cut by caspase 8</text>
+<text x="350" y="62" text-anchor="middle" fill="#5B7F3A" font-weight="bold">BCL-2</text>
+<text x="350" y="77" text-anchor="middle" fill="#5B7F3A">holds the pores shut</text>
+<path d="M330 84L284 104M280 96L288 112" fill="none" stroke="#5B7F3A" stroke-width="2.5"/>
+<path d="M210 304L268 334" fill="none" stroke="#2b2724" stroke-width="1.8"/>
+<path d="M268 334L260 334L263 328Z" fill="#2b2724" stroke="#2b2724" stroke-width="1"/>
+<path d="M484 304L426 334" fill="none" stroke="#2b2724" stroke-width="1.8"/>
+<path d="M426 334L431 328L434 334Z" fill="#2b2724" stroke="#2b2724" stroke-width="1"/>
+<rect x="232" y="334" width="230" height="40" rx="6" fill="#f3ead9" stroke="#2b2724" stroke-width="1.6"/>
+<text x="347" y="351" text-anchor="middle">executioner caspases 3 and 7</text>
+<text x="347" y="366" text-anchor="middle">cut many proteins</text>
+<path d="M347 374L347 394" fill="none" stroke="#2b2724" stroke-width="1.8"/>
+<path d="M347 394L344 387L350 387Z" fill="#2b2724" stroke="#2b2724" stroke-width="1"/>
+<rect x="72" y="394" width="550" height="40" rx="6" fill="white" stroke="#2b2724" stroke-width="1.6"/>
+<text x="347" y="411" text-anchor="middle">cell shrinks, chromatin condenses, DNA is cut, membrane blebs;</text>
+<text x="347" y="426" text-anchor="middle">phosphatidylserine moves outside and phagocytes eat the pieces</text>
+</svg>

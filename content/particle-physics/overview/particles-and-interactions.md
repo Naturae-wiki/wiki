@@ -4,6 +4,7 @@ title: "Particles and interactions"
 summary: "The known elementary particles and the four fundamental forces, with their mediators."
 prerequisites: []
 tags: [particle-physics, standard-model, elementary-particles, fundamental-interactions, gauge-bosons]
+aliases: [particelle e interazioni fondamentali]
 references:
   - title: "Standard Model"
     author: "Wikipedia contributors"

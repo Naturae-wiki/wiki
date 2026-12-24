@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 320" width="680" height="320" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724" stroke-linejoin="round">
+<path d="M52 36V262H312" fill="none" stroke="#2b2724" stroke-width="1"/>
+<path d="M52.0 262v4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="52.0" y="279.0" text-anchor="middle" fill="#2b2724">0</text>
+<path d="M117.0 262v4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="117.0" y="279.0" text-anchor="middle" fill="#2b2724">0.25</text>
+<path d="M182.0 262v4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="182.0" y="279.0" text-anchor="middle" fill="#2b2724">0.5</text>
+<path d="M247.0 262v4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="247.0" y="279.0" text-anchor="middle" fill="#2b2724">0.75</text>
+<path d="M312.0 262v4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="312.0" y="279.0" text-anchor="middle" fill="#2b2724">1</text>
+<path d="M52 262.0h-4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="45.0" y="266.0" text-anchor="end" fill="#2b2724">0</text>
+<path d="M52 161.1h-4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="45.0" y="165.1" text-anchor="end" fill="#2b2724">0.5</text>
+<path d="M52 60.2h-4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="45.0" y="64.2" text-anchor="end" fill="#2b2724">1</text>
+<path d="M52.0 60.2L58.5 60.3L65.0 60.6L71.5 61.0L78.0 61.7L84.5 62.5L91.0 63.5L97.5 64.7L104.0 66.1L110.5 67.6L117.0 69.4L123.5 71.4L130.0 73.5L136.5 75.9L143.0 78.4L149.5 81.2L156.0 84.2L162.5 87.4L169.0 90.8L175.5 94.4L182.0 98.3L188.5 102.4L195.0 106.8L201.5 111.4L208.0 116.3L214.5 121.5L221.0 127.0L227.5 132.8L234.0 138.9L240.5 145.4L247.0 152.3L253.5 159.6L260.0 167.4L266.5 175.6L273.0 184.5L279.5 193.9L286.0 204.2L291.2 213.1L296.4 222.8L301.6 233.5L305.5 242.4L308.1 249.1L310.2 255.2L311.5 259.7L312.0 262.0" fill="none" stroke="#2b2724" stroke-width="2"/>
+<circle cx="257.5" cy="164.4" r="4.5" fill="#8C3B2E"/>
+<text x="247.5" y="170.4" text-anchor="end" fill="#8C3B2E">mixture ρ, 0.484</text>
+<rect x="200.0" y="109.2" width="9.0" height="9.0" fill="#2F5D7C" stroke="#2F5D7C"/>
+<text x="194.5" y="123.7" text-anchor="end" fill="#2F5D7C">spin, 1 T, 1 K: 0.735</text>
+<text x="60.0" y="51.2" text-anchor="start" fill="#2b2724">maximally mixed</text>
+<text x="304.0" y="254.0" text-anchor="end" fill="#2b2724">pure</text>
+<text x="182.0" y="300.0" text-anchor="middle" fill="#2b2724">length of the Bloch vector</text>
+<text transform="translate(16 149) rotate(-90)" text-anchor="middle">entropy S (bits)</text>
+<path d="M400 36V262H664" fill="none" stroke="#2b2724" stroke-width="1"/>
+<path d="M400 262.0h-4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="393.0" y="266.0" text-anchor="end" fill="#2b2724">0</text>
+<path d="M400 161.1h-4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="393.0" y="165.1" text-anchor="end" fill="#2b2724">1</text>
+<path d="M400 60.2h-4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="393.0" y="64.2" text-anchor="end" fill="#2b2724">2</text>
+<text transform="translate(370 149) rotate(-90)" text-anchor="middle">entropy (bits)</text>
+<rect x="412.0" y="161.1" width="20.0" height="100.9" fill="#ece6dc" stroke="#2F5D7C"/>
+<text x="422.0" y="155.1" text-anchor="middle" fill="#2F5D7C">A</text>
+<rect x="436.0" y="161.1" width="20.0" height="100.9" fill="#ece6dc" stroke="#5B7F3A" stroke-dasharray="5 3"/>
+<text x="446.0" y="155.1" text-anchor="middle" fill="#5B7F3A">B</text>
+<rect x="460.0" y="60.2" width="20.0" height="201.8" fill="#ece6dc" stroke="#8C3B2E" stroke-dasharray="2 2"/>
+<text x="470.0" y="54.2" text-anchor="middle" fill="#8C3B2E">AB</text>
+<text x="446.0" y="279.0" text-anchor="middle" fill="#2b2724">two random</text>
+<text x="446.0" y="294.0" text-anchor="middle" fill="#2b2724">qubits</text>
+<rect x="498.0" y="161.1" width="20.0" height="100.9" fill="#ece6dc" stroke="#2F5D7C"/>
+<text x="508.0" y="155.1" text-anchor="middle" fill="#2F5D7C">A</text>
+<rect x="522.0" y="161.1" width="20.0" height="100.9" fill="#ece6dc" stroke="#5B7F3A" stroke-dasharray="5 3"/>
+<text x="532.0" y="155.1" text-anchor="middle" fill="#5B7F3A">B</text>
+<rect x="546.0" y="161.1" width="20.0" height="100.9" fill="#ece6dc" stroke="#8C3B2E" stroke-dasharray="2 2"/>
+<text x="556.0" y="155.1" text-anchor="middle" fill="#8C3B2E">AB</text>
+<text x="532.0" y="279.0" text-anchor="middle" fill="#2b2724">mixture of</text>
+<text x="532.0" y="294.0" text-anchor="middle" fill="#2b2724">00 and 11</text>
+<rect x="584.0" y="161.1" width="20.0" height="100.9" fill="#ece6dc" stroke="#2F5D7C"/>
+<text x="594.0" y="155.1" text-anchor="middle" fill="#2F5D7C">A</text>
+<rect x="608.0" y="161.1" width="20.0" height="100.9" fill="#ece6dc" stroke="#5B7F3A" stroke-dasharray="5 3"/>
+<text x="618.0" y="155.1" text-anchor="middle" fill="#5B7F3A">B</text>
+<path d="M632 262h20" fill="none" stroke="#8C3B2E" stroke-width="3"/>
+<text x="642.0" y="256.0" text-anchor="middle" fill="#8C3B2E">AB</text>
+<text x="618.0" y="279.0" text-anchor="middle" fill="#2b2724">entangled</text>
+<text x="618.0" y="294.0" text-anchor="middle" fill="#2b2724">pair</text>
+</svg>

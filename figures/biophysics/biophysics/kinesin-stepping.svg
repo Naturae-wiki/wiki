@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" width="720" height="380" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724" stroke-linecap="round" stroke-linejoin="round">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2b2724"/></marker></defs>
+<text x="180" y="20" text-anchor="middle" font-weight="bold">Hand over hand</text>
+<path d="M35 109H311" stroke="#B07A2A" stroke-width="7"/>
+<path d="M58 107v5M104 107v5M150 107v5M196 107v5M242 107v5M288 107v5" stroke="#2b2724"/>
+<path d="M104 88L127 56L150 88M127 56V40" fill="none" stroke="#2b2724" stroke-width="2"/>
+<circle cx="104" cy="94" r="10" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="2.4"/>
+<circle cx="150" cy="94" r="10" fill="white" stroke="#8C3B2E" stroke-width="2.4"/>
+<text x="104" y="98" text-anchor="middle" fill="white" font-weight="bold">A</text>
+<text x="150" y="98" text-anchor="middle" fill="#8C3B2E" font-weight="bold">B</text>
+<text x="180" y="130" text-anchor="middle">1. both heads bound, A behind</text>
+<path d="M35 209H311" stroke="#B07A2A" stroke-width="7"/>
+<path d="M58 207v5M104 207v5M150 207v5M196 207v5M242 207v5M288 207v5" stroke="#2b2724"/>
+<path d="M173 172L161 156L150 188M161 156V140" fill="none" stroke="#2b2724" stroke-width="2"/>
+<circle cx="173" cy="178" r="10" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="2.4"/>
+<circle cx="150" cy="194" r="10" fill="white" stroke="#8C3B2E" stroke-width="2.4"/>
+<text x="173" y="182" text-anchor="middle" fill="white" font-weight="bold">A</text>
+<text x="150" y="198" text-anchor="middle" fill="#8C3B2E" font-weight="bold">B</text>
+<text x="180" y="230" text-anchor="middle">2. A lets go and swings past B</text>
+<path d="M35 309H311" stroke="#B07A2A" stroke-width="7"/>
+<path d="M58 307v5M104 307v5M150 307v5M196 307v5M242 307v5M288 307v5" stroke="#2b2724"/>
+<path d="M196 288L173 256L150 288M173 256V240" fill="none" stroke="#2b2724" stroke-width="2"/>
+<circle cx="196" cy="294" r="10" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="2.4"/>
+<circle cx="150" cy="294" r="10" fill="white" stroke="#8C3B2E" stroke-width="2.4"/>
+<text x="196" y="298" text-anchor="middle" fill="white" font-weight="bold">A</text>
+<text x="150" y="298" text-anchor="middle" fill="#8C3B2E" font-weight="bold">B</text>
+<text x="180" y="330" text-anchor="middle">3. A binds two sites further on</text>
+<path d="M104 346H194" stroke="#2F5D7C" stroke-width="2" marker-end="url(#a)"/>
+<text x="96" y="350" text-anchor="end" fill="#2F5D7C" font-weight="bold">A</text>
+<text x="204" y="350" >16.4 nm; body 8.2 nm</text>
+<text x="311" y="60" text-anchor="end">+ end</text>
+<path d="M262 74H308" stroke="#2b2724" marker-end="url(#a)"/>
+<text x="535" y="20" text-anchor="middle" font-weight="bold">Speed and power against load</text>
+<path d="M430 60V290H640V60M430 290v5M472 290v5M514 290v5M556 290v5M598 290v5M640 290v5M430 264h-5M430 213h-5M430 162h-5M430 111h-5M430 60h-5M640 264h5M640 162h5M640 60h5" fill="none" stroke="#2b2724"/>
+<path d="M430 264H640" stroke="#2b2724" stroke-width="0.9" stroke-dasharray="3 3"/>
+<text x="430" y="309" text-anchor="middle">0</text>
+<text x="472" y="309" text-anchor="middle">2</text>
+<text x="514" y="309" text-anchor="middle">4</text>
+<text x="556" y="309" text-anchor="middle">6</text>
+<text x="598" y="309" text-anchor="middle">8</text>
+<text x="640" y="309" text-anchor="middle">10</text>
+<text x="421" y="268" text-anchor="end" fill="#2F5D7C">0</text>
+<text x="421" y="217" text-anchor="end" fill="#2F5D7C">200</text>
+<text x="421" y="166" text-anchor="end" fill="#2F5D7C">400</text>
+<text x="421" y="115" text-anchor="end" fill="#2F5D7C">600</text>
+<text x="421" y="64" text-anchor="end" fill="#2F5D7C">800</text>
+<text x="649" y="268" fill="#8C3B2E">0</text>
+<text x="649" y="166" fill="#8C3B2E">1000</text>
+<text x="649" y="64" fill="#8C3B2E">2000</text>
+<text x="535" y="328" text-anchor="middle">opposing load (pN)</text>
+<text x="382" y="175" text-anchor="middle" fill="#2F5D7C" transform="rotate(-90 382 175)">speed (nm/s)</text>
+<text x="694" y="175" text-anchor="middle" fill="#8C3B2E" transform="rotate(90 694 175)">power (pN nm/s)</text>
+<polyline points="430,72 440,76 451,81 462,89 472,99 482,112 493,130 504,150 514,171 524,192 535,212 546,228 556,241 566,250 577,257 588,261 598,264 608,267 619,268 630,269 640,270" fill="none" stroke="#2F5D7C" stroke-width="2.6"/>
+<polyline points="430,264 440,226 451,191 462,159 472,132 482,112 493,102 504,103 514,115 524,135 535,159 546,184 556,207 566,226 577,242 588,255 598,264" fill="none" stroke="#8C3B2E" stroke-width="2.2" stroke-dasharray="7 4"/>
+<circle cx="598" cy="264" r="5" fill="white" stroke="#2b2724" stroke-width="1.6"/>
+<text x="600" y="252" text-anchor="middle">stall</text>
+<text x="438" y="63" fill="#2F5D7C">speed</text>
+<text x="539" y="111" fill="#8C3B2E">power</text>
+</svg>

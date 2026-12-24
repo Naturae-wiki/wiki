@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 330" width="700" height="330" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<rect x="30" y="230" width="32" height="40" fill="#9db4c4"/>
+<rect x="62" y="205" width="36" height="65" fill="#9db4c4"/>
+<rect x="98" y="230" width="32" height="40" fill="#9db4c4"/>
+<path d="M30 90h32V120h36V90h32" fill="none" stroke="#8C3B2E" stroke-width="2.2"/>
+<path d="M30 230h32V205h36V230h32" fill="none" stroke="#2F5D7C" stroke-width="2.2"/>
+<text x="46.0" y="290.0" fill="#2b2724" text-anchor="middle">A</text><text x="80.0" y="290.0" fill="#2b2724" text-anchor="middle">B</text><text x="114.0" y="290.0" fill="#2b2724" text-anchor="middle">A</text>
+<text x="80.0" y="24.0" fill="#2b2724" text-anchor="middle" font-weight="bold">type I</text><text x="80.0" y="40.0" fill="#2b2724" text-anchor="middle">straddling</text>
+<circle cx="80" cy="112" r="4.5" fill="#8C3B2E"/>
+<circle cx="80" cy="214" r="4.5" fill="#ffffff" stroke="#2F5D7C" stroke-width="1.6"/>
+<rect x="148" y="185" width="32" height="85" fill="#9db4c4"/>
+<rect x="180" y="235" width="36" height="35" fill="#9db4c4"/>
+<rect x="216" y="185" width="32" height="85" fill="#9db4c4"/>
+<path d="M148 90h32V135h36V90h32" fill="none" stroke="#8C3B2E" stroke-width="2.2"/>
+<path d="M148 185h32V235h36V185h32" fill="none" stroke="#2F5D7C" stroke-width="2.2"/>
+<text x="164.0" y="290.0" fill="#2b2724" text-anchor="middle">A</text><text x="198.0" y="290.0" fill="#2b2724" text-anchor="middle">B</text><text x="232.0" y="290.0" fill="#2b2724" text-anchor="middle">A</text>
+<text x="198.0" y="24.0" fill="#2b2724" text-anchor="middle" font-weight="bold">type II</text><text x="198.0" y="40.0" fill="#2b2724" text-anchor="middle">staggered</text>
+<circle cx="198" cy="127" r="4.5" fill="#8C3B2E"/>
+<circle cx="164" cy="194" r="4.5" fill="#ffffff" stroke="#2F5D7C" stroke-width="1.6"/>
+<circle cx="232" cy="194" r="4.5" fill="#ffffff" stroke="#2F5D7C" stroke-width="1.6"/>
+<rect x="266" y="145" width="32" height="125" fill="#9db4c4"/>
+<rect x="298" y="245" width="36" height="25" fill="#9db4c4"/>
+<rect x="334" y="145" width="32" height="125" fill="#9db4c4"/>
+<path d="M266 80h32V170h36V80h32" fill="none" stroke="#8C3B2E" stroke-width="2.2"/>
+<path d="M266 145h32V245h36V145h32" fill="none" stroke="#2F5D7C" stroke-width="2.2"/>
+<text x="282.0" y="290.0" fill="#2b2724" text-anchor="middle">A</text><text x="316.0" y="290.0" fill="#2b2724" text-anchor="middle">B</text><text x="350.0" y="290.0" fill="#2b2724" text-anchor="middle">A</text>
+<text x="316.0" y="24.0" fill="#2b2724" text-anchor="middle" font-weight="bold">type III</text><text x="316.0" y="40.0" fill="#2b2724" text-anchor="middle">broken gap</text>
+<circle cx="316" cy="162" r="4.5" fill="#8C3B2E"/>
+<circle cx="282" cy="154" r="4.5" fill="#ffffff" stroke="#2F5D7C" stroke-width="1.6"/>
+<circle cx="350" cy="154" r="4.5" fill="#ffffff" stroke="#2F5D7C" stroke-width="1.6"/>
+<text x="12.0" y="94.0" fill="#8C3B2E" text-anchor="start">E<tspan font-size="9" dy="3">c</tspan><tspan dy="-3">&#8203;</tspan></text><text x="12.0" y="234.0" fill="#2F5D7C" text-anchor="start">E<tspan font-size="9" dy="3">v</tspan><tspan dy="-3">&#8203;</tspan></text>
+<text x="198.0" y="316.0" fill="#2b2724" text-anchor="middle" font-size="11">filled dot: electron; open dot: hole</text>
+<text x="545.0" y="24.0" fill="#2b2724" text-anchor="middle" font-weight="bold">electrons in 10 nm of GaAs</text>
+<path d="M420 59.7V268M420 268.0h-4M420 200.8h-4M420 133.6h-4M420 66.4h-4" fill="none" stroke="#2b2724"/>
+<text x="412.0" y="272.0" fill="#2b2724" text-anchor="end">0</text>
+<text x="412.0" y="204.8" fill="#2b2724" text-anchor="end">100</text>
+<text x="412.0" y="137.6" fill="#2b2724" text-anchor="end">200</text>
+<text x="412.0" y="70.4" fill="#2b2724" text-anchor="end">300</text>
+<text x="0.0" y="0.0" fill="#2b2724" text-anchor="middle" transform="translate(380 167) rotate(-90)">energy (meV)</text>
+<path d="M420 92.6H488.2V268.0H601.8V92.6H670" fill="none" stroke="#2b2724" stroke-width="2.4"/>
+<path d="M488.2 247.2H601.8" stroke="#2b2724" stroke-width="0.8"/>
+<polyline points="454.1,246.5 458.6,246.3 463.2,245.9 467.7,245.5 472.3,244.9 476.8,244.1 481.4,243.0 485.9,241.5 490.5,239.8 495.0,238.4 499.5,237.1 504.1,235.9 508.6,234.8 513.2,233.7 517.7,232.8 522.3,232.1 526.8,231.4 531.4,230.9 535.9,230.5 540.5,230.3 545.0,230.2 549.5,230.3 554.1,230.5 558.6,230.9 563.2,231.4 567.7,232.1 572.3,232.8 576.8,233.7 581.4,234.8 585.9,235.9 590.5,237.1 595.0,238.4 599.5,239.8 604.1,241.5 608.6,243.0 613.2,244.1 617.7,244.9 622.3,245.5 626.8,245.9 631.4,246.3 635.9,246.5" fill="none" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="none"/>
+<text x="639.3" y="251.2" fill="#8C3B2E" text-anchor="start">31 meV</text>
+<path d="M488.2 186.4H601.8" stroke="#2b2724" stroke-width="0.8"/>
+<polyline points="454.1,188.6 458.6,189.1 463.2,189.9 467.7,190.8 472.3,191.9 476.8,193.4 481.4,195.2 485.9,197.5 490.5,199.9 495.0,201.6 499.5,202.7 504.1,203.3 508.6,203.3 513.2,202.7 517.7,201.6 522.3,199.9 526.8,197.8 531.4,195.3 535.9,192.5 540.5,189.5 545.0,186.4 549.5,183.2 554.1,180.2 558.6,177.4 563.2,174.9 567.7,172.8 572.3,171.1 576.8,170.0 581.4,169.4 585.9,169.4 590.5,170.0 595.0,171.1 599.5,172.8 604.1,175.2 608.6,177.5 613.2,179.3 617.7,180.8 622.3,181.9 626.8,182.9 631.4,183.6 635.9,184.2" fill="none" stroke="#2F5D7C" stroke-width="2" stroke-dasharray="7 4"/>
+<text x="639.3" y="190.4" fill="#2F5D7C" text-anchor="start">122 meV</text>
+<path d="M488.2 99.9H601.8" stroke="#2b2724" stroke-width="0.8"/>
+<polyline points="454.1,110.2 458.6,110.9 463.2,111.6 467.7,112.4 472.3,113.2 476.8,114.1 481.4,115.1 485.9,116.1 490.5,116.9 495.0,116.5 499.5,114.9 504.1,112.3 508.6,108.8 513.2,104.7 517.7,100.2 522.3,95.8 526.8,91.6 531.4,88.0 535.9,85.2 540.5,83.5 545.0,82.9 549.5,83.5 554.1,85.2 558.6,88.0 563.2,91.6 567.7,95.8 572.3,100.2 576.8,104.7 581.4,108.8 585.9,112.3 590.5,114.9 595.0,116.5 599.5,116.9 604.1,116.1 608.6,115.1 613.2,114.1 617.7,113.2 622.3,112.4 626.8,111.6 631.4,110.9 635.9,110.2" fill="none" stroke="#5B7F3A" stroke-width="2" stroke-dasharray="2 3"/>
+<text x="639.3" y="117.9" fill="#5B7F3A" text-anchor="start">250 meV</text>
+<text x="454.1" y="290.0" fill="#2b2724" text-anchor="middle">AlGaAs</text><text x="545.0" y="290.0" fill="#2b2724" text-anchor="middle">GaAs</text><text x="635.9" y="290.0" fill="#2b2724" text-anchor="middle">AlGaAs</text>
+</svg>

@@ -74,7 +74,13 @@ $$
 
 using $\int g(v)\cos(kvt)\,\dd v = e^{-k^2v_t^2t^2/2}$ for a Gaussian and $\int g(v)\sin(kvt)\,\dd v = 0$ by symmetry.
 
-**Numbers.** Take the glow-discharge electrons of the [plasma state](../basic-concepts/plasma-state.md) page, $T_e = 3\times10^4\unit{K}$, so $v_t = \sqrt{1.38\times10^{-23}\times3\times10^4/9.11\times10^{-31}}\unit{m/s} = 6.7\times10^5\unit{m/s}$, and a ripple of wavelength $1\unit{mm}$, $k = 6.3\times10^3\unit{m^{-1}}$. Then $kv_t = 4.2\times10^9\unit{s^{-1}}$, and the density ripple falls to $1\%$ of its initial size when $kv_tt = \sqrt{2\ln100} = 3.0$, after $0.72\unit{ns}$.
+**Numbers.** Take the glow-discharge electrons of the [plasma state](../basic-concepts/plasma-state.md) page, $T_e = 3\times10^4\unit{K}$, so
+
+$$
+v_t = \sqrt{\frac{1.38\times10^{-23}\times3\times10^4}{9.11\times10^{-31}}}\unit{m/s} = 6.7\times10^5\unit{m/s},
+$$
+
+and a ripple of wavelength $1\unit{mm}$, $k = 6.3\times10^3\unit{m^{-1}}$. Then $kv_t = 4.2\times10^9\unit{s^{-1}}$, and the density ripple falls to $1\%$ of its initial size when $kv_tt = \sqrt{2\ln100} = 3.0$, after $0.72\unit{ns}$.
 
 ![Left: lines where the ripple in the distribution function is zero, in the plane of position kx and velocity v/v_t, at the start (dashed, vertical) and when k v_t t = 3 (solid, sheared). Right: the amplitude of the density ripple, the velocity average of the pattern, which falls as exp(−(k v_t t)²/2)](../../../figures/plasma-physics/kinetic-theory-of-plasmas/free-streaming-phase-mixing.svg)
 

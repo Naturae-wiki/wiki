@@ -4,50 +4,92 @@ title: Newton's laws
 summary: "The three laws of motion: free particles move uniformly in inertial frames, the net force equals the rate of change of momentum, and forces between two bodies come in equal and opposite pairs."
 prerequisites: [mechanics/kinematics/acceleration, mechanics/kinematics/reference-frames]
 tags: [dynamics, force, newton]
-aliases: [principi della dinamica, leggi di Newton]
+aliases: [principi della dinamica, leggi di Newton, F = ma, laws of motion, secondo principio della dinamica]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []
 ---
-
-Kinematics describes motion; dynamics explains it. Newton's three laws, published in 1687, state how the motion of a body is determined by the forces acting on it. They are valid in [inertial frames](../kinematics/reference-frames.md) and for speeds much smaller than the speed of light.
+Kinematics describes motion; dynamics explains it. The explanation, published by Isaac Newton in 1687, rests on one change of viewpoint. The natural question had been "what keeps a body moving?". Newton's answer is that nothing needs to: a body left alone keeps its velocity, and forces are what *change* it. The picture to keep is a puck on smooth ice. It glides on by itself; a push speeds it up, slows it down or turns it; and whoever pushes it is pushed back. Those three statements are the three laws. Together with a list of the forces that act, they let us calculate the motion of anything from a dropped stone to a planet.
 
 ## First law: inertia
 
-A particle on which no net force acts moves with constant [velocity](../kinematics/velocity.md): it stays at rest or in uniform straight-line motion. This defines the inertial frames: those in which the law holds. Forces are what change the state of motion; no force is needed to keep a velocity constant.
+**A particle on which no net force acts keeps a constant [velocity](../kinematics/velocity.md)**: it stays at rest, or moves in a straight line at constant speed.
 
-## Second law
+This cannot be true for every observer. To a passenger in a braking bus, a bag on the floor slides forward by itself. The law therefore also makes a choice: it says that there exist frames of reference in which free particles move uniformly, and it is in these [inertial frames](../kinematics/reference-frames.md) that the other two laws hold. For most purposes the ground is close enough to one.
 
-The **momentum** of a particle of mass $m$ and velocity $\vec v$ is $\vec p = m\vec v$. The net force $\vec F$ on the particle, the vector sum of all forces acting on it, is the rate of change of momentum:
+Rest is not special. A lift rising at constant speed needs exactly the same cable tension as a lift standing still.
 
-$$
-\vec F = \frac{\dd \vec p}{\dd t}
-$$
+## Second law: force and momentum
 
-For constant mass this becomes
+The **momentum** of a particle of mass $m$, in $\mathrm{kg}$, and velocity $\vec v$, in $\mathrm{m/s}$, is $\vec p = m\vec v$. The **net force** $\vec F$ is the vector sum of all the forces that other bodies exert on the particle. The second law states that
 
 $$
-\vec F = m\vec a
+\vec F = \frac{\dd\vec p}{\dd t} .
 $$
 
-where $\vec a$ is the acceleration. The SI unit of force is the newton, $1\unit{N} = 1\unit{kg\,m/s^2}$; the dimensions are $[M][L][T]^{-2}$. The law has three consequences. Forces add as vectors, so each Cartesian component can be treated separately: $F_x = m a_x$, and so on. The acceleration has the direction of the net force. And mass is the proportionality constant: for the same force, a larger $m$ gives a smaller acceleration. In the limit $m \to \infty$ the body cannot be accelerated.
+If the mass is constant, $\dd(m\vec v)/\dd t = m\,\dd\vec v/\dd t$, and with the [acceleration](../kinematics/acceleration.md) $\vec a$
 
-**Example.** A car of mass $1200\unit{kg}$ is pushed along a level road by a net force of $3000\unit{N}$. Then $a = 3000/1200 = 2.5\unit{m/s^2}$. Starting from rest, after $4\unit{s}$ the speed is $10\unit{m/s}$ and the car has travelled $\tfrac12\cdot 2.5\cdot 16 = 20\unit{m}$.
+$$
+\vec F = m\vec a .
+$$
 
-Since $\vec a = \dd^2\vec r/\dd t^2$, the second law is a differential equation for $\vec r(t)$: given the forces and the initial position and velocity, the motion is determined for all times.
+The unit of force is the newton, $1\unit{N} = 1\unit{kg\,m/s^2}$, with dimensions $[M][L][T]^{-2}$. The law says several things at once:
+
+- **Forces add as vectors.** Each Cartesian component obeys its own equation, $F_x = ma_x$ and so on.
+- **The acceleration follows the net force**, in direction and in time. The velocity may point elsewhere: a ball thrown upwards moves up while it accelerates down.
+- **Mass measures inertia.** The same force gives half the acceleration to twice the mass. As $m \to \infty$ the acceleration tends to zero, which is why a wall seems not to move.
+- **The future is determined.** Since $\vec a = \dd^2\vec r/\dd t^2$, the law is a differential equation for the position $\vec r(t)$. Given the forces, the position and the velocity at one instant fix the motion at all others.
+
+**Example.** A net force of $3000\unit{N}$ acts on a car of mass $1200\unit{kg}$ on a level road. Then $a = 3000/1200 = 2.5\unit{m/s^2}$. Starting from rest, after $4.0\unit{s}$ the car moves at $10\unit{m/s}$ and has travelled $\tfrac12\times2.5\times4.0^2 = 20\unit{m}$. If the engine then supplies just enough to cancel drag and friction, the net force is zero and the car carries on at $10\unit{m/s}$.
 
 ## Third law: action and reaction
 
-If body $A$ exerts a force $\vec F_{AB}$ on body $B$, then $B$ exerts on $A$ a force $\vec F_{BA}$ with
+Forces are interactions, and an interaction has two ends. If body $A$ exerts a force $\vec F_{AB}$ on body $B$, then $B$ exerts on $A$ a force
 
 $$
-\vec F_{BA} = -\vec F_{AB}
+\vec F_{BA} = -\vec F_{AB} .
 $$
 
-The two forces have equal magnitude and opposite direction, act on different bodies, and are of the same nature (both gravitational, both contact, and so on). Because they act on different bodies they never cancel in the equation of motion of a single body.
+The two forces have the same magnitude and opposite directions, act at the same time, and are of the same kind: both gravitational, both contact forces, and so on. They act on **different bodies**, so they never cancel in the equation of motion of either one. A useful test is to swap the names: the partner of "the Earth pulls the book down" is "the book pulls the Earth up".
 
-**Example.** Two skaters, $60\unit{kg}$ and $90\unit{kg}$, push off each other on frictionless ice with a force of $90\unit{N}$ lasting $0.5\unit{s}$. The accelerations are $90/60 = 1.5\unit{m/s^2}$ and $90/90 = 1.0\unit{m/s^2}$ in opposite directions, so the final speeds are $0.75\unit{m/s}$ and $0.50\unit{m/s}$. Check: $60\cdot 0.75 = 45\unit{kg\,m/s}$ equals $90\cdot 0.50 = 45\unit{kg\,m/s}$: the total momentum is still zero, as the third law requires.
+**Example.** Two skaters of $60\unit{kg}$ and $90\unit{kg}$, at rest on smooth ice, push each other with a steady $90\unit{N}$ for $0.50\unit{s}$. Their accelerations are $90/60 = 1.5\unit{m/s^2}$ and $90/90 = 1.0\unit{m/s^2}$, in opposite directions, so they part at $0.75\unit{m/s}$ and $0.50\unit{m/s}$. Equal forces do not mean equal effects. What is equal is the momentum gained: $60\times0.75 = 90\times0.50 = 45\unit{kg\,m/s}$ each way.
 
-## Scope
+## Worked example: two boxes in a row
 
-The laws are not independent definitions: the first singles out the frames in which the second applies, and the third gives the link between the forces on different bodies, from which the conservation of momentum follows. In non-inertial frames the second law needs the extra terms of [fictitious forces](../kinematics/fictitious-forces.md).
+Two boxes, $m_A = 4.0\unit{kg}$ and $m_B = 2.0\unit{kg}$, stand in contact on a smooth floor. A horizontal push $P = 30\unit{N}$ acts on $A$, which pushes $B$ along. How hard does $A$ push $B$?
+
+Draw each box alone, as in the lower part of the figure. Let $C$ be the size of the contact force. By the third law $A$ pushes $B$ forward with $C$ and $B$ pushes $A$ backward with the same $C$. The boxes stay together, so they share the acceleration $a$. The second law for each box reads
+
+$$
+P - C = m_A a, \qquad C = m_B a .
+$$
+
+Adding the two equations eliminates $C$: $P = (m_A + m_B)\,a$, so
+
+$$
+a = \frac{30}{6.0} = 5.0\unit{m/s^2}, \qquad C = 2.0\times5.0 = 10\unit{N} .
+$$
+
+**Check.** The net force on $A$ is $30 - 10 = 20\unit{N}$, and $20/4.0 = 5.0\unit{m/s^2}$, as required. In the limit $m_B \to 0$ the contact force vanishes; if $m_B$ is much larger than $m_A$, nearly the whole push is passed on. The internal pair disappeared when the equations were added. This always happens, and it is the reason why a [system of particles](systems-of-particles.md) can be treated as a whole.
+
+![Two boxes pushed along a smooth floor by 30 N. Taken together, only the push appears. Taken one at a time, the contact force appears twice: 10 N forward on B and 10 N backward on A, a third-law pair acting on different bodies. Each box then has the same acceleration, 5 metres per second squared.](../../../figures/mechanics/newtonian-dynamics/pushed-boxes-third-law.svg)
+
+## Limits of the laws
+
+- **Accelerated and rotating frames.** There the second law holds only if [fictitious forces](../kinematics/fictitious-forces.md) are added.
+- **Changing mass.** For a body that gains or loses matter, such as a rocket, $\vec F = \dd(m\vec v)/\dd t$ must not be applied to the body alone. The matter that enters or leaves carries momentum too; see [variable-mass systems](variable-mass-systems.md).
+- **High speeds.** Near the speed of light, $\vec F = \dd\vec p/\dd t$ survives with a different expression for the momentum, while $\vec F = m\vec a$ does not.
+- **Forces at a distance.** The third law in this simple form assumes that the two forces are equal at every instant. For moving electric charges it can fail, because the electromagnetic field carries momentum as well. Conservation of the total momentum, field included, still holds.
+- **Atomic scales.** There particles have no definite trajectory, and quantum mechanics takes over.
+
+## Common mistakes
+
+- **"Motion needs a force."** Everyday bodies stop because of friction, which is a force.
+- **Treating $m\vec a$ as one more force.** It is the result of the forces and never belongs in the list.
+- **Pairing weight with the normal force.** For a book on a table they are equal and opposite, but both act on the book, and one is gravitational while the other is a contact force. They balance because of the second law with $\vec a = 0$, not because of the third.
+- **"The horse cannot pull the cart, since the cart pulls back equally."** The cart moves according to the forces on the cart alone; the horse moves forward because the ground pushes on its hooves.
+- **"The heavier skater pushes harder."** Both forces are the same size.
+
+## Connections
+
+The laws build on [acceleration](../kinematics/acceleration.md) and [reference frames](../kinematics/reference-frames.md). To use them one needs to know [the forces](forces-in-mechanics.md) and to draw [free-body diagrams](free-body-diagrams.md). Written for [momentum](momentum.md), the second and third laws lead to its conservation. The mass that appears here is the [inertial mass](inertial-and-gravitational-mass.md), whose equality with gravitational mass is a separate experimental fact.

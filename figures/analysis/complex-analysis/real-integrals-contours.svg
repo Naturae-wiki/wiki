@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<path d="M20 190H310M165 50V260" stroke="#2b2724" stroke-width="0.7"/>
+<text x="45" y="208" text-anchor="middle">−<tspan font-style="italic">R</tspan></text>
+<text x="285" y="208" text-anchor="middle"><tspan font-style="italic">R</tspan></text>
+<path d="M335 190H625M480 50V260" stroke="#2b2724" stroke-width="0.7"/>
+<text x="360" y="208" text-anchor="middle">−<tspan font-style="italic">R</tspan></text>
+<text x="600" y="208" text-anchor="middle"><tspan font-style="italic">R</tspan></text>
+<path d="M45 190H285A120 120 0 0 0 45 190" fill="#2F5D7C" fill-opacity="0.08" stroke="#2F5D7C" stroke-width="2"/>
+<path d="M219 185L225 190L219 195" fill="none" stroke="#2F5D7C" stroke-width="2"/>
+<path d="M171 65L165 70L171 75" fill="none" stroke="#2F5D7C" stroke-width="2"/>
+<path d="M212 131l12 12M212 143l12 -12" stroke="#8C3B2E" stroke-width="2.5"/>
+<path d="M106 131l12 12M106 143l12 -12" stroke="#8C3B2E" stroke-width="2.5"/>
+<circle cx="112" cy="243" r="5" fill="none" stroke="#8C3B2E" stroke-width="2"/>
+<circle cx="218" cy="243" r="5" fill="none" stroke="#8C3B2E" stroke-width="2"/>
+<text x="188" y="161" fill="#8C3B2E">exp(<tspan font-style="italic">i</tspan>π/4)</text>
+<text x="62" y="161" fill="#8C3B2E">exp(3<tspan font-style="italic">i</tspan>π/4)</text>
+<text x="105" y="22" font-weight="bold">∫ d<tspan font-style="italic">x</tspan> / (1 + <tspan font-style="italic">x</tspan>⁴)</text>
+<text x="45" y="276">× enclosed pole,  ○ pole left outside</text>
+<text x="45" y="294">2π<tspan font-style="italic">i</tspan> × (sum of 2 residues) = 2.2214 = π/√2</text>
+<path d="M360 190H464A16 16 0 0 1 496 190H600A120 120 0 0 0 360 190" fill="#5B7F3A" fill-opacity="0.08" stroke="#5B7F3A" stroke-width="2"/>
+<path d="M414 185L420 190L414 195" fill="none" stroke="#5B7F3A" stroke-width="2"/>
+<path d="M534 185L540 190L534 195" fill="none" stroke="#5B7F3A" stroke-width="2"/>
+<path d="M486 65L480 70L486 75" fill="none" stroke="#5B7F3A" stroke-width="2"/>
+<rect x="476" y="186" width="8" height="8" fill="#8C3B2E"/>
+<text x="500" y="168" fill="#5B7F3A">ε</text>
+<text x="420" y="22" font-weight="bold">∫ exp(<tspan font-style="italic">iz</tspan>) / <tspan font-style="italic">z</tspan></text>
+<text x="360" y="276">■ pole on the axis, stepped over</text>
+<text x="360" y="294">small arc → −<tspan font-style="italic">i</tspan>π · Res = −<tspan font-style="italic">i</tspan>π</text>
+</svg>

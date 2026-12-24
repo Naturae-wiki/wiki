@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 400" width="660" height="400" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.5" fill="#2b2724">
+<rect x="50" y="24" width="460" height="32" rx="3" fill="#eee9df" stroke="#2b2724" stroke-width="1.5"/>
+<text x="280.0" y="45.0" fill="#2b2724" text-anchor="middle">auxiliary reservoir, 1200 K</text>
+<path d="M120.0 59.0L120.0 95.0" fill="none" stroke="#8C3B2E" stroke-width="2.2"/>
+<polygon points="120.0,104.0 115.5,95.0 124.5,95.0" fill="#8C3B2E"/>
+<text x="129.0" y="85.5" fill="#8C3B2E" text-anchor="start">1200 J</text>
+<circle cx="120" cy="127" r="21" fill="#fff" stroke="#2b2724" stroke-width="1.5"/>
+<text x="120.0" y="132.0" fill="#2b2724" text-anchor="middle">C</text>
+<text x="147.0" y="131.0" fill="#2b2724" text-anchor="start" font-size="11.5">work 600 J</text>
+<path d="M120.0 150.0L120.0 186.0" fill="none" stroke="#8C3B2E" stroke-width="2.2"/>
+<polygon points="120.0,195.0 115.5,186.0 124.5,186.0" fill="#8C3B2E"/>
+<text x="129.0" y="176.5" fill="#8C3B2E" text-anchor="start">600 J</text>
+<rect x="70" y="198" width="100" height="28" rx="3" fill="#fff" stroke="#8C3B2E" stroke-width="1.5"/>
+<text x="120.0" y="217.0" fill="#8C3B2E" text-anchor="middle">600 K</text>
+<path d="M120.0 229.0L120.0 265.0" fill="none" stroke="#8C3B2E" stroke-width="2.2"/>
+<polygon points="120.0,274.0 115.5,265.0 124.5,265.0" fill="#8C3B2E"/>
+<text x="129.0" y="255.5" fill="#8C3B2E" text-anchor="start">600 J</text>
+<path d="M280.0 59.0L280.0 95.0" fill="none" stroke="#B07A2A" stroke-width="2.2"/>
+<polygon points="280.0,104.0 275.5,95.0 284.5,95.0" fill="#B07A2A"/>
+<text x="289.0" y="85.5" fill="#B07A2A" text-anchor="start">600 J</text>
+<circle cx="280" cy="127" r="21" fill="#fff" stroke="#2b2724" stroke-width="1.5"/>
+<text x="280.0" y="132.0" fill="#2b2724" text-anchor="middle">C</text>
+<text x="307.0" y="131.0" fill="#2b2724" text-anchor="start" font-size="11.5">work 400 J</text>
+<path d="M280.0 150.0L280.0 186.0" fill="none" stroke="#B07A2A" stroke-width="2.2"/>
+<polygon points="280.0,195.0 275.5,186.0 284.5,186.0" fill="#B07A2A"/>
+<text x="289.0" y="176.5" fill="#B07A2A" text-anchor="start">200 J</text>
+<rect x="230" y="198" width="100" height="28" rx="3" fill="#fff" stroke="#B07A2A" stroke-width="1.5"/>
+<text x="280.0" y="217.0" fill="#B07A2A" text-anchor="middle">400 K</text>
+<path d="M280.0 229.0L280.0 265.0" fill="none" stroke="#B07A2A" stroke-width="2.2"/>
+<polygon points="280.0,274.0 275.5,265.0 284.5,265.0" fill="#B07A2A"/>
+<text x="289.0" y="255.5" fill="#B07A2A" text-anchor="start">200 J</text>
+<path d="M440.0 104.0L440.0 68.0" fill="none" stroke="#2F5D7C" stroke-width="2.2"/>
+<polygon points="440.0,59.0 444.5,68.0 435.5,68.0" fill="#2F5D7C"/>
+<text x="449.0" y="85.5" fill="#2F5D7C" text-anchor="start">2000 J</text>
+<circle cx="440" cy="127" r="21" fill="#fff" stroke="#2b2724" stroke-width="1.5"/>
+<text x="440.0" y="132.0" fill="#2b2724" text-anchor="middle">C</text>
+<text x="467.0" y="131.0" fill="#2b2724" text-anchor="start" font-size="11.5">work −1500 J</text>
+<path d="M440.0 195.0L440.0 159.0" fill="none" stroke="#2F5D7C" stroke-width="2.2"/>
+<polygon points="440.0,150.0 444.5,159.0 435.5,159.0" fill="#2F5D7C"/>
+<text x="449.0" y="176.5" fill="#2F5D7C" text-anchor="start">500 J</text>
+<rect x="390" y="198" width="100" height="28" rx="3" fill="#fff" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="440.0" y="217.0" fill="#2F5D7C" text-anchor="middle">300 K</text>
+<path d="M440.0 274.0L440.0 238.0" fill="none" stroke="#2F5D7C" stroke-width="2.2"/>
+<polygon points="440.0,229.0 444.5,238.0 435.5,238.0" fill="#2F5D7C"/>
+<text x="449.0" y="255.5" fill="#2F5D7C" text-anchor="start">500 J</text>
+<rect x="50" y="277" width="460" height="34" rx="3" fill="#eee9df" stroke="#2b2724" stroke-width="1.5"/>
+<text x="280.0" y="299.0" fill="#2b2724" text-anchor="middle">system X, one full cycle</text>
+<text x="523.0" y="299.0" fill="#2b2724" text-anchor="start" font-size="11.5">work 300 J</text>
+<text x="523.0" y="45.0" fill="#2b2724" text-anchor="start" font-size="11.5">gives −200 J</text>
+<text x="330.0" y="341.0" fill="#2b2724" text-anchor="middle">Balance: every reservoir in the middle row, every engine C and X are back where they began.</text>
+<text x="330.0" y="363.0" fill="#2b2724" text-anchor="middle">Heat drawn from the 1200 K reservoir: 1200 + 600 − 2000 = −200 J</text>
+<text x="330.0" y="385.0" fill="#2b2724" text-anchor="middle">Net work done: 600 + 400 − 1500 + 300 = −200 J, so work was only consumed</text>
+</svg>

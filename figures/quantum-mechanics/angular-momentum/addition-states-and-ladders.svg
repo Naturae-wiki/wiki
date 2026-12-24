@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 310" width="680" height="310" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<path d="M40 150H322M180 262V58" stroke="#2b2724" stroke-width="0.8" opacity="0.5"/>
+<path d="M55 187L86 218" stroke="#2b2724" stroke-dasharray="4 3"/>
+<text x="51" y="183" text-anchor="middle" font-size="11">−3</text>
+<path d="M55 133L140 218" stroke="#2b2724" stroke-dasharray="4 3"/>
+<text x="51" y="129" text-anchor="middle" font-size="11">−2</text>
+<path d="M55 79L194 218" stroke="#2b2724" stroke-dasharray="4 3"/>
+<text x="51" y="75" text-anchor="middle" font-size="11">−1</text>
+<path d="M109 79L248 218" stroke="#2b2724" stroke-dasharray="4 3"/>
+<text x="105" y="75" text-anchor="middle" font-size="11">0</text>
+<path d="M163 79L302 218" stroke="#2b2724" stroke-dasharray="4 3"/>
+<text x="159" y="75" text-anchor="middle" font-size="11">+1</text>
+<path d="M217 79L302 164" stroke="#2b2724" stroke-dasharray="4 3"/>
+<text x="213" y="75" text-anchor="middle" font-size="11">+2</text>
+<path d="M271 79L302 110" stroke="#2b2724" stroke-dasharray="4 3"/>
+<text x="267" y="75" text-anchor="middle" font-size="11">+3</text>
+<circle cx="72" cy="204" r="5" fill="#2b2724"/>
+<circle cx="72" cy="150" r="5" fill="#2b2724"/>
+<circle cx="72" cy="96" r="5" fill="#2b2724"/>
+<circle cx="126" cy="204" r="5" fill="#2b2724"/>
+<circle cx="126" cy="150" r="5" fill="#2b2724"/>
+<circle cx="126" cy="96" r="5" fill="#2b2724"/>
+<circle cx="180" cy="204" r="5" fill="#2b2724"/>
+<circle cx="180" cy="150" r="5" fill="#2b2724"/>
+<circle cx="180" cy="96" r="5" fill="#2b2724"/>
+<circle cx="234" cy="204" r="5" fill="#2b2724"/>
+<circle cx="234" cy="150" r="5" fill="#2b2724"/>
+<circle cx="234" cy="96" r="5" fill="#2b2724"/>
+<circle cx="288" cy="204" r="5" fill="#2b2724"/>
+<circle cx="288" cy="150" r="5" fill="#2b2724"/>
+<circle cx="288" cy="96" r="5" fill="#2b2724"/>
+<text x="326" y="154">m₁</text>
+<text x="180" y="277" text-anchor="middle">m₂</text>
+<text x="180" y="18" text-anchor="middle">product states, sorted by M = m₁ + m₂</text>
+<text x="180" y="300" text-anchor="middle">5 × 3 = 15 points</text>
+<text x="535" y="18" text-anchor="middle">total states, sorted by J</text>
+<text x="385" y="38" text-anchor="middle">M</text>
+<text x="424" y="38" text-anchor="middle">states</text>
+<text x="385" y="253" text-anchor="middle">−3</text>
+<text x="424" y="253" text-anchor="middle">1</text>
+<text x="385" y="220" text-anchor="middle">−2</text>
+<text x="424" y="220" text-anchor="middle">2</text>
+<text x="385" y="187" text-anchor="middle">−1</text>
+<text x="424" y="187" text-anchor="middle">3</text>
+<text x="385" y="154" text-anchor="middle">0</text>
+<text x="424" y="154" text-anchor="middle">3</text>
+<text x="385" y="121" text-anchor="middle">+1</text>
+<text x="424" y="121" text-anchor="middle">3</text>
+<text x="385" y="88" text-anchor="middle">+2</text>
+<text x="424" y="88" text-anchor="middle">2</text>
+<text x="385" y="55" text-anchor="middle">+3</text>
+<text x="424" y="55" text-anchor="middle">1</text>
+<path d="M458 249h44M458 216h44M458 183h44M458 150h44M458 117h44M458 84h44M458 51h44" stroke="#8C3B2E" stroke-width="3"/>
+<text x="480" y="275" text-anchor="middle" fill="#8C3B2E">J = 3</text>
+<path d="M523 216h44M523 183h44M523 150h44M523 117h44M523 84h44" stroke="#2F5D7C" stroke-width="3" stroke-dasharray="9 4"/>
+<text x="545" y="275" text-anchor="middle" fill="#2F5D7C">J = 2</text>
+<path d="M588 183h44M588 150h44M588 117h44" stroke="#5B7F3A" stroke-width="3" stroke-dasharray="3 3"/>
+<text x="610" y="275" text-anchor="middle" fill="#5B7F3A">J = 1</text>
+<text x="535" y="300" text-anchor="middle">7 + 5 + 3 = 15 rungs</text>
+</svg>

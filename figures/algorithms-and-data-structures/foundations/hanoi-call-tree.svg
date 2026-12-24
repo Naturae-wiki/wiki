@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" width="720" height="330" font-family="sans-serif">
+<path d="M213.7 70.9 Q166 107.5 118.3 144.1" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M94.2 170.1 Q73 202.5 51.8 234.9" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M113.8 170.1 Q135 202.5 156.2 234.9" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M242.3 70.9 Q290 107.5 337.7 144.1" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M342.2 170.1 Q321 202.5 299.8 234.9" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M361.8 170.1 Q383 202.5 404.2 234.9" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="228" cy="60" r="18" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="104" cy="155" r="18" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="42" cy="250" r="18" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="166" cy="250" r="18" fill="#f0e3cc" stroke="#2b2724" stroke-width="2.4"/>
+<circle cx="352" cy="155" r="18" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="290" cy="250" r="18" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="414" cy="250" r="18" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="480" y="230" width="180" height="50" fill="#e9e5df" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="480" y="180" width="180" height="50" fill="#e9e5df" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="480" y="130" width="180" height="50" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<text x="228" y="64.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">3</text>
+<text x="253" y="62.5" font-size="13" fill="#2b2724">4: A → C</text>
+<text x="104" y="159.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">2</text>
+<text x="129" y="157.6" font-size="13" fill="#2b2724">2: A → B</text>
+<text x="42" y="254.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">1</text>
+<text x="42" y="284.6" font-size="13" fill="#2b2724" text-anchor="middle">1: A → C</text>
+<text x="166" y="254.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">1</text>
+<text x="166" y="284.6" font-size="13" fill="#2b2724" text-anchor="middle">3: C → B</text>
+<text x="352" y="159.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">2</text>
+<text x="377" y="157.6" font-size="13" fill="#2b2724">6: B → C</text>
+<text x="290" y="254.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">1</text>
+<text x="290" y="284.6" font-size="13" fill="#2b2724" text-anchor="middle">5: B → A</text>
+<text x="414" y="254.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">1</text>
+<text x="414" y="284.6" font-size="13" fill="#2b2724" text-anchor="middle">7: A → C</text>
+<text x="228" y="26.6" font-size="13" fill="#2b2724" text-anchor="middle">calls, with their moves numbered in order</text>
+<text x="570" y="112.5" font-size="13" fill="#2b2724" text-anchor="middle">stack at move 3</text>
+<text x="570" y="251.4" font-size="13" fill="#2b2724" text-anchor="middle">n = 3</text>
+<text x="570" y="267.7" font-size="13" fill="#2b2724" text-anchor="middle">from A to C</text>
+<text x="570" y="201.4" font-size="13" fill="#2b2724" text-anchor="middle">n = 2</text>
+<text x="570" y="217.7" font-size="13" fill="#2b2724" text-anchor="middle">from A to B</text>
+<text x="570" y="151.4" font-size="13" fill="#2b2724" text-anchor="middle">n = 1</text>
+<text x="570" y="167.7" font-size="13" fill="#2b2724" text-anchor="middle">from C to B</text>
+<text x="668" y="159.6" font-size="13" fill="#2b2724">top</text>
+</svg>

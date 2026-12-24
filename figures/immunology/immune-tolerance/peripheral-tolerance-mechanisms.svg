@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 434" width="680" height="434" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724" stroke-linejoin="round">
+<text x="12" y="18" font-weight="bold" font-size="13">Four ways to hold a self-reactive T cell that has left the thymus</text>
+<rect x="13" y="28" width="156" height="172" rx="6" fill="white" stroke="#2b2724" stroke-width="1"/>
+<text x="93" y="48" text-anchor="middle" font-weight="bold">ignorance</text>
+<text x="93" y="172" text-anchor="middle">antigen hidden, scarce</text>
+<text x="93" y="188" text-anchor="middle">or weakly bound</text>
+<rect x="178" y="28" width="156" height="172" rx="6" fill="white" stroke="#2b2724" stroke-width="1"/>
+<text x="258" y="48" text-anchor="middle" font-weight="bold">anergy</text>
+<text x="258" y="172" text-anchor="middle">signal 1, no signal 2:</text>
+<text x="258" y="188" text-anchor="middle">cell stays but is silent</text>
+<rect x="343" y="28" width="156" height="172" rx="6" fill="white" stroke="#2b2724" stroke-width="1"/>
+<text x="423" y="48" text-anchor="middle" font-weight="bold">deletion</text>
+<text x="423" y="172" text-anchor="middle">death signal, for</text>
+<text x="423" y="188" text-anchor="middle">example through Fas</text>
+<rect x="508" y="28" width="156" height="172" rx="6" fill="white" stroke="#2b2724" stroke-width="1"/>
+<text x="588" y="48" text-anchor="middle" font-weight="bold">suppression</text>
+<text x="588" y="172" text-anchor="middle">a regulatory T cell</text>
+<text x="588" y="188" text-anchor="middle">restrains the others</text>
+<circle cx="52" cy="106" r="24" fill="#d3e0ea" stroke="#2F5D7C" stroke-width="2"/>
+<text x="52" y="111" text-anchor="middle" fill="#2F5D7C" font-weight="bold">T</text>
+<path d="M94 64V148" fill="none" stroke="#2b2724" stroke-width="6"/>
+<path d="M122 78l8 14h-16Z" fill="#f2dcd7" stroke="#8C3B2E" stroke-width="1.6"/>
+<path d="M140 102l8 14h-16Z" fill="#f2dcd7" stroke="#8C3B2E" stroke-width="1.6"/>
+<path d="M118 124l8 14h-16Z" fill="#f2dcd7" stroke="#8C3B2E" stroke-width="1.6"/>
+<circle cx="216" cy="106" r="24" fill="#d3e0ea" stroke="#2F5D7C" stroke-width="2"/>
+<text x="216" y="111" text-anchor="middle" fill="#2F5D7C" font-weight="bold">T</text>
+<circle cx="300" cy="106" r="24" fill="#eadfc8" stroke="#B07A2A" stroke-width="2"/>
+<text x="300" y="111" text-anchor="middle" fill="#B07A2A" font-weight="bold">DC</text>
+<path d="M240 98h14M276 98h-10" fill="none" stroke="#2F5D7C" stroke-width="3"/>
+<circle cx="260" cy="98" r="5" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<path d="M240 116h9" fill="none" stroke="#2F5D7C" stroke-width="3"/>
+<path d="M254 111l10 10M264 111l-10 10" fill="none" stroke="#8C3B2E" stroke-width="2.5"/>
+<text x="258" y="74" text-anchor="middle" font-weight="bold">1</text>
+<text x="258" y="144" text-anchor="middle" fill="#8C3B2E">2 absent</text>
+<circle cx="388" cy="106" r="24" fill="#d3e0ea" stroke="#2F5D7C" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="388" y="111" text-anchor="middle" fill="#2F5D7C" font-weight="bold">T</text>
+<path d="M411 106h16M443 106h-8" fill="none" stroke="#8C3B2E" stroke-width="3"/>
+<path d="M427 98v16" fill="none" stroke="#8C3B2E" stroke-width="3"/>
+<text x="434" y="88" text-anchor="middle" fill="#8C3B2E">Fas</text>
+<circle cx="372" cy="76" r="5" fill="#d3e0ea" stroke="#2F5D7C" stroke-width="1.4"/>
+<circle cx="390" cy="71" r="4" fill="#d3e0ea" stroke="#2F5D7C" stroke-width="1.4"/>
+<circle cx="366" cy="138" r="4" fill="#d3e0ea" stroke="#2F5D7C" stroke-width="1.4"/>
+<circle cx="398" cy="140" r="5" fill="#d3e0ea" stroke="#2F5D7C" stroke-width="1.4"/>
+<circle cx="464" cy="106" r="18" fill="#f2dcd7" stroke="#8C3B2E" stroke-width="2"/>
+<circle cx="550" cy="106" r="24" fill="#dfe8d3" stroke="#5B7F3A" stroke-width="2"/>
+<text x="550" y="111" text-anchor="middle" fill="#5B7F3A" font-weight="bold" font-size="11">Treg</text>
+<path d="M576 100L608 80M576 112L608 132" fill="none" stroke="#5B7F3A" stroke-width="2"/>
+<path d="M604 74l8 12M612 126l-8 12" fill="none" stroke="#5B7F3A" stroke-width="3"/>
+<circle cx="634" cy="76" r="18" fill="#d3e0ea" stroke="#2F5D7C" stroke-width="2"/>
+<text x="634" y="81" text-anchor="middle" fill="#2F5D7C" font-weight="bold">T</text>
+<circle cx="634" cy="136" r="18" fill="#d3e0ea" stroke="#2F5D7C" stroke-width="2"/>
+<text x="634" y="141" text-anchor="middle" fill="#2F5D7C" font-weight="bold">T</text>
+<text x="12" y="226" font-weight="bold" font-size="13">Brake against accelerator (model)</text>
+<path d="M56 260V392H306" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M52 392H56" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="48" y="396" text-anchor="end">0</text>
+<path d="M52 326H56" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="48" y="330" text-anchor="end">0.5</text>
+<path d="M52 260H56" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="48" y="264" text-anchor="end">1</text>
+<path d="M56 392v4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="56" y="410" text-anchor="middle">0</text>
+<path d="M106 392v4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="106" y="410" text-anchor="middle">0.1</text>
+<path d="M156 392v4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="156" y="410" text-anchor="middle">0.2</text>
+<path d="M206 392v4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="206" y="410" text-anchor="middle">0.3</text>
+<path d="M256 392v4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="256" y="410" text-anchor="middle">0.4</text>
+<path d="M306 392v4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="306" y="410" text-anchor="middle">0.5</text>
+<text x="181" y="427" text-anchor="middle">CTLA-4 per CD28 on the cell</text>
+<text x="12" y="246">share of CD80 and CD86 left to CD28</text>
+<path d="M56 260L68 304L81 326L94 339L106 348L118 354L131 359L144 363L156 366L168 368L181 370L194 372L206 373L218 374L231 376L244 376L256 377L268 378L281 379L294 379L306 380" fill="none" stroke="#8C3B2E" stroke-width="2.2"/>
+<path d="M56 260L68 263L81 266L94 269L106 272L118 275L131 277L144 280L156 282L168 284L181 286L194 288L206 290L218 292L231 294L244 296L256 298L268 299L281 301L294 303L306 304" fill="none" stroke="#2F5D7C" stroke-width="2.2" stroke-dasharray="6 4"/>
+<circle cx="81" cy="326" r="4" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<text x="166" y="276" fill="#2F5D7C" font-size="11">equal affinity</text>
+<text x="126" y="334" fill="#8C3B2E" font-size="11">CTLA-4 binds 20 times</text>
+<text x="126" y="347" fill="#8C3B2E" font-size="11">more tightly</text>
+<path d="M330 212V424" fill="none" stroke="#2b2724" stroke-width="0.8" stroke-dasharray="4 4"/>
+<text x="346" y="226" font-weight="bold" font-size="13">Cells still active, of 100 that escaped</text>
+<text x="444" y="255" text-anchor="end">no layer</text>
+<rect x="452" y="242" width="165" height="18" rx="0" fill="#d3e0ea" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="625" y="255" fill="#2F5D7C">100</text>
+<text x="444" y="285" text-anchor="end">1 layer</text>
+<rect x="452" y="272" width="115" height="18" rx="0" fill="#d3e0ea" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="575" y="285" fill="#2F5D7C">10</text>
+<text x="444" y="315" text-anchor="end">2 layers</text>
+<rect x="452" y="302" width="65" height="18" rx="0" fill="#d3e0ea" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="525" y="315" fill="#2F5D7C">1</text>
+<text x="444" y="345" text-anchor="end">3 layers</text>
+<rect x="452" y="332" width="15" height="18" rx="0" fill="#d3e0ea" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="475" y="345" fill="#2F5D7C">0.1</text>
+<text x="444" y="369" text-anchor="end">3 layers with a</text>
+<rect x="452" y="362" width="67" height="18" rx="0" fill="#f2dcd7" stroke="#8C3B2E" stroke-width="1.5"/>
+<text x="527" y="375" fill="#8C3B2E">1.1</text>
+<text x="444" y="384" text-anchor="end">common cause</text>
+<path d="M452 238V396" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="346" y="412" font-size="11">logarithmic scale; each layer lets 1 in 10 through,</text>
+<text x="346" y="426" font-size="11">a common cause disables all of them in 1 % of cases</text>
+</svg>

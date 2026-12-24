@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" width="680" height="420" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724" stroke-linejoin="round">
+<text x="170" y="22" text-anchor="middle" font-weight="bold" font-size="13">Benign</text>
+<text x="510" y="22" text-anchor="middle" font-weight="bold" font-size="13">Malignant</text>
+<rect x="20" y="34" width="300" height="230" fill="none" stroke="#2b2724" stroke-width="0.8"/>
+<rect x="360" y="34" width="300" height="230" fill="none" stroke="#2b2724" stroke-width="0.8"/>
+<ellipse cx="150" cy="150" rx="86" ry="74" fill="#e9efe2" stroke="#5B7F3A" stroke-width="5"/>
+<circle cx="100" cy="118" r="11" fill="white" stroke="#5B7F3A" stroke-width="1.2"/>
+<circle cx="100" cy="118" r="4" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1"/>
+<circle cx="128" cy="100" r="11" fill="white" stroke="#5B7F3A" stroke-width="1.2"/>
+<circle cx="128" cy="100" r="4" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1"/>
+<circle cx="160" cy="98" r="11" fill="white" stroke="#5B7F3A" stroke-width="1.2"/>
+<circle cx="160" cy="98" r="4" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1"/>
+<circle cx="192" cy="112" r="11" fill="white" stroke="#5B7F3A" stroke-width="1.2"/>
+<circle cx="192" cy="112" r="4" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1"/>
+<circle cx="90" cy="150" r="11" fill="white" stroke="#5B7F3A" stroke-width="1.2"/>
+<circle cx="90" cy="150" r="4" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1"/>
+<circle cx="120" cy="138" r="11" fill="white" stroke="#5B7F3A" stroke-width="1.2"/>
+<circle cx="120" cy="138" r="4" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1"/>
+<circle cx="150" cy="132" r="11" fill="white" stroke="#5B7F3A" stroke-width="1.2"/>
+<circle cx="150" cy="132" r="4" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1"/>
+<circle cx="182" cy="144" r="11" fill="white" stroke="#5B7F3A" stroke-width="1.2"/>
+<circle cx="182" cy="144" r="4" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1"/>
+<circle cx="212" cy="142" r="11" fill="white" stroke="#5B7F3A" stroke-width="1.2"/>
+<circle cx="212" cy="142" r="4" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1"/>
+<circle cx="104" cy="180" r="11" fill="white" stroke="#5B7F3A" stroke-width="1.2"/>
+<circle cx="104" cy="180" r="4" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1"/>
+<circle cx="134" cy="170" r="11" fill="white" stroke="#5B7F3A" stroke-width="1.2"/>
+<circle cx="134" cy="170" r="4" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1"/>
+<circle cx="166" cy="168" r="11" fill="white" stroke="#5B7F3A" stroke-width="1.2"/>
+<circle cx="166" cy="168" r="4" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1"/>
+<circle cx="198" cy="176" r="11" fill="white" stroke="#5B7F3A" stroke-width="1.2"/>
+<circle cx="198" cy="176" r="4" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1"/>
+<circle cx="150" cy="200" r="11" fill="white" stroke="#5B7F3A" stroke-width="1.2"/>
+<circle cx="150" cy="200" r="4" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1"/>
+<circle cx="178" cy="202" r="11" fill="white" stroke="#5B7F3A" stroke-width="1.2"/>
+<circle cx="178" cy="202" r="4" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1"/>
+<circle cx="122" cy="204" r="11" fill="white" stroke="#5B7F3A" stroke-width="1.2"/>
+<circle cx="122" cy="204" r="4" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1"/>
+<path d="M264 60C262 110 280 190 264 250" fill="none" stroke="#8C3B2E" stroke-width="1.6"/>
+<path d="M290 60C288 110 304 190 290 250" fill="none" stroke="#8C3B2E" stroke-width="1.6"/>
+<text x="150" y="54" text-anchor="middle" fill="#5B7F3A">smooth edge, capsule</text>
+<text x="150" y="252" text-anchor="middle">pushes tissue aside</text>
+<path d="M400 110C424 76 470 100 486 78C500 66 520 80 512 100C540 104 560 116 586 118C606 118 606 134 588 134C566 134 556 142 548 152C566 176 588 188 586 206C578 214 556 192 536 188C520 200 506 226 488 238C476 240 482 214 474 200C446 212 420 214 404 196C390 192 376 208 370 200C374 180 388 172 386 156C388 136 388 122 400 110Z" fill="#ecdcd8" stroke="#8C3B2E" stroke-width="1.8"/>
+<path d="M596 60V250" fill="none" stroke="#8C3B2E" stroke-width="1.6"/>
+<path d="M622 60V250" fill="none" stroke="#8C3B2E" stroke-width="1.6"/>
+<circle cx="420" cy="124" r="10" fill="white" stroke="#8C3B2E" stroke-width="1.2"/>
+<circle cx="420" cy="124" r="6" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1"/>
+<circle cx="446" cy="116" r="13" fill="white" stroke="#8C3B2E" stroke-width="1.2"/>
+<circle cx="446" cy="116" r="9" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1"/>
+<circle cx="478" cy="106" r="9" fill="white" stroke="#8C3B2E" stroke-width="1.2"/>
+<circle cx="478" cy="106" r="6" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1"/>
+<circle cx="500" cy="122" r="15" fill="white" stroke="#8C3B2E" stroke-width="1.2"/>
+<circle cx="500" cy="122" r="11" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1"/>
+<circle cx="412" cy="150" r="12" fill="white" stroke="#8C3B2E" stroke-width="1.2"/>
+<circle cx="412" cy="150" r="9" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1"/>
+<circle cx="444" cy="150" r="9" fill="white" stroke="#8C3B2E" stroke-width="1.2"/>
+<circle cx="444" cy="150" r="5" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1"/>
+<circle cx="474" cy="146" r="14" fill="white" stroke="#8C3B2E" stroke-width="1.2"/>
+<circle cx="474" cy="146" r="10" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1"/>
+<circle cx="508" cy="160" r="10" fill="white" stroke="#8C3B2E" stroke-width="1.2"/>
+<circle cx="508" cy="160" r="7" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1"/>
+<circle cx="530" cy="134" r="9" fill="white" stroke="#8C3B2E" stroke-width="1.2"/>
+<circle cx="530" cy="134" r="7" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1"/>
+<circle cx="424" cy="180" r="13" fill="white" stroke="#8C3B2E" stroke-width="1.2"/>
+<circle cx="424" cy="180" r="10" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1"/>
+<circle cx="460" cy="180" r="10" fill="white" stroke="#8C3B2E" stroke-width="1.2"/>
+<circle cx="460" cy="180" r="8" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1"/>
+<circle cx="494" cy="188" r="14" fill="white" stroke="#8C3B2E" stroke-width="1.2"/>
+<circle cx="494" cy="188" r="11" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1"/>
+<circle cx="536" cy="164" r="11" fill="white" stroke="#8C3B2E" stroke-width="1.2"/>
+<circle cx="536" cy="164" r="9" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1"/>
+<circle cx="490" cy="216" r="8" fill="white" stroke="#8C3B2E" stroke-width="1.2"/>
+<circle cx="490" cy="216" r="6" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1"/>
+<circle cx="566" cy="126" r="7" fill="white" stroke="#8C3B2E" stroke-width="1.2"/>
+<circle cx="566" cy="126" r="5" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1"/>
+<circle cx="560" cy="186" r="8" fill="white" stroke="#8C3B2E" stroke-width="1.2"/>
+<circle cx="560" cy="186" r="6" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1"/>
+<circle cx="609" cy="126" r="8" fill="white" stroke="#8C3B2E" stroke-width="1.2"/>
+<circle cx="609" cy="126" r="6" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1"/>
+<circle cx="609" cy="168" r="8" fill="white" stroke="#8C3B2E" stroke-width="1.2"/>
+<circle cx="609" cy="168" r="6" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1"/>
+<circle cx="609" cy="208" r="8" fill="white" stroke="#8C3B2E" stroke-width="1.2"/>
+<circle cx="609" cy="208" r="6" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1"/>
+<path d="M609 218L609 246" fill="none" stroke="#8C3B2E" stroke-width="1.5"/>
+<path d="M609 246L606 240L612 240Z" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1"/>
+<text x="470" y="54" text-anchor="middle" fill="#8C3B2E">irregular tongues, no true capsule</text>
+<text x="462" y="256" text-anchor="middle">enters tissue and vessels</text>
+<path d="M20 280H660" fill="none" stroke="#2b2724" stroke-width="0.6" stroke-dasharray="3 3"/>
+<circle cx="150" cy="350" r="40" fill="#e9efe2" stroke="#5B7F3A" stroke-width="2"/>
+<circle cx="150" cy="350" r="22" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1" fill-opacity="0.55"/>
+<text x="150" y="300" text-anchor="middle" fill="#5B7F3A" font-weight="bold" font-size="13">nucleus : cytoplasm 1 : 5</text>
+<text x="150" y="408" text-anchor="middle">nucleus 55 % of diameter</text>
+<circle cx="420" cy="350" r="40" fill="#ecdcd8" stroke="#8C3B2E" stroke-width="2"/>
+<circle cx="420" cy="350" r="32" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1" fill-opacity="0.55"/>
+<text x="420" y="300" text-anchor="middle" fill="#8C3B2E" font-weight="bold" font-size="13">nucleus : cytoplasm 1 : 1</text>
+<text x="420" y="408" text-anchor="middle">nucleus 79 % of diameter</text>
+<circle cx="590" cy="350" r="40" fill="#ecdcd8" stroke="#8C3B2E" stroke-width="2"/>
+<path d="M590 350L590 318" fill="none" stroke="#2b2724" stroke-width="1"/>
+<path d="M590 350L611 338" fill="none" stroke="#8C3B2E" stroke-width="6"/>
+<path d="M590 350L618 366" fill="none" stroke="#2b2724" stroke-width="1"/>
+<path d="M590 350L590 374" fill="none" stroke="#8C3B2E" stroke-width="6"/>
+<path d="M590 350L562 366" fill="none" stroke="#2b2724" stroke-width="1"/>
+<path d="M590 350L569 338" fill="none" stroke="#8C3B2E" stroke-width="6"/>
+<text x="590" y="300" text-anchor="middle" fill="#8C3B2E" font-weight="bold" font-size="13">abnormal mitosis</text>
+<text x="590" y="408" text-anchor="middle">three poles</text>
+<text x="285" y="354" text-anchor="middle">anaplasia</text>
+<path d="M210 362L360 362" fill="none" stroke="#2b2724" stroke-width="1.8"/>
+<path d="M360 362L353 365L353 359Z" fill="#2b2724" stroke="#2b2724" stroke-width="1"/>
+</svg>

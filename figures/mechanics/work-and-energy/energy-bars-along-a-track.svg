@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 380" width="660" height="380" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<polyline points="80.0,34.0 87.0,34.9 94.0,37.5 101.0,41.8 108.0,47.8 115.0,55.1 122.0,63.7 129.0,73.3 136.0,83.8 143.0,94.7 150.0,106.0 157.0,117.3 164.0,128.2 171.0,138.7 178.0,148.3 185.0,156.9 192.0,164.2 199.0,170.2 206.0,174.5 213.0,177.1 220.0,178.0 370,178.0 415.0,178.0 421.5,177.5 428.0,175.9 434.5,173.3 441.0,169.7 447.5,165.3 454.0,160.2 460.5,154.4 467.0,148.1 473.5,141.6 480.0,134.8 486.5,128.0 493.0,121.5 499.5,115.2 506.0,109.4 512.5,104.3 519.0,99.9 525.5,96.3 532.0,93.7 538.5,92.1 545.0,91.6 545.0,91.6 549.8,91.9 554.5,92.7 559.2,94.0 564.0,95.7 568.8,97.9 573.5,100.5 578.2,103.4 583.0,106.5 587.8,109.8 592.5,113.2 597.2,116.6 602.0,119.9 606.8,123.0 611.5,125.9 616.2,128.5 621.0,130.7 625.8,132.4 630.5,133.7 635.2,134.5 640.0,134.8" fill="none" stroke="#2b2724" stroke-width="2.5"/>
+<circle cx="370" cy="127.6" r="50.4" fill="none" stroke="#2b2724" stroke-width="2.5"/>
+<path d="M30 34.0H650" fill="none" stroke="#2b2724" stroke-width="0.8" stroke-dasharray="2 4"/>
+<text x="648.0" y="28.0" fill="#2b2724" text-anchor="end">starting height, 20 m</text>
+<circle cx="80" cy="34.0" r="5.5" fill="#B07A2A" stroke="#2b2724"/>
+<text x="80.0" y="23.0" fill="#2b2724" text-anchor="middle"><tspan font-style="italic">A</tspan>: 20 m, at rest</text>
+<circle cx="235" cy="178.0" r="5.5" fill="#B07A2A" stroke="#2b2724"/>
+<text x="235.0" y="198.0" fill="#2b2724" text-anchor="middle"><tspan font-style="italic">B</tspan>: 0 m, 19.8 m/s</text>
+<circle cx="370" cy="77.2" r="5.5" fill="#B07A2A" stroke="#2b2724"/>
+<text x="370.0" y="66.2" fill="#2b2724" text-anchor="middle"><tspan font-style="italic">C</tspan>: 14 m, 10.8 m/s</text>
+<circle cx="545" cy="91.6" r="5.5" fill="#B07A2A" stroke="#2b2724"/>
+<text x="545.0" y="80.6" fill="#2b2724" text-anchor="middle"><tspan font-style="italic">D</tspan>: 12 m, 12.5 m/s</text>
+<path d="M30 345H650" fill="none" stroke="#2b2724" stroke-width="1.0"/>
+<path d="M30 232.2H650" fill="none" stroke="#2b2724" stroke-width="1" stroke-dasharray="6 3"/>
+<text x="648.0" y="226.2" fill="#2b2724" text-anchor="end">total <tspan font-style="italic">E</tspan> = 98.1 kJ</text>
+<rect x="56" y="232.2" width="48" height="112.8" fill="#2F5D7C" fill-opacity="0.3" stroke="#2F5D7C"/>
+<text x="110.0" y="292.6" fill="#2F5D7C" text-anchor="start"><tspan font-style="italic">U</tspan> = 98.1</text>
+<text x="80.0" y="362.0" fill="#2b2724" text-anchor="middle"><tspan font-style="italic">A</tspan></text>
+<rect x="211" y="232.2" width="48" height="112.8" fill="#8C3B2E" fill-opacity="0.65" stroke="#8C3B2E"/>
+<text x="265.0" y="292.6" fill="#8C3B2E" text-anchor="start"><tspan font-style="italic">K</tspan> = 98.1</text>
+<text x="235.0" y="362.0" fill="#2b2724" text-anchor="middle"><tspan font-style="italic">B</tspan></text>
+<rect x="346" y="266.0" width="48" height="79.0" fill="#2F5D7C" fill-opacity="0.3" stroke="#2F5D7C"/>
+<text x="400.0" y="309.5" fill="#2F5D7C" text-anchor="start"><tspan font-style="italic">U</tspan> = 68.7</text>
+<rect x="346" y="232.2" width="48" height="33.8" fill="#8C3B2E" fill-opacity="0.65" stroke="#8C3B2E"/>
+<text x="400.0" y="253.1" fill="#8C3B2E" text-anchor="start"><tspan font-style="italic">K</tspan> = 29.4</text>
+<text x="370.0" y="362.0" fill="#2b2724" text-anchor="middle"><tspan font-style="italic">C</tspan></text>
+<rect x="521" y="277.3" width="48" height="67.7" fill="#2F5D7C" fill-opacity="0.3" stroke="#2F5D7C"/>
+<text x="575.0" y="315.2" fill="#2F5D7C" text-anchor="start"><tspan font-style="italic">U</tspan> = 58.9</text>
+<rect x="521" y="232.2" width="48" height="45.1" fill="#8C3B2E" fill-opacity="0.65" stroke="#8C3B2E"/>
+<text x="575.0" y="258.7" fill="#8C3B2E" text-anchor="start"><tspan font-style="italic">K</tspan> = 39.2</text>
+<text x="545.0" y="362.0" fill="#2b2724" text-anchor="middle"><tspan font-style="italic">D</tspan></text>
+</svg>

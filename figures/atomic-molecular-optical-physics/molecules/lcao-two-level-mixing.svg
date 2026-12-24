@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 340" width="700" height="340" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<g fill="none" stroke="#2b2724">
+<path d="M56.0 34V270H306.0M56.0 270v4M97.7 270v4M139.3 270v4M181.0 270v4M222.7 270v4M264.3 270v4M306.0 270v4M56.0 250.3h-4M56.0 217.6h-4M56.0 184.8h-4M56.0 152.0h-4M56.0 119.2h-4M56.0 86.4h-4M56.0 53.7h-4"/>
+<path d="M306.0 53.7L56.0 152.0L306.0 250.3" stroke-dasharray="5 4"/>
+<polyline points="56.0,119.2 64.3,119.1 72.7,118.6 81.0,117.8 89.3,116.7 97.7,115.4 106.0,113.8 114.3,112.0 122.7,110.0 131.0,107.9 139.3,105.6 147.7,103.3 156.0,100.8 164.3,98.2 172.7,95.6 181.0,92.9 189.3,90.2 197.7,87.4 206.0,84.5 214.3,81.6 222.7,78.7 231.0,75.8 239.3,72.8 247.7,69.8 256.0,66.8 264.3,63.7 272.7,60.7 281.0,57.6 289.3,54.5 297.7,51.5 306.0,48.3" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="10 3"/>
+<polyline points="56.0,184.8 64.3,184.9 72.7,185.4 81.0,186.2 89.3,187.3 97.7,188.6 106.0,190.2 114.3,192.0 122.7,194.0 131.0,196.1 139.3,198.4 147.7,200.7 156.0,203.2 164.3,205.8 172.7,208.4 181.0,211.1 189.3,213.8 197.7,216.6 206.0,219.5 214.3,222.4 222.7,225.3 231.0,228.2 239.3,231.2 247.7,234.2 256.0,237.2 264.3,240.3 272.7,243.3 281.0,246.4 289.3,249.5 297.7,252.5 306.0,255.7" stroke="#2F5D7C" stroke-width="2"/>
+</g>
+<circle cx="56.0" cy="184.8" r="4" fill="#2F5D7C"/><text x="62.0" y="203.8" fill="#2F5D7C" text-anchor="start">50%</text>
+<circle cx="139.3" cy="198.4" r="4" fill="#2F5D7C"/><text x="139.3" y="217.4" fill="#2F5D7C" text-anchor="end">85%</text>
+<circle cx="264.3" cy="240.3" r="4" fill="#2F5D7C"/><text x="264.3" y="259.3" fill="#2F5D7C" text-anchor="end">96%</text>
+<text x="76.8" y="94.6" fill="#8C3B2E">antibonding</text><text x="135.2" y="235.6" fill="#2F5D7C" text-anchor="end">bonding</text><text x="164.3" y="153.6">thin dashes: atoms alone</text>
+<g text-anchor="middle">
+<text x="56.0" y="288">0</text>
+<text x="97.7" y="288">1</text>
+<text x="139.3" y="288">2</text>
+<text x="181.0" y="288">3</text>
+<text x="222.7" y="288">4</text>
+<text x="264.3" y="288">5</text>
+<text x="306.0" y="288">6</text>
+<text x="181.0" y="312">atomic energy difference / |β|</text><text transform="translate(16 152) rotate(-90)">energy from the mean / |β|</text></g>
+<g text-anchor="end"><text x="48.0" y="254.3">−3</text><text x="48.0" y="221.6">−2</text><text x="48.0" y="188.8">−1</text><text x="48.0" y="156.0">0</text><text x="48.0" y="123.2">1</text><text x="48.0" y="90.4">2</text><text x="48.0" y="57.7">3</text></g>
+<path d="M486 44h28" stroke="#8C3B2E" stroke-width="2.5" stroke-dasharray="6 2"/>
+<path d="M469 80h28M503 80h28" stroke="#8C3B2E" stroke-width="2.5" stroke-dasharray="6 2"/>
+<path d="M469 150h28M503 150h28" stroke="#2F5D7C" stroke-width="2.5"/>
+<path d="M486 184h28" stroke="#2F5D7C" stroke-width="2.5"/>
+<path d="M486 238h28" stroke="#8C3B2E" stroke-width="2.5" stroke-dasharray="6 2"/>
+<path d="M486 276h28" stroke="#2F5D7C" stroke-width="2.5"/>
+<path d="M414 118L486 44M586 118L514 44M414 118L469 80M586 118L531 80M414 118L469 150M586 118L531 150M414 118L486 184M586 118L514 184M414 256L486 238M586 256L514 238M414 256L486 276M586 256L514 276" fill="none" stroke="#2b2724" stroke-width=".6" stroke-dasharray="2 3"/><path d="M370 118h44M370 256h44M586 118h44M586 256h44" stroke="#2b2724" stroke-width="2.5"/><path d="M479 88V71l-3 4M479 71l3 4M513 88V71l-3 4M513 71l3 4M479 158V141l-3 4M479 141l3 4M513 158V141l-3 4M513 141l3 4M487 141V158l-3 -4M487 158l3 -4M521 141V158l-3 -4M521 158l3 -4M496 192V175l-3 4M496 175l3 4M504 175V192l-3 -4M504 192l3 -4M496 246V229l-3 4M496 229l3 4M504 229V246l-3 -4M504 246l3 -4M496 284V267l-3 4M496 267l3 4M504 267V284l-3 -4M504 284l3 -4" fill="none" stroke="#2b2724" stroke-width="1.2"/>
+<rect x="473" y="19" width="54" height="15" fill="#fff"/><text x="500" y="30" fill="#8C3B2E" text-anchor="middle">σ* 2p</text>
+<rect x="473" y="55" width="54" height="15" fill="#fff"/><text x="500" y="66" fill="#8C3B2E" text-anchor="middle">π* 2p</text>
+<rect x="473" y="125" width="54" height="15" fill="#fff"/><text x="500" y="136" fill="#2F5D7C" text-anchor="middle">π 2p</text>
+<rect x="473" y="159" width="54" height="15" fill="#fff"/><text x="500" y="170" fill="#2F5D7C" text-anchor="middle">σ 2p</text>
+<rect x="473" y="213" width="54" height="15" fill="#fff"/><text x="500" y="224" fill="#8C3B2E" text-anchor="middle">σ* 2s</text>
+<rect x="473" y="251" width="54" height="15" fill="#fff"/><text x="500" y="262" fill="#2F5D7C" text-anchor="middle">σ 2s</text>
+<g text-anchor="middle">
+<text x="392" y="111">2p (4 e⁻)</text><text x="392" y="249">2s (2 e⁻)</text><text x="392" y="312">O atom</text>
+<text x="608" y="111">2p (4 e⁻)</text><text x="608" y="249">2s (2 e⁻)</text><text x="608" y="312">O atom</text>
+<text x="500" y="312">O₂ molecule</text></g></svg>

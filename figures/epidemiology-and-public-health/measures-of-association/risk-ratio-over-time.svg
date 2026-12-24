@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" width="680" height="330" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<path d="M66 60V270H316M66 270v4M108 270v4M149 270v4M191 270v4M233 270v4M274 270v4M316 270v4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="66" y="288" text-anchor="middle" fill="#2b2724">0</text>
+<text x="108" y="288" text-anchor="middle" fill="#2b2724">10</text>
+<text x="149" y="288" text-anchor="middle" fill="#2b2724">20</text>
+<text x="191" y="288" text-anchor="middle" fill="#2b2724">30</text>
+<text x="233" y="288" text-anchor="middle" fill="#2b2724">40</text>
+<text x="274" y="288" text-anchor="middle" fill="#2b2724">50</text>
+<text x="316" y="288" text-anchor="middle" fill="#2b2724">60</text>
+<text x="191" y="310" text-anchor="middle" fill="#2b2724">years of follow-up</text>
+<path d="M410 60V270H660M410 270v4M452 270v4M493 270v4M535 270v4M577 270v4M618 270v4M660 270v4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="410" y="288" text-anchor="middle" fill="#2b2724">0</text>
+<text x="452" y="288" text-anchor="middle" fill="#2b2724">10</text>
+<text x="493" y="288" text-anchor="middle" fill="#2b2724">20</text>
+<text x="535" y="288" text-anchor="middle" fill="#2b2724">30</text>
+<text x="577" y="288" text-anchor="middle" fill="#2b2724">40</text>
+<text x="618" y="288" text-anchor="middle" fill="#2b2724">50</text>
+<text x="660" y="288" text-anchor="middle" fill="#2b2724">60</text>
+<text x="535" y="310" text-anchor="middle" fill="#2b2724">years of follow-up</text>
+<path d="M62 270h4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="58" y="274" text-anchor="end" fill="#2b2724">0.0</text>
+<path d="M62 228h4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="58" y="232" text-anchor="end" fill="#2b2724">0.2</text>
+<path d="M62 186h4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="58" y="190" text-anchor="end" fill="#2b2724">0.4</text>
+<path d="M62 144h4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="58" y="148" text-anchor="end" fill="#2b2724">0.6</text>
+<path d="M62 102h4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="58" y="106" text-anchor="end" fill="#2b2724">0.8</text>
+<path d="M62 60h4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="58" y="64" text-anchor="end" fill="#2b2724">1.0</text>
+<path d="M406 270h4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="402" y="274" text-anchor="end" fill="#2b2724">0</text>
+<path d="M406 210h4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="402" y="214" text-anchor="end" fill="#2b2724">1</text>
+<path d="M406 150h4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="402" y="154" text-anchor="end" fill="#2b2724">2</text>
+<path d="M406 90h4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="402" y="94" text-anchor="end" fill="#2b2724">3</text>
+<text x="36" y="30" text-anchor="start" fill="#2b2724" font-weight="bold">Risk of having become a case</text>
+<text x="380" y="30" text-anchor="start" fill="#2b2724" font-weight="bold">Ratio, exposed to unexposed</text>
+<path d="M66 270L83 225L99 190L116 162L133 140L149 123L166 110L183 99L199 91L216 84L233 79L249 75L266 72L283 69L299 67L316 66" fill="none" stroke="#8C3B2E" stroke-width="2"/>
+<path d="M66 270L83 254L99 239L116 225L133 212L149 201L166 190L183 180L199 171L216 162L233 154L249 147L266 140L283 134L299 129L316 123" fill="none" stroke="#2F5D7C" stroke-width="2" stroke-dasharray="7 4"/>
+<text x="158" y="104" text-anchor="end" fill="#8C3B2E">exposed</text>
+<text x="233" y="178" text-anchor="start" fill="#2F5D7C">unexposed</text>
+<path d="M410 90L660 90" fill="none" stroke="#5B7F3A" stroke-width="2" stroke-dasharray="2 3"/>
+<text x="660" y="82" text-anchor="end" fill="#5B7F3A">rate ratio = 3</text>
+<path d="M410 90L427 103L443 115L460 126L477 135L493 143L510 150L527 156L543 162L560 167L577 171L593 175L610 178L627 181L643 184L660 186" fill="none" stroke="#B07A2A" stroke-width="2"/>
+<text x="660" y="167" text-anchor="end" fill="#B07A2A">risk ratio</text>
+<path d="M410 210H660" fill="none" stroke="#2b2724" stroke-width="1" stroke-dasharray="7 4"/>
+<text x="420" y="227" text-anchor="start" fill="#2b2724">1 = no association</text>
+<circle cx="414" cy="94" r="4" fill="#B07A2A"/>
+<text x="418" y="80" text-anchor="start" fill="#2b2724">2.94</text>
+<circle cx="452" cy="121" r="4" fill="#B07A2A"/>
+<text x="458" y="113" text-anchor="start" fill="#2b2724">2.49</text>
+<circle cx="493" cy="143" r="4" fill="#B07A2A"/>
+<text x="499" y="135" text-anchor="start" fill="#2b2724">2.12</text>
+<circle cx="618" cy="180" r="4" fill="#B07A2A"/>
+<text x="604" y="200" text-anchor="start" fill="#2b2724">1.50</text>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 370" width="680" height="370" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<path d="M55 50V300H325M55 300v4M122 300v4M190 300v4M258 300v4M325 300v4M55 300h-4M55 238h-4M55 175h-4M55 112h-4M55 50h-4" fill="none" stroke="#2b2724"/>
+<text x="55" y="318" text-anchor="middle">0.01</text>
+<text x="122" y="318" text-anchor="middle">0.1</text>
+<text x="190" y="318" text-anchor="middle">1</text>
+<text x="258" y="318" text-anchor="middle">10</text>
+<text x="325" y="318" text-anchor="middle">100</text>
+<text x="47" y="304" text-anchor="end">0</text>
+<text x="47" y="242" text-anchor="end">40</text>
+<text x="47" y="179" text-anchor="end">80</text>
+<text x="47" y="116" text-anchor="end">120</text>
+<text x="47" y="54" text-anchor="end">160</text>
+<text x="190" y="338" text-anchor="middle">ventilation-perfusion ratio</text>
+<text x="55" y="356" text-anchor="start" font-size="11">towards shunt</text>
+<text x="325" y="356" text-anchor="end" font-size="11">towards dead space</text>
+<text transform="translate(15 175) rotate(-90)" text-anchor="middle">alveolar pressure / mmHg</text>
+<polyline points="55,237 61,236 66,236 72,236 78,236 83,235 89,235 94,234 100,233 106,232 111,231 117,230 122,228 128,226 134,223 139,219 145,215 151,208 156,200 162,191 168,179 173,167 179,155 184,143 190,133 196,124 201,116 207,109 212,103 218,98 224,93 229,90 235,86 241,83 246,81 252,79 258,77 263,76 269,74 274,73 280,72 286,71 291,70 297,70 302,69 308,69 314,68 319,68 325,68" fill="none" stroke="#8C3B2E" stroke-width="2.5"/>
+<polyline points="55,230 61,230 66,230 72,230 78,230 83,230 89,230 94,230 100,230 106,230 111,230 117,230 122,230 128,230 134,230 139,231 145,231 151,231 156,232 162,232 168,233 173,234 179,236 184,238 190,240 196,242 201,245 207,247 212,250 218,253 224,256 229,260 235,263 241,266 246,269 252,272 258,275 263,278 269,280 274,283 280,285 286,287 291,288 297,290 302,291 308,292 314,294 319,294 325,295" fill="none" stroke="#2F5D7C" stroke-width="2.5" stroke-dasharray="7 4"/>
+<path d="M185 300V50" stroke="#2b2724" stroke-dasharray="2 4"/>
+<text x="190" y="22" text-anchor="middle" font-weight="bold">gas in the alveoli</text>
+<text x="179" y="62" text-anchor="end" font-size="11">ideal, 0.85</text>
+<text x="226" y="116" text-anchor="start" fill="#8C3B2E">oxygen</text>
+<text x="236" y="241" text-anchor="start" fill="#2F5D7C">carbon dioxide</text>
+<path d="M405 50V300H660M405 300v4M469 300v4M532 300v4M596 300v4M660 300v4M405 300h-4M405 264h-4M405 229h-4M405 193h-4M405 157h-4M405 121h-4M405 86h-4M405 50h-4" fill="none" stroke="#2b2724"/>
+<text x="405" y="318" text-anchor="middle">0.01</text>
+<text x="469" y="318" text-anchor="middle">0.1</text>
+<text x="532" y="318" text-anchor="middle">1</text>
+<text x="596" y="318" text-anchor="middle">10</text>
+<text x="660" y="318" text-anchor="middle">100</text>
+<text x="397" y="304" text-anchor="end">150</text>
+<text x="397" y="268" text-anchor="end">160</text>
+<text x="397" y="233" text-anchor="end">170</text>
+<text x="397" y="197" text-anchor="end">180</text>
+<text x="397" y="161" text-anchor="end">190</text>
+<text x="397" y="125" text-anchor="end">200</text>
+<text x="397" y="90" text-anchor="end">210</text>
+<text x="397" y="54" text-anchor="end">220</text>
+<text x="532" y="338" text-anchor="middle">ventilation-perfusion ratio</text>
+<text x="405" y="356" text-anchor="start" font-size="11">towards shunt</text>
+<text x="660" y="356" text-anchor="end" font-size="11">towards dead space</text>
+<text transform="translate(365 175) rotate(-90)" text-anchor="middle">oxygen in the blood leaving / (mL/L)</text>
+<polyline points="405,273 410,272 416,270 421,269 426,267 432,265 437,262 442,258 448,254 453,249 458,244 463,237 469,229 474,219 479,208 485,195 490,181 495,166 501,151 506,136 511,124 517,114 522,106 527,101 532,97 538,94 543,91 548,90 554,88 559,87 564,86 570,86 575,85 580,84 586,84 591,84 596,83 602,83 607,83 612,83 618,82 623,82 628,82 633,82 639,82 644,82 649,82 655,82 660,82" fill="none" stroke="#8C3B2E" stroke-width="2.5"/>
+<text x="537" y="22" text-anchor="middle" font-weight="bold">oxygen the blood carries away</text>
+<path d="M488 187L544 91" stroke="#2b2724" stroke-dasharray="2 3"/>
+<path d="M405 139H516" stroke="#B07A2A" stroke-dasharray="7 4" stroke-width="2"/>
+<circle cx="488" cy="187" r="4.5" fill="#8C3B2E"/>
+<circle cx="544" cy="91" r="4.5" fill="#8C3B2E"/>
+<circle cx="516" cy="139" r="4.5" fill="#B07A2A"/>
+<text x="498" y="199" text-anchor="start">A, ratio 0.2</text>
+<text x="544" y="79" text-anchor="middle">B, ratio 1.5</text>
+<text x="412" y="132" text-anchor="start" fill="#B07A2A">mixed</text>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 300" width="660" height="300" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<g fill="none" stroke="#2b2724">
+<path d="M58 262H442M58 262V24"/>
+<path d="M58 262h-5M58 226h-5M58 190h-5M58 154h-5M58 118h-5M58 82h-5M58 46h-5M90 262v5M170 262v5M250 262v5M330 262v5M410 262v5"/>
+<polyline points="58,55 62,63 66,72 70,80 74,88 78,96 82,103 86,111 90,118 94,125 98,132 102,139 106,145 110,152 114,158 118,164 122,170 126,176 130,181 134,186 138,191 142,196 146,201 150,206 154,210 158,214 162,218 166,222 170,226 174,230 178,233 182,236 186,239 190,242 194,244 198,247 202,249 206,251 210,253 214,255 218,256 222,258 226,259 230,260 234,261 238,261 242,262 246,262 250,262 254,262 258,262 262,261 266,261 270,260 274,259 278,258 282,256 286,255 290,253 294,251 298,249 302,247 306,244 310,242 314,239 318,236 322,233 326,230 330,226 334,222 338,218 342,214 346,210 350,206 354,201 358,196 362,191 366,186 370,181 374,176 378,170 382,164 386,158 390,152 394,145 398,139 402,132 406,125 410,118 414,111 418,103 422,96 426,88 430,80 434,72 438,63 442,55" stroke-dasharray="5 4"/>
+<path d="M424 118V46M420 118h8M420 46h8" stroke="#B07A2A" stroke-width="1.5"/>
+</g>
+<path d="M240 262H260" stroke="#2b2724" stroke-width="1"/>
+<circle cx="250" cy="262" r="6" fill="#2b2724"/>
+<text x="450" y="266"><tspan font-style="italic">j</tspan> = 0:  <tspan font-style="italic">j</tspan>(<tspan font-style="italic">j</tspan> + 1) = 0</text>
+<path d="M200 235H300" stroke="#8C3B2E" stroke-width="1"/>
+<rect x="205" y="230" width="10" height="10" fill="#8C3B2E"/>
+<rect x="285" y="230" width="10" height="10" fill="#8C3B2E"/>
+<text x="450" y="239"><tspan font-style="italic">j</tspan> = 1/2:  <tspan font-style="italic">j</tspan>(<tspan font-style="italic">j</tspan> + 1) = 3/4</text>
+<path d="M160 190H340" stroke="#2F5D7C" stroke-width="1"/>
+<polygon points="170,183 164,195 176,195" fill="#2F5D7C"/>
+<polygon points="250,183 244,195 256,195" fill="#2F5D7C"/>
+<polygon points="330,183 324,195 336,195" fill="#2F5D7C"/>
+<text x="450" y="194"><tspan font-style="italic">j</tspan> = 1:  <tspan font-style="italic">j</tspan>(<tspan font-style="italic">j</tspan> + 1) = 2</text>
+<path d="M120 127H380" stroke="#5B7F3A" stroke-width="1"/>
+<polygon points="130,120 124,127 130,134 136,127" fill="#5B7F3A"/>
+<polygon points="210,120 204,127 210,134 216,127" fill="#5B7F3A"/>
+<polygon points="290,120 284,127 290,134 296,127" fill="#5B7F3A"/>
+<polygon points="370,120 364,127 370,134 376,127" fill="#5B7F3A"/>
+<text x="450" y="131"><tspan font-style="italic">j</tspan> = 3/2:  <tspan font-style="italic">j</tspan>(<tspan font-style="italic">j</tspan> + 1) = 15/4</text>
+<path d="M80 46H420" stroke="#B07A2A" stroke-width="1"/>
+<circle cx="90" cy="46" r="6" fill="#B07A2A"/>
+<circle cx="170" cy="46" r="6" fill="#B07A2A"/>
+<circle cx="250" cy="46" r="6" fill="#B07A2A"/>
+<circle cx="330" cy="46" r="6" fill="#B07A2A"/>
+<circle cx="410" cy="46" r="6" fill="#B07A2A"/>
+<text x="450" y="50"><tspan font-style="italic">j</tspan> = 2:  <tspan font-style="italic">j</tspan>(<tspan font-style="italic">j</tspan> + 1) = 6</text>
+<text x="432" y="86" fill="#B07A2A" font-size="11">gap = <tspan font-style="italic">j</tspan></text>
+<g text-anchor="middle">
+<text x="90" y="281">−2</text>
+<text x="170" y="281">−1</text>
+<text x="250" y="281">0</text>
+<text x="330" y="281">1</text>
+<text x="410" y="281">2</text>
+</g>
+<text x="436" y="281" font-style="italic">m</text>
+<text x="49" y="266" text-anchor="end">0</text>
+<text x="49" y="230" text-anchor="end">1</text>
+<text x="49" y="194" text-anchor="end">2</text>
+<text x="49" y="158" text-anchor="end">3</text>
+<text x="49" y="122" text-anchor="end">4</text>
+<text x="49" y="86" text-anchor="end">5</text>
+<text x="49" y="50" text-anchor="end">6</text>
+<text x="28" y="16">eigenvalue (units of ħ²)</text>
+<path d="M298 12h30" stroke="#2b2724" stroke-dasharray="5 4"/>
+<text x="334" y="16">parabola: <tspan font-style="italic">J</tspan><tspan font-size="9" dy="3">z</tspan><tspan dy="-3">² = </tspan><tspan font-style="italic">m</tspan>²</text>
+</svg>

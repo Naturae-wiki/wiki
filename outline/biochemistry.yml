@@ -1,0 +1,122 @@
+area: biochemistry
+title: "Biochemistry"
+sections:
+  - id: biochemistry/biomolecules
+    title: "Biomolecules"
+    pages:
+      - id: biochemistry/biomolecules/amino-acids
+        title: "Amino acids"
+        summary: "The building blocks of proteins, their side chains and chirality, and how their charge changes with pH up to the isoelectric point."
+        prerequisites: [general-chemistry/equilibrium-acids-and-bases/polyprotic-acids, organic-chemistry/structure-of-organic-molecules/chirality-and-enantiomers]
+      - id: biochemistry/biomolecules/peptide-bond-and-primary-structure
+        title: "Peptide bond and primary structure"
+        summary: "The planar amide link between amino acids, the direction of a chain, and how sequences are determined."
+        prerequisites: [biochemistry/biomolecules/amino-acids, general-chemistry/chemical-bonding/formal-charge-and-resonance]
+      - id: biochemistry/biomolecules/protein-secondary-structure
+        title: "Protein secondary structure"
+        summary: "Alpha helices, beta sheets and turns held by backbone hydrogen bonds, and the allowed angles of the Ramachandran plot."
+        prerequisites: [biochemistry/biomolecules/peptide-bond-and-primary-structure, general-chemistry/chemical-bonding/hydrogen-bonding]
+      - id: biochemistry/biomolecules/protein-tertiary-and-quaternary-structure
+        title: "Protein tertiary and quaternary structure"
+        summary: "How side-chain interactions and the hydrophobic effect fix the fold of a protein, domains, and the assembly of subunits."
+        prerequisites: [biochemistry/biomolecules/protein-secondary-structure, general-chemistry/chemical-bonding/intermolecular-forces]
+      - id: biochemistry/biomolecules/monosaccharides
+        title: "Monosaccharides"
+        summary: "Simple sugars as polyhydroxy aldehydes and ketones, their stereochemical families, ring forms, anomers and mutarotation."
+        prerequisites: [organic-chemistry/structure-of-organic-molecules/diastereomers-and-geometric-isomers, organic-chemistry/functional-group-chemistry/acetals-and-imines]
+      - id: biochemistry/biomolecules/polysaccharides
+        title: "Disaccharides and polysaccharides"
+        summary: "Glycosidic bonds, reducing and non-reducing sugars, and how the type of link makes starch, glycogen and cellulose so different."
+        prerequisites: [biochemistry/biomolecules/monosaccharides]
+      - id: biochemistry/biomolecules/lipids
+        title: "Lipids"
+        summary: "Fatty acids, triglycerides, phospholipids and sterols, their physical properties, and the self-assembly of bilayers."
+        prerequisites: [organic-chemistry/functional-group-chemistry/nucleophilic-acyl-substitution, physical-chemistry/mixtures-and-interfaces/surfactants-and-micelles]
+      - id: biochemistry/biomolecules/nucleotides-and-nucleic-acids
+        title: "Nucleotides and nucleic acids"
+        summary: "Bases, sugars and phosphates, the double helix of DNA with its complementary base pairs, and the differences between DNA and RNA."
+        prerequisites: [biochemistry/biomolecules/monosaccharides, organic-chemistry/structure-of-organic-molecules/heterocyclic-compounds, general-chemistry/chemical-bonding/hydrogen-bonding]
+
+  - id: biochemistry/enzymes
+    title: "Enzymes"
+    pages:
+      - id: biochemistry/enzymes/enzyme-catalysis
+        title: "Enzyme catalysis"
+        summary: "How active sites lower activation energies by binding the transition state, by proximity, and by acid-base and covalent catalysis."
+        prerequisites: [physical-chemistry/chemical-kinetics/catalysis, biochemistry/biomolecules/protein-tertiary-and-quaternary-structure]
+      - id: biochemistry/enzymes/michaelis-menten-kinetics
+        title: "Michaelis-Menten kinetics"
+        summary: "The saturation of an enzyme by its substrate, derived with the steady-state approximation, and the meaning of the Michaelis constant and turnover number."
+        prerequisites: [biochemistry/enzymes/enzyme-catalysis, physical-chemistry/chemical-kinetics/steady-state-approximation]
+      - id: biochemistry/enzymes/enzyme-inhibition
+        title: "Enzyme inhibition"
+        summary: "Competitive, uncompetitive, mixed and irreversible inhibition, their effect on the kinetic parameters and how to tell them apart."
+        prerequisites: [biochemistry/enzymes/michaelis-menten-kinetics]
+      - id: biochemistry/enzymes/cooperativity-and-allosteric-regulation
+        title: "Cooperativity and allosteric regulation"
+        summary: "Sigmoidal binding curves, the Hill equation, the concerted and sequential models, and haemoglobin as the classic example."
+        prerequisites: [biochemistry/enzymes/michaelis-menten-kinetics]
+      - id: biochemistry/enzymes/enzyme-cofactors
+        title: "Enzyme cofactors and coenzymes"
+        summary: "Metal ions and organic molecules, many derived from vitamins, that carry electrons, acyl groups or one-carbon units for enzymes."
+        prerequisites: [biochemistry/enzymes/enzyme-catalysis, general-chemistry/chemical-reactions/redox-reactions]
+
+  - id: biochemistry/metabolism
+    title: "Metabolism"
+    pages:
+      - id: biochemistry/metabolism/atp-and-coupled-reactions
+        title: "ATP and coupled reactions"
+        summary: "Why the hydrolysis of ATP releases Gibbs energy under cell conditions, and how a favourable reaction drives an unfavourable one."
+        prerequisites: [general-chemistry/thermochemistry/gibbs-energy-of-reaction, general-chemistry/equilibrium-acids-and-bases/reaction-quotient-and-equilibrium-composition, biochemistry/biomolecules/nucleotides-and-nucleic-acids]
+      - id: biochemistry/metabolism/glycolysis
+        title: "Glycolysis"
+        summary: "The ten steps that split glucose into pyruvate, their energy balance, points of control, and the fate of pyruvate without oxygen."
+        prerequisites: [biochemistry/metabolism/atp-and-coupled-reactions, biochemistry/enzymes/enzyme-cofactors]
+      - id: biochemistry/metabolism/gluconeogenesis
+        title: "Gluconeogenesis"
+        summary: "Making glucose from pyruvate and other precursors, the bypasses around the irreversible steps of glycolysis, and reciprocal regulation."
+        prerequisites: [biochemistry/metabolism/glycolysis, biochemistry/enzymes/cooperativity-and-allosteric-regulation]
+      - id: biochemistry/metabolism/citric-acid-cycle
+        title: "Citric acid cycle"
+        summary: "The oxidation of acetyl groups to carbon dioxide, the electrons it yields as reduced coenzymes, its control, and its role in biosynthesis."
+        prerequisites: [biochemistry/metabolism/glycolysis]
+      - id: biochemistry/metabolism/oxidative-phosphorylation
+        title: "Oxidative phosphorylation"
+        summary: "Electron transport from reduced coenzymes to oxygen, the proton gradient across the membrane, and the rotary synthesis of ATP."
+        prerequisites: [biochemistry/metabolism/citric-acid-cycle, physical-chemistry/electrochemistry/standard-electrode-potentials]
+      - id: biochemistry/metabolism/photosynthesis
+        title: "Photosynthesis"
+        summary: "The light reactions that split water and make ATP and NADPH, the two photosystems, and the fixation of carbon dioxide in the Calvin cycle."
+        prerequisites: [biochemistry/metabolism/oxidative-phosphorylation, physical-chemistry/photochemistry/photochemical-laws-and-quantum-yield]
+      - id: biochemistry/metabolism/fatty-acid-metabolism
+        title: "Fatty acid metabolism"
+        summary: "Beta-oxidation of fatty acids to acetyl-CoA and its energy yield, compared with the separate pathway that builds them."
+        prerequisites: [biochemistry/metabolism/citric-acid-cycle, biochemistry/biomolecules/lipids]
+      - id: biochemistry/metabolism/nitrogen-metabolism
+        title: "Amino acid and nitrogen metabolism"
+        summary: "Removal of amino groups by transamination, the urea cycle, and the fate of the carbon skeletons of amino acids."
+        prerequisites: [biochemistry/metabolism/citric-acid-cycle, biochemistry/biomolecules/amino-acids]
+
+  - id: biochemistry/molecular-genetics
+    title: "Molecular genetics"
+    pages:
+      - id: biochemistry/molecular-genetics/dna-replication
+        title: "DNA replication"
+        summary: "Semiconservative copying of the double helix by polymerases, leading and lagging strands, and the accuracy gained by proofreading."
+        prerequisites: [biochemistry/biomolecules/nucleotides-and-nucleic-acids, biochemistry/enzymes/enzyme-catalysis]
+      - id: biochemistry/molecular-genetics/transcription
+        title: "Transcription"
+        summary: "The synthesis of RNA from a DNA template, promoters, elongation and termination, and the processing of eukaryotic messenger RNA."
+        prerequisites: [biochemistry/molecular-genetics/dna-replication]
+      - id: biochemistry/molecular-genetics/genetic-code-and-translation
+        title: "Genetic code and translation"
+        summary: "How triplets of bases specify amino acids, and how transfer RNA and the ribosome turn a messenger RNA into a protein."
+        prerequisites: [biochemistry/molecular-genetics/transcription, biochemistry/biomolecules/peptide-bond-and-primary-structure]
+      - id: biochemistry/molecular-genetics/regulation-of-gene-expression
+        title: "Regulation of gene expression"
+        summary: "How cells control which genes are read, from the lac operon to eukaryotic transcription factors and chromatin."
+        prerequisites: [biochemistry/molecular-genetics/genetic-code-and-translation]
+      - id: biochemistry/molecular-genetics/polymerase-chain-reaction
+        title: "Polymerase chain reaction"
+        summary: "Exponential copying of a chosen DNA segment by cycles of heating, annealing and extension, and its quantitative version."
+        prerequisites: [biochemistry/molecular-genetics/dna-replication]

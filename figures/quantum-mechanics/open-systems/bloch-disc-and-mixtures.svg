@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 320" width="680" height="320" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724" stroke-linejoin="round">
+<circle cx="158" cy="162" r="112" fill="#f4f1ea" stroke="#2b2724" stroke-width="2"/>
+<path d="M32 162H290M158 288V30" stroke="#2b2724" stroke-width="0.8"/>
+<polyline points="158.0,50.0 270.0,162.0" fill="none" stroke="#8C3B2E" stroke-width="2"/>
+<polyline points="193.4,55.7 122.6,268.3" fill="none" stroke="#2F5D7C" stroke-width="2" stroke-dasharray="6 4"/>
+<circle cx="158.0" cy="50.0" r="4.5" fill="#fff" stroke="#8C3B2E" stroke-width="2"/>
+<circle cx="270.0" cy="162.0" r="4.5" fill="#fff" stroke="#8C3B2E" stroke-width="2"/>
+<circle cx="193.4" cy="55.7" r="4.5" fill="#fff" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="122.6" cy="268.3" r="4.5" fill="#fff" stroke="#2F5D7C" stroke-width="2"/>
+<rect x="181.0" y="73.0" width="10" height="10" fill="#2b2724"/>
+<circle cx="158" cy="162" r="4.5" fill="#5B7F3A"/>
+<text x="150.0" y="42.0" text-anchor="end" fill="#2b2724">|0&gt;</text>
+<text x="150.0" y="292.0" text-anchor="end" fill="#2b2724">|1&gt;</text>
+<text x="278.0" y="180.0" text-anchor="start" fill="#2b2724">|+&gt;</text>
+<text x="38.0" y="180.0" text-anchor="end" fill="#2b2724">|−&gt;</text>
+<text x="164.0" y="36.0" text-anchor="start" fill="#2b2724"><tspan font-style="italic">z</tspan></text>
+<text x="294.0" y="166.0" text-anchor="start" fill="#2b2724"><tspan font-style="italic">x</tspan></text>
+<text x="197.0" y="81.0" text-anchor="start" fill="#2b2724"><tspan font-style="italic">ρ</tspan></text>
+<text x="149.0" y="153.0" text-anchor="end" fill="#5B7F3A">1/2</text>
+<text x="202.4" y="52.7" text-anchor="start" fill="#2F5D7C">eigenstate, 0.895</text>
+<text x="116.6" y="285.3" text-anchor="end" fill="#2F5D7C">eigenstate, 0.105</text>
+<text x="158.0" y="312.0" text-anchor="middle" fill="#2b2724">rim: pure states; inside: mixed states</text>
+<path d="M390 32V262H660" fill="none" stroke="#2b2724"/>
+<path d="M390.0 262v4M457.5 262v4M525.0 262v4M592.5 262v4M660.0 262v4M390 262.0h-4M390 151.0h-4M390 40.0h-4" stroke="#2b2724"/>
+<text x="390.0" y="279.0" text-anchor="middle" fill="#2b2724">0°</text>
+<text x="457.5" y="279.0" text-anchor="middle" fill="#2b2724">90°</text>
+<text x="525.0" y="279.0" text-anchor="middle" fill="#2b2724">180°</text>
+<text x="592.5" y="279.0" text-anchor="middle" fill="#2b2724">270°</text>
+<text x="660.0" y="279.0" text-anchor="middle" fill="#2b2724">360°</text>
+<text x="382.0" y="266.0" text-anchor="end" fill="#2b2724">0</text>
+<text x="382.0" y="155.0" text-anchor="end" fill="#2b2724">0.5</text>
+<text x="382.0" y="44.0" text-anchor="end" fill="#2b2724">1</text>
+<polyline points="390.0,151.0 393.8,151.0 397.5,151.0 401.2,151.0 405.0,151.0 408.8,151.0 412.5,151.0 416.2,151.0 420.0,151.0 423.8,151.0 427.5,151.0 431.2,151.0 435.0,151.0 438.8,151.0 442.5,151.0 446.2,151.0 450.0,151.0 453.8,151.0 457.5,151.0 461.2,151.0 465.0,151.0 468.8,151.0 472.5,151.0 476.2,151.0 480.0,151.0 483.8,151.0 487.5,151.0 491.2,151.0 495.0,151.0 498.8,151.0 502.5,151.0 506.2,151.0 510.0,151.0 513.8,151.0 517.5,151.0 521.2,151.0 525.0,151.0 528.8,151.0 532.5,151.0 536.2,151.0 540.0,151.0 543.8,151.0 547.5,151.0 551.2,151.0 555.0,151.0 558.8,151.0 562.5,151.0 566.2,151.0 570.0,151.0 573.8,151.0 577.5,151.0 581.2,151.0 585.0,151.0 588.8,151.0 592.5,151.0 596.2,151.0 600.0,151.0 603.8,151.0 607.5,151.0 611.2,151.0 615.0,151.0 618.8,151.0 622.5,151.0 626.2,151.0 630.0,151.0 633.8,151.0 637.5,151.0 641.2,151.0 645.0,151.0 648.8,151.0 652.5,151.0 656.2,151.0 660.0,151.0" fill="none" stroke="#5B7F3A" stroke-width="2" stroke-dasharray="2 4"/>
+<polyline points="390.0,151.0 393.8,141.3 397.5,131.7 401.2,122.3 405.0,113.0 408.8,104.1 412.5,95.5 416.2,87.3 420.0,79.7 423.8,72.5 427.5,66.0 431.2,60.1 435.0,54.9 438.8,50.4 442.5,46.7 446.2,43.8 450.0,41.7 453.8,40.4 457.5,40.0 461.2,40.4 465.0,41.7 468.8,43.8 472.5,46.7 476.2,50.4 480.0,54.9 483.8,60.1 487.5,66.0 491.2,72.5 495.0,79.7 498.8,87.3 502.5,95.5 506.2,104.1 510.0,113.0 513.8,122.3 517.5,131.7 521.2,141.3 525.0,151.0 528.8,160.7 532.5,170.3 536.2,179.7 540.0,189.0 543.8,197.9 547.5,206.5 551.2,214.7 555.0,222.3 558.8,229.5 562.5,236.0 566.2,241.9 570.0,247.1 573.8,251.6 577.5,255.3 581.2,258.2 585.0,260.3 588.8,261.6 592.5,262.0 596.2,261.6 600.0,260.3 603.8,258.2 607.5,255.3 611.2,251.6 615.0,247.1 618.8,241.9 622.5,236.0 626.2,229.5 630.0,222.3 633.8,214.7 637.5,206.5 641.2,197.9 645.0,189.0 648.8,179.7 652.5,170.3 656.2,160.7 660.0,151.0" fill="none" stroke="#8C3B2E" stroke-width="2"/>
+<polyline points="390.0,67.8 393.8,65.6 397.5,64.2 401.2,63.4 405.0,63.3 408.8,63.8 412.5,65.0 416.2,66.9 420.0,69.4 423.8,72.5 427.5,76.2 431.2,80.5 435.0,85.3 438.8,90.7 442.5,96.5 446.2,102.6 450.0,109.2 453.8,116.1 457.5,123.2 461.2,130.6 465.0,138.1 468.8,145.7 472.5,153.4 476.2,161.0 480.0,168.6 483.8,176.0 487.5,183.3 491.2,190.2 495.0,196.9 498.8,203.3 502.5,209.2 506.2,214.7 510.0,219.7 513.8,224.2 517.5,228.2 521.2,231.5 525.0,234.2 528.8,236.4 532.5,237.8 536.2,238.6 540.0,238.7 543.8,238.2 547.5,237.0 551.2,235.1 555.0,232.6 558.8,229.5 562.5,225.8 566.2,221.5 570.0,216.7 573.8,211.3 577.5,205.5 581.2,199.4 585.0,192.8 588.8,185.9 592.5,178.8 596.2,171.4 600.0,163.9 603.8,156.3 607.5,148.6 611.2,141.0 615.0,133.4 618.8,126.0 622.5,118.7 626.2,111.8 630.0,105.1 633.8,98.7 637.5,92.8 641.2,87.3 645.0,82.3 648.8,77.8 652.5,73.8 656.2,70.5 660.0,67.8" fill="none" stroke="#2F5D7C" stroke-width="2" stroke-dasharray="7 4"/>
+<text x="525.0" y="300.0" text-anchor="middle" fill="#2b2724">axis angle θ from z towards x</text>
+<text transform="translate(354 151) rotate(-90)" text-anchor="middle">probability of the outcome +1</text>
+<polyline points="408.0,14.0 434.0,14.0" fill="none" stroke="#8C3B2E" stroke-width="2"/>
+<text x="439.0" y="18.0" text-anchor="start" fill="#2b2724">pure |+&gt;</text>
+<polyline points="506.0,14.0 532.0,14.0" fill="none" stroke="#2F5D7C" stroke-width="2" stroke-dasharray="7 4"/>
+<text x="537.0" y="18.0" text-anchor="start" fill="#2b2724">mixture <tspan font-style="italic">ρ</tspan></text>
+<polyline points="604.0,14.0 630.0,14.0" fill="none" stroke="#5B7F3A" stroke-width="2" stroke-dasharray="2 4"/>
+<text x="635.0" y="18.0" text-anchor="start" fill="#2b2724">1/2</text>
+</svg>

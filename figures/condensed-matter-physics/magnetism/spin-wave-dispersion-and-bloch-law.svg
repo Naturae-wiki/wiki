@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 380" width="660" height="380" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#2b2724">
+<circle cx="42" cy="56" r="17" fill="none" stroke="#2b2724" stroke-opacity="0.35"/>
+<path d="M42 56L59.0 56.0M53.0 52.5L59.0 56.0L53.0 59.5" stroke="#8C3B2E" stroke-width="2" fill="none"/>
+<circle cx="90" cy="56" r="17" fill="none" stroke="#2b2724" stroke-opacity="0.35"/>
+<path d="M90 56L104.7 47.5M97.8 47.5L104.7 47.5L101.3 53.5" stroke="#8C3B2E" stroke-width="2" fill="none"/>
+<circle cx="138" cy="56" r="17" fill="none" stroke="#2b2724" stroke-opacity="0.35"/>
+<path d="M138 56L146.5 41.3M140.5 44.7L146.5 41.3L146.5 48.2" stroke="#8C3B2E" stroke-width="2" fill="none"/>
+<circle cx="186" cy="56" r="17" fill="none" stroke="#2b2724" stroke-opacity="0.35"/>
+<path d="M186 56L186.0 39.0M182.5 45.0L186.0 39.0L189.5 45.0" stroke="#8C3B2E" stroke-width="2" fill="none"/>
+<circle cx="234" cy="56" r="17" fill="none" stroke="#2b2724" stroke-opacity="0.35"/>
+<path d="M234 56L225.5 41.3M225.5 48.2L225.5 41.3L231.5 44.7" stroke="#8C3B2E" stroke-width="2" fill="none"/>
+<circle cx="282" cy="56" r="17" fill="none" stroke="#2b2724" stroke-opacity="0.35"/>
+<path d="M282 56L267.3 47.5M270.7 53.5L267.3 47.5L274.2 47.5" stroke="#8C3B2E" stroke-width="2" fill="none"/>
+<circle cx="330" cy="56" r="17" fill="none" stroke="#2b2724" stroke-opacity="0.35"/>
+<path d="M330 56L313.0 56.0M319.0 59.5L313.0 56.0L319.0 52.5" stroke="#8C3B2E" stroke-width="2" fill="none"/>
+<circle cx="378" cy="56" r="17" fill="none" stroke="#2b2724" stroke-opacity="0.35"/>
+<path d="M378 56L363.3 64.5M370.2 64.5L363.3 64.5L366.7 58.5" stroke="#8C3B2E" stroke-width="2" fill="none"/>
+<circle cx="426" cy="56" r="17" fill="none" stroke="#2b2724" stroke-opacity="0.35"/>
+<path d="M426 56L417.5 70.7M423.5 67.3L417.5 70.7L417.5 63.8" stroke="#8C3B2E" stroke-width="2" fill="none"/>
+<circle cx="474" cy="56" r="17" fill="none" stroke="#2b2724" stroke-opacity="0.35"/>
+<path d="M474 56L474.0 73.0M477.5 67.0L474.0 73.0L470.5 67.0" stroke="#8C3B2E" stroke-width="2" fill="none"/>
+<circle cx="522" cy="56" r="17" fill="none" stroke="#2b2724" stroke-opacity="0.35"/>
+<path d="M522 56L530.5 70.7M530.5 63.8L530.5 70.7L524.5 67.3" stroke="#8C3B2E" stroke-width="2" fill="none"/>
+<circle cx="570" cy="56" r="17" fill="none" stroke="#2b2724" stroke-opacity="0.35"/>
+<path d="M570 56L584.7 64.5M581.3 58.5L584.7 64.5L577.8 64.5" stroke="#8C3B2E" stroke-width="2" fill="none"/>
+<circle cx="618" cy="56" r="17" fill="none" stroke="#2b2724" stroke-opacity="0.35"/>
+<path d="M618 56L635.0 56.0M629.0 52.5L635.0 56.0L629.0 59.5" stroke="#8C3B2E" stroke-width="2" fill="none"/>
+<text x="25" y="20">spins seen along the magnetization: the tilt turns by <tspan font-style="italic">ka</tspan> = 30° from site to site</text>
+<path d="M42 84H618M42 80v8M618 80v8" stroke="#2b2724"/>
+<rect x="250" y="77" width="160" height="15" fill="white"/><text x="330" y="89" text-anchor="middle">one wavelength, 12 sites</text>
+<path d="M56 118V330H306M398 118V330H638" fill="none" stroke="#2b2724"/>
+<path d="M181.0 330V118" stroke="#2b2724" stroke-opacity="0.3"/>
+<g text-anchor="middle">
+<path d="M56.0 330v4" stroke="#2b2724"/><text x="56.0" y="347">−π</text>
+<path d="M118.5 330v4" stroke="#2b2724"/><text x="118.5" y="347">−π/2</text>
+<path d="M181.0 330v4" stroke="#2b2724"/><text x="181.0" y="347">0</text>
+<path d="M243.5 330v4" stroke="#2b2724"/><text x="243.5" y="347">π/2</text>
+<path d="M306.0 330v4" stroke="#2b2724"/><text x="306.0" y="347">π</text>
+<path d="M398.0 330v4" stroke="#2b2724"/><text x="398.0" y="347">0</text>
+<path d="M458.0 330v4" stroke="#2b2724"/><text x="458.0" y="347">5</text>
+<path d="M518.0 330v4" stroke="#2b2724"/><text x="518.0" y="347">10</text>
+<path d="M578.0 330v4" stroke="#2b2724"/><text x="578.0" y="347">15</text>
+<path d="M638.0 330v4" stroke="#2b2724"/><text x="638.0" y="347">20</text>
+<text x="181" y="368">wave number × spacing, ka</text>
+<text x="518" y="368">temperature / K</text>
+<text transform="translate(18 224) rotate(-90)">magnon energy / |J|S</text>
+<text transform="translate(362 224) rotate(-90)">magnetization lost / %</text>
+</g><g text-anchor="end">
+<path d="M56 330.0h-4M398 330.0h-4" stroke="#2b2724"/><text x="48" y="334.0">0</text><text x="390" y="334.0">0</text>
+<path d="M56 281.8h-4M398 277.0h-4" stroke="#2b2724"/><text x="48" y="285.8">1</text><text x="390" y="281.0">1</text>
+<path d="M56 233.6h-4M398 224.0h-4" stroke="#2b2724"/><text x="48" y="237.6">2</text><text x="390" y="228.0">2</text>
+<path d="M56 185.5h-4M398 171.0h-4" stroke="#2b2724"/><text x="48" y="189.5">3</text><text x="390" y="175.0">3</text>
+<path d="M56 137.3h-4M398 118.0h-4" stroke="#2b2724"/><text x="48" y="141.3">4</text><text x="390" y="122.0">4</text>
+</g>
+<polyline points="56.0,137.3 59.1,137.6 62.2,138.5 65.4,139.9 68.5,142.0 71.6,144.6 74.8,147.8 77.9,151.5 81.0,155.7 84.1,160.4 87.2,165.5 90.4,171.1 93.5,177.0 96.6,183.3 99.8,189.9 102.9,196.8 106.0,203.9 109.1,211.1 112.2,218.6 115.4,226.1 118.5,233.6 121.6,241.2 124.7,248.7 127.9,256.1 131.0,263.4 134.1,270.5 137.2,277.4 140.4,284.0 143.5,290.3 146.6,296.2 149.8,301.8 152.9,306.9 156.0,311.6 159.1,315.8 162.2,319.5 165.4,322.7 168.5,325.3 171.6,327.3 174.8,328.8 177.9,329.7 181.0,330.0 184.1,329.7 187.2,328.8 190.4,327.3 193.5,325.3 196.6,322.7 199.8,319.5 202.9,315.8 206.0,311.6 209.1,306.9 212.2,301.8 215.4,296.2 218.5,290.3 221.6,284.0 224.8,277.4 227.9,270.5 231.0,263.4 234.1,256.1 237.2,248.7 240.4,241.2 243.5,233.6 246.6,226.1 249.8,218.6 252.9,211.1 256.0,203.9 259.1,196.8 262.2,189.9 265.4,183.3 268.5,177.0 271.6,171.1 274.8,165.5 277.9,160.4 281.0,155.7 284.1,151.5 287.2,147.8 290.4,144.6 293.5,142.0 296.6,139.9 299.8,138.5 302.9,137.6 306.0,137.3" fill="none" stroke="#8C3B2E" stroke-width="2"/>
+<polyline points="56.0,330.0 59.1,322.4 62.2,314.9 65.4,307.5 68.5,300.2 71.6,293.1 74.8,286.3 77.9,279.7 81.0,273.4 84.1,267.4 87.2,261.9 90.4,256.7 93.5,252.0 96.6,247.8 99.8,244.1 102.9,241.0 106.0,238.4 109.1,236.3 112.2,234.8 115.4,233.9 118.5,233.6 121.6,233.9 124.7,234.8 127.9,236.3 131.0,238.4 134.1,241.0 137.2,244.1 140.4,247.8 143.5,252.0 146.6,256.7 149.8,261.9 152.9,267.4 156.0,273.4 159.1,279.7 162.2,286.3 165.4,293.1 168.5,300.2 171.6,307.5 174.8,314.9 177.9,322.4 181.0,330.0 184.1,322.4 187.2,314.9 190.4,307.5 193.5,300.2 196.6,293.1 199.8,286.3 202.9,279.7 206.0,273.4 209.1,267.4 212.2,261.9 215.4,256.7 218.5,252.0 221.6,247.8 224.8,244.1 227.9,241.0 231.0,238.4 234.1,236.3 237.2,234.8 240.4,233.9 243.5,233.6 246.6,233.9 249.8,234.8 252.9,236.3 256.0,238.4 259.1,241.0 262.2,244.1 265.4,247.8 268.5,252.0 271.6,256.7 274.8,261.9 277.9,267.4 281.0,273.4 284.1,279.7 287.2,286.3 290.4,293.1 293.5,300.2 296.6,307.5 299.8,314.9 302.9,322.4 306.0,330.0" fill="none" stroke="#2F5D7C" stroke-width="2" stroke-dasharray="7 4"/>
+<polyline points="398.0,330.0 404.0,329.3 410.0,328.1 416.0,326.4 422.0,324.5 428.0,322.3 434.0,319.9 440.0,317.3 446.0,314.5 452.0,311.5 458.0,308.3 464.0,305.0 470.0,301.5 476.0,297.8 482.0,294.0 488.0,290.1 494.0,286.1 500.0,281.9 506.0,277.6 512.0,273.1 518.0,268.6 524.0,263.9 530.0,259.2 536.0,254.3 542.0,249.3 548.0,244.2 554.0,239.0 560.0,233.7 566.0,228.3 572.0,222.8 578.0,217.2 584.0,211.5 590.0,205.7 596.0,199.8 602.0,193.9 608.0,187.8 614.0,181.7 620.0,175.5 626.0,169.2 632.0,162.8 638.0,156.3" fill="none" stroke="#8C3B2E" stroke-width="2"/>
+<polyline points="398.0,330.0 422.0,330.0 428.0,330.0 434.0,330.0 440.0,330.0 446.0,330.0 452.0,330.0 458.0,330.0 464.0,329.9 470.0,329.9 476.0,329.7 482.0,329.5 488.0,329.1 494.0,328.6 500.0,327.9 506.0,326.9 512.0,325.8 518.0,324.3 524.0,322.5 530.0,320.5 536.0,318.1 542.0,315.3 548.0,312.2 554.0,308.8 560.0,305.0 566.0,300.9 572.0,296.4 578.0,291.6 584.0,286.4 590.0,280.9 596.0,275.1 602.0,268.9 608.0,262.5 614.0,255.7 620.0,248.6 626.0,241.2 632.0,233.5 638.0,225.5" fill="none" stroke="#2F5D7C" stroke-width="2" stroke-dasharray="7 4"/>
+<text x="181.0" y="112" text-anchor="middle" fill="#8C3B2E">ferromagnet (solid)</text>
+<rect x="124" y="196" width="114" height="17" fill="white"/><text x="181" y="209" text-anchor="middle" fill="#2F5D7C">antiferromagnet</text>
+<text x="410" y="126">europium oxide</text>
+<text x="444" y="196" fill="#8C3B2E">spin waves, ∝ <tspan font-style="italic">T</tspan><tspan dy="-5" font-size="10">3/2</tspan></text>
+<text x="636" y="318" text-anchor="end" fill="#2F5D7C">mean field</text>
+</svg>

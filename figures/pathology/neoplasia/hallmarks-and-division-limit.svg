@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 485" width="690" height="485" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724" stroke-linejoin="round">
+<rect x="15" y="10" width="210" height="138" rx="8" fill="#2F5D7C" fill-opacity="0.08" stroke="#2F5D7C" stroke-width="1.6"/>
+<text x="120" y="30" text-anchor="middle" fill="#2F5D7C" font-weight="bold" font-size="13">Keep dividing</text>
+<text x="29" y="54">• growth signals always on</text>
+<text x="29" y="78">• growth brakes ignored</text>
+<text x="29" y="102">• cell death resisted</text>
+<text x="29" y="126">• unlimited divisions</text>
+<rect x="235" y="10" width="210" height="138" rx="8" fill="#B07A2A" fill-opacity="0.08" stroke="#B07A2A" stroke-width="1.6"/>
+<text x="340" y="30" text-anchor="middle" fill="#B07A2A" font-weight="bold" font-size="13">Keep supplied</text>
+<text x="249" y="54">• new blood vessels</text>
+<text x="249" y="78">• energy use rewired</text>
+<rect x="455" y="10" width="210" height="138" rx="8" fill="#8C3B2E" fill-opacity="0.08" stroke="#8C3B2E" stroke-width="1.6"/>
+<text x="560" y="30" text-anchor="middle" fill="#8C3B2E" font-weight="bold" font-size="13">Spread and hide</text>
+<text x="469" y="54">• invasion and metastasis</text>
+<text x="469" y="78">• escape from immune attack</text>
+<rect x="15" y="158" width="650" height="44" rx="8" fill="none" stroke="#5B7F3A" stroke-width="1.6" stroke-dasharray="6 3"/>
+<text x="28" y="185" fill="#5B7F3A" font-weight="bold" font-size="13">Enabled by:</text>
+<text x="130" y="185">genome instability and mutation; inflammation that promotes the tumour</text>
+<path d="M120 158L120 149" fill="none" stroke="#5B7F3A" stroke-width="1.8"/>
+<path d="M120 149L123 155L117 155Z" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1"/>
+<path d="M340 158L340 149" fill="none" stroke="#5B7F3A" stroke-width="1.8"/>
+<path d="M340 149L343 155L337 155Z" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1"/>
+<path d="M560 158L560 149" fill="none" stroke="#5B7F3A" stroke-width="1.8"/>
+<path d="M560 149L563 155L557 155Z" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1"/>
+<rect x="80" y="368" width="380" height="12" fill="#B07A2A" fill-opacity="0.45"/>
+<path d="M80 250V440H470" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M80 404L88 404L95 403L103 402L110 402L118 401L126 401L133 400L141 399L148 398L156 398L164 397L171 396L179 395L186 394L194 393L202 392L209 391L217 390L224 388L232 387L240 386L247 384L255 382L262 381L270 379L278 377L285 374L293 372L300 369L308 366L316 363L323 359L331 355L338 350L346 345L354 339L361 332L369 324L376 315" fill="none" stroke="#2F5D7C" stroke-width="2.8"/>
+<path d="M460 440V250" fill="none" stroke="#8C3B2E" stroke-width="1.6" stroke-dasharray="5 4"/>
+<path d="M75 440h5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="71" y="444" text-anchor="end">0</text>
+<path d="M75 380h5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="71" y="384" text-anchor="end">50</text>
+<path d="M75 320h5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="71" y="324" text-anchor="end">100</text>
+<path d="M75 260h5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="71" y="264" text-anchor="end">150</text>
+<path d="M80 440v5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="80" y="459" text-anchor="middle">0 %</text>
+<path d="M156 440v5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="156" y="459" text-anchor="middle">10 %</text>
+<path d="M232 440v5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="232" y="459" text-anchor="middle">20 %</text>
+<path d="M308 440v5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="308" y="459" text-anchor="middle">30 %</text>
+<path d="M384 440v5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="384" y="459" text-anchor="middle">40 %</text>
+<path d="M460 440v5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="460" y="459" text-anchor="middle">50 %</text>
+<text x="270" y="478" text-anchor="middle">share of new cells lost in each round of division</text>
+<text x="20" y="234" fill="#2F5D7C">rounds of division from 1 to 10⁹ cells</text>
+<circle cx="80" cy="404" r="4" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="88" y="396" fill="#2F5D7C" font-weight="bold">30</text>
+<circle cx="308" cy="366" r="4" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="302" y="356" text-anchor="end" fill="#2F5D7C" font-weight="bold">62</text>
+<text x="476" y="300" fill="#8C3B2E">At 50 % loss the tumour</text>
+<text x="476" y="315" fill="#8C3B2E">never grows.</text>
+<text x="476" y="366">Ochre band: about 50 to 60</text>
+<text x="476" y="381">divisions, where normal</text>
+<text x="476" y="396">human cells in culture stop.</text>
+</svg>
