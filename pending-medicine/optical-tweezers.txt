@@ -1,0 +1,5 @@
+Sources opened: Kumar 2021, Stilgoe 2021, Lavelle 2010 (licences checked).
+Computed by script: drag coefficient, relaxation time, corner frequency, rms position, smallest force and step, trap depth, stiffness from the variance and from the power spectrum. Stokes drag was compared with the drag implied by Stilgoe's data (1.68e-8 against 1.70e-8 N s/m).
+Assumed for the worked cases: bead size, laser power, trapping efficiency Q = 0.1, trap stiffness in the motor example, water viscosity. They are typical, not measured values.
+Step 8.2 nm and stall force about 7.5 pN are taken from the wiki page Molecular motors.
+NOT verified against an opened source: refractive indices, the increase of drag near a surface, and the dipole derivation of the gradient force (textbook physics, derived on the page).

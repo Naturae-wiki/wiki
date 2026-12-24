@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 384" width="680" height="384" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#2b2724"/></marker><marker id="r" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#8C3B2E"/></marker><marker id="b" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#2F5D7C"/></marker><marker id="g" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#5B7F3A"/></marker></defs>
+<rect width="680" height="384" fill="#fff"/>
+<text x="20" y="22" text-anchor="start" fill="#2b2724" font-weight="bold">What each layer makes, and what drives it</text>
+<text x="75" y="41" text-anchor="middle" fill="#2b2724" font-size="11">outside</text>
+<rect x="20" y="48" width="110" height="14" fill="#d9d2c5" stroke="#2b2724"/>
+<rect x="20" y="62" width="110" height="44" fill="#dbe6ee" stroke="#2b2724"/>
+<text x="75" y="88" text-anchor="middle" fill="#2b2724" >glomerulosa</text>
+<path d="M130 84 H156" fill="none" stroke="#2b2724" stroke-width="1.5" marker-end="url(#a)" />
+<text x="162" y="84" text-anchor="start" fill="#2F5D7C" font-weight="bold">aldosterone</text>
+<text x="162" y="99" text-anchor="start" fill="#2b2724" font-size="11">driven by angiotensin II, potassium</text>
+<rect x="20" y="106" width="110" height="112" fill="#f5ead3" stroke="#2b2724"/>
+<text x="75" y="166" text-anchor="middle" fill="#2b2724" >fasciculata</text>
+<path d="M130 162 H156" fill="none" stroke="#2b2724" stroke-width="1.5" marker-end="url(#a)" />
+<text x="162" y="162" text-anchor="start" fill="#B07A2A" font-weight="bold">cortisol</text>
+<text x="162" y="177" text-anchor="start" fill="#2b2724" font-size="11">driven by ACTH</text>
+<rect x="20" y="218" width="110" height="40" fill="#ecd9d4" stroke="#2b2724"/>
+<text x="75" y="242" text-anchor="middle" fill="#2b2724" >reticularis</text>
+<path d="M130 238 H156" fill="none" stroke="#2b2724" stroke-width="1.5" marker-end="url(#a)" />
+<text x="162" y="238" text-anchor="start" fill="#8C3B2E" font-weight="bold">androgens (DHEA)</text>
+<text x="162" y="253" text-anchor="start" fill="#2b2724" font-size="11">driven by ACTH</text>
+<rect x="20" y="258" width="110" height="74" fill="#dfe8d6" stroke="#2b2724"/>
+<text x="75" y="299" text-anchor="middle" fill="#2b2724" >medulla</text>
+<path d="M130 295 H156" fill="none" stroke="#2b2724" stroke-width="1.5" marker-end="url(#a)" />
+<text x="162" y="295" text-anchor="start" fill="#5B7F3A" font-weight="bold">adrenaline, noradrenaline</text>
+<text x="162" y="310" text-anchor="start" fill="#2b2724" font-size="11">driven by sympathetic nerves</text>
+<text x="75" y="348" text-anchor="middle" fill="#2b2724" font-size="11">centre of the gland</text>
+<text x="20" y="370" text-anchor="start" fill="#2b2724" font-size="11">Capsule and layers from outside inwards; not to scale.</text>
+<text x="372" y="22" text-anchor="start" fill="#2b2724" font-weight="bold">Two waves after a 10-minute stress (model)</text>
+<path d="M400 300 H668" fill="none" stroke="#2b2724" stroke-width="1.5" marker-end="url(#a)" />
+<path d="M400 300 V72" fill="none" stroke="#2b2724" stroke-width="1.5" marker-end="url(#a)" />
+<text x="392" y="60" text-anchor="start" fill="#2b2724" >level / its own peak</text>
+<path d="M400 300 v5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="400" y="318" text-anchor="middle" fill="#2b2724" >0</text>
+<path d="M460 300 v5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="460" y="318" text-anchor="middle" fill="#2b2724" >30</text>
+<path d="M520 300 v5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="520" y="318" text-anchor="middle" fill="#2b2724" >60</text>
+<path d="M580 300 v5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="580" y="318" text-anchor="middle" fill="#2b2724" >90</text>
+<path d="M640 300 v5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="640" y="318" text-anchor="middle" fill="#2b2724" >120</text>
+<text x="668" y="336" text-anchor="end" fill="#2b2724" >minutes from the start</text>
+<text x="392" y="104" text-anchor="end" fill="#2b2724" >1</text>
+<text x="392" y="304" text-anchor="end" fill="#2b2724" >0</text>
+<rect x="400" y="100" width="20" height="200" fill="#2b2724" opacity="0.1"/>
+<path d="M400 300 L402 240 L404 197 L406 167 L408 145 L410 130 L412 119 L414 112 L416 106 L418 103 L420 100 L422 159 L424 200 L426 229 L428 250 L430 265 L432 275 L434 282 L436 288 L438 291 L440 294 L442 296 L444 297 L446 298 L448 298 L454 299 L460 300 L466 300 L472 300 L478 300 L484 300 L490 300 L496 300 L502 300 L508 300 L514 300 L520 300 L526 300 L532 300 L538 300 L544 300 L550 300 L556 300 L562 300 L568 300 L574 300 L580 300 L586 300 L592 300 L598 300 L604 300 L610 300 L616 300 L622 300 L628 300 L634 300 L640 300 L646 300" fill="none" stroke="#5B7F3A" stroke-width="2.5" />
+<path d="M400 300 L402 300 L404 300 L406 300 L408 300 L410 300 L412 292 L414 284 L416 277 L418 269 L420 262 L422 254 L424 247 L426 240 L428 233 L430 226 L432 219 L434 212 L436 205 L438 198 L440 191 L442 185 L444 178 L446 172 L448 165 L454 147 L460 129 L466 111 L470 100 L472 102 L478 109 L484 116 L490 122 L496 128 L502 134 L508 139 L514 145 L520 150 L526 155 L532 160 L538 165 L544 170 L550 174 L556 178 L562 182 L568 186 L574 190 L580 194 L586 198 L592 201 L598 205 L604 208 L610 211 L616 214 L622 217 L628 220 L634 222 L640 225 L646 228" fill="none" stroke="#B07A2A" stroke-width="2.5" stroke-dasharray="8 4"/>
+<text x="428" y="92" text-anchor="start" fill="#5B7F3A" font-weight="bold">adrenaline</text>
+<text x="500" y="116" text-anchor="start" fill="#B07A2A" font-weight="bold">cortisol</text>
+</svg>

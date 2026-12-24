@@ -1,6 +1,7 @@
-Sources opened: the four listed (three full texts via PubMed Central, Wikipedia page). Also the abstract of a review on partial RAG deficiency (Min et al. 2023, doi 10.3389/fimmu.2023.1155380; licence not confirmed, so not in references): RAG variants from severe combined immunodeficiency to autoimmunity.
-44 V, 27 D and 6 J come from Wikipedia; other lists give slightly different counts.
-Derived: 7128 combinations, 4^6 and 4^12, 5/9, 3/5, 1/9. Assumed for illustration: 3 or 6 N letters per joint, random frame, no stop codons, second allele used only after failure.
-From general textbook knowledge, not in an opened source: about 20,000 human genes; V and J of the heavy locus carrying one spacer and D the other; checkpoint with multiplication after the first chain; light-chain replacement in receptor editing (the source only says RAG returns for editing); class switching and hypermutation use another enzyme; segments used unequally. Please check.
-Repertoire: 1e15, above 1e20, lower bound 2.5e7 and up to 30 % dual alpha from Zarnitsyna et al.
-Figure: original, schematic; few segments drawn.
+Second-agent check. The three papers opened as PMC full text (searched for the claims used), Wikipedia page read; authors, titles, licences confirmed.
+Confirmed: 12/23 rule, nick, hairpin, blunt signal ends, precise signal joint, inversion at kappa, non-replicating circles, TREC/KREC, RAG2 degraded outside G1 (Smith); seven loci, accessibility (Chaumeil); 1e15, >1e20, lower bound 2.5e7, 30 % as an upper bound for dual alpha, public clones (Zarnitsyna); 44 V, 27 D, 6 J, D-J first, Artemis, P/N, TdT, Nobel 1987 (Wikipedia; other lists differ slightly).
+Also read, not listed (licence not returned): Koralov 2005, 10.1084/jem.20041577 (V and J of the heavy locus both carry 23 spacers; direct VH-JH joining occurs, but rarely); Min 2023, 10.3389/fimmu.2023.1155380 (receptor editing, partial RAG deficiency); Shi 2020, 10.3389/fgene.2020.524413 (unequal J use).
+Changed: "V cannot join directly to J" to "hardly ever".
+Recomputed: 7128, 2.9e7, 4^12, 5/9, 3/5, 1/9. Assumed: 3 or 6 letters per joint, random frame, second allele used only after failure.
+Not sourced: 20,000 human genes, proliferation after the first chain, strict exclusion of heavy and beta chains, other enzyme for class switching. Textbook statements.
+Figure checked, schematic.

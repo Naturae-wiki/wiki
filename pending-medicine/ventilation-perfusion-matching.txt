@@ -1,0 +1,7 @@
+Sources listed: Wikipedia "Ventilation/perfusion ratio"; Slobod et al. 2022, https://doi.org/10.3390/biology12010067; review on hypoxic vasoconstriction in humans, https://doi.org/10.1155/2013/623684.
+Read via PubMed, licence not confirmed, not listed: Berg et al. 2022, https://doi.org/10.1113/EP089405 (pleural gradient, regional ventilation and perfusion, posture).
+Model numbers (figure script): fixed venous PO2 40 and PCO2 45, room air, Hill curve P50 27 n 2.7, Hb 150 g/L. The CO2 content curve is an ASSUMED power-law fit, not taken from a source; the CO2 figures (40 to 37 mmHg) depend on it, the oxygen ones hardly do.
+Shunt example: ideal end-capillary PO2 100 mmHg on air and 663 on oxygen, arteriovenous difference 50 mL/L.
+Assumed: lung height 30 cm, blood density 1060 kg/m3.
+From general knowledge, not checked in an opened source: collapse of poorly ventilated alveoli on pure oxygen, low arterial oxygen in pulmonary embolism through crowding of flow, pneumonia as a cause of shunt, "a few mmHg" cost in healthy young adults.
+Wikipedia says emphysema raises the ratio; left out because the picture is mixed.

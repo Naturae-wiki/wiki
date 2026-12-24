@@ -1,0 +1,6 @@
+Sources listed: Böning et al. 2014, https://doi.org/10.1371/journal.pone.0097932 (P50, Hill n, Bohr coefficient, BPG); Wikipedia "Gas exchange" (content, pressures).
+Read via PubMed but not listed because the licence was not confirmed: Webb et al. 2022, https://doi.org/10.3389/fphys.2021.763933 (tetramer, T and R states, temperature, BPG, altitude); Arora and Tantia 2019, https://doi.org/10.5005/jp-journals-10071-23246 (1.39 mL/g, dissolved oxygen, CO and oximetry).
+Derived: Hill equation and its log form; saturations, contents, venous pressure in anaemia, content on pure oxygen (alveolar 663 mmHg), P50 at pH 7.2. All recomputed by script with P50 27, n 2.7, Hb 150 g/L.
+Assumed: cardiac output 5 L/min, uptake 250 mL/min, pH 7.2 in working muscle (illustrative).
+From general knowledge, not found in an opened source: the 1.34 to 1.39 range, methaemoglobin, fetal haemoglobin binding BPG less strongly, Hill slope tending to one at the extremes.
+The Bohr coefficient is smaller for lactic acid (-0.40 to -0.45 in Böning) than for CO2; the example uses -0.5.

@@ -78,7 +78,7 @@ The killing method is shared with *cytotoxic T lymphocytes*.
 2. The granules release **perforin**, which makes openings in the membrane, and **granzymes**, proteases that enter and set off *apoptosis*.
 3. As a second route, the NK cell can bring the ligands **FasL** or **TRAIL** to death receptors on the target.
 
-In a study of a human NK cell line published in 2019, killing by granzymes took about 20 minutes from contact and killing by death receptors about an hour. The first kills used mainly granzymes, and later ones more often the slower route. Most cells killed a few targets in succession.
+In a study of a human NK cell line published in 2019, killing by granzymes took about 20 minutes from contact and killing by death receptors about an hour. Cells that killed several targets in succession used mainly granzymes for the first ones, and more often the slower route for the last.
 
 Through CD16, NK cells also kill cells coated with antibodies. This **antibody-dependent cellular cytotoxicity** joins the innate killer to the precision of *antibodies*, and contributes to the action of some therapeutic antibodies.
 
@@ -95,7 +95,7 @@ Give each contact an activating score $A$ and an inhibitory score $I$, and let t
 | Stressed, class I normal | 8 | 5 | +3 | killed |
 | Red blood cell | 0 | 0 | 0 | spared |
 
-The last line is the useful check. Red blood cells carry very little class I, so if a missing badge were *sufficient*, NK cells would destroy the blood. They do not, because a red cell offers hardly anything to activate them. Missing self removes the brake; it does not press the accelerator.
+The last line is the useful check. Red blood cells carry very little class I, so if a missing badge were *sufficient*, NK cells would destroy the blood. They do not. The usual explanation is that a red cell offers hardly anything to activate them. Missing self removes the brake; it does not press the accelerator.
 
 The table also shows how much class I must be lost. A healthy cell with $A = 2$ is killed once $I$ falls below 2, that is after a loss of more than 60 %. A cell with some stress, $A = 4$, is killed after a loss of more than 20 %. Two weak signs together can do what neither does alone.
 
@@ -109,7 +109,7 @@ During its development each NK cell is adjusted to its surroundings, a process c
 
 ## Evasion
 
-Viruses must avoid T cells and NK cells at the same time. Human cytomegalovirus lowers HLA-A and HLA-B, which present most peptides to T cells, but supplies a peptide that keeps HLA-E at the surface, and makes a false class I molecule of its own. HIV removes HLA-A and HLA-B and largely spares HLA-C and HLA-E, although strains differ. Some tumours shed their stress ligands, which then block NKG2D from a distance.
+Viruses must avoid T cells and NK cells at the same time. Human cytomegalovirus lowers HLA-A and HLA-B, which present most peptides to T cells, but supplies a peptide that keeps HLA-E at the surface, and makes a false class I molecule of its own. HIV removes HLA-A and HLA-B. It was long thought to spare HLA-C and HLA-E, and so to keep NK cells inhibited, but this rested on a laboratory strain: most strains taken from patients also lower HLA-C, and some lower HLA-E. Some tumours shed their stress ligands, which then block NKG2D from a distance.
 
 The importance of NK cells is shown by the rare people who lack them or whose NK cells do not function: they are prone to severe infections with **herpesviruses**.
 

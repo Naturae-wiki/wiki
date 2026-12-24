@@ -1,6 +1,6 @@
-Sources opened: Wikipedia Baltimore classification; full texts of the CC BY reviews on rotavirus, parvovirus, influenza cap-snatching, HCV polymerase, HIV-1 integrase and HBV cccDNA.
-Seen as abstracts only: vaccinia virions package their own transcription complex (doi 10.1128/JVI.01261-13, not open licence); ambisense bunyavirus genomes (doi 10.3390/v13020353).
-Also read, licence not confirmed: Mahmoudabadi 2018, doi 10.7554/eLife.31955, for the routes of groups 1-7.
-Figure: class II is drawn with a minus strand, as most autonomous parvoviruses package; others package either strand.
-Invented: the nine-base gene and the base composition. Complement and codons checked by script/table.
-NOT verified in an opened source: nucleoside analogues against HIV reverse transcriptase (for HBV: Schreiner 2017); infectivity of purified class IV genomes and non-infectivity of III and V (given as the expected behaviour); coronavirus proofreading enzyme; herpesviruses as class I example. All standard textbook statements; please check.
+Independent check (second reader).
+Corrected: eight segments now said of influenza A virus, not all influenza viruses (influenza C has seven, doi 10.1128/JVI.00514-08); "most" parvoviruses need cells in S phase, since human bocavirus 1 replicates in non-dividing cells (doi 10.1371/journal.ppat.1005399). Both read as abstracts, not listed.
+Checked: Wikipedia Baltimore classification (1971, six groups, seventh later, ambisense, hepatitis D virus); full texts on rotavirus, parvovirus, influenza A, HCV polymerase (one error per 1e3-1e7 against 1e9-1e10 in E. coli), HIV-1 integrase, HBV cccDNA (RNA polymerase II, no integration needed). The six papers: CC BY 4.0, titles and authors confirmed. Coronavirus proofreading: abstract of doi 10.1016/j.molcel.2020.07.027.
+Recomputed: complements, codons, base composition, 0.1 mutation per copy. Invented: the nine-base gene and the composition.
+Figure viewed: polarity and routes correct; class II drawn with a minus strand, others package either.
+Not verified: infectivity of purified genomes (given as expected behaviour), nucleoside analogues against HIV reverse transcriptase, poxvirus transcription system (first writer saw an abstract), herpesviruses as example. Textbook statements.

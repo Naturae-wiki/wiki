@@ -58,7 +58,7 @@ A muscle fibre at rest shows small spontaneous depolarisations, **miniature endp
 
 ## The safety factor
 
-The **quantal content** $m$ is the number of quanta released by one impulse. In people it is about $20$ to $30$; in mice $50$ to $100$. The **safety factor** is the number released divided by the number needed to reach threshold. For people it is about $2$, for rodents about $4$.
+The **quantal content** $m$ is the number of quanta released by one impulse. In people it is about $20$ to $30$; in mice $50$ to $100$. The **safety factor** is the number released divided by the number needed to reach threshold. For people it is about $2$, for rodents about $4$. Estimates depend on the method: another review gives $3$ to $5$ for adult mammals in general.
 
 ### Worked example: spending the margin
 
@@ -72,7 +72,7 @@ The margin hides the damage until it is spent. With a larger safety factor the s
 
 ### Does the voltage agree?
 
-Rest is near $-75\unit{mV}$ and threshold near $-50$, so $25\unit{mV}$ are needed; the measured EPP is about $35\unit{mV}$. That ratio is $1.4$, not $2$. The reason is that quanta do not add in proportion. As the membrane depolarises towards the reversal potential of the receptors, near $0\unit{mV}$, each opens a channel with less driving force. As a rough steady-state estimate,
+Rest is near $-75\unit{mV}$. Take the threshold as $-50\unit{mV}$, a round value, so $25\unit{mV}$ are needed; the measured EPP is about $35\unit{mV}$. That ratio is $1.4$, not $2$. The reason is that quanta do not add in proportion. As the membrane depolarises towards the reversal potential of the receptors, near $0\unit{mV}$, each opens a channel with less driving force. As a rough steady-state estimate,
 
 $$
 V(n) = (75\unit{mV})\,\frac{n}{n + n_0} .

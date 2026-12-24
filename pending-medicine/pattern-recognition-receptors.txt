@@ -1,6 +1,8 @@
-Sources opened: the three listed (full text via PubMed Central).
-Assumed for illustration: 1e6 macrophages, error 0.01 and detection 0.9 per sensor, independence. Derived: 10,000 and 100 false alarms, 0.81, 6e-8.
-From general textbook knowledge, not found in an opened source: two-step (priming and activation) model in this explicit form and overactive NLRP3 variants causing inherited fevers; inherited PRR defects and particular infections; role in sepsis; reported ligands contaminated with lipopolysaccharide; horseshoe shape; temporary lower responsiveness after stimulation; the reason why RIG-I spares the cell's own RNA; cGAS seen also in the nucleus ("mainly cytosol"). Please check these.
-cGAS also gives some NF-kB activity; the figure shows only main outputs.
-Figure: original, schematic, not to scale.
-H. pylori flagellin and TLR5: the first source gives it as evasion, the third cites activation; the text says reports differ.
+Independent check. Searched in full text: Wicherska-Pawlowska 2021, Oh & Lee 2014, Cheok 2022, and Kelley 2019 (added). Licences confirmed: CC BY 4.0, Oh & Lee CC BY 3.0. They support receptor positions and ligands, MD-2, TRIF/MyD88, MAVS, cGAS-STING, HCV and TRIF, altered lipopolysaccharide, TLR10 uncertain.
+Added from Kelley: the two-signal model is now sourced (it was flagged), pores in pyroptosis, and that human monocytes do not need the second signal.
+Changed: "ligands proved to be contaminated" softened, after two reviews by Tsan & Gao (abstracts, PMID 15178705, 17621541).
+H. pylori flagellin and TLR5: Wicherska gives evasion, Cheok activation; the text says reports differ.
+Recomputed: 10,000 and 100 false alarms, 0.81, 6.1e-8. The probabilities are invented.
+Kelley links NLRP3 to cryopyrin-associated periodic syndromes; that they are inherited fevers is textbook.
+Not sourced: MDA5 and long RNA, horseshoe shape, inherited defects and infections, sepsis, IKK step.
+Figure viewed: correct; main outputs only (cGAS also gives some NF-kB).

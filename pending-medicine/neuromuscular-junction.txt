@@ -1,6 +1,7 @@
-Sources opened: Slater 2017 (CC BY 4.0, full text via PubMed Central) and Wikipedia "Neuromuscular junction" (CC BY-SA). A 2020 review (Rodriguez Cruz et al., 10.3389/fnmol.2020.610964) was read but its licence was not confirmed by the tool, so it is not listed.
-Sources disagree on cleft width (30 nm vs 50-100 nm), miniature potential (0.5 vs ~1 mV) and ACh per vesicle: ranges given.
-Computed by script: disc radius, 1.7 mmol/L, Poisson failures 0.3, 47, 95 and 11 %, n0 = 28.6 and safety factor 1.75.
-Assumed and labelled: safety factor exactly 2 with m = 25, half the receptors = half the quantal size, 30 % run-down, Poisson release, reversal potential near 0 mV. The steady-state formula is a rough estimate; the 35 mV endplate potential is quoted by Slater as an approximate value, not specifically paired with m = 25.
-Not verified in a dedicated source: "release is less variable than Poisson", nicotinic vs muscarinic effect on the heart, absence of inhibitory junctions in vertebrate skeletal muscle (textbook).
-No treatment is mentioned.
+Independent check (second reader).
+Corrected: safety factor now says that estimates differ (3-5 for adult mammals in Wood and Slater 2001, doi 10.1016/s0301-0082(00)00055-1, abstract, not listed); the -50 mV muscle threshold is now labelled as a round assumed value, since Slater gives -50 mV for the opening of calcium channels, not for muscle.
+Checked in Slater 2017 (full text; CC BY 4.0, title and author confirmed): boutons 1-5 um, 50 nm vesicles, cleft 50-100 nm, 10 000 receptors per um2, folds 1 um, 8-fold in people, 20-30 quanta (mice 50-100), safety factor 2 (rodents 4), channels open 1 ms, rest -75 mV, EPP 35 mV, over 30 genes. In doi 10.3389/fnmol.2020.610964 (not listed): half of LEMS with a tumour, botulinum toxin and SNAREs.
+Recomputed: 0.25 um, 1.7 mmol/L, failures 0.3, 47, 95, 11 %, n0 = 28.6, 14.3 quanta, 1.75.
+Assumed: safety factor 2 at m = 25, half the receptors = half the quantal effect, 30 % fall, Poisson release, reversal near 0 mV.
+Figure viewed: correct.
+Not verified: about 2000 channels per quantum, delay 0.5-0.8 ms, lower ACh and miniature-potential values (Wikipedia, not reopened); release less variable than Poisson; muscarinic effect on the heart; no inhibitory junctions in vertebrates (textbook).

@@ -21,6 +21,11 @@ references:
     url: "https://doi.org/10.3390/biotech12010014"
     license: "CC-BY-4.0"
     note: "Limit of about 50 to 60 divisions, telomere erosion, share of cancers with telomerase or alternative lengthening, role of p53 and Rb."
+  - title: "Vascular Endothelial Cells: Heterogeneity and Targeting Approaches"
+    author: "J. K. Hennigs, C. Matuszcak, M. Trepel, J. Körbelin"
+    url: "https://doi.org/10.3390/cells10102712"
+    license: "CC-BY-4.0"
+    note: "Tumour vessels: excessive random branching and gaps between endothelial cells, with poorly supplied, hypoxic areas."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -41,7 +46,7 @@ A **hallmark** is a capability, acquired during the development of a tumour, tha
 
 **3. Resisting cell death.** Excess growth signals and broken DNA should trigger [apoptosis](../cell-injury/apoptosis.md). Loss of p53 removes the alarm, and an excess of BCL-2 blocks the execution.
 
-**4. Unlimited replication.** Normal human cells in culture stop after some 50 to 60 divisions, the **Hayflick limit**. The ends of the chromosomes, the **telomeres**, shorten each time DNA is copied, and very short ones are read as damage. An estimated 85 to 90 % of cancers escape by switching on **telomerase**, the enzyme that rebuilds telomeres; most of the others copy telomeres from one another.
+**4. Unlimited replication.** Normal human cells in culture stop after some 50 to 60 divisions (some sources say up to 70), the **Hayflick limit**. The ends of the chromosomes, the **telomeres**, shorten each time DNA is copied, and very short ones are read as damage. An estimated 85 to 90 % of cancers escape by switching on **telomerase**, the enzyme that rebuilds telomeres; most of the others copy telomeres from one another.
 
 ## Keep supplied
 

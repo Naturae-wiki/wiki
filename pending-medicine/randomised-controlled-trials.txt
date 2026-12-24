@@ -1,0 +1,5 @@
+Sources opened in full: CONSORT 2025 explanation (PMC11995452), McCoy 2017 (PMC5654877), ROBES (PMC5928453).
+LICENCE TO CHECK: CONSORT explanation: PMC's licence field says CC BY 4.0, but the BMJ copyright line reads "permitted under CC BY. No commercial re-use". If a reviewer reads this as NC, replace by the CONSORT 2025 statement in PLoS Med (10.1371/journal.pmed.1004587, CC BY), which covers the items but not the explanations.
+DERIVED: SD of the imbalance, dilution formula. Binomial probabilities (0.60, 0.33, 0.033, 1.2e-6) and all risk ratios computed by script. The adherence trial is INVENTED and labelled.
+ROBES figures are for "high or unclear" against "low" risk of bias; adjusted value for concealment 0.96 (0.88 to 1.03), hence the sentence on weakening. ROBES found no clear difference between subjective outcomes and mortality for blinding, while CONSORT says blinding matters less for death: the page follows CONSORT and does not discuss the disagreement.
+Not checked in a source: patients "sent away" when the next slot is known, non-inferiority remark on intention to treat, ethics of equipoise (textbook).

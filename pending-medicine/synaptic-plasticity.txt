@@ -1,0 +1,6 @@
+Opened in full text (PMC): Park 2018; Stampanoni Bassi 2019; Foncelle 2018; Dore 2016; Evans 2012; Babadi & Abbott 2010 (all CC BY 4.0). Read but not listed, licence not confirmed: Markram, Gerstner, Sjostrom 2011 (10.3389/fnsyn.2011.00004: Hebb 1949, rabbit experiments of Lomo and Bliss) and Froemke, Debanne, Bi 2010 (10.3389/fnsyn.2010.00019: exponential timing window; 60 pairs at short intervals give roughly +100% and -50%).
+Magnesium block: Evans gives A = 3.57 and B = 1/62; the equation itself was an image in the text I could read, so the standard form was assumed. 1 mmol/L Mg is a standard round value. The current comparison ignores voltage effects other than the block.
+STDP example: 20 ms time constant and the multiplicative law on ln w are assumptions, as the page says; computed by script.
+Hebb instability and the scaling example are derived here.
+Not checked in primary papers: Bliss and Lomo 1973, LTP after learning (cited by Park). Calmodulin as the link between calcium and CaMKII is textbook knowledge, not checked in a source.
+Figure: schematic receptor, not to scale; both curves computed by the script.

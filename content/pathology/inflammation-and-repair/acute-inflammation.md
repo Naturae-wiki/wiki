@@ -26,6 +26,11 @@ references:
     url: "https://doi.org/10.3390/ijms23010275"
     license: "CC-BY-4.0"
     note: "Acute inflammation section: neutrophils first, then monocytes; resolution as an active phase; failure to resolve leads to chronic inflammation."
+  - title: "Vascular Endothelial Cells: Heterogeneity and Targeting Approaches"
+    author: "J. K. Hennigs, C. Matuszcak, M. Trepel, J. Körbelin"
+    url: "https://doi.org/10.3390/cells10102712"
+    license: "CC-BY-4.0"
+    note: "Postcapillary venules as the main site where leukocytes leave the blood; role of arterioles in vascular resistance."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -92,7 +97,7 @@ where $\pi_p$ and $\pi_i$ are the oncotic pressures of plasma and tissue fluid, 
 
 With both changes the net pressure is $26/1.95 \approx 13$ times that at rest. If $L$ also triples because of the gaps, filtration rises about 40 times, more than lymph vessels are likely to drain. The surplus is the swelling.
 
-**Checks.** With $\sigma = 0$ the proteins hold nothing back and the net pressure equals $\Delta P$, its upper limit. With an intact wall and unchanged pressure nothing happens. The table also shows two kinds of fluid. Raised pressure alone drives out a **transudate**, poor in protein. A damaged barrier gives an **exudate**, rich in protein and often in cells. An exudate full of dead neutrophils, debris and microbes is **pus**.
+**Checks.** With $\sigma = 0$ the proteins hold nothing back and the net pressure equals $\Delta P$, its upper limit. With an intact wall and unchanged pressure, filtration stays at its small resting value. The table also shows two kinds of fluid. Raised pressure alone drives out a **transudate**, poor in protein. A damaged barrier gives an **exudate**, rich in protein and often in cells. An exudate full of dead neutrophils, debris and microbes is **pus**.
 
 ## How it ends
 

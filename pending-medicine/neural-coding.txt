@@ -1,0 +1,6 @@
+Opened in full text (PMC): Brette 2015, Shamir 2009, Lebedev 2017 (CC BY 4.0), Montijn 2014 (CC BY 3.0). Abstract only, not listed: Georgopoulos, Kettner, Schwartz 1988 (10.1523/JNEUROSCI.08-08-02928.1988).
+Derived here and recomputed by script: d' for Poisson counts; exact Poisson percentages 63% and 84% with the best threshold; variance of a correlated mean, d' of 1.45, 1.92 and ceiling 2.0 at rho = 0.1; population vector for 4 and 8 cells and its general proof; log2(10).
+Assumed, illustrative: rates 20 and 30, b = 20, m = 15, rho = 0.1.
+Not verified in a source: the list item on phase coding, the statements that attention or movement cause part of the variability, and that the refractory period regularises high rates (standard textbook points). "Correlations may do harm, little or good" when tuning differs is general theory; Montijn supports only the harm of strong positive correlation.
+Primary papers (Adrian and Zotterman 1926, Mainen and Sejnowski 1995) known through Brette.
+Figure: spike trains are simulated (fixed seed chosen for typical counts), not recordings; says so in the caption.

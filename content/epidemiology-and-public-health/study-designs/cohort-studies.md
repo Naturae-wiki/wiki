@@ -88,7 +88,7 @@ Losing people at random costs only precision. The danger is loss that depends on
 
 The unexposed should resemble the exposed in everything but the exposure. Internal comparisons, between more and less exposed members of one group, usually come closer to this than a comparison with the general population. Employed people are on average healthier than the whole population, which includes those too ill to work. This is the **healthy worker effect**.
 
-A meta-analysis of studies on semiconductor workers shows how much the choice may matter. Compared with the general population, workers had fewer cancers than expected, with a ratio of 0.87 (95 % confidence interval 0.82 to 0.92). Compared with other workers the ratio was 1.00 (0.93 to 1.07). The apparent protection vanished, although neither number alone proves the absence of a hazard.
+A meta-analysis of studies on semiconductor workers shows how much the choice may matter. Compared with the general population, workers had fewer cancers than expected, with a ratio of 0.87 (95 % confidence interval 0.82 to 0.92). When people who worked in chip fabrication were compared with colleagues in offices or assembly, the ratio was 1.00 (0.93 to 1.07). The apparent protection vanished. The two comparisons do not ask quite the same question, and neither number alone proves the absence of a hazard.
 
 Careful choice of the comparison and *matching* reduce differences between groups. They cannot remove unknown ones, so *confounding* remains the main threat in cohorts.
 

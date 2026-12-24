@@ -70,7 +70,7 @@ NFAT, NF-κB and AP-1 work best in combination. This is one place where the cell
 | 2 | CD28 with CD80 or CD86 | Is there danger? |
 | 3 | cytokines | What kind of response is needed? |
 
-Once activated, T cells no longer need signal 2 to the same degree. An infected liver cell, which has no CD80 or CD86, can therefore be killed by a CD8 T cell that was activated earlier in a lymph node.
+Once activated, T cells no longer need signal 2 to the same degree. An infected liver cell, which normally has little or no CD80 or CD86, can therefore be killed by a CD8 T cell that was activated earlier in a lymph node.
 
 ## Brakes
 
@@ -107,7 +107,7 @@ The two cells hold each other by adhesion molecules, such as LFA-1 on the T cell
 ## Misconceptions and limits
 
 - *"T cells recognise the microbe."* They recognise a peptide on an MHC molecule of the body, often from an internal protein of the microbe.
-- *"A stronger bond is always better."* T cells with receptors that bind self too tightly are removed in the thymus, and very long binding can prevent one complex from triggering many receptors in turn.
+- *"A stronger bond is always better."* T cells with receptors that bind self too tightly are removed in the thymus, and some models hold that very long binding stops one complex from triggering many receptors in turn.
 - *"CD3 is the receptor for antigen."* It transmits; α and β recognise.
 - *"Self peptides are ignored."* Weak contacts with them give a faint signal that helps naive T cells to survive.
 - **Limits.** How binding outside the cell first changes the tails inside is still debated. The two-signal scheme is a simplification of many stimulating and inhibiting contacts.

@@ -43,7 +43,7 @@ So a complete account has four stages: the hormone is made, released, carried an
 
 Hormones fall into a few chemical families.
 
-- **Peptides and proteins**, such as insulin, glucagon and growth hormone, are chains of amino acids. The cell makes them as longer precursors (*prohormones*), cuts them to size and packs them in membrane-bound granules. A signal, usually a rise of calcium in the cell, makes the granules empty all at once.
+- **Peptides and proteins**, such as insulin, glucagon and growth hormone, are chains of amino acids. The cell makes them as longer precursors (*prohormones*), cuts them to size and packs them in membrane-bound granules. A signal, usually a rise of calcium in the cell, makes granules release their contents into the blood.
 - **Steroids**, such as cortisol, aldosterone, testosterone and oestradiol, are built from cholesterol by a chain of enzymes. They slip through membranes, so they cannot be held in a granule. A gland that needs more steroid must make it then and there; to stimulate the gland is to stimulate the enzymes and their supply of cholesterol.
 - **Amines** come from single amino acids and divide into two camps. Adrenaline is water-soluble, is stored in granules and behaves like a peptide. **Thyroid hormones** are poorly soluble in water and behave in most ways like steroids, except that the [thyroid follicles](../../anatomy/nervous-and-endocrine-systems/endocrine-gland-anatomy.md) keep a large store of them, bound to a protein.
 
@@ -113,7 +113,7 @@ Binding alone has turned a signal of minutes into one of a week. With $f = 0.003
 
 ## Switching a hormone off
 
-A signal that cannot end is not a signal. Peptides are cut up by enzymes, chiefly in the liver and kidney. Insulin, for example, reaches the liver before the general circulation, and in dogs about half was removed on that first pass; estimates in people varied widely, from about 10 to $80\,\%$ in one group. Steroids are made water-soluble by the liver and excreted. The target cell plays its part too, by withdrawing or uncoupling its receptors when stimulation lasts.
+A signal that cannot end is not a signal. Peptides are cut up by enzymes, chiefly in the liver and kidney. Insulin, for example, reaches the liver before the general circulation, and in dogs about half was removed on that first pass; estimates in people varied widely, from about 10 to $80\,\%$ in one group of adults without diabetes. Steroids are made water-soluble by the liver and excreted. The target cell plays its part too, by withdrawing or uncoupling its receptors when stimulation lasts.
 
 ## Misconceptions and limits
 

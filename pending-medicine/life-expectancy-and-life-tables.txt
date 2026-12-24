@@ -1,0 +1,5 @@
+Opened: abstract of United States Life Tables, 2023 (PMC gives no full text; US government work, public domain, though the licence tool returns nothing) and full text of Schanzer et al. 2018 (CC BY 4.0): e20 = 62.2 Ontario; 47.5 vs 58.6 years with a 55+ open group.
+Derived here: q from m, open interval, e0 as area, constant-hazard case. Table computed by script; mean age at death from the d column gives 45.68 too. Halving m(0-1) gives e0 49.95 (+4.3), halving m(80+) 46.50 (+0.8).
+Invented and labelled: both sets of death rates and the fractions a.
+Not verified in an opened source: "most deaths of the first year fall in the first weeks" (standard fact) and the terms radix, complete and cohort table (textbook).
+

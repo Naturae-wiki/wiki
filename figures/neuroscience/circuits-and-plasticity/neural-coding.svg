@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 350" width="680" height="350" font-family="DejaVu Sans, Verdana, sans-serif" font-size="11" fill="#2b2724" stroke-linejoin="round" stroke-linecap="round">
+<defs><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2F5D7C"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8C3B2E"/></marker></defs>
+<text x="10" y="18" text-anchor="start" fill="#2b2724" font-weight="bold" font-size="12">Rate code: how many spikes</text>
+<path d="M86 42H306" stroke="#2b2724" stroke-opacity=".25"/>
+<path d="M86 57H306" stroke="#2b2724" stroke-opacity=".25"/>
+<path d="M86 72H306" stroke="#2b2724" stroke-opacity=".25"/>
+<path d="M94 31v10M113 31v10M120 31v10M156 31v10M170 31v10M179 31v10M229 31v10M263 31v10M110 46v10M115 46v10M125 46v10M132 46v10M166 46v10M166 46v10M201 46v10M205 46v10M213 46v10M235 46v10M259 46v10M275 46v10M293 46v10M106 61v10M109 61v10M117 61v10M117 61v10M135 61v10M143 61v10M149 61v10M156 61v10M219 61v10M222 61v10M273 61v10" stroke="#2F5D7C" stroke-width="1.8"/>
+<text x="10" y="56" text-anchor="start" fill="#2F5D7C">stimulus A</text>
+<text x="316" y="41" text-anchor="start" fill="#2F5D7C">8</text>
+<text x="316" y="56" text-anchor="start" fill="#2F5D7C">13</text>
+<text x="316" y="71" text-anchor="start" fill="#2F5D7C">11</text>
+<path d="M86 104H306" stroke="#2b2724" stroke-opacity=".25"/>
+<path d="M86 119H306" stroke="#2b2724" stroke-opacity=".25"/>
+<path d="M86 134H306" stroke="#2b2724" stroke-opacity=".25"/>
+<path d="M89 93v10M108 93v10M110 93v10M122 93v10M123 93v10M127 93v10M135 93v10M140 93v10M159 93v10M171 93v10M171 93v10M180 93v10M181 93v10M183 93v10M189 93v10M193 93v10M202 93v10M247 93v10M263 93v10M272 93v10M292 93v10M294 93v10M125 108v10M156 108v10M164 108v10M174 108v10M180 108v10M186 108v10M236 108v10M237 108v10M259 108v10M262 108v10M270 108v10M279 108v10M280 108v10M287 108v10M287 108v10M117 123v10M126 123v10M142 123v10M157 123v10M159 123v10M160 123v10M165 123v10M171 123v10M179 123v10M191 123v10M207 123v10M216 123v10M216 123v10M220 123v10M231 123v10M256 123v10M256 123v10M270 123v10M277 123v10M281 123v10M304 123v10" stroke="#5B7F3A" stroke-width="1.8"/>
+<text x="10" y="118" text-anchor="start" fill="#5B7F3A">stimulus B</text>
+<text x="316" y="103" text-anchor="start" fill="#5B7F3A">22</text>
+<text x="316" y="118" text-anchor="start" fill="#5B7F3A">15</text>
+<text x="316" y="133" text-anchor="start" fill="#5B7F3A">21</text>
+<text x="316" y="24" text-anchor="start" fill="#2b2724">spikes</text>
+<text x="10" y="184" text-anchor="start" fill="#2b2724" font-weight="bold" font-size="12">Timing code: when they come</text>
+<path d="M86 208H306" stroke="#2b2724" stroke-opacity=".25"/>
+<path d="M86 223H306" stroke="#2b2724" stroke-opacity=".25"/>
+<path d="M86 238H306" stroke="#2b2724" stroke-opacity=".25"/>
+<path d="M104 197v10M142 197v10M168 197v10M215 197v10M102 212v10M132 212v10M168 212v10M215 212v10M105 227v10M130 227v10M172 227v10M224 227v10" stroke="#2F5D7C" stroke-width="1.8"/>
+<text x="10" y="222" text-anchor="start" fill="#2F5D7C">stimulus C</text>
+<text x="316" y="207" text-anchor="start" fill="#2F5D7C">4</text>
+<text x="316" y="222" text-anchor="start" fill="#2F5D7C">4</text>
+<text x="316" y="237" text-anchor="start" fill="#2F5D7C">4</text>
+<path d="M86 270H306" stroke="#2b2724" stroke-opacity=".25"/>
+<path d="M86 285H306" stroke="#2b2724" stroke-opacity=".25"/>
+<path d="M86 300H306" stroke="#2b2724" stroke-opacity=".25"/>
+<path d="M156 259v10M179 259v10M225 259v10M273 259v10M158 274v10M192 274v10M223 274v10M270 274v10M158 289v10M182 289v10M226 289v10M268 289v10" stroke="#5B7F3A" stroke-width="1.8"/>
+<text x="10" y="284" text-anchor="start" fill="#5B7F3A">stimulus D</text>
+<text x="316" y="269" text-anchor="start" fill="#5B7F3A">4</text>
+<text x="316" y="284" text-anchor="start" fill="#5B7F3A">4</text>
+<text x="316" y="299" text-anchor="start" fill="#5B7F3A">4</text>
+<path d="M86 314H306M86 310v8M306 310v8" stroke="#2b2724" fill="none"/>
+<text x="86" y="332" text-anchor="middle" fill="#2b2724">stimulus</text>
+<text x="306" y="332" text-anchor="middle" fill="#2b2724">0.5 s</text>
+<text x="380" y="18" text-anchor="start" fill="#2b2724" font-weight="bold" font-size="12">Population code: which cells</text>
+<path d="M510 186L604 186" stroke="#2F5D7C" stroke-width="2" marker-end="url(#b)"/>
+<text x="618" y="190" text-anchor="middle" fill="#2F5D7C">28</text>
+<path d="M510 186L593 103" stroke="#2F5D7C" stroke-width="2" marker-end="url(#b)"/>
+<text x="604" y="96" text-anchor="middle" fill="#2F5D7C">34</text>
+<path d="M510 186L510 74" stroke="#2F5D7C" stroke-width="2" marker-end="url(#b)"/>
+<text x="510" y="63" text-anchor="middle" fill="#2F5D7C">33</text>
+<path d="M510 186L453 129" stroke="#2F5D7C" stroke-width="2" marker-end="url(#b)"/>
+<text x="442" y="122" text-anchor="middle" fill="#2F5D7C">24</text>
+<path d="M510 186L468 186" stroke="#2F5D7C" stroke-width="2" marker-end="url(#b)"/>
+<text x="452" y="190" text-anchor="middle" fill="#2F5D7C">13</text>
+<path d="M510 186L497 199" stroke="#2F5D7C" stroke-width="2" marker-end="url(#b)"/>
+<text x="486" y="214" text-anchor="middle" fill="#2F5D7C">6</text>
+<path d="M510 186L510 210" stroke="#2F5D7C" stroke-width="2" marker-end="url(#b)"/>
+<text x="510" y="229" text-anchor="middle" fill="#2F5D7C">7</text>
+<path d="M510 186L549 225" stroke="#2F5D7C" stroke-width="2" marker-end="url(#b)"/>
+<text x="559" y="239" text-anchor="middle" fill="#2F5D7C">16</text>
+<path d="M510 186L585 56" stroke="#8C3B2E" stroke-width="5" marker-end="url(#r)"/>
+<text x="595" y="54" text-anchor="start" fill="#8C3B2E">sum: 60°</text>
+<text x="510" y="312" text-anchor="middle" fill="#2b2724">thin: firing rate of each cell, along the</text>
+<text x="510" y="327" text-anchor="middle" fill="#2b2724">direction it prefers (spikes per second)</text>
+<text x="510" y="342" text-anchor="middle" fill="#8C3B2E">thick: vector sum (scaled down)</text>
+</svg>

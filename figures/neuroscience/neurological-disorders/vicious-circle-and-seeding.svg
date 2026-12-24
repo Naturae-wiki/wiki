@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" width="680" height="420" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724" stroke-linejoin="round">
+<text x="16" y="22" font-weight="bold">Four processes that feed one another</text>
+<rect x="135" y="40" width="134" height="66" rx="6" fill="white" stroke="#8C3B2E" stroke-width="2.5"/>
+<text x="202" y="60" text-anchor="middle" font-weight="bold">Aggregates</text>
+<text x="202" y="78" text-anchor="middle">misfolded protein</text>
+<rect x="270" y="170" width="134" height="66" rx="6" fill="white" stroke="#B07A2A" stroke-width="2.5"/>
+<text x="337" y="190" text-anchor="middle" font-weight="bold">Mitochondria fail</text>
+<text x="337" y="208" text-anchor="middle">less ATP, more</text>
+<text x="337" y="223" text-anchor="middle">oxidants</text>
+<rect x="135" y="316" width="134" height="66" rx="6" fill="white" stroke="#2F5D7C" stroke-width="2.5"/>
+<text x="202" y="336" text-anchor="middle" font-weight="bold">Excitotoxicity</text>
+<text x="202" y="354" text-anchor="middle">too much glutamate</text>
+<text x="202" y="369" text-anchor="middle">and calcium</text>
+<rect x="4" y="170" width="134" height="66" rx="6" fill="white" stroke="#5B7F3A" stroke-width="2.5"/>
+<text x="71" y="190" text-anchor="middle" font-weight="bold">Inflammation</text>
+<text x="71" y="208" text-anchor="middle">active glia,</text>
+<text x="71" y="223" text-anchor="middle">cytokines</text>
+<path d="M275 86L322 162" fill="none" stroke="#2b2724" stroke-width="1.8"/>
+<path d="M322 162L315 158L321 154Z" fill="#2b2724" stroke="#2b2724" stroke-width="1"/>
+<path d="M322 162L275 86" fill="none" stroke="#2b2724" stroke-width="1.8"/>
+<path d="M275 86L282 90L276 94Z" fill="#2b2724" stroke="#2b2724" stroke-width="1"/>
+<path d="M322 244L275 326" fill="none" stroke="#2b2724" stroke-width="1.8"/>
+<path d="M275 326L276 318L282 321Z" fill="#2b2724" stroke="#2b2724" stroke-width="1"/>
+<path d="M275 326L322 244" fill="none" stroke="#2b2724" stroke-width="1.8"/>
+<path d="M322 244L321 252L315 249Z" fill="#2b2724" stroke="#2b2724" stroke-width="1"/>
+<path d="M129 326L82 244" fill="none" stroke="#2b2724" stroke-width="1.8"/>
+<path d="M82 244L89 249L83 252Z" fill="#2b2724" stroke="#2b2724" stroke-width="1"/>
+<path d="M82 244L129 326" fill="none" stroke="#2b2724" stroke-width="1.8"/>
+<path d="M129 326L122 321L128 318Z" fill="#2b2724" stroke="#2b2724" stroke-width="1"/>
+<path d="M82 162L129 86" fill="none" stroke="#2b2724" stroke-width="1.8"/>
+<path d="M129 86L128 94L122 90Z" fill="#2b2724" stroke="#2b2724" stroke-width="1"/>
+<path d="M129 86L82 162" fill="none" stroke="#2b2724" stroke-width="1.8"/>
+<path d="M82 162L83 154L89 158Z" fill="#2b2724" stroke="#2b2724" stroke-width="1"/>
+<path d="M178 180l-14 -14M184 172l-4 -20M196 172l8 -18M176 192l-18 4" fill="none" stroke="#2b2724" stroke-width="2.5"/>
+<circle cx="188" cy="184" r="15" fill="#e2cfae" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="188" cy="184" r="5" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M198 195L222 226" fill="none" stroke="#2b2724" stroke-width="3"/>
+<path d="M222 226l14 2M222 226l4 14" fill="none" stroke="#2b2724" stroke-width="2" stroke-dasharray="3 3"/>
+<text x="202" y="274" text-anchor="middle">1 synapses</text>
+<text x="202" y="289" text-anchor="middle">2 axon</text>
+<text x="202" y="304" text-anchor="middle">3 cell body</text>
+<text x="202" y="258" text-anchor="middle">lost in order:</text>
+<text x="424" y="22" font-weight="bold">Seeds and the silent phase</text>
+<text x="424" y="44">share aggregated</text>
+<path d="M456 60V330H668" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M452 330H456" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="449" y="334" text-anchor="end">0</text>
+<path d="M452 215.0H456" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="449" y="219.0" text-anchor="end">50 %</text>
+<path d="M452 100H456" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="449" y="104" text-anchor="end">100 %</text>
+<path d="M456.0 330v4" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="456.0" y="348" text-anchor="middle">0</text>
+<path d="M508.0 330v4" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="508.0" y="348" text-anchor="middle">10</text>
+<path d="M560.0 330v4" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="560.0" y="348" text-anchor="middle">20</text>
+<path d="M612.0 330v4" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="612.0" y="348" text-anchor="middle">30</text>
+<path d="M664.0 330v4" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="664.0" y="348" text-anchor="middle">40</text>
+<text x="562" y="368" text-anchor="middle">years (assumed rate)</text>
+<path d="M456 215.0H664" fill="none" stroke="#2b2724" stroke-width="1" stroke-dasharray="2 4"/>
+<path d="M456,329.8L466,329.4L477,328.3L487,325.5L498,318.1L508,300.3L518,263.8L529,209.6L539,157.7L550,125.2L560,110.0L570,103.8L581,101.4L591,100.5L602,100.2L612,100.1L622,100.0L633,100.0L643,100.0L654,100.0L664,100.0" fill="none" stroke="#8C3B2E" stroke-width="2.5"/>
+<circle cx="528" cy="215.0" r="4" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<text x="535" y="231.0" fill="#8C3B2E" font-weight="bold">13.8</text>
+<path d="M456,330.0L466,330.0L477,330.0L487,330.0L498,330.0L508,330.0L518,329.9L529,329.7L539,329.3L550,328.2L560,325.0L570,317.0L581,297.8L591,259.5L602,204.4L612,153.9L622,123.3L633,109.1L643,103.5L654,101.3L664,100.5" fill="none" stroke="#2F5D7C" stroke-width="2.5" stroke-dasharray="7 4"/>
+<circle cx="600" cy="215.0" r="4" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="607" y="231.0" fill="#2F5D7C" font-weight="bold">27.6</text>
+<path d="M430 388h26" fill="none" stroke="#8C3B2E" stroke-width="2.5"/>
+<text x="462" y="392">seed 1 in 1000</text>
+<path d="M430 406h26" fill="none" stroke="#2F5D7C" stroke-width="2.5" stroke-dasharray="7 4"/>
+<text x="462" y="410">seed 1 in 1 000 000</text>
+</svg>

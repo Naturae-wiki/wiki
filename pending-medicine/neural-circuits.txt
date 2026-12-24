@@ -1,0 +1,6 @@
+Sources opened in full text (PMC): Leitch 2024, Cenedese et al. 2017, Kingdom 2014 (all CC BY 4.0). Also read, not listed because the licence could not be confirmed: Luhmann 2023 (Pflugers Arch, 10.1007/s00424-023-02830-y), which supports disinhibition (VIP cells inhibiting somatostatin cells) and recurrent excitation prolonging activity.
+Derived here and recomputed by script: averaging sigma/sqrt(N); coincidence window tau ln(A/(theta-A)) = 13.9 ms; feedback E = gI/(1+G) and the one-step-delay sequence; the lateral inhibition example (6, 4, 14, 12).
+Assumed, illustrative: A = 10 mV, tau = 20 ms, 15 mV to threshold (same as Synaptic integration), inhibition delay 2 ms, k = 0.2, all rate values. The assumption that inhibition cancels the depolarisation completely is a simplification.
+The table of motifs is general textbook knowledge; "motifs recur in the spinal cord" was checked only in an abstract (Renshaw cells, recurrent inhibition).
+The seizure statement is from mice (absence-like, spike-wave discharges, when feedforward PV cells were silenced), as reported by the review, not checked in the primary paper.
+Figure hand-built; lateral inhibition is drawn with direct inhibitory lines, and says that the inhibitory cells are omitted.

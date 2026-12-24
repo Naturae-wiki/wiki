@@ -1,0 +1,5 @@
+Opened: Li 2021, Qiu & Mueller 2018, Voorn & Vogl 2020 (listed). Consulted, not listed for lack of an open licence: Fettiplace review 10.1002/cphy.c160049 (middle ear, ion concentrations, +80 to +100 mV, -60 mV, 40-60 dB, prestin mice, 2 kHz corner, emissions, noise, hidden loss), Goel 2020 10.3389/fncir.2020.599600 (time and level cues, superior olive), Henry 2014 10.3766/jaaa.25.1.2 (cochlear nucleus, inferior colliculus, medial geniculate), ageing review 10.1002/jnr.24439.
+Constants A=165.4, a=2.1, K=0.88 are the usual Greenwood values; not quoted in Li, but they reproduce its 20 677 Hz, 4.9 mm (8-16 kHz) and 1.8 mm (16-20.7 kHz).
+Assumed: 150 mM K+ inside the cell, ears 0.2 m apart, 340 m/s. Derived: all places, 150 mV, -97 mV, 0.6 ms.
+Not checked in an opened source (textbook): reflection of sound at air-fluid boundary, "seldom deaf in one ear" after central damage on one side, broader peak for loud sounds, limits of human hearing.
+Figure: peak places computed, wave shapes schematic.

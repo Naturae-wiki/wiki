@@ -72,7 +72,7 @@ Raising the ribs has two visible effects.
 
 ### Why the external intercostals raise the ribs
 
-A muscle pulls equally on both ends, so how can it lift two ribs at once? The answer is leverage, an argument that goes back to the eighteenth century. Take two parallel ribs hinged on the spine. A fibre with tension $T$ is attached at a distance $a$ from the hinge on the upper rib and at $b$ on the lower. It meets both at the same angle $\varphi$. Its turning effects are
+A muscle pulls equally on both ends, so how can it lift two ribs at once? The classical answer is leverage. Take two parallel ribs hinged on the spine. A fibre with tension $T$ is attached at a distance $a$ from the hinge on the upper rib and at $b$ on the lower. It meets both at the same angle $\varphi$. Its turning effects are
 
 $$
 M_\text{down} = T a \sin\varphi \ \ (\text{on the upper rib}), \qquad M_\text{up} = T b \sin\varphi \ \ (\text{on the lower rib}).
@@ -84,7 +84,7 @@ $$
 M = T\,(b-a)\sin\varphi .
 $$
 
-Fibres that run downwards *and forwards* have $b > a$, and the pair rises. Internal intercostals run the other way, $b < a$, and the pair sinks. If a fibre ran so that $b = a$, it would only squeeze the ribs together. The rule even explains an apparent exception. Between the cartilages near the sternum the hinge that matters is in front, so there the internal fibres, called **parasternal intercostals**, *raise* the ribs. The model is flat and rigid; in the real, curved cage the effect of a fibre also depends on the rib and on where along it the fibre lies.
+Fibres that run downwards *and forwards* have $b > a$, and the pair rises. Internal intercostals run the other way, $b < a$, and the pair sinks. If a fibre ran so that $b = a$, it would only squeeze the ribs together. The rule even explains an apparent exception. Between the cartilages near the sternum the hinge that matters is in front, so there the internal fibres, called **parasternal intercostals**, *raise* the ribs. The model, which goes back to Hamberger in 1749, is flat and rigid. In the real, curved cage the position of a fibre matters even more than its direction. The external intercostals raise the ribs best at the back of the upper spaces; towards the front and the lower ribs the effect fades, and in the lowest spaces it can reverse. The nervous system fits in with this: it drives mainly the parts that are well placed for the task.
 
 ## Who works when
 
@@ -99,7 +99,7 @@ Muscles that join in only when breathing is laboured are called **accessory**. T
 
 ## Worked example: how much volume does the dome displace?
 
-Ultrasound in 410 healthy adults gave a mean descent of the right dome, in a quiet breath, of $1.7\unit{cm}$ in women and $1.9\unit{cm}$ in men. In a deep breath it was $5.4$ and $6.6\unit{cm}$.
+A study of 410 healthy adults, who were examined sitting, measured by ultrasound a mean descent of the right dome, in a quiet breath, of $1.7\unit{cm}$ in women and $1.9\unit{cm}$ in men. In a deep breath it was $5.4$ and $6.6\unit{cm}$.
 
 Treat the floor of the chest as an ellipse $26\unit{cm}$ wide and $18\unit{cm}$ deep (assumed values). Its area is
 

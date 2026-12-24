@@ -1,5 +1,5 @@
-Sources opened: the three listed. Also read, not in references because the tool returned no licence: Oyler-Yaniv et al., Immunity 2017 (doi 10.1016/j.immuni.2017.03.011): length scale 3.5 +/- 0.2 cell diameters with 100 % consumers and 13.5 +/- 1.6 with 10 %, cell diameter 10 micrometres, diffusion-consumption formula.
-Derived: sqrt(10) = 3.2 and 11 diameters, 0.0076 and 0.051 at 10 diameters, ratio 6.7, volume ratio 57. The curves are computed by the figure script; the model is normalised to the value at 1 diameter.
-From general textbook knowledge, not found in an opened source: IL-10 restraining macrophages; TNF and IL-1 acting on vessels and in synergy; fever, C-reactive protein and marrow release as a list; G proteins and chemokines; list of cytokines using the common gamma chain; infection risk with cytokine-blocking drugs (no efficacy claim, no drug named); chemokines binding to tissue matrix. Please check these.
-Hormone and cytokine levels in the first table are the approximate values of the Wikipedia page.
-Figure: original.
+Independently checked: licences, titles, authors of the 2 papers; Wikipedia Cytokine opened (5-25 kDa, hormone comparison); Su 2017 (IL-6R on few cells, gp130, soluble receptors). Arithmetic recomputed. Figure viewed.
+Corrected: the page said loss of any single gamma-chain cytokine is much less serious. False for IL-7: defects of its receptor also cause SCID (Rochman 2009, doi 10.1038/nri2580; also gives lack of T and NK cells in X-SCID and intact development without IL-2). Not open licence, so not listed.
+Also confirmed in abstracts: six gamma-chain cytokines, X-linked gene (10.1101/cshperspect.a028449); chemokines bind glycosaminoglycans (10.1369/0022155417739864); serious infections with biological drugs in rheumatoid arthritis (meta-analysis, 10.1016/S0140-6736(14)61704-9).
+Not rechecked: Oyler-Yaniv 2017 figures 3.5 and 13.5 +/- 1.6 (only its abstract read; it does not contain them).
+Not verified in an opened source (textbook): IL-10 on macrophages, TNF/IL-1 synergy, C-reactive protein and marrow release.

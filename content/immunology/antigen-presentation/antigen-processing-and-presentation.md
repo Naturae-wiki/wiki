@@ -45,7 +45,7 @@ status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
 ---
-A T cell never sees a whole virus. It sees a scrap of one, about ten amino acids long, lying in the groove of an [MHC molecule](mhc-molecules.md). Something must have cut the protein up, carried the scrap to the right place and fitted it into the groove. That work is **antigen processing**; showing the result at the cell surface is **antigen presentation**.
+A T cell never sees a whole virus. It sees a scrap of one, usually between 8 and 25 amino acids long, lying in the groove of an [MHC molecule](mhc-molecules.md). Something must have cut the protein up, carried the scrap to the right place and fitted it into the groove. That work is **antigen processing**; showing the result at the cell surface is **antigen presentation**.
 
 Think of a customs service with two offices. One inspects samples of everything manufactured inside the country, the other samples of everything that is imported. They stamp different forms, and the forms go to different officials. Class I molecules carry the domestic samples to CD8 T cells, class II molecules carry the imports to CD4 T cells.
 
@@ -70,7 +70,7 @@ The figure leaves out the Golgi apparatus, through which newly made molecules of
 
 1. **Cutting.** Proteins that are worn out, misfolded or badly made are tagged with chains of the small protein ubiquitin and fed into the **proteasome**, a barrel with its cutting sites on the inside. Out come short peptides. Most are cut further to single amino acids and reused; a few escape.
 2. **Transport.** A pump in the membrane of the endoplasmic reticulum, called **TAP** (transporter associated with antigen processing), moves peptides from the cytosol to the inside.
-3. **Loading.** New class I molecules wait beside TAP in the **peptide loading complex**, held by chaperones, among them **tapasin**. Peptides that are too long are trimmed at their first end by enzymes called ERAP. Tapasin favours the exchange of loose peptides for tight ones.
+3. **Loading.** New class I molecules wait beside TAP in the **peptide loading complex**, held by chaperones, among them **tapasin**. Peptides that are too long are trimmed at their amino-terminal end by enzymes called ERAP. Tapasin favours the exchange of loose peptides for tight ones.
 4. **Release.** A molecule with a tightly bound peptide leaves the complex and travels to the surface.
 
 The first step can be adjusted. Under the influence of interferon gamma, a signal of infection, cells replace three cutting subunits and build the **immunoproteasome**, which yields a partly different set of peptides. Cells derived from the bone marrow carry it all the time.

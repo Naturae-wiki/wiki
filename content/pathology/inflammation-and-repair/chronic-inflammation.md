@@ -25,7 +25,7 @@ references:
     author: "M. P. Dore, G. M. Pes"
     url: "https://doi.org/10.3390/ijms25115856"
     license: "CC-BY-4.0"
-    note: "Persistent gastritis with neutrophils and mononuclear cells together, evasion of phagocytes, atrophy, intestinal metaplasia, ulcer and cancer as outcomes."
+    note: "Acute-on-chronic gastritis, persistence, evasion of phagocytosis; atrophy and intestinal metaplasia as outcomes, raised risk of ulcer and cancer."
   - title: "Anti-Inflammatory Neutrophil Functions in the Resolution of Inflammation and Tissue Repair"
     author: "W. Loh, S. Vermeren"
     url: "https://doi.org/10.3390/cells11244076"
@@ -79,7 +79,7 @@ This is positive feedback. It is useful against a microbe that hides in cells an
 
 ## Worked example: a balance of arrivals and departures
 
-Let $M$ be the number of macrophages in a piece of tissue. Monocytes arrive at a rate $I$, and each macrophage has a probability $k$ per day of leaving or dying. If they do not divide,
+Let $M$ be the number of macrophages in a piece of tissue. Monocytes arrive at a rate $I$, and macrophages leave or die at a rate $k$ per cell per day (in a short time $\dd t$, each has the probability $k\,\dd t$). If they do not divide,
 
 $$
 \frac{\dd M}{\dd t} = I - kM .
@@ -99,13 +99,13 @@ Measure cells in units of one day's arrivals, so that $I = 1$ per day, and choos
 
 ![Graph of macrophages in the tissue, in units of one day's arrivals, against time from 0 to 14 days. The solid curve, cause removed on day 3, rises to 1.55 and then halves every 1.4 days until almost nothing is left. The dashed curve, cause persists, rises and levels off at 2. The dotted curve, cause persists and exit is halved, is still rising towards 4.](../../../figures/pathology/inflammation-and-repair/macrophage-balance.svg)
 
-**Check.** If $k$ tends to 0, no cell ever leaves and $M$ grows as $It$, without a plateau. If $I = 0$ the infiltrate always disappears. A lasting infiltrate therefore needs lasting arrivals, or cells that stay for good. The model also explains why a stable picture under the microscope is not a quiet one: at the plateau cells are replaced all the time, here half of them each day. In the atherosclerotic plaque, impaired departure of macrophages is thought to be part of the problem.
+**Check.** If $k$ tends to 0, no cell ever leaves and $M$ grows as $It$, without a plateau. If $I = 0$ the infiltrate always disappears. A lasting infiltrate therefore needs lasting arrivals, or cells that stay for good. The model also explains why a stable picture under the microscope is not a quiet one: at the plateau cells are replaced all the time, here one day's arrivals equal half of the cells present. In the atherosclerotic plaque, impaired departure of macrophages is thought to be part of the problem.
 
 ## A case: the stomach and *Helicobacter pylori*
 
 This bacterium lives in the mucus of the stomach, where the acid does not easily reach it, and hinders its own destruction by phagocytes. After an acute phase, which often passes unnoticed, infection usually lasts for decades unless treated. The mucosa contains lymphocytes, plasma cells and macrophages, with neutrophils as a sign of continuing activity.
 
-All three parts of the definition are present: the infiltrate, the damage to glands, and the attempts to replace them. In some people the glands are gradually lost (**atrophy**), or are replaced by epithelium of intestinal type (**metaplasia**). A minority develop an ulcer, and a smaller minority cancer. Most have no symptoms. The same infection thus leads to different ends, depending on the strain, the host and the environment.
+All three parts of the definition are present: the infiltrate, the damage to glands, and the attempts to replace them. In some people the glands are gradually lost (**atrophy**), or are replaced by epithelium of intestinal type (**metaplasia**). The infection raises the risk of peptic ulcer and of stomach cancer, but only a minority of infected people develop either. The same infection thus leads to different ends, depending on the strain, the host and the environment.
 
 ## What it leaves behind
 

@@ -1,0 +1,6 @@
+Sources opened: Arancibia-Cárcamo 2017 (eLife, full text), Schmidt & Knösche 2019 (PLoS Comput Biol, intro, discussion, passages by keyword), Wikipedia "Nerve conduction velocity" (via WebFetch extraction). CC BY confirmed for both papers.
+Derived here: D = d/(4 Ri C); v = sqrt(D/T); 13.6-fold lower capacitance; 3.7-fold speed; optimum g = exp(-1/2) = 0.61 from the classical sqrt(ln 1/g) law (Schmidt & Knösche find an exponent nearer 0.7 than 0.5).
+Assumed: T = 0.1 ms (chosen for illustration; it makes the estimate agree with the model), circumference growth of the sheath ignored.
+Figure: own cable model with Hodgkin-Huxley squid channels at 18.5 C, node density 20 times bare axon, bared internodes without voltage-gated channels. Block at 7 internodes is a property of this model, not a clinical number.
+Not verified against a source opened: first and second pain timing (textbook), Latin origin of "saltatory", squid axon of half a millimetre (taken from the Action potential page).
+The fibre table comes from Wikipedia only.

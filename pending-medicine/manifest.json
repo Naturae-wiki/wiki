@@ -728,5 +728,335 @@
    "figures/epidemiology-and-public-health/bias-and-causation/confounding-by-severity.svg"
   ],
   "notes": "Independent check done.\nSTROBE explanation (PMC2020496): CC BY 4.0 and authors confirmed; text searched: confusion of effects, residual confounding with broad classes, matched case-control odds ratio biased towards 1, advice against choosing confounders by significance tests: agree.\nWikipedia \"Confounding\" reread: criteria and their limits, maternal age and Down syndrome, indication, colliders, randomisation agree. Its remark that differing stratum risk ratios mean confounding is wrong (effect modification) and is not used.\nRecomputed: 0.164, 0.112, 1.46; distortion 8.2/2.8 = 2.93; standardised 0.11/0.22; Mantel-Haenszel 35.2/70.4 = 0.5. Bounds (at most gamma, at most p1/p0) hold for one binary confounder and multiplicative effects, as the page assumes.\nFigure looked at: lines, points and arrows agree with the table.\nNo error found, page text unchanged.\nThe treatment table is INVENTED and labelled so.\nRemains unverified in an opened source: that Down syndrome is commoner in fourth and fifth children (Wikipedia explains the confounding, gives no figures); salt, blood pressure and stroke (illustration only); change of the odds ratio without confounding (textbook)."
+ },
+ {
+  "page": "anatomy/nervous-and-endocrine-systems/endocrine-gland-anatomy",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/anatomy/nervous-and-endocrine-systems/endocrine-gland-anatomy.md",
+   "figures/anatomy/nervous-and-endocrine-systems/endocrine-gland-map.py",
+   "figures/anatomy/nervous-and-endocrine-systems/endocrine-gland-map.svg"
+  ],
+  "notes": "Independent check (second reader). No factual error found; page unchanged.\nChecked in opened sources: pituitary origin, hormones, supraoptic/paraventricular nuclei (Szeliga 2021); pineal 150 mg, soybean, 214/346 = 62 % on CT, mean age 58.7 (Tan 2018); parathyroids 7005 people, 81.4 %, 15.9 % ectopic, third pouch and thymus (Taterra 2019); zones, cords, aldosterone, DHEA (Pihlajoki 2015); islets 2 %, beta 60-75 %, alpha 20-30 %, 15-20 % of flow (PMC9452644, not listed: licence not checked). Wikipedia Thyroid and Adrenal gland: sizes, vessels, pyramidal lobe 18.3-44.6 %, up to 60 arteries, veins, 80 % fasciculata.\nTitles, authors and CC BY 4.0 licences of the four papers confirmed by tool.\nRecomputed: 3.0e6 follicles, 3750 cm2, 41 cm2, factor 91. Assumed: half the gland is follicle, all 0.2 mm wide.\nFigure viewed: sides, labels and zone order correct.\nNot separately sourced (textbook): sella turcica, portal vessels, pea size, islet blood to the portal vein, Leydig cells, theca/granulosa, corpus luteum, pituitary larger in women."
+ },
+ {
+  "page": "physiology/endocrine-physiology/hormone-signalling",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/physiology/endocrine-physiology/hormone-signalling.md",
+   "figures/physiology/endocrine-physiology/hormone-signalling.py",
+   "figures/physiology/endocrine-physiology/hormone-signalling.svg"
+  ],
+  "notes": "Independent check. Opened: Wikipedia Thyroid (T4 80-90 % of output; free 0.03 % T4, 0.3 % T3), Bergman 2022 full text (first pass about half in dogs, 22-77 %; 10-80 % in European American adults without diabetes), Ren & Zhu 2022 and Pihlajoki 2015 (full text, searched for the claims used). DOIs and CC BY 4.0 confirmed for the three papers. Wikipedia Hormone was NOT reopened in this check.\nRecomputed: 10,000 min = 6.9 d; 1000 min = 16.7 h; steady state fH = S/Q; half-life ln2 V/(fQ).\nChanged: granules \"empty all at once\" removed (overstated); the 10-80 % group described.\nAssumed: 3 min half-life of an invented hormone; same V and Q for all; constant f. Real T4 and T3 half-lives are not given.\nNot sourced (textbook): circulation about a minute, Starling 1905, steroid inactivation in the liver, peptide breakdown in liver and kidney, T3 more active than T4, time scales of the two kinds of action.\nFigure viewed: correct, no clipping."
+ },
+ {
+  "page": "physiology/cardiovascular-physiology/cardiac-conduction-and-pacemaking",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/physiology/cardiovascular-physiology/cardiac-conduction-and-pacemaking.md",
+   "figures/physiology/cardiovascular-physiology/cardiac-pacemaking.py",
+   "figures/physiology/cardiovascular-physiology/cardiac-pacemaking.svg"
+  ],
+  "notes": "Independently checked: licences, titles and authors of the 3 references; full texts opened. Confirmed: 30-70 pF, no I_K1, coupled clocks (Vinogradova); insulation, moderator band, single crossing, three fascicles (Anderson, Sanchez-Quintana). All arithmetic recomputed. Figure viewed.\nSpeeds and AV delay 60-80 ms come from PMC13727475 (doi 10.3389/fcvm.2026.1872859), a computer model; AV node, His and ventricular ranges are cited there, branch values (1.9-3.0) are model inputs. HCN4 review PMC8191466 confirms autonomic action and the debate about I_f. Neither licence could be confirmed, so neither is listed.\nChanged: wave leaves the branches \"mainly\" at their ends.\nIllustrative, not sourced: -60/-65/-40 mV, 0.30 s, slopes, path lengths.\nNot verified in an opened source (textbook): Purkinje cells slower than the junction; AV node filtering fast atrial impulses."
+ },
+ {
+  "page": "physiology/cardiovascular-physiology/cardiac-cycle",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/physiology/cardiovascular-physiology/cardiac-cycle.md",
+   "figures/physiology/cardiovascular-physiology/cardiac-cycle.py",
+   "figures/physiology/cardiovascular-physiology/cardiac-cycle.svg"
+  ],
+  "notes": "Second-agent check. The four papers were opened as PMC full text (searched for the claims used); authors, titles, CC BY 4.0 confirmed. Wikipedia page not reopened.\nConfirmed: IVCT 36/34, ET 293/281, IVRT 92/94 ms (women/men), by age 78 and 106-109, n = 974, mean rate about 65/min (Biering-Sorensen); LVEDV 138, LVESV 48, EF 0.65, elastance 2.23 (Warriner); loop area = stroke work (Walley); pump/reservoir/conduit (Inoue).\nChanged: elastance \"2 to 3\" corrected to the pooled mean 2.2, with a remark that the model's 2.84 is higher; remark on the heart rate of the people measured; atrial share now 19 % at about 25 and 37 % at about 70 years (Pearson 1991, doi 10.1016/0002-8703(91)90201-r, abstract; not listed, licence unknown).\nRecomputed: 418, 382, 82 ms; 1.2 J, 1.5 W; ESV 47.8 mL; script rerun gives the same figure.\nFigure: own lumped model fitted to EDV, ESV and time intervals; its pressure targets (aortic 120/78, atrial 4-11 mmHg) are textbook-type assumptions.\nNot sourced: shortening of systole at high rate, heart sounds (first agent read PMC12611515), near-simultaneity of the right side. Undisputed textbook statements."
+ },
+ {
+  "page": "anatomy/cardiorespiratory-system/respiratory-muscles-and-thoracic-wall",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/anatomy/cardiorespiratory-system/respiratory-muscles-and-thoracic-wall.md",
+   "figures/anatomy/cardiorespiratory-system/respiratory-pump.py",
+   "figures/anatomy/cardiorespiratory-system/respiratory-pump.svg"
+  ],
+  "notes": "Independent check (second reader).\nCorrected: the lever (Hamberger) model was given too much weight. De Troyer 2005 (doi 10.1152/physrev.00007.2004) and 1999 (doi 10.1111/j.1469-7793.1999.0283r.x), abstracts only, not listed: position in the cage matters more than fibre direction, and the external intercostals' effect fades and reverses in the lowest spaces; now stated. Hamberger 1749 confirmed there. Study posture (sitting) added to the ultrasound data.\nChecked: Wikipedia Thoracic diaphragm (openings T8/T10/T12, crura, C3-C5, hernia 0.8-5 per 10 000, left side); PMC7983192 (410 adults, right dome 1.7/1.9 and 5.4/6.6 cm); PMC10235454 (one recording, 0.54 L with 1.7 cm); Zhang 2016, CC BY 4.0 confirmed (pump and bucket handle, muscle roles). The two ultrasound papers are not listed: licence not checked.\nRecomputed: 368 cm2, 0.66 L, 318 cm2, 14 %. Assumed: ellipse 26 x 18 cm.\nFigure viewed: correct, b > a for the external fibre.\nNot separately sourced (textbook): vessels and nerve under the rib and needle over the upper edge, innermost intercostals, zone of apposition detail, cord injury level, embryonic descent, effect of lying down. Wikipedia \"Muscles of respiration\" not reopened."
+ },
+ {
+  "page": "physiology/respiratory-physiology/mechanics-of-breathing",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/physiology/respiratory-physiology/mechanics-of-breathing.md",
+   "figures/physiology/respiratory-physiology/breathing-mechanics.py",
+   "figures/physiology/respiratory-physiology/breathing-mechanics.svg"
+  ],
+  "notes": "Independent check. Searched in full text: Knudsen & Ochs 2018 (surfactant 90 % lipid, 10 % protein; surface tension, fibres and lung volume; shared walls), Dietl & Frick 2021 (surfactant, distress syndrome), Rauseo 2018 (lung and chest wall compliance, oesophageal pressure). DOIs and CC BY 4.0 confirmed. Rauseo's patients were anaesthetised: used for definitions only.\nAlso seen, not listed: PMC1297597 (FRC raised in emphysema, flow limitation); Azarian 1993, abstract, PMID 8491307 (30 healthy awake people: C_rs = 3.56 x height - 4.86 L/kPa, i.e. about 0.12 L/cmH2O at 1.70 m, close to the page's 0.1); PMC8284184 (pleural pressure higher in dependent lung).\nRecomputed: 14.3 cmH2O; 0.0245 N/m; 5 % and 9 % left; resistive 0.386, elastic 1.25 cmH2O L; 0.16 J; 0.04 W; both points of the worked breath.\nNo text changed.\nAssumed, no source found: C_L = C_w = 0.2 L/cmH2O separately, pleural -5 cmH2O at rest, R = 2 cmH2O s/L, water 0.070 N/m at 37 C, 15 breaths/min, FRC 2.7 L. Breathing patterns with stiff lungs or narrow airways: textbook.\nFigure viewed: agrees with the text; pressure-volume curves are schematic."
+ },
+ {
+  "page": "immunology/antigen-presentation/antigen-processing-and-presentation",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/immunology/antigen-presentation/antigen-processing-and-presentation.md",
+   "figures/immunology/antigen-presentation/class-i-and-class-ii-pathways.py",
+   "figures/immunology/antigen-presentation/class-i-and-class-ii-pathways.svg"
+  ],
+  "notes": "Independently checked: licences, titles, authors of the 6 papers; key claims searched in their full texts. Confirmed: ERAP amino-terminal trimming, CLIP, cathepsins, immunoproteasome, CMV US2/US3/US6/US11, HIV Nef. Princiotta 2003 abstract (doi 10.1016/s1074-7613(03)00051-7, not open) confirms 4e6 proteins/min, 8e5 proteasomes x 2.5/min, 500-3000. Arithmetic recomputed. Figure viewed.\nB cell uptake through its receptor and class II display of cytosolic proteins via autophagy: confirmed in PMC11319164 (licence not confirmed, not listed).\nChanged: peptide length in the opening (8-25; it said about ten); \"amino-terminal end\".\nAssumed: 5 % and 10 %.\nNot rechecked: Wikipedia \"Dendritic cell\"; \"1 to 10 complexes\" (Lo and Weiss, writer's reading). Not verified in an opened source (textbook): time for loading and transport; most proteasome products end as amino acids."
+ },
+ {
+  "page": "immunology/adaptive-immunity/vdj-recombination",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/immunology/adaptive-immunity/vdj-recombination.md",
+   "figures/immunology/adaptive-immunity/vdj-recombination-steps.py",
+   "figures/immunology/adaptive-immunity/vdj-recombination-steps.svg"
+  ],
+  "notes": "Second-agent check. The three papers opened as PMC full text (searched for the claims used), Wikipedia page read; authors, titles, licences confirmed.\nConfirmed: 12/23 rule, nick, hairpin, blunt signal ends, precise signal joint, inversion at kappa, non-replicating circles, TREC/KREC, RAG2 degraded outside G1 (Smith); seven loci, accessibility (Chaumeil); 1e15, >1e20, lower bound 2.5e7, 30 % as an upper bound for dual alpha, public clones (Zarnitsyna); 44 V, 27 D, 6 J, D-J first, Artemis, P/N, TdT, Nobel 1987 (Wikipedia; other lists differ slightly).\nAlso read, not listed (licence not returned): Koralov 2005, 10.1084/jem.20041577 (V and J of the heavy locus both carry 23 spacers; direct VH-JH joining occurs, but rarely); Min 2023, 10.3389/fimmu.2023.1155380 (receptor editing, partial RAG deficiency); Shi 2020, 10.3389/fgene.2020.524413 (unequal J use).\nChanged: \"V cannot join directly to J\" to \"hardly ever\".\nRecomputed: 7128, 2.9e7, 4^12, 5/9, 3/5, 1/9. Assumed: 3 or 6 letters per joint, random frame, second allele used only after failure.\nNot sourced: 20,000 human genes, proliferation after the first chain, strict exclusion of heavy and beta chains, other enzyme for class switching. Textbook statements.\nFigure checked, schematic."
+ },
+ {
+  "page": "immunology/adaptive-immunity/t-cell-receptor",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/immunology/adaptive-immunity/t-cell-receptor.md",
+   "figures/immunology/adaptive-immunity/tcr-complex-and-proofreading.py",
+   "figures/immunology/adaptive-immunity/tcr-complex-and-proofreading.svg"
+  ],
+  "notes": "Independent check (second reader).\nCorrected: \"infected liver cell, which has no CD80 or CD86\" softened to \"normally little or none\" (CD80 expression is reported in the liver in chronic hepatitis C, abstract of doi 10.3109/08923979809031510); limit of serial triggering now attributed to \"some models\".\nChecked in full texts: eight-chain complex, ITAMs (Natarajan 2018); three signals, anergy, memory cells, CTLA-4 affinity, death of mice at 2-3 weeks (Ciesielska-Figlon 2024); both CC BY 4.0, titles and authors confirmed. Pettmann 2021 (doi 10.7554/eLife.67092): 2.8 s, 2.67 steps, imperfect discrimination. Lo and Weiss 2021 (doi 10.3389/fimmu.2021.673196): self-peptide survival signals, force and catch bonds. Neither listed: no licence returned.\nToxicity of checkpoint inhibitors: abstract of doi 10.3322/caac.21596 only confirms a toxicity profile that follows from the mechanism.\nRecomputed: 0.75, 0.125, 0.00075, 0.39; factor 1000; ten ITAMs. Assumed: kp = 1 per second, N = 3.\nFigure viewed: correct, schematic; Lck not drawn.\nNot verified: serial triggering, high-affinity IL-2 receptor (textbook). Wikipedia article not reopened (95 % alpha-beta, affinity range)."
+ },
+ {
+  "page": "immunology/innate-immunity/pattern-recognition-receptors",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/immunology/innate-immunity/pattern-recognition-receptors.md",
+   "figures/immunology/innate-immunity/pattern-recognition-receptor-map.py",
+   "figures/immunology/innate-immunity/pattern-recognition-receptor-map.svg"
+  ],
+  "notes": "Independent check. Searched in full text: Wicherska-Pawlowska 2021, Oh & Lee 2014, Cheok 2022, and Kelley 2019 (added). Licences confirmed: CC BY 4.0, Oh & Lee CC BY 3.0. They support receptor positions and ligands, MD-2, TRIF/MyD88, MAVS, cGAS-STING, HCV and TRIF, altered lipopolysaccharide, TLR10 uncertain.\nAdded from Kelley: the two-signal model is now sourced (it was flagged), pores in pyroptosis, and that human monocytes do not need the second signal.\nChanged: \"ligands proved to be contaminated\" softened, after two reviews by Tsan & Gao (abstracts, PMID 15178705, 17621541).\nH. pylori flagellin and TLR5: Wicherska gives evasion, Cheok activation; the text says reports differ.\nRecomputed: 10,000 and 100 false alarms, 0.81, 6.1e-8. The probabilities are invented.\nKelley links NLRP3 to cryopyrin-associated periodic syndromes; that they are inherited fevers is textbook.\nNot sourced: MDA5 and long RNA, horseshoe shape, inherited defects and infections, sepsis, IKK step.\nFigure viewed: correct; main outputs only (cGAS also gives some NF-kB)."
+ },
+ {
+  "page": "immunology/innate-immunity/cytokines",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/immunology/innate-immunity/cytokines.md",
+   "figures/immunology/innate-immunity/cytokine-range.py",
+   "figures/immunology/innate-immunity/cytokine-range.svg"
+  ],
+  "notes": "Independently checked: licences, titles, authors of the 2 papers; Wikipedia Cytokine opened (5-25 kDa, hormone comparison); Su 2017 (IL-6R on few cells, gp130, soluble receptors). Arithmetic recomputed. Figure viewed.\nCorrected: the page said loss of any single gamma-chain cytokine is much less serious. False for IL-7: defects of its receptor also cause SCID (Rochman 2009, doi 10.1038/nri2580; also gives lack of T and NK cells in X-SCID and intact development without IL-2). Not open licence, so not listed.\nAlso confirmed in abstracts: six gamma-chain cytokines, X-linked gene (10.1101/cshperspect.a028449); chemokines bind glycosaminoglycans (10.1369/0022155417739864); serious infections with biological drugs in rheumatoid arthritis (meta-analysis, 10.1016/S0140-6736(14)61704-9).\nNot rechecked: Oyler-Yaniv 2017 figures 3.5 and 13.5 +/- 1.6 (only its abstract read; it does not contain them).\nNot verified in an opened source (textbook): IL-10 on macrophages, TNF/IL-1 synergy, C-reactive protein and marrow release."
+ },
+ {
+  "page": "immunology/innate-immunity/natural-killer-cells",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/immunology/innate-immunity/natural-killer-cells.md",
+   "figures/immunology/innate-immunity/nk-cell-balance.py",
+   "figures/immunology/innate-immunity/nk-cell-balance.svg"
+  ],
+  "notes": "Second-agent check. Both papers opened as PMC full text (searched for the claims used), Wikipedia page read; authors, titles, licences confirmed.\nConfirmed: receptors and ligands, KIR and HLA on chromosomes 19 and 6, ITIM and phosphatases, education models, herpesviruses in NK deficiency, HCMV tactics, NKG2C expansion, 5-20 % of lymphocytes, 70 % of uterine leukocytes.\nAlso read, not listed (licence not returned): Karre 1986, 10.1038/319675a0 (abstract); Prager 2019, 10.1084/jem.20181454 (19 +/- 9 and 65 +/- 31 min; granzyme first, death receptors for the last kill).\nChanged: HIV sentence was out of date. Most primary strains lower HLA-C (Apps 2016, 10.1016/j.chom.2016.04.005) and some HLA-E (van Stigt Thans 2019, 10.1128/JVI.00719-19), abstracts, not listed. \"Most cells killed a few targets\" removed, not found in Prager. Red-cell explanation marked as the usual one. Figure: receptors now touch the cells.\nRecomputed: net scores, 60 % and 20 % losses, 0.1-0.4 x 10^9/L. Scores are invented.\nNot verified: that red cells are spared because they lack activating ligands (low class I on erythrocytes only seen in a mouse paper, 10.1073/pnas.0308304101, abstract); interferon gamma raising MHC; antibody drugs acting partly through CD16 in people."
+ },
+ {
+  "page": "neuroscience/neurons-and-synapses/synaptic-transmission",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/neuroscience/neurons-and-synapses/synaptic-transmission.md",
+   "figures/neuroscience/neurons-and-synapses/synaptic-transmission.py",
+   "figures/neuroscience/neurons-and-synapses/synaptic-transmission.svg"
+  ],
+  "notes": "Independent check (second reader). No factual error found in the text; in the figure, badge 2 was moved clear of the calcium label.\nChecked in Mochida 2021 (full text; CC BY 4.0, title and author confirmed): 18 % against 2 % of synaptic profiles with pits at 5 ms, fusion within 5 ms, delay below 1 ms, SNAREs, synaptotagmin.\nRecomputed: binomial values for p = 0.3 and 0.6 (also in the figure), failures 0.168 and 0.010 (ratio 16.4), SD 0.20 mV, -ln P(0) = 1.78, diffusion 0.67 microseconds over 20 nm and 0.67 s over 20 micrometres.\nAssumed and labelled: n = 5, p, q = 0.2 mV, D = 3e-10 m2/s in the cleft (no source; the conclusion holds for D ten times smaller).\nFigure viewed: order of steps, arrows and numbers correct.\nNot verified against a source: \"low initial p tends to facilitate, high p to depress\", little release without external calcium, electrical synapses not changing sign, calcium 1.2 mmol/L and 100 nmol/L (same values as another wiki page), Katz and Fatt history. All textbook statements. Wikipedia \"Chemical synapse\" was not reopened in this check (cleft widths, 3.5 nm gap, alpha-2 autoreceptors)."
+ },
+ {
+  "page": "neuroscience/neurons-and-synapses/neurotransmitters-and-receptors",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/neuroscience/neurons-and-synapses/neurotransmitters-and-receptors.md",
+   "figures/neuroscience/neurons-and-synapses/neurotransmitters-and-receptors.py",
+   "figures/neuroscience/neurons-and-synapses/neurotransmitters-and-receptors.svg"
+  ],
+  "notes": "Independent check. Opened: Wikipedia Neurotransmitter (criteria, Loewi 1921, receptor table, nuclei, 90 % of serotonin in gut, drug mechanisms). Searched in full text: Karsan 2025 (glutamate receptors), Hudson & Grau 2022 (GABA receptors, KCC2, NKCC1, benzodiazepines); DOIs and CC BY 4.0 confirmed.\nAlso read, licence not confirmed, not listed: Kilb 2021 (PMC8651619): GABA excites when its reversal potential is above threshold for steady conductances; shunting inhibits below it; timing and location change this. Moncrieff 2023 (PMC10618090), umbrella review on serotonin and depression: no consistent evidence.\nChanged: the threshold rule is now \"to a first approximation\", shunting and timing added; 15 mmol/L called the turning point; depression sentence reworded to match the review.\nRecomputed: -0.5, -76, -66, -48, -95 mV; 15.3 mmol/L.\nAssumed: chloride concentrations are illustrative. Bicarbonate flow is not mentioned.\nNot sourced: glutamate uptake by astrocytes, time scale of metabotropic responses, co-release with a peptide, muscarinic slowing of the heart (textbook). Drug sentences state mechanism only.\nFigure viewed: correct."
+ },
+ {
+  "page": "neuroscience/neurons-and-synapses/synaptic-integration",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/neuroscience/neurons-and-synapses/synaptic-integration.md",
+   "figures/neuroscience/neurons-and-synapses/synaptic-integration.py",
+   "figures/neuroscience/neurons-and-synapses/synaptic-integration.svg"
+  ],
+  "notes": "Independently checked: licences, titles, authors of the 2 papers; full texts searched. All worked numbers recomputed and agree. Figure viewed.\nCorrected: \"always smaller than the linear sum\" is, in Li 2014, a result of the realistic neuron model; the rat CA1 recordings confirm the product rule. The coefficient depends on input place and time; now stated.\nCorrected: the on-path/off-path statement is limited to passive trees. Gidon and Segev 2012 (doi 10.1016/j.neuron.2012.05.015, abstract read, not open licence) find distal off-path inhibition more effective against excitable dendritic hotspots.\nIllustrative: conductances, 200 pF, a = 4 mV, d, R_m, R_i.\nNot rechecked: Wikipedia \"Chemical synapse\". Not verified in a dedicated source: greater loss of brief EPSPs (follows from cable theory)."
+ },
+ {
+  "page": "neuroscience/sensory-systems/sensory-transduction",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/neuroscience/sensory-systems/sensory-transduction.md",
+   "figures/neuroscience/sensory-systems/sensory-transduction.py",
+   "figures/neuroscience/sensory-systems/sensory-transduction.svg"
+  ],
+  "notes": "Second-agent check. The three papers opened as PMC full text (searched for the claims used), Wikipedia \"Mechanoreceptor\" read; authors, titles, licences confirmed.\nConfirmed: PIEZO2 faults with selective touch loss and poorer proprioception, doubt about human Ruffini endings (Cobo); 40 microseconds, direction of deflection, K+ as main carrier (Qiu); Na+/Ca2+ dark current, cascade, hyperpolarisation, less glutamate, amplification in the cascade (Michalakis); adaptation, field sizes, 50 and 250 Hz, frequency coding (Wikipedia).\nChanged: the 40 microseconds were measured in the bullfrog, now stated.\nRecomputed: table (0, 67, 126, 258 per second), intervals 6 to 14 ms, gain 0.013 at 1 Hz and 0.95 at 250 Hz; script rerun gives the same figure.\nAssumed and labelled: threshold 15 mV, tau 10 ms, refractory time 1 ms, receptor potentials, tau_a 2 ms. Decay times 60 and 12 ms are in the figure script only. The filter explains the low-frequency cut, not the fall above the optimum. The off response is drawn positive, a simplification.\nNot sourced: light seen on pressing the closed eye; pattern coding in taste, smell and texture. Textbook statements."
+ },
+ {
+  "page": "neuroscience/motor-systems/neuromuscular-junction",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/neuroscience/motor-systems/neuromuscular-junction.md",
+   "figures/neuroscience/motor-systems/neuromuscular-junction.py",
+   "figures/neuroscience/motor-systems/neuromuscular-junction.svg"
+  ],
+  "notes": "Independent check (second reader).\nCorrected: safety factor now says that estimates differ (3-5 for adult mammals in Wood and Slater 2001, doi 10.1016/s0301-0082(00)00055-1, abstract, not listed); the -50 mV muscle threshold is now labelled as a round assumed value, since Slater gives -50 mV for the opening of calcium channels, not for muscle.\nChecked in Slater 2017 (full text; CC BY 4.0, title and author confirmed): boutons 1-5 um, 50 nm vesicles, cleft 50-100 nm, 10 000 receptors per um2, folds 1 um, 8-fold in people, 20-30 quanta (mice 50-100), safety factor 2 (rodents 4), channels open 1 ms, rest -75 mV, EPP 35 mV, over 30 genes. In doi 10.3389/fnmol.2020.610964 (not listed): half of LEMS with a tumour, botulinum toxin and SNAREs.\nRecomputed: 0.25 um, 1.7 mmol/L, failures 0.3, 47, 95, 11 %, n0 = 28.6, 14.3 quanta, 1.75.\nAssumed: safety factor 2 at m = 25, half the receptors = half the quantal effect, 30 % fall, Poisson release, reversal near 0 mV.\nFigure viewed: correct.\nNot verified: about 2000 channels per quantum, delay 0.5-0.8 ms, lower ACh and miniature-potential values (Wikipedia, not reopened); release less variable than Poisson; muscarinic effect on the heart; no inhibitory junctions in vertebrates (textbook)."
+ },
+ {
+  "page": "anatomy/nervous-and-endocrine-systems/spinal-cord-anatomy",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/anatomy/nervous-and-endocrine-systems/spinal-cord-anatomy.md",
+   "figures/anatomy/nervous-and-endocrine-systems/spinal-cord-anatomy.py",
+   "figures/anatomy/nervous-and-endocrine-systems/spinal-cord-anatomy.svg"
+  ],
+  "notes": "Independent check. Read in full: Frostell 2016 and Nakashima 2021 (CC BY 4.0 confirmed). Opened: Wikipedia Spinal cord (45 and 43 cm, end at L1-L2, dural sac S2, filum to coccyx, tract crossings, epidural space). 42 cm in women is from Nakashima, citing a cadaver study.\nRecomputed from Frostell's tables, factor 1.29: all five rows of the vertebra table; root drops 2.8, 6.4, 17.3, 36.6 % (1.3, 2.9, 7.8, 16 cm); areas 77, 41, 55 mm2. Nakashima's percentages agree with the paper.\nChanged: added that a \"vertebra\" in the tables includes half of each neighbouring disc.\nLimits: C1 and C2 lengths are approximate in the source; the coccygeal segment is not in the tables; root length is vertical drop only.\nArtery of Adamkiewicz: Wikipedia says usually L1-L2, range T9-L5; the page says lower thoracic or upper lumbar and stresses variation.\nEnlargements: Wikipedia names vertebral levels; the segments on the page (C4-T1, L2-S3) are textbook values.\nCord end at birth: sources disagree, left qualitative.\nNot sourced: denticulate ligaments being pia, lateral horn levels, epidural space of the skull.\nFigure viewed: correct."
+ },
+ {
+  "page": "pathology/inflammation-and-repair/acute-inflammation",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/pathology/inflammation-and-repair/acute-inflammation.md",
+   "figures/pathology/inflammation-and-repair/inflamed-vessel.py",
+   "figures/pathology/inflammation-and-repair/inflamed-vessel.svg"
+  ],
+  "notes": "Independently checked: licences, titles, authors of the papers; Wikipedia Inflammation opened (onset, signs, Celsus, outcomes, lipoxins and resolvins). Confirmed in full texts: histamine and VE-cadherin, exudate (Hellenthal); IL-10, TGF-beta after uptake of dying neutrophils, bystander damage (Loh); neutrophils then monocytes (Ziegon). Added Hennigs 2021 (CC BY 4.0): postcapillary venules as main site of leukocyte exit. Arithmetic recomputed. Figure viewed.\nChanged: with intact wall and unchanged pressure filtration stays at its resting value (\"nothing happens\" was wrong, the table gives 1.95 mmHg).\nIllustrative: all pressures, sigma, tripling of L.\nNot verified in an opened source (textbook): leakage mainly in venules, transudate definition, sunburn and sprain as sterile examples, 40-fold exceeding lymph drainage (worded as likely)."
+ },
+ {
+  "page": "pathology/cell-injury/apoptosis",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/pathology/cell-injury/apoptosis.md",
+   "figures/pathology/cell-injury/apoptosis-pathways.py",
+   "figures/pathology/cell-injury/apoptosis-pathways.svg"
+  ],
+  "notes": "Second-agent check. Both papers opened as PMC full text (searched for the claims used), Wikipedia page read (first 100,000 of 120,000 characters); authors, titles, licences confirmed.\nConfirmed: caspases 8, 9 / 3, 6, 7, apoptosome, Smac and IAPs, BID, granzyme B, p53, caspase-independent death, ATP loss turning apoptosis into necrosis (Mustafa); 1-2 x 10^11 neutrophils a day, constant count, flippase and scramblase, IL-10 and TGF-beta, secondary necrosis (Loh); 50-70 billion a day, viral inhibitors, digits, name (Wikipedia).\nThe inhibitor of the DNase as caspase target: Nagata 2000, 10.1006/excr.2000.4834 (abstract, not listed).\nChanged: \"most of them die by apoptosis\" now follows Loh (ageing neutrophils are programmed to do so) and the rate per second is conditional on it; Greek word means falling of petals or leaves.\nRecomputed: 1.16e6 cells/s, 1 in 1200, 63 %. The 1 %/day and 2 h are assumptions. The quoted total is lower than neutrophil production alone; the page says so.\nNot sourced: non-lethal roles of caspases; share of neutrophils dying by apoptosis. Figure checked; simplified (no IAP/SMAC, no p53)."
+ },
+ {
+  "page": "pathology/neoplasia/benign-and-malignant-tumours",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/pathology/neoplasia/benign-and-malignant-tumours.md",
+   "figures/pathology/neoplasia/benign-versus-malignant.py",
+   "figures/pathology/neoplasia/benign-versus-malignant.svg"
+  ],
+  "notes": "Independent check (second reader). No factual error found; page unchanged.\nChecked in Satala 2026 (full text): spindle-cell leiomyosarcoma needs two or more of moderate to severe atypia, tumour cell necrosis, 10 or more mitoses per 10 fields; one feature alone gives mitotically active leiomyoma or leiomyoma with bizarre nuclei; uncertain malignant potential; benign metastasising and intravenous leiomyoma. Wronski 2021 (full text): laminin, collagen IV, metalloproteinases. Both CC BY 4.0, titles and authors confirmed.\nAdenoma-carcinoma sequence as one of three routes to colorectal cancer: abstract of doi 10.1038/s41575-019-0189-8, not listed.\nRecomputed: 0.55, 0.79, ratio 1.44, for spheres. Cases A-D are invented and classify correctly by the criteria.\nFigure viewed: correct, schematic.\nNot verified in this check: Wikipedia \"Anaplasia\" not reopened (nucleus to cytoplasm 1:4 to 1:6); basal cell carcinoma rarely metastasising (first writer read an abstract, doi 10.3892/ol.2019.10070); general statements on growth rate, capsules, fibroids without a true capsule, \"a few tenths of a millimetre\", routes of spread (textbook)."
+ },
+ {
+  "page": "pathology/inflammation-and-repair/chronic-inflammation",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/pathology/inflammation-and-repair/chronic-inflammation.md",
+   "figures/pathology/inflammation-and-repair/macrophage-balance.py",
+   "figures/pathology/inflammation-and-repair/macrophage-balance.svg"
+  ],
+  "notes": "Independent check. Opened: Wikipedia Inflammation (cells, table, silica, 15-25 % of cancers as of 2012). Searched in full text: Ziegon 2021, Marshall 2018, Loh 2022; Dore 2024 (abstract and full text). DOIs and CC BY 4.0 confirmed.\nChanged: k is now a rate, not a \"probability per day\"; the turnover phrase follows; H. pylori outcomes reworded (\"most have no symptoms\" removed, no source found); note on Dore corrected, since it does not list the cell types.\nAlso seen, abstracts, not listed: Malfertheiner 2023 (PMID 37081005: persists for life if untreated; ulcer, cancer), Dixon 1994 (PMID 8047828: acute neutrophilic, then active chronic gastritis; atrophy, metaplasia), Weiss 2019 (PMID 30401705: anaemia of inflammation). PMC4585135: macrophages multiply locally, also in plaques.\nRecomputed: 1.55, 1.39 d, 0.047, plateaus 2 and 4. k = 0.5 per day is illustrative, not a measurement.\nNot sourced: \"minority\" with ulcer or cancer (undisputed), acute phase often unnoticed, IL-4 as repair signal, weight loss through cytokines, cirrhosis.\nFigure viewed: correct."
+ },
+ {
+  "page": "pathology/neoplasia/hallmarks-of-cancer",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/pathology/neoplasia/hallmarks-of-cancer.md",
+   "figures/pathology/neoplasia/hallmarks-and-division-limit.py",
+   "figures/pathology/neoplasia/hallmarks-and-division-limit.svg"
+  ],
+  "notes": "Independently checked: licences, titles, authors; Wikipedia page opened (6 in 2000, 8 plus 2 in 2011, Lazebnik 2010, telomerase about 85 %); de Bardet (50-60 divisions, almost 90 % telomerase); Salva de Torres (later additions, glycolysis, VEGF). Table recomputed: 30, 44, 62, 114, 217. Figure viewed.\nChanged: Wikipedia gives 60-70 divisions, now mentioned. Added Hennigs 2021 (CC BY 4.0) for irregular tumour vessels with gaps and hypoxia.\nHanahan and Weinberg papers not opened (not open licence). Wikipedia mentions a 2026 update, not described here.\nAssumed: synchronous division, constant loss.\nNot verified in an opened source (textbook): oxygen diffusion \"a fraction of a millimetre\" (an abstract confirms only that it is limited, doi 10.1089/ars.2013.5759); placenta, wounds, lymphocytes as normal examples; RAS switching itself off.\nGrouping in three boxes is the writer's."
+ },
+ {
+  "page": "pathology/cell-injury/ischaemic-and-reperfusion-injury",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/pathology/cell-injury/ischaemic-and-reperfusion-injury.md",
+   "figures/pathology/cell-injury/ischaemia-reperfusion-chain.py",
+   "figures/pathology/cell-injury/ischaemia-reperfusion-chain.svg"
+  ],
+  "notes": "Second-agent check. The papers were opened as PMC full text (searched for the claims used); authors, titles, CC BY 4.0 confirmed. Wikipedia page not reopened.\nConfirmed: succinate and reverse electron transport, pore, xanthine oxidase, less nitric oxide, adhesion molecules (Soares); Na/H exchanger, reversed Na/Ca exchanger, acid washout (Gazmuri); no-reflow, plugs of red cells and neutrophils (Annibali).\nAdded reference: Yingzhong 2016, meta-analysis, five trials, 1359 people: ciclosporin did not reduce deaths or adverse events. The sentence on trials now follows it.\nConditioning in people \"mostly disappointing\": two meta-analyses, abstracts only, not listed: Borracci 2021, 10.1080/00015385.2020.1766259, and Chen 2020, 10.31083/j.rcm.2020.01.10, no significant effect on clinical outcomes. A 2026 one (10.7759/cureus.109487) reports modest gains in some outcomes.\nViolent contraction with calcium overload: Pittas 2018, 10.2174/1381612825666181120155953 (abstract).\nRecomputed: 50 and about 1640 nmol/L, ratio 33 = 15.6 x 2.1. Ca_o 1.2 and the ischaemic values are assumed.\nNot sourced: order of tolerance of brain, heart and skeletal muscle (no times given); resting calcium value; washout of contents. Textbook statements.\nFigure checked. No treatment is recommended."
+ },
+ {
+  "page": "epidemiology-and-public-health/study-designs/cohort-studies",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/epidemiology-and-public-health/study-designs/cohort-studies.md",
+   "figures/epidemiology-and-public-health/study-designs/cohort-losses.py",
+   "figures/epidemiology-and-public-health/study-designs/cohort-losses.svg"
+  ],
+  "notes": "Independent check (second reader).\nCorrected: the semiconductor ratio 1.00 compares chip-fabrication workers with office or assembly colleagues, not all workers with \"other workers\"; the page now says so and notes that the two comparisons ask different questions.\nChecked in full texts: STROBE explanation 2007 (open and closed cohorts; CD4 64 against 123 in programmes without active follow-up) and Kim 2022 (0.87, 0.82-0.92; 1.00, 0.93-1.07; healthy worker effect). Both CC BY 4.0, titles and authors confirmed.\nImmortal time: definition agrees with the abstract of Suissa 2008 (doi 10.1093/aje/kwm324), not listed.\nRecomputed: RR 2.67, IRR 2.76, difference 4.16 per 1000 person-years, complete-case RR 2.74, extremes 7.11 and 0.62, 200/3000 = 6.7 per 100.\nInvented: both numerical cohorts. Assumed: cases and losses leave halfway on average.\nFigure viewed: bars and ratios correct.\nNot verified: the CDC page could not be reopened (host blocked here), so the 2004 outbreak, Framingham and Nurses' Health Study details rest on the first writer's reading. \"Compare losses with cases\" is the page's own conclusion from the example."
+ },
+ {
+  "page": "epidemiology-and-public-health/bias-and-causation/selection-bias",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/epidemiology-and-public-health/bias-and-causation/selection-bias.md",
+   "figures/epidemiology-and-public-health/bias-and-causation/berkson-bias.py",
+   "figures/epidemiology-and-public-health/bias-and-causation/berkson-bias.svg"
+  ],
+  "notes": "Independent check. Searched in full text: STROBE explanation (thrombosis example is hypothetical there; same referral as remedy; response bias; participation; external validity), Griffith 2020 (school example, multiplicative selection, volunteers, weighting and its non-zero probability condition), Kim 2022 (cancer incidence ratio 0.87 against the population, 1.00 against other workers; healthy worker effect). DOIs, authors and CC BY 4.0 confirmed.\nRecomputed: selection factor and its three null cases; the identity -(1-r)pq = -0.0588; table 451, 1944, 2826, 1620; OR 0.133; 18.8 % and 63.6 %; factor 1.33; risk ratio 1.43; weights. All correct. No text changed.\nInvented numbers: hospital population, response rates, loss to follow-up.\nSome authors class the healthy worker effect as confounding: from the writer's note (Humblet 2008), not reopened.\nNot verified: Berkson's 1946 paper was not opened; no date is given.\nFigure viewed: correct; bar heights and labels agree with the table."
+ },
+ {
+  "page": "epidemiology-and-public-health/measures-of-association/random-error-and-confidence-intervals",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/epidemiology-and-public-health/measures-of-association/random-error-and-confidence-intervals.md",
+   "figures/epidemiology-and-public-health/measures-of-association/repeated-confidence-intervals.py",
+   "figures/epidemiology-and-public-health/measures-of-association/repeated-confidence-intervals.svg"
+  ],
+  "notes": "Independently checked: licences, titles of Greenland 2016 and STROBE; full texts searched: coverage meaning, \"95 % chance\" misreading, overlapping intervals confirmed. All formulas rederived; numbers recomputed: RR 5.73 (2.25-14.6), SE 0.477, p = 0.00026, 3.6-9.1, OR 11.6 (2.50-53.9), exact coverage 95.5 %, 64 %. Figure viewed: 2 intervals miss 2, 11 include 1.\nOPEN: the CDC page was opened, but the text returned stopped at Table 6.7, so the counts of Tables 6.8 (53/81, 4/35) and 6.11 (25,2/28,26) and the printed intervals (2.2-14.6; 2.3-78.7) rest on the writer's reading. The first is consistent with my calculation; please compare the second with the page.\np = 0.0003 is the normal two-sided value for z = 3.65.\nNo change to the page."
+ },
+ {
+  "page": "microbiology/bacterial-genetics/bacterial-genome-and-plasmids",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/microbiology/bacterial-genetics/bacterial-genome-and-plasmids.md",
+   "figures/microbiology/bacterial-genetics/replicon-sizes-and-plasmid-loss.py",
+   "figures/microbiology/bacterial-genetics/replicon-sizes-and-plasmid-loss.svg"
+  ],
+  "notes": "Second-agent check. The three papers opened as PMC full text (searched for the claims used); authors, titles, CC BY 4.0 confirmed. Wikipedia \"Plasmid\" not reopened.\nConfirmed: 5 Mb and 5000 proteins, 87 % coding, 14,782,125 bp with 11,599 genes, 112,091 bp with 137 proteins (January 2014), core 3188 and pan-genome about 90,000 families in 2085 E. coli, less than 10 % per cell (Land); 4602 plasmids, 744 bp to 2.58 Mb, mean 80 kb, incompatibility, 12 linear and 9 circular plasmids in Borrelia burgdorferi B31 (Shintani); 3.7, 1.7 and 1.4 Mb, 45 % removed after moving two essential genes, 55 of 74 carbon sources, growth in minimal medium and sterile soil (diCenzo).\nAlso read, not listed (licence not returned): Ramiro-Martinez 2025, 10.1038/s41467-025-61202-5 (copy number falls with size; small plasmids segregate at random, large ones have partition systems).\nChanged: two table entries now in per cent like the rest of their columns.\nRecomputed: 870 bp, 2.2 %, whole loss table; script rerun gives the same figure. The model assumes equal growth, independent copies and return to 2n copies.\nNot sourced: Nasuia as insect symbiont, Sorangium as soil bacterium, human coding fraction, haploid masking, toxin-antitoxin details. Textbook statements."
+ },
+ {
+  "page": "microbiology/viruses/baltimore-classification",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/microbiology/viruses/baltimore-classification.md",
+   "figures/microbiology/viruses/baltimore-routes.py",
+   "figures/microbiology/viruses/baltimore-routes.svg"
+  ],
+  "notes": "Independent check (second reader).\nCorrected: eight segments now said of influenza A virus, not all influenza viruses (influenza C has seven, doi 10.1128/JVI.00514-08); \"most\" parvoviruses need cells in S phase, since human bocavirus 1 replicates in non-dividing cells (doi 10.1371/journal.ppat.1005399). Both read as abstracts, not listed.\nChecked: Wikipedia Baltimore classification (1971, six groups, seventh later, ambisense, hepatitis D virus); full texts on rotavirus, parvovirus, influenza A, HCV polymerase (one error per 1e3-1e7 against 1e9-1e10 in E. coli), HIV-1 integrase, HBV cccDNA (RNA polymerase II, no integration needed). The six papers: CC BY 4.0, titles and authors confirmed. Coronavirus proofreading: abstract of doi 10.1016/j.molcel.2020.07.027.\nRecomputed: complements, codons, base composition, 0.1 mutation per copy. Invented: the nine-base gene and the composition.\nFigure viewed: polarity and routes correct; class II drawn with a minus strand, others package either.\nNot verified: infectivity of purified genomes (given as expected behaviour), nucleoside analogues against HIV reverse transcriptase, poxvirus transcription system (first writer saw an abstract), herpesviruses as example. Textbook statements."
+ },
+ {
+  "page": "microbiology/bacteria/bacterial-growth-curve",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/microbiology/bacteria/bacterial-growth-curve.md",
+   "figures/microbiology/bacteria/bacterial-growth-curve.py",
+   "figures/microbiology/bacteria/bacterial-growth-curve.svg"
+  ],
+  "notes": "Independent check. Searched in full text: Westphal 2016 (CC BY 4.0 confirmed): doubling 18 and 23.5 min, 8-16 h early stationary phase, death phase after about 48 h, about 10^7 CFU/ml later, K-12 strain, turnover of mutants. Wikipedia Bacterial growth was NOT reopened in this check.\nRecomputed: 16.6 doublings and 8.3 h; mu 2.3 and 1.39 per h; g and lag of the worked example; 7.66 generations, 202 v 1024; 4.7e6 kg and 2.2e28 kg; 16.1 h for D = 0.043 per h. All correct. No text changed.\nThe 1024 v 202 comparison is calculated from published doubling times, not measured.\nInvented: counts of the worked example and all parameters of the figure.\nAssumed: cell mass 1 pg; Earth about 6e24 kg.\nNot sourced: growth in tissue differs from broth, turbidity follows mass (textbook), stated without numbers.\nFigure viewed: correct; 10.3 h end of growth agrees with the text."
  }
 ]

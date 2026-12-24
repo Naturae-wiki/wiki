@@ -75,7 +75,7 @@ IL-6 shows the first route and a complication. Its own receptor chain is found o
 - **Synergy and antagonism:** TNF and IL-1 together do more than either alone; IL-10 works against both.
 - **Cascades:** one cytokine induces others, including those that end the response.
 
-A shared chain is also a point of weakness. The receptors for IL-2, IL-4, IL-7, IL-9, IL-15 and IL-21 all use the **common γ chain**. Its gene lies on the X chromosome, and when it does not work, several signals fail at once. The result is a severe combined immunodeficiency with few T cells and natural killer cells. The loss of a single one of these cytokines would be much less serious.
+A shared chain is also a point of weakness. The receptors for IL-2, IL-4, IL-7, IL-9, IL-15 and IL-21 all use the **common γ chain**. Its gene lies on the X chromosome, and when it does not work, several signals fail at once. The result is a severe combined immunodeficiency with few T cells and natural killer cells. The breadth of the damage comes from the sharing. Without IL-2 alone T cells and natural killer cells still develop; without IL-7 signalling T cells fail, but the defect is narrower.
 
 ## The first hours of an infection
 

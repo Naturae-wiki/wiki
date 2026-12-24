@@ -1,4 +1,6 @@
-Sources: Mustafa et al. 2024, Loh and Vermeren 2022 (CC BY), Wikipedia Apoptosis.
-Derived: 1e11/86400 = 1.16e6 cells/s; 1 %/day x 2 h = 0.083 % = 1 in 1200; 1-0.99^100 = 63 %. The 1 %/day and the 2 h of visibility are assumptions. The 50-70 billion/day total is quoted from Wikipedia and is lower than neutrophil production alone; the page says so.
-Not verified in an opened source: "most neutrophils die by apoptosis"; viral genes that block apoptosis; caspase roles unrelated to death; inhibitor of the DNase (ICAD) as caspase target; caspase 6 grouped with executioners follows Mustafa et al.
-Figure hand-built; simplified (no IAP/SMAC, no p53).
+Second-agent check. Both papers opened as PMC full text (searched for the claims used), Wikipedia page read (first 100,000 of 120,000 characters); authors, titles, licences confirmed.
+Confirmed: caspases 8, 9 / 3, 6, 7, apoptosome, Smac and IAPs, BID, granzyme B, p53, caspase-independent death, ATP loss turning apoptosis into necrosis (Mustafa); 1-2 x 10^11 neutrophils a day, constant count, flippase and scramblase, IL-10 and TGF-beta, secondary necrosis (Loh); 50-70 billion a day, viral inhibitors, digits, name (Wikipedia).
+The inhibitor of the DNase as caspase target: Nagata 2000, 10.1006/excr.2000.4834 (abstract, not listed).
+Changed: "most of them die by apoptosis" now follows Loh (ageing neutrophils are programmed to do so) and the rate per second is conditional on it; Greek word means falling of petals or leaves.
+Recomputed: 1.16e6 cells/s, 1 in 1200, 63 %. The 1 %/day and 2 h are assumptions. The quoted total is lower than neutrophil production alone; the page says so.
+Not sourced: non-lethal roles of caspases; share of neutrophils dying by apoptosis. Figure checked; simplified (no IAP/SMAC, no p53).

@@ -6,7 +6,7 @@ Used by content/immunology/innate-immunity/natural-killer-cells.md.
 Writes a small hand-built SVG next to this script.
 Run: python figures/immunology/innate-immunity/nk-cell-balance.py
 """
-from math import atan2, cos, sin
+from math import atan2, cos, sin, sqrt
 from pathlib import Path
 
 INK, RED, BLUE, GREEN, OCHRE = "#2b2724", "#8C3B2E", "#2F5D7C", "#5B7F3A", "#B07A2A"
@@ -47,6 +47,11 @@ def arrow(x1, y1, x2, y2, c=INK, w=1.8, h=8):
     path(f"M{x2} {y2}L{p[0][0]} {p[0][1]}L{p[1][0]} {p[1][1]}Z", c, 1, c)
 
 
+def ends(d):
+    """Heights where a vertical line d pixels off centre meets the NK cell and the target."""
+    return round(52 + sqrt(34 ** 2 - d ** 2)), round(170 - sqrt(38 ** 2 - d ** 2))
+
+
 UNIT = 10  # pixels per unit of signal
 # name (two lines), activating score, inhibitory score, class I drawn, activating ligands drawn
 CASES = (("healthy cell", "", 2, 5, 3, 1),
@@ -67,14 +72,16 @@ for i, (n1, n2, act, inh, mhc, lig) in enumerate(CASES):
     # class I with inhibitory receptors on the left, ligands with activating receptors on the right
     for k in range(mhc):
         x = cx - 10 - 9 * k
-        path(f"M{x} {84 - k}V102", BLUE, 2.5)
+        top, low = ends(10 + 9 * k)
+        path(f"M{x} {top}V102", BLUE, 2.5)
         path(f"M{x - 3} 104h6", BLUE, 3)
-        path(f"M{x} {134 + k}V110", INK, 2.5)
+        path(f"M{x} {low}V110", INK, 2.5)
         rect(x - 3, 108, 6, 6, "white", INK, 1.2)
     for k in range(lig):
         x = cx + 9 + 8 * k
-        path(f"M{x} {84 - k}V102", RED, 2.5)
-        path(f"M{x} {134 + k}V110", RED, 2.5)
+        top, low = ends(9 + 8 * k)
+        path(f"M{x} {top}V102", RED, 2.5)
+        path(f"M{x} {low}V110", RED, 2.5)
         path(f"M{x - 3} 112l3 -6l3 6z", RED, 1, RED)
     # bars: activation up, inhibition down, from a zero line
     z = 346

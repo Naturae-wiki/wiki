@@ -29,7 +29,7 @@ A building can come down in two ways. An explosion scatters rubble over the neig
 
 ## Definition
 
-Apoptosis is a regulated form of cell death that depends on signalling inside the cell, is normally carried out by **caspases**, and ends with the cell broken into membrane-bound fragments, the **apoptotic bodies**. The comparison with necrosis is made under [cell injury and cell death](cell-injury-and-death.md). The name, from a Greek word for the falling of leaves, was given in 1972 by Kerr, Wyllie and Currie, who recognised it by its appearance long before the machinery was known.
+Apoptosis is a regulated form of cell death that depends on signalling inside the cell, is normally carried out by **caspases**, and ends with the cell broken into membrane-bound fragments, the **apoptotic bodies**. The comparison with necrosis is made under [cell injury and cell death](cell-injury-and-death.md). The name, from a Greek word for the falling of petals or leaves, was given in 1972 by Kerr, Wyllie and Currie, who recognised it by its appearance long before the machinery was known.
 
 **Caspases** are proteases with a cysteine in their active site that cut other proteins after an aspartate. They exist as inactive **procaspases** and are of two classes here:
 
@@ -70,13 +70,13 @@ Silence depends on speed. If the bodies are not eaten in time, their membranes f
 
 ## Worked example: why so much death is so hard to see
 
-The bone marrow makes about 1 to $2 \times 10^{11}$ neutrophils a day, and their number in the blood stays constant. So as many must disappear as are made, and most of them die by apoptosis. The lower figure gives
+The bone marrow makes about 1 to $2 \times 10^{11}$ neutrophils a day, and their number in the blood stays constant. So as many must disappear as are made, and ageing neutrophils are programmed to die by apoptosis. The lower figure gives
 
 $$
 \frac{10^{11}\unit{cells/day}}{86\,400\unit{s/day}} \approx 1.2 \times 10^{6}\unit{cells/s} :
 $$
 
-over a million a second from one cell type. An often quoted total of 50 to 70 billion apoptotic cells a day for a whole adult is smaller than this, which shows how rough such estimates are.
+over a million a second from one cell type, if nearly all go this way. An often quoted total of 50 to 70 billion apoptotic cells a day for a whole adult is smaller than this, which shows how rough such estimates are.
 
 Why, then, does a slide of healthy tissue show so few dying cells? Suppose that a fraction $f$ of cells dies each day and that each can be recognised for a time $\tau$ before it is eaten. In a steady state the share of visible dying cells is
 

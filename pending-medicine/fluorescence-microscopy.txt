@@ -1,0 +1,5 @@
+Sources opened: Perfilov 2021, Qi 2024, Dumur 2019 (all CC BY 4.0).
+Computed by script: Abbe limit 182 nm, radius of the first dark ring 222 nm, axial 0.55 um, collected fraction 0.31, image width 187 nm, localisation uncertainty 2.5 nm at 1000 photons, excitation rate, photon rate and time to bleaching (63 ms).
+Assumed for the worked case: molar absorption, 3 ns lifetime, quantum yield 0.6, 1e5 photons before bleaching, 50% detection. Typical orders of magnitude, not data for one dye.
+The localisation formula is the ideal limit (no background, no pixels). The confocal argument and the TIRF/FRAP basics are derived or textbook statements. The diffusion coefficient in the FRAP example comes from the wiki page Biological membranes.
+NOT verified: exact photophysics of any named dye.

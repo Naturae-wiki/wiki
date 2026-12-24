@@ -23,7 +23,7 @@ references:
     author: "X. Qiu, U. Müller"
     url: "https://doi.org/10.3389/fncel.2018.00100"
     license: "CC-BY-4.0"
-    note: "Direction of bundle deflection, tip links, opening within about 40 microseconds, potassium as main carrier, adaptation."
+    note: "Direction of bundle deflection, tip links, opening within about 40 microseconds (bullfrog), potassium as main carrier, adaptation."
   - title: "Retinal Cyclic Nucleotide-Gated Channels: From Pathophysiology to Therapy"
     author: "S. Michalakis, E. Becirovic, M. Biel"
     url: "https://doi.org/10.3390/ijms19030749"
@@ -55,7 +55,7 @@ The first signal is graded, the second all-or-none. Intensity, carried by *size*
 
 The three designs trade speed against amplification.
 
-- In a **hair cell** the force pulls on the channel itself. Channels open within about $40\unit{\mu s}$ of a deflection. Bending the bundle towards its tallest hairs opens them; bending it the other way closes them.
+- In a **hair cell** the force pulls on the channel itself. In hair cells of the frog, channels open within about $40\unit{\mu s}$ of a deflection. Bending the bundle towards its tallest hairs opens them; bending it the other way closes them.
 - In a **photoreceptor** light changes a pigment, which activates many G proteins. These activate an enzyme that destroys cyclic GMP, the molecule that keeps the channels open. Each stage can multiply the signal, at the price of time.
 - The photoreceptor also shows that a receptor potential need not be a depolarisation. In darkness its channels are open and it releases glutamate steadily; light *reduces* the release.
 

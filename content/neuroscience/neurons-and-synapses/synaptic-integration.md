@@ -13,7 +13,7 @@ references:
     author: "S. Li, N. Liu, X.-H. Zhang, D. Zhou, D. Cai"
     url: "https://doi.org/10.1371/journal.pcbi.1004014"
     license: "CC-BY-4.0"
-    note: "Recordings from rat hippocampal neurons and cable model: an EPSP and an IPSP together give less than their linear sum, the difference being close to a product term."
+    note: "Cable theory, neuron model and rat hippocampal recordings: EPSP and IPSP together differ from their linear sum by a term close to their product, dependent on place and time."
   - title: "Dendritic Spikes in Sensory Perception"
     author: "S. Manita, H. Miyakawa, K. Kitamura, M. Murayama"
     url: "https://doi.org/10.3389/fncel.2017.00029"
@@ -71,7 +71,7 @@ and the cell no longer reaches threshold. This is **shunting inhibition**: it is
 
 **What does threshold cost?** Setting $\Delta V = 15\unit{mV}$ gives $g_\text{e} = \tfrac{15}{55}(g_\text{L} + g_\text{i})$: $2.7\unit{nS}$ without inhibition and $5.5\unit{nS}$ with $10\unit{nS}$ of shunt. Doubling the total leak doubles the excitation needed.
 
-The prediction that excitation and inhibition together give less than the sum of their separate effects has been tested. In rat hippocampal neurons the combined response was always smaller than the linear sum, by an amount close to a constant times the *product* of the two responses.
+The prediction that excitation and inhibition together give less than the sum of their separate effects has been tested. In a detailed computer model of a hippocampal neuron the combined response to simultaneous inputs was always smaller than the linear sum, by an amount close to a constant times the *product* of the two responses. The constant depends on where and when the inputs arrive. Recordings from rat neurons confirmed the rule.
 
 ![Left, computed depolarisation against time for equal inputs of 4 millivolts: five inputs 20 milliseconds apart level off near 6 millivolts, while nine inputs 5 milliseconds apart climb in steps and first pass the 15 millivolt threshold at the eighth, then the voltage decays. Right, computed steady depolarisation against excitatory conductance: a straight dashed line for simple addition, a curve below it without inhibition that crosses threshold at 2.7 nanosiemens, and a lower curve with 10 nanosiemens of shunting inhibition that crosses at 5.5](../../../figures/neuroscience/neurons-and-synapses/synaptic-integration.svg)
 
@@ -122,7 +122,7 @@ In a very long cable the solution that does not grow without limit is $\Delta V(
 
 With $d = 2\unit{\mu m}$, $R_\text{m} = 2\unit{\Omega\,m^2}$ and $R_\text{i} = 1.5\unit{\Omega\,m}$ (illustrative values; $R_\text{m}$ with $0.01\unit{F/m^2}$ gives the same $\tau = 20\unit{ms}$), $\lambda = 0.82\unit{mm}$. A steady depolarisation $0.3\unit{mm}$ away arrives at $e^{-0.37} = 69\,\%$ of its size. Brief EPSPs lose more, because part of their charge goes into the membrane capacitance on the way. The square root means that a dendrite four times thicker carries signals only twice as far.
 
-Position matters for inhibition too. A shunt between an excitatory synapse and the cell body intercepts its current; a shunt on another branch hardly affects it. Synapses on or near the cell body act on everything that arrives.
+Position matters for inhibition too. In a passive tree, a shunt between an excitatory synapse and the cell body intercepts its current, while a shunt on another branch affects it much less. Where dendrites generate local spikes the rule can change: models suggest that inhibition placed beyond the excitable spot, farther from the cell body, can then be the more effective. Synapses on or near the cell body act on everything that arrives.
 
 ## Common mistakes and limits
 

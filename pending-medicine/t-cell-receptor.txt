@@ -1,5 +1,7 @@
-Sources opened: the three listed. Also read, but not in references because the tool returned no licence: Pettmann et al. 2021 (doi 10.7554/eLife.67092: delay 2.8 s, 2.67 steps, imperfect discrimination, the "2021 study" of the text) and Lo and Weiss 2021 (doi 10.3389/fimmu.2021.673196: Lck, ZAP-70, LAT order, self signals for survival, proofreading).
-Assumed for illustration: kp = 1 per second, N = 3. Derived: 0.75, 0.125, 0.00075, 0.39 for N = 10; ten ITAMs = 4 + 6. The curve in the figure is computed by the script.
-From general textbook knowledge, not found in an opened source: inflammatory adverse effects of checkpoint-blocking antibodies (only the mechanism of CTLA-4 blockade was read; no efficacy claim is made); very long binding limiting serial triggering; role of force; high-affinity interleukin 2 receptor. Please check.
-CDR1/CDR2 on MHC, CDR3 on peptide is a tendency; the text says so.
-Figure: original, schematic, not to scale; Lck not drawn.
+Independent check (second reader).
+Corrected: "infected liver cell, which has no CD80 or CD86" softened to "normally little or none" (CD80 expression is reported in the liver in chronic hepatitis C, abstract of doi 10.3109/08923979809031510); limit of serial triggering now attributed to "some models".
+Checked in full texts: eight-chain complex, ITAMs (Natarajan 2018); three signals, anergy, memory cells, CTLA-4 affinity, death of mice at 2-3 weeks (Ciesielska-Figlon 2024); both CC BY 4.0, titles and authors confirmed. Pettmann 2021 (doi 10.7554/eLife.67092): 2.8 s, 2.67 steps, imperfect discrimination. Lo and Weiss 2021 (doi 10.3389/fimmu.2021.673196): self-peptide survival signals, force and catch bonds. Neither listed: no licence returned.
+Toxicity of checkpoint inhibitors: abstract of doi 10.3322/caac.21596 only confirms a toxicity profile that follows from the mechanism.
+Recomputed: 0.75, 0.125, 0.00075, 0.39; factor 1000; ten ITAMs. Assumed: kp = 1 per second, N = 3.
+Figure viewed: correct, schematic; Lck not drawn.
+Not verified: serial triggering, high-affinity IL-2 receptor (textbook). Wikipedia article not reopened (95 % alpha-beta, affinity range).

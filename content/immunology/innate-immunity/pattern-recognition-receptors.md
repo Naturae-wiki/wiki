@@ -21,6 +21,11 @@ references:
     url: "https://doi.org/10.3390/ijms23147561"
     license: "CC-BY-4.0"
     note: "C-type lectin receptors and microbial sugars, Toll-like receptor 5 on epithelium, inflammasome in one bacterial infection."
+  - title: "The NLRP3 Inflammasome: An Overview of Mechanisms of Activation and Regulation"
+    author: "N. Kelley, D. Jeltema, Y. Duan, Y. He"
+    url: "https://doi.org/10.3390/ijms20133328"
+    license: "CC-BY-4.0"
+    note: "Two-signal model (priming, activation), ASC and caspase-1, triggers such as urate crystals and ATP, gasdermin D and pyroptosis, periodic syndromes, monocytes as an exception."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -76,7 +81,7 @@ In dendritic cells the same signals trigger maturation. In this way the innate s
 
 Some very potent signals are kept ready but inactive. Interleukin 1β is made as a longer precursor that must be cut. The cut is made by **caspase-1**, which becomes active only on a large protein assembly, the **inflammasome**. The best-known one contains the NLR called **NLRP3**, the adaptor ASC and caspase-1.
 
-It usually takes two steps. A first signal, for example through a TLR, makes the cell produce the precursor and more NLRP3. A second, such as extracellular ATP or crystals of urate or cholesterol, makes the assembly form. Caspase-1 then releases active interleukins 1β and 18, and can cause **pyroptosis**, a form of cell death in which the cell bursts and alarms its neighbours. The second trigger need not be microbial. This explains how urate crystals inflame a joint without any infection.
+In macrophages it usually takes two steps; human monocytes can manage with the first alone. A first signal, for example through a TLR, makes the cell produce the precursor and more NLRP3. A second, such as extracellular ATP or crystals of urate or cholesterol, makes the assembly form. Caspase-1 then releases active interleukins 1β and 18, and can cause **pyroptosis**, a form of cell death in which pores open in the membrane, the cell bursts and its contents alarm the neighbours. The second trigger need not be microbial. This explains how urate crystals inflame a joint without any infection.
 
 ## Worked example: why two steps?
 
@@ -105,7 +110,7 @@ Both too little and too much detection cause disease. Rare inherited defects in 
 - *"Only immune cells have them."* Epithelium, endothelium and fibroblasts carry many, and almost every cell can sense viral RNA.
 - *"Toll-like receptors engulf microbes."* They give the alarm. Ingestion depends on other receptors, described in *phagocytosis*.
 - *"Each microbe has its receptor."* A single bacterium sets off several at once.
-- **Limits.** Many sensors were characterised with purified molecules in cultured mouse cells. Ligands and responses differ between species, and for some receptors, including human TLR10, the ligand is still uncertain. Some reported ligands proved to be contaminated with lipopolysaccharide.
+- **Limits.** Many sensors were characterised with purified molecules in cultured mouse cells. Ligands and responses differ between species, and for some receptors, including human TLR10, the ligand is still uncertain. Some effects credited to the body's own molecules were probably due to traces of lipopolysaccharide in the preparations.
 
 ## Place in the wiki
 

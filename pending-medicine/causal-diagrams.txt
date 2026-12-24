@@ -1,0 +1,5 @@
+Sources opened in full: Suzuki 2020 (J Epidemiol, CC BY 4.0), Griffith 2020 (Nat Commun, CC BY 4.0).
+DERIVED: all four slopes of the worked example (0.6, 0.3, 0.1, -0.35), checked with the exact covariance matrix by script; M-bias slope -0.149 likewise. Strengths of the arrows are INVENTED.
+The justification of the back-door rule is an outline in words, not a proof; the condition that consequences of E are excluded and the need for exposed and unexposed people in every group are textbook (Hernan and Robins), not checked in an opened source. Suzuki supports blocking all back-door paths.
+Statement that M-bias is often smaller than confounding: only the example is given as evidence.
+Salt, blood pressure and stroke, and birth order and Down syndrome are taken from the confounding page as illustrations.

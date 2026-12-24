@@ -77,7 +77,7 @@ The **mGlu receptors** act through G proteins. Those of group I (mGlu1 and 5) li
 
 ## Why the same current can excite or inhibit
 
-An open channel pulls the membrane towards its **reversal potential** $E_\text{rev}$, the voltage at which its net current is zero. The current through a conductance $g$ is $I = g(V - E_\text{rev})$, inward when $V < E_\text{rev}$. The sign of a synapse follows from one comparison:
+An open channel pulls the membrane towards its **reversal potential** $E_\text{rev}$, the voltage at which its net current is zero. The current through a conductance $g$ is $I = g(V - E_\text{rev})$, inward when $V < E_\text{rev}$. To a first approximation the sign of a synapse follows from one comparison:
 
 - if $E_\text{rev}$ lies above threshold, the synapse excites;
 - if $E_\text{rev}$ lies below threshold, it holds the cell back from threshold, *even if it depolarises a little*.
@@ -102,9 +102,9 @@ $$
 
 This is below rest: the channel hyperpolarises, and inhibits.
 
-**The same channel with more chloride inside.** At $10\unit{mmol/L}$, $E_\text{Cl} = -66\unit{mV}$. GABA now depolarises the cell slightly, from $-70$ towards $-66$, yet still inhibits, since it opposes any move beyond $-66$. At $20\unit{mmol/L}$, $E_\text{Cl} = -48\unit{mV}$, above threshold: GABA can now excite.
+**The same channel with more chloride inside.** At $10\unit{mmol/L}$, $E_\text{Cl} = -66\unit{mV}$. GABA now depolarises the cell slightly, from $-70$ towards $-66$, yet usually still inhibits, since the open channels oppose any move beyond $-66$ and shunt the current of excitatory synapses. At $20\unit{mmol/L}$, $E_\text{Cl} = -48\unit{mV}$, above threshold: GABA can now excite. The rule holds for steady conductances; the timing and place of the GABA synapse relative to excitatory ones can shift the switch.
 
-*Check.* With equal concentrations on both sides the logarithm is zero and so is $E_\text{Cl}$. Where does the sign change? Set $E_\text{Cl} = -55\unit{mV}$: the inside concentration is $120\,e^{-55/26.7} = 15\unit{mmol/L}$. Doubling a small internal concentration is enough to turn an inhibitory synapse around.
+*Check.* With equal concentrations on both sides the logarithm is zero and so is $E_\text{Cl}$. Where does the sign change? Set $E_\text{Cl} = -55\unit{mV}$: the inside concentration is $120\,e^{-55/26.7} = 15\unit{mmol/L}$. Doubling a small internal concentration is enough to bring an inhibitory synapse to the turning point.
 
 This is not only an exercise. Two transporters set internal chloride: *NKCC1* brings it in and *KCC2* moves it out. Immature neurons have little KCC2 and more chloride, and GABA often depolarises them. How far it excites them in the living animal is debated.
 
@@ -125,7 +125,7 @@ These examples show mechanisms. They do not explain by themselves why a drug hel
 - **"GABA is always inhibitory."** The chloride gradient decides, as computed above.
 - **"Acetylcholine excites."** It excites skeletal muscle through nicotinic receptors and slows the heart through muscarinic ones.
 - **"One neuron, one transmitter."** Many neurons release more than one, for instance a small molecule and a peptide.
-- **"Dopamine is the pleasure molecule"; "depression is a lack of serotonin."** One molecule does not map onto one feeling. The simple serotonin account of depression has not been borne out by evidence.
+- **"Dopamine is the pleasure molecule"; "depression is a lack of serotonin."** One molecule does not map onto one feeling. Reviews have found no consistent evidence for the simple account that low serotonin causes depression.
 - **"Serotonin is a brain chemical."** Some $90\,\%$ of the body's serotonin is in the intestine.
 - **Limits.** The table is a summary: each name covers several subtypes with different locations and effects. The Goldman and Nernst values assume ideal selectivity, and real internal chloride varies between cells and even within one.
 

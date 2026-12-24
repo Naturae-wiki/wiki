@@ -63,7 +63,7 @@ Ultrasound measurements in 974 healthy adults gave the following averages, with 
 | ejection | about $290\unit{ms}$ |
 | isovolumic relaxation | about $93\unit{ms}$ (78 below age 40, 107 from age 60) |
 
-They add up to $418\unit{ms}$. In a cycle of $800\unit{ms}$ this leaves $382\unit{ms}$ for filling.
+They add up to $418\unit{ms}$. In a cycle of $800\unit{ms}$ this leaves $382\unit{ms}$ for filling. (The people measured had a mean rate of about 65 per minute, so their own filling time was longer.)
 
 Now let the heart rate rise to 120 per minute, a cycle of $500\unit{ms}$. If the other phases kept their length, only $82\unit{ms}$ would remain to fill the ventricle. In reality they shorten somewhat, but the conclusion holds: **a faster heart pays mainly with filling time**. This is where the atria earn their keep. When atrial contraction is lost, as in atrial fibrillation, a ventricle at rest still fills passively, but it loses its booster pump.
 
@@ -103,17 +103,17 @@ $$
 P = E(t)\,(V - V_0),
 $$
 
-where $V_0$ is a small volume at which the chamber develops no pressure. During systole $E$ climbs towards a maximum $E_\text{max}$, about $2$ to $3\unit{mmHg/mL}$ in the few healthy hearts measured. As the ventricle empties, $V$ falls, and with it the pressure that the muscle can hold. Ejection ends near the point where the line of greatest stiffness (dashed in the figure) meets the pressure of the artery:
+where $V_0$ is a small volume at which the chamber develops no pressure. During systole $E$ climbs towards a maximum $E_\text{max}$, on average $2.2\unit{mmHg/mL}$ in the few healthy hearts of the pooled analysis. As the ventricle empties, $V$ falls, and with it the pressure that the muscle can hold. Ejection ends near the point where the line of greatest stiffness (dashed in the figure) meets the pressure of the artery:
 
 $$
 ESV \approx V_0 + \frac{P_\text{end}}{E_\text{max}} .
 $$
 
-In the model $V_0 = 7.3\unit{mL}$, $E_\text{max} = 2.84\unit{mmHg/mL}$ and the pressure at the end of ejection is $115\unit{mmHg}$, so $ESV \approx 7.3 + 40.4 = 48\unit{mL}$, as the curve shows. The formula also says what changes the residue: a higher arterial pressure leaves more blood behind, a stronger contraction less.
+In the model $V_0 = 7.3\unit{mL}$, $E_\text{max} = 2.84\unit{mmHg/mL}$ (somewhat stiffer than that average) and the pressure at the end of ejection is $115\unit{mmHg}$, so $ESV \approx 7.3 + 40.4 = 48\unit{mL}$, as the curve shows. The formula also says what changes the residue: a higher arterial pressure leaves more blood behind, a stronger contraction less.
 
 ## Misconceptions and limits
 
-- **"The atria fill the ventricles."** Most filling is passive. In the model, a resting heart, the atrial kick supplies about a quarter of the stroke volume; the share varies with age and rate.
+- **"The atria fill the ventricles."** Most filling is passive. In the model, a resting heart, the atrial kick supplies about a quarter of the stroke volume; the share rises with age. In one ultrasound study of healthy people it was about a fifth around the age of 25 and over a third around 70.
 - **"Muscles pull the valves open."** The leaflets move with the pressure. The papillary muscles only keep the closed mitral and tricuspid leaflets from turning inside out.
 - **"Diastole is a pause."** Relaxation is quick and active work for the muscle cell, and during it the heart prepares the next stroke volume.
 - **"Aortic pressure falls to zero between beats."** The ventricle's does, nearly. The stretched arteries keep pressing blood onwards.

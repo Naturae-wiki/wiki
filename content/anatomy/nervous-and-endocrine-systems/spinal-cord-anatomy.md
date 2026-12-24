@@ -89,7 +89,7 @@ One **anterior spinal artery** and two **posterior spinal arteries** run along t
 
 Early in development the cord fills the canal. The column then grows faster, so the cord is left behind and its lower end comes to lie higher and higher. At birth it ends lower than in adults, although sources differ on how much.
 
-Published tables give the length of each segment and each vertebra as a percentage of the total. Put both on one scale, with the top of the cord at $0$ and its end at $100$, and let the cord end at the lower edge of vertebra L1. In these units vertebra T10 extends from $72.6$ to $78.9$. Segment T11 extends from $72.4$ to $76.7$, and T12 from $76.7$ to $80.6$. So **behind vertebra T10 lie segments T11 and T12**. In the same way:
+Published tables give the length of each segment and each vertebra, counted with half of the disc above and below, as a percentage of the total. Put both on one scale, with the top of the cord at $0$ and its end at $100$, and let the cord end at the lower edge of vertebra L1. In these units vertebra T10 extends from $72.6$ to $78.9$. Segment T11 extends from $72.4$ to $76.7$, and T12 from $76.7$ to $80.6$. So **behind vertebra T10 lie segments T11 and T12**. In the same way:
 
 | Vertebra | Segments behind it |
 |---|---|

@@ -84,11 +84,11 @@ $$
 
 | copies before division | plasmid-free daughters | $F_{10}$ | $F_{50}$ |
 |---|---|---|---|
-| 2 | 25 % | 5.6 % | $6\times10^{-7}$ |
+| 2 | 25 % | 5.6 % | 0.00006 % |
 | 4 | 6.3 % | 52 % | 4.0 % |
 | 6 | 1.6 % | 85 % | 46 % |
 | 10 | 0.1 % | 99 % | 95 % |
-| 20 | $10^{-6}$ | 99.999 % | 99.995 % |
+| 20 | 0.0001 % | 99.999 % | 99.995 % |
 
 With twenty copies chance is good enough. With two it is hopeless: a plasmid present at one copy per newborn cell would be all but gone from a culture after a night of growth.
 

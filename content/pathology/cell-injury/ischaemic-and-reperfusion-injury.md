@@ -21,6 +21,11 @@ references:
     url: "https://doi.org/10.3390/jcm11082233"
     license: "CC-BY-4.0"
     note: "Failure of microvascular flow after an artery is reopened: emboli, swollen cells, plugs of neutrophils and red cells, oedema."
+  - title: "Clinical effects of cyclosporine A on reperfusion injury in myocardial infarction: a meta-analysis of randomized controlled trials"
+    author: "C. Yingzhong, C. Lin, W. Chunbin"
+    url: "https://doi.org/10.1186/s40064-016-2751-y"
+    license: "CC-BY-4.0"
+    note: "Five randomised trials, 1359 people: ciclosporin did not reduce deaths or adverse clinical events; positive effects in animals and an early pilot study."
   - title: "Reperfusion injury"
     author: "Wikipedia contributors"
     url: "https://en.wikipedia.org/wiki/Reperfusion_injury"
@@ -92,7 +97,7 @@ Sodium has grown 2.5 times, the calcium level that the exchanger can hold about 
 
 ## From mechanism to practice
 
-A mechanism that is clear in the laboratory need not yield a treatment. **Ciclosporin** inhibits the opening of the pore, and reduced heart damage in animals and in a small early study in people. Larger trials in people with a heart attack then found no clinical benefit. Reasons may include differences between young healthy animals and older people with other diseases, the timing, and the existence of several parallel routes to death. Conditioning a tissue with short, harmless periods of ischaemia protects it strongly in animals; in people the results have been mostly disappointing.
+A mechanism that is clear in the laboratory need not yield a treatment. **Ciclosporin** inhibits the opening of the pore, and reduced heart damage in animals and in a small early study in people. Larger trials followed, and a pooled analysis of five trials in people with a heart attack found no reduction in deaths or other adverse clinical events. Reasons may include differences between young healthy animals and older people with other diseases, the timing, and the existence of several parallel routes to death. Conditioning a tissue with short, harmless periods of ischaemia protects it strongly in animals; in people the results have been mostly disappointing.
 
 The same biology matters wherever flow stops and returns: heart attack, stroke, transplantation, cardiac arrest, or the release of a crushed limb.
 

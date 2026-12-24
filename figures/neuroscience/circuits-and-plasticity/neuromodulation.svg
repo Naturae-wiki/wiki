@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 340" width="680" height="340" font-family="DejaVu Sans, Verdana, sans-serif" font-size="11" fill="#2b2724" stroke-linejoin="round" stroke-linecap="round">
+<defs><marker id="e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2b2724"/></marker></defs>
+<text x="10" y="18" text-anchor="start" fill="#2b2724" font-weight="bold" font-size="12">Point to point</text>
+<path d="M34 40H120" stroke="#2b2724" stroke-width="1.6" marker-end="url(#e)"/>
+<circle cx="26" cy="40" r="8" fill="white" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="130" cy="40" r="8" fill="white" stroke="#2F5D7C" stroke-width="2"/>
+<path d="M34 66H120" stroke="#2b2724" stroke-width="1.6" marker-end="url(#e)"/>
+<circle cx="26" cy="66" r="8" fill="white" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="130" cy="66" r="8" fill="white" stroke="#2F5D7C" stroke-width="2"/>
+<path d="M34 92H120" stroke="#2b2724" stroke-width="1.6" marker-end="url(#e)"/>
+<circle cx="26" cy="92" r="8" fill="white" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="130" cy="92" r="8" fill="white" stroke="#2F5D7C" stroke-width="2"/>
+<text x="160" y="44" text-anchor="start" fill="#2b2724">one sender, one target,</text>
+<text x="160" y="60" text-anchor="start" fill="#2b2724">at a synapse;</text>
+<text x="160" y="80" text-anchor="start" fill="#2b2724">milliseconds</text>
+<text x="10" y="134" text-anchor="start" fill="#2b2724" font-weight="bold" font-size="12">Broadcast</text>
+<circle cx="112" cy="170" r="21" fill="#B07A2A" fill-opacity=".2"/><circle cx="160" cy="170" r="21" fill="#B07A2A" fill-opacity=".2"/><circle cx="208" cy="170" r="21" fill="#B07A2A" fill-opacity=".2"/><circle cx="256" cy="170" r="21" fill="#B07A2A" fill-opacity=".2"/><circle cx="124" cy="206" r="21" fill="#B07A2A" fill-opacity=".2"/><circle cx="172" cy="206" r="21" fill="#B07A2A" fill-opacity=".2"/><circle cx="220" cy="206" r="21" fill="#B07A2A" fill-opacity=".2"/><circle cx="268" cy="206" r="21" fill="#B07A2A" fill-opacity=".2"/><circle cx="112" cy="242" r="21" fill="#B07A2A" fill-opacity=".2"/><circle cx="160" cy="242" r="21" fill="#B07A2A" fill-opacity=".2"/><circle cx="208" cy="242" r="21" fill="#B07A2A" fill-opacity=".2"/><circle cx="256" cy="242" r="21" fill="#B07A2A" fill-opacity=".2"/>
+<circle cx="90" cy="152" r="6" fill="white" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="136" cy="152" r="6" fill="white" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="184" cy="152" r="6" fill="white" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="232" cy="152" r="6" fill="white" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="280" cy="152" r="6" fill="white" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="96" cy="188" r="6" fill="white" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="142" cy="188" r="6" fill="white" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="190" cy="188" r="6" fill="white" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="238" cy="188" r="6" fill="white" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="286" cy="188" r="6" fill="white" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="90" cy="224" r="6" fill="white" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="136" cy="224" r="6" fill="white" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="184" cy="224" r="6" fill="white" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="232" cy="224" r="6" fill="white" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="280" cy="224" r="6" fill="white" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="96" cy="260" r="6" fill="white" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="142" cy="260" r="6" fill="white" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="190" cy="260" r="6" fill="white" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="238" cy="260" r="6" fill="white" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="286" cy="260" r="6" fill="white" stroke="#2F5D7C" stroke-width="2"/>
+<path d="M36 206H280M60 206Q72 170 90 170H268M60 206Q72 242 90 242H268" fill="none" stroke="#B07A2A" stroke-width="2"/>
+<circle cx="112" cy="170" r="4" fill="#B07A2A"/><circle cx="160" cy="170" r="4" fill="#B07A2A"/><circle cx="208" cy="170" r="4" fill="#B07A2A"/><circle cx="256" cy="170" r="4" fill="#B07A2A"/><circle cx="124" cy="206" r="4" fill="#B07A2A"/><circle cx="172" cy="206" r="4" fill="#B07A2A"/><circle cx="220" cy="206" r="4" fill="#B07A2A"/><circle cx="268" cy="206" r="4" fill="#B07A2A"/><circle cx="112" cy="242" r="4" fill="#B07A2A"/><circle cx="160" cy="242" r="4" fill="#B07A2A"/><circle cx="208" cy="242" r="4" fill="#B07A2A"/><circle cx="256" cy="242" r="4" fill="#B07A2A"/>
+<circle cx="26" cy="206" r="10" fill="white" stroke="#B07A2A" stroke-width="2"/>
+<text x="10" y="290" text-anchor="start" fill="#2b2724">one sender, very many targets: transmitter leaves</text>
+<text x="10" y="306" text-anchor="start" fill="#2b2724">swellings of the axon (dots) and spreads (shaded);</text>
+<text x="10" y="322" text-anchor="start" fill="#2b2724">up to seconds or longer</text>
+<text x="372" y="18" text-anchor="start" fill="#2b2724" font-weight="bold" font-size="12">Same inputs, different gain</text>
+<path d="M410 44V282H656" fill="none" stroke="#2b2724"/>
+<path d="M410 282h-4" stroke="#2b2724"/>
+<text x="403" y="286" text-anchor="end" fill="#2b2724">0</text>
+<path d="M410 167h-4" stroke="#2b2724"/>
+<text x="403" y="171" text-anchor="end" fill="#2b2724">50</text>
+<path d="M410 52h-4" stroke="#2b2724"/>
+<text x="403" y="56" text-anchor="end" fill="#2b2724">100</text>
+<path d="M410 282v4" stroke="#2b2724"/>
+<text x="410" y="299" text-anchor="middle" fill="#2b2724">0</text>
+<path d="M458 282v4" stroke="#2b2724"/>
+<text x="458" y="299" text-anchor="middle" fill="#2b2724">2</text>
+<path d="M506 282v4" stroke="#2b2724"/>
+<text x="506" y="299" text-anchor="middle" fill="#2b2724">4</text>
+<path d="M554 282v4" stroke="#2b2724"/>
+<text x="554" y="299" text-anchor="middle" fill="#2b2724">6</text>
+<path d="M602 282v4" stroke="#2b2724"/>
+<text x="602" y="299" text-anchor="middle" fill="#2b2724">8</text>
+<path d="M650 282v4" stroke="#2b2724"/>
+<text x="650" y="299" text-anchor="middle" fill="#2b2724">10</text>
+<text x="418" y="40" text-anchor="start" fill="#2b2724">firing rate (spikes/s)</text>
+<text x="530" y="318" text-anchor="middle" fill="#2b2724">input (arbitrary units)</text>
+<path d="M506 282V195" stroke="#2b2724" stroke-dasharray="2 4"/>
+<path d="M554 282V63" stroke="#2b2724" stroke-dasharray="2 4"/>
+<path d="M410 265L416 262L422 260L428 257L434 255L440 251L446 248L452 244L458 240L464 236L470 231L476 226L482 220L488 214L494 208L500 202L506 195L512 188L518 181L524 174L530 167L536 160L542 153L548 146L554 139L560 132L566 126L572 120L578 114L584 108L590 103L596 98L602 94L608 90L614 86L620 83L626 79L632 77L638 74L644 72L650 69" fill="none" stroke="#5B7F3A" stroke-width="2.4" stroke-dasharray="7 4"/>
+<circle cx="506" cy="195" r="4" fill="#5B7F3A"/><circle cx="554" cy="139" r="4" fill="#5B7F3A"/>
+<path d="M410 280L416 280L422 279L428 279L434 278L440 277L446 275L452 273L458 271L464 268L470 265L476 260L482 255L488 248L494 240L500 231L506 220L512 208L518 195L524 181L530 167L536 153L542 139L548 126L554 114L560 103L566 94L572 86L578 79L584 74L590 69L596 66L602 63L608 61L614 59L620 57L626 56L632 55L638 55L644 54L650 54" fill="none" stroke="#2F5D7C" stroke-width="2.4"/>
+<circle cx="506" cy="220" r="4" fill="#2F5D7C"/><circle cx="554" cy="114" r="4" fill="#2F5D7C"/>
+<path d="M410 282L416 282L422 282L428 282L434 282L440 282L446 282L452 282L458 282L464 282L470 282L476 282L482 281L488 281L494 279L500 277L506 271L512 260L518 240L524 208L530 167L536 126L542 94L548 74L554 63L560 57L566 55L572 53L578 53L584 52L590 52L596 52L602 52L608 52L614 52L620 52L626 52L632 52L638 52L644 52L650 52" fill="none" stroke="#8C3B2E" stroke-width="2.4" stroke-dasharray="2 4"/>
+<circle cx="506" cy="271" r="4" fill="#8C3B2E"/><circle cx="554" cy="63" r="4" fill="#8C3B2E"/>
+<text x="498" y="72" text-anchor="end" fill="#8C3B2E">high gain:</text>
+<text x="498" y="87" text-anchor="end" fill="#8C3B2E">95 − 5</text>
+<text x="568" y="180" text-anchor="start" fill="#2F5D7C">medium:</text>
+<text x="568" y="195" text-anchor="start" fill="#2F5D7C">73 − 27</text>
+<text x="568" y="225" text-anchor="start" fill="#5B7F3A">low:</text>
+<text x="568" y="240" text-anchor="start" fill="#5B7F3A">62 − 38</text>
+</svg>

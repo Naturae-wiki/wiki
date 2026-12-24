@@ -1,5 +1,6 @@
-Sources opened: Land 2015, Shintani 2015, diCenzo 2014 (all CC BY, full text); Wikipedia Plasmid.
-Also read, licence not confirmed so not listed: Ramiro-Martinez 2025, doi 10.1038/s41467-025-61202-5 (copy number falls with size; small plasmids rely on random segregation, large ones on partition systems).
-Derived: 870 bp per gene; 100 kb of plasmid DNA = 2.2 % of 4.6 Mb; loss model F = (1 - 4^-n)^g, computed by script. Model assumes equal growth, independent copies and return to 2n copies every generation.
-Extremes of genome size are as of January 2014; smaller or larger ones may have been reported since, and the page gives the date.
-Not checked against an opened source: Nasuia as an insect symbiont and Sorangium as a soil bacterium; small coding fraction of the human genome; masking of mutations in haploid cells; statement that sequenced genomes over-represent cultured species. Standard textbook statements, kept without numbers.
+Second-agent check. The three papers opened as PMC full text (searched for the claims used); authors, titles, CC BY 4.0 confirmed. Wikipedia "Plasmid" not reopened.
+Confirmed: 5 Mb and 5000 proteins, 87 % coding, 14,782,125 bp with 11,599 genes, 112,091 bp with 137 proteins (January 2014), core 3188 and pan-genome about 90,000 families in 2085 E. coli, less than 10 % per cell (Land); 4602 plasmids, 744 bp to 2.58 Mb, mean 80 kb, incompatibility, 12 linear and 9 circular plasmids in Borrelia burgdorferi B31 (Shintani); 3.7, 1.7 and 1.4 Mb, 45 % removed after moving two essential genes, 55 of 74 carbon sources, growth in minimal medium and sterile soil (diCenzo).
+Also read, not listed (licence not returned): Ramiro-Martinez 2025, 10.1038/s41467-025-61202-5 (copy number falls with size; small plasmids segregate at random, large ones have partition systems).
+Changed: two table entries now in per cent like the rest of their columns.
+Recomputed: 870 bp, 2.2 %, whole loss table; script rerun gives the same figure. The model assumes equal growth, independent copies and return to 2n copies.
+Not sourced: Nasuia as insect symbiont, Sorangium as soil bacterium, human coding fraction, haploid masking, toxin-antitoxin details. Textbook statements.

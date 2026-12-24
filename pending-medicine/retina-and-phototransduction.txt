@@ -1,0 +1,5 @@
+Sources opened: Wen 2014 (full text; Table 2 gives monkey rod/cone amplitude, time to peak, integration time, half-saturating flash), Michalakis 2018 (full text), Wikipedia 'Visual system' (via WebFetch). Also consulted, not listed because not openly licensed: book chapter doi 10.1016/B978-0-443-22193-4.00008-1 (PMC13248563), which is the source for foveola 0.35 mm cones only, 1:1:1 midget chain, mGluR6/TRPM1 in ON cells, ionotropic receptors in OFF cells, horizontal/amacrine cells building the surround, rod bipolar cell to AII amacrine.
+Derived: 1.2 million charges per photon in a rod = peak x integration time / e; about 11 000 for a cone; ratio 110; convergence 126/1.2 = 105.
+Assumed for teaching: surround weight 0.8, 1-D edge.
+Not checked against an opened source (standard textbook facts): each cone type responds to a broad band (univariance argument), rods saturated in daylight, faint star seen better off-centre, pumps supply the energy.
+Figure: left traces schematic, right computed.
