@@ -48,7 +48,7 @@ $$
 \Delta E=\frac{k_T^2}{2\xi p}+\frac{k_T^2}{2(1-\xi)p}-\frac{M^2}{2p}\approx\frac{k_T^2}{2p\,\xi(1-\xi)} ,
 $$
 
-where the last form also drops $M^2$, which gives the right order of magnitude. Such a state lasts for about $1/\Delta E$.
+where the last form also drops $M^2$. For moderate $\xi$ and $k_T$ of a few hundred MeV the dropped term is as large as the one kept, so this is only an estimate of the order of magnitude. Such a state lasts for about $1/\Delta E$.
 
 For the photon choose the **Breit frame**, in which it carries no energy and has momentum $-Q$ along the axis, against the proton. The struck parton then reverses its motion, from $+Q/2$ to $-Q/2$. Since its initial momentum is $xp$, we have $p=Q/2x$. The photon has wavelength of order $1/Q$, and the parton crosses it in a time $1/Q$. The ratio of the two times is, with $\xi=x$,
 

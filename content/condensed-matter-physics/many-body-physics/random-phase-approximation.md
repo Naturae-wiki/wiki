@@ -102,7 +102,7 @@ with $v_\text{F}$ the Fermi velocity. Where $\varepsilon = 0$ a density wave sus
 
 Sodium has $n = 2.54\times10^{28}\unit{m^{-3}}$, so $k_\text{F} = 9.09\unit{nm^{-1}}$ and $E_\text{F} = 3.15\unit{eV}$.
 
-**Screening.** $1/k_\text{s} = 0.068\unit{nm}$. From the full static function, the charge felt at $0.10\unit{nm}$ is about $28\,\%$ of the bare one, and at $0.20\unit{nm}$ only $2.6\,\%$. The nearest atoms are farther away than that. The Friedel oscillations have the period $\pi/k_\text{F} = 0.35\unit{nm}$ and an amplitude of about one per cent near $0.35\unit{nm}$.
+**Screening.** $1/k_\text{s} = 0.068\unit{nm}$. From the full static function, the charge felt at $0.10\unit{nm}$ is $27.5\,\%$ of the bare one, and at $0.20\unit{nm}$ only $2.6\,\%$. The nearest atoms are farther away than that. The Friedel oscillations have the period $\pi/k_\text{F} = 0.35\unit{nm}$ and an amplitude of about one per cent near $0.35\unit{nm}$.
 
 **Plasmon.** $\hbar\omega_p = 5.92\unit{eV}$. Solving $\varepsilon(q,\omega) = 0$ numerically, the energy grows to $8.76\unit{eV}$ at $q_\text{c} = 0.94\,k_\text{F} = 8.6\unit{nm^{-1}}$. There it meets the region of electron-hole pairs, whose upper edge is $\hbar v_\text{F}q+\hbar^2q^2/2m_\text{e}$. Beyond this point the wave gives its energy to single electrons, a process called **Landau damping**.
 
@@ -122,7 +122,7 @@ Let $r_\text{s}$ be the radius of the sphere containing one electron on average,
 
 **Numerics.** Direct integration of the definition of $P_0$ at $q = 0.5\,k_\text{F}$, $\hbar\omega = 4E_\text{F}$ agrees with the closed formula used for the figure.
 
-**High density.** For $r_\text{s}\to0$ the correlation energy per electron grows as $0.0311\ln r_\text{s}$ in units of $27.2\unit{eV}$. The same coefficient follows from the integral above. A logarithm cannot arise from a finite number of terms in powers of the coupling: it is a trace of the infinite sum.
+**High density.** For $r_\text{s}\to0$ the correlation energy per electron, which is negative, behaves as $0.0311\ln r_\text{s}$ in units of $27.2\unit{eV}$. The same coefficient follows from the integral above. A logarithm cannot arise from a finite number of terms in powers of the coupling: it is a trace of the infinite sum.
 
 **Large $q$.** $P_0$ falls as $1/q^2$, and $\varepsilon\to1$. Electrons cannot screen on scales much shorter than their wavelength.
 

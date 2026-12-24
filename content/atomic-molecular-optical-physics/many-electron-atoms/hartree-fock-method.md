@@ -108,13 +108,13 @@ The energy needed to remove all four electrons, the sum of the measured ionizati
 
 ![Left: radial density of the two 1s electrons (dashed), of the two 2s electrons (dotted) and their sum (thin line) in beryllium, showing two shells. Right: height of the energy above its converged value after each round, on a logarithmic scale; the dashed line marks the 2.6 eV that separate the converged value from the measured one.](../../../figures/atomic-molecular-optical-physics/many-electron-atoms/beryllium-hartree-fock.svg)
 
-The $2s$ orbital energy is $\varepsilon_2 = I_2+J_{22}+2J_{12}-K_{12} = -8.42\unit{eV}$. The first ionization energy can be estimated in two ways: from Koopmans' theorem, or as the difference of two separate Hartree-Fock calculations, for the atom and for the ion.
+The $2s$ orbital energy is $\varepsilon_2 = I_2+J_{22}+2J_{12}-K_{12} = -8.42\unit{eV}$. The first ionization energy can be estimated in two ways: from Koopmans' theorem, or as the difference of two separate Hartree-Fock calculations, for the atom and for the ion (for the open $2p$ subshell of the neon ion, with one radial function and the spherical average).
 
 | Atom | Koopmans | Two calculations | Measured |
 |---|---|---|---|
 | He | $24.98\unit{eV}$ | $23.45\unit{eV}$ | $24.59\unit{eV}$ |
 | Be | $8.42\unit{eV}$ | $8.04\unit{eV}$ | $9.32\unit{eV}$ |
-| Ne | $23.14\unit{eV}$ | $19.80\unit{eV}$ | $21.56\unit{eV}$ |
+| Ne | $23.14\unit{eV}$ | $19.84\unit{eV}$ | $21.56\unit{eV}$ |
 
 The two-calculation value is the smaller one in each row, because letting the ion's orbitals relax lowers its energy. For these three atoms it is not the better one. The neutral atom has more electron pairs than the ion and loses more by the neglect of correlation, so the difference comes out too small. In Koopmans' estimate this error and the missing relaxation have opposite signs and partly cancel.
 
@@ -122,7 +122,7 @@ The two-calculation value is the smaller one in each row, because letting the io
 
 The difference between the exact non-relativistic energy and the Hartree-Fock energy is the **correlation energy**. In the true state two electrons avoid each other at every moment, not just on average. A determinant includes this avoidance for equal spins, through antisymmetry, but not for opposite spins.
 
-The measured energy also contains relativistic effects. They lower the Hartree-Fock energy by only $0.07\unit{eV}$ in beryllium, so almost all of the $2.60\unit{eV}$ is correlation. In neon the total misses $13.8\unit{eV}$ out of $3511.7\unit{eV}$, and a relativistic calculation accounts for $3.7\unit{eV}$ of it.
+The measured energy also contains relativistic effects. They lower the Hartree-Fock energy by less than $0.1\unit{eV}$ in beryllium, so almost all of the $2.60\unit{eV}$ is correlation. In neon the total misses $13.8\unit{eV}$ out of $3511.7\unit{eV}$, and a relativistic calculation accounts for about $3.7\unit{eV}$ of it.
 
 ## Checks
 

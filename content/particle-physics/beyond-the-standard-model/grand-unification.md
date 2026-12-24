@@ -94,7 +94,7 @@ $$
 
 The left side of the test is $0.717$. The Standard Model gives $\frac{115}{218}=0.528$. The lines miss: they cross in pairs at $1.0\times10^{13}$, $2.4\times10^{14}$ and $9.5\times10^{16}\unit{GeV}$.
 
-If every known particle has a partner as in *supersymmetry*, the coefficients become $\frac{33}5$, $1$ and $-3$, and the right side is $\frac57=0.714$. With all partners at $1\unit{TeV}$ the three crossings lie between $1.0$ and $2.5\times10^{16}\unit{GeV}$, with $\alpha_G\approx\frac1{26}$.
+If every known particle has a partner as in *supersymmetry*, which also requires a second Higgs doublet, the coefficients become $\frac{33}5$, $1$ and $-3$, and the right side is $\frac57=0.714$. With all partners at $1\unit{TeV}$ the three crossings lie between $1.0$ and $2.5\times10^{16}\unit{GeV}$, with $\alpha_G\approx\frac1{26}$.
 
 ![Inverse gauge couplings against energy scale from 100 GeV to 10¹⁸ GeV, with the hypercharge line solid, the weak line dashed and the strong line dotted. Left: with Standard Model particles the three lines cross in pairs at three different points. Right: with superpartners at 1 TeV they nearly meet at one point near 10¹⁶ GeV](../../../figures/particle-physics/beyond-the-standard-model/running-gauge-couplings.svg)
 
@@ -116,7 +116,7 @@ $$
 
 This estimate can be wrong by a factor of ten or more, since it ignores the internal structure of the proton. With $\alpha_G=\frac1{42}$, about the value near the first crossings above, it gives $5\times10^{27}$ years for $M_X=10^{14}\unit{GeV}$ and $5\times10^{31}$ years for $10^{15}\unit{GeV}$. For the supersymmetric values, $2\times10^{16}\unit{GeV}$ and $\frac1{26}$, it gives $3\times10^{36}$ years.
 
-**Watching many protons.** Nobody waits $10^{34}$ years. The Super-Kamiokande detector in Japan watches a large tank of water. One kiloton contains $3.34\times10^{32}$ protons. Data equivalent to $450$ kiloton-years are thus $1.5\times10^{35}$ proton-years. If the lifetime were $10^{34}$ years, $15$ protons would have decayed to $e^+\pi^0$, and with a detection efficiency of about $38\,\%$ nearly six would have been found. None was. With zero events and negligible background, the $90\,\%$ limit corresponds to $2.3$ expected events:
+**Watching many protons.** Nobody waits $10^{34}$ years. The Super-Kamiokande detector in Japan watches a large tank of water. One kiloton contains $3.34\times10^{32}$ protons. Data equivalent to $450$ kiloton-years are thus $1.5\times10^{35}$ proton-years. If the lifetime were $10^{34}$ years, $15$ protons would have decayed to $e^+\pi^0$, and with a detection efficiency of about $38\,\%$ nearly six would have been found. None was. With zero events observed, the $90\,\%$ limit corresponds to $2.3$ expected events:
 
 $$
 \frac{\tau}{\mathcal B}>\frac{1.5\times10^{35}\times0.385}{2.3}=2.5\times10^{34}\ \text{years},

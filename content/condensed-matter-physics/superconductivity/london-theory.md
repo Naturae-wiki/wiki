@@ -25,7 +25,7 @@ In a normal metal an electric field drives a current. In a superconductor a curr
 
 Follow the field inwards from the surface. The first layer of current reduces it a little. The next layer meets a smaller field, carries a smaller current, and reduces it a little more. A quantity that decreases at a rate proportional to itself falls exponentially. The distance over which it falls by a factor $e$ is the **penetration depth** $\lambda$, a few tens or hundreds of nanometres. Deep inside there is neither field nor current.
 
-![Left: field against depth, in units of the penetration depth, for a sample cooled in a field. The superconductor, solid, keeps only a surface layer of field; a perfect conductor, dashed, would keep all of it. Right: field across superconducting slabs of half-width d in a parallel field; a slab thinner than the penetration depth, dotted, hardly screens at all](../../../figures/condensed-matter-physics/superconductivity/london-field-penetration.svg)
+![Left: field against depth, in units of the penetration depth, for a sample cooled in a field. The superconductor, solid, keeps only a surface layer of field; a perfect conductor, dashed, would keep all of it. Right: field across superconducting slabs of half-width d in a parallel field; a slab with d smaller than the penetration depth, dotted, hardly screens at all](../../../figures/condensed-matter-physics/superconductivity/london-field-penetration.svg)
 
 ## Precise statement
 

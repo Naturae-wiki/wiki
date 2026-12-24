@@ -28,7 +28,7 @@ The price of a sign change is that the gap must pass through zero somewhere. The
 
 ## The materials
 
-**Structure.** All cuprates contain planes of composition $\mathrm{CuO_2}$, in which copper atoms form a nearly square lattice with an oxygen atom between each pair of neighbours. Other layers separate the planes and supply or remove electrons.
+**Structure.** The cuprates of this page contain planes of composition $\mathrm{CuO_2}$, in which copper atoms form a nearly square lattice with an oxygen atom between each pair of neighbours. Other layers separate the planes and supply or remove electrons.
 
 **Doping.** In the parent compound each copper ion has one unpaired electron, and the strong repulsion makes it a *Mott insulator* whose spins order antiferromagnetically. Chemical substitution or extra oxygen removes electrons. Let $p$ be the number of holes added per copper atom of a plane. Superconductivity appears in a limited range of $p$. A widely used empirical formula is
 
@@ -127,7 +127,7 @@ With so few overlapping pairs and a high temperature, thermal fluctuations matte
 ## Common mistakes and limits
 
 - **Saying that there are no Cooper pairs.** The flux quantum in cuprates is $h/2e$. The pairs exist, and it is their symmetry and origin that differ.
-- **Taking $77\unit K$ as a strict definition.** The first cuprate and most iron-based compounds lie below it and are still called high-temperature superconductors.
+- **Taking $77\unit K$ as a strict definition.** The first cuprate and the iron-based compounds of the table lie below it and are still called high-temperature superconductors.
 - **Assuming that all of them are d-wave.** In many iron-based materials the favoured state has no nodes imposed by symmetry, but changes sign between separate parts of the Fermi surface.
 - **Treating BCS formulas as a theory of $T_c$.** The gap equation above explains the symmetry, not the value of $T_c$ nor the dome.
 - **Equating a high $T_c$ with easy use.** Cuprates are brittle ceramics, and boundaries between misaligned grains strongly limit the current.

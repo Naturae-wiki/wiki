@@ -23,7 +23,7 @@ reviews: []
 
 Quantum electrodynamics (QED) is the theory of electrons, positrons and photons. It has a single interaction: an electron line emits or absorbs a photon. Every process is built from this one event, and the simplest processes need it twice. Compton scattering, the collision of two electrons and the annihilation of an electron with a positron are then all described by two vertices joined by one internal line. The picture to keep in mind is that they are *the same* few drawings turned around in time. This page gives the rules that translate the drawings into amplitudes, and works out the three processes at **tree level**, that is without closed loops.
 
-Natural units $\hbar = c = 1$ and the metric $\operatorname{diag}(1,-1,-1,-1)$ are used. The electron has charge $q = -e$ with $e > 0$ and mass $m$, and $\alpha = e^2/4\pi \approx 1/137.04$. The notation $\not a = \gamma^\mu a_\mu$ is used for any four-vector $a$. It obeys $\not a\not b + \not b\not a = 2a\cdot b$, so $\not a\not a = a^2$.
+Natural units $\hbar = c = 1$ and the metric $\operatorname{diag}(1,-1,-1,-1)$ are used. The electron has charge $q = -e$ with $e > 0$ and mass $m$, and $\alpha = e^2/4\pi \approx 1/137.04$. The notation ${\not a} = \gamma^\mu a_\mu$ is used for any four-vector $a$. It obeys ${\not a}{\not b} + {\not b}{\not a} = 2a\cdot b$, so ${\not a}{\not a} = a^2$.
 
 ## Rules
 
@@ -36,12 +36,12 @@ $$
 It is invariant under $\psi \to e^{-iq\Lambda}\psi$, $A_\mu \to A_\mu + \partial_\mu\Lambda$. By the reasoning of the page on [Feynman diagrams](../interactions/feynman-diagrams.md), the amplitude $i\mathcal M$ is the product of:
 
 - $-iq\gamma^\mu$ for each vertex;
-- $\dfrac{i(\not p + m)}{p^2 - m^2 + i\epsilon}$ for an internal electron and $\dfrac{-ig_{\mu\nu}}{k^2 + i\epsilon}$ for an internal photon (Feynman gauge);
+- $\dfrac{i({\not p} + m)}{p^2 - m^2 + i\epsilon}$ for an internal electron and $\dfrac{-ig_{\mu\nu}}{k^2 + i\epsilon}$ for an internal photon (Feynman gauge);
 - $u(p)$ for an incoming electron, $\bar u(p)$ for an outgoing one, $\bar v(p)$ for an incoming positron, $v(p)$ for an outgoing one;
 - $\epsilon_\mu(k)$ for an incoming photon and $\epsilon^*_\mu(k)$ for an outgoing one;
 - a relative minus sign between diagrams that differ by the exchange of two identical fermions.
 
-The matrices are written against the arrow of each electron line. For unpolarized particles $|\mathcal M|^2$ is summed over final spins and averaged over initial ones. The sums $\sum_su\bar u = \not p + m$ and $\sum_sv\bar v = \not p - m$ turn products of spinors into traces, and photon sums use $\sum\epsilon_\mu\epsilon^*_\nu \to -g_{\mu\nu}$. The basic traces are $\operatorname{Tr}\not a\not b = 4a\cdot b$ and $\operatorname{Tr}\not a\not b\not c\not d = 4[(a\cdot b)(c\cdot d) - (a\cdot c)(b\cdot d) + (a\cdot d)(b\cdot c)]$. A trace of an odd number of $\gamma$ matrices is zero.
+The matrices are written against the arrow of each electron line. For unpolarized particles $|\mathcal M|^2$ is summed over final spins and averaged over initial ones. The sums $\sum_su\bar u = {\not p} + m$ and $\sum_sv\bar v = {\not p} - m$ turn products of spinors into traces, and photon sums use $\sum\epsilon_\mu\epsilon^*_\nu \to -g_{\mu\nu}$. The basic traces are $\operatorname{Tr}{\not a}{\not b} = 4a\cdot b$ and $\operatorname{Tr}{\not a}{\not b}{\not c}{\not d} = 4[(a\cdot b)(c\cdot d) - (a\cdot c)(b\cdot d) + (a\cdot d)(b\cdot c)]$. A trace of an odd number of $\gamma$ matrices is zero.
 
 ![The two tree diagrams of each process, with time running from left to right; straight lines with arrows are electrons and wavy lines are photons. Top: Compton scattering. Middle: Møller scattering, whose two amplitudes are subtracted. Bottom: annihilation into two photons, which is the Compton pair of diagrams turned on its side](../../../figures/quantum-field-theory/quantum-electrodynamics/tree-level-diagrams.svg)
 
@@ -50,18 +50,18 @@ The matrices are written against the arrow of each electron line. For unpolarize
 For $e^-(p) + \gamma(k) \to e^-(p') + \gamma(k')$ the electron can absorb first or emit first. The propagator denominators are $(p + k)^2 - m^2 = 2p\cdot k$ and $(p - k')^2 - m^2 = -2p\cdot k'$, so
 
 $$
-\mathcal M = -e^2\,\epsilon'^*_\mu\epsilon_\nu\,\bar u(p')\left[\frac{\gamma^\mu(\not p + \not k + m)\gamma^\nu}{2p\cdot k} - \frac{\gamma^\nu(\not p - \not k' + m)\gamma^\mu}{2p\cdot k'}\right]u(p) .
+\mathcal M = -e^2\,\epsilon'^*_\mu\epsilon_\nu\,\bar u(p')\left[\frac{\gamma^\mu({\not p} + {\not k} + m)\gamma^\nu}{2p\cdot k} - \frac{\gamma^\nu({\not p} - {\not k}' + m)\gamma^\mu}{2p\cdot k'}\right]u(p) .
 $$
 
-**Gauge invariance needs both diagrams.** Replace $\epsilon_\nu$ by $k_\nu$. The Dirac equation $(\not p - m)u(p) = 0$ gives $(\not p + \not k + m)\not k\,u(p) = 2p\cdot k\,u(p)$, so the first term becomes $\bar u'\gamma^\mu u$. In the second, $p - k' = p' - k$ and $\bar u(p')(\not p' - m) = 0$ give $\bar u(p')\not k(\not p' - \not k + m) = 2p'\cdot k\,\bar u(p')$. Since $p'\cdot k = p\cdot k'$, this term is $-\bar u'\gamma^\mu u$. The sum is zero, and neither diagram vanishes alone.
+**Gauge invariance needs both diagrams.** Replace $\epsilon_\nu$ by $k_\nu$. The Dirac equation $({\not p} - m)u(p) = 0$ gives $({\not p} + {\not k} + m){\not k}\,u(p) = 2p\cdot k\,u(p)$, so the first term becomes $\bar u'\gamma^\mu u$. In the second, $p - k' = p' - k$ and $\bar u(p')({\not p}' - m) = 0$ give $\bar u(p'){\not k}({\not p}' - {\not k} + m) = 2p'\cdot k\,\bar u(p')$. Since $p'\cdot k = p\cdot k'$, this term is $-\bar u'\gamma^\mu u$. The sum is zero, and neither diagram vanishes alone.
 
-**Squared amplitude.** Work in the frame where the initial electron is at rest and choose real polarization vectors without time component. Then $p\cdot\epsilon = p\cdot\epsilon' = 0$, and moving $\not p$ to the right with $\not p\not\epsilon = -\not\epsilon\not p$ gives $(\not p + m)\not\epsilon\,u(p) = 0$. The amplitude shrinks to
+**Squared amplitude.** Work in the frame where the initial electron is at rest and choose real polarization vectors without time component. Then $p\cdot\epsilon = p\cdot\epsilon' = 0$, and moving ${\not p}$ to the right with ${\not p}{\not\epsilon} = -{\not\epsilon}{\not p}$ gives $({\not p} + m){\not\epsilon}\,u(p) = 0$. The amplitude shrinks to
 
 $$
-\mathcal M = -e^2\,\bar u(p')\left[\frac{\not\epsilon'\not k\not\epsilon}{2p\cdot k} + \frac{\not\epsilon\not k'\not\epsilon'}{2p\cdot k'}\right]u(p) .
+\mathcal M = -e^2\,\bar u(p')\left[\frac{{\not\epsilon}'{\not k}{\not\epsilon}}{2p\cdot k} + \frac{{\not\epsilon}{\not k}'{\not\epsilon}'}{2p\cdot k'}\right]u(p) .
 $$
 
-Its square is a trace of up to eight matrices, which reduces with the rules above and $\not k\not k = 0$. With $\omega = p\cdot k/m$ and $\omega' = p\cdot k'/m$, the photon energies in this frame, the average over electron spins is
+Its square is a trace of up to eight matrices, which reduces with the rules above and ${\not k}{\not k} = 0$. With $\omega = p\cdot k/m$ and $\omega' = p\cdot k'/m$, the photon energies in this frame, the average over electron spins is
 
 $$
 \tfrac12\sum_\text{spins}|\mathcal M|^2 = e^4\left[\frac{\omega'}{\omega} + \frac{\omega}{\omega'} + 4(\vec\epsilon\cdot\vec\epsilon\,')^2 - 2\right].
@@ -90,10 +90,10 @@ $$
 Consider energies high enough to neglect $m$. Then $s + t + u = 0$ and $2p_1\cdot p_2 = 2p_3\cdot p_4 = s$, $2p_1\cdot p_3 = 2p_2\cdot p_4 = -t$, $2p_1\cdot p_4 = 2p_2\cdot p_3 = -u$. The square of the first term contains
 
 $$
-\operatorname{Tr}(\not p_3\gamma^\mu\not p_1\gamma^\nu)\operatorname{Tr}(\not p_4\gamma_\mu\not p_2\gamma_\nu) = 32\left[(p_1\cdot p_2)(p_3\cdot p_4) + (p_1\cdot p_4)(p_2\cdot p_3)\right] = 8(s^2 + u^2) .
+\operatorname{Tr}({\not p}_3\gamma^\mu{\not p}_1\gamma^\nu)\operatorname{Tr}({\not p}_4\gamma_\mu{\not p}_2\gamma_\nu) = 32\left[(p_1\cdot p_2)(p_3\cdot p_4) + (p_1\cdot p_4)(p_2\cdot p_3)\right] = 8(s^2 + u^2) .
 $$
 
-Exchanging $p_3$ and $p_4$ gives $8(s^2 + t^2)$ for the second. The interference is one long trace, $\operatorname{Tr}(\not p_3\gamma^\mu\not p_1\gamma^\nu\not p_4\gamma_\mu\not p_2\gamma_\nu) = -32(p_1\cdot p_2)(p_3\cdot p_4) = -8s^2$. Its sign and the minus sign in $\mathcal M$ cancel. Dividing by the four initial spin states,
+Exchanging $p_3$ and $p_4$ gives $8(s^2 + t^2)$ for the second. The interference is one long trace, $\operatorname{Tr}({\not p}_3\gamma^\mu{\not p}_1\gamma^\nu{\not p}_4\gamma_\mu{\not p}_2\gamma_\nu) = -32(p_1\cdot p_2)(p_3\cdot p_4) = -8s^2$. Its sign and the minus sign in $\mathcal M$ cancel. Dividing by the four initial spin states,
 
 $$
 \overline{|\mathcal M|^2} = 2e^4\left[\frac{s^2 + u^2}{t^2} + \frac{s^2 + t^2}{u^2} + \frac{2s^2}{tu}\right], \qquad \left(\frac{\dd\sigma}{\dd\Omega}\right)_\text{CM} = \frac{\overline{|\mathcal M|^2}}{64\pi^2s} .
@@ -119,7 +119,7 @@ $$
 
 ## Worked example: a 662 keV gamma ray
 
-Caesium-137 sources emit photons of $\omega = 0.662\unit{MeV}$, and $\omega/m = 0.662/0.5110 = 1.295$. The natural length is the classical electron radius $r_e = \alpha/m = 2.818\unit{fm}$, with $r_e^2 = 7.94\unit{fm^2}$. At $\theta = 90^\circ$, $\omega'/\omega = 1/2.295 = 0.4356$ and
+Caesium-137 sources emit photons of $\omega = 0.662\unit{MeV}$, and $\omega/m = 0.662/0.5110 = 1.2955$. The natural length is the classical electron radius $r_e = \alpha/m = 2.818\unit{fm}$, with $r_e^2 = 7.94\unit{fm^2}$. At $\theta = 90^\circ$, $\omega'/\omega = 1/2.2955 = 0.4356$ and
 
 $$
 \frac{\dd\sigma}{\dd\Omega} = \frac{7.94}{2}\,(0.4356)^2\,(0.4356 + 2.2955 - 1)\unit{fm^2/sr} = 1.30\unit{fm^2/sr} .

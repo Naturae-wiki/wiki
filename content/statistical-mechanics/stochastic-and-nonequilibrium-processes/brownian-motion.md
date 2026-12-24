@@ -100,10 +100,10 @@ The force has disappeared from the answer, so the relation also holds without it
 
 ## Worked example: a micrometre bead
 
-Take a polystyrene bead of radius $a = 0.50\unit{\mu m}$ in water at $T = 298\unit K$, where $\eta = 8.9\times10^{-4}\unit{Pa\,s}$. Then $\gamma = 6\pi\eta a = 8.39\times10^{-9}\unit{kg/s}$, $k_\text{B}T = 4.12\times10^{-21}\unit J$ and
+Take a polystyrene bead of radius $a = 0.50\unit{\mu m}$ in water at $T = 298\unit K$, where $\eta = 8.9\times10^{-4}\unit{Pa\,s}$. Then $\gamma = 6\pi\eta a = 8.39\times10^{-9}\unit{kg/s}$, $k_\text{B}T = 4.11\times10^{-21}\unit J$ and
 
 $$
-D = \frac{4.12\times10^{-21}\unit J}{8.39\times10^{-9}\unit{kg/s}} = 4.9\times10^{-13}\unit{m^2/s} = 0.49\unit{\mu m^2/s}
+D = \frac{4.11\times10^{-21}\unit J}{8.39\times10^{-9}\unit{kg/s}} = 4.9\times10^{-13}\unit{m^2/s} = 0.49\unit{\mu m^2/s}
 $$
 
 The root-mean-square displacement along one axis, $\sqrt{2Dt}$, is $0.99\unit{\mu m}$ after one second, $7.7\unit{\mu m}$ after one minute and $59\unit{\mu m}$ after one hour. The motion is easy to see through a microscope, but it is a very poor way of travelling far.

@@ -108,7 +108,7 @@ A donor at distance $d$ still acts on the electrons, but weakly. A component of 
 - **Mixing units of density.** Here $n$ is per area. Tables often use $\mathrm{cm^{-2}}$: $10^{11}\unit{cm^{-2}} = 10^{15}\unit{m^{-2}}$.
 - **Raising the density without limit.** Beyond $E_F = E_2$ the second subband fills, and electrons can scatter between the two.
 - **Copying the formulas to other materials.** In silicon (100) layers two equivalent valleys are occupied, so $k_F = \sqrt{\pi n}$. In graphene the energy is not quadratic in $k$.
-- **Neglecting interactions.** The mean spacing $1/\sqrt{\pi n}$ is $10.3\unit{nm}$, and the Bohr radius in GaAs, $4\pi\varepsilon\hbar^2/me^2$, is $10.1\unit{nm}$. Kinetic and Coulomb energies are comparable, and at lower density the Coulomb energy dominates.
+- **Neglecting interactions.** The circle that contains one electron on average has the radius $1/\sqrt{\pi n} = 10.3\unit{nm}$, and the Bohr radius in GaAs, $4\pi\varepsilon\hbar^2/me^2$, is $10.1\unit{nm}$. Kinetic and Coulomb energies are comparable, and at lower density the Coulomb energy dominates.
 
 ## Connections
 

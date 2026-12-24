@@ -2,7 +2,7 @@
 
 Left: squares whose area is proportional to |U_ai|. Right: each mass state as a bar divided
 according to |U_ai|^2, in the normal and in the inverted ordering (gaps not to scale).
-Parameters: NuFIT 7.0 (arXiv:2612.27390, December 2026), normal ordering, fit "with ATM-IC23".
+Parameters: NuFIT 7.0 (arXiv:2612.27390, December 2026), fit "with ATM-IC23", best fit of each ordering.
 Used by content/particle-physics/neutrinos/pmns-matrix.md.
 Run: python figures/particle-physics/neutrinos/pmns-matrix-and-mass-states.py
 """
@@ -36,13 +36,18 @@ def save(out, w, h):
         "\n".join([head, *out, "</svg>"]) + "\n", encoding="utf-8")
 
 
-S12, S13, S23, DELTA = 0.3039, 0.02240, 0.480, 207 * pi / 180   # sin^2 of the angles, CP phase
-s12, s13, s23 = sqrt(S12), sqrt(S13), sqrt(S23)
-c12, c13, c23 = sqrt(1 - S12), sqrt(1 - S13), sqrt(1 - S23)
-e = cos(DELTA) + 1j * sin(DELTA)
-U = [[c12 * c13, s12 * c13, s13 / e],
-     [-s12 * c23 - c12 * s23 * s13 * e, c12 * c23 - s12 * s23 * s13 * e, s23 * c13],
-     [s12 * s23 - c12 * c23 * s13 * e, -c12 * s23 - s12 * c23 * s13 * e, c23 * c13]]
+def pmns(S12, S13, S23, delta):
+    """Mixing matrix from the sin^2 of the three angles and the CP phase in degrees."""
+    s12, s13, s23 = sqrt(S12), sqrt(S13), sqrt(S23)
+    c12, c13, c23 = sqrt(1 - S12), sqrt(1 - S13), sqrt(1 - S23)
+    e = cos(delta * pi / 180) + 1j * sin(delta * pi / 180)
+    return [[c12 * c13, s12 * c13, s13 / e],
+            [-s12 * c23 - c12 * s23 * s13 * e, c12 * c23 - s12 * s23 * s13 * e, s23 * c13],
+            [s12 * s23 - c12 * c23 * s13 * e, -c12 * s23 - s12 * c23 * s13 * e, c23 * c13]]
+
+
+U = pmns(0.3039, 0.02240, 0.480, 207)      # normal ordering
+U_IO = pmns(0.3034, 0.02245, 0.553, 287)   # inverted ordering
 FLAV, COL = ("νₑ", "ν<tspan font-size='9' dy='3'>μ</tspan>", "ν<tspan font-size='9' dy='3'>τ</tspan>"), (RED, BLUE, GREEN)
 out = []
 for i in range(3):
@@ -57,8 +62,8 @@ for i in range(3):
         out.append(text(x, y + (4 if v > 0.2 else 26), f"{v:.2f}", "middle"))
 
 
-def bar(x, y, i):
-    """Mass state i as a bar 116 px long, divided by flavour."""
+def bar(x, y, i, U):
+    """Mass state i as a bar 116 px long, divided by flavour according to U."""
     left = x
     for a in range(3):
         w = 116 * abs(U[a][i]) ** 2
@@ -75,9 +80,9 @@ out.append('<text transform="translate(304 160) rotate(-90)" text-anchor="middle
 out.append(text(400, 24, "normal ordering", "middle"))
 out.append(text(576, 24, "inverted ordering", "middle"))
 for i, y in ((2, 50), (1, 206), (0, 240)):
-    bar(342, y, i)
+    bar(342, y, i, U)
 for i, y in ((1, 50), (0, 84), (2, 240)):
-    bar(518, y, i)
+    bar(518, y, i, U_IO)
 for x, ya, yb in ((400, 74, 202), (576, 108, 236)):
     out.append(line([(x, ya), (x, yb)], INK, "3 3", 1))
     out.append(text(x, (ya + yb) / 2 + 4, "2.5 × 10⁻³ eV²", "middle", size=11, box=86))

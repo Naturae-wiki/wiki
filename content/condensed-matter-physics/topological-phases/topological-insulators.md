@@ -84,9 +84,9 @@ with $M = m+2>0$ in the crystal and $M<0$ in the vacuum. The solution with $\sig
 
 ![Left: for m = −1 the shaded bulk energies leave a gap, crossed by an edge state with spin up, solid, and one with spin down, dashed, meeting at zero wave number. Centre: for m = −3 the gap is empty. Right: at each edge of the strip the two spins move in opposite directions, and the directions are exchanged between the two edges](../../../figures/condensed-matter-physics/topological-phases/helical-edge-spectrum.svg)
 
-**A test of the protection.** We added to a strip with $m=-1$ a random coupling of strength $0.2\,\varepsilon$ that mixes orbitals and spins. When the coupling is symmetric under $\Theta$, the two edge levels at $k_y = 0$ still coincide within rounding errors. When it is odd under $\Theta$, as a magnetic perturbation would be, the levels of an edge are separated by a gap of about $0.25\,\varepsilon$.
+**A test of the protection.** We added to a strip with $m=-1$ a random coupling of strength $0.2\,\varepsilon$ that mixes orbitals and spins. When the coupling is symmetric under $\Theta$, the two edge levels at $k_y = 0$ still coincide within rounding errors. When it is odd under $\Theta$, as a magnetic perturbation would be, the levels of an edge are separated by a gap. Its size depends on the random numbers; in our sample it was about $0.25\,\varepsilon$.
 
-**A real case.** Quantum wells of $\mathrm{HgTe}$ thicker than $6.3\unit{nm}$ have inverted bands. For a $7\unit{nm}$ well, calculations give $\hbar v = 0.365\unit{eV\,nm}$ and a half-gap $|M|$ of $10\unit{meV}$. The edge states move at $v = 5.5\times10^5\unit{m/s}$ and decay over $\hbar v/|M| = 36\unit{nm}$. Each of the two edges contributes one channel in the direction of the current, with conductance $e^2/h$. A two-terminal sample should show
+**A real case.** Quantum wells of $\mathrm{HgTe}$ thicker than $6.3\unit{nm}$ have inverted bands. For a $7\unit{nm}$ well, calculations give $\hbar v = 0.365\unit{eV\,nm}$ and a half-gap $|M|$ of $10\unit{meV}$. The edge states move at $v = 5.5\times10^5\unit{m/s}$ and decay over $\hbar v/|M| = 36.5\unit{nm}$. Each of the two edges contributes one channel in the direction of the current, with conductance $e^2/h$. A two-terminal sample should show
 
 $$
 G = \frac{2e^2}h = 77.5\unit{\mu S},\qquad \frac1G = 12.9\unit{k\Omega} .
@@ -102,7 +102,7 @@ $$
 H_\text{surf} = \hbar v\,(\sigma_xk_y-\sigma_yk_x),\qquad E = \pm\hbar v|\vec k| .
 $$
 
-The spin is perpendicular to $\vec k$. Time reversal forbids the term proportional to $\sigma_z$ that would open a gap, because $\sigma_z$ is odd. Going around the cone the spin turns once and the [Berry phase](berry-curvature-of-bloch-bands.md) has modulus $\pi$.
+The spin is perpendicular to $\vec k$. Time reversal forbids a constant term proportional to $\sigma_z$, which would open a gap, because $\sigma_z$ is odd. Going around the cone the spin turns once and the [Berry phase](berry-curvature-of-bloch-bands.md) has modulus $\pi$.
 
 The first example found was an alloy of bismuth and antimony. Bismuth selenide, $\mathrm{Bi_2Se_3}$, is simpler, with one cone and a gap of about $0.3\unit{eV}$. With the measured $v\approx5\times10^5\unit{m/s}$, a Fermi energy $0.2\unit{eV}$ above the crossing gives $k_\text F = 0.61\unit{nm^{-1}}$ and a density $k_\text F^2/4\pi = 2.9\times10^{16}\unit{m^{-2}}$. The factor is $4\pi$ and not $2\pi$ because each $\vec k$ holds one state, not two.
 

@@ -101,7 +101,7 @@ and the real one is lower. Dividing the gap by $k_\text{B}$ gives $4.4\times10^4
 
 ## Real materials
 
-**Vanadium sesquioxide.** Each vanadium ion has two $3d$ electrons in overlapping bands that are only partly filled. Pure $\mathrm{V_2O_3}$ is a metal at room temperature and becomes insulating on cooling to about $150\unit K$, together with a change of crystal structure. With about $2\%$ of chromium it is insulating at room temperature, with a resistivity higher by many orders of magnitude, and the symmetry of the crystal does not change. A pressure of only about $2\unit{kbar}$ ($0.2\unit{GPa}$) restores the metal. Since the number of electrons and the symmetry stay the same, this is regarded as a prototype of the Mott transition.
+**Vanadium sesquioxide.** Each vanadium ion has two $3d$ electrons in overlapping bands that are only partly filled. Pure $\mathrm{V_2O_3}$ is a metal at room temperature and becomes insulating on cooling to about $150\unit K$, together with a change of crystal structure. With about $2\%$ of chromium it is insulating at room temperature, with a much higher resistivity, and the symmetry of the crystal does not change. A pressure of only about $2\unit{kbar}$ ($0.2\unit{GPa}$) restores the metal. Since the number of electrons and the symmetry stay the same, this is regarded as a prototype of the Mott transition.
 
 **Copper oxides.** In $\mathrm{La_2CuO_4}$ each copper ion has nine $3d$ electrons, one less than a full shell. Band theory predicts a half-filled band, but the compound is an antiferromagnetic insulator. Replacing part of the lanthanum by strontium removes electrons. The holes move, and the material becomes a metal and a superconductor.
 

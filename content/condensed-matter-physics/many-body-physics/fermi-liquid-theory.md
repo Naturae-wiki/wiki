@@ -111,7 +111,7 @@ Helium-3 atoms are fermions of spin $\tfrac12$. At zero pressure and low tempera
 
 **From sound.** The sound velocity $c$ obeys $mc^2 = n\,\partial\mu/\partial n$. With the results above, $c^2 = \tfrac13(v_\text{F}^*)^2(m^*/m)(1+F_0^\text{s})$. The measured $c\approx183\unit{m/s}$ gives $1+F_0^\text{s} = 10.3$. The liquid is thus harder to compress than the free gas by a factor $10.3/2.80 = 3.7$: the atoms have hard cores.
 
-**From magnetism.** The measured susceptibility is about ten times that of the free gas and corresponds to $F_0^\text{a} = -0.72$, since $\chi/\chi_0 = 2.80/0.277 = 10.1$. The large factor is due more to $F_0^\text{a}$ than to the mass.
+**From magnetism.** The measured susceptibility is about ten times that of the free gas and corresponds to $F_0^\text{a} = -0.723$, since $\chi/\chi_0 = 2.80/0.277 = 10.1$. The large factor is due more to $F_0^\text{a}$ than to the mass.
 
 None of these corrections is small, and still a few numbers are enough to describe the response of the cold liquid. Below about $1\unit{mK}$ the liquid becomes superfluid and the description changes.
 

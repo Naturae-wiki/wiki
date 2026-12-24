@@ -106,7 +106,7 @@ $$
 
 The integers $\nu$ connect a whole row of classical vacua, as if the double well were replaced by a periodic potential. The true vacua are superpositions labelled by an angle $\theta$, and different $\theta$ describe different theories.
 
-**Size of the effect.** With $\alpha = g^2/4\pi$ the weight is $e^{-2\pi/\alpha}$. For the weak interaction $\alpha \approx 0.034$ at the mass of the $Z$ boson, and the factor is $e^{-186} \approx 10^{-81}$. For the strong interaction with $\alpha_s = 0.3$ it is $e^{-20.9} \approx 8\times10^{-10}$. The coupling grows with the size $\rho$, so large instantons are far less suppressed, and there the dilute-gas approximation is no longer reliable.
+**Size of the effect.** With $\alpha = g^2/4\pi$ the weight is $e^{-2\pi/\alpha}$. For the weak interaction $\alpha \approx 0.0338$ at the mass of the $Z$ boson, and the factor is $e^{-186} \approx 10^{-81}$. For the strong interaction with $\alpha_s = 0.3$ it is $e^{-20.9} \approx 8\times10^{-10}$. The coupling grows with the size $\rho$, so large instantons are far less suppressed, and there the dilute-gas approximation is no longer reliable.
 
 ## Checks
 

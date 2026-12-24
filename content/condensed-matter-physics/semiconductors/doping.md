@@ -93,7 +93,7 @@ Take $N_d = 1.0\times10^{22}\unit{m^{-3}}$, $N_a = 0$, at $300\unit K$, where $k
 
 - **Freeze-out:** in the cold, electrons fall back on the donors. In this example half the donors are neutral at $87\unit K$.
 - **Extrinsic:** the density stays close to $N_d$ over hundreds of kelvin. Devices are designed for this range.
-- **Intrinsic:** when hot, excitation across the gap dominates. With a constant gap, $n_i$ reaches $N_d$ at about $740\unit K$. The real gap shrinks on heating, so the crossing comes earlier.
+- **Intrinsic:** when hot, excitation across the gap dominates. With the constant gap of $1.12\unit{eV}$ and the hole mass $0.59\,m_e$ used in the figure, $n_i$ reaches $N_d$ at about $740\unit K$. The real gap shrinks on heating, so the crossing comes earlier.
 
 ## Checks
 

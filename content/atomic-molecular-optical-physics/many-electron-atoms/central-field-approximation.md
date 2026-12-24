@@ -95,7 +95,7 @@ Energies are counted from the ionization limit. The term $\hbar^2\ell(\ell+1)/2m
 
 **Quantum defect.** Measured levels are often written as $\varepsilon_{n\ell} = -13.606\unit{eV}/(n-\delta)^2$. For $3s$, $n-\delta = \sqrt{13.606/5.139} = 1.627$, so $\delta = 1.37$. The same calculation gives $0.88$ for $3p$ and $0.01$ for $3d$. For $4s$ it gives $1.36$, nearly the $3s$ value, because inside the core the shape of the orbital hardly depends on $n$.
 
-**The yellow line.** The measured gap between $3p$ and $3s$ is $2.10\unit{eV}$, a wavelength of $590\unit{nm}$. The model gives $1.80\unit{eV}$. The computed $3s$ level is $0.68\unit{eV}$ too high. Including exchange with the core, as in the *Hartree-Fock method*, brings it to $-4.96\unit{eV}$. Most of what is left reflects the response of the core to the position of the outer electron, which an average field leaves out.
+**The yellow line.** The measured gap between $3p$ and $3s$ is $2.104\unit{eV}$, a wavelength of $589\unit{nm}$. The model gives $1.80\unit{eV}$. The computed $3s$ level is $0.68\unit{eV}$ too high. Including exchange with the core, as in the *Hartree-Fock method*, brings it to $-4.96\unit{eV}$. Most of what is left reflects the response of the core to the position of the outer electron, which an average field leaves out.
 
 ## Checks
 

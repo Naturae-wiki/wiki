@@ -28,7 +28,7 @@ $$
 \rho_{aa}=\overline{|c_a|^2},\qquad \rho_{bb}=\overline{|c_b|^2},\qquad \rho_{ba}=\overline{c_b\,c_a^*},\qquad \rho_{ab}=\rho_{ba}^*,
 $$
 
-where the bar is the average over many identically prepared atoms. Together they form the **density matrix** $\rho$. It is a pure number, not to be confused with the spectral energy density $\rho(\omega)$ of the earlier pages. The diagonal elements are the **populations**, with $\rho_{aa}+\rho_{bb}=1$. The element $\rho_{ba}$ is the **coherence**. It measures how far the atoms oscillate in step, and the average oscillating dipole of the sample is proportional to it. If the phases of the atoms are random, $\rho_{ba}=0$, even when each atom is in a superposition.
+where the bar is the average over many identically prepared atoms. Together they form the **density matrix** $\rho$. Its elements are pure numbers, not to be confused with the spectral energy density $\rho(\omega)$ of the earlier pages. The diagonal elements are the **populations**, with $\rho_{aa}+\rho_{bb}=1$. The element $\rho_{ba}$ is the **coherence**. It measures how far the atoms oscillate in step, and the average oscillating dipole of the sample is proportional to it. If the phases of the atoms are random, $\rho_{ba}=0$, even when each atom is in a superposition.
 
 ## The equations
 
@@ -87,7 +87,7 @@ $$
 \dot u=\Delta\,v-\gamma u,\qquad \dot v=-\Delta\,u-\Omega\,w-\gamma v,\qquad \dot w=\Omega\,v-\Gamma(w+1).
 $$
 
-Without decay these equations say that the vector $(u,v,w)$ turns about the fixed axis $(\Omega,0,-\Delta)$ at the rate $\sqrt{\Omega^2+\Delta^2}$, the generalized Rabi frequency. They have the form of the equations that Felix Bloch wrote for nuclear magnetization, hence the name. Decay shortens the vector and pulls it towards $w=-1$.
+Without decay these equations say that the vector $(u,v,w)$ turns about the fixed axis $(\Omega,0,-\Delta)$ at the rate $\sqrt{\Omega^2+\Delta^2}$, the generalized Rabi frequency. They have the form of the equations that Felix Bloch wrote for nuclear magnetization, hence the name. Loss of coherence shrinks $u$ and $v$, and spontaneous emission also pulls $w$ towards $-1$.
 
 ## Steady state and saturation
 
@@ -125,7 +125,7 @@ Use the two-level transition of the sodium D2 line from the page on Rabi oscilla
 
 **Scattering rate.** Each decay emits a photon, so the atom scatters $\Gamma\rho_{bb}$ photons per second. At $I=I_\text{sat}$ on resonance $\rho_{bb}=\tfrac14$ and the rate is $1.54\times10^7\unit{s^{-1}}$. At $\Delta=-\Gamma/2$ it is $\Gamma/6=1.03\times10^7\unit{s^{-1}}$. The upper limit is $\Gamma/2=3.09\times10^7\unit{s^{-1}}$. Each absorbed photon changes the velocity by $\hbar\omega/(Mc)=2.95\unit{cm/s}$, with $M$ the mass of the atom, so the largest acceleration is $9.1\times10^5\unit{m/s^2}$.
 
-**With collisions.** Add dephasing at $\gamma_\varphi=1.23\times10^8\unit{s^{-1}}$, the collision rate of the example with $1\unit{kPa}$ of argon. Then $\gamma=1.54\times10^8\unit{s^{-1}}=2.50\,\Gamma$. The same light on resonance gives $S=\Omega^2/(\gamma\Gamma)=0.20$ and $\rho_{bb}=0.083$, one third of the previous value.
+**With collisions.** Add dephasing at $\gamma_\varphi=1.23\times10^8\unit{s^{-1}}$, the collision rate of the example with $1\unit{kPa}$ of argon. Then $\gamma=1.54\times10^8\unit{s^{-1}}=2.49\,\Gamma$. The same light on resonance gives $S=\Omega^2/(\gamma\Gamma)=0.20$ and $\rho_{bb}=0.084$, one third of the previous value.
 
 ## Checks
 

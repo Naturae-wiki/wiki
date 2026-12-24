@@ -129,7 +129,7 @@ $$
 \Delta n = \frac{22}{5.89\times10^{-7}}\times(1.0\times10^{-4})^2 \approx 0.37
 $$
 
-They reported a displacement that could be as small as a fortieth of the expected one. Since $\Delta n\propto v^2$, a fortieth means an ether wind of $30/\sqrt{40} = 4.7\unit{km/s}$, about a sixth of the Earth's orbital speed. Their own conclusion was a wind probably below one sixth of that speed and certainly below one fourth.
+They reported that any displacement was certainly less than a twentieth of the expected one, and probably less than a fortieth. Since $\Delta n\propto v^2$, a fortieth means an ether wind of $30/\sqrt{40} = 4.7\unit{km/s}$, about a sixth of the Earth's orbital speed. Their own conclusion was a wind probably below one sixth of that speed and certainly below one fourth.
 
 ## The second cloud, and what Kelvin really said
 

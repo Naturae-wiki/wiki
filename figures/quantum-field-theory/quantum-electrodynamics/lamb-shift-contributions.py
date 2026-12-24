@@ -70,7 +70,7 @@ for i, (name, c) in enumerate(TERMS):
     style = f'fill="#fff" stroke="{RED}" stroke-dasharray="3 2"' if neg else f'fill="{BLUE}" stroke="{BLUE}"'
     L.append(f'<rect x="{px(a):.1f}" y="{y}" width="{max(px(b) - px(a), 1):.1f}" height="20" {style}/>')
     T.append(txt(XL - 8, y + 14, name, "end", 11))
-    T.append(txt(px(a) - 6 if i else px(500), y + 14, f"{P * c:+.1f}", "end" if i else "middle"))
+    T.append(txt(px(a) - 6 if i else px(500), y + 14, f"{P * c:+.1f}".replace("-", "−"), "end" if i else "middle"))
     if i == 0:
         T[-1] = T[-1].replace("<text ", '<text fill="#fff" ')
     run = new

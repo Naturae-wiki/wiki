@@ -89,7 +89,7 @@ $$
 \langle aX\rangle_0 = \sum_j\pm\frac{\{a,X_j\}}{1+e^{-\beta\xi}}\,\langle X^{(j)}\rangle_0 = \sum_j\pm\langle aX_j\rangle_0\,\langle X^{(j)}\rangle_0
 $$
 
-Repeating this, the average becomes the sum over all ways of pairing the operators. Each pair is a $\mathcal G^0$: a solid line. Each pairing is a diagram.
+If the first operator is an $a^\dagger$, the same steps hold with $-\xi$ in place of $\xi$. Repeating this, the average becomes the sum over all ways of pairing the operators. Each pair is a $\mathcal G^0$: a solid line. Each pairing is a diagram.
 
 **What cancels.** Diagrams with a piece not connected to the outer lines multiply the others by a common factor. That factor is exactly $\langle S\rangle_0$, the denominator. Relabelling the $m$ interactions cancels $1/m!$, and exchanging the two ends of a wavy line cancels the $\tfrac12$ in $V$. The loop sign arises because closing a loop requires an odd number of exchanges.
 

@@ -118,7 +118,7 @@ $$
 m_{\beta\beta}<\frac{m_e}{g_A^2|M|\sqrt{G\,T_{1/2}}}=\frac{0.511\times10^6\unit{eV}}{1.613\times2.355\times10^6\,|M|}=\frac{0.135\unit{eV}}{|M|}.
 $$
 
-The limit quoted by the experiment is a range, $28$ to $122\unit{meV}$. It corresponds to $|M|$ from $4.8$ down to $1.1$, the spread of the nuclear models used. A set of calculations that start from the forces between nucleons gives smaller values, $1.08$ to $1.90$, hence weaker limits, $71$ to $125\unit{meV}$. A combination of several experiments published in June 2026 finds $30$ to $76\unit{meV}$ with the older models and $77$ to $132\unit{meV}$ with the new ones. Whether the inverted band has been touched depends on nuclear theory.
+The limit quoted by the experiment is a range, $28$ to $122\unit{meV}$. It corresponds to $|M|$ from $4.8$ down to $1.1$, the spread of the nuclear models used. A set of calculations that start from the forces between nucleons gives values near the lower end, $1.08$ to $1.90$, hence weaker limits, $71$ to $125\unit{meV}$. A combination of several experiments published in June 2026 finds $30$ to $76\unit{meV}$ with the older models and $77$ to $132\unit{meV}$ with the new ones. Whether the inverted band has been touched depends on nuclear theory.
 
 ## Worked example 2: counting decays
 

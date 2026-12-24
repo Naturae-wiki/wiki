@@ -93,7 +93,7 @@ The staircase has a practical advantage. In the bulk the density of states vanis
 
 **Excitons.** The attraction between electron and hole adds a sharp line below each step. In bulk GaAs the binding energy is $4.2\unit{meV}$. If the motion were confined exactly to a plane, the hydrogen problem in two dimensions would give four times as much. Real wells lie between: measurements on wells $10\unit{nm}$ thick give between $9$ and $10\unit{meV}$. The bound pair is squeezed, and the two particles stay closer together. The line of our example therefore lies near $1.548\unit{eV}$, or $801\unit{nm}$.
 
-**Within one band.** An electron can also jump from the first to the second conduction subband. Here the energy is $122-31 = 91\unit{meV}$, a wavelength of $13.7\unit{\mu m}$, in the infrared. In this simple model the electric field of the light must have a component along $z$, because only the $z$ part of the wave function changes. The size of the transition is set by the matrix element $\left|\int\phi_2\,z\,\phi_1\,\dd z\right| = 2.5\unit{nm}$, which is large on the atomic scale. Infrared detectors are built on this principle.
+**Within one band.** An electron can also jump from the first to the second conduction subband. Here the energy is $122-31 = 91\unit{meV}$, a wavelength of about $14\unit{\mu m}$, in the infrared. In this simple model the electric field of the light must have a component along $z$, because only the $z$ part of the wave function changes. The size of the transition is set by the matrix element $\left|\int\phi_2\,z\,\phi_1\,\dd z\right| = 2.5\unit{nm}$, which is large on the atomic scale. Infrared detectors are built on this principle.
 
 ## Checks
 

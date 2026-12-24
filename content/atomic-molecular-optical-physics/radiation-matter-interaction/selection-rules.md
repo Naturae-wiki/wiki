@@ -16,7 +16,7 @@ generated_by: claude-opus-5-6
 reviews: []
 ---
 
-A hydrogen atom in the $3d$ level has enough energy to drop to $2p$, to $2s$ or to $1s$. In practice it goes to $2p$, and the other two lines are missing at the strength one would expect. The energy is available, but the matrix element that drives the transition is zero. A **selection rule** is a condition on the quantum numbers of two states that must hold for a given kind of transition between them to have a nonzero amplitude. Selection rules explain why spectra contain far fewer lines than there are pairs of levels.
+A hydrogen atom in the $3d$ level has enough energy to drop to $2p$, to $2s$ or to $1s$. In practice it goes to $2p$, and the other two decays are almost completely absent. The energy is available, but the matrix element that would drive them is zero. A **selection rule** is a condition on the quantum numbers of two states that must hold for a given kind of transition between them to have a nonzero amplitude. Selection rules explain why spectra contain far fewer lines than there are pairs of levels.
 
 ## The idea in words
 

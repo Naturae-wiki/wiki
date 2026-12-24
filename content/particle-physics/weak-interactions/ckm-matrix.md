@@ -101,7 +101,7 @@ One step between neighbouring generations costs $\lambda$ from the first to the 
 
 ## Worked example 1: the Cabibbo angle from two decays
 
-Compare $K^+\to\mu^+\nu$ with $\pi^+\to\mu^+\nu$. In both, a quark and an antiquark annihilate into a $W$: $u\bar s$ with amplitude $V_{us}$, $u\bar d$ with $V_{ud}$. From the rate $\Gamma\propto m_\mu^2p^2$ found for the pion in [V-A structure](v-minus-a-structure.md), with $p=(m_P^2-m_\mu^2)/2m_P$ for a meson of mass $m_P$. The factor $f_P^2/m_P$, constant for a given meson and omitted there, must be restored; the **decay constant** $f_P$ measures the amplitude for the quark and the antiquark to meet at a point. Then
+Compare $K^+\to\mu^+\nu$ with $\pi^+\to\mu^+\nu$. In both, a quark and an antiquark annihilate into a $W$: $u\bar s$ with amplitude $V_{us}$, $u\bar d$ with $V_{ud}$. Use the rate $\Gamma\propto m_\mu^2p^2$ found for the pion in [V-A structure](v-minus-a-structure.md), with $p=(m_P^2-m_\mu^2)/2m_P$ for a meson of mass $m_P$. The factor $f_P^2/m_P$, constant for a given meson and omitted there, must be restored; the **decay constant** $f_P$ measures the amplitude for the quark and the antiquark to meet at a point. Then
 
 $$
 \frac{\Gamma(K\to\mu\nu)}{\Gamma(\pi\to\mu\nu)}=\frac{|V_{us}|^2}{|V_{ud}|^2}\,\frac{f_K^2}{f_\pi^2}\,\frac{m_K(1-m_\mu^2/m_K^2)^2}{m_\pi(1-m_\mu^2/m_\pi^2)^2} .

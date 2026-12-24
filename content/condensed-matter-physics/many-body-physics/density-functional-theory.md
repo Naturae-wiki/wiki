@@ -105,7 +105,7 @@ Improved functionals add the gradient of the density (generalized gradient appro
 
 ## Worked example: helium
 
-Two electrons share one orbital. Start from the orbital of electrons that do not repel, then solve, update the density and repeat. With LDA exchange and correlation, the successive energies are $-73.29$, $-76.43$, $-77.12$, $-77.12\unit{eV}$. The figure shows how the repulsion spreads the density.
+Two electrons share one orbital. Start from the orbital of electrons that do not repel, then solve, update the density and repeat. Each new density is mixed from $70\%$ of the computed one and $30\%$ of the previous one, which speeds up convergence. With LDA exchange and correlation, the successive energies are $-73.29$, $-76.43$, $-77.12$, $-77.12\unit{eV}$. The figure shows how the repulsion spreads the density.
 
 ![Left: radial density of helium for two electrons that do not repel (dashed) and after self-consistency in the local density approximation (solid), which is lower and wider. Right: at convergence, the potential energy due to the nucleus (dotted), the Hartree term (dashed), the exchange-correlation term (dash-dotted) and their sum (solid)](../../../figures/condensed-matter-physics/many-body-physics/helium-kohn-sham.svg)
 
@@ -123,7 +123,7 @@ which agrees with the converged $-77.12\unit{eV}$ within rounding. The exact non
 
 **Uniform density.** If $n$ is constant, the LDA is exact by construction.
 
-**One electron.** A single electron does not repel itself, so $E_\text{xc} = -E_\text{H}$ exactly. For the density of the hydrogen atom $E_\text{H} = 8.50\unit{eV}$. The LDA exchange, in its version for one spin direction, gives $-7.29\unit{eV}$. The remainder, $1.21\unit{eV}$, is a spurious **self-interaction**, which Hartree-Fock does not have.
+**One electron.** A single electron does not repel itself, so $E_\text{xc} = -E_\text{H}$ exactly. For the density of the hydrogen atom $E_\text{H} = 8.50\unit{eV}$. The LDA exchange, in its version for one spin direction, gives $-7.29\unit{eV}$. The remainder, $1.21\unit{eV}$, is a spurious **self-interaction**, which Hartree-Fock does not have. The LDA correlation energy, which should be zero for one electron, adds an error of opposite sign, about $-0.6\unit{eV}$.
 
 ## Common mistakes and limits
 

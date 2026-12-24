@@ -117,9 +117,9 @@ The T2K experiment sends $\nu_\mu$ of about $0.6\unit{GeV}$ over $295\unit{km}$.
 
 ## How it was discovered
 
-Experiments from Homestake onwards had counted only a third to a half of the neutrinos expected from the Sun. Atmospheric neutrinos, produced by cosmic rays, showed too few muons.
+Experiments from Homestake onwards had counted only about a third to a half of the neutrinos expected from the Sun. Atmospheric neutrinos, produced by cosmic rays, showed too few muons.
 
-- In 1998 Super-Kamiokande found that the muon-neutrino deficit depends on the direction of arrival. Neutrinos from above travel some $15\unit{km}$, and those from below up to $12\,700\unit{km}$. For $1\unit{GeV}$ the first distance is a small fraction of $L_\text{osc}\approx990\unit{km}$ and the second is many times longer.
+- In 1998 Super-Kamiokande found that the muon-neutrino deficit depends on the direction of arrival. Neutrinos from above travel some $15\unit{km}$, and those from below up to about $12\,800\unit{km}$. For $1\unit{GeV}$ the first distance is a small fraction of $L_\text{osc}\approx990\unit{km}$ and the second is many times longer.
 - In 2001 and the following year the SNO experiment compared a reaction open to $\nu_e$ alone with one open to all flavours. About two thirds of the high-energy solar neutrinos arrive as $\nu_\mu$ or $\nu_\tau$, and the total agrees with the solar model.
 - In 2002 KamLAND saw the disappearance of reactor $\bar\nu_e$ at an average distance of about $175\unit{km}$.
 

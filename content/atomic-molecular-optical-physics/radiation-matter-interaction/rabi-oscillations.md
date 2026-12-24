@@ -91,7 +91,7 @@ After a pulse of fixed duration $\pi/\Omega$ the probability against detuning is
 
 Take the sodium D2 line, $\omega_{ba}=3.197\times10^{15}\unit{s^{-1}}$ ($\lambda=589.2\unit{nm}$). Circularly polarized light can be made to drive one pair of sublevels, those with the largest angular momentum projection, $F=2,m_F=2$ in the ground level and $F=3,m_F=3$ in the upper one ($F$ is the total angular momentum including the nucleus). From this upper state the atom can decay only to the same lower state, so the two form a good two-level system. Here $|\vec d_{ba}\cdot\hat\varepsilon|=2.50\,ea_0=2.12\times10^{-29}\unit{C\,m}$, from a calculated atomic matrix element.
 
-**Rabi frequency.** Let the intensity be $I=100\unit{W/cm^2}=1.0\times10^6\unit{W/m^2}$, and define $E_0$ through $I=\tfrac12\varepsilon_0cE_0^2$. Then $E_0=2.74\times10^4\unit{V/m}$ and
+**Rabi frequency.** Let the intensity be $I=100\unit{W/cm^2}=1.0\times10^6\unit{W/m^2}$, and define $E_0$ through $I=\tfrac12\varepsilon_0cE_0^2$. For circular polarization $\hat\varepsilon$ is complex, and the field is the real part of $E_0\,\hat\varepsilon\,e^{-i\omega t}$; the same relation between $I$ and $E_0$ holds. Then $E_0=2.74\times10^4\unit{V/m}$ and
 
 $$
 \Omega=\frac{2.12\times10^{-29}\unit{C\,m}\times2.74\times10^{4}\unit{V/m}}{1.055\times10^{-34}\unit{J\,s}}=5.51\times10^9\unit{s^{-1}},
@@ -111,7 +111,7 @@ or $\Omega/2\pi=877\unit{MHz}$.
 
 **Conservation.** From the two equations, $\frac{\dd}{\dd t}(|c_a|^2+|c_b|^2)=0$, so the probabilities always add to one.
 
-**The approximation itself.** Solving the equations numerically with the fast terms kept, for $\Delta=0$, $\Omega$ and $2\Omega$ over two resonant cycles, changes $P_b$ by at most $0.006$ when $\Omega=0.01\,\omega_{ba}$ and by up to $0.07$ when $\Omega=0.1\,\omega_{ba}$.
+**The approximation itself.** Solving the equations numerically with the fast terms kept, for $\Delta=0$, $\Omega$ and $2\Omega$ over two resonant cycles, changes $P_b$ by at most $0.008$ when $\Omega=0.01\,\omega_{ba}$ and by up to $0.07$ when $\Omega=0.1\,\omega_{ba}$.
 
 ## Common mistakes
 
@@ -124,6 +124,6 @@ or $\Omega/2\pi=877\unit{MHz}$.
 
 ## Limits and connections
 
-Spontaneous emission interrupts the cycle at random. When $\Omega$ is not much larger than the decay rate $\Gamma$ of the upper level, the oscillations are damped and the atom settles into a steady mixture. The *optical Bloch equations* describe this, starting from the amplitudes found here.
+Spontaneous emission interrupts the cycle at random. Over times comparable with the lifetime $1/\Gamma$ of the upper level, where $\Gamma$ is its decay rate, the oscillations are damped and the atom settles into a steady mixture. Many cycles are visible before that only if $\Omega\gg\Gamma$. The *optical Bloch equations* describe this, starting from the amplitudes found here.
 
-The same mathematics applies to any two-level system with a coherent drive. A spin one-half in an oscillating magnetic field, as in [magnetic resonance imaging](../../medical-physics/medical-physics/magnetic-resonance-imaging.md), is rotated by π/2 and π pulses. The gates of a *qubit* and the pulses of *atom interferometry* are timed Rabi cycles. For light treated as [quantized](../../optics/quantum-optics/field-quantization.md), an atom in a good cavity can exchange a single photon back and forth in the same way.
+The same mathematics applies to any two-level system with a coherent drive. A spin one-half in an oscillating magnetic field, as in [magnetic resonance imaging](../../medical-physics/medical-physics/magnetic-resonance-imaging.md), is rotated by π/2 and π pulses. Many gates of a *qubit* and the pulses of *atom interferometry* are timed parts of a Rabi cycle. For light treated as [quantized](../../optics/quantum-optics/field-quantization.md), an atom in a good cavity can exchange a single photon back and forth in the same way.

@@ -49,7 +49,7 @@ $$
 \Delta\nu_\text{L}=\frac{\Gamma}{2\pi}+\frac{\gamma_\text{c}}{\pi},\qquad \gamma_\text{c}=n\,\sigma\,\bar v_\text{rel},
 $$
 
-where $n$ is the number of perturbing particles per unit volume, $\sigma$ the cross-section for a phase-changing collision, in $\mathrm{m^2}$, and $\bar v_\text{rel}$ the mean relative speed. The width is proportional to pressure at fixed temperature.
+where $n$ is the number of perturbing particles per unit volume, $\sigma$ the cross-section for a phase-changing collision, in $\mathrm{m^2}$, and $\bar v_\text{rel}$ the mean relative speed. The collisional part $\gamma_\text{c}/\pi$ is proportional to pressure at fixed temperature.
 
 ## Derivation of the Doppler profile
 
@@ -106,7 +106,7 @@ which is $134$ times the natural width. In wavelength it is $1.5\times10^{-3}\un
 | argon pressure | $\gamma_\text{c}/\pi$ | $\Delta\nu_\text{L}$ | total width $\Delta\nu_\text{V}$ |
 |---|---|---|---|
 | $1\unit{kPa}$ | $39\unit{MHz}$ | $49\unit{MHz}$ | $1.73\unit{GHz}$ |
-| $10\unit{kPa}$ | $393\unit{MHz}$ | $403\unit{MHz}$ | $1.92\unit{GHz}$ |
+| $10\unit{kPa}$ | $393\unit{MHz}$ | $403\unit{MHz}$ | $1.925\unit{GHz}$ |
 | $100\unit{kPa}$ | $3.93\unit{GHz}$ | $3.94\unit{GHz}$ | $4.60\unit{GHz}$ |
 
 At $1\unit{kPa}$ collisions make the Lorentzian part five times the natural width, yet the total barely differs from the Doppler width. Near atmospheric pressure collisions dominate.
@@ -127,9 +127,9 @@ These numbers describe one component of the line. Real sodium has a ground state
 - **Saying that Doppler broadening shifts the line.** In a gas at rest the shifts to either side balance, apart from a relativistic correction of order $k_\text{B}T/Mc^2$. Collisions, in contrast, often do shift the centre, because the perturbing force moves the levels in a preferred direction.
 - **Treating the collision as a loss of energy.** Phase-changing collisions broaden the line even if the excited atom survives them. Collisions that remove the excitation broaden it as well.
 - **Using the impact picture at any pressure.** At high density, or in the far wings, the duration of a collision matters. The opposite, quasistatic limit treats the perturbers as fixed.
-- **Expecting collisions always to broaden.** If the mean free path is much shorter than the wavelength, the Doppler width itself is reduced. This *Dicke narrowing* is important for microwave lines.
+- **Expecting collisions always to broaden.** If collisions change the velocity but hardly disturb the phase, and the mean free path is much shorter than the wavelength, the Doppler width itself is reduced. This *Dicke narrowing* is important for microwave lines.
 - **Reading a temperature from any width.** Turbulence, rotation of a star and absorption within the source also broaden lines.
 
 ## Connections
 
-The page adds two mechanisms to the natural width of [spectral linewidths](spectral-linewidths.md). The distinction between homogeneous and inhomogeneous broadening has a practical use. A narrow laser interacts only with atoms of one velocity, and *precision spectroscopy* uses this to resolve lines hidden under the Doppler profile. *Laser cooling* attacks the cause and reduces the velocities. The collision rate $\gamma_\text{c}$ is a dephasing rate in the *optical Bloch equations*.
+The page adds two mechanisms to the natural width of [spectral linewidths](spectral-linewidths.md). The distinction between homogeneous and inhomogeneous broadening has a practical use. A weak, narrow-band laser interacts mainly with atoms in a narrow range of velocities along the beam, and *precision spectroscopy* uses this to resolve lines hidden under the Doppler profile. *Laser cooling* attacks the cause and reduces the velocities. The collision rate $\gamma_\text{c}$ is a dephasing rate in the *optical Bloch equations*.

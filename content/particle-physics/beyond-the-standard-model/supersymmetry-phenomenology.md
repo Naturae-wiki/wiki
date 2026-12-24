@@ -133,7 +133,7 @@ A stable neutralino would also be a candidate for *dark matter*. $R$-parity is a
 
 ## What experiments say
 
-Neither the reviews nor the paper cited here report a significant excess. The table gives examples of how far the excluded masses reach, at $95\,\%$ confidence, for partners that decay promptly.
+No superpartner has been found in the searches cited here. The ATLAS review mentions one excess, of $3.3$ standard deviations, in a search for long-lived charged particles; a later analysis with an additional measurement agreed with the background. The table gives examples of how far the excluded masses reach, at $95\,\%$ confidence, for partners that decay promptly.
 
 | particle | excluded up to | source and condition |
 |---|---|---|

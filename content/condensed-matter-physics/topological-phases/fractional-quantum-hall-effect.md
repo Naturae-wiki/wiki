@@ -95,12 +95,12 @@ The right panel tests the argument by random sampling of $|\Psi_q|^2$ for $30$ e
 
 ## Worked example: how good is the state, and how large is the gap
 
-**Exact calculation.** Laughlin's function is not the exact ground state for the Coulomb force. For a few electrons one can compare. We placed $7$ electrons on a sphere crossed by $18$ flux quanta, a geometry without edges in which $\Psi_3$ needs $q(N-1) = 18$ quanta. In the lowest level, and for zero component $L_z$ of the angular momentum, there are $1656$ configurations. Diagonalizing the Coulomb energy gives the left panel. The ground state has angular momentum zero, as a uniform liquid must. Its overlap with $\Psi_3$ is $0.9964$, although $\Psi_3$ contains no adjustable parameter. The gap is $0.081$ in units of $e^2/(4\pi\epsilon_0\epsilon_\text r\ell_B)$.
+**Exact calculation.** Laughlin's function is not the exact ground state for the Coulomb force. For a few electrons one can compare. We placed $7$ electrons on a sphere crossed by $18$ flux quanta, a geometry without edges in which $\Psi_3$ needs $q(N-1) = 18$ quanta. In the lowest level, and for zero component $L_z$ of the angular momentum, there are $1656$ configurations. Diagonalizing the Coulomb energy gives the left panel. The ground state has angular momentum zero, as a uniform liquid must. Its overlap with $\Psi_3$ is $0.9964$, although $\Psi_3$ contains no adjustable parameter. The gap is $0.081$ in units of $e^2/(4\pi\epsilon_0\epsilon_\text r\ell_B)$. It is the smallest energy that excites the liquid without adding charge or flux. The current along a sample is instead carried by quasiparticles and quasiholes far from each other, and creating such a pair costs somewhat more.
 
 **In a sample.** Take $n = 1.0\times10^{15}\unit{m^{-2}}$ in gallium arsenide, with relative permittivity $\epsilon_\text r = 12.9$.
 
 - The filling is $1$ at $4.14\unit T$ and $1/3$ at $12.4\unit T$, where the plateau is at $3h/e^2 = 77.4\unit{k\Omega}$.
-- There $\ell_B = 7.29\unit{nm}$, and the Coulomb unit is $15.3\unit{meV}$.
+- There $\ell_B = 7.28\unit{nm}$, and the Coulomb unit is $15.3\unit{meV}$.
 - The gap is $0.081\times15.3 = 1.2\unit{meV}$, equivalent to $14\unit K$.
 
 This estimate is for a small system in an ideally thin layer. The thickness of a real layer, disorder and mixing with higher levels, whose spacing here is only $21\unit{meV}$, make measured gaps smaller. Hence the need for very clean samples and temperatures often below $1\unit K$.

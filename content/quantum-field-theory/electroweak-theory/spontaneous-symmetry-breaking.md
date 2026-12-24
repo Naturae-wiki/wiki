@@ -108,7 +108,7 @@ $$
 
 The top of the hill lies above the valley by $\frac\lambda4v^4 = \frac18m_h^2v^2 = 1.18\times10^8\unit{GeV^4}$, which is $(104\unit{GeV})^4$.
 
-**Overlap.** Use these numbers in the first example, with the discrete symmetry. For $\mathcal V = 1\unit{fm^3}$, about the volume of a proton, $\mathcal V = (1/0.1973\unit{GeV})^3 = 130\unit{GeV^{-3}}$ and $m_hv^2\mathcal V = 9.8\times10^8$. The overlap is $e^{-9.8\times10^8}$. Even this tiny region is effectively infinite.
+**Overlap.** Use these numbers in the first example, with the discrete symmetry. For $\mathcal V = 1\unit{fm^3}$, less than half the volume of a proton, $\mathcal V = (1/0.1973\unit{GeV})^3 = 130\unit{GeV^{-3}}$ and $m_hv^2\mathcal V = 9.8\times10^8$. The overlap is $e^{-9.8\times10^8}$. Even this tiny region is effectively infinite.
 
 **The circle.** For the continuous symmetry the uniform part of the angle $\theta = \pi/v$ has the Lagrangian $\frac12\mathcal Vv^2\dot\theta^2$, that of a rotor with moment of inertia $\mathcal Vv^2$. Its levels are $n^2/(2\mathcal Vv^2)$ with $n$ an integer. In $1\unit{fm^3}$ the first is at $63\unit{eV}$, and in $1\unit{m^3}$ it is lower by a factor $10^{45}$. States with a definite angle are superpositions of many $n$. As the volume grows their spread in energy becomes negligible, and they become true vacua.
 

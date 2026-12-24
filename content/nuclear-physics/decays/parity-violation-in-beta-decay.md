@@ -105,7 +105,7 @@ At the maximum energy $v/c=0.787$. With full polarization the ratio would be $1.
 
 - **Saying that the experiment showed electrons "prefer down".** The direction that matters is the nuclear spin. When the field is reversed, the electrons reverse too, so no direction in space is special.
 - **Concluding that nuclei have no definite parity.** Nuclear states are formed by the strong and electromagnetic forces, which respect parity. The effect of the weak force on them is tiny.
-- **Assuming $A=-1$ for every beta decay.** It holds when the spin decreases by one. In the decay of the free neutron, Fermi and Gamow-Teller transitions interfere, and $A$ is only about $-0.12$.
+- **Assuming $A=-1$ for every beta decay.** It holds in an allowed decay with electron emission when the nuclear spin decreases by one; for positrons the sign is reversed. In the decay of the free neutron, Fermi and Gamow-Teller transitions interfere, and $A$ is only about $-0.12$.
 - **Confusing helicity and chirality.** Helicity refers to spin and motion. Chirality is the property selected by the weak interaction. They coincide only at the speed of light, hence the factor $v/c$.
 - **Expecting antimatter to behave identically.** The mirror image does not exist for cobalt-60, but it describes well what *anti*-cobalt would do: emit positrons along its spin. The asymmetry therefore violates also the symmetry between particles and antiparticles. The two operations combined are nearly, though not exactly, a symmetry.
 

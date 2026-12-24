@@ -40,7 +40,7 @@ $$
 \Delta\omega=\Gamma=\frac1\tau,\qquad \Delta\nu=\frac{\Gamma}{2\pi}=\frac{1}{2\pi\tau}
 $$
 
-in angular frequency and in ordinary frequency $\nu=\omega/2\pi$. If the lower state also decays, at the total rate $\Gamma_a$, the width becomes the sum of the two rates, $\Delta\omega=\Gamma_b+\Gamma_a$.
+in angular frequency and in ordinary frequency $\nu=\omega/2\pi$. If the lower state also decays, at the total rate $\Gamma_a$, write $\Gamma_b$ for the rate $\Gamma$ of the upper one. The width becomes the sum of the two rates, $\Delta\omega=\Gamma_b+\Gamma_a$.
 
 ## Derivation
 
@@ -84,7 +84,7 @@ $$
 
 most of it due to the *lower* level.
 
-**The sodium D2 line.** The upper level $3p_{3/2}$ decays to the ground state $3s_{1/2}$ with $\Gamma=6.18\times10^7\unit{s^{-1}}$, calculated from a theoretical dipole matrix element. The lifetime is $16.2\unit{ns}$ and the width $9.83\unit{MHz}$. The next two pages use this line.
+**The sodium D2 line.** The upper level $3p_{3/2}$ decays to the ground state $3s_{1/2}$ with $\Gamma=6.18\times10^7\unit{s^{-1}}$, calculated from a theoretical dipole matrix element. The lifetime is $16.2\unit{ns}$ and the width $9.83\unit{MHz}$. The later pages of this section use this line.
 
 ## Relation to the uncertainty principle
 

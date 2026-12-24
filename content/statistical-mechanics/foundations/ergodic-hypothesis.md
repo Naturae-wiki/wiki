@@ -107,7 +107,7 @@ The reason is that macroscopic observables are special. For large numbers of par
 
 ## Common mistakes
 
-- **"The trajectory visits every microstate."** It cannot. In an ergodic system a typical trajectory comes arbitrarily close to every point of the energy surface, with the right time fractions, but it does not pass through all of them.
+- **"The trajectory visits every microstate."** With more than one degree of freedom it cannot. In an ergodic system a typical trajectory comes arbitrarily close to every point of the energy surface, with the right time fractions, but it does not pass through all of them.
 - **Confusing ergodicity with approach to equilibrium.** The irrational flow on a torus is ergodic, but a small cloud of points moves rigidly and never spreads. Spreading requires a stronger property, called *mixing*.
 - **Deducing ergodicity from Liouville's theorem.** Liouville's theorem says that a uniform distribution stays uniform. It holds equally for the two oscillators above, which are not ergodic.
 - **Confusing it with recurrence.** The [Poincaré recurrence theorem](../../mechanics/hamiltonian-mechanics/poincare-recurrence-theorem.md) guarantees returns near the starting point, and applies to non-ergodic systems too.

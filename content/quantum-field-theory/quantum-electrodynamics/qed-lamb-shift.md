@@ -124,7 +124,7 @@ The scale is $\alpha^5mc^2 = 1.0574\times10^{-5}\unit{eV}$. For $n = 2$, $\frac{
 - **$2s_{1/2}$:** $C = 9.8405 - 2.8118 + 0.6333 = 7.6621$, a shift of $+1039.3\unit{MHz}$. Vacuum polarization alone is $-\frac15\times135.64 = -27.1\unit{MHz}$.
 - **$2p_{1/2}$:** $c = -1$, so $C = 0.0300 - \frac38\cdot\frac13 = -0.0950$, a shift of $-12.9\unit{MHz}$.
 
-The interval is $1052.2\unit{MHz}$. The finite mass of the proton multiplies the shifts by about $(m_\text{r}/m)^3$, with $m_\text{r}$ the reduced mass, and lowers the interval to $1050.5\unit{MHz}$. The next order, $\alpha^6m$, comes from binding effects on the high-energy photons and adds $7.1\unit{MHz}$. The total, $1057.7\unit{MHz}$, compares with measured values near $1057.84\unit{MHz}$. The remaining tenths come from two-loop diagrams, recoil, still higher orders and the size of the proton.
+The interval is $1052.2\unit{MHz}$. The finite mass of the proton multiplies the shifts by about $(m_\text{r}/m)^3$, with $m_\text{r}$ the reduced mass, and lowers the interval to $1050.5\unit{MHz}$, or to $1050.56\unit{MHz}$ when the reduced mass is also followed inside the logarithm and in the magnetic term. The next order, $\alpha^6m$, comes from binding effects on the high-energy photons and adds $7.13\unit{MHz}$. The total, $1057.7\unit{MHz}$, compares with measured values near $1057.84\unit{MHz}$. The remaining tenths come from two-loop diagrams, recoil, still higher orders and the size of the proton.
 
 ## Checks
 

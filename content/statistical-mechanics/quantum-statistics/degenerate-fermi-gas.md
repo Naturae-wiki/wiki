@@ -107,7 +107,7 @@ to this order. The first term is $1-\frac{5\pi^2}{24}(T/T_\text{F})^2$, and $\fr
 
 ## Worked example: liquid helium-3
 
-Helium-3 atoms are fermions of spin one-half and mass $m = 5.01\times10^{-27}\unit{kg}$. At low temperature and pressure one mole of the liquid occupies about $36.8\unit{cm^3}$, so $n = 1.63\times10^{28}\unit{m^{-3}}$. Treat it, boldly, as an ideal gas:
+Helium-3 atoms are fermions of spin one-half and mass $m = 5.01\times10^{-27}\unit{kg}$. At low temperature and pressure one mole of the liquid occupies about $36.8\unit{cm^3}$, so $n = 1.64\times10^{28}\unit{m^{-3}}$. Treat it, boldly, as an ideal gas:
 
 $$
 k_\text{F} = (3\pi^2n)^{1/3} = 7.85\times10^9\unit{m^{-1}},\qquad

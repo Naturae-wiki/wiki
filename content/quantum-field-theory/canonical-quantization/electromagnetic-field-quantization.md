@@ -123,7 +123,7 @@ $$
 \sum_{\lambda=1,2}|\epsilon^*_\mu M^\mu|^2 = -g_{\mu\nu}M^\mu M^{\nu*} = -1 + 9 + 4 + 1 = 13 .
 $$
 
-The replacement $\sum\epsilon_\mu\epsilon_\nu^* \to -g_{\mu\nu}$ is used in every calculation of the next pages. It holds because $k_\mu M^\mu = 0$ gives $M^0 = \hat k\cdot\vec M$, so the scalar and longitudinal terms cancel.
+The replacement $\sum\epsilon_\mu\epsilon_\nu^* \to -g_{\mu\nu}$ is used in the cross-section calculations of the next pages. It holds because $k_\mu M^\mu = 0$ gives $M^0 = \hat k\cdot\vec M$, so the scalar and longitudinal terms cancel.
 
 ## Checks
 

@@ -41,7 +41,7 @@ The Hamiltonian is the same as before, $H = H_0+H_1+H_\text{SO}$: central field,
 1. $H_0+H_\text{SO}$ is a sum of one-electron operators. Each subshell $n\ell$ splits into two, with $j = \ell+\tfrac12$ and $j = \ell-\tfrac12$ (only $j=\tfrac12$ for $\ell=0$), holding $2j+1$ electrons each.
 2. $H_1$ splits the states with given $j_1$, $j_2$ according to $J$.
 
-A level is written $(j_1,j_2)_J$. The numbers $L$ and $S$ are not defined in such a state.
+A level is written $(j_1,j_2)_J$. In general such a state has no definite $L$ and $S$. An exception is a value of $J$ that occurs only once in the configuration, such as $J=1$ in $p^2$: that level is the same state in both schemes.
 
 The one-electron energy shift follows from $2\,\vec l\cdot\vec s = \vec j^{\,2}-\vec l^{\,2}-\vec s^{\,2}$. With $\zeta = \hbar^2\int\xi P_{n\ell}^2\,\dd r$, an energy, it is
 

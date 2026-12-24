@@ -138,4 +138,4 @@ where the calculated cross section assumes a pure orbit and is an average over t
 
 ## Connections
 
-The proton energies and the conversion to laboratory angles follow from [nuclear reaction kinematics](nuclear-reaction-kinematics.md). The spins and parities refer to the rules on the page on [nuclear spin](../nuclear-properties/nuclear-spin.md). *Compound nucleus reactions* describe the slow alternative. The *nuclear shell model* and *magic numbers* rest largely on data of the kind discussed here, and the *Born approximation* supplies the general form of the overlap integral.
+The proton energies and the conversion to laboratory angles follow from [nuclear reaction kinematics](nuclear-reaction-kinematics.md). The spins and parities refer to the rules on the page on [nuclear spin](../nuclear-properties/nuclear-spin.md). *Compound nucleus reactions* describe the slow alternative. The orbits of the *nuclear shell model* and the gaps at the *magic numbers* are tested with data of the kind discussed here, and the *Born approximation* supplies the general form of the overlap integral.

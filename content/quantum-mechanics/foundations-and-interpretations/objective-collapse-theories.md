@@ -98,7 +98,7 @@ No deviation from standard quantum mechanics attributable to collapse has been e
 
 - **Mechanical noise and heating.** Cold cantilevers, the test masses of LISA Pathfinder and the residual heat of cryogenic detectors give $\lambda\lesssim2\times10^{-10}$ to $3\times10^{-11}\unit{s^{-1}}$. This excludes the much larger rate that Stephen Adler proposed in 2007, $4\times10^{-8\pm2}\unit{s^{-1}}$.
 - **X-rays.** For the usual form, proportional to mass squared, the strongest limit at this $r_\text{C}$ comes from the xenon detector XENONnT, in a paper of 2025: $\lambda/r_\text{C}^2<3.7\times10^{-3}\unit{s^{-1}\,m^{-2}}$ at 95% confidence. At $r_\text{C} = 10^{-7}\unit m$ this means $\lambda<3.7\times10^{-17}\unit{s^{-1}}$, below the original GRW value by a factor of $2.7$.
-- **Gravity.** The same data require $R_0>4.5\times10^{-10}\unit m$. The version in which $R_0$ is the spread of the nuclei in a crystal, about $5\times10^{-12}\unit m$, had already been excluded in 2021.
+- **Gravity.** The same data require $R_0>4.5\times10^{-10}\unit m$. The version in which $R_0$ is the spread of the nuclei in a crystal, about $5\times10^{-12}\unit m$, had already been excluded in 2021, for the standard form of the dynamics.
 
 These limits have a scope. The X-ray results assume *white* noise, with equal strength at all frequencies. If the noise is weak at X-ray frequencies, about $10^{17}$ to $10^{19}\unit{Hz}$, they do not apply, and the weaker mechanical limits take over. Larger values of $r_\text{C}$ also remain open. The rate cannot be made arbitrarily small, however, because then visible objects would no longer collapse quickly enough. So the white-noise model has a bounded window that experiments are closing.
 

@@ -2,7 +2,7 @@
 
 Left: energy needed to add electron N + 1, beyond that needed for electron N, in a flat dot with a
 parabolic wall: level spacing 3 meV and constant charging energy 3 meV. Right: lowest optical
-transition of CdSe spheres against their radius. Solid: a formula fitted to absorption
+transition of CdSe spheres against their radius. Solid: a formula fitted to optical
 measurements at 10 K, 1.40 eV (R + 2.34 nm)/(R + 0.60 nm), from arXiv:1311.5521.
 Dashed: effective-mass estimate with gap 1.84 eV, masses 0.13 and 0.45 m_e, permittivity 10.
 Used by content/condensed-matter-physics/nanostructures-and-mesoscopics/quantum-dots.md.

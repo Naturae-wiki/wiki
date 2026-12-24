@@ -16,7 +16,7 @@ generated_by: claude-opus-5-6
 reviews: []
 ---
 
-A piece of metal contains some $10^{23}$ electrons, and nobody wants the wave function of all of them. What one wants is a description of the few things that happen at low energy: an electron added near the Fermi level, a wave of density, a superconducting current. Quantum field theory was made for this situation. It treats particles as excitations of a field above a ground state, it organizes interactions in diagrams, and it can exchange one set of variables for another that suits the phenomenon better.
+A piece of metal contains some $10^{23}$ electrons, and nobody wants the wave function of all of them. What one wants is a description of the few things that happen at low energy: an electron added near the Fermi level, a wave of density, a superconducting current. Quantum field theory, first developed for light and elementary particles, suits this situation well. It treats particles as excitations of a field above a ground state, it organizes interactions in diagrams, and it can exchange one set of variables for another that suits the phenomenon better.
 
 The page has two parts. The first translates the dictionary of field theory to a many-electron system. The second shows the most characteristic step, in which electrons are integrated out and a new field, the **order parameter**, takes their place. The picture to keep in mind is a crowd seen from a hill: at that distance one follows the density and the flow, and the individual people enter only through a few coefficients.
 
@@ -58,7 +58,7 @@ After the continuation $i\omega_n \to E + i0^+$ the real part of $\Sigma$ shifts
 
 ## Trading electrons for an order parameter
 
-Take a weak attraction between electrons of opposite spin at the same point, $S_\text{int} = -V_0\int\dd\tau\,\dd^3x\,\bar BB$ with $B = \psi_\downarrow\psi_\uparrow$ and $V_0 > 0$. It acts only between electrons with $|\xi| < \omega_\text D$, a cutoff much smaller than the Fermi energy. This is the standard model of superconductivity in simple metals, where the attraction comes from lattice vibrations of frequency up to $\omega_\text D$.
+Take a weak attraction between electrons of opposite spin at the same point, $S_\text{int} = -V_0\int\dd\tau\,\dd^3x\,\bar BB$ with $B = \psi_\downarrow\psi_\uparrow$, $\bar B = \bar\psi_\uparrow\bar\psi_\downarrow$ and $V_0 > 0$. It acts only between electrons with $|\xi| < \omega_\text D$, a cutoff much smaller than the Fermi energy. This is the standard model of superconductivity in simple metals, where the attraction comes from lattice vibrations of frequency up to $\omega_\text D$.
 
 **Step 1: introduce the new field.** The term with four fields prevents exact integration. For a complex number $\Delta$, completing the square gives
 

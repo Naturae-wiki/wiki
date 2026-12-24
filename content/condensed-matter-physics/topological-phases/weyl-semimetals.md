@@ -49,7 +49,7 @@ for any closed surface $S$ that encloses this node and no other, with normal poi
 
 ## Derivation of the monopole field
 
-Consider $\chi = 1$ and a wave vector $\vec q$ along $z$, $\vec q = (0,0,q)$. In a plane of fixed $q_z$, the Hamiltonian $\hbar v\,(q_x\sigma_x+q_y\sigma_y+q_z\sigma_z)$ is that of a gapped valley with $\tau = 1$ and $M = \hbar vq_z$. The curvature found on the [Berry curvature](berry-curvature-of-bloch-bands.md) page for the lower band is
+Consider $\chi = 1$. In a plane of fixed $q_z$, the Hamiltonian $\hbar v\,(q_x\sigma_x+q_y\sigma_y+q_z\sigma_z)$ is that of a gapped valley with $\tau = 1$ and $M = \hbar vq_z$. The curvature found on the [Berry curvature](berry-curvature-of-bloch-bands.md) page for the lower band is
 
 $$
 F_{-,z} = +\frac{\hbar^2v^2M}{2\,(M^2+\hbar^2v^2q_\perp^2)^{3/2}} = \frac{q_z}{2\,(q_z^2+q_\perp^2)^{3/2}},\qquad q_\perp^2 = q_x^2+q_y^2 .

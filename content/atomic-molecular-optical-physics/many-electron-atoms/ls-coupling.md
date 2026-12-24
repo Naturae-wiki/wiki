@@ -15,7 +15,7 @@ status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
 ---
-In the central field approximation an atom with a given electron configuration has one energy. Real atoms show several levels for one configuration. In carbon, the ground configuration $1s^2\,2s^2\,2p^2$ has five, spread over $2.7\unit{eV}$. To organize them we need good labels, that is, quantities that are conserved at least approximately. LS coupling, also called Russell-Saunders coupling, supplies such labels for light atoms: the total orbital angular momentum, the total spin, and their sum.
+In the central field approximation an atom with a given electron configuration has one energy. Real atoms with an open subshell usually show several levels for one configuration. In carbon, the ground configuration $1s^2\,2s^2\,2p^2$ has five, spread over $2.7\unit{eV}$. To organize them we need good labels, that is, quantities that are conserved at least approximately. LS coupling, also called Russell-Saunders coupling, supplies such labels for light atoms: the total orbital angular momentum, the total spin, and their sum.
 
 ## The idea in words
 
@@ -63,7 +63,7 @@ The rows for negative $M_L$ repeat these. The state with $M_L=2$ needs a term wi
 
 ## Term energies of a p² configuration
 
-First-order energies follow from the same table. The sum of the diagonal elements of $H_1$ over the states of one cell does not depend on the basis, so it equals the sum of the energies of the terms in that cell. Let $J(m,m')$ and $K(m,m')$ be the direct and exchange integrals between two $p$ orbitals, as defined for [helium](helium-atom.md). The angular integrations leave two radial parameters, both energies:
+First-order energies follow from the same table. The sum of the diagonal elements of $H_1$ over the states of one cell does not depend on the basis, so it equals the sum of the energies of the terms in that cell. The one-electron part of $H_1$ shifts all 15 states equally, so we leave it out and count only the repulsion between the two $p$ electrons. Let $J(m,m')$ and $K(m,m')$ be the direct and exchange integrals between two $p$ orbitals, as defined for [helium](helium-atom.md). The angular integrations leave two radial parameters, both energies:
 
 $$
 F_0 = \frac{e^2}{4\pi\varepsilon_0}\iint\frac1{r_>}P^2P'^2\,\dd r\,\dd r',\qquad

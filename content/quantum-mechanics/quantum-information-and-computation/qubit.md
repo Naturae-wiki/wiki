@@ -108,7 +108,7 @@ where $p(j|m)$ is the probability of the result $j$ in the state $\rho_m$. Gener
 
 **Classical limit.** If the phase is completely lost, $r_x = r_y = 0$ and $\rho$ is diagonal. The state is then a point on the vertical axis of the ball, and $\tfrac12(1+r_z)$ is the ordinary probability that a random bit is 0.
 
-**A physical scale.** The two levels must be well separated from thermal noise. For a transition at $5.0\unit{GHz}$ the energy is $2.1\times10^{-5}\unit{eV}$, which corresponds to a temperature $hf/k_\text{B} = 0.24\unit K$. Such a device must work well below this value; at $300\unit K$ the two levels would be almost equally populated.
+**A physical scale.** If the surroundings can excite the transition, its energy must be well above the thermal energy. For a superconducting circuit with a transition at $5.0\unit{GHz}$ the energy is $2.1\times10^{-5}\unit{eV}$, which corresponds to a temperature $hf/k_\text{B} = 0.24\unit K$. Such a device must work well below this value; at $300\unit K$ the two levels would be almost equally populated. Trapped ions can work at room temperature with transitions of similar frequency, because they are almost isolated from their surroundings and are prepared with laser light.
 
 ## Common mistakes
 

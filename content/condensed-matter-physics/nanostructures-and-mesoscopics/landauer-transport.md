@@ -23,7 +23,7 @@ The conductance of a wire is usually computed from the collisions inside it. If 
 
 Connect a small conductor to two large pieces of metal or semiconductor, the **reservoirs**. Each reservoir sends electrons towards the conductor, with energies up to its own chemical potential, and absorbs all those that arrive. An electron inside the conductor is a wave guided by its walls, like light in a fibre. Only a limited number of transverse patterns, called **modes** or **channels**, fit at a given energy.
 
-A voltage raises the chemical potential of one reservoir. In a small window of energy, electrons then come from one side and not from the other. Each channel carries a current that depends on this window and on the probability of getting through. The shape of the channel and the mass of the electron drop out.
+A voltage raises the chemical potential of one reservoir. In a small window of energy, electrons then come from one side and not from the other. Each channel carries a current that depends on this window and on the probability of getting through. The shape of the channel and the mass of the electron matter only through this probability and the number of open channels.
 
 ![Left: subbands of a narrow channel. States moving right, thick solid, are filled up to the chemical potential of the source, and states moving left, thick dashed, up to that of the drain. Right: calculated conductance of a constriction against Fermi energy: steps of 2e²/h at zero temperature, solid, are smoothed at higher temperature, dashed, and almost lost, dotted](../../../figures/condensed-matter-physics/nanostructures-and-mesoscopics/channels-and-conductance-steps.svg)
 

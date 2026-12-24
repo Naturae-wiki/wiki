@@ -23,7 +23,7 @@ reviews: []
 
 An electron is a small magnet. Its magnetic moment is proportional to its spin, and the *Dirac equation* predicts the constant of proportionality: the number called $g$ should be exactly 2. The measured value is larger by about one part in a thousand. The excess is the **anomalous magnetic moment**. It exists because the electron is never alone: while it interacts with an external magnetic field it can be in the middle of emitting and reabsorbing a photon, and the field then acts on an electron whose momentum and spin have been changed by the recoil. In 1948 Julian Schwinger computed this effect and found $\alpha/2\pi$, one of the first successes of quantum electrodynamics with radiative corrections. This page derives his number.
 
-Natural units $\hbar = c = 1$ and the conventions of the page on [one-loop corrections](one-loop-qed-corrections.md) are used, with $\not a = \gamma^\mu a_\mu$. The lepton has charge $q_\ell = -e$, mass $m$ and spin $\vec S$, and $\alpha = e^2/4\pi$.
+Natural units $\hbar = c = 1$ and the conventions of the page on [one-loop corrections](one-loop-qed-corrections.md) are used, with ${\not a} = \gamma^\mu a_\mu$. The lepton has charge $q_\ell = -e$, mass $m$ and spin $\vec S$, and $\alpha = e^2/4\pi$.
 
 ## Definition
 
@@ -41,13 +41,13 @@ $$
 \bar u(p')\Gamma^\mu u(p) = \bar u(p')\left[\gamma^\mu F_1(q^2) + \frac{i\sigma^{\mu\nu}q_\nu}{2m}F_2(q^2)\right]u(p) .
 $$
 
-**Which combination is $g$?** The **Gordon identity** rewrites the first term. For spinors that satisfy $\not pu(p) = mu(p)$ and $\bar u(p')\not p' = m\bar u(p')$,
+**Which combination is $g$?** The **Gordon identity** rewrites the first term. For spinors that satisfy ${\not p}u(p) = mu(p)$ and $\bar u(p'){\not p}' = m\bar u(p')$,
 
 $$
 \bar u(p')\gamma^\mu u(p) = \bar u(p')\left[\frac{(p + p')^\mu}{2m} + \frac{i\sigma^{\mu\nu}q_\nu}{2m}\right]u(p) .
 $$
 
-It follows from $\gamma^\mu\not p = p^\mu - i\sigma^{\mu\nu}p_\nu$ and $\not p'\gamma^\mu = p'^\mu + i\sigma^{\mu\nu}p'_\nu$, added together. The term $(p + p')^\mu$ is the current of a spinless particle. The term with $\sigma^{\mu\nu}$ is the interaction with the spin, and by itself it gives the Dirac value $g = 2$. In the full vertex its coefficient is $F_1 + F_2$. For a static, uniform field $q \to 0$, so
+It follows from $\gamma^\mu{\not p} = p^\mu - i\sigma^{\mu\nu}p_\nu$ and ${\not p}'\gamma^\mu = p'^\mu + i\sigma^{\mu\nu}p'_\nu$, added together. The term $(p + p')^\mu$ is the current of a spinless particle. The term with $\sigma^{\mu\nu}$ is the interaction with the spin, and by itself it gives the Dirac value $g = 2$. In the full vertex its coefficient is $F_1 + F_2$. For a static, uniform field $q \to 0$, so
 
 $$
 g = 2\,[F_1(0) + F_2(0)] = 2 + 2F_2(0), \qquad a = F_2(0) .
@@ -60,7 +60,7 @@ The Ward identity was used here: $F_1(0) = 1$, because the charge is not changed
 The one-loop vertex, with the internal momenta of the figure, is
 
 $$
-\delta\Gamma^\mu = -ie^2\int\frac{\dd^4k}{(2\pi)^4}\,\frac{\gamma^\nu(\not k' + m)\gamma^\mu(\not k + m)\gamma_\nu}{(k^2 - m^2)(k'^2 - m^2)(p - k)^2}, \qquad k' = k + q .
+\delta\Gamma^\mu = -ie^2\int\frac{\dd^4k}{(2\pi)^4}\,\frac{\gamma^\nu({\not k}' + m)\gamma^\mu({\not k} + m)\gamma_\nu}{(k^2 - m^2)(k'^2 - m^2)(p - k)^2}, \qquad k' = k + q .
 $$
 
 ![Left: the vertex diagram, with its internal momenta and, in brackets, the Feynman parameter of each internal line. Right: distance between the measured electron anomaly and the QED series cut off after n loops, on a logarithmic scale; it falls from 1.2 times ten to the minus 3 for the Dirac value to 5.1 times ten to the minus 11 after three loops](../../../figures/quantum-field-theory/quantum-electrodynamics/electron-anomaly-by-order.svg)
@@ -76,7 +76,7 @@ Completing the square with $\ell = k + yq - zp$ turns the bracket into $\ell^2 -
 **Step 2: numerator.** Contracting $\nu$ in four dimensions gives
 
 $$
-N^\mu = -2\not k\gamma^\mu\not k' + 4m(k + k')^\mu - 2m^2\gamma^\mu .
+N^\mu = -2{\not k}\gamma^\mu{\not k}' + 4m(k + k')^\mu - 2m^2\gamma^\mu .
 $$
 
 Terms with two powers of $\ell$ produce only $\gamma^\mu$, so they belong to $F_1$. For $F_2$ set $\ell = 0$ and keep terms linear in $q$. The denominator is symmetric in $x$ and $y$, so in these linear terms $y$ can be replaced by its average with $x$, $(1-z)/2$. With $P = p + p'$ and $p = (P - q)/2$ this gives
@@ -85,10 +85,10 @@ $$
 k \to \tfrac12(zP - q), \qquad k' \to \tfrac12(zP + q) .
 $$
 
-Now use the Dirac equation: $\not Pu(p) = (2m + \not q)u(p)$ and $\bar u(p')\not P = \bar u(p')(2m - \not q)$. Then $\bar u(p')\not k = \bar u(p')[zm - \frac{1+z}{2}\not q]$ and $\not k'u(p) = [zm + \frac{1+z}{2}\not q]u(p)$. Their product, to first order in $q$, contains the commutator $[\gamma^\mu, \not q] = -2i\sigma^{\mu\nu}q_\nu$:
+Now use the Dirac equation: ${\not P}u(p) = (2m + {\not q})u(p)$ and $\bar u(p'){\not P} = \bar u(p')(2m - {\not q})$. Then $\bar u(p'){\not k} = \bar u(p')[zm - \frac{1+z}{2}{\not q}]$ and ${\not k}'u(p) = [zm + \frac{1+z}{2}{\not q}]u(p)$. Their product, to first order in $q$, contains the commutator $[\gamma^\mu, {\not q}] = -2i\sigma^{\mu\nu}q_\nu$:
 
 $$
--2\not k\gamma^\mu\not k' \to -2z^2m^2\gamma^\mu + 2z(1+z)\,m\,i\sigma^{\mu\nu}q_\nu .
+-2{\not k}\gamma^\mu{\not k}' \to -2z^2m^2\gamma^\mu + 2z(1+z)\,m\,i\sigma^{\mu\nu}q_\nu .
 $$
 
 The second term of $N^\mu$ is $4mzP^\mu$. By the Gordon identity $P^\mu \to 2m\gamma^\mu - i\sigma^{\mu\nu}q_\nu$, so it contributes $-4mz\,i\sigma^{\mu\nu}q_\nu$. The sum of the $\sigma$ terms is

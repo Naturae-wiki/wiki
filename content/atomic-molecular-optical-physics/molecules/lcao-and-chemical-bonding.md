@@ -102,7 +102,7 @@ where the two $n$ are the numbers of electrons in each kind of orbital. It corre
 
 | Molecule | Valence electrons | $b$ | Bond length | $D_0$ |
 |---|---|---|---|---|
-| $\mathrm{N_2}$ | 10 | 3 | $0.110\unit{nm}$ | $9.75\unit{eV}$ |
+| $\mathrm{N_2}$ | 10 | 3 | $0.110\unit{nm}$ | $9.76\unit{eV}$ |
 | $\mathrm{N_2^+}$ | 9 | 2.5 | $0.112\unit{nm}$ | $8.71\unit{eV}$ |
 | $\mathrm{O_2^+}$ | 11 | 2.5 | $0.112\unit{nm}$ | $6.66\unit{eV}$ |
 | $\mathrm{O_2}$ | 12 | 2 | $0.121\unit{nm}$ | $5.12\unit{eV}$ |

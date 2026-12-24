@@ -107,7 +107,7 @@ The number $\frac5{12} = \frac14 + \frac16$ is the sum of the symmetry factors o
 
 **Four legs.** Differentiating $\gamma'' = 1/w''$ twice more gives $\gamma''''(0) = -w''''/(w'')^4$. With $w'''' = -g + \frac72g^2$ this is $g - \frac32g^2 + \cdots$. Of the coefficient $\frac72$, the part $4\cdot\frac12$ from tadpoles on the legs has gone, and the three irreducible one-loop diagrams remain.
 
-**The whole function.** The one-loop formula is $\gamma = S(\varphi) + \frac12\ln\left(1 + \frac12g\varphi^2\right)$. At $g = 1$ and $\varphi = 2$ the classical value is $2.667$, the one-loop value $3.216$ and the exact one $3.134$.
+**The whole function.** The one-loop formula is $\gamma = S(\varphi) + \frac12\ln\left(1 + \frac12g\varphi^2\right)$. With the normalization $Z(0) = 1$ both this expression and the exact $\gamma$ vanish at $\varphi = 0$. At $g = 1$ and $\varphi = 2$ the classical value is $2.667$, the one-loop value $3.216$ and the exact one $3.134$.
 
 ![Left: effective action of one variable with coupling 1, minus the classical action; the exact curve, solid, lies a little below the one-loop result, dotted, and above the classical value zero, dashed. Right: a classical action with two wells, dashed, and its exact effective action, solid, which has a single minimum at zero and is convex](../../../figures/quantum-field-theory/functional-integral/effective-action-one-variable.svg)
 

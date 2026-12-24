@@ -43,7 +43,7 @@ $$
 -\frac{k_\text{B}T}{v_\text{s}}\left[\ln(1-\phi)+\phi+\chi\phi^2\right] = \nu_0k_\text{B}T\left(\frac\phi{\phi_0}\right)^{1/3}
 $$
 
-This is a form of the equation found by Paul Flory and John Rehner in 1943. The left side is the osmotic pressure of mixing, which pulls solvent in. The right side is the elastic pressure of the network.
+This is a form of the equation found by Paul Flory and John Rehner in 1943. The left side is the osmotic pressure of mixing, which pulls solvent in. The right side is the elastic pressure of the network. The original equation has one more term there, $-\frac12\nu_0k_\text{B}T\,\phi/\phi_0$, from an entropy attributed to the cross-links. Its presence is debated, and we leave it out.
 
 ## Derivation
 

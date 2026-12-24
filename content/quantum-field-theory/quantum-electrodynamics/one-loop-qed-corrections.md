@@ -23,7 +23,7 @@ reviews: []
 
 At [tree level](tree-level-qed-processes.md) an electron is a point with a fixed mass and charge, and a photon crosses empty space undisturbed. The next order in $\alpha$ corrects each part of this picture. A photon can turn for a moment into an electron–positron pair. An electron can emit a photon and take it back. Both changes also affect the point where the two meet. The picture to keep in mind is that a charge is always seen through a cloud of its own making: measuring it from far away or from close by gives different values. These **radiative corrections** contain a closed loop, whose momentum is not fixed by the external ones and must be integrated over. The integrals diverge. This page computes them and shows that the infinities enter only the relation between the parameters of the Lagrangian and the measured mass and charge.
 
-Natural units $\hbar = c = 1$, the metric $\operatorname{diag}(1,-1,-1,-1)$, Feynman gauge and $\not a = \gamma^\mu a_\mu$ are used. The electron has charge $-e$ and mass $m$, and $\alpha = e^2/4\pi$.
+Natural units $\hbar = c = 1$, the metric $\operatorname{diag}(1,-1,-1,-1)$, Feynman gauge and ${\not a} = \gamma^\mu a_\mu$ are used. The electron has charge $-e$ and mass $m$, and $\alpha = e^2/4\pi$.
 
 ## The three diagrams
 
@@ -52,7 +52,7 @@ with $\gamma_\text{E} = 0.5772$ Euler's constant. With a momentum cutoff $\Lambd
 Call $i\Pi^{\mu\nu}(q)$ the loop (a) without its external propagators. A closed fermion loop brings a factor $-1$ and a trace:
 
 $$
-i\Pi^{\mu\nu}(q) = -e^2\int\frac{\dd^dk}{(2\pi)^d}\,\frac{\operatorname{Tr}\left[\gamma^\mu(\not k + m)\gamma^\nu(\not k + \not q + m)\right]}{(k^2 - m^2)\,((k+q)^2 - m^2)} .
+i\Pi^{\mu\nu}(q) = -e^2\int\frac{\dd^dk}{(2\pi)^d}\,\frac{\operatorname{Tr}\left[\gamma^\mu({\not k} + m)\gamma^\nu({\not k} + {\not q} + m)\right]}{(k^2 - m^2)\,((k+q)^2 - m^2)} .
 $$
 
 The trace is $4[k^\mu(k+q)^\nu + k^\nu(k+q)^\mu - g^{\mu\nu}(k\cdot(k+q) - m^2)]$. Combine the denominators and set $k = \ell - xq$. The denominator becomes $(\ell^2 - \Delta)^2$ with $\Delta = m^2 - x(1-x)q^2$. Terms linear in $\ell$ integrate to zero, and $\ell^\mu\ell^\nu$ can be replaced by $g^{\mu\nu}\ell^2/d$. The numerator is then
@@ -90,19 +90,19 @@ The effective coupling grows with $Q$. Pairs in the vacuum screen the charge, as
 
 ## Electron self-energy
 
-Call $-i\Sigma(p)$ the loop (b) without external lines. Chains of it add up to $i/(\not p - m_0 - \Sigma)$, where $m_0$ is the mass parameter of the Lagrangian. With $\gamma^\mu\gamma_\mu = d$ and $\gamma^\mu\not k\gamma_\mu = (2 - d)\not k$, the same steps give
+Call $-i\Sigma(p)$ the loop (b) without external lines. Chains of it add up to $i/({\not p} - m_0 - \Sigma)$, where $m_0$ is the mass parameter of the Lagrangian. With $\gamma^\mu\gamma_\mu = d$ and $\gamma^\mu{\not k}\gamma_\mu = (2 - d){\not k}$, the same steps give
 
 $$
-\Sigma(p) = \frac{\alpha}{2\pi}\int_0^1\dd x\left[(2m - x\not p)\Big(\frac{1}{\bar\varepsilon} + \ln\frac{\mu^2}{\Delta'}\Big) - m + x\not p\right], \qquad \Delta' = (1-x)m^2 - x(1-x)p^2 .
+\Sigma(p) = \frac{\alpha}{2\pi}\int_0^1\dd x\left[(2m - x{\not p})\Big(\frac{1}{\bar\varepsilon} + \ln\frac{\mu^2}{\Delta'}\Big) - m + x{\not p}\right], \qquad \Delta' = (1-x)m^2 - x(1-x)p^2 .
 $$
 
-The measured mass is where the propagator has its pole, $m = m_0 + \Sigma$ at $\not p = m$. There $\Delta' = (1-x)^2m^2$, and with $\int_0^1(2 - x)\ln(1-x)\,\dd x = -\frac54$,
+The measured mass is where the propagator has its pole, $m = m_0 + \Sigma$ at ${\not p} = m$. There $\Delta' = (1-x)^2m^2$, and with $\int_0^1(2 - x)\ln(1-x)\,\dd x = -\frac54$,
 
 $$
 \delta m = m - m_0 = \frac{3\alpha}{4\pi}\,m\left(\frac{1}{\bar\varepsilon} + \ln\frac{\mu^2}{m^2} + \frac43\right).
 $$
 
-Only $m$ is measured. The split into $m_0$ and $\delta m$ depends on the regularization and has no physical meaning. The residue of the pole is no longer 1 but $Z_2$, with $Z_2^{-1} = 1 - \dd\Sigma/\dd\not p$ at $\not p = m$. By the [LSZ formula](../interactions/lsz-reduction-formula.md), each external electron line carries $\sqrt{Z_2}$.
+Only $m$ is measured. The split into $m_0$ and $\delta m$ depends on the regularization and has no physical meaning. The residue of the pole is no longer 1 but $Z_2$, with $Z_2^{-1} = 1 - \dd\Sigma/\dd{\not p}$ at ${\not p} = m$. By the [LSZ formula](../interactions/lsz-reduction-formula.md), each external electron line carries $\sqrt{Z_2}$.
 
 ## Vertex correction and the Ward identity
 
@@ -115,10 +115,10 @@ $$
 $F_1(0)$ is the charge in units of $-e$, and $F_2(0)$ is an additional magnetic moment, computed on the page *Anomalous magnetic moment*. The loop integral for $F_2$ converges, while that for $F_1$ diverges. The divergence is linked to the self-energy. From the identity
 
 $$
-\frac{1}{\not p + \not q - m}\,\not q\,\frac{1}{\not p - m} = \frac{1}{\not p - m} - \frac{1}{\not p + \not q - m} ,
+\frac{1}{{\not p} + {\not q} - m}\,{\not q}\,\frac{1}{{\not p} - m} = \frac{1}{{\not p} - m} - \frac{1}{{\not p} + {\not q} - m} ,
 $$
 
-applied inside the loop, attaching a photon of momentum $q$ gives $q_\mu\Gamma^\mu(p + q, p) = \not q - \Sigma(p + q) + \Sigma(p)$. This is the **Ward–Takahashi identity**. For $q \to 0$ it becomes $\Gamma^\mu(p, p) = \gamma^\mu - \partial\Sigma/\partial p_\mu$. On shell, the bracket $1 - \dd\Sigma/\dd\not p$ is $Z_2^{-1}$, and the two external legs give $(\sqrt{Z_2})^2 = Z_2$. Therefore
+applied inside the loop, attaching a photon of momentum $q$ gives $q_\mu\Gamma^\mu(p + q, p) = {\not q} - \Sigma(p + q) + \Sigma(p)$. This is the **Ward–Takahashi identity**. For $q \to 0$ it becomes $\Gamma^\mu(p, p) = \gamma^\mu - \partial\Sigma/\partial p_\mu$. On shell, the bracket $1 - \dd\Sigma/\dd{\not p}$ is $Z_2^{-1}$, and the two external legs give $(\sqrt{Z_2})^2 = Z_2$. Therefore
 
 $$
 Z_2\,Z_2^{-1} = 1 \quad\Longrightarrow\quad F_1(0) = 1 .
@@ -133,7 +133,7 @@ After this subtraction $F_1$ is finite in the ultraviolet, but for $q^2 \ne 0$ i
 Take $Q = M_Z = 91.19\unit{GeV}$ and $m = 0.5110\unit{MeV}$. Then $\ln(Q^2/m^2) = 24.18$ and
 
 $$
-\hat\Pi = \frac{1}{3\pi\times137.04}\,(24.18 - 1.67) = 0.01743, \qquad \frac{1}{\alpha(Q)} = 137.04\,(1 - 0.01743) = 134.6 .
+\hat\Pi = \frac{1}{3\pi\times137.036}\,(24.18 - 1.67) = 0.01743, \qquad \frac{1}{\alpha(Q)} = 137.036\,(1 - 0.01743) = 134.6 .
 $$
 
 The muon and tau loops add to it and bring the inverse coupling to $132.7$. Quark loops, which cannot be computed reliably in this way at low momentum, lower it further, to about $129$.

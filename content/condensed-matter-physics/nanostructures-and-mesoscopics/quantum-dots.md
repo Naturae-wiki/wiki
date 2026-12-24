@@ -97,7 +97,7 @@ For cadmium selenide take $E_g = 1.84\unit{eV}$ at low temperature, $m_n = 0.13\
 | $3$ | $0.41$ | $-0.09$ | $2.17$ | $2.08$ |
 | $4$ | $0.23$ | $-0.06$ | $2.01$ | $1.93$ |
 
-The last column comes from a published fit to absorption measurements at $10\unit K$. The estimate gives the right trend and order of magnitude, but for $R = 2\unit{nm}$ the shift from the bulk gap is $0.80\unit{eV}$ instead of $0.50$. The real wall is not infinitely high, and at such energies the bands are no longer parabolas. The measured transition moves from $1.93\unit{eV}$, red light of $643\unit{nm}$, to $2.34\unit{eV}$, green light of $531\unit{nm}$, in the same material.
+The last column comes from a published fit to optical measurements at $10\unit K$. The estimate gives the right trend and order of magnitude, but for $R = 2\unit{nm}$ the shift from the bulk gap is $0.80\unit{eV}$ instead of $0.50$. The real wall is not infinitely high, and at such energies the bands are no longer parabolas. The measured sizes are uncertain too: another published fit, at room temperature, gives about $2.1\unit{eV}$ for $R = 2\unit{nm}$, and the change of the gap with temperature, about $0.1\unit{eV}$, explains less than half of the difference. The measured transition moves from $1.93\unit{eV}$, red light of $643\unit{nm}$, to $2.34\unit{eV}$, green light of $531\unit{nm}$, in the same material.
 
 At $R = 2\unit{nm}$ the measured energy changes by $0.36\unit{eV}$ per nanometre. A spread of $5\%$ in the radii, $0.1\unit{nm}$, spreads the transitions over $36\unit{meV}$. An ensemble of dots therefore has broad lines even if each dot has narrow ones.
 

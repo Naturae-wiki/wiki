@@ -100,9 +100,9 @@ The first term is the state of two electrons that do not repel. The second makes
 
 ![Left: variational energy of helium against the parameter b, with error bars mostly smaller than the dots; the minimum near 0.15 lies below the Hartree-Fock energy (dashed) and above the exact one (dotted). Right: energy against imaginary time in diffusion Monte Carlo, starting from a poor (solid) and a good (dashed) trial function; both tend to the exact value within noise](../../../figures/computational-physics/computational-methods/helium-quantum-monte-carlo.svg)
 
-**Variational.** At $b = 0.15$ the energy is $-78.32\pm0.01\unit{eV}$. The *Hartree-Fock* method, in which each electron feels only the average of the other, gives $-77.87\unit{eV}$, and the exact non-relativistic value is $-79.01\unit{eV}$. One parameter has recovered $40\%$ of the difference.
+**Variational.** At $b = 0.15$ the energy is $-78.32\pm0.01\unit{eV}$. The *Hartree-Fock* method, in which each electron feels only the average of the other, gives $-77.87\unit{eV}$, and the exact non-relativistic value is $-79.01\unit{eV}$. One parameter has recovered about $40\%$ of the difference.
 
-**Diffusion.** Start from the walkers of the variational run and let imaginary time pass. The first excited state of the same symmetry lies $20.6\unit{eV}$ higher, so the memory of the start fades over about $1/20.6\unit{eV} = 0.049\unit{eV^{-1}}$. This is $1.3$ in the units of the figure (one hartree is $27.2\unit{eV}$). After that, long runs with steps of $0.02$, $0.01$ and $0.005$ in the same units give $-79.00\pm0.01$, $-79.00\pm0.01$ and $-79.01\pm0.01\unit{eV}$. The poor trial function with $b = 0.8$, whose own energy is $-77.21\unit{eV}$, leads to the same value.
+**Diffusion.** Start from the walkers of the variational run and let imaginary time pass. The first excited state of the same symmetry lies $20.6\unit{eV}$ higher, so the memory of the start fades over about $1/20.6\unit{eV} = 0.049\unit{eV^{-1}}$. This is $1.3$ in the units of the figure (one hartree is $27.2\unit{eV}$). After that, long runs with steps of $0.02$, $0.01$ and $0.005$ in the same units give $-79.00\pm0.01$, $-79.00\pm0.01$ and $-79.01\pm0.01\unit{eV}$. The poor trial function with $b = 0.8$, whose own energy is $-77.19\unit{eV}$, leads to the same value.
 
 ## The sign problem
 
