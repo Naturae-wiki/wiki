@@ -69,7 +69,7 @@ The *superior thyroid artery* comes from the external carotid and the *inferior 
 
 Under the microscope the thyroid is unlike every other endocrine gland. Its cells form closed bags, the **follicles**, $0.02$ to $0.9\unit{mm}$ across. The single layer of wall cells stores its product *outside* the cells, in the jelly or **colloid** that fills the bag. Between the follicles sit scattered **C cells**, which make another hormone, calcitonin.
 
-The **parathyroids** are separate glands, usually four, lying on the back of the thyroid lobes. The number four is a tendency, not a rule. In a pooled analysis of 7005 people, $81.4\,\%$ had exactly four, and about one gland in six ($15.9\,\%$) lay outside the usual places, some of them down in the chest. Development gives the reason. The lower pair forms from the third pharyngeal pouch together with the thymus and travels down with it; the journey can stop early or go too far.
+The **parathyroids** are separate glands, usually four, lying on the back of the thyroid lobes. The number four is a tendency, not a rule. In a pooled analysis of 7005 people, $81.4\,\%$ had exactly four. Across the eight studies that recorded position, about one gland in six ($15.9\,\%$) lay outside the usual places, some of them down in the chest; many of those people had overactive glands, and in healthy people the share was only about $5\,\%$. Development gives the reason. The lower pair forms from the third pharyngeal pouch together with the thymus and travels down with it; the journey can stop early or go too far.
 
 ## Adrenal glands
 

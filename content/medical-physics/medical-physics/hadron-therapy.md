@@ -15,7 +15,7 @@ references:
     author: "D. R. Grimes, D. R. Warren, M. Partridge"
     url: "https://doi.org/10.1038/s41598-017-10554-0"
     license: "CC-BY-4.0"
-    note: "Tabulated ranges of protons and carbon ions in water, electron density of water, spread of published excitation energies."
+    note: "Tabulated and measured ranges of protons and carbon ions in water, electron density of water, spread of published excitation energies."
   - title: "Proton Radiobiology"
     author: "F. Tommasino, M. Durante"
     url: "https://doi.org/10.3390/cancers7010353"
@@ -116,7 +116,7 @@ $$
 R_\text{ion}(\epsilon) = \int \frac{M\,\dd\epsilon}{z^2 S_p(\epsilon)} = \frac{M}{z^2}\,R_p(\epsilon) .
 $$
 
-For carbon, $M/z^2 = 12/36 = 1/3$. **Check:** at $270\unit{MeV}$ per nucleon the proton power law gives $43.6\unit{cm}$ and one third is $14.5\unit{cm}$; the tabulated carbon range is $14.45\unit{cm}$. So carbon needs over $3\unit{GeV}$ in total for this depth, and a larger accelerator.
+For carbon, $M/z^2 = 12/36 = 1/3$. **Check:** at $270\unit{MeV}$ per nucleon the proton power law gives $43.6\unit{cm}$ and one third is $14.5\unit{cm}$; the measured carbon range is $14.45\unit{cm}$. So carbon needs over $3\unit{GeV}$ in total for this depth, and a larger accelerator.
 
 Carbon scatters and straggles less, so its peak is sharper. But carbon nuclei also break up, and the lighter **fragments** travel further and leave a tail of dose behind the peak.
 
