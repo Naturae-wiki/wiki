@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<path d="M60 30V250H400" fill="none" stroke="#2b2724"/>
+<path d="M60 250v4" stroke="#2b2724"/><text x="60" y="267" text-anchor="middle">−4</text>
+<path d="M102 250v4" stroke="#2b2724"/><text x="102" y="267" text-anchor="middle">−3</text>
+<path d="M145 250v4" stroke="#2b2724"/><text x="145" y="267" text-anchor="middle">−2</text>
+<path d="M188 250v4" stroke="#2b2724"/><text x="188" y="267" text-anchor="middle">−1</text>
+<path d="M230 250v4" stroke="#2b2724"/><text x="230" y="267" text-anchor="middle">0</text>
+<path d="M272 250v4" stroke="#2b2724"/><text x="272" y="267" text-anchor="middle">1</text>
+<path d="M315 250v4" stroke="#2b2724"/><text x="315" y="267" text-anchor="middle">2</text>
+<path d="M358 250v4" stroke="#2b2724"/><text x="358" y="267" text-anchor="middle">3</text>
+<path d="M400 250v4" stroke="#2b2724"/><text x="400" y="267" text-anchor="middle">4</text>
+<path d="M60 250h-4" stroke="#2b2724"/><text x="53" y="254" text-anchor="end">0.0</text>
+<path d="M60 206h-4" stroke="#2b2724"/><text x="53" y="210" text-anchor="end">0.1</text>
+<path d="M60 162h-4" stroke="#2b2724"/><text x="53" y="166" text-anchor="end">0.2</text>
+<path d="M60 118h-4" stroke="#2b2724"/><text x="53" y="122" text-anchor="end">0.3</text>
+<path d="M60 74h-4" stroke="#2b2724"/><text x="53" y="78" text-anchor="end">0.4</text>
+<path d="M60 30h-4" stroke="#2b2724"/><text x="53" y="34" text-anchor="end">0.5</text>
+<text x="230" y="290" text-anchor="middle">velocity v / thermal speed</text>
+<text transform="translate(18 140) rotate(-90)" text-anchor="middle">f(v) / n</text>
+<polyline points="60,250 64,250 68,250 73,250 77,250 81,250 86,249 90,249 94,249 98,249 102,248 107,247 111,247 115,245 120,244 124,242 128,240 132,238 136,234 141,231 145,226 149,221 154,215 158,209 162,201 166,193 170,184 175,175 179,165 183,154 188,144 192,133 196,123 200,113 205,103 209,95 213,88 217,82 222,78 226,75 230,74 234,75 238,78 243,82 247,88 251,95 256,103 260,113 264,123 268,133 272,144 277,154 281,165 285,175 290,184 294,193 298,201 302,209 306,215 311,221 315,226 319,231 324,234 328,238 332,240 336,242 340,244 345,245 349,247 353,247 358,248 362,249 366,249 370,249 374,249 379,250 383,250 387,250 392,250 396,250 400,250" fill="none" stroke="#2F5D7C" stroke-width="2" stroke-dasharray="7 4"/>
+<polyline points="60,250 64,250 68,250 73,250 77,250 81,250 86,250 90,250 94,250 98,250 102,250 107,250 111,250 115,250 120,250 124,249 128,248 132,247 136,245 141,242 145,237 149,229 154,219 158,206 162,190 166,171 170,151 175,130 179,110 183,93 188,80 192,75 196,75 200,83 205,95 209,112 213,129 217,146 222,160 226,169 230,172 234,169 238,160 243,146 247,129 251,112 256,95 260,83 264,75 268,75 272,80 277,93 281,110 285,130 290,151 294,171 298,190 302,206 306,219 311,229 315,237 319,242 324,245 328,247 332,248 336,249 340,250 345,250 349,250 353,250 358,250 362,250 366,250 370,250 374,250 379,250 383,250 387,250 392,250 396,250 400,250" fill="none" stroke="#8C3B2E" stroke-width="2"/>
+<path d="M425 48h30" stroke="#2F5D7C" stroke-width="2" stroke-dasharray="7 4"/><text x="463" y="52">Maxwellian</text>
+<path d="M425 70h30" stroke="#8C3B2E" stroke-width="2"/><text x="463" y="74">two beams</text>
+<text x="425" y="100" font-weight="bold">moment</text><text x="575" y="100" text-anchor="end" fill="#2F5D7C">Maxw.</text><text x="630" y="100" text-anchor="end" fill="#8C3B2E">beams</text>
+<text x="425" y="120">density / n</text><text x="575" y="120" text-anchor="end">1.000</text><text x="630" y="120" text-anchor="end">1.000</text>
+<text x="425" y="142">mean velocity u</text><text x="575" y="142" text-anchor="end">0.000</text><text x="630" y="142" text-anchor="end">0.000</text>
+<text x="425" y="164">pressure p / (m n)</text><text x="575" y="164" text-anchor="end">1.000</text><text x="630" y="164" text-anchor="end">1.000</text>
+<text x="425" y="186">4th moment / n</text><text x="575" y="186" text-anchor="end">3.000</text><text x="630" y="186" text-anchor="end">1.875</text>
+<path d="M425 171H635" stroke="#2b2724" stroke-width="0.6"/>
+<text x="425" y="222">fluid theory keeps only</text><text x="425" y="238">the first three rows</text>
+</svg>
