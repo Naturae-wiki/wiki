@@ -15,7 +15,7 @@ references:
     url: "https://doi.org/10.3390/v10040166"
     license: "CC-BY-4.0"
     note: "Entry by fusion at the plasma membrane or endocytosis and endosomal escape; transport on microtubules; diffusion too slow for particles over 50 nm in cytosol; adenovirus about 90 nm."
-  - title: "Characterization and Genomic Study of the Novel Bacteriophage HY01 Infecting Both Escherichia coli O157:H7 and Shigella flexneri"
+  - title: "Characterization and Genomic Study of the Novel Bacteriophage HY01 Infecting Both Escherichia coli O157:H7 and Shigella flexneri: Potential as a Biocontrol Agent in Food"
     author: "H. Lee, H.-J. Ku, D.-H. Lee, Y.-T. Kim, H. Shin, S. Ryu, J.-H. Lee"
     url: "https://doi.org/10.1371/journal.pone.0168985"
     license: "CC-BY-4.0"
@@ -34,7 +34,7 @@ Two facts follow, and they organise this page. The particle has to be **stable e
 A complete particle outside the cell is called a **virion**. It has two or three components.
 
 - **The genome** is either DNA or RNA. It may be single- or double-stranded, linear or circular, in one piece or in several **segments**. Sizes range from about 2 kilobases, coding for two proteins, in circoviruses, to about 2 megabases in pandoraviruses.
-- **The capsid** is a shell of protein built from many copies of a few kinds of subunit, called capsomeres. Genome and capsid together form the **nucleocapsid**.
+- **The capsid** is a shell of protein built from many copies of a few kinds of protein subunit, often grouped into visible clusters called **capsomeres**. Genome and capsid together form the **nucleocapsid**.
 - **The envelope**, present in some viruses only, is a lipid membrane taken from a membrane of the host cell, into which viral proteins have been inserted. Viruses without one are **naked**.
 
 Capsids follow two main geometries. In **helical** capsids the subunits wind around the nucleic acid, giving a rod or filament whose length depends on the length of the genome; tobacco mosaic virus is the standard example. In **icosahedral** capsids they form a closed, nearly spherical shell with twenty triangular faces. Some viruses, such as bacteriophage T4 with its tail, and the poxviruses, are more **complex**.

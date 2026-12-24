@@ -27,7 +27,7 @@ reviews: []
 ---
 A signal from the toe reaches the spinal cord along a single cell. No other tissue has cells of such a shape, and the shape is the point: nervous tissue is built to receive signals in one place, carry them quickly and without mixing, and hand them on in another place. **Nervous tissue** consists of **neurons**, which do the signalling, and **glial cells** (neuroglia), which insulate, feed, clean and protect them. It forms the brain, the spinal cord and the nerves.
 
-The picture to keep in mind is a wired network with its maintenance crew. The neuron is a wire with an input end and an output end; the glia are the insulation, the power supply and the repair service. The matrix that fills [connective tissue](tissue-types.md) is scarce here: cells and their processes fill nearly all the space.
+The picture to keep in mind is a wired network with its maintenance crew. The neuron is a wire with an input end and an output end; the glia are the insulation, the power supply and the repair service. The matrix that fills [connective tissue](tissue-types.md) takes up far less room here: in the brain, cells and their processes fill about four fifths of the volume, and only about a fifth lies between them.
 
 ## The parts of a neuron
 
@@ -105,7 +105,7 @@ If the soma were enlarged to a ball $10\unit{cm}$ across, a factor of $2000$, th
 - **"Myelin belongs to the neuron."** It is the membrane of a glial cell.
 - **"All axons are myelinated."** Many thin ones are not, and still conduct, more slowly.
 - **"Dendrites are always short."** The peripheral branch of a pseudounipolar neuron carries signals towards the soma, yet is long, myelinated and built like an axon. The shape classes are idealisations.
-- **"Glia are only glue."** They control the environment in which neurons work, and most tumours that arise in brain tissue itself are named after glia.
+- **"Glia are only glue."** They control the environment in which neurons work, and a whole group of brain tumours, the gliomas, is named after them.
 
 ## Place in the wiki
 

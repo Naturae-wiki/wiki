@@ -45,7 +45,7 @@ def antibody(x, y, s, c):
 text(135, 22, "Folded antigen", 'text-anchor="middle" font-weight="bold" font-size="13"')
 chain(FOLD)
 antibody(125, 113, 1, RED)
-antibody(143, 268, -1, BLUE)
+antibody(165, 268, -1, BLUE)
 text(192, 70, "binds three", f'fill="{RED}"')
 text(192, 85, "distant parts", f'fill="{RED}"')
 text(20, 296, "binds one", f'fill="{BLUE}"')

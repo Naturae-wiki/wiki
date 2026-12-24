@@ -88,7 +88,7 @@ that is, about $33\unit{\mu m}$ across. **The hypha reaches thirty times further
 
 **Check on surface.** The surface-to-volume ratio of a long cylinder is $2/r = 1\unit{\mu m^{-1}}$ and that of a sphere $3/r = 1.5\unit{\mu m^{-1}}$. A separate yeast cell therefore has *more* surface for its volume than the hypha. The advantage of a hypha is reach, not surface, unless the yeast cells are packed so that the inner ones are cut off from food. For a very short hypha, as long as it is wide, the advantage disappears, as it should.
 
-Hyphae also push. The plant pathogen *Magnaporthe* presses on a leaf with a special swollen cell whose internal pressure can exceed $8\unit{MPa}$, about 80 times atmospheric pressure. *C. albicans* hyphae, helped by a secreted toxin, can force their way into epithelial cells.
+Hyphae also push. The plant pathogen *Magnaporthe* presses on a leaf with a special swollen cell whose internal pressure can exceed $8\unit{MPa}$, about 80 times atmospheric pressure. *C. albicans* hyphae can force their way into epithelial cells by mechanical push alone; the toxin they secrete, candidalysin, is needed for full damage to the cells, not for entry.
 
 ## Spores
 
@@ -109,8 +109,8 @@ Because fungal and human cells are so alike, antifungal drugs mostly aim at the 
 ## Common mistakes and limits
 
 - **"Yeast and mould are two groups in classification."** They are growth forms. Both occur in several branches of the fungi, and one species may have both.
-- **"The fungal wall is like the bacterial one."** Neither chitin nor glucan occurs in bacterial walls, and fungi have no peptidoglycan.
-- **"Fungi are primitive plants."** They lack chloroplasts and cellulose and take in ready-made organic matter, as animals do.
+- **"The fungal wall is like the bacterial one."** Bacterial walls are built on peptidoglycan, which fungi lack, and not on chitin and β-1,3-glucan.
+- **"Fungi are primitive plants."** They lack chloroplasts, build their walls mainly from glucan and chitin, and take in ready-made organic matter, as animals do.
 - **"Most fungi cause disease."** About 148,000 species have been described and only some 300 are known to infect humans, many of them mainly when defences are weakened.
 - **The wall model has limits.** The layers were worked out largely in *Candida*; proportions and outer coats differ elsewhere, for example in *Cryptococcus*, which has a polysaccharide capsule.
 

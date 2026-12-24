@@ -57,7 +57,7 @@ Most bacteria are spheres (**cocci**), rods (**bacilli**) or something in betwee
 - **S-layer.** In some species the outermost layer is a regular two-dimensional lattice of protein, thought to act as a sieve and as protection.
 - **Fimbriae** are short, thin protein fibres, present in large numbers, that attach the cell to surfaces or to other cells.
 - **Pili** are similar but longer and fewer. A conjugative pilus is used to transfer DNA to another cell. Type IV pili grip a surface and allow the cell to move along it. Usage is not uniform: many authors use "pili" and "fimbriae" as synonyms.
-- **Flagella** drive swimming. Each has three parts: a long **filament** of the protein flagellin, about $20\unit{nm}$ thick; a flexible **hook**; and a **motor** anchored in the envelope. The motor is a true rotary machine, turned by protons flowing in across the membrane, and it spins the filament like a propeller. Its number and position are characteristic of a species, as the lower part of the figure shows.
+- **Flagella** drive swimming. Each has three parts: a long **filament** of the protein flagellin, about $20\unit{nm}$ thick; a flexible **hook**; and a **motor** anchored in the envelope. The motor is a true rotary machine, turned by ions flowing in across the membrane, protons in many species and sodium ions in some, and it spins the filament like a propeller. The number and position of the flagella are characteristic of a species, as the lower part of the figure shows.
 
 Some species, chiefly of *Bacillus* and *Clostridium*, can also form **endospores**, dormant and highly resistant cells. They are a survival state rather than a part of the growing cell, and have a page of their own.
 
@@ -87,7 +87,7 @@ less than $1\,\%$. **The problem is length, not volume.** There is ample room; w
 
 ## Why the optional parts matter in medicine
 
-A part that every bacterium needs and human cells lack is a good **target**: peptidoglycan is the classic case, and the bacterial ribosome differs enough from the human cytoplasmic one to be another. A part that only some strains have is often what makes those strains **dangerous**. A capsule, for example, does nothing for growth in a rich broth, and strains kept for long in the laboratory frequently lose it. In a host it can decide whether the cell is swallowed by a phagocyte. Surface parts are also what the immune system meets first, so they often serve as antigens.
+A part that every bacterium needs and human cells lack is a good **target**: peptidoglycan is the classic case, and the bacterial ribosome differs enough from the human cytoplasmic one to be another. A part that only some strains have is often what makes those strains **dangerous**. A capsule, for example, is not needed for growth in a rich broth, and strains kept for long in the laboratory frequently lose it. In a host it can decide whether the cell is swallowed by a phagocyte. Surface parts are also what the immune system meets first, so they often serve as antigens.
 
 ## Common mistakes and limits
 

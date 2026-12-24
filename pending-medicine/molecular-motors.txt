@@ -1,5 +1,7 @@
-Sources: Xie 2019, Gardini 2018, Woody 2018 (all CC BY). PubMed abstracts used but not open, so not in references: Barstow 1994 (doi 10.1152/jappl.1994.77.5.2169: ATP -62.9 to -55.0 kJ/mol in calf muscle); Schnitzer & Block 1997 (10.1038/41111: one ATP per 8 nm step, about 100 steps per run); Visscher 1999 (10.1038/22146: stall depends on ATP); Carter & Cross 2006 (10.1016/j.ceb.2005.12.009: backsteps).
-Derived and recomputed by script: speed-load law (same result as eq. 5 of Xie, derived here in own steps), table, power peak 1593 pN nm/s (paper gives 388.5 kT/s, agrees), 16 % efficiency with 104 pN nm per ATP, diffusion and drag figures.
-Assumed: head as a 3 nm sphere, vesicle radius 0.25 um, water viscosity 1 mPa s, 1000 times that for cytoplasm on large cargo (order of magnitude, not sourced).
-Not checked in an opened source: ATP synthase as a rotary motor (one line), myosin II working in teams (standard).
-The fitted model is one of several for kinesin; energy bias from the neck linker is described in words only.
+Independent check done; Xie 2019, Gardini 2018, Woody 2018 opened, all CC BY 4.0 confirmed, authors and titles match.
+Checked: 8.2 nm period, r0 = 890, 8 pN, 95 and 3 per s, speed law, maximum power 388.5 kT/s (Xie); 36 nm steps, stall near 2 pN (Gardini); 5.4 nm stroke (Woody). Abstracts, not listed: Barstow 1994 (10.1152/jappl.1994.77.5.2169), Schnitzer & Block 1997 (10.1038/41111: one ATP per step at low load, about 100 steps).
+Recomputed by script: table, power peak 1593 pN nm/s at 3.2 pN, 16 % efficiency, diffusion, 18,000 years, drag.
+Corrected: 62.9 kJ/mol was estimated during unloaded treadling, not in resting muscle; "stops in under a nanosecond" now refers to the protein, a 0.25 um vesicle needs about 15 ns (own estimate, m/6 pi eta a).
+Assumed: 3 nm head, 0.25 um vesicle, water 1 mPa s, cytoplasm 1000 times that.
+Not re-opened: Visscher 1999 and Carter & Cross 2006 (stall force and ATP, backsteps; cited by the writer). Textbook level: ATP synthase, teams of myosin II.
+The kinesin model is one of several. Figure viewed: correct.

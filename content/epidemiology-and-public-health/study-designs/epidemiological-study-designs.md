@@ -31,7 +31,7 @@ A [risk ratio](../measures-of-association/risk-ratio-and-rate-ratio.md) is easy 
 
 A **descriptive study** reports how much disease there is and how it is distributed by person, place and time. Case reports, surveillance summaries and maps of mortality belong here. They reveal patterns and suggest explanations.
 
-An **analytical study** tests an explanation, and its key feature is a **comparison group**. During an outbreak of hepatitis A in Pennsylvania in 2003, almost all the people who fell ill had eaten at one restaurant. That was a description. To find the food responsible, investigators also questioned people who had eaten there and stayed well. Of the ill, 94 % had eaten salsa; of the well, 39 %. Without the second number the first proves little, because a popular dish is eaten by nearly everybody.
+An **analytical study** tests an explanation, and its key feature is a **comparison group**. During an outbreak of hepatitis A in Pennsylvania in 2003, almost all the people who fell ill had eaten at one restaurant. That was a description. To find the food responsible, investigators also questioned people who had eaten there and stayed well. In the final report 91 % of the ill had eaten the mild salsa, against 35 % of the well, and the cause was traced to green onions in it. Without the second number the first proves little, because a popular dish is eaten by nearly everybody.
 
 ## Experimental and observational studies
 

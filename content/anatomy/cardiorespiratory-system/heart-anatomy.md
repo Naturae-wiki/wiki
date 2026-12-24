@@ -16,6 +16,11 @@ references:
     url: "https://doi.org/10.1186/s12968-020-00683-3"
     license: "CC-BY-4.0"
     note: "Table 2 (left ventricular volumes and mass, papillary muscles included) and Table 26 (left ventricular wall thickness, short axis) for men and women."
+  - title: "Anatomical Variations in the Sinoatrial Nodal Artery: A Meta-Analysis and Clinical Considerations"
+    author: "J. Vikse, B. M. Henry, J. Roy, P. K. Ramakrishnan, W. C. Hsieh, J. A. Walocha, K. A. Tomaszewski"
+    url: "https://doi.org/10.1371/journal.pone.0148331"
+    license: "CC-BY-4.0"
+    note: "PLoS One 2016. Origin of the artery to the sinuatrial node: right coronary artery in 68 % of pooled hearts."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -74,7 +79,7 @@ The atria push blood only into the ventricle next door and have thin walls. The 
 The myocardium is too thick and too active to live on the blood in its chambers. It has its own arteries, the first branches of the aorta, which arise just above the aortic valve.
 
 - The **left coronary artery** soon divides. Its **anterior interventricular branch** (left anterior descending) runs in the groove between the ventricles and supplies the front of the left ventricle and much of the septum. Its **circumflex branch** runs round the left border to the side and back of the left ventricle.
-- The **right coronary artery** supplies the right atrium, the right ventricle and, usually, the lower back part of the left ventricle. It feeds the sinuatrial node in about $60\%$ of people and the atrioventricular node in about $90\%$.
+- The **right coronary artery** supplies the right atrium, the right ventricle and, usually, the lower back part of the left ventricle. It feeds the sinuatrial node in roughly $60$ to $70\%$ of people and the atrioventricular node in about $90\%$.
 
 Most venous blood returns by the **cardiac veins** to the **coronary sinus**, which opens into the right atrium. The pattern of branches varies considerably between people.
 

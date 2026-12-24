@@ -88,7 +88,7 @@ $$
 \Delta G_\text{K} = RT\ln\frac{140}{4} - F(0.070\unit{V}) = 9.17 - 6.75 = 2.4\unit{kJ/mol}.
 $$
 
-*One cycle* costs $3(13.18) + 2(2.41) = 44.4\unit{kJ}$ per mole of cycles. In human calf muscle the free energy released by ATP was estimated at about $63\unit{kJ/mol}$ in light work and $55\unit{kJ/mol}$ at peak effort. One ATP is therefore enough, and 70 to 80 % of its energy is stored in the gradients. A pump moving *four* sodium ions and two potassium ions per ATP would need $57.5\unit{kJ/mol}$, dangerously close to the limit.
+*One cycle* costs $3(13.18) + 2(2.41) = 44.4\unit{kJ}$ per mole of cycles. In human calf muscle the free energy released by ATP was estimated at about $63\unit{kJ/mol}$ in light work and $55\unit{kJ/mol}$ at peak effort. One ATP is therefore enough, and 70 to 80 % of its energy is stored in the gradients. A pump moving *four* sodium ions and two potassium ions per ATP would need $57.5\unit{kJ/mol}$, more than is available at peak effort.
 
 ## Secondary active transport
 

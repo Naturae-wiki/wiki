@@ -1,4 +1,7 @@
-Sources (via PubMed): Chintalaphani 2021 (PMC8145836), Lawless 2020 (PMC7276526), Horanszky 2021 (PMC8620286), D'Gama 2021 (PMC8619103), all CC BY; Wikipedia "Genomic imprinting".
-Consulted, licence not confirmed, so named in text but not listed: Wilson et al. 2016, https://doi.org/10.1093/hmg/ddv626 (577 pairs, 1 in 200, 1 in 5000, maternal inheritance).
-Assumed: bottleneck example (30 % mutant, n = 10 and 100, 60 % threshold); probabilities are exact binomial sums.
-Not checked in an opened source: clinical features of Prader-Willi and Angelman syndromes (textbook level), age-of-onset ascertainment bias, that infertility may explain part of the assisted-reproduction association. FMR1 46-54 repeats (grey zone) is not discussed. The figure is schematic; the order of genes is not to scale.
+FINAL (independent check).
+Corrected: reference title completed (Horanszky 2021); "losing that one copy causes disease" softened to "can cause"; Friedreich ataxia: flat "does not show" anticipation replaced by the reason (recessive, carrier parents), as no source opened states it.
+Opened: Chintalaphani 2021 (HTT 36-39 and >39, 50-70 %, paternal bias, FMR1 45 / 55-200 / >200); Lawless 2020 (16.5 kb, 37 genes, threshold); Horanszky 2021 (deletion 65-75 %, disomy 20-30 %, prevalences, limits of assisted-reproduction data); D'Gama 2021 (6 of 62 families); Wilson 2016 (doi 10.1093/hmg/ddv626, not listed: 577 pairs, 1 in 200, 1 in 5000, mean change not different from zero). Authors confirmed. All listed papers: CC BY 4.0 confirmed in PMC.
+Clinical features of Prader-Willi and Angelman syndromes agree with the abstract of Wang 2020 (doi 10.4103/tcmj.tcmj_103_19).
+Recomputed: SD 0.145 and 0.046; 4.7 %, 14.9 %, 5e-10. The bottleneck inputs are assumed. Figure checked.
+Not reopened: Wikipedia "Genomic imprinting" (228 genes, reset each generation; read by the writer).
+No source opened: ascertainment bias in anticipation (undisputed).

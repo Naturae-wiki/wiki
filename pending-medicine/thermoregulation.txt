@@ -1,5 +1,8 @@
-Sources: Wikipedia Thermoregulation; Morrison 2016 and Scheel 2022 (CC BY). PubMed abstracts used but not open, so not in references: Baker 2019 (doi 10.1080/23328940.2019.1632145: 2-4 million eccrine glands, cholinergic control, latent heat, heat acclimation); Charkoudian 2003 (10.4065/78.5.603: skin flow 6-8 L/min, active vasodilation 80-90 %); Haman & Blondin 2017 (10.1080/23328940.2017.1328999: shivering versus brown fat in adults).
-Derived and recomputed by script: zone limits, sweat rate 0.8 L/h, 8 K/h, figure curves.
-Assumed: 100 W at rest, conductances 5 and 14.3 W/K (invented so that the zone is 17-30 C, stated in text), 800 W exercise, 20 % efficiency, dry loss 100 W, specific heat 3.5 kJ/(kg K).
-Not checked in an opened source: babies and older people regulating less well, importance of brown fat in newborns, resting cardiac output below 6 L/min, behaviour as the most powerful effector. The critical wet-bulb value about 31 C comes from Wikipedia (a 2022 study in young healthy adults).
-No treatment or drug statements are made.
+Independent check. Opened: Wikipedia "Thermoregulation" (36.1-37.8 C, 35 C hypothermia, wet bulb 35 C for six hours, 30.55 C in young adults, daily rhythm); Morrison 2016 (PMC4870994: preoptic area, PGE2, dehydration); Scheel 2022 (PMC9103087: UCP1). Titles and authors confirmed. Not listed: Baker 2019 (PMC6773238: 2-4 million glands, 2426 J/g, acclimation, less sweating in older adults); abstract PMID 29675580 (infants: large surface for volume, brown fat important).
+No error found; page and figure unchanged.
+Recomputed: 17 and 30 C, 800 g/h, 2.2e-3 K/s, 8 K/h.
+Assumed: 100 W, conductances 5 and 14.3 W/K (invented, stated in the text), 800 W, 20 %, 100 W dry loss, 3.5 kJ/(kg K).
+Not re-opened: abstracts of Charkoudian 2003 (skin flow 6-8 L/min, 80-90 %) and Haman and Blondin 2017 (shivering against brown fat).
+Not verified in a source: behaviour as "often the most powerful" effector, average specific heat.
+No treatment or drug statements.
+Licences of all listed journal papers confirmed in PMC (CC BY).

@@ -46,7 +46,7 @@ Two moments matter most. **Onset** separates people without the disease from peo
 
 **Secondary prevention** acts between onset and the usual diagnosis. It aims to find disease early and treat it while treatment can achieve more. Its main tool is *screening*, the testing of people without symptoms, always completed by a confirmatory test and an effective treatment. It does not stop the disease from starting. Its signature is a **shift towards earlier stages** and, if early treatment works, fewer deaths or complications per case.
 
-**Tertiary prevention** acts once the disease is established. It aims to limit complications, disability and loss of function, through treatment and rehabilitation. Its signature is **better outcomes among people with the disease**. Exercise-based rehabilitation for people with heart failure is an example: a systematic review of 139 randomised trials found that it improves exercise capacity.
+**Tertiary prevention** acts once the disease is established. It aims to limit complications, disability and loss of function, through treatment and rehabilitation. Its signature is **better outcomes among people with the disease**. Exercise-based rehabilitation for people with heart failure is an example: a systematic review of 139 randomised trials found that it improves exercise capacity, although about half of the trials had a high risk of bias.
 
 Two further terms extend the scheme at its ends. **Primordial prevention** acts before the risk factors themselves appear, for instance by keeping the air clean or shaping cities so that people walk. **Quaternary prevention** protects people from unnecessary medical intervention and the harm it does. It is not a later stage on the time line: overtreatment can occur at any level.
 

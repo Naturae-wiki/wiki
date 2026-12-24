@@ -15,7 +15,7 @@ references:
     author: "L. J. Steele-Nicholson, M. R. Andrews"
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8946247/"
     license: "CC-BY-4.0"
-    note: "Somatodendritic and axonal compartments, axon initial segment (ankyrin-G, channels), microtubule orientation, dorsal root ganglion neurons lacking an initial segment."
+    note: "Somatodendritic and axonal compartments, axon initial segment (ankyrin-G, channels), microtubule orientation, cargo filter at the start of the axon."
   - title: "Disruption of axonal transport in neurodegeneration"
     author: "S. H. Berth, T. E. Lloyd"
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10232001/"
@@ -47,7 +47,7 @@ A **neuron** is a cell built to receive signals at one place and deliver a signa
 
 ![Top: a multipolar neuron with branched dendrites carrying spines on the left, a cell body with its nucleus, an axon hillock and initial segment, an axon wrapped in myelin segments separated by nodes of Ranvier, and three axon terminals on the right; an arrow shows signals travelling along the axon away from the cell body. Bottom: four shapes compared. Pseudounipolar, one process that splits in two; bipolar, one axon and one dendrite; multipolar, one axon and many dendrites; anaxonic, several similar processes and no distinct axon.](../../../figures/neuroscience/neurons-and-synapses/neuron-parts-and-shapes.svg)
 
-The figure is not to scale. If the cell body were drawn with this size, a metre-long axon would run for kilometres.
+The figure is not to scale. If the cell body were drawn with this size, a metre-long axon would run for hundreds of metres.
 
 ## Two compartments, one direction
 
@@ -92,7 +92,7 @@ So the "cell" one sees around the nucleus is a small part of this cell: more tha
 
 - **Multipolar**: one axon and two or more dendrites. This is the common pattern in the central nervous system. *Motor neurons* of the spinal cord, *pyramidal cells* of the cerebral cortex, with a triangular cell body, and *Purkinje cells* of the cerebellum, whose tree can have over a thousand branches, are examples.
 - **Bipolar**: one axon and one dendrite, found in special senses such as the retina and the olfactory epithelium.
-- **Pseudounipolar**: a single short process leaves the cell body and divides into two long branches, one towards the skin, muscle or organ and one towards the central nervous system. Sensory neurons of the dorsal root ganglia have this shape. They are also an exception to the scheme above: they have no typical initial segment at the cell body.
+- **Pseudounipolar**: a single short process leaves the cell body and divides into two long branches, one towards the skin, muscle or organ and one towards the central nervous system. Sensory neurons of the dorsal root ganglia have this shape. They are also an exception to the scheme above: their impulses normally start at the far end of the peripheral branch, not next to the cell body. Whether they have an initial segment at all was long doubted; a 2022 study in *Brain* found one on the stem axon of myelinated cells of this type.
 - **Anaxonic**: several processes, none recognisable as an axon.
 
 By length of axon, Camillo Golgi separated **type I** neurons, whose long axons connect distant regions (pyramidal and Purkinje cells), from **type II**, whose short axons stay local (granule cells).
@@ -105,7 +105,7 @@ By length of axon, Camillo Golgi separated **type I** neurons, whose long axons 
 
 Shape and function are independent labels, so a complete description uses both: a dorsal root ganglion cell is a pseudounipolar sensory neuron, and a spinal motor neuron is a multipolar efferent neuron of Golgi type I.
 
-**Check on the numbers.** The human brain has about $8.6\times10^{10}$ neurons, and each is estimated to have on average $7000$ synaptic connections. The product, $6\times10^{14}$, is close to the top of the independent estimate for adults, $10^{14}$ to $5\times10^{14}$ synapses. These are rough estimates, and agreement to within a small factor is all one can ask.
+**Check on the numbers.** The human brain has about $8.6\times10^{10}$ neurons, and each is estimated to have on average $7000$ synaptic connections. The product, $6\times10^{14}$, lies just above the usual range of estimates for adults, $10^{14}$ to $5\times10^{14}$ synapses. These are rough estimates, and agreement to within a small factor is all one can ask.
 
 ## Common mistakes and limits
 

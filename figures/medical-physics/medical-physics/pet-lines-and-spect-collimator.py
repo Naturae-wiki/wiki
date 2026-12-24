@@ -48,8 +48,8 @@ out.append(f'<circle cx="{ex}" cy="{yl}" r="5" fill="{RED}"/>')
 for a, b, s in ((cx - half, ex, "d₁"), (ex, cx + half, "d₂")):
     out.append(f'<path d="M{a} {yl + 9}v8M{b} {yl + 9}v8M{a} {yl + 13}H{b}" stroke="{INK}" fill="none"/>')
     text((a + b) // 2, yl + 30, s, extra=' font-style="italic"')
-for tx in (145, 238):
-    text(tx, 156, "511 keV", extra=f' fill="{RED}" font-size="11"')
+for tx, ty in ((145, 156), (248, 142)):  # right label outside the body outline
+    text(tx, ty, "511 keV", extra=f' fill="{RED}" font-size="11"')
 text(cx, 232, "body", extra=f' fill="{OCHRE}"')
 text(cx, 362, "survival depends on d₁ + d₂ only")
 

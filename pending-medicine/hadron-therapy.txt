@@ -1,4 +1,7 @@
-Sources opened: Wikipedia "Bethe formula"; Grimes 2017 (PSTAR and carbon ranges); Tommasino 2015; Glowa 2017 (rats only); Salem 2024 (systematic review, toxicity). Also read, not listed: Newhauser & Zhang 2015 doi 10.1088/0031-9155/60/8/R155 (delivery, straggling, licence not confirmed); abstracts of Hartzell 2025 doi 10.1667/RADE-24-00164.1 and Chacon 2020 doi 10.1002/mp.14177 (carbon fragments, tail).
-Computed: all stopping powers, ranges (Bethe integral, within 0.4 % of PSTAR), p and alpha (fit), straggling 1.07 % (Bohr variance integrated), 20 % in the last cm, energies 116/146 MeV, fluence 1.15e9/cm2, SOBP entrance 49 %, range shift for I = 67-80 eV.
-Model limits: no nuclear losses or lateral scattering, so the peak is too tall and SOBP entrance dose approximate; photon build-up schematic.
-Not verified: "carbon scatters and straggles less" follows from mass and is not quoted from a source. No claim of clinical benefit is made: no systematic review of efficacy was opened.
+Independent check. Opened as full text: Grimes 2017 (PSTAR and carbon ranges, 270 MeV/u = 14.45 cm, I = 67-80 eV), Tommasino 2015 (RBE 1.1 and its rise), Glowa 2017 (all TCD50 and RBE values, rats), Salem 2024 (range uncertainty, toxicity). Titles and authors confirmed. Newhauser 2015 (PMC4407514, not listed): straggling, scattering foils. Abstract PMID 42569120: lower scattering than protons for helium, and a fragmentation tail for carbon.
+Corrected: 270 MeV/cm at 1 MeV is now marked as the uncorrected formula's value, a few per cent too high.
+Recomputed with separate code: stopping powers 5.45, 46, 270; ranges 7.71, 15.77, 25.95, 37.93 cm; 116 and 146 MeV; 14.5 cm; 20 %; 1.15e9 /cm2; 15.5-15.9 cm.
+Not recomputed here: straggling 1.1 %, SOBP entrance dose 49 %, photon percentages.
+Model limits: no nuclear losses or lateral scattering; peak too tall.
+Not verified in a source: size of the 1 MeV error (from memory of PSTAR), carbon scattering and straggling less than protons (follows from mass). No clinical benefit is claimed.
+Licences of all listed journal papers confirmed in PMC (CC BY).

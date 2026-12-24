@@ -68,7 +68,7 @@ The figure shows one point that is easily missed: *lymphoid* does not mean *adap
 ## The lymphoid cells
 
 - **T cells** leave the marrow as precursors and mature in the *thymus*, hence the T. Those carrying the surface protein CD8 kill infected cells; those carrying CD4 direct other cells through cytokines.
-- **B cells** mature in the marrow. Once activated they can become **plasma cells**, which secrete antibodies.
+- **B cells** develop in the marrow and finish maturing in lymphoid tissue such as the spleen. Once activated they can become **plasma cells**, which secrete antibodies.
 - **NK cells** kill cells that are infected or abnormal, and release interferon gamma. The other **innate lymphoid cells** act mainly by releasing cytokines in the tissues.
 
 Each T or B cell carries many copies of a single receptor, made by recombination, so it answers to its own antigen. After a response, some of the responding cells remain as long-lived **memory cells**.

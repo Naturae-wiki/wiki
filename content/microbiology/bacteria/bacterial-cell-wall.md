@@ -36,7 +36,7 @@ Bacteria build the net in two main ways. In **gram-positive** cells it is thick 
 
 ## Peptidoglycan: one giant molecule
 
-The net is made of **peptidoglycan**, also called murein, a substance found only in bacteria.
+The net is made of **peptidoglycan**, also called murein, a substance found almost only in bacteria. (The chloroplasts of a few algae, which descend from bacteria, still have a layer of it.)
 
 - **Sugar strands.** Two sugars alternate along each strand: *N*-acetylglucosamine (**NAG**) and *N*-acetylmuramic acid (**NAM**), joined by β-1,4 bonds.
 - **Stem peptides.** Each NAM carries a short chain of amino acids. In *E. coli* the order is L-alanine, D-glutamic acid, *meso*-diaminopimelic acid, D-alanine. D-amino acids are mirror images of those used in ordinary proteins.
@@ -100,7 +100,7 @@ and half as much, $0.9\times10^{7}\unit{Pa}$, along the axis. The pull is twice 
 ## Attacking the wall
 
 - **Penicillins and cephalosporins** bind the penicillin-binding proteins, so new cross-links are not made. The growing cell weakens and may burst. Human cells have no peptidoglycan, which explains the selectivity of these drugs.
-- **Vancomycin**, a bulky molecule, binds the wall precursor instead of the enzyme and gets in the way of the next steps. An intact outer membrane largely keeps it out, one reason why it acts on gram-positive bacteria; *E. coli* mutants with altered LPS become more sensitive to it.
+- **Vancomycin**, a bulky molecule, binds the wall precursor instead of the enzyme and gets in the way of the next steps. An intact outer membrane largely keeps it out, one reason why it acts on gram-positive bacteria; an *E. coli* mutant with altered lipid A was more sensitive to it when grown in the cold.
 - **Lysozyme**, an enzyme in tears, cuts the bond between NAM and NAG. It works better on exposed gram-positive walls, though *S. aureus* resists it by modifying its NAM.
 
 A gram-positive cell stripped of its wall is a **protoplast**; a gram-negative one, which keeps its outer membrane, is a **spheroplast**. In a solution as concentrated as the cytoplasm both survive as spheres. In plain water they burst. That experiment shows that the wall supplies strength and shape, while life itself needs only the membrane.

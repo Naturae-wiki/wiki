@@ -66,7 +66,7 @@ renal → segmental → **interlobar** (in the columns, between the pyramids) �
 
 The segmental arteries are **end arteries**: they have no useful connections with each other. If one is blocked, the wedge of tissue it supplies dies, an *infarct*.
 
-Veins run beside the arteries from the arcuate level to the renal vein, and unlike the arteries they are joined to one another. The **renal veins** empty into the inferior vena cava. The left is longer. It crosses in front of the aorta, just below the superior mesenteric artery, and receives the left adrenal and left gonadal veins; on the right these usually enter the vena cava directly. Between the two arteries the left renal vein can be compressed, the *nutcracker phenomenon*.
+Veins of the same names run beside the arteries (interlobular, arcuate, interlobar) and unite into the renal vein. Unlike the arteries, the larger veins have some connections with one another near the sinus. The **renal veins** empty into the inferior vena cava. The left is longer. It crosses in front of the aorta, just below the superior mesenteric artery, and receives the left adrenal and left gonadal veins; on the right these usually enter the vena cava directly. Between the two arteries the left renal vein can be compressed, the *nutcracker phenomenon*.
 
 Variation is common. About one kidney in five has an additional renal artery, a point that surgeons check before an operation or a transplant.
 
@@ -83,14 +83,14 @@ A width of $5.5\unit{cm}$ would go with a thickness of $4.5\unit{cm}$, which is 
 3. **Blood flow.** The kidneys receive about $20$ to $25\%$ of the output of the heart. For an output of $5\unit{L/min}$ this is $1.0$ to $1.25\unit{L/min}$, so each gram receives $3.4$ to $4.3\unit{mL}$ of blood per minute.
 4. **Comparison.** Averaged over a $70\unit{kg}$ body, the figure is $5000/70\,000 \approx 0.07\unit{mL/min}$ per gram. The kidneys get about 50 to 60 times the average, though they are only $0.4\%$ of the body's mass.
 
-**Check.** Such a flow is far beyond what the tissue needs for its own metabolism. It makes sense only because the kidney's task is to process the blood. About $180\unit{L}$ of fluid are filtered each day, $125\unit{mL/min}$, while the urine amounts to about $1$ to $2\unit{L}$ a day, or $1\unit{mL/min}$. So more than $99\%$ of the filtrate goes back to the blood, and the renal vein carries nearly as much as the artery. All these values vary with body size, age and sex.
+**Check.** Such a flow is far beyond what the tissue needs for its own metabolism. It makes sense only because the kidney's task is to process the blood. About $180\unit{L}$ of fluid are filtered each day, $125\unit{mL/min}$, while the urine usually amounts to about $0.8$ to $2\unit{L}$ a day, roughly $1\unit{mL/min}$. So more than $99\%$ of the filtrate goes back to the blood, and the renal vein carries nearly as much as the artery. All these values vary with body size, age and sex.
 
 ## Common mistakes and limits
 
 - **"The kidneys are in the lower back."** They lie higher than most people think, partly under the ribs. Pain from a kidney is typically felt in the flank.
 - **"The renal pelvis is part of the bony pelvis."** The words only share a root meaning "basin". The renal pelvis is in the kidney.
 - **"Cortex and medulla are separate organs with separate jobs."** Each nephron, the working unit, runs through both.
-- **"Everybody has two bean-shaped kidneys."** About one person in 750 is born with a single kidney, and in about one in 400 the lower poles are joined across the midline, the *horseshoe kidney*. Many never know.
+- **"Everybody has two bean-shaped kidneys."** Between about one person in 750 and one in 2000, depending on the source, is born with a single kidney, and in about one in 400 the lower poles are joined across the midline, the *horseshoe kidney*. Many never know.
 - **The ellipsoid is a rough model.** It ignores the hollow of the sinus, and volume estimates based on it carry errors of the order of ten per cent or more.
 
 ## Place in the wiki

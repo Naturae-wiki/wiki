@@ -55,7 +55,7 @@ shape("M320 246H450Q446 324 384 380Q344 392 332 324Z", RED, 0.18, INK, 1.2)
 add(f'<path d="M242 248C242 190 312 160 312 84L346 84C346 176 276 196 276 248Z" fill="#d5dfe6" stroke="{BLUE}" stroke-width="1.6"/>')
 # veins
 shape("M156 146V92H184V146", BLUE, 0.22, BLUE)
-shape("M145 200H104V226H145", BLUE, 0.22, BLUE)
+shape("M145 200H116Q100 200 100 216V252H126V226H145", BLUE, 0.22, BLUE)  # inferior vena cava, from below
 for y in (160, 192):
     shape(f"M450 {y}H492V{y + 18}H450", RED, 0.18, RED)
 # atrioventricular valves with chordae and papillary muscles
@@ -68,7 +68,7 @@ shape("M377 376Q384 318 400 362Z", OCHRE, 0.8, INK, 1)
 line("M243 236Q252 246 259 236Q266 246 275 236M323 236Q332 246 339 236Q346 246 355 236", RED, 3)
 # flow arrows
 line("M170 104V136", INK, 1.6, ARR)
-line("M108 213H140", INK, 1.6, ARR)
+line("M113 248V225Q113 213 125 213H140", INK, 1.6, ARR)
 line("M189 206V258", INK, 1.6, ARR)
 line("M259 300V262", INK, 1.6, ARR)
 line("M327 138V104", INK, 1.6, ARR)

@@ -52,14 +52,14 @@ The receptor of a B cell, and the antibody it later secretes, bind antigen direc
 
 About 90 % of B cell epitopes are estimated to be conformational. The distinction has a practical consequence. Heat or detergent unfolds a protein; the chain is intact, but the patch assembled by folding is gone. An antibody against a linear epitope may still bind, while one against a conformational epitope does not. A laboratory test on denatured protein can therefore miss antibodies that bind perfectly well in the body.
 
-![Left, a folded protein drawn as a chain of beads: one antibody binds three red squares that folding has brought together (conformational epitope), another binds three neighbouring blue circles (linear epitope). Right, the same chain unfolded: the red squares are far apart and their antibody no longer binds, while the antibody to the blue circles still does. Below, what a T cell sees: a short peptide lying in the groove of an MHC molecule on a cell surface.](../../../figures/immunology/antigen-presentation/linear-and-conformational-epitopes.svg)
+![Left, a folded protein drawn as a chain of beads: one antibody binds three red squares that folding has brought together (conformational epitope), another binds three neighbouring blue circles (linear epitope); one arm of each antibody makes the contact. Right, the same chain unfolded: the red squares are far apart and their antibody no longer binds, while the antibody to the blue circles still does. Below, what a T cell sees: a short peptide lying in the groove of an MHC molecule on a cell surface.](../../../figures/immunology/antigen-presentation/linear-and-conformational-epitopes.svg)
 
 ## What a T cell sees: fragments on display
 
 The typical T cell receptor does not bind free antigen. It binds a short **peptide** held in the groove of an **MHC molecule** on the surface of another cell. The path from protein to T cell epitope has several steps, each of which can fail:
 
 1. **Cutting.** The protein is broken into peptides inside a cell.
-2. **Loading.** Some peptides bind an MHC molecule. Class I molecules, whose groove is closed at the ends, mostly take 9 to 11 residues, most often 9. Class II molecules, open at the ends, take longer ones, about 9 to 22, of which a core of 9 sits in the groove.
+2. **Loading.** Some peptides bind an MHC molecule. Class I molecules, whose groove is closed at the ends, mostly take 8 to 11 residues, most often 9. Class II molecules, open at the ends, take longer ones, about 9 to 22, of which a core of 9 sits in the groove.
 3. **Display.** The complex reaches the cell surface.
 4. **Recognition.** A T cell whose receptor fits the peptide together with the MHC molecule binds it.
 

@@ -48,7 +48,7 @@ Within the PNS, fibres are sorted by the direction of their signals.
 - **Afferent** (sensory) fibres carry signals towards the CNS. The cell bodies of spinal sensory neurons lie in a ganglion beside the cord.
 - **Efferent** (motor) fibres carry signals from the CNS to an *effector*, a muscle or a gland.
 
-Every spinal nerve contains both, so it is a **mixed** nerve. A cut through it can therefore cause weakness and loss of sensation together. Some cranial nerves are purely sensory or almost purely motor.
+A typical spinal nerve contains both, so it is a **mixed** nerve. A cut through it can therefore cause weakness and loss of sensation together. Some cranial nerves are purely sensory or almost purely motor.
 
 ## Second cut: somatic and autonomic
 

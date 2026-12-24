@@ -1,5 +1,7 @@
-Sources: the three listed (licences checked). Types, fibre sites, ground substance, mesenchyme, scurvy and the inherited disorders come from Wikipedia; tendon structure and mechanical ranges from Bianchi et al.; hyaluronic acid and proteoglycans from Abatangelo et al.
-Derived by the author: the cos^4 model of stiffness against fibre direction (1 parallel, 3/8 random in a plane, 1/5 random in space, crossing at 38.5 degrees). It assumes straight fibres that also bear compression, small strain, no width change and no matrix contribution. Please check this section as a derivation, it is not taken from a source.
-Assumed round figures: tendon 60 mm2, 150 mm, 3000 N, modulus 1000 MPa. They are only checked against the published ranges.
-Not confirmed in a source opened this session: the toe region (wavy fibres straightening) and fibre rotation are standard biomechanics stated from general knowledge.
-Figure: original, hand-built SVG; the curve is computed in the script.
+Independent check done; Bianchi 2021 and Abatangelo 2020 opened, both CC BY 4.0 confirmed, authors and titles match.
+Checked in Bianchi: 68 % water, fibrils 10-500 nm, fibres 3-7 um, fascicles in endotenon, poor blood supply, strength 5-100 MPa, failure strain 10-15 %, modulus 20-1200 MPa, modulus rising from low to high strain, wavy fibres. In Abatangelo: hyaluronic acid hydrates the matrix, resists compression, large complexes with aggrecan.
+Derivation re-done: cos^4 law, 3/8 in a plane, 1/5 in space, crossing at 38.5 degrees; tendon example (50 MPa, 5 %, 7.5 mm).
+Corrected: skin is "equally stiff", not "equally strong" (the model gives stiffness only).
+Model assumptions: straight fibres that also bear compression, small strain, no width change, no matrix. Tendon dimensions, load and modulus are assumed round figures.
+Not re-opened: Wikipedia "Connective tissue" (types, fibre sites, type I collagen as a quarter of body protein, scurvy, inherited disorders). Fibre rotation under load: textbook knowledge.
+Figure viewed: correct.

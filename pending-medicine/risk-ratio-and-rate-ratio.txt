@@ -1,5 +1,6 @@
-Sources opened: CDC Principles of Epidemiology L3 S5 (via WebFetch, read through a summarising model), STROBE E&E Box 1 (PMC2020496, CC BY 4.0).
-Recomputed by script: TB 28/157, 4/137 -> 6.11; varicella 0.276, VE 0.72, sensitivity to 2/7 and 4/7 (0.41, 0.21); 1.30/0.07 = 18.6 and 0.19/0.07 = 2.7 are our divisions (CDC leaves these cells as an exercise). RR(t) for invented rates 0.06 and 0.02.
-Derived here: RR(t), its expansion, bounds 1 < RR < theta, ceiling 1/R0.
-Not verified against an open source: the name "vaccine effectiveness" for 1-RR (standard usage) and the advice to plot ratios on a log axis.
-CDC does not give confidence intervals for these examples; none are quoted.
+Independent check. Opened: CDC Principles of Epidemiology L3 S5 (WebFetch, through a summarising model): 28/157 and 4/137, 18/152 and 3/7, lung cancer rates 1.30, 0.19, 0.07 for 1951-1961: all as on the page. STROBE E&E Box 1 (PMC2020496): closed and open cohorts, title and authors confirmed.
+Corrected: the prison residents in the tuberculosis example were living with HIV; the page did not say so.
+Recomputed: RR 6.1, 0.276, 0.41, 0.21, 0.85; 18.6 and 2.7 (our divisions; CDC leaves these cells as an exercise); RR(t) 2.94, 2.49, 2.12, 1.50; expansion and bounds. Figure agrees.
+Not verified in an opened source: "vaccine effectiveness" as the name of 1 - RR (standard usage), greater vulnerability to tuberculosis with HIV (undisputed), log axes for ratios.
+CDC gives no confidence intervals here; none are quoted.
+Licences of all listed journal papers confirmed in PMC (CC BY).

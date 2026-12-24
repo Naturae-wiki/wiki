@@ -25,7 +25,7 @@ references:
     author: "F. Salani, V. Sterbini, E. Sacchinelli, M. Garramone, P. Bossù"
     url: "https://doi.org/10.3389/fimmu.2019.01768"
     license: "CC-BY-4.0"
-    note: "Abstract only: innate memory (trained immunity) as lasting, non-specific change through epigenetic and metabolic reprogramming."
+    note: "Introduction: innate memory (trained immunity) as lasting, non-specific change through epigenetic and metabolic reprogramming."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -90,7 +90,7 @@ Take $N_0 = 100$ microbes that double every 4 hours, so $g = \ln 2/4 = 0.173\uni
 ## Common misconceptions and limits
 
 - **"Innate means crude."** Its receptors bind their targets with high specificity. What they distinguish are classes of microbe and signs of damage, not individual strains.
-- **"Innate immunity is a stage that ends when adaptive immunity starts."** The two work together. Antibodies kill mostly by calling in phagocytes and complement.
+- **"Innate immunity is a stage that ends when adaptive immunity starts."** The two work together. Antibodies can block a microbe by themselves, but it is killed mostly by the phagocytes and complement they call in.
 - **"It has no memory at all."** It has none of the antigen-specific memory of lymphocytes. Innate cells can, however, stay altered for some time after a stimulus, a non-specific effect studied under the name *trained immunity*.
 - **"A stronger response is always better."** Enzymes and oxidants released by phagocytes also injure healthy tissue, and an excessive, body-wide response to infection can itself be life-threatening.
 - **"Microbes are helpless against it."** Many successful pathogens have ways around it: capsules that hinder phagocytosis, biofilms, proteins that block interferon signals, or life inside the very macrophages meant to kill them, as in tuberculosis.

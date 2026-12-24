@@ -16,7 +16,7 @@ references:
     license: "CC-BY-4.0"
     note: "Life cycle with 4 sporozoites, 8 and 4 merozoites, thick- and thin-walled oocysts, infectious dose, resistance to chlorine, course of the illness."
   - title: "Giardia's Epithelial Cell Interaction In Vitro: Mimicking Asymptomatic Infection?"
-    author: "Kraft, Klotz, Bücker, Schulzke, Aebischer"
+    author: "M. R. Kraft, C. Klotz, R. Bücker, J. D. Schulzke, T. Aebischer"
     url: "https://doi.org/10.3389/fcimb.2017.00421"
     license: "CC-BY-4.0"
     note: "Cysts become trophozoites after passing the stomach, attach in the duodenum and upper jejunum with an adhesive disc; many infections are asymptomatic."
@@ -58,7 +58,7 @@ The cells vary widely in size. An early feeding form of *Plasmodium falciparum* 
 
 The **trophozoite** is the active form. It feeds, by engulfing particles or by absorbing dissolved molecules, and it multiplies. It is also fragile, and usually does not last long outside the body.
 
-The **cyst** is the resting form. It is rounded, wrapped in a tough wall, and neither feeds nor moves. It survives outside the host and, when swallowed, passes through the acid of the stomach. In the apicomplexans the corresponding stage is the **oocyst**, which comes at the end of the sexual part of the cycle.
+The **cyst** is the resting form. It is rounded, wrapped in a tough wall, and neither feeds nor moves. It survives outside the host and, when swallowed, passes through the acid of the stomach. In the apicomplexans that spread through faeces, such as *Cryptosporidium* and *Toxoplasma*, the corresponding stage is the **oocyst**, which comes at the end of the sexual part of the cycle.
 
 *Giardia* shows the division of labour clearly. A person swallows cysts. Beyond the stomach the cysts open and release trophozoites, which hold on to the wall of the duodenum and upper jejunum by an adhesive disc, feed on nutrients in the gut contents and divide. Some later turn back into cysts and leave in the faeces.
 
@@ -101,7 +101,7 @@ The infectious dose for people is put at about 9 oocysts, varying between isolat
 
 A protozoan is a eukaryote living in a eukaryote. It has a nucleus and 80S ribosomes like ours, so it lacks many of the targets that make antibacterial drugs selective, such as peptidoglycan. Drugs against protozoa therefore tend to exploit what is peculiar to one group.
 
-Its way of life also shields it. *T. cruzi* and *T. gondii* live inside host cells, out of reach of antibodies, and a tissue cyst provokes little reaction for years. A dormant infection can become active again if immunity falls, a theme of *Opportunistic pathogens*.
+Its way of life also shields it. *T. cruzi* and *T. gondii* spend much of their time inside host cells, out of reach of antibodies, and a tissue cyst provokes little reaction for years. A dormant infection can become active again if immunity falls, a theme of *Opportunistic pathogens*.
 
 ## Common misconceptions and limits
 

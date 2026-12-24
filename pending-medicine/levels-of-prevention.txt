@@ -1,4 +1,8 @@
-Sources opened: Wikipedia "Preventive healthcare" (WebFetch, first 100k characters); Meijer et al. 2018 full text (CC BY 4.0); Tegegne et al. 2022 ABSTRACT only (PubMed says "CC BY", version not stated; 4.0 assumed: please confirm); CDC L3 S5 for varicella.
-All model numbers invented and computed by the figure script (840, 630, 520, 680, 330).
-The varicella figures come from one outbreak with 7 unvaccinated children, given as an illustration, not as evidence of efficacy.
-Not verified in an open source: use of "secondary prevention" in cardiology for people who already had an event (left out); screening that removes precursors as primary prevention (stated generally); the river image is ours. Gordon's universal/selective/indicated scheme left out because not verified.
+FINAL (independent check).
+Corrected: the heart failure rehabilitation sentence now says that about half of the 139 trials had a high risk of bias (69 of 139 in the paper).
+Opened: Tegegne 2022 full text (139 trials, 18 670 participants, better peak oxygen uptake with three delivery modes); Meijer 2018 full text (Table 1, infant feeding trials, case finding, diet), title, authors, CC BY 4.0 confirmed; CDC Lesson 3 Section 5 (Oregon 2002: 18 of 152 and 3 of 7).
+OPEN: PubMed gives "CC BY" without a version for Tegegne (Open Heart, BMJ); 4.0 is assumed. Please confirm on the article page.
+Recomputed: model table (840, 630, 520, 680, 330 deaths) and the special cases; all inputs invented. Figure checked.
+Not reopened by the checker: Wikipedia "Preventive healthcare" (Leavell and Clark, primordial and quaternary prevention, cost debate; read by the writer).
+Varicella numbers come from one outbreak with 7 unvaccinated children: an illustration, not evidence of efficacy.
+No source opened: removal of precursors by screening as prevention, blood pressure example (logical points).

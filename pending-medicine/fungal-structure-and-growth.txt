@@ -1,5 +1,6 @@
-Sources: Wikipedia "Fungus" (WebFetch summary; last sixth, including the antifungal section, not read) and four CC BY reviews opened in full text. The page on drugs states mechanisms only, from Czajka 2023.
-Derived: hypha 4 um x 1 mm = 12,570 um^3 = 375 yeast cells = 2^8.55; ball at 64 % packing 33 um across; surface ratios 1 and 1.5 per um.
-Assumed: equal diameters of 4 um; random packing fraction 0.64 (textbook value).
-Not verified against an opened source: pseudohyphae; "main sterol of most fungal membranes is ergosterol" beyond Candida; cholesterol in animal membranes; mitochondria and endoplasmic reticulum (prerequisite page); insect chitin; airborne spores as the usual route of moulds to the lungs; Cryptococcus capsule; that C. albicans normally lives as a yeast on mucosae; colony appearance.
-Figure: only the two shapes at middle right are to scale.
+FINAL (independent check).
+Corrected: (1) hyphae of C. albicans "helped by a secreted toxin" enter cells: Arkowitz & Bassilana 2019 say mechanical force suffices for entry and candidalysin is needed for optimal damage; (2) "neither chitin nor glucan occurs in bacterial walls" was too absolute (some bacteria make glucans); (3) "fungi lack cellulose" replaced by what the wall is mainly made of.
+Opened: Ibe & Munro 2021 (wall layers, compensatory chitin); Arkowitz & Bassilana 2019; Czajka 2023 (azoles, polyenes, echinocandins); Lockhart 2021 (dimorphic genera, 37 C, spherule). Titles, authors, CC BY 4.0 confirmed.
+Recomputed: 12 570 um3 = 375 cells = 2^8.55; ball 33 um at an assumed 0.64 packing; surface ratios. Figure checked.
+Not reopened by the checker: Wikipedia "Fungus" (hypha 2-10 um, 8 MPa, 148,000 species, 300 pathogens; read by the writer, last sixth unread).
+No source opened, undisputed: pseudohyphae, ergosterol as main sterol beyond Candida, insect chitin, airborne spores, Cryptococcus capsule, colony appearance.

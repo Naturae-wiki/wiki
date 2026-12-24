@@ -77,7 +77,7 @@ add(f'<rect x="{L}" y="334" width="{R - L}" height="12" fill="{OCHRE}" fill-opac
 line(f"M{L} 348H{R}", BLUE, 4)
 text(157, 34, "lumen", "middle", 12, ' font-style="italic"')
 text(157, 368, "peritoneal cavity", "middle", 12, ' font-style="italic"')
-for y, s, tx, ty in ((70, "epithelium (villi, crypts)", 266, 72), (112, "lamina propria, lacteal", 228, 112),
+for y, s, tx, ty in ((70, "epithelium (villi, crypts)", 266, 72), (112, "lamina propria, lacteal", 250, 112),
                      (164, "muscularis mucosae", 300, 164), (192, "submucosa, vessels", 300, 192),
                      (222, "submucosal plexus", 300, 222), (256, "circular muscle", 300, 256),
                      (291, "myenteric plexus", 300, 291), (316, "longitudinal muscle", 300, 316),

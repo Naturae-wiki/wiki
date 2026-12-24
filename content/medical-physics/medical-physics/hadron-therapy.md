@@ -59,7 +59,7 @@ $$
 
 quoted here without its small corrections. What matters is $S \propto z^2/v^2$, up to a slowly varying logarithm.
 
-**Numbers for water**, with $n = 3.34\times10^{23}\unit{cm^{-3}}$: a proton of $150\unit{MeV}$ ($\beta = 0.51$) loses $5.4\unit{MeV/cm}$. At $10\unit{MeV}$ it loses $46\unit{MeV/cm}$, and at $1\unit{MeV}$ $270\unit{MeV/cm}$, fifty times the entrance value.
+**Numbers for water**, with $n = 3.34\times10^{23}\unit{cm^{-3}}$: a proton of $150\unit{MeV}$ ($\beta = 0.51$) loses $5.4\unit{MeV/cm}$. At $10\unit{MeV}$ it loses $46\unit{MeV/cm}$, and at $1\unit{MeV}$ about $270\unit{MeV/cm}$, fifty times the entrance value. (At such low energies the omitted corrections begin to count, and the last figure is a few per cent too high.)
 
 **Dimensions.** $e^2/4\pi\varepsilon_0$ is energy times length; its square times $n$, divided by the energy $m_ec^2$, is energy per length, as required.
 

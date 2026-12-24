@@ -58,7 +58,7 @@ A few organs dominate the basal rate. The liver takes about $27\,\%$, the brain 
 
 ![Left: two stacked bars. The first shows a whole day's energy use, about 70 per cent basal, 20 per cent activity and 10 per cent digestion. The second splits the basal part by organ: liver 27, brain 19, muscle 18, kidneys 10, heart 7 and other organs 19 per cent. Right: change in body mass over five years when intake is raised by 500 kilojoules per day; a dashed straight line, the static rule, rises without limit, while the solid model curve bends and settles at 5 kilograms.](../../../figures/physiology/homeostasis/energy-budget-and-weight.svg)
 
-**What sets the BMR.** The best single predictor is **fat-free mass**, which contains the active organs. In a study of 150 Scottish adults the mean was about $1500\unit{kcal/day}$, with a range from about $1030$ to $2500$; fat-free mass explained $62\,\%$ of the variation, fat mass $7\,\%$, age $2\,\%$, and about $27\,\%$ remained unexplained. Thyroid hormone raises metabolic rate. These values vary between populations.
+**What sets the BMR.** The best single predictor is **fat-free mass**, which contains the active organs. In a study of 150 adults in Scotland the mean was about $1500\unit{kcal/day}$, with a range from about $1030$ to $2500$; fat-free mass explained about $63\,\%$ of the variation between people, fat mass $6\,\%$, age $2\,\%$, and about $26\,\%$ remained unexplained. Thyroid hormone raises metabolic rate. These values vary between populations.
 
 ## Measuring metabolic rate from breathing
 

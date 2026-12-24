@@ -91,7 +91,7 @@ Take room air at $20\unit{^\circ C}$ and $50\%$ relative humidity. In the lungs 
 3. **Added by the nose and throat.** Take air in the nasopharynx at about $34\unit{^\circ C}$ and $90\%$ humidity, values typical of published measurements. It holds $33.7\unit{g/m^3}$, so it has gained $25.1\unit{g/m^3}$. This is $25.1/35.2 \approx 71\%$ of the total.
 4. **Energy.** [Evaporating](../../thermodynamics/temperature-and-heat/latent-heat.md) $350\unit{g}$ at about $2.4\unit{kJ/g}$ takes $840\unit{kJ}$. Heating $12\unit{kg}$ of air by $17\unit{K}$ at $1.0\unit{kJ/(kg\,K)}$ takes $200\unit{kJ}$. The sum, about $1.0\unit{MJ}$ a day, is a mean power of $12\unit{W}$.
 
-**Check.** Most of the cost is evaporation, not heating, which is why dry air is felt more than cool air. In the limiting case of inhaled air at $37\unit{^\circ C}$ and $100\%$ humidity, both terms vanish.
+**Check.** Most of the cost is evaporation, not heating. In the limiting case of inhaled air at $37\unit{^\circ C}$ and $100\%$ humidity, both terms vanish.
 
 The estimate is an upper limit for the net loss. On the way out the air passes over a mucosa cooled during inspiration, and returns part of its heat and water.
 

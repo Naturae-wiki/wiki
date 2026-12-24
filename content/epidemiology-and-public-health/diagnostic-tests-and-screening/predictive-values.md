@@ -10,7 +10,7 @@ references:
     author: "Wikipedia contributors"
     url: "https://en.wikipedia.org/wiki/Positive_and_negative_predictive_values"
     license: "CC-BY-SA-4.0"
-    note: "Definitions, complements (false discovery and false omission rates), dependence on prevalence, invalidity in case-control samples, pre-test and post-test probability."
+    note: "Definitions, complements (false discovery and false omission rates), dependence on prevalence, invalidity in case-control samples, the bowel cancer example (2030 people)."
   - title: "Predictive values, uncertainty, and interpretation of serology tests for the novel coronavirus"
     author: "N. C. Brownstein, Y. A. Chen"
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7943825/"
@@ -93,7 +93,7 @@ With the example's values, $\text{PPV} = 0.009/(0.009 + 0.0495) = 0.154$, as cou
 
 The row for 20 % matches the evaluation study on the previous page, where 200 of 1000 people had the condition: its table gives $180/220 = 0.818$ and $760/780 = 0.974$. The 10 % value agrees with a published calculation for a serological test with the same sensitivity and specificity.
 
-**A second table to check.** Imagine a stool test for bowel cancer, with invented figures, in 2030 people, 30 of whom have the disease. It finds 20 of the 30 and wrongly flags 180 of the other 2000. Here $\text{Se} = 20/30 = 0.67$ and $\text{Sp} = 1820/2000 = 0.91$, at a prevalence of 1.5 %. Reading along the rows, $\text{PPV} = 20/200 = 0.10$ and $\text{NPV} = 1820/1830 = 0.995$. A positive result is a reason to investigate further, not a diagnosis: nine in ten of those flagged do not have the cancer. Even so, the test has raised the probability nearly sevenfold, from 1.5 % to 10 %.
+**A second table to check.** A widely used teaching example, with illustrative figures, imagines a stool test for bowel cancer in 2030 people, 30 of whom have the disease. It finds 20 of the 30 and wrongly flags 180 of the other 2000. Here $\text{Se} = 20/30 = 0.67$ and $\text{Sp} = 1820/2000 = 0.91$, at a prevalence of 1.5 %. Reading along the rows, $\text{PPV} = 20/200 = 0.10$ and $\text{NPV} = 1820/1830 = 0.995$. A positive result is a reason to investigate further, not a diagnosis: nine in ten of those flagged do not have the cancer. Even so, the test has raised the probability nearly sevenfold, from 1.5 % to 10 %.
 
 ## The odds form
 

@@ -1,6 +1,8 @@
-Sources: Wikipedia "Virus" (WebFetch summary; the last sixth of the article was not read); Wang 2018 and Lee 2016 (both CC BY, full text).
-From Lee 2016: phage HY01 eclipse/latent/burst 5/15 min/100 in S. flexneri 2457T and 5/25 min/25 in E. coli O157:H7 ATCC 43890; no plaques on K-12 MG1655.
-Derived: 10^4 -> 10^6 -> 10^8; log2(100) x 20 min = 133 min; genome versus protein mass (73 kDa against 660 kDa, single-stranded). A double-stranded genome would make the ratio larger.
-Assumed: linear intracellular rise in the plot; ideal second cycle.
-Not verified against an opened source: 110 Da per amino acid and 330 Da per nucleotide (textbook averages); "nearly equivalent" positions in larger capsids; detergent inactivation of enveloped viruses; animal viruses taking hours; that many naked viruses leave by lysis (the source only sets lysis against budding). Overlapping genes can raise coding capacity a little, hence "if every base were used once".
-Figures: original schematics; the cycle shows surface fusion and budding only.
+Independent check. Opened: Lee 2016 (PMC5201272: eclipse 5 min; latent 15 and 25 min; burst 100 and 25; no plaques on K-12 MG1655); Wang 2018 (PMC5923460: >50 nm particles hardly diffuse, endosomal escape, microtubules). Authors confirmed.
+Corrected: subunits are not themselves "capsomeres", which are clusters of them; full title of Lee 2016 restored.
+Recomputed: 73 against 660 kDa, 9:1, 133 min, 10^8.
+Assumed: linear intracellular rise in the plot; ideal second cycle; single-stranded genome in the mass example.
+Figures looked at: no error found.
+Wikipedia "Virus" was read by the writer (last sixth not read), not again here: circovirus and pandoravirus sizes, size range, gp120/CD4, aciclovir and protease inhibitors rest on it.
+Not verified in an opened source (textbook): 110 Da and 330 Da averages, nearly equivalent positions, detergent inactivation, hours for animal viruses.
+Licences of all listed journal papers confirmed in PMC (CC BY).

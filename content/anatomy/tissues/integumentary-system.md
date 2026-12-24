@@ -10,7 +10,7 @@ references:
     author: "Wikipedia contributors"
     url: "https://en.wikipedia.org/wiki/Human_skin"
     license: "CC-BY-SA-4.0"
-    note: "Area 1.5-2.0 square metres, 16% of body mass, tissue mass 3.3 kg, thickness, strata, cell types, papillary and reticular dermis, hypodermis, glands, follicles."
+    note: "Area 1.5-2.0 square metres, 16% of body mass, tissue mass 3.3 kg, forearm thickness, strata, cell types, papillary and reticular dermis, hypodermis, glands, follicles."
   - title: "Skin Barrier Dysregulation in Psoriasis"
     author: "Andreas Orsmond, Lara Bereza-Malcolm, Tom Lynch, Lyn March, Meilang Xue"
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8509518/"
@@ -81,7 +81,7 @@ $$
 h = \frac{m}{\rho A} = \frac{3.3\unit{kg}}{1100\unit{kg/m^3}\times 1.75\unit{m^2}} \approx 1.7\times10^{-3}\unit{m} = 1.7\unit{mm}.
 $$
 
-**Check.** Measured skin is about $1.3\unit{mm}$ thick on the forearm, and ranges from about $0.5\unit{mm}$ under the eyes to $4\unit{mm}$ on palms and soles, so a mean of $1.7\unit{mm}$ is plausible.
+**Check.** Measured skin is about $1.3\unit{mm}$ thick on the forearm; it is thinner on the eyelids and thicker on the back, palms and soles, so a mean of $1.7\unit{mm}$ is plausible.
 
 Yet skin is often said to be $16\,\%$ of body mass, which would be $0.16 \times 70 = 11.2\unit{kg}$. The likely explanation is the hypodermis. The difference, $11.2 - 3.3 = 7.9\unit{kg}$, spread as fat of density $920\unit{kg/m^3}$, is a layer about $4.9\unit{mm}$ thick, a reasonable mean. When a figure for "the skin" looks odd, ask first which layers it includes.
 

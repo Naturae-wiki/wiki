@@ -58,9 +58,9 @@ A **teratogen** is an agent that disturbs the development of an embryo or fetus:
 
 The second principle explains why one agent can produce different defects and why the same defect can have different causes. Each organ has a **critical period**, when it is being laid down and is most easily derailed. Before it there is nothing specific to damage; long after it, the structure exists and can only be disrupted, deformed or stunted. The brain is an exception in degree: it develops throughout pregnancy and stays vulnerable for longer.
 
-**Thalidomide** is the best-documented example. It was marketed from 1957 as a sedative and used against morning sickness. More than 10 000 children were born with severe anomalies in 46 countries before the link was recognised in 1961, independently by Widukind Lenz and William McBride. As reviewed by Vargesson in 2015, the sensitive window runs from about day 20 to day 36 after fertilisation. Damage was seen mainly in the limbs, more often the arms than the legs, and also in the ears, eyes and internal organs. The drug binds a protein called cereblon, part of a complex that tags other proteins for destruction, and it hinders the growth of new blood vessels; how these effects produce the exact pattern of defects is still debated.
+**Thalidomide** is the best-documented example. It was marketed from 1957 as a sedative and used against morning sickness. It was sold in 46 countries, and more than 10 000 children were born with severe anomalies. The link was recognised in 1961, independently by Widukind Lenz and William McBride. As reviewed by Vargesson in 2015, the sensitive window runs from about day 20 to day 36 after fertilisation. Damage was seen mainly in the limbs, more often the arms than the legs, and also in the ears, eyes and internal organs. The drug binds a protein called cereblon, part of a complex that tags other proteins for destruction, and it hinders the growth of new blood vessels; how these effects produce the exact pattern of defects is still debated.
 
-**Infections.** In 1941 Norman Gregg noticed an unusual number of babies with cataracts; of 78 affected children, 68 had been exposed to rubella before birth. The right-hand panel of the figure shows how steeply the risk falls with the week of infection. For Zika virus, reviews of the evidence since the 2015 outbreaks support a causal link with microcephaly.
+**Infections.** In 1941 Norman Gregg noticed an unusual number of babies with cataracts; of 78 affected children, 68 had been exposed to rubella before birth. The right-hand panel of the figure shows how steeply the risk falls with the week of infection. Its figures count only what was visible at birth, so they are too low: in a prospective study of confirmed infections, published by Miller and colleagues in 1982, defects, mainly of the heart and of hearing, were found in every child infected before the 11th week, in 35 % of those infected in weeks 13 to 16, and in none infected later. For Zika virus, reviews of the evidence since the 2015 outbreaks support a causal link with microcephaly.
 
 **Alcohol** crosses to the fetus and can affect growth, facial development and, above all, the brain. The result is a spectrum of lasting effects, and no safe amount in pregnancy is known.
 
@@ -70,7 +70,7 @@ The second principle explains why one agent can produce different defects and wh
 
 A Cochrane review updated in 2023 (Bromley and colleagues) pooled studies of children exposed in the womb to antiseizure medicines. In cohort studies, major malformations were found in 9.8 % of children exposed to valproate alone and in 2.1 % of children of women without epilepsy.
 
-- **Relative risk**: $9.8/2.1 = 4.7$.
+- **Relative risk**: $9.8/2.1 = 4.7$. The review's own estimate, from the ten studies that included both groups, is 5.5 (95 % interval 3.3 to 9.3).
 - **Risk difference**: $9.8 - 2.1 = 7.7$ percentage points, or about 1 additional affected child for every $100/7.7 = 13$ exposed, *if* the whole difference is caused by the medicine.
 - **Attributable fraction among the exposed**: $1 - 2.1/9.8 = 0.79$. On the same assumption, about four in five of the malformations in exposed children are due to the exposure, and one in five would have happened anyway.
 
@@ -78,7 +78,7 @@ The complement matters too: about 90 % of the exposed children had no major malf
 
 **Is the difference causal?** The studies were observational, and women with epilepsy differ from women without it in ways other than their treatment. Two findings argue for causation: the risk rises with the dose, and other medicines given for the same illness carry lower risks, 4.7 % for carbamazepine for instance. A **check** on the arithmetic: if exposure had no effect, the relative risk would be 1, and the risk difference and the attributable fraction would both be 0.
 
-For weaker associations the inference is far harder. An odds ratio near 1.3, as reported for smoking and oral clefts, would mean that at most about $0.3/1.3 = 23\ \%$ of clefts in exposed children were due to smoking. In any one child it is impossible to say which.
+For weaker associations the inference is far harder. A relative risk near 1.3, as a 2004 meta-analysis by Little and colleagues found for maternal smoking and cleft lip, would mean that at most about $0.3/1.3 = 23\ \%$ of these clefts in exposed children were due to smoking. In any one child it is impossible to say which.
 
 ## Prevention: a case with trial evidence
 

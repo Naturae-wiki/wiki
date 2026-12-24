@@ -55,7 +55,7 @@ Imagine pushing a fist into a soft, closed, slightly wet balloon. The fist never
 1. The layer touching the fist is the **visceral layer**. It adheres to the surface of the organ.
 2. The outer layer is the **parietal layer**. It lines the wall of the cavity.
 3. At the wrist, the two layers are continuous with each other. This is the **root** of the organ, and it is where vessels, nerves and, in the lung, airways pass in and out.
-4. The space between the layers is the **serous cavity**. It is sealed and holds only a little fluid.
+4. The space between the layers is the **serous cavity**. It is closed and holds only a little fluid. The one exception is the peritoneal cavity in the female body, which the open ends of the uterine tubes connect, through the uterus and vagina, with the outside.
 
 The fluid lets the two smooth surfaces slide. The lungs expand against the chest wall, the heart beats and the gut churns with little friction. So an organ described as "in the peritoneal cavity" is, strictly, *wrapped by* the peritoneum. What the cavity itself contains is fluid.
 

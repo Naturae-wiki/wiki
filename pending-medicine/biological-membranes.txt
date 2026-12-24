@@ -1,4 +1,7 @@
-Sources: Wikipedia Lipid bilayer and Lipid bilayer mechanics; Zabala-Ferrera 2023 (CC BY, full text). Numbers also taken from PubMed abstracts not openly licensed, so not in references: Needham & Hochmuth 1989 (doi 10.1016/S0006-3495(89)82898-X: modulus about 200-600 dyn/cm, lysis tension 5.7-13.2 dyn/cm); Przybylo 2006 (10.1021/la061934p: D = 7.8 and 3.1 um2/s); Paula 1996 (10.1016/S0006-3495(96)79575-9) and Walter & Gutknecht 1986 (10.1007/BF01870127) for the solubility-diffusion model.
-Derived here and recomputed by script: slab estimate of kappa (coupled d2/12, sliding d2/48), 8 pi kappa, ripple amplitude, Born energy 82 kT.
-Assumed: kappa = 20 kT as a round value, T = 298 K, permittivity 80 for water, K+ radius 0.133 nm (Pauling, quoted in doi 10.3390/ijms24010556), 5 nm cut-off in the figure.
-Not checked against an opened source: attribution of the bending energy to Canham and Helfrich, statement that the c1c2 term is topological (Gauss-Bonnet), the order of the micron-scale "visible in a light microscope" remark. The cited thin-plate formula keeps a Poisson ratio; the page's slab does not.
+FINAL (independent check). No errors found.
+Opened: Zabala-Ferrera 2023 full text (DOPC rigidities 1.6-13e-20 J, 2.69 nm, dielectric constant 2.5, thin-plate formulas); title, authors, CC BY 4.0 confirmed.
+PubMed abstracts, not openly licensed so not listed: Needham & Hochmuth 1989, doi 10.1016/S0006-3495(89)82898-X (about 200-600 dyn/cm, lysis 5.7-13.2); Przybylo 2006, 10.1021/la061934p (7.8 and 3.1 um2/s); Paula 1996, 10.1016/S0006-3495(96)79575-9; Walter & Gutknecht 1986, 10.1007/BF01870127 (22 solutes, r = 0.95 with hexadecane; the smallest molecules permeate 2-15 times faster than the trend, not said on the page).
+Re-derived and recomputed: slab limits d2/12 and d2/48 (30 and 7.4 kT), 8 pi kappa, mode sum, 20 nm at 1 um, tension crossover 0.57 um, Born energy 82 kT, one curve point under tension.
+Not reopened by the checker: the two Wikipedia articles (zone thicknesses, exchange rate, flip-flop; read by the writer).
+Assumed: kappa = 20 kT, 298 K, water permittivity 80, K+ radius 0.133 nm.
+Textbook, no source opened: Canham-Helfrich attribution, topological c1c2 term, micron ripples visible by light microscopy. The page's slab ignores the Poisson ratio.

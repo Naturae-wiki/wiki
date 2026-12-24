@@ -1,5 +1,7 @@
-Sources opened: CDC L3 S3 (via WebFetch, summarised by a model); Lipsitch et al. 2015 full text (CC BY 4.0).
-Recomputed: 832.1 and 37.2 per 100,000; 3/555 = 0.54 %; 108,256/2,419,921 = 4.47 %. CDC's text reportedly says 4.3 % for the share of deaths due to accidents; the page uses the ratio of the two counts. CDC's infant mortality example (28,025/4,089,950 = 6.85, page says 6.951) did not reproduce, so no infant figure is quoted: possible transcription error, please check.
-Derived: m = I' f in steady state, midpoint denominator, lag bias f*2^(-tau/T2); the 2^1.5 = 2.8 case agrees with Lipsitch Fig. 1.
+Independent check done, no correction needed. CDC Lesson 3 Section 3 (public domain) re-read through WebFetch; Lipsitch 2015 opened, CC BY 4.0 confirmed, authors and title match.
+Checked: 2,419,921 deaths, population 290,809,777, 832.1; accidents 108,256, 37.2; hepatitis A 3/555; death-to-case ratio; case fatality as a proportion; delay of 3 weeks with doubling in 2 weeks gives 2.8 (Lipsitch); preferential ascertainment of severe cases.
+Two slips are in the CDC text itself: it gives 4.3 % for accidents, but its counts give 4.47 % (page uses 4.5 %); it gives 6.951 for infant mortality, but its counts give 6.85 (page quotes no figure).
+Recomputed: two towns, diseases A and B, epidemic example, midpoint rule, m = I' f, 2^(-tau/T2).
 Invented and labelled: towns, diseases A and B, epidemic, half of infections recorded.
-Not sourced: cause-specific rates summing to the crude rate (follows from one underlying cause per death).
+Unsourced reasoning: cause-specific rates add up to the crude rate if each death has one underlying cause.
+Figure viewed: values and lines correct.

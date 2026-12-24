@@ -87,7 +87,7 @@ where the brackets mean the average over all fibres. Now compare arrangements.
 
 ![Left, drawings of the fibres in dense regular tissue, all parallel, and in dense irregular tissue, running in many directions of a plane. Right, stiffness relative to parallel fibres pulled lengthwise, against the angle of pull from 0 to 90 degrees. The solid curve for parallel fibres falls from 1 through 0.25 at 45 degrees to 0; the dashed line for fibres in all directions stays at 0.375. They cross at 38.5 degrees](../../../figures/anatomy/tissues/fibre-direction-stiffness.svg)
 
-A tendon, pulled always along one line, puts every fibre on that line. Skin, which may be pulled any way, gives up more than half of the possible stiffness to be equally strong in every direction. Beyond about $38.5^\circ$ (where $\cos^4\alpha = \tfrac38$) from the fibre axis, the irregular arrangement is the stiffer of the two.
+A tendon, pulled always along one line, puts every fibre on that line. Skin, which may be pulled any way, gives up more than half of the possible stiffness to be equally stiff in every direction. Beyond about $38.5^\circ$ (where $\cos^4\alpha = \tfrac38$) from the fibre axis, the irregular arrangement is the stiffer of the two.
 
 ## Worked example: a loaded tendon
 

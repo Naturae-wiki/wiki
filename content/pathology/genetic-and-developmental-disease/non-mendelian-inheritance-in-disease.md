@@ -16,7 +16,7 @@ references:
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7276526/"
     license: "CC-BY-4.0"
     note: "Size and gene content of mitochondrial DNA, heteroplasmy, biochemical threshold, clonal expansion within cells."
-  - title: "Epigenetic Mechanisms of ART-Related Imprinting Disorders"
+  - title: "Epigenetic Mechanisms of ART-Related Imprinting Disorders: Lessons From iPSC and Mouse Models"
     author: "Horánszky A, Becker JL, Zana M, Ferguson-Smith AC, et al."
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8620286/"
     license: "CC-BY-4.0"
@@ -45,7 +45,7 @@ Many genes contain a short sequence repeated in tandem, such as CAG CAG CAG. Dur
 
 Where the repeat lies decides how it does harm. In *HTT* it is translated, and the protein carries an overlong run of glutamine that is toxic: a gain of function. In **fragile X syndrome** a CGG repeat lies outside the protein-coding part of *FMR1*. Up to about 45 repeats is normal and 55 to 200 is called a **premutation**. Above 200, the full mutation, the promoter becomes methylated and the gene falls silent: a loss of function. The premutation is not silent and not harmless. It is transcribed more than usual, and it is associated with a late-onset tremor and ataxia syndrome, mainly in men, and with primary ovarian insufficiency in women.
 
-Anticipation is not universal. Friedreich ataxia, caused by GAA repeats in an intron of *FXN*, is recessive and does not show it.
+Anticipation is not universal. Friedreich ataxia, caused by GAA repeats in an intron of *FXN*, is recessive: the parents of an affected person are usually unaffected carriers, so onset moving earlier from one generation to the next is not normally seen.
 
 ## Mitochondrial inheritance: genes outside the nucleus
 
@@ -61,7 +61,7 @@ Most proteins that work in mitochondria are encoded in the nucleus. Mitochondria
 
 For most genes both parental copies are used. For a small group, 228 human genes by a 2019 count, one copy is silenced according to the parent it came from. The mark is epigenetic, largely DNA methylation, and leaves the sequence unchanged. It is erased and written again in the germ line of each generation, according to the sex of the person making the egg or sperm. A man who inherited a maternally marked chromosome passes it on with a paternal mark.
 
-An imprinted gene is in effect present in a single working copy, so losing that one copy causes disease. The classic case is region 15q11–q13. Some of its genes are expressed only from the paternal chromosome, while *UBE3A* is expressed in the brain mainly from the maternal one.
+An imprinted gene is in effect present in a single working copy, so losing that one copy can cause disease. The classic case is region 15q11–q13. Some of its genes are expressed only from the paternal chromosome, while *UBE3A* is expressed in the brain mainly from the maternal one.
 
 ![Four pairs of chromosome 15, each with a block of paternally expressed genes and the gene UBE3A. In the typical pair both are active, on opposite chromosomes. Deletion of the paternal region, or two maternal copies, leaves no active paternal genes and gives Prader–Willi syndrome. Deletion of the maternal region leaves no active UBE3A and gives Angelman syndrome.](../../../figures/pathology/genetic-and-developmental-disease/imprinting-15q.svg)
 

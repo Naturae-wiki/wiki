@@ -30,6 +30,11 @@ references:
     url: "https://doi.org/10.3389/fimmu.2018.02492"
     license: "CC-BY-4.0"
     note: "Life cycle of schistosomes, about 300 eggs a day per female of S. mansoni, lifespan of 5.7 to 10.5 years, granulomas around trapped eggs."
+  - title: "The Unique Life Cycle of Strongyloides stercoralis and Implications for Public Health Action"
+    author: "W. Page, J. A. Judd, R. S. Bradbury"
+    url: "https://doi.org/10.3390/tropicalmed3020053"
+    license: "CC-BY-4.0"
+    note: "Trop Med Infect Dis 2018. Autoinfection, potentially lifelong infection, severe and often fatal dissemination with immunosuppression."
 aliases: [elminti, vermi parassiti, elmintologia]
 status: ai-draft
 generated_by: claude-opus-5-6
@@ -60,7 +65,7 @@ The body plan tells you how the worm feeds. A nematode swallows. A tapeworm has 
 
 Two terms organise the cycles. The **definitive host** is the one in which the worm reaches sexual maturity. An **intermediate host** is one in which larvae develop but do not become adults.
 
-**One host and soil: *Ascaris*.** Eggs leave in the faeces and are not yet infectious. In warm, moist soil a larva develops inside the shell, in about ten days at 25 °C; below about 15 °C development stops. When the egg is swallowed the larva hatches in the intestine, crosses its wall and is carried by the blood to the liver and then to the lungs. It breaks into the air spaces, climbs the airways to the throat, is swallowed again, and only then becomes an adult in the intestine. **Hookworms** also pass through soil, but their larvae hatch there and enter through the skin, typically of bare feet.
+**One host and soil: *Ascaris*.** Eggs leave in the faeces and are not yet infectious. In warm, moist soil a larva develops inside the shell, typically in two to four weeks and faster when it is warmer; below about 15 °C development stops. When the egg is swallowed the larva hatches in the intestine, crosses its wall and is carried by the blood to the liver and then to the lungs. It breaks into the air spaces, climbs the airways to the throat, is swallowed again, and only then becomes an adult in the intestine. **Hookworms** also pass through soil, but their larvae hatch there and enter through the skin, typically of bare feet.
 
 **Two hosts and a meal: *Taenia solium*.** The adult lives in the human intestine. Eggs passed in faeces are eaten by a pig, and the larvae settle in its muscles as small fluid-filled cysts, the **cysticerci**. A person who eats undercooked pork containing them acquires the adult tapeworm.
 
@@ -92,7 +97,7 @@ Now compare the inside of the host. Suppose ten bacteria that divide every hour,
 - **By migrating or occupying space.** Larvae in transit can inflame the lungs, and a mass of large worms can block the intestine.
 - **By provoking the host.** In schistosomiasis most of the damage comes from eggs that fail to get out. Trapped in the liver or the wall of the gut, they are walled off by immune cells, among them many **eosinophils**, in nodules called granulomas. The scarring that follows can obstruct the flow of blood through the liver.
 
-Although each worm is large and foreign, it is often tolerated for years. Many helminths dampen the immune response against them, which helps to explain why so many infections go unnoticed. More than 90 % of people with schistosomiasis, for instance, are reported to have no symptoms.
+Although each worm is large and foreign, it is often tolerated for years. Many helminths dampen the immune response against them, which helps to explain why so many infections go unnoticed. More than 90 % of people infected with *S. mansoni*, for instance, are reported to have no symptoms.
 
 ## Common misconceptions and limits
 

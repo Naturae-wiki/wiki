@@ -30,7 +30,7 @@ A **molecular motor** is a protein that turns chemical energy into directed moti
 
 ## The energy budget
 
-The fuel is ATP, whose hydrolysis to ADP and phosphate releases, under cellular conditions, about $60\unit{kJ/mol}$. For $62.9\unit{kJ/mol}$, a value measured in resting muscle, one molecule yields
+The fuel is ATP, whose hydrolysis to ADP and phosphate releases, under cellular conditions, about $60\unit{kJ/mol}$. For $62.9\unit{kJ/mol}$, a value estimated in human calf muscle during very light exercise, one molecule yields
 
 $$
 \Delta\mu = \frac{62.9\times10^{3}\unit{J/mol}}{6.022\times10^{23}\unit{mol^{-1}}} = 1.04\times10^{-19}\unit{J} = 104\unit{pN\,nm} \approx 25\,k_\text{B}T ,
@@ -138,7 +138,7 @@ in water, a tiny fraction of the stall force. Cytoplasm resists large cargo far 
 
 ## Common mistakes and limits
 
-- **"A motor coasts between steps."** Inertia is negligible; motion stops in far less than a nanosecond when the force stops.
+- **"A motor coasts between steps."** Inertia is negligible; the motor protein itself stops in far less than a nanosecond when the force stops, and even a large vesicle in about ten nanoseconds.
 - **"Thermal noise alone could drive it."** At equilibrium forward and backward steps balance exactly. Direction comes from the free energy of ATP.
 - **"One ATP always means one step."** That holds well at low load, but less so near stall.
 - **The model has limits.** It assumes plentiful ATP and a single characteristic distance. Experiments disagree on whether the stall force depends on ATP concentration, and fits to different preparations and buffers give stall forces between $7$ and $8\unit{pN}$.

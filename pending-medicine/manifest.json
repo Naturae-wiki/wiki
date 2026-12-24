@@ -1,0 +1,501 @@
+[
+ {
+  "page": "anatomy/body-organization/body-cavities-and-regions",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/anatomy/body-organization/body-cavities-and-regions.md",
+   "figures/anatomy/body-organization/body-cavities.py",
+   "figures/anatomy/body-organization/body-cavities.svg"
+  ],
+  "notes": "Independent check. Opened: Isaza-Restrepo 2018 (PMC6014125, full text): fluid 5-100 mL, omental bursa, roof of the pelvic cavity, title and authors confirmed. PMC10778072 (retroperitoneum; not listed): kidneys retroperitoneal, perinephric haematoma confined by the renal fascia.\nCorrected: a serous cavity was called \"sealed\"; the peritoneal cavity of the female body opens to the outside through the uterine tubes (added from textbook knowledge, no source opened).\nRecomputed: fluid film 5-100 um, point P. Figure looked at: no error found.\nAssumed: plane distances 9, 5, 4 cm and 1 m2 of membrane are invented and labelled so.\nNot verified in an opened source (undisputed textbook content): nine-region planes and names, surface projections of liver, stomach, caecum and appendix, lower chest wound entering the abdomen. Wikipedia \"Body cavity\" was opened by the writer, not again here.\nLicences of all listed journal papers confirmed in PMC (CC BY)."
+ },
+ {
+  "page": "anatomy/cardiorespiratory-system/blood-vessel-structure",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/anatomy/cardiorespiratory-system/blood-vessel-structure.md",
+   "figures/anatomy/cardiorespiratory-system/vessel-walls.py",
+   "figures/anatomy/cardiorespiratory-system/vessel-walls.svg"
+  ],
+  "notes": "FINAL (independent check). No factual errors found.\nOpened: Hennigs 2021 full text (layers, <0.1 mm arterioles, venules <30 um without media, resistance, leukocyte site, three endothelia with organs); Kawel-Boehm 2020 Table 41 (lumen 19 mm, total 22 mm, wall 1.5 mm, men 25-35). Titles, authors and CC BY 4.0 of both confirmed in PubMed/PMC.\nRecomputed: T = pr for aorta (118 N/m, 79 kPa), capillary (0.008 N/m, ratio about 14 000), vein (13 N/m). Figure checked.\nCapillary diameter: Hennigs prints \">8 um\" for capillaries, probably a slip; the page says roughly 5-10 um.\nNot reopened by the checker: Wikipedia \"Blood vessel\" (thickest layers, valves, pressures; read by the writer).\nAssumed: capillary pressure 25 mmHg; the vein as wide as the aorta is hypothetical.\nUndisputed textbook facts left without an opened source: elastic versus muscular arteries, perforated elastic lamina, vasa vasorum, limb-muscle pump, venoconstriction."
+ },
+ {
+  "page": "anatomy/cardiorespiratory-system/heart-anatomy",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/anatomy/cardiorespiratory-system/heart-anatomy.md",
+   "figures/anatomy/cardiorespiratory-system/heart-chambers.py",
+   "figures/anatomy/cardiorespiratory-system/heart-chambers.svg"
+  ],
+  "notes": "Independent check. Sources opened: Wikipedia \"Heart\" (T5-T8, mass, apex 8-9 cm from midline, coronary supply); Kawel-Boehm 2020 full text (CC BY 4.0; the PMC text is the version corrected in 2021): Tables 2 and 26 agree with every number on the page; Vikse 2016 meta-analysis (CC BY 4.0).\nCorrected: sinuatrial node supplied by the right coronary artery changed from \"about 60 %\" (Wikipedia only) to 60-70 % (pooled 68 %; the paper's printed interval, 55.6-68.9 %, is odd; its correction notice concerns only a figure). Figure: the inferior vena cava now arrives from below, not from the side.\nRecomputed: wall 6.8 mm (men), 5.6 mm (women), 10.8 mm after ejection, 65 % ejected. Muscle density 1.05 g/mL is assumed.\nNot found in an opened source, kept as undisputed textbook anatomy: right ventricle forming most of the front surface, left atrium beside the oesophagus, \"two thirds left of the midline\", stepwise valve closure. The 90 % for the atrioventricular node is from Wikipedia only.\nFigure is schematic: thicknesses are indicative and the pulmonary veins are drawn on one side only."
+ },
+ {
+  "page": "anatomy/cardiorespiratory-system/upper-respiratory-tract",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/anatomy/cardiorespiratory-system/upper-respiratory-tract.md",
+   "figures/anatomy/cardiorespiratory-system/upper-airway.py",
+   "figures/anatomy/cardiorespiratory-system/upper-airway.svg"
+  ],
+  "notes": "Independent check done; licences of Dogan 2025 confirmed CC BY 4.0.\nChecked: Dogan 2025 (adenoid, Waldeyer's ring); Keck & Lindemann, PMC3199825 (not listed, licence not confirmed): nasopharynx 31-34 C and 90-95 % humidity, valve narrowest, 10,000-15,000 L/day, sinuses exchange little air, ciliated lining. PMC9544638: maxillary opening high on the medial wall, maxillary and frontal sinuses to the middle meatus. PubMed abstract 24618861: hoarseness from left recurrent nerve palsy with an aortic arch lesion. Water contents (Magnus formula), 71 %, 350 g/day, 12 W recomputed.\nCorrected: removed \"dry air is felt more than cool air\" (unsupported inference).\nAssumed: 7 L/min at rest; 34 C and 90 %; latent heat 2.4 kJ/g; air 1.2 kg/m3.\nNot re-opened: Wikipedia \"Larynx\" (writer's source for cartilages, C3-C6, muscles, nerves). Textbook level, not sourced: ethmoidal and sphenoidal openings, septum, olfactory area, squamous lining of the lower pharynx.\nFigure viewed: schematic, labels and order of structures correct; maxillary and ethmoidal sinuses are off the median plane and not drawn."
+ },
+ {
+  "page": "anatomy/digestive-system/gut-wall-layers",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/anatomy/digestive-system/gut-wall-layers.md",
+   "figures/anatomy/digestive-system/gut-wall.py",
+   "figures/anatomy/digestive-system/gut-wall.svg"
+  ],
+  "notes": "Independent check. Opened: Wikipedia \"Gastrointestinal wall\" (layers, helices, Brunner's glands, Peyer's patches, depth in colitis, Crohn's disease and staging); Wang 2025 (PMC12655676: both plexuses, sparse submucosal plexus in oesophagus and stomach, Cajal cells); Krauss 2016 (PMC4976477: striated muscle proximally in humans, smooth muscle below). Titles and authors confirmed.\nCorrected: in the figure the \"lamina propria, lacteal\" leader ended in the lumen between two villi; it now ends on the lacteal.\nRecomputed: area 217 mm2, lumen 3.46 mm, closure at 8.31 mm.\nAssumed: radii 13 and 10 mm; constant length and incompressible tissue.\nWall thickness 3-5 mm rests on Wikipedia only; the text already warns that a distended loop is thinner.\nNot verified in an opened source (undisputed textbook content): peristalsis and segmentation, villus height, submucosal core of circular folds, erosion against ulcer by depth.\nLicences of all listed journal papers confirmed in PMC (CC BY)."
+ },
+ {
+  "page": "anatomy/musculoskeletal-system/bone-and-cartilage-structure",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/anatomy/musculoskeletal-system/bone-and-cartilage-structure.md",
+   "figures/anatomy/musculoskeletal-system/bone-and-osteon.py",
+   "figures/anatomy/musculoskeletal-system/bone-and-osteon.svg"
+  ],
+  "notes": "FINAL (independent check). No factual errors found.\nOpened: Wikipedia \"Bone\" (70/30 %, 90-95 % collagen, 170 / 104-121 / 51.6 MPa, 80/20 mass and nearly tenfold surface, 1-2 um per day, 10 % a year, growth plates closed at 18-25 years); Plotkin 2016 (osteocytes, gap junctions); Ahmadpoor 2024 (zones of articular cartilage, fibrocartilage repair weaker); Jacob 2019 (72 % water, 22 % collagen, vessels in the outer 10-15 %, healing by zone); Povysil 2025 (elastic fibres of the ear). Titles, authors and CC BY 4.0 of the four papers confirmed in PubMed/PMC.\nRecomputed: tube against rod 1.67; surface per gram 40 times; 40-80 days for an assumed 80 um wall. Figure checked, not to scale.\nUndisputed textbook facts without an opened source: epiglottis as elastic cartilage, pubic symphysis as fibrocartilage, osteocytes the most numerous cells, trabeculae usually without osteons, endosteum, cartilage without nerves (writer read PMC10349586, licence unconfirmed).\nBone strengths rest on Wikipedia only."
+ },
+ {
+  "page": "anatomy/nervous-and-endocrine-systems/nervous-system-divisions",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/anatomy/nervous-and-endocrine-systems/nervous-system-divisions.md",
+   "figures/anatomy/nervous-and-endocrine-systems/nervous-system-divisions.py",
+   "figures/anatomy/nervous-and-endocrine-systems/nervous-system-divisions.svg"
+  ],
+  "notes": "Independent check. Ernsberger & Rohrer 2018 (CC BY 4.0, full text) opened: Langley's three divisions, thoracolumbar and craniosacral outflow, paravertebral and prevertebral ganglia, debate on the sacral outflow all agree. The two Wikipedia articles were read by the writer, not reopened in this check.\nCorrected: \"Every spinal nerve contains both\" softened to \"a typical spinal nerve\" (the first cervical nerve may lack a sensory root; textbook knowledge).\nRecounted: 31 spinal pairs, 43 with the cranial nerves, 86 nerves; rule giving eight cervical nerves.\nNot checked against an opened source (undisputed textbook anatomy): ten cranial nerves on the brainstem, cord ending near L2, phrenic nerve C3-C5, brachial plexus C5-T1, details of the withdrawal reflex, visceral afferents in autonomic nerves.\nFigure checked: correct; the wiring panel is schematic, and parasympathetic ganglia of the head lie near, not in, the organ."
+ },
+ {
+  "page": "anatomy/tissues/connective-tissue",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/anatomy/tissues/connective-tissue.md",
+   "figures/anatomy/tissues/fibre-direction-stiffness.py",
+   "figures/anatomy/tissues/fibre-direction-stiffness.svg"
+  ],
+  "notes": "Independent check done; Bianchi 2021 and Abatangelo 2020 opened, both CC BY 4.0 confirmed, authors and titles match.\nChecked in Bianchi: 68 % water, fibrils 10-500 nm, fibres 3-7 um, fascicles in endotenon, poor blood supply, strength 5-100 MPa, failure strain 10-15 %, modulus 20-1200 MPa, modulus rising from low to high strain, wavy fibres. In Abatangelo: hyaluronic acid hydrates the matrix, resists compression, large complexes with aggrecan.\nDerivation re-done: cos^4 law, 3/8 in a plane, 1/5 in space, crossing at 38.5 degrees; tendon example (50 MPa, 5 %, 7.5 mm).\nCorrected: skin is \"equally stiff\", not \"equally strong\" (the model gives stiffness only).\nModel assumptions: straight fibres that also bear compression, small strain, no width change, no matrix. Tendon dimensions, load and modulus are assumed round figures.\nNot re-opened: Wikipedia \"Connective tissue\" (types, fibre sites, type I collagen as a quarter of body protein, scurvy, inherited disorders). Fibre rotation under load: textbook knowledge.\nFigure viewed: correct."
+ },
+ {
+  "page": "anatomy/tissues/epithelial-tissue",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/anatomy/tissues/epithelial-tissue.md",
+   "figures/anatomy/tissues/epithelium-classification.py",
+   "figures/anatomy/tissues/epithelium-classification.svg",
+   "figures/anatomy/tissues/epithelial-junctions.py",
+   "figures/anatomy/tissues/epithelial-junctions.svg"
+  ],
+  "notes": "Independent check. Opened: Groeger and Meyle 2019 (PMC6383680: keratinised gingiva and hard palate), Pankonien 2022 (PMC8910340: order of junctions, CFTR apical), Slifer 2020 (PMC7036844: sealing and pore-forming claudins, two routes). Titles and authors confirmed. PubMed abstract of Helander and Fandriks 2014 (PMID 24694282, not open, not listed): 5 m, two thirds small intestine, 2.5 cm, x1.6, x60-120, 32 m2, 2 m2, 260-300 m2: all as on the page.\nRecomputed: 0.26, 0.42, 25-50 m2. No error found in text or in the two figures; page unchanged.\nThe check subtracts only the large intestine, so its 30 m2 still includes mouth, oesophagus and stomach.\nNot verified in an opened source (undisputed textbook content): deceptive oblique sections, pathologists' grouping of endothelium and mesothelium. Wikipedia \"Epithelium\" was opened by the writer, not again here.\nLicences of all listed journal papers confirmed in PMC (CC BY)."
+ },
+ {
+  "page": "anatomy/tissues/integumentary-system",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/anatomy/tissues/integumentary-system.md",
+   "figures/anatomy/tissues/skin-layers.py",
+   "figures/anatomy/tissues/skin-layers.svg"
+  ],
+  "notes": "FINAL (independent check).\nCorrected: the range \"0.5 mm under the eyes to 4 mm on palms and soles\" was credited to Wikipedia \"Human skin\", which gives only the forearm value (1.3 mm); it is now qualitative.\nOpened: Wikipedia \"Human skin\" (1.5-2.0 m2, 16 %, 3.3 kg, forearm 1.3 mm, hypodermis not part of skin, oxygen from the air); Orsmond 2021 (tight junctions in the granulosum, thin or absent granular layer and nucleated corneocytes in psoriasis); Lee 2021 (ageing); Choi 2018 (hair cycle only). Titles, authors and CC BY 4.0 of the three papers confirmed.\nWeinstein 1984, abstract only, not listed (doi 10.1111/1523-1747.ep12261462): 39 days, 1246 cells/day/mm2.\nRecomputed: 1.7 mm, 7.9 kg, 4.9 mm, 2.2e9 cells a day; densities 1100 and 920 kg/m3 are assumed. That the hypodermis explains 16 % against 3.3 kg is an inference, worded as likely.\nUndisputed textbook facts without an opened source: eyelid thinner, palm and sole thicker; nail matrix; apocrine sites; shrinkage spines; superficial scrape not bleeding.\nFigure checked: schematic, epidermis far too thick."
+ },
+ {
+  "page": "anatomy/tissues/muscle-tissue",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/anatomy/tissues/muscle-tissue.md",
+   "figures/anatomy/tissues/three-muscle-types.py",
+   "figures/anatomy/tissues/three-muscle-types.svg"
+  ],
+  "notes": "Independent check. All four papers opened in full text and support what is attributed to them: Cisterna 2024 (hundreds of peripheral nuclei; satellite cells between basal lamina and sarcolemma), Kiss 2022 (three junction types of the disc), Johnson 2021 (turnover about 1 % a year falling to 0.3 % at 75), Tang 2022 (spindle shape, switch to a dividing state). Licence CC BY 4.0 reconfirmed for all four. Wikipedia \"Muscle tissue\" opened: fibre sizes, single-unit and multiunit muscle, fibre types, mostly one nucleus in cardiac cells.\nRecomputed: 0.8^4 = 0.41; 16 % shortening halves the flow; 28 % replaced in 50 years. The straight-line fall from age 25 is an assumption.\nNo factual error found; text unchanged.\nNot found in an opened source (undisputed histology): oblique filaments and single central nucleus of smooth muscle, gut as single-unit and iris as multiunit example, myoepithelial cells.\nFigure checked: correct, not to scale, bands far too coarse."
+ },
+ {
+  "page": "anatomy/tissues/nervous-tissue",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/anatomy/tissues/nervous-tissue.md",
+   "figures/anatomy/tissues/neuron-and-myelin.py",
+   "figures/anatomy/tissues/neuron-and-myelin.svg"
+  ],
+  "notes": "Independent check done; Serban 2026 and Baldenius 2023 opened, both CC BY 4.0 confirmed, authors and titles match.\nChecked: myelin lowers membrane capacitance and current loss, saltatory conduction (Serban); non-myelinating Schwann cells and Remak fibres (Baldenius); fewer than 100 billion glia, about 1:1 (von Bartheld 2016, PMC5063692, not listed: licence not confirmed); extracellular space about 20 % of brain volume (Sykova & Nicholson 2008, abstract, 10.1152/physrev.00027.2007).\nRecomputed: N = 2n + 1, axon/soma volume ratio 1200, scaling to 2 cm by 2 km.\nCorrected: cells do not fill \"nearly all the space\" (about four fifths in the brain); \"most\" brain tumours named after glia replaced by \"a whole group, the gliomas\".\nAssumed: soma 50 um, axon 1 m x 10 um, 50 turns.\nNot re-opened: Wikipedia \"Nervous tissue\" (cell types, sheaths). Textbook level: retina as bipolar example, pulse starting near the hillock, degeneration beyond a cut, multiple sclerosis.\nFigure viewed: correct, not to scale."
+ },
+ {
+  "page": "anatomy/urogenital-system/kidney-gross-anatomy",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/anatomy/urogenital-system/kidney-gross-anatomy.md",
+   "figures/anatomy/urogenital-system/kidney-anatomy.py",
+   "figures/anatomy/urogenital-system/kidney-anatomy.svg"
+  ],
+  "notes": "Independent check. Opened: Wikipedia \"Kidney\" (T12-L3, sizes, masses, 8-18 lobes, 20-25 %, 180 L, arterial order, 1 in 400); Sawant 2015 (PMC4584064: hilum order, five segmental arteries). Not listed: PMC12358822 (21.1 % of 54,814 kidneys with accessory arteries), PMC6334244 (left renal vein tributaries), PMC10778072 (haematoma within renal fascia). Abstracts: PMID 32727953 (renal arteries T12/L1 to L2/L3), 23449343 (single kidney 1 in 2000), 6351567 (renal veins).\nCorrected: 1 in 750 for a single kidney (Wikipedia) is now 1 in 750 to 1 in 2000, as a systematic review gives the latter; veins no longer said to be freely joined (arcuate links are very rare, a few exist between larger veins); interlobular veins added; urine 0.8-2 L/day.\nRecomputed: 24.9 cm2, 153 and 141 g, 3.4-4.3 mL/min/g, 99 %. Figure looked at: no error found.\nAssumed: density 1.05 g/cm3, 5 L/min, 70 kg.\nNot verified in an opened source (textbook): segmental arteries as end arteries, 2-3 major calyces, ellipsoid error, right adrenal vein to the vena cava.\nLicences of all listed journal papers confirmed in PMC (CC BY)."
+ },
+ {
+  "page": "biophysics/biophysics/biological-membranes",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/biophysics/biophysics/biological-membranes.md",
+   "figures/biophysics/biophysics/membrane-structure-and-ripples.py",
+   "figures/biophysics/biophysics/membrane-structure-and-ripples.svg"
+  ],
+  "notes": "FINAL (independent check). No errors found.\nOpened: Zabala-Ferrera 2023 full text (DOPC rigidities 1.6-13e-20 J, 2.69 nm, dielectric constant 2.5, thin-plate formulas); title, authors, CC BY 4.0 confirmed.\nPubMed abstracts, not openly licensed so not listed: Needham & Hochmuth 1989, doi 10.1016/S0006-3495(89)82898-X (about 200-600 dyn/cm, lysis 5.7-13.2); Przybylo 2006, 10.1021/la061934p (7.8 and 3.1 um2/s); Paula 1996, 10.1016/S0006-3495(96)79575-9; Walter & Gutknecht 1986, 10.1007/BF01870127 (22 solutes, r = 0.95 with hexadecane; the smallest molecules permeate 2-15 times faster than the trend, not said on the page).\nRe-derived and recomputed: slab limits d2/12 and d2/48 (30 and 7.4 kT), 8 pi kappa, mode sum, 20 nm at 1 um, tension crossover 0.57 um, Born energy 82 kT, one curve point under tension.\nNot reopened by the checker: the two Wikipedia articles (zone thicknesses, exchange rate, flip-flop; read by the writer).\nAssumed: kappa = 20 kT, 298 K, water permittivity 80, K+ radius 0.133 nm.\nTextbook, no source opened: Canham-Helfrich attribution, topological c1c2 term, micron ripples visible by light microscopy. The page's slab ignores the Poisson ratio."
+ },
+ {
+  "page": "biophysics/biophysics/ion-channels",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/biophysics/biophysics/ion-channels.md",
+   "figures/biophysics/biophysics/channel-gating.py",
+   "figures/biophysics/biophysics/channel-gating.svg"
+  ],
+  "notes": "Independent check. Opened: Wang 2022 and Nunez 2020 (CC BY 4.0, full text): radii, rate near 10^8/s, knock-on debate, 12 angstrom filter, GYG, S4 moving out about 10 angstrom. PubMed abstracts, not listed as references: Doyle 1998 (10.1126/science.280.5360.69), Noceti 1996 (10.1085/jgp.108.3.143: 13 charges in Shaker), Noskov 2004 (10.1038/nature02943: over 1000-fold selectivity, flexible filter).\nCorrected: one gating charge needs \"about\", not \"more than\", the physiological range (113 mV). The exact-fit account of selectivity is now flagged as a simplification (Noskov 2004).\nRecomputed: Nernst potentials, 3x10^8/s, 17 kJ/mol, 113 mV, 2.0 and 4.6 mV, 51 kT, noise, whole worked example.\nAssumed: concentrations, D and capture radius, 20 pS, cell radius, 0.01 F/m2.\nNot verified in an opened source: long QT \"most often due to potassium channels\", four sensors moving separately, inactivation, rectification (standard statements). Wikipedia \"Ion channel\" not reopened.\nFigure checked: correct, schematic, two of four subunits."
+ },
+ {
+  "page": "biophysics/biophysics/molecular-motors",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/biophysics/biophysics/molecular-motors.md",
+   "figures/biophysics/biophysics/kinesin-stepping.py",
+   "figures/biophysics/biophysics/kinesin-stepping.svg"
+  ],
+  "notes": "Independent check done; Xie 2019, Gardini 2018, Woody 2018 opened, all CC BY 4.0 confirmed, authors and titles match.\nChecked: 8.2 nm period, r0 = 890, 8 pN, 95 and 3 per s, speed law, maximum power 388.5 kT/s (Xie); 36 nm steps, stall near 2 pN (Gardini); 5.4 nm stroke (Woody). Abstracts, not listed: Barstow 1994 (10.1152/jappl.1994.77.5.2169), Schnitzer & Block 1997 (10.1038/41111: one ATP per step at low load, about 100 steps).\nRecomputed by script: table, power peak 1593 pN nm/s at 3.2 pN, 16 % efficiency, diffusion, 18,000 years, drag.\nCorrected: 62.9 kJ/mol was estimated during unloaded treadling, not in resting muscle; \"stops in under a nanosecond\" now refers to the protein, a 0.25 um vesicle needs about 15 ns (own estimate, m/6 pi eta a).\nAssumed: 3 nm head, 0.25 um vesicle, water 1 mPa s, cytoplasm 1000 times that.\nNot re-opened: Visscher 1999 and Carter & Cross 2006 (stall force and ATP, backsteps; cited by the writer). Textbook level: ATP synthase, teams of myosin II.\nThe kinesin model is one of several. Figure viewed: correct."
+ },
+ {
+  "page": "biophysics/biophysics/protein-folding",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/biophysics/biophysics/protein-folding.md",
+   "figures/biophysics/biophysics/folding-free-energy.py",
+   "figures/biophysics/biophysics/folding-free-energy.svg"
+  ],
+  "notes": "Independent check. Opened: Sorokina 2022 (PMC8745595: Anfinsen, marginal stability, chaperones, dissenting view); title and authors confirmed. Abstract of Temussi 2024 (PMID 39801016): cold unfolding above 0 C is unusual but occurs in natural yeast frataxin.\nCorrected: at 298 K dH = 108 and T dS = 80 kJ/mol (the page had 109 and 81; dG = 28 was right); cold unfolding is now said of weakened or unusually unstable proteins.\nRecomputed independently: 3^300, P_U = 7.0e-6, zeros 205.7 and 350 K, peak 31.4 kJ/mol at 274.7 K, barrier 0.0359 kT at J = 5, villin ln 12. Figure agrees.\nAssumed: Tm = 350 K and dHm = 280 kJ/mol are invented and flagged. The mean-field model is a teaching model made for this page; please check its framing.\nNot re-opened: the abstracts used by the writer for CI2 (Jackson and Fersht 1991) and villin (Kubelka 2003, 2004), and Wikipedia \"Protein folding\".\nNot verified: age of the universe, \"a few hydrogen bonds\", the model's barrier growing too fast with length.\nLicences of all listed journal papers confirmed in PMC (CC BY)."
+ },
+ {
+  "page": "epidemiology-and-public-health/diagnostic-tests-and-screening/predictive-values",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/epidemiology-and-public-health/diagnostic-tests-and-screening/predictive-values.md",
+   "figures/epidemiology-and-public-health/diagnostic-tests-and-screening/predictive-values-prevalence.py",
+   "figures/epidemiology-and-public-health/diagnostic-tests-and-screening/predictive-values-prevalence.svg"
+  ],
+  "notes": "FINAL (independent check).\nCorrected: the bowel cancer table (2030 people, 30 / 20 / 180) was called \"invented\"; it is the worked example of the cited Wikipedia article, and is now presented as a widely used teaching example.\nOpened: Wikipedia \"Positive and negative predictive values\" (that example, dependence on prevalence, case-control limitation); Brownstein & Chen 2021 full text (PPV 66.7 % at 10 % and 88.5 % at 30 % for Se 0.90, Sp 0.95; specificity counts more than sensitivity; second test). Title, authors, CC BY 4.0 confirmed.\nRecomputed: every value in both tables, the likelihood ratios, turning point 5.3 %, second-test 0.77, sensitivity against specificity (0.167 and 0.476). Figure checked.\nThat paper calls 1-PPV the \"false positive rate\"; the page deliberately warns against this.\nThe 10 000-person test is invented; the second-test value assumes conditional independence, as stated.\nNo source opened: spectrum effect on Se and Sp (undisputed)."
+ },
+ {
+  "page": "epidemiology-and-public-health/diagnostic-tests-and-screening/roc-curves",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/epidemiology-and-public-health/diagnostic-tests-and-screening/roc-curves.md",
+   "figures/epidemiology-and-public-health/diagnostic-tests-and-screening/roc-curve-and-staircase.py",
+   "figures/epidemiology-and-public-health/diagnostic-tests-and-screening/roc-curve-and-staircase.svg"
+  ],
+  "notes": "Independent check. Colak 2012 full text opened (CC BY 3.0 confirmed): definition of the curve, binormal and empirical methods. Its displayed equations are only partly readable in the extract, so the equation numbers in the reference note were not confirmed. Wikipedia ROC article was read by the writer, not reopened.\nRecomputed: AUC 0.921 and 0.760; ten-person curve 0.78 by strips and by 19.5/25 pairs; Youden 0.683 at c = 1; cost optimum c = 2.10 with Se 0.46 and FPR 0.018; predictive value 5 % at 1 % prevalence. All derivations followed line by line: correct.\nNo error found; text unchanged.\nInvented and labelled so: the ten values, the cost ratios.\nNot sourced, but derived or standard: slope and cost formulas, optimism of a cut-off tuned on the same data, spectrum bias in ROC curves.\nFigure checked: points, areas and staircase agree with the text."
+ },
+ {
+  "page": "epidemiology-and-public-health/disease-frequency/mortality-and-case-fatality",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/epidemiology-and-public-health/disease-frequency/mortality-and-case-fatality.md",
+   "figures/epidemiology-and-public-health/disease-frequency/mortality-incidence-fatality.py",
+   "figures/epidemiology-and-public-health/disease-frequency/mortality-incidence-fatality.svg"
+  ],
+  "notes": "Independent check done, no correction needed. CDC Lesson 3 Section 3 (public domain) re-read through WebFetch; Lipsitch 2015 opened, CC BY 4.0 confirmed, authors and title match.\nChecked: 2,419,921 deaths, population 290,809,777, 832.1; accidents 108,256, 37.2; hepatitis A 3/555; death-to-case ratio; case fatality as a proportion; delay of 3 weeks with doubling in 2 weeks gives 2.8 (Lipsitch); preferential ascertainment of severe cases.\nTwo slips are in the CDC text itself: it gives 4.3 % for accidents, but its counts give 4.47 % (page uses 4.5 %); it gives 6.951 for infant mortality, but its counts give 6.85 (page quotes no figure).\nRecomputed: two towns, diseases A and B, epidemic example, midpoint rule, m = I' f, 2^(-tau/T2).\nInvented and labelled: towns, diseases A and B, epidemic, half of infections recorded.\nUnsourced reasoning: cause-specific rates add up to the crude rate if each death has one underlying cause.\nFigure viewed: values and lines correct."
+ },
+ {
+  "page": "epidemiology-and-public-health/measures-of-association/risk-ratio-and-rate-ratio",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/epidemiology-and-public-health/measures-of-association/risk-ratio-and-rate-ratio.md",
+   "figures/epidemiology-and-public-health/measures-of-association/risk-ratio-over-time.py",
+   "figures/epidemiology-and-public-health/measures-of-association/risk-ratio-over-time.svg"
+  ],
+  "notes": "Independent check. Opened: CDC Principles of Epidemiology L3 S5 (WebFetch, through a summarising model): 28/157 and 4/137, 18/152 and 3/7, lung cancer rates 1.30, 0.19, 0.07 for 1951-1961: all as on the page. STROBE E&E Box 1 (PMC2020496): closed and open cohorts, title and authors confirmed.\nCorrected: the prison residents in the tuberculosis example were living with HIV; the page did not say so.\nRecomputed: RR 6.1, 0.276, 0.41, 0.21, 0.85; 18.6 and 2.7 (our divisions; CDC leaves these cells as an exercise); RR(t) 2.94, 2.49, 2.12, 1.50; expansion and bounds. Figure agrees.\nNot verified in an opened source: \"vaccine effectiveness\" as the name of 1 - RR (standard usage), greater vulnerability to tuberculosis with HIV (undisputed), log axes for ratios.\nCDC gives no confidence intervals here; none are quoted.\nLicences of all listed journal papers confirmed in PMC (CC BY)."
+ },
+ {
+  "page": "epidemiology-and-public-health/public-health/levels-of-prevention",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/epidemiology-and-public-health/public-health/levels-of-prevention.md",
+   "figures/epidemiology-and-public-health/public-health/levels-of-prevention-timeline.py",
+   "figures/epidemiology-and-public-health/public-health/levels-of-prevention-timeline.svg"
+  ],
+  "notes": "FINAL (independent check).\nCorrected: the heart failure rehabilitation sentence now says that about half of the 139 trials had a high risk of bias (69 of 139 in the paper).\nOpened: Tegegne 2022 full text (139 trials, 18 670 participants, better peak oxygen uptake with three delivery modes); Meijer 2018 full text (Table 1, infant feeding trials, case finding, diet), title, authors, CC BY 4.0 confirmed; CDC Lesson 3 Section 5 (Oregon 2002: 18 of 152 and 3 of 7).\nOPEN: PubMed gives \"CC BY\" without a version for Tegegne (Open Heart, BMJ); 4.0 is assumed. Please confirm on the article page.\nRecomputed: model table (840, 630, 520, 680, 330 deaths) and the special cases; all inputs invented. Figure checked.\nNot reopened by the checker: Wikipedia \"Preventive healthcare\" (Leavell and Clark, primordial and quaternary prevention, cost debate; read by the writer).\nVaricella numbers come from one outbreak with 7 unvaccinated children: an illustration, not evidence of efficacy.\nNo source opened: removal of precursors by screening as prevention, blood pressure example (logical points)."
+ },
+ {
+  "page": "epidemiology-and-public-health/study-designs/epidemiological-study-designs",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/epidemiology-and-public-health/study-designs/epidemiological-study-designs.md",
+   "figures/epidemiology-and-public-health/study-designs/study-designs-in-time.py",
+   "figures/epidemiology-and-public-health/study-designs/study-designs-in-time.svg"
+  ],
+  "notes": "Independent check. Opened: STROBE explanation (CC BY 4.0, full text; designs, meanings of prospective/retrospective), Loney & Nagelkerke 2014 (CC BY 4.0, full text; ecological fallacy, chocolate and Nobel prizes), abstract of Wheeler 2005 (10.1056/NEJMoa050855, not open, so not listed). The CDC lesson was read by the writer, not reopened.\nCorrected: the hepatitis A outbreak. The page gave the figures 94 % and 39 %; the investigators' published report has mild salsa eaten by 218/240 patients (91 %) and 45/130 controls (35 %), and traces the cause to green onions in it. Page now follows that report.\nRecomputed: RR 3; 55 exposed controls; OR 3.07; prevalence ratio 1.5; 33 % cases in the sample.\nInvented and labelled so: the population of 10,000.\nNot checked line by line: strengths and weaknesses in the table (standard teaching). \"Around 1950\" for Framingham is deliberately loose.\nFigure checked: correct."
+ },
+ {
+  "page": "immunology/antigen-presentation/antigens-and-epitopes",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/immunology/antigen-presentation/antigens-and-epitopes.md",
+   "figures/immunology/antigen-presentation/linear-and-conformational-epitopes.py",
+   "figures/immunology/antigen-presentation/linear-and-conformational-epitopes.svg"
+  ],
+  "notes": "Independent check done; Sanchez-Trincado 2017, Hosztafi 2024, Marshall 2018 opened, all CC BY 4.0 confirmed, authors and titles match.\nChecked: about 90 % conformational and effect of denaturation, class I closed and class II open groove, 9-22 residues with core of 9, binding most selective step, second signals (Sanchez-Trincado); morphine not immunogenic alone, BSA 66 kDa with 30-35 lysines (Hosztafi); endogenous/exogenous peptides (Marshall); T cells that see lipids and metabolites (Godfrey 2015, abstract, 10.1038/ni.3298).\nRecomputed: 8.55 kDa and 13 %, 292 nonamers, 5.1e11.\nCorrected: class I peptides 8 to 11 residues (the source gives 9-11 in the text, 8-11 in its figure); figure redrawn so one arm of the antibody touches the linear epitope, caption says so.\nIllustrative: 30 copies per carrier, 2 % of peptides binding.\nNot re-opened: Wikipedia \"Antigen\". The 90 % is an estimate repeated in reviews, primary study not read. \"A few nanometres across\": textbook level.\nNo treatment claim is made about anti-opioid conjugates."
+ },
+ {
+  "page": "immunology/innate-immunity/barrier-defences",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/immunology/innate-immunity/barrier-defences.md",
+   "figures/immunology/innate-immunity/barrier-surfaces.py",
+   "figures/immunology/innate-immunity/barrier-surfaces.svg"
+  ],
+  "notes": "Independent check. All seven listed papers opened as full text and searched; titles and authors confirmed. Confirmed: skin pH 3-5 and stomach acid (Marshall); stratum corneum lipids, tight junctions, filaggrin (Nguyen); 30 % carriage, D-alanine on teichoic acids, Esp, anionic bacterial against neutral human surfaces (Ryu); two mucus layers in the colon, one loose layer in the small intestine, Paneth cells, renewal in days, IgA (Gierynska); concentrated mucus in cystic fibrosis (van Heusden); ciliary dyskinesia (Retuerto-Guerrero). Not listed: PMC5091071 (lysozyme in tears), PMC5039512 (most peptides 10-50 amino acids).\nNo error found; page and figure unchanged.\nRecomputed: P = 0.095 and 0.99995, ID50 6.9e6 and 6.9e4. The doses and pass fractions are illustrative.\nSkin pH: other works often give slightly higher values, as the text says.\nNot verified in an opened source (textbook): peptides damaging human cells at high concentration, parasites crossing intact skin, hand hygiene interrupting transmission.\nLicences of all listed journal papers confirmed in PMC (CC BY)."
+ },
+ {
+  "page": "immunology/innate-immunity/complement-system",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/immunology/innate-immunity/complement-system.md",
+   "figures/immunology/innate-immunity/complement-cascade.py",
+   "figures/immunology/innate-immunity/complement-cascade.svg"
+  ],
+  "notes": "FINAL (independent check). No factual errors found.\nOpened: Merle 2015 part I (thioester half-life about 60 us, attachment about 10 %, C3bBb half-life about 90 s, properdin 5-10 fold, up to 18 C9, 10 nm pore, carboxypeptidase N) and part II (more than 40 proteins, C3 about 1 mg/mL, Neisseria in C5-C9 and properdin deficiency, Gram-positive resistance, lupus, aHUS, C3 glomerulopathy, factor H variant and macular degeneration, CR1 on red cells); Marshall 2018. Titles and authors confirmed. All listed papers: CC BY 4.0 confirmed in PMC.\nRecomputed: R = 5 and 0.5, 625 after four rounds, sum 2, threshold f = 0.1, mean life 130 s. The branching model with n = 100 and both f values is the author's illustration, not from a source.\nFigure checked; it omits C1, C2, C4, factors B and D for clarity.\nNo source opened, undisputed: origin of the word \"anaphylatoxin\", IgE as the main route of anaphylaxis, numbering by discovery.\nDisease links are associations; no treatment is discussed."
+ },
+ {
+  "page": "immunology/innate-immunity/immune-cell-lineages",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/immunology/innate-immunity/immune-cell-lineages.md",
+   "figures/immunology/innate-immunity/immune-cell-lineage-tree.py",
+   "figures/immunology/innate-immunity/immune-cell-lineage-tree.svg"
+  ],
+  "notes": "Independent check. Opened: Sender 2023 (CC BY 4.0, full text; all counts, masses, shares and the 300-1,400 g interval agree), Hoeffel 2015 (CC BY 4.0, full text; yolk sac and fetal liver origin, microglia), Wikipedia \"White blood cell\" (4-11 x 10^9/L, differential, 1.0 x 10^9/L threshold). Marshall 2018 (CC BY 4.0): only the abstract was available, so the cell roles attributed to it were not confirmed there. \"Haematopoiesis\" not reopened.\nCorrected: B cells \"mature in the marrow\" became \"develop in the marrow and finish maturing in lymphoid tissue such as the spleen\" (abstract of 10.1007/s00005-011-0135-0; mostly mouse data).\nRecomputed: absolute counts, 3.6 and 3.5 x 10^10 blood cells, 3 ng and 0.2 ng per cell.\nAssumed or invented: 5 L of blood; the second blood count.\nReference ranges come from Wikipedia, not a laboratory standard. \"Some infections lower the count\" is textbook knowledge.\nFigure checked: a correct simplified tree; dendritic and mast cell origins are more complex."
+ },
+ {
+  "page": "immunology/innate-immunity/innate-immune-system",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/immunology/innate-immunity/innate-immune-system.md",
+   "figures/immunology/innate-immunity/infection-race.py",
+   "figures/immunology/innate-immunity/infection-race.svg"
+  ],
+  "notes": "Independent check done; Marshall 2018, Sanchez-Trincado 2017, Salani 2019 opened, all CC BY 4.0 confirmed, authors and titles match.\nChecked: response in minutes to hours, no antigen memory, barriers, lysozyme, interferon, complement, cell types, eosinophils and large parasites, chemokines (Marshall); recombined receptors, \"millions of different variants\", second signals (Sanchez-Trincado); trained immunity through epigenetic and metabolic change (Salani).\nRecomputed: 93 h, 12,800, 75 h, 7 days; figure curves agree.\nCorrected: antibodies can also block microbes by themselves; note of the Salani reference (more than the abstract was used).\nAll rates in the worked example are illustrative, not data.\nNot re-opened: Wikipedia \"Innate immune system\" (evasion, plants and invertebrates). Textbook level: pus as neutrophil remains, double-stranded RNA and lipopolysaccharide as examples. \"Vertebrates\" for adaptive immunity passes over jawless fish, whose receptors differ.\nFigure viewed: correct."
+ },
+ {
+  "page": "medical-physics/medical-physics/hadron-therapy",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/medical-physics/medical-physics/hadron-therapy.md",
+   "figures/medical-physics/medical-physics/bragg-peak-and-spread-out-peak.py",
+   "figures/medical-physics/medical-physics/bragg-peak-and-spread-out-peak.svg"
+  ],
+  "notes": "Independent check. Opened as full text: Grimes 2017 (PSTAR and carbon ranges, 270 MeV/u = 14.45 cm, I = 67-80 eV), Tommasino 2015 (RBE 1.1 and its rise), Glowa 2017 (all TCD50 and RBE values, rats), Salem 2024 (range uncertainty, toxicity). Titles and authors confirmed. Newhauser 2015 (PMC4407514, not listed): straggling, scattering foils. Abstract PMID 42569120: lower scattering than protons for helium, and a fragmentation tail for carbon.\nCorrected: 270 MeV/cm at 1 MeV is now marked as the uncorrected formula's value, a few per cent too high.\nRecomputed with separate code: stopping powers 5.45, 46, 270; ranges 7.71, 15.77, 25.95, 37.93 cm; 116 and 146 MeV; 14.5 cm; 20 %; 1.15e9 /cm2; 15.5-15.9 cm.\nNot recomputed here: straggling 1.1 %, SOBP entrance dose 49 %, photon percentages.\nModel limits: no nuclear losses or lateral scattering; peak too tall.\nNot verified in a source: size of the 1 MeV error (from memory of PSTAR), carbon scattering and straggling less than protons (follows from mass). No clinical benefit is claimed.\nLicences of all listed journal papers confirmed in PMC (CC BY)."
+ },
+ {
+  "page": "medical-physics/medical-physics/medical-image-processing",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/medical-physics/medical-physics/medical-image-processing.md",
+   "figures/medical-physics/medical-physics/smoothing-threshold-and-overlap.py",
+   "figures/medical-physics/medical-physics/smoothing-threshold-and-overlap.svg"
+  ],
+  "notes": "FINAL (independent check). No errors found.\nOpened: Taha & Hanbury 2015 (Dice, Jaccard, volumetric similarity); Darzi & Bocklitz 2024 (rigid, affine, non-linear; mutual information); Bouchareb 2024 (iterative methods control noise better than filtered back-projection). Titles and authors confirmed. All listed papers: CC BY 4.0 confirmed in PMC.\nRecomputed: 2x2 reconstruction and its null image; noise factor 0.28; error 15.9 % and 0.02 %; Dice 0.75 and Jaccard 0.60 from 67/22/22; sphere Dice 0.92 and 0.68; registration 9.98 degrees, residual 0.025 mm; mutual information 1 and 0 bits; Otsu decomposition. Figure checked.\nTaha & Hanbury write that Jaccard is always larger than Dice (noted by the writer); their formulas give the opposite, as on the page.\nAll examples are invented data with independent Gaussian noise, not patient images.\nNo source opened: Otsu's method (derived in full on the page), median filter behaviour."
+ },
+ {
+  "page": "medical-physics/medical-physics/pet-and-spect",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/medical-physics/medical-physics/pet-and-spect.md",
+   "figures/medical-physics/medical-physics/pet-lines-and-spect-collimator.py",
+   "figures/medical-physics/medical-physics/pet-lines-and-spect-collimator.svg"
+  ],
+  "notes": "Independent check. Opened: Vandenberghe 2016, Gavriilidis 2022, Bouchareb 2024 (all CC BY 4.0, full text): 500-600 ps timing, windows of 4-6 ns, gain in large patients, 0.635 and 1.899 MeV, NaI(Tl), OSEM. Also read, not listed: Alqahtani 2023 (10.1016/j.jsps.2022.12.013, licence not confirmed; 99mTc 140 keV and 6.03 h, resolution 5-7 mm PET, 10-14 mm SPECT) and Du & Jones 2023 (10.1186/s40658-022-00523-6; 0.0022 D, partial volume effect). Wikipedia PET not reopened.\nRecomputed: collimator 7.5 and 8.3 mm, 1.6 x 10^-4; ring 0.24 and 0.16; attenuation 0.15, 6.8 and 0.22; 2.3 ns; 75 mm; 2.7 mm; decay fractions. MLEM and randoms derivations followed: correct.\nCorrected: figure label \"511 keV\" that crossed the body outline. Text unchanged.\nAssumed: collimator and ring sizes, detection probability 0.8, intrinsic resolution 3.5 mm.\nNot checked in an opened source: water attenuation coefficients (the writer computed them), half-lives other than 99mTc, FDG in inflamed tissue."
+ },
+ {
+  "page": "microbiology/bacteria/bacterial-cell-structure",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/microbiology/bacteria/bacterial-cell-structure.md",
+   "figures/microbiology/bacteria/bacterial-cell-parts.py",
+   "figures/microbiology/bacteria/bacterial-cell-parts.svg"
+  ],
+  "notes": "Independent check done; Cordeiro 2022 and Malanovic 2016 opened, authors and titles match; both CC BY 4.0 confirmed.\nChecked in Wikipedia (re-read through WebFetch): E. coli 2 x 0.5 um, 0.6-0.7 um3, 1 pg, ribosomes, slime and S-layer, fimbriae, pili, 20 nm filament, hopanoids, plasmids, 2 nm particles, mesosomes, endospore genera, capsules lost in culture. In Cordeiro: compaction and nucleoid proteins. In Malanovic: clusters, chains, tetrads, no wall in mycoplasmas. Wall pores also in Demchick & Koch 1996 (abstract, 10.1128/jb.178.3.768-773.1996).\nRecomputed: 1.56 mm, 0.0049 um3, 0.75 %.\nCorrected: flagellar motor driven by protons in many species, sodium ions in some (Hu 2022, 10.1016/j.tibs.2021.06.005: ion motive force, proton/sodium channel); capsule \"not needed\" for growth in broth; \"number and position\" now refers to the flagella.\nWikipedia's 0.5 um diameter gives about 0.36 um3, not 0.6-0.7, hence \"or a little more\".\nTextbook level: 0.34 nm per base pair, 1 nm radius, second chromosome in fast growth, flagellar stain, capsule halo.\nFigure viewed: correct, not to scale."
+ },
+ {
+  "page": "microbiology/bacteria/bacterial-cell-wall",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/microbiology/bacteria/bacterial-cell-wall.md",
+   "figures/microbiology/bacteria/gram-envelopes.py",
+   "figures/microbiology/bacteria/gram-envelopes.svg"
+  ],
+  "notes": "Independent check. Opened: Wikipedia \"Peptidoglycan\" (thickness, dry weight, stem peptide); Malanovic 2016 (PMC5039512: 40-80 nm, five glycines, vancomycin, mycolic acids); Bohl 2018 (PMC6286764: LPS barrier, TLR4, lpxP mutant). Titles and authors confirmed. Abstracts: PMID 24602296 (peptidoglycan in glaucophyte chloroplasts), 10500118 (vancomycin cannot cross the outer membrane).\nCorrected: peptidoglycan is found \"almost only\" in bacteria; the vancomycin-sensitive E. coli mutant showed this only at 12 C; in the figure the lysozyme cut stood on the NAG-to-NAM bond, now on NAM-to-NAG.\nRecomputed: 1.8e7 and 0.9e7 Pa, 0.11 N/m, x6.7, 12 % strain (radius 0.35 um is assumed, so the match is indicative).\nConflict: Wikipedia gives 7-8 nm for gram-negative peptidoglycan, others about 6; the text says \"a few\".\nNot re-opened: Yao 1999 (thickness, modulus) and Hwang 2018 (turgor, bilayer rupture), abstracts used by the writer; Wikipedia \"Bacterial cell structure\".\nNot verified: protoplast behaviour, bursting under penicillin, endotoxin release (textbook).\nLicences of all listed journal papers confirmed in PMC (CC BY)."
+ },
+ {
+  "page": "microbiology/fungi-and-parasites/fungal-structure-and-growth",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/microbiology/fungi-and-parasites/fungal-structure-and-growth.md",
+   "figures/microbiology/fungi-and-parasites/fungal-growth-forms.py",
+   "figures/microbiology/fungi-and-parasites/fungal-growth-forms.svg"
+  ],
+  "notes": "FINAL (independent check).\nCorrected: (1) hyphae of C. albicans \"helped by a secreted toxin\" enter cells: Arkowitz & Bassilana 2019 say mechanical force suffices for entry and candidalysin is needed for optimal damage; (2) \"neither chitin nor glucan occurs in bacterial walls\" was too absolute (some bacteria make glucans); (3) \"fungi lack cellulose\" replaced by what the wall is mainly made of.\nOpened: Ibe & Munro 2021 (wall layers, compensatory chitin); Arkowitz & Bassilana 2019; Czajka 2023 (azoles, polyenes, echinocandins); Lockhart 2021 (dimorphic genera, 37 C, spherule). Titles, authors, CC BY 4.0 confirmed.\nRecomputed: 12 570 um3 = 375 cells = 2^8.55; ball 33 um at an assumed 0.64 packing; surface ratios. Figure checked.\nNot reopened by the checker: Wikipedia \"Fungus\" (hypha 2-10 um, 8 MPa, 148,000 species, 300 pathogens; read by the writer, last sixth unread).\nNo source opened, undisputed: pseudohyphae, ergosterol as main sterol beyond Candida, insect chitin, airborne spores, Cryptococcus capsule, colony appearance."
+ },
+ {
+  "page": "microbiology/fungi-and-parasites/helminths",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/microbiology/fungi-and-parasites/helminths.md",
+   "figures/microbiology/fungi-and-parasites/helminth-body-plans.py",
+   "figures/microbiology/fungi-and-parasites/helminth-body-plans.svg"
+  ],
+  "notes": "Independent check. Opened in full text, CC BY 4.0: Wu 2021 (larval route), Abuzeid 2020 (hookworms), Prodjinotho 2020 (T. solium), Schwartz & Fallon 2018 (300 eggs a day, 5.7-10.5 years, over 90 % asymptomatic), Page 2018 (Strongyloides; now listed). Wikipedia \"Parasitic worm\" opened: table of body plans, egg output, lifespans.\nCorrected: Ascaris eggs \"about ten days at 25 C\" became two to four weeks: Wikipedia gives both figures, and Kim 2012 (10.3347/kjp.2012.50.3.239, abstract) saw larvae in A. suum eggs at day 19 at 25 C. The \"over 90 % without symptoms\" now refers to S. mansoni, as in the source.\nRecomputed: 6.2 x 10^5 and 1.1 x 10^6 eggs, two or three adults per million, 73 million a year, 1.7 x 10^8 bacteria.\nAssumed: steady worm population, hourly bacterial division.\nNot found in an opened source (standard parasitology): intestinal obstruction, crowding effect on egg output, false negative stool tests, bare feet. The sanitation statement follows from the life cycle and is not a trial result.\nFigure checked: cycles and body plans correct, not to scale."
+ },
+ {
+  "page": "microbiology/fungi-and-parasites/pathogenic-protozoa",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/microbiology/fungi-and-parasites/pathogenic-protozoa.md",
+   "figures/microbiology/fungi-and-parasites/protozoa-transmission.py",
+   "figures/microbiology/fungi-and-parasites/protozoa-transmission.svg"
+  ],
+  "notes": "Independent check done; the four papers opened, authors and titles match; all four CC BY 4.0 confirmed.\nChecked: sizes 1-2, 15-60, up to 100 um, pellicle, fission (Wikipedia, re-read); Cryptosporidium 4 sporozoites, 8 and 4 merozoites, 20 % thin-walled, about 9 oocysts, 10^10 shed, chlorine and UV, 3-12 days of diarrhoea, gliding (Helmy); Giardia sites (Kraft); cat, tachyzoites, bradyzoites, pregnancy (Tong); T. cruzi cycle and other routes (De Jesus-Gonzalez).\nRecomputed: 64, 51/13, 8^(n+1), about ten rounds.\nCorrected: oocyst as the form shed in faeces limited to Cryptosporidium and Toxoplasma (in Plasmodium it is in the mosquito); T. cruzi and T. gondii are inside cells much, not all, of the time; initials of Kraft et al.\nAssumed: half the last forms female, all fertilised, no losses. Helmy does not say what kind of dose \"about 9\" is, nor in which host 10^10 were shed.\nNot re-checked: E. histolytica/E. dispar and Trichomonas pseudocysts (writer's sources, 10.1186/s41182-020-0193-2 and others). Textbook level: apical structures, four nuclei in the Giardia cyst (figure), no walled cyst in trypanosomes.\nFigure viewed: correct."
+ },
+ {
+  "page": "microbiology/viruses/virus-structure-and-replication",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/microbiology/viruses/virus-structure-and-replication.md",
+   "figures/microbiology/viruses/virus-replication-cycle.py",
+   "figures/microbiology/viruses/virus-replication-cycle.svg",
+   "figures/microbiology/viruses/one-step-growth-curve.py",
+   "figures/microbiology/viruses/one-step-growth-curve.svg"
+  ],
+  "notes": "Independent check. Opened: Lee 2016 (PMC5201272: eclipse 5 min; latent 15 and 25 min; burst 100 and 25; no plaques on K-12 MG1655); Wang 2018 (PMC5923460: >50 nm particles hardly diffuse, endosomal escape, microtubules). Authors confirmed.\nCorrected: subunits are not themselves \"capsomeres\", which are clusters of them; full title of Lee 2016 restored.\nRecomputed: 73 against 660 kDa, 9:1, 133 min, 10^8.\nAssumed: linear intracellular rise in the plot; ideal second cycle; single-stranded genome in the mass example.\nFigures looked at: no error found.\nWikipedia \"Virus\" was read by the writer (last sixth not read), not again here: circovirus and pandoravirus sizes, size range, gp120/CD4, aciclovir and protease inhibitors rest on it.\nNot verified in an opened source (textbook): 110 Da and 330 Da averages, nearly equivalent positions, detergent inactivation, hours for animal viruses.\nLicences of all listed journal papers confirmed in PMC (CC BY)."
+ },
+ {
+  "page": "neuroscience/neurons-and-synapses/neuron-structure",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/neuroscience/neurons-and-synapses/neuron-structure.md",
+   "figures/neuroscience/neurons-and-synapses/neuron-parts-and-shapes.py",
+   "figures/neuroscience/neurons-and-synapses/neuron-parts-and-shapes.svg"
+  ],
+  "notes": "FINAL (independent check).\nCorrected: (1) dorsal root ganglion neurons \"have no typical initial segment\": Nascimento 2022 (Brain, doi 10.1093/brain/awac078, abstract, not listed) found one in myelinated cells; now worded so, with the impulse starting peripherally; (2) scale remark: hundreds of metres, not kilometres; (3) 6e14 synapses lies just above, not within, the usual 1e14-5e14.\nOpened: Wikipedia \"Neuron\" (sizes, classes, Golgi types, 86 billion, 7000, Cajal 1888, Waldeyer 1891); Steele-Nicholson 2022 (which still calls these neurons \"lacking\" a segment), Berth 2023, Dias 2022, Takano 2019. Titles, authors, CC BY 4.0 confirmed.\nRecomputed: volume ratio 187.5, area ratio 2500, 23 and 116 days, about 1600 years. Figure checked.\nAssumed: 20 um soma, 1 um x 1 m axon, protein D = 10 um2/s (not sourced).\nNeuron and synapse counts rest on Wikipedia. Textbook, no source opened: some axons shorter than 1 mm; shape and function as independent labels."
+ },
+ {
+  "page": "pathology/cell-injury/cellular-adaptations-to-stress",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/pathology/cell-injury/cellular-adaptations-to-stress.md",
+   "figures/pathology/cell-injury/cell-adaptations.py",
+   "figures/pathology/cell-injury/cell-adaptations.svg"
+  ],
+  "notes": "Independent check. Opened: Wikipedia \"Cellular adaptation\" (all four definitions and examples; its \"endometriosis\" is an error not copied), Yoshida 2020 (full text; Akt, mTOR, FoxO, ubiquitin ligases, myostatin, CC BY 4.0), Giroux 2017 (10.1038/nrc.2017.68, not listed: cervical metaplasia from puberty, debated cell of origin, low yearly progression of Barrett's oesophagus), abstract of 10.1002/14651858.CD013111.pub2 (atypical endometrial hyperplasia can precede cancer). Wikipedia \"Ventricular hypertrophy\" not reopened.\nRecomputed: 150 mmHg = 20 kPa, 225 mmHg, 1.5 cm; 0.64, 28 days, 0.89. Force balance and units correct.\nNo factual error found; text unchanged.\nIllustrative, not measured: synthesis and degradation rates; round heart values; the thin wall is not met in a real ventricle, as the page says.\nNot verified in an opened source (textbook knowledge): adult heart and skeletal muscle cells hardly dividing as a general rule, reversibility of the athlete's heart, definition of hypoplasia.\nFigure checked: areas match the stated ratios."
+ },
+ {
+  "page": "pathology/genetic-and-developmental-disease/congenital-anomalies",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/pathology/genetic-and-developmental-disease/congenital-anomalies.md",
+   "figures/pathology/genetic-and-developmental-disease/congenital-anomaly-causes-and-timing.py",
+   "figures/pathology/genetic-and-developmental-disease/congenital-anomaly-causes-and-timing.svg"
+  ],
+  "notes": "Independent check done; Wang 2016 opened, CC BY 4.0 confirmed. Wikipedia \"Birth defect\" re-read: rubella 47/22/7/6 %, Gregg 68 of 78, alcohol.\nOpened, not openly licensed, so only named: Feldkamp 2017 (all counts, incl. 844, 208, 33, 9, 4), Vargesson 2015 (days 20-36, 46 countries, cereblon), Bromley 2023 (9.8, 2.1, 4.7 %, dose effect), De-Regil 2015 (0.31, 0.17-0.58, 6708 births). Abstracts: Miller 1982 (10.1016/s0140-6736(82)92677-0), Little 2004 (PMC2585921), Shimada 1997 (Potter sequence).\nCorrected: rubella percentages count only defects visible at birth, Miller's higher risks added; thalidomide was sold in 46 countries (children not counted there); Bromley's pooled relative risk 5.5 (3.3-9.3) given beside the simple quotient 4.7; smoking figure is a relative risk (1.34, cleft lip) with its source.\nRecomputed: percentages, risk difference, 13, 0.79, 23 %.\nOpen: the primary rubella series behind Wikipedia was not found, nor whether its weeks count from conception or last period. Wikipedia \"Teratology\" (Wilson) not re-opened. Textbook level: gut segment, amniotic bands, neural tube timing.\nFigure viewed: values correct."
+ },
+ {
+  "page": "pathology/genetic-and-developmental-disease/multifactorial-disease",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/pathology/genetic-and-developmental-disease/multifactorial-disease.md",
+   "figures/pathology/genetic-and-developmental-disease/liability-threshold-model.py",
+   "figures/pathology/genetic-and-developmental-disease/liability-threshold-model.svg"
+  ],
+  "notes": "Independent check. Opened: Nova 2023 (PMC10454167: 24 families, 790 people, 118 cases, 0.09 and 0.82 with intervals, twin estimates, more than 200 non-HLA alleles, authors). Abstracts: Krogh 2010 (JAMA, doi 10.1001/jama.2010.784) and Mitchell and Risch 1993 (PMID 8237916), neither open, not listed.\nCorrected: the higher risk for relatives of an affected girl was stated as fact; Krogh found no difference by sex of the relative in about 2 million Danish children, so it is now a prediction with that caveat. The Sardinian families were found through affected members (the model corrects for it), not chosen for many cases. Author list completed.\nRecomputed by separate integration: 8.7, 3.4, 2.9 %, twin 38 %, 3.7 and 5.1 %, thresholds, i = 2.67. Figure agrees.\nAssumed: K = 1 %, h2 = 0.8/0.6/0.4, pyloric stenosis prevalences.\nNot re-opened: Wikipedia \"Threshold model\" and \"Birth defect\" (source of the 5:1 sex ratio).\nNot verified in a dedicated source: r = h2/2, Falconer's twin formula, GWAS confounding (standard theory).\nLicences of all listed journal papers confirmed in PMC (CC BY)."
+ },
+ {
+  "page": "pathology/genetic-and-developmental-disease/non-mendelian-inheritance-in-disease",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/pathology/genetic-and-developmental-disease/non-mendelian-inheritance-in-disease.md",
+   "figures/pathology/genetic-and-developmental-disease/imprinting-15q.py",
+   "figures/pathology/genetic-and-developmental-disease/imprinting-15q.svg"
+  ],
+  "notes": "FINAL (independent check).\nCorrected: reference title completed (Horanszky 2021); \"losing that one copy causes disease\" softened to \"can cause\"; Friedreich ataxia: flat \"does not show\" anticipation replaced by the reason (recessive, carrier parents), as no source opened states it.\nOpened: Chintalaphani 2021 (HTT 36-39 and >39, 50-70 %, paternal bias, FMR1 45 / 55-200 / >200); Lawless 2020 (16.5 kb, 37 genes, threshold); Horanszky 2021 (deletion 65-75 %, disomy 20-30 %, prevalences, limits of assisted-reproduction data); D'Gama 2021 (6 of 62 families); Wilson 2016 (doi 10.1093/hmg/ddv626, not listed: 577 pairs, 1 in 200, 1 in 5000, mean change not different from zero). Authors confirmed. All listed papers: CC BY 4.0 confirmed in PMC.\nClinical features of Prader-Willi and Angelman syndromes agree with the abstract of Wang 2020 (doi 10.4103/tcmj.tcmj_103_19).\nRecomputed: SD 0.145 and 0.046; 4.7 %, 14.9 %, 5e-10. The bottleneck inputs are assumed. Figure checked.\nNot reopened: Wikipedia \"Genomic imprinting\" (228 genes, reset each generation; read by the writer).\nNo source opened: ascertainment bias in anticipation (undisputed)."
+ },
+ {
+  "page": "physiology/cell-physiology/membrane-transport",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/physiology/cell-physiology/membrane-transport.md",
+   "figures/physiology/cell-physiology/transport-routes.py",
+   "figures/physiology/cell-physiology/transport-routes.svg"
+  ],
+  "notes": "Independent check. Contreras 2024 opened (CC BY 4.0, full text): 3 Na+ and 2 K+ per ATP, E1/E2 cycle, cell volume, gradient driving other transporters. PubMed abstracts, not listed: Rolfe & Brown 1997 (10.1152/physrev.1997.77.3.731: 19-28 %), Barstow 1994 (10.1152/jappl.1994.77.5.2169: 62.9 to 55.0 kJ/mol), Wright 2011 (10.1152/physrev.00055.2009: SGLT1, malabsorption). The two Wikipedia articles were not reopened.\nCorrected: a 4 Na+ : 2 K+ pump would need 57.5 kJ/mol, which exceeds the 55 kJ/mol available at peak effort; the page had said \"close to the limit\".\nRecomputed: 13.2, 2.4 and 44.4 kJ/mol, 70-81 % of ATP energy, ratios 166 and 2.7 x 10^4, 17/50/91 % occupancy.\nAssumed: ion concentrations, -70 mV, K = 5 mmol/L (example).\nNot checked in an opened source here: exchanger and calcium pump rates (2000 and 30 per second, Wikipedia), aquaporins, basolateral GLUT exit, small direct effect of the pump current; dapagliflozin and SGLT2 (abstract read by the writer).\nFigure checked: directions and curves correct."
+ },
+ {
+  "page": "physiology/homeostasis/energy-balance-and-metabolic-rate",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/physiology/homeostasis/energy-balance-and-metabolic-rate.md",
+   "figures/physiology/homeostasis/energy-budget-and-weight.py",
+   "figures/physiology/homeostasis/energy-budget-and-weight.svg"
+  ],
+  "notes": "Independent check done; Priem 2023, Mueller 2016 (CC BY 4.0) and Sobrino Crespo 2014 (CC BY 3.0) opened, licences confirmed.\nChecked: Weir constants, 5.047 and 4.735 kcal/L, RQ 0.718, protein 1 % (Priem); adaptive thermogenesis 100-500, 50-140 in one study, no correlation with leptin (Mueller); arcuate neurons, ghrelin rising in fasting (Sobrino Crespo); 70/20 %, organ shares, 1027-2499 kcal/day, 1204 kcal/day (Wikipedia, re-read). Not listed: Mifflin 1990 abstract (10.1093/ajcn/51.2.241: equation, fat-free mass best predictor); Hall 2011 (PMC3880593: 100 kJ/day per kg, fat 39.5 and lean 7.6 MJ/kg, half in about 1 year).\nCorrected: Scottish study shares now follow the abstract of the study (Johnstone 2005, 10.1093/ajcn/82.5.941: 63, 6, 2, 26 % of the variation between people) instead of Wikipedia's.\nRecomputed: 3.941, 1.106, 1737 kcal/day, 84 W, 315 d, 3.4 and 5.8 kg.\nAssumed: gas volumes; 75 % fat in tissue change. The one-compartment model simplifies Hall and settles faster; the page says so.\nOpen: organ shares rest on Wikipedia only.\nFigure viewed: correct."
+ },
+ {
+  "page": "physiology/homeostasis/thermoregulation",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/physiology/homeostasis/thermoregulation.md",
+   "figures/physiology/homeostasis/heat-balance-zones.py",
+   "figures/physiology/homeostasis/heat-balance-zones.svg"
+  ],
+  "notes": "Independent check. Opened: Wikipedia \"Thermoregulation\" (36.1-37.8 C, 35 C hypothermia, wet bulb 35 C for six hours, 30.55 C in young adults, daily rhythm); Morrison 2016 (PMC4870994: preoptic area, PGE2, dehydration); Scheel 2022 (PMC9103087: UCP1). Titles and authors confirmed. Not listed: Baker 2019 (PMC6773238: 2-4 million glands, 2426 J/g, acclimation, less sweating in older adults); abstract PMID 29675580 (infants: large surface for volume, brown fat important).\nNo error found; page and figure unchanged.\nRecomputed: 17 and 30 C, 800 g/h, 2.2e-3 K/s, 8 K/h.\nAssumed: 100 W, conductances 5 and 14.3 W/K (invented, stated in the text), 800 W, 20 %, 100 W dry loss, 3.5 kJ/(kg K).\nNot re-opened: abstracts of Charkoudian 2003 (skin flow 6-8 L/min, 80-90 %) and Haman and Blondin 2017 (shivering against brown fat).\nNot verified in a source: behaviour as \"often the most powerful\" effector, average specific heat.\nNo treatment or drug statements.\nLicences of all listed journal papers confirmed in PMC (CC BY)."
+ }
+]

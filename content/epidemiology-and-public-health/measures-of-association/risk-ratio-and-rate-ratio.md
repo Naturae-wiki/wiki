@@ -79,7 +79,7 @@ The figure uses invented rates with $\theta = 3$ and $\lambda_0 = 0.02$ per year
 
 ## Worked examples
 
-**A harmful exposure.** The CDC's epidemiology course describes tuberculosis in a South Carolina prison in 1999. In the East wing 28 of 157 residents developed the disease, in the West wing 4 of 137. The risks are $28/157 = 0.178$ and $4/137 = 0.0292$, so $\text{RR} = 6.1$: residents of the East wing were about six times as likely to develop tuberculosis.
+**A harmful exposure.** The CDC's epidemiology course describes tuberculosis in a South Carolina prison in 1999, among inmates living with HIV, who are much more vulnerable to the disease than most people. In the East wing 28 of 157 residents developed the disease, in the West wing 4 of 137. The risks are $28/157 = 0.178$ and $4/137 = 0.0292$, so $\text{RR} = 6.1$: residents of the East wing were about six times as likely to develop tuberculosis.
 
 **A protective one.** In an outbreak of varicella (chickenpox) in Oregon schools in 2002, 18 of 152 vaccinated children fell ill and 3 of 7 unvaccinated ones. The risks are 0.118 and 0.429, and $\text{RR} = 0.276$. The quantity $1 - \text{RR} = 0.72$ is the proportional reduction in risk, which in vaccine studies is called **vaccine effectiveness**. The estimate is fragile, because it leans on seven children: with two or four cases among them instead of three, RR would have been 0.41 or 0.21.
 

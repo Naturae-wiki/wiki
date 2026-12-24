@@ -12,7 +12,7 @@ references:
     license: "CC-BY-SA-4.0"
     note: "Normally distributed liability with a threshold set by prevalence; Sewall Wright 1934 on guinea-pig toes; Falconer's use for human disease."
   - title: "Multiple Sclerosis Heritability Estimation on Sardinian Ascertained Extended Families Using Bayesian Liability Threshold Model"
-    author: "Nova A, Fazia T, Saddi V, Piras M, et al."
+    author: "A. Nova, T. Fazia, V. Saddi, M. Piras, L. Bernardinelli"
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10454167/"
     license: "CC-BY-4.0"
     note: "Definition of heritability and its dependence on the population; estimates by birth cohort in 24 families; twin-based estimates by country."
@@ -96,13 +96,13 @@ If $h^2 = 0$ then $r = 0$, and the siblings' risk equals the population prevalen
 - **Relative risk is larger for rarer diseases.** With $h^2 = 0.8$, a sibling's risk is 8.7 times the prevalence when $K = 1\ \%$, but about 29 times when $K = 0.1\ \%$. The absolute risk is still lower for the rarer disease, 2.9 % against 8.7 %.
 - **Risk falls quickly with distance.** Halving the correlation, as for a grandparent or an uncle, cuts the excess risk by more than half in the first example: from 8.7 % to 3.4 %, against a baseline of 1 %. A dominant allele would halve the risk at each step.
 - **Risk rises with each further affected relative**, because several affected members suggest that the family's mean liability is high. For a known Mendelian genotype, the risk to the next child stays the same.
-- **The less often affected sex carries the higher family risk.** Pyloric stenosis, a narrowing of the stomach outlet in infants, is about five times as common in boys. In the model girls have the higher threshold, so an affected girl has, on average, a more extreme liability. With assumed prevalences of 0.5 % in boys and 0.1 % in girls and $h^2 = 0.6$, a brother's risk is 3.7 % if the first affected child is a boy and 5.1 % if it is a girl.
+- **Relatives of a person of the less often affected sex should be at higher risk.** Pyloric stenosis, a narrowing of the stomach outlet in infants, is about five times as common in boys. In the model girls have the higher threshold, so an affected girl has, on average, a more extreme liability. With assumed prevalences of 0.5 % in boys and 0.1 % in girls and $h^2 = 0.6$, a brother's risk is 3.7 % if the first affected child is a boy and 5.1 % if it is a girl. Real data need not agree: a Danish study of almost two million children, published in 2010, found strong clustering in families but no difference in the relative rates according to the sex of the affected relative.
 
 ## What heritability does not mean
 
 Heritability describes the *variation* in one population under its own conditions. It is not the share of an individual's disease caused by genes, and it is not a constant of the disease. If everyone in a population had the same exposure, differences between people would be more genetic, and $h^2$ would rise with no change in anyone's DNA.
 
-Multiple sclerosis shows how strongly the number depends on the setting. A study published in 2023 by Nova and colleagues analysed 24 extended Sardinian families, 790 people of whom 118 had the disease. The heritability of liability was estimated at 0.09 (95 % interval 0.00 to 0.31) in people born before 1946 and 0.82 (0.68 to 0.93) in those born later. Twin-based estimates quoted in the same paper run from about 25 % in Finland and France to about 75 % in the United Kingdom. The families were chosen because they had many cases, so the values cannot be carried over to other populations, but the lesson is general. The authors also note that a low heritability would not show that genes play no causal part.
+Multiple sclerosis shows how strongly the number depends on the setting. A study published in 2023 by Nova and colleagues analysed 24 extended Sardinian families, 790 people of whom 118 had the disease. The heritability of liability was estimated at 0.09 (95 % interval 0.00 to 0.31) in people born before 1946 and 0.82 (0.68 to 0.93) in those born later. Twin-based estimates quoted in the same paper run from about 25 % in Finland and France to about 75 % in the United Kingdom. The families were found through affected members in one province. The model corrects for that, but the values cannot be carried over to other populations, but the lesson is general. The authors also note that a low heritability would not show that genes play no causal part.
 
 ## From association to cause
 

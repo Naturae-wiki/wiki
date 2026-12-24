@@ -1,6 +1,7 @@
-Sources opened: Wikipedia "Positive and negative predictive values" (WebFetch, formulas not visible in the extract, so derived here); Brownstein & Chen 2021 full text (CC BY 4.0).
-All table values computed by script; PPV 66.7 % at 10 % and 88.5 % at 30 % for Se 0.90, Sp 0.95 agree with Brownstein & Chen.
-NOTE: that paper calls 1-PPV the "false positive rate"; the page deliberately does not and warns about it.
-Test and 10,000 people invented (same Se/Sp as the sensitivity page). Second-test value 0.77 assumes conditional independence, stated.
-Bowel cancer table: invented figures, written from memory of a common teaching example (not seen in a source here), arithmetic rechecked.
-Likelihood ratio is defined here because no outline page covers it.
+FINAL (independent check).
+Corrected: the bowel cancer table (2030 people, 30 / 20 / 180) was called "invented"; it is the worked example of the cited Wikipedia article, and is now presented as a widely used teaching example.
+Opened: Wikipedia "Positive and negative predictive values" (that example, dependence on prevalence, case-control limitation); Brownstein & Chen 2021 full text (PPV 66.7 % at 10 % and 88.5 % at 30 % for Se 0.90, Sp 0.95; specificity counts more than sensitivity; second test). Title, authors, CC BY 4.0 confirmed.
+Recomputed: every value in both tables, the likelihood ratios, turning point 5.3 %, second-test 0.77, sensitivity against specificity (0.167 and 0.476). Figure checked.
+That paper calls 1-PPV the "false positive rate"; the page deliberately warns against this.
+The 10 000-person test is invented; the second-test value assumes conditional independence, as stated.
+No source opened: spectrum effect on Se and Sp (undisputed).

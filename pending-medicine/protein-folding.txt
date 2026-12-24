@@ -1,4 +1,7 @@
-Sources: Wikipedia Protein folding; Sorokina, Mushegian, Koonin 2022 (CC BY). PubMed abstracts used but not open, so not in references: Jackson & Fersht 1991 (doi 10.1021/bi00107a010: CI2 7.03 kcal/mol, dCp 0.789 kcal/mol/K); Kubelka 2003 (10.1016/s0022-2836(03)00519-9: villin 4.3 us at 300 K); Kubelka 2004 (10.1016/j.sbi.2004.01.013: N/100 us limit). Ikeguchi 2014 (PMC4030977, abstract): non-native intermediates.
-Derived and recomputed by script: Levinthal numbers, Gibbs-Helmholtz curve and its zeros, unfolded fraction, mean-field minima and barrier (0.0359 kT per residue at J = 5), 2.5 kT for villin.
-Assumed: Tm = 350 K and dHm = 280 kJ/mol are an invented example (flagged in the text). The mean-field model is a teaching model built for this page, not taken from a source; please check its framing.
-Not checked in an opened source: age of the universe 4e17 s, cold unfolding being seen mainly in destabilised proteins, "a few hydrogen bonds", the statement that the mean-field barrier grows too fast with length.
+Independent check. Opened: Sorokina 2022 (PMC8745595: Anfinsen, marginal stability, chaperones, dissenting view); title and authors confirmed. Abstract of Temussi 2024 (PMID 39801016): cold unfolding above 0 C is unusual but occurs in natural yeast frataxin.
+Corrected: at 298 K dH = 108 and T dS = 80 kJ/mol (the page had 109 and 81; dG = 28 was right); cold unfolding is now said of weakened or unusually unstable proteins.
+Recomputed independently: 3^300, P_U = 7.0e-6, zeros 205.7 and 350 K, peak 31.4 kJ/mol at 274.7 K, barrier 0.0359 kT at J = 5, villin ln 12. Figure agrees.
+Assumed: Tm = 350 K and dHm = 280 kJ/mol are invented and flagged. The mean-field model is a teaching model made for this page; please check its framing.
+Not re-opened: the abstracts used by the writer for CI2 (Jackson and Fersht 1991) and villin (Kubelka 2003, 2004), and Wikipedia "Protein folding".
+Not verified: age of the universe, "a few hydrogen bonds", the model's barrier growing too fast with length.
+Licences of all listed journal papers confirmed in PMC (CC BY).

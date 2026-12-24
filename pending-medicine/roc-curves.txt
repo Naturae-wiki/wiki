@@ -1,4 +1,6 @@
-Sources opened: Wikipedia ROC (WebFetch, formulas not visible in the extract); Colak et al. 2012 full text (CC BY 3.0), eqs 1-10. Also read, not listed because CC BY 2.0 is not in the schema: pROC paper, PMC3068975.
-Derived and checked numerically: AUC = P(X1>X0) (integral 0.92135 = Phi(sqrt 2)), slope = f1/f0, Youden at c = 1 (J 0.683), cost optimum c = 2.10 (grid search agrees), Se 0.461, FPR 0.018; PPV 5.1 % at p = 1 %. Ten-person AUC 0.78 by trapezoids and by pairs.
-Invented: ten values, cost ratios. Marker is that of the sensitivity page.
-Slope formula and cost formula are derived, not found in the listed sources. "Cut-off tuned on the same data does worse" is argued, not sourced.
+Independent check. Colak 2012 full text opened (CC BY 3.0 confirmed): definition of the curve, binormal and empirical methods. Its displayed equations are only partly readable in the extract, so the equation numbers in the reference note were not confirmed. Wikipedia ROC article was read by the writer, not reopened.
+Recomputed: AUC 0.921 and 0.760; ten-person curve 0.78 by strips and by 19.5/25 pairs; Youden 0.683 at c = 1; cost optimum c = 2.10 with Se 0.46 and FPR 0.018; predictive value 5 % at 1 % prevalence. All derivations followed line by line: correct.
+No error found; text unchanged.
+Invented and labelled so: the ten values, the cost ratios.
+Not sourced, but derived or standard: slope and cost formulas, optimism of a cut-off tuned on the same data, spectrum bias in ROC curves.
+Figure checked: points, areas and staircase agree with the text.

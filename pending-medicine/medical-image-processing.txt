@@ -1,4 +1,6 @@
-Sources opened: Taha & Hanbury 2015 (metrics; its sentence that Jaccard is always larger than Dice is a slip: the formulas give Dice >= Jaccard); Darzi & Bocklitz 2024 (registration); Bouchareb 2024 (iterative reconstruction and noise).
-Computed by script: 2x2 reconstruction and null image; filter noise factor 0.282 (discrete kernel 0.28212, integral 0.28209); error 15.9 % and 0.02 %; grid TP 67, FP 22, FN 22; Dice 0.92 and 0.68; registration 9.98 degrees, residual 0.03 mm; mutual information 1 and 0 bits.
-All examples are invented toy data with independent Gaussian noise, not patient images.
-Not traced to an opened source: Otsu's method (derived here in full) and the behaviour of the median filter are textbook knowledge.
+FINAL (independent check). No errors found.
+Opened: Taha & Hanbury 2015 (Dice, Jaccard, volumetric similarity); Darzi & Bocklitz 2024 (rigid, affine, non-linear; mutual information); Bouchareb 2024 (iterative methods control noise better than filtered back-projection). Titles and authors confirmed. All listed papers: CC BY 4.0 confirmed in PMC.
+Recomputed: 2x2 reconstruction and its null image; noise factor 0.28; error 15.9 % and 0.02 %; Dice 0.75 and Jaccard 0.60 from 67/22/22; sphere Dice 0.92 and 0.68; registration 9.98 degrees, residual 0.025 mm; mutual information 1 and 0 bits; Otsu decomposition. Figure checked.
+Taha & Hanbury write that Jaccard is always larger than Dice (noted by the writer); their formulas give the opposite, as on the page.
+All examples are invented data with independent Gaussian noise, not patient images.
+No source opened: Otsu's method (derived in full on the page), median filter behaviour.

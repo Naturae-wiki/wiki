@@ -68,7 +68,7 @@ so $\Phi = 2\pi D a n$. *Dimensions:* $(\mathrm{m^2/s})(\mathrm{m})(\mathrm{m^{-
 
 A potassium ion has a radius of $0.133\unit{nm}$ and a sodium ion $0.095\unit{nm}$, yet potassium channels admit the first and exclude the second. Size alone would do the opposite. The explanation lies in water. Both ions are surrounded by water molecules whose oxygen atoms point at them, and leaving that shell costs a great deal of energy.
 
-The narrowest part of the pore, the **selectivity filter**, is only about $1.2\unit{nm}$ long. The backbone of a short sequence, glycine–tyrosine–glycine in most potassium channels, lines it with carbonyl oxygen atoms. They sit where the oxygens of a potassium ion's water shell would be, so potassium exchanges water for protein at almost no net cost. Sodium is too small to touch all the oxygens at once. It would lose its water and gain too little in return.
+The narrowest part of the pore, the **selectivity filter**, is only about $1.2\unit{nm}$ long. The backbone of a short sequence, glycine–tyrosine–glycine in most potassium channels, lines it with carbonyl oxygen atoms. They sit where the oxygens of a potassium ion's water shell would be, so potassium exchanges water for protein at almost no net cost. Sodium is too small to touch all the oxygens at once. It would lose its water and gain too little in return. This picture of an exact fit is a simplification: simulations show that the filter fluctuates by more than the difference between the two radii, and that the electrical character of the carbonyl groups themselves favours potassium.
 
 A modest energy difference is enough. If sodium pays $\Delta\Delta G$ more than potassium, its chance of entering is lower by $e^{-\Delta\Delta G/k_\text{B}T}$, and a discrimination of $1000$ to $1$ requires
 
@@ -104,7 +104,7 @@ $$
 \Delta V = \frac{2\ln 9\;k_\text{B}T}{z_ge} = \frac{113\unit{mV}}{z_g} \quad (298\unit{K}).
 $$
 
-A single elementary charge would need more than the whole physiological range. Measurements on the Shaker potassium channel found $z_g \approx 13$. At very negative voltages this means $e$-fold growth in only $2.0\unit{mV}$, a tenfold rise in $4.6\unit{mV}$. Moving 13 charges through $100\unit{mV}$ releases $1.3\unit{eV}$, about $51\,k_\text{B}T$, which is why a small voltage can switch a large protein.
+A single elementary charge would need about the whole physiological range. Measurements on the Shaker potassium channel found $z_g \approx 13$. At very negative voltages this means $e$-fold growth in only $2.0\unit{mV}$, a tenfold rise in $4.6\unit{mV}$. Moving 13 charges through $100\unit{mV}$ releases $1.3\unit{eV}$, about $51\,k_\text{B}T$, which is why a small voltage can switch a large protein.
 
 ![Left, a voltage-gated potassium channel closed and open: when the inside is negative the charged helix sits low and the gate at the inner end is shut; when the inside becomes less negative the helix moves outwards, the gate opens and potassium ions pass in single file through the narrow filter near the outer end. Right, computed two-state open probability against voltage relative to the midpoint for gating charges 1, 4 and 13: the larger the charge, the steeper the switch](../../../figures/biophysics/biophysics/channel-gating.svg)
 
