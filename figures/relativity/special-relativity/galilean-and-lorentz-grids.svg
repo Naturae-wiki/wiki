@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 352" width="660" height="352" font-family="DejaVu Sans, Verdana, sans-serif" font-size="13" fill="#2b2724">
+<g fill="none" stroke="#2F5D7C"><path d="M52.0 157.8L108.9 44.0M123.1 300.0L251.1 44.0M194.2 300.0L308.0 72.4M265.3 300.0L308.0 214.7"/><path d="M52.0 300.0L180.0 44.0" stroke-width="2.6"/></g>
+<g fill="none" stroke="#8C3B2E" stroke-dasharray="6 4"><path d="M52.0 228.9L308.0 228.9M52.0 157.8L308.0 157.8M52.0 86.7L308.0 86.7"/><path d="M52.0 300.0L308.0 300.0" stroke-width="2.6"/></g>
+<path d="M52 36V300H316" fill="none" stroke="#2b2724"/>
+<path d="M123.1 300v5M52 228.9h-5M194.2 300v5M52 157.8h-5M265.3 300v5M52 86.7h-5" stroke="#2b2724"/>
+<path d="M52.0 300.0L308.0 44.0" stroke="#B07A2A" stroke-width="4"/>
+<circle cx="194.2" cy="157.8" r="5.5" fill="#2b2724"/>
+<rect x="203.2" y="157.8" width="98" height="18" fill="#fff"/>
+<text x="207.2" y="171.8"><tspan font-style="italic">x′</tspan> = 1, <tspan font-style="italic">ct′</tspan> = 2</text>
+<g text-anchor="middle"><text x="180.0" y="20" font-size="15">Galilei: light at c/2 in S′</text>
+<text x="123.1" y="319">1</text>
+<text x="39" y="233.9">1</text>
+<text x="194.2" y="319">2</text>
+<text x="39" y="162.8">2</text>
+<text x="265.3" y="319">3</text>
+<text x="39" y="91.7">3</text>
+<text x="180.0" y="340">position x in S</text>
+<text transform="translate(22 172.0) rotate(-90)">time ct in S</text></g>
+<g fill="none" stroke="#2F5D7C"><path d="M380.0 53.7L384.8 44.0M380.0 176.8L446.4 44.0M441.6 300.0L569.6 44.0M503.2 300.0L631.2 44.0M564.8 300.0L636.0 157.5M626.3 300.0L636.0 280.7"/><path d="M380.0 300.0L508.0 44.0" stroke-width="2.6"/></g>
+<g fill="none" stroke="#8C3B2E" stroke-dasharray="6 4"><path d="M626.3 300.0L636.0 295.2M503.2 300.0L636.0 233.6M380.0 238.4L636.0 110.4M380.0 176.8L636.0 48.8M380.0 115.2L522.5 44.0M380.0 53.7L399.3 44.0"/><path d="M380.0 300.0L636.0 172.0" stroke-width="2.6"/></g>
+<path d="M380 36V300H644" fill="none" stroke="#2b2724"/>
+<path d="M451.1 300v5M380 228.9h-5M522.2 300v5M380 157.8h-5M593.3 300v5M380 86.7h-5" stroke="#2b2724"/>
+<path d="M380.0 300.0L636.0 44.0" stroke="#B07A2A" stroke-width="4"/>
+<circle cx="503.2" cy="176.8" r="5.5" fill="#2b2724"/>
+<rect x="512.2" y="176.8" width="98" height="18" fill="#fff"/>
+<text x="516.2" y="190.8"><tspan font-style="italic">x′</tspan> = 1, <tspan font-style="italic">ct′</tspan> = 1</text>
+<g text-anchor="middle"><text x="508.0" y="20" font-size="15">Lorentz: light at c in S′</text>
+<text x="451.1" y="319">1</text>
+<text x="367" y="233.9">1</text>
+<text x="522.2" y="319">2</text>
+<text x="367" y="162.8">2</text>
+<text x="593.3" y="319">3</text>
+<text x="367" y="91.7">3</text>
+<text x="508.0" y="340">position x in S</text>
+<text transform="translate(350 172.0) rotate(-90)">time ct in S</text></g>
+</svg>
