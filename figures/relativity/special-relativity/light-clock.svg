@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" width="720" height="320" font-family="sans-serif">
+<defs><marker id="h" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8C3B2E"/></marker></defs>
+<line x1="34.0" y1="70.0" x2="126.0" y2="70.0" stroke="#2b2724" stroke-width="4"/>
+<line x1="34.0" y1="230.0" x2="126.0" y2="230.0" stroke="#2b2724" stroke-width="4"/>
+<line x1="74.0" y1="226.0" x2="74.0" y2="76.0" stroke="#8C3B2E" stroke-width="2" marker-end="url(#h)"/>
+<line x1="86.0" y1="74.0" x2="86.0" y2="224.0" stroke="#8C3B2E" stroke-width="2" marker-end="url(#h)"/>
+<text x="80.0" y="32.0" fill="#2b2724" font-size="13" text-anchor="middle">at rest</text>
+<text x="66.0" y="155.0" fill="#2b2724" font-size="14" text-anchor="end" font-style="italic">L</text>
+<text x="80.0" y="262.0" fill="#8C3B2E" font-size="13" text-anchor="middle">time 2L/c</text>
+<line x1="156.0" y1="70.0" x2="224.0" y2="70.0" stroke="#b9b2aa" stroke-width="4" stroke-dasharray="4 3"/>
+<line x1="156.0" y1="230.0" x2="224.0" y2="230.0" stroke="#b9b2aa" stroke-width="4" stroke-dasharray="4 3"/>
+<line x1="336.0" y1="70.0" x2="404.0" y2="70.0" stroke="#b9b2aa" stroke-width="4" stroke-dasharray="4 3"/>
+<line x1="336.0" y1="230.0" x2="404.0" y2="230.0" stroke="#b9b2aa" stroke-width="4" stroke-dasharray="4 3"/>
+<line x1="246.0" y1="70.0" x2="314.0" y2="70.0" stroke="#2b2724" stroke-width="4"/>
+<line x1="246.0" y1="230.0" x2="314.0" y2="230.0" stroke="#2b2724" stroke-width="4"/>
+<line x1="190.0" y1="230.0" x2="277.0" y2="73.0" stroke="#8C3B2E" stroke-width="2" marker-end="url(#h)"/>
+<line x1="280.0" y1="70.0" x2="367.0" y2="227.0" stroke="#8C3B2E" stroke-width="2" marker-end="url(#h)"/>
+<line x1="280.0" y1="70.0" x2="280.0" y2="230.0" stroke="#2b2724" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="280.0" y="32.0" fill="#2b2724" font-size="13" text-anchor="middle">moving at speed v →</text>
+<text x="286.0" y="160.0" fill="#2b2724" font-size="14" text-anchor="start" font-style="italic">L</text>
+<text x="215.0" y="150.0" fill="#8C3B2E" font-size="13" text-anchor="end" font-style="italic">ct/2</text>
+<line x1="190.0" y1="250.0" x2="280.0" y2="250.0" stroke="#2F5D7C" stroke-width="1.4"/>
+<line x1="190.0" y1="245.0" x2="190.0" y2="255.0" stroke="#2F5D7C" stroke-width="1.4"/>
+<line x1="280.0" y1="245.0" x2="280.0" y2="255.0" stroke="#2F5D7C" stroke-width="1.4"/>
+<text x="235.0" y="268.0" fill="#2F5D7C" font-size="13" text-anchor="middle" font-style="italic">vt/2</text>
+<text x="280.0" y="292.0" fill="#8C3B2E" font-size="13" text-anchor="middle">time t = 2L / (c √(1 − v²/c²))</text>
+<line x1="470.0" y1="270.0" x2="698.0" y2="270.0" stroke="#2b2724" stroke-width="1.6"/>
+<line x1="470.0" y1="270.0" x2="470.0" y2="32.0" stroke="#2b2724" stroke-width="1.6"/>
+<line x1="470.0" y1="270.0" x2="470.0" y2="275.0" stroke="#2b2724" stroke-width="1.6"/>
+<text x="470.0" y="289.0" fill="#2b2724" font-size="12" text-anchor="middle">0</text>
+<line x1="580.0" y1="270.0" x2="580.0" y2="275.0" stroke="#2b2724" stroke-width="1.6"/>
+<text x="580.0" y="289.0" fill="#2b2724" font-size="12" text-anchor="middle">0.5</text>
+<line x1="690.0" y1="270.0" x2="690.0" y2="275.0" stroke="#2b2724" stroke-width="1.6"/>
+<text x="690.0" y="289.0" fill="#2b2724" font-size="12" text-anchor="middle">1</text>
+<line x1="465.0" y1="270.0" x2="470.0" y2="270.0" stroke="#2b2724" stroke-width="1.6"/>
+<text x="461.0" y="274.0" fill="#2b2724" font-size="12" text-anchor="end">1</text>
+<line x1="465.0" y1="186.4" x2="470.0" y2="186.4" stroke="#2b2724" stroke-width="1.6"/>
+<text x="461.0" y="190.4" fill="#2b2724" font-size="12" text-anchor="end">5</text>
+<line x1="465.0" y1="81.8" x2="470.0" y2="81.8" stroke="#2b2724" stroke-width="1.6"/>
+<text x="461.0" y="85.8" fill="#2b2724" font-size="12" text-anchor="end">10</text>
+<text x="580.0" y="308.0" fill="#2b2724" font-size="13" text-anchor="middle" font-style="italic">v / c</text>
+<text x="440.0" y="70.0" fill="#2b2724" font-size="15" text-anchor="end" font-style="italic">γ</text>
+<line x1="690.0" y1="270.0" x2="690.0" y2="40.0" stroke="#2b2724" stroke-width="1" stroke-dasharray="2 4"/>
+<polyline points="470.0,270.0 481.0,270.0 492.0,269.9 503.0,269.8 514.0,269.6 525.0,269.3 536.0,269.0 547.0,268.6 558.0,268.1 569.0,267.5 580.0,266.8 591.0,265.9 602.0,264.8 613.0,263.4 624.0,261.6 635.0,259.3 646.0,256.1 648.2,255.3 650.4,254.4 652.6,253.4 654.8,252.4 657.0,251.2 659.2,249.9 661.4,248.5 663.6,246.9 665.8,245.1 668.0,242.9 670.2,240.5 672.4,237.6 674.6,234.0 676.8,229.6 679.0,223.9 679.4,222.6 679.9,221.2 680.3,219.6 680.8,218.0 681.2,216.2 681.6,214.3 682.1,212.3 682.5,210.0 683.0,207.6 683.4,204.9 683.8,201.9 684.3,198.6 684.7,194.9 685.2,190.7 685.6,185.8 686.0,180.2 686.5,173.6 686.9,165.5 687.4,155.5 687.8,142.7 688.2,125.3 688.7,99.7 689.1,56.9" fill="none" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="685.6" cy="185.8" r="4.5" fill="#B07A2A"/>
+<text x="675.6" y="189.8" fill="#B07A2A" font-size="12" text-anchor="end">0.98 c: γ = 5.0</text>
+<rect x="684.4" y="77.1" width="9" height="9" fill="#B07A2A"/>
+<text x="678.9" y="85.6" fill="#B07A2A" font-size="12" text-anchor="end">0.995 c: γ = 10.0</text>
+</svg>
