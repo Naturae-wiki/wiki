@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 312" width="660" height="312" font-family="DejaVu Sans, Verdana, sans-serif" font-size="13" fill="#2b2724">
+<rect x="44" y="62" width="196" height="208" fill="#2F5D7C" fill-opacity="0.16"/>
+<path d="M44 44V270H240V44M44 62H240" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="66" y="138" width="84" height="50" fill="#2F5D7C" fill-opacity="0.3" stroke="#2F5D7C" stroke-width="1.5"/>
+<path d="M90 94V130" stroke="#2b2724" stroke-width="2.5"/><path d="M90 138l-5 -10h10z" fill="#2b2724"/>
+<path d="M90 262V196" stroke="#2b2724" stroke-width="2.5"/><path d="M90 188l-5 10h10z" fill="#2b2724"/>
+<path d="M126 148V170" stroke="#8C3B2E" stroke-width="2.5"/><path d="M126 178l-5 -10h10z" fill="#8C3B2E"/>
+<text x="99" y="110">push from above</text>
+<text x="99" y="126">p(z + dz) A</text>
+<text x="156" y="160" fill="#8C3B2E">weight</text>
+<text x="156" y="177" fill="#8C3B2E">ρ g A dz</text>
+<text x="99" y="226">push from below</text>
+<text x="99" y="242">p(z) A</text>
+<path d="M24 270V78" stroke="#2b2724" stroke-width="1.2"/><path d="M24 70l-5 10h10z" fill="#2b2724"/>
+<text x="12" y="80">z</text>
+<text x="142" y="26" text-anchor="middle" font-size="15">Forces on a slab at rest</text>
+<path d="M300 62M300 62H340L340 242L396 242L362 62H458L424 242L466 242L506 62H536L496 242V270.0H300Z" fill="#2F5D7C" fill-opacity="0.16"/>
+<path d="M300 44V270.0H496V242L540.0 44M340 44V242H396L358.6 44M461.4 44L424 242H466L510.0 44" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M300 62H340" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M362 62H458" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M506 62H536" stroke="#2b2724" stroke-width="1.5"/>
+<text x="556" y="60">h = 0 m</text>
+<text x="556" y="77">101.3 kPa</text>
+<path d="M300.0 162H340.0M380.9 162H439.1M483.8 162H513.8" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="556" y="160">h = 5 m</text>
+<text x="556" y="177">150.4 kPa</text>
+<path d="M300.0 262H496.0" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="556" y="260">h = 10 m</text>
+<text x="556" y="277">199.4 kPa</text>
+<text x="430" y="26" text-anchor="middle" font-size="15">Same depth, same pressure</text>
+</svg>

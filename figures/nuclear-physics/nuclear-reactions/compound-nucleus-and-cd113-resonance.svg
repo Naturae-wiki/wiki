@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" width="720" height="340" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<defs>
+<marker id="a0" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#8C3B2E"/></marker>
+<marker id="a1" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#2F5D7C"/></marker>
+<marker id="a2" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#5B7F3A"/></marker>
+</defs>
+<g fill="none" stroke="#2b2724"><path d="M150 285h90" stroke-width="2.5"/><path d="M150 68.0h90" stroke-width="2.5"/>
+<path d="M150 274.3h90" stroke-opacity="0.45"/><path d="M150 265.5h90" stroke-opacity="0.45"/><path d="M150 260.0h90" stroke-opacity="0.45"/><path d="M150 255.7h90" stroke-opacity="0.45"/><path d="M150 252.4h90" stroke-opacity="0.45"/><path d="M150 250.3h90" stroke-opacity="0.45"/><path d="M150 248.4h90" stroke-opacity="0.45"/>
+<rect x="150" y="76.7" width="90" height="169.3" fill="#2b2724" fill-opacity="0.09" stroke="none"/></g>
+<path d="M8 201.3h52" stroke="#8C3B2E" stroke-width="2"/>
+<path d="M34 201.3V68.0H147" fill="none" stroke="#8C3B2E" stroke-width="1.6" marker-end="url(#a0)"/>
+<text x="34" y="217.3" text-anchor="middle" font-size="11" fill="#8C3B2E">p + ⁶³Cu</text><text x="34" y="231.3" text-anchor="middle" font-size="11">7.71</text>
+<path d="M66 242.0h52" stroke="#2F5D7C" stroke-width="2"/>
+<path d="M92 242.0V68.0H147" fill="none" stroke="#2F5D7C" stroke-width="1.6" marker-end="url(#a1)" stroke-dasharray="6 3"/>
+<text x="92" y="258.0" text-anchor="middle" font-size="11" fill="#2F5D7C">α + ⁶⁰Ni</text><text x="92" y="272.0" text-anchor="middle" font-size="11">3.96</text>
+<path d="M243 68.0L281 156.3" stroke="#5B7F3A" stroke-width="1.6" marker-end="url(#a2)"/>
+<path d="M284 156.3h50" stroke="#5B7F3A" stroke-width="2"/>
+<text x="284" y="170.3" font-size="11" fill="#5B7F3A">⁶³Zn + n</text><text x="284" y="183.3" font-size="11">11.86</text>
+<path d="M243 68.0L281 83.4" stroke="#5B7F3A" stroke-width="1.6" marker-end="url(#a2)"/>
+<path d="M284 83.4h50" stroke="#5B7F3A" stroke-width="2"/>
+<text x="284" y="97.4" font-size="11" fill="#5B7F3A">⁶²Cu + n + p</text><text x="284" y="110.4" font-size="11">18.58</text>
+<path d="M284 57.3h50" stroke="#5B7F3A" stroke-width="2"/>
+<text x="284" y="39.3" font-size="11" fill="#5B7F3A">⁶²Zn + 2n</text><text x="284" y="52.3" font-size="11">20.98</text>
+<text x="195" y="302" text-anchor="middle">⁶⁴Zn ground state, 0</text><text x="195" y="60.0" text-anchor="middle">⁶⁴Zn*, 20</text><text x="195" y="165.6" text-anchor="middle" font-size="11">dense levels</text><text x="8" y="16">energy above the ⁶⁴Zn ground state, MeV</text><text x="195" y="332" text-anchor="middle">two entrances, common exits</text>
+<path d="M440 30V285H702" fill="none" stroke="#2b2724"/>
+<path d="M440.0 285v5M505.5 285v5M571.0 285v5M636.5 285v5M702.0 285v5M440 285.0h-5M440 221.2h-5M440 157.5h-5M440 93.8h-5M440 30.0h-5" stroke="#2b2724"/>
+<text x="440.0" y="303" text-anchor="middle">0.001</text>
+<text x="505.5" y="303" text-anchor="middle">0.01</text>
+<text x="571.0" y="303" text-anchor="middle">0.1</text>
+<text x="636.5" y="303" text-anchor="middle">1</text>
+<text x="702.0" y="303" text-anchor="middle">10</text>
+<text x="431" y="289.0" text-anchor="end">10</text>
+<text x="431" y="225.2" text-anchor="end">10²</text>
+<text x="431" y="161.5" text-anchor="end">10³</text>
+<text x="431" y="97.8" text-anchor="end">10⁴</text>
+<text x="431" y="34.0" text-anchor="end">10⁵</text>
+<polyline points="440.0,37.0 441.6,37.8 443.3,38.6 444.9,39.4 446.6,40.2 448.2,40.9 449.8,41.7 451.5,42.5 453.1,43.3 454.7,44.0 456.4,44.8 458.0,45.6 459.6,46.3 461.3,47.1 462.9,47.8 464.6,48.6 466.2,49.4 467.8,50.1 469.5,50.9 471.1,51.6 472.8,52.4 474.4,53.1 476.0,53.8 477.7,54.6 479.3,55.3 480.9,56.0 482.6,56.8 484.2,57.5 485.9,58.2 487.5,58.9 489.1,59.6 490.8,60.3 492.4,61.0 494.0,61.7 495.7,62.4 497.3,63.1 498.9,63.7 500.6,64.4 502.2,65.0 503.9,65.7 505.5,66.3 507.1,66.9 508.8,67.5 510.4,68.1 512.0,68.7 513.7,69.3 515.3,69.9 517.0,70.4 518.6,70.9 520.2,71.4 521.9,71.9 523.5,72.4 525.1,72.9 526.8,73.3 528.4,73.7 530.1,74.1 531.7,74.4 533.3,74.7 535.0,75.0 536.6,75.3 538.2,75.5 539.9,75.7 541.5,75.8 543.2,75.9 544.8,75.9 546.4,75.9 548.1,75.8 549.7,75.7 551.4,75.5 553.0,75.2 554.6,74.8 556.3,74.4 557.9,73.8 559.5,73.1 561.2,72.3 562.8,71.4 564.5,70.4 566.1,69.1 567.7,67.8 569.4,66.2 571.0,64.4 572.6,62.4 574.3,60.2 575.9,57.7 577.5,55.1 579.2,52.3 580.8,49.4 582.5,46.7 584.1,44.4 585.7,43.0 587.4,42.9 589.0,44.7 590.6,48.3 592.3,53.6 593.9,60.2 595.6,67.4 597.2,75.0 598.8,82.7 600.5,90.2 602.1,97.6 603.8,104.7 605.4,111.7 607.0,118.4 608.7,124.9 610.3,131.2 611.9,137.3 613.6,143.2 615.2,149.0 616.9,154.7 618.5,160.2 620.1,165.6 621.8,170.9 623.4,176.1 625.0,181.3 626.7,186.3 628.3,191.3 630.0,196.2 631.6,201.0 633.2,205.8 634.9,210.5 636.5,215.2 638.1,219.8 639.8,224.4 641.4,229.0 643.0,233.5 644.7,238.0 646.3,242.4 648.0,246.9 649.6,251.2 651.2,255.6 652.9,260.0 654.5,264.3 656.1,268.6 657.8,272.9 659.4,277.1 661.1,281.4" fill="none" stroke="#2F5D7C" stroke-width="2"/>
+<path d="M440.0 37.0L702.0 164.5" stroke="#8C3B2E" stroke-dasharray="6 4"/>
+<circle cx="531.9" cy="74.5" r="4" fill="#2b2724"/><path d="M587.4 42.9V285" stroke="#2b2724" stroke-dasharray="2 3"/>
+<text x="503.9" y="100.5" text-anchor="middle">thermal</text><text x="581.4" y="245" text-anchor="end">0.178 eV</text><text x="619.5" y="119.1" fill="#2F5D7C">Breit-Wigner</text><text x="661.4" y="175.6" fill="#8C3B2E">1/v law</text><text x="571" y="326" text-anchor="middle">neutron energy, eV</text><text x="396" y="16">capture cross section of ¹¹³Cd, barn</text>
+</svg>

@@ -9,6 +9,7 @@ Pages are written in our own words. An open source is listed in a page's `refere
 | B. Crowell, *Light and Matter* and *Simple Nature* | CC BY-SA 3.0 | LaTeX sources on GitHub (`horvatha/lm`, mirror `npettiaux/lightandmatter`) | introductory mechanics, waves, thermodynamics, E&M, optics, modern physics |
 | OpenStax, *Physics* (Urone, Hinrichs, 2020) | CC BY 4.0 | CNXML on GitHub (`openstax/osbooks-physics`) | introductory physics, algebra-based |
 | OpenStax, *Chemistry 2e* (Flowers, Theopold, Langley, Robinson), **revision of 4 February 2026 only** ([commit 32c7196](https://github.com/openstax/osbooks-chemistry-bundle/tree/32c719622fbb7a0ca729cd645c1df4cf4e7d5b3a)) | CC BY 4.0 | CNXML on GitHub (`openstax/osbooks-chemistry-bundle` at that commit) | general chemistry, with data tables. Later revisions are CC BY-NC-SA and not usable; always link the commit |
+| OpenStax, *Biology 2e* and *Concepts of Biology*, **revision of 3 February 2026 only** ([commit d2779c2](https://github.com/openstax/osbooks-biology-bundle/tree/d2779c2edfb435e75047325434fe2fe93d5aa120)) | CC BY 4.0 | CNXML on GitHub (`openstax/osbooks-biology-bundle` at that commit) | general biology. Later revisions are CC BY-NC-SA and not usable; always link the commit |
 | Wikipedia / Wikibooks | CC BY-SA 4.0 | wikitext dumps | everything; check each article |
 | H. Gray, *Anatomy of the Human Body* (20th ed., 1918) | public domain | Wikisource | gross anatomy (old terms: map them to *Terminologia Anatomica*) |
 | CDC, *Principles of Epidemiology in Public Health Practice* (3rd ed.) | public domain (US government work) | HTML on cdc.gov | measures of frequency and association, study designs, surveillance, outbreak investigation |
@@ -37,7 +38,7 @@ Free to read does not mean free to reuse. Do not list or ingest:
 - OpenStax *University Physics* and *College Physics* (now CC BY-NC-SA; *University Physics* also forbids use in LLM training or ingestion without permission);
 - LibreTexts pages marked NC, MIT OpenCourseWare (CC BY-NC-SA), Likharev (CC BY-NC-SA);
 - Tong's Cambridge notes ("no alterations, no monetary profit"), the Feynman Lectures (read online only), Motion Mountain (NC-ND);
-- OpenStax *Anatomy and Physiology 2e*, *Microbiology* and *Biology 2e* (now CC BY-NC-SA), and *Pharmacology for Nurses* (also forbids use in LLM training or ingestion without permission);
+- OpenStax *Anatomy and Physiology 2e*, *Microbiology* and current revisions of *Biology 2e* (now CC BY-NC-SA), and *Pharmacology for Nurses* (also forbids use in LLM training or ingestion without permission);
 - StatPearls on NCBI Bookshelf (CC BY-NC-ND), WHO publications (CC BY-NC-SA 3.0 IGO), the MSD/Merck Manuals and UpToDate (all rights reserved);
 - arXiv papers with the default arXiv licence (only CC BY, CC BY-SA or CC0 papers are reusable).
 

@@ -1,0 +1,82 @@
+area: developmental-biology
+title: "Developmental biology"
+sections:
+  - id: developmental-biology/early-development
+    title: "Early development"
+    pages:
+      - id: developmental-biology/early-development/gametogenesis
+        title: "Gametogenesis"
+        summary: "How sperm and eggs are made by meiosis, why the two processes differ so much, and how animals set germ cells apart."
+        prerequisites: [cell-biology/cell-division/meiosis]
+      - id: developmental-biology/early-development/fertilisation
+        title: "Fertilisation"
+        summary: "The meeting and fusion of sperm and egg, the blocks to entry of a second sperm, and the activation of the egg."
+        prerequisites: [developmental-biology/early-development/gametogenesis]
+      - id: developmental-biology/early-development/cleavage-and-blastula
+        title: "Cleavage and blastula"
+        summary: "Rapid divisions without growth that turn the egg into many cells, the patterns set by yolk, and the first cavities."
+        prerequisites: [developmental-biology/early-development/fertilisation, cell-biology/cell-division/mitosis]
+      - id: developmental-biology/early-development/gastrulation
+        title: "Gastrulation"
+        summary: "The movements that turn a ball or sheet of cells into layers: ectoderm, mesoderm and endoderm, and what each becomes."
+        prerequisites: [developmental-biology/early-development/cleavage-and-blastula, cell-biology/cells-in-tissues/cell-adhesion-and-junctions]
+      - id: developmental-biology/early-development/neurulation
+        title: "Neurulation"
+        summary: "The folding of the ectoderm into the neural tube, the role of the notochord, and the neural crest."
+        prerequisites: [developmental-biology/early-development/gastrulation]
+      - id: developmental-biology/early-development/extraembryonic-membranes
+        title: "Extraembryonic membranes"
+        summary: "Amnion, chorion, yolk sac and allantois: how the amniotic egg works and how mammals turned the same membranes into a placenta."
+        prerequisites: [developmental-biology/early-development/gastrulation]
+
+  - id: developmental-biology/patterning-and-differentiation
+    title: "Patterning and differentiation"
+    pages:
+      - id: developmental-biology/patterning-and-differentiation/cell-differentiation
+        title: "Cell differentiation"
+        summary: "How cells with the same genome become different: specification, determination, and the genes that keep a cell type stable."
+        prerequisites: [cell-biology/cell-division/cell-cycle, anatomy/tissues/tissue-types]
+      - id: developmental-biology/patterning-and-differentiation/embryonic-induction
+        title: "Embryonic induction"
+        summary: "Signals from one group of cells that decide the fate of another, from the Spemann organiser to eye development."
+        prerequisites: [developmental-biology/early-development/gastrulation, developmental-biology/patterning-and-differentiation/cell-differentiation]
+      - id: developmental-biology/patterning-and-differentiation/morphogen-gradients
+        title: "Morphogen gradients"
+        summary: "Molecules that tell cells their position by their concentration: the exponential profile, its length scale and its precision."
+        prerequisites: [developmental-biology/patterning-and-differentiation/cell-differentiation, differential-equations/partial-differential-equations/heat-equation]
+      - id: developmental-biology/patterning-and-differentiation/drosophila-segmentation
+        title: "Segmentation in Drosophila"
+        summary: "The cascade of maternal, gap, pair-rule and segment polarity genes that divides the fly embryo into segments."
+        prerequisites: [developmental-biology/patterning-and-differentiation/morphogen-gradients]
+      - id: developmental-biology/patterning-and-differentiation/hox-genes
+        title: "Hox genes"
+        summary: "Genes in ordered clusters that give each part of the body axis its identity, shared by flies, mice and humans."
+        prerequisites: [developmental-biology/patterning-and-differentiation/drosophila-segmentation]
+      - id: developmental-biology/patterning-and-differentiation/turing-patterns
+        title: "Turing patterns"
+        summary: "How two diffusing substances can turn a uniform state into spots or stripes: the instability condition and examples in animals."
+        prerequisites: [developmental-biology/patterning-and-differentiation/morphogen-gradients, differential-equations/ordinary-differential-equations/linear-systems-of-odes]
+
+  - id: developmental-biology/growth-and-form
+    title: "Growth and form"
+    pages:
+      - id: developmental-biology/growth-and-form/morphogenesis
+        title: "Morphogenesis"
+        summary: "The mechanics of shaping an embryo: cells that contract, slide, fold and sort themselves by adhesion."
+        prerequisites: [developmental-biology/early-development/gastrulation, cell-biology/trafficking-and-cytoskeleton/actin-filaments]
+      - id: developmental-biology/growth-and-form/limb-development
+        title: "Limb development"
+        summary: "How a bud grows into a limb with three axes, the signalling centres that pattern it, and the evolution of fins into limbs."
+        prerequisites: [developmental-biology/patterning-and-differentiation/morphogen-gradients, developmental-biology/patterning-and-differentiation/hox-genes]
+      - id: developmental-biology/growth-and-form/regeneration
+        title: "Regeneration"
+        summary: "How planarians, hydras and salamanders rebuild lost parts, and what limits it in mammals."
+        prerequisites: [developmental-biology/patterning-and-differentiation/cell-differentiation, developmental-biology/patterning-and-differentiation/morphogen-gradients]
+      - id: developmental-biology/growth-and-form/metamorphosis
+        title: "Metamorphosis"
+        summary: "The hormone-driven change of a larva into an adult in insects and amphibians."
+        prerequisites: [developmental-biology/patterning-and-differentiation/cell-differentiation, physiology/endocrine-physiology/hormone-signalling]
+      - id: developmental-biology/growth-and-form/evolutionary-developmental-biology
+        title: "Evolutionary developmental biology"
+        summary: "How changes in the switches of shared developmental genes make different bodies."
+        prerequisites: [developmental-biology/patterning-and-differentiation/hox-genes, evolutionary-biology/mechanisms-of-evolution/natural-selection]

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 300" width="660" height="300" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<text x="140" y="20" text-anchor="middle" font-weight="bold">Best settings (spin)</text>
+<path d="M140 195L255.0 195.0" stroke="#2F5D7C" stroke-width="2.2"/>
+<polygon points="259.0,195.0 247.0,191.0 247.0,199.0" fill="#2F5D7C"/>
+<text x="271.0" y="200.0" text-anchor="middle" font-size="14" font-weight="bold">a</text>
+<path d="M140 195L140.0 80.0" stroke="#2F5D7C" stroke-width="2.2"/>
+<polygon points="140.0,76.0 136.0,88.0 144.0,88.0" fill="#2F5D7C"/>
+<text x="140.0" y="69.0" text-anchor="middle" font-size="14" font-weight="bold">a′</text>
+<path d="M140 195L221.3 113.7" stroke="#8C3B2E" stroke-width="2.2" stroke-dasharray="7 4"/>
+<polygon points="224.1,110.9 212.8,116.5 218.5,122.2" fill="#8C3B2E"/>
+<text x="232.6" y="107.4" text-anchor="middle" font-size="14" font-weight="bold">b</text>
+<path d="M140 195L58.7 113.7" stroke="#8C3B2E" stroke-width="2.2" stroke-dasharray="7 4"/>
+<polygon points="55.9,110.9 61.5,122.2 67.2,116.5" fill="#8C3B2E"/>
+<text x="47.4" y="107.4" text-anchor="middle" font-size="14" font-weight="bold">b′</text>
+<path d="M177.9 192.3A38 38 0 0 0 168.7 170.1" fill="none" stroke="#2b2724"/>
+<text x="192.7" y="177.2" text-anchor="middle">45°</text>
+<path d="M164.9 166.3A38 38 0 0 0 142.7 157.1" fill="none" stroke="#2b2724"/>
+<text x="161.8" y="146.3" text-anchor="middle">45°</text>
+<path d="M137.3 157.1A38 38 0 0 0 115.1 166.3" fill="none" stroke="#2b2724"/>
+<text x="118.2" y="146.3" text-anchor="middle">45°</text>
+<text x="140" y="232" text-anchor="middle">solid: first side, dashed: second side</text>
+<text x="140" y="252" text-anchor="middle">b′ and a are 135° apart</text>
+<text x="350.0" y="262" text-anchor="middle">0°</text>
+<text x="397.5" y="262" text-anchor="middle">15°</text>
+<text x="445.0" y="262" text-anchor="middle">30°</text>
+<text x="492.5" y="262" text-anchor="middle">45°</text>
+<text x="540.0" y="262" text-anchor="middle">60°</text>
+<text x="587.5" y="262" text-anchor="middle">75°</text>
+<text x="635.0" y="262" text-anchor="middle">90°</text>
+<text x="342" y="249.0" text-anchor="end">0</text>
+<text x="342" y="180.7" text-anchor="end">1</text>
+<text x="342" y="112.3" text-anchor="end">2</text>
+<text x="342" y="44.0" text-anchor="end">3</text>
+<path d="M350 40V245H635M350.0 245v4M397.5 245v4M445.0 245v4M492.5 245v4M540.0 245v4M587.5 245v4M635.0 245v4M350 245.0h-4M350 176.7h-4M350 108.3h-4M350 40.0h-4" fill="none" stroke="#2b2724"/>
+<rect x="350" y="51.7" width="285" height="56.6" fill="#2F5D7C" fill-opacity="0.12"/>
+<path d="M350 108.3H635M350 51.7H635" stroke="#2b2724" stroke-width="0.8"/>
+<polyline points="350.0,108.3 359.5,107.8 369.0,106.1 378.5,103.4 388.0,99.8 397.5,95.3 407.0,90.2 416.5,84.6 426.0,78.8 435.5,73.0 445.0,67.5 454.5,62.4 464.0,58.0 473.5,54.7 483.0,52.5 492.5,51.7 502.0,52.5 511.5,55.1 521.0,59.5 530.5,65.9 540.0,74.2 549.5,84.4 559.0,96.6 568.5,110.6 578.0,126.4 587.5,143.6 597.0,162.2 606.5,181.9 616.0,202.5 625.5,223.6 635.0,245.0" fill="none" stroke="#2F5D7C" stroke-width="2.2"/>
+<polyline points="350.0,108.3 540.0,108.3 635.0,245.0" fill="none" stroke="#8C3B2E" stroke-width="2.2" stroke-dasharray="7 4"/>
+<circle cx="492.5" cy="51.7" r="4.5" fill="#2F5D7C"/>
+<text x="342" y="20">|<tspan font-style="italic">S</tspan>|</text>
+<text x="635" y="43.7" text-anchor="end">quantum maximum 2√2</text>
+<text x="359.5" y="124.3">local bound 2</text>
+<path d="M365.8 173.2h26" stroke="#2F5D7C" stroke-width="2.2"/><text x="398.8" y="177.2">singlet state</text>
+<path d="M365.8 193.8h26" stroke="#8C3B2E" stroke-width="2.2" stroke-dasharray="7 4"/><text x="398.8" y="197.8">a local model</text>
+<text x="492.5" y="282" text-anchor="middle">angle φ between neighbouring axes</text>
+</svg>

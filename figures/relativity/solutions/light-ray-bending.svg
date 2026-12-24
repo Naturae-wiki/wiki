@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 320" width="680" height="320" font-family="DejaVu Sans, Verdana, sans-serif" font-size="13" fill="#2b2724">
+<path d="M333.4 74.9L22.6 127.1" stroke="#2b2724" stroke-dasharray="5 4"/>
+<path d="M22.6 74.9L333.4 127.1" stroke="#2b2724" stroke-dasharray="5 4"/>
+<polyline points="28.5,128.0 43.4,125.9 57.1,124.1 69.7,122.5 81.6,121.1 92.8,119.9 103.4,118.8 113.6,117.9 123.5,117.1 133.0,116.4 142.3,115.9 151.3,115.5 160.3,115.2 169.2,115.1 178.0,115.0 186.8,115.1 195.7,115.2 204.7,115.5 213.7,115.9 223.0,116.4 232.5,117.1 242.4,117.9 252.6,118.8 263.2,119.9 274.4,121.1 286.3,122.5 298.9,124.1 312.6,125.9 327.5,128.0" fill="none" stroke="#8C3B2E" stroke-width="2.2"/>
+<path d="M327.5 128.0l-11 2.6l1.6 -8.6z" fill="#8C3B2E"/>
+<circle cx="178" cy="262" r="21" fill="#2b2724"/>
+<path d="M178 262L151.7 105.4" stroke="#2F5D7C" stroke-width="1.8"/>
+<text x="155" y="184" text-anchor="end" fill="#2F5D7C"><tspan font-style="italic">b</tspan></text>
+<path d="M178 262V115.0" stroke="#2F5D7C" stroke-dasharray="2 4" stroke-width="1.8"/>
+<text x="187" y="188" fill="#2F5D7C"><tspan font-style="italic">r</tspan><tspan font-size="10" dy="3">0</tspan></text>
+<path d="M285.7 82.9A109.2 109.2 0 0 1 285.7 119.1" fill="none" stroke="#2F5D7C" stroke-width="1.8"/>
+<text x="296" y="106" fill="#2F5D7C">α</text>
+<text x="19" y="67">apparent direction</text>
+<text x="19" y="151">from the star</text>
+<text x="337" y="167" text-anchor="end">to the observer</text>
+<text x="178" y="304" text-anchor="middle">mass</text>
+<path d="M420.0 262.0H655.0M420.0 262.0V47" stroke="#2b2724" fill="none"/>
+<path d="M420.0 262.0h-4" stroke="#2b2724"/><text x="412" y="267" text-anchor="end">0°</text>
+<path d="M420.0 208.2h-4" stroke="#2b2724"/><text x="412" y="213" text-anchor="end">30°</text>
+<path d="M420.0 154.5h-4" stroke="#2b2724"/><text x="412" y="160" text-anchor="end">60°</text>
+<path d="M420.0 100.8h-4" stroke="#2b2724"/><text x="412" y="106" text-anchor="end">90°</text>
+<path d="M420.0 47.0h-4" stroke="#2b2724"/><text x="412" y="52" text-anchor="end">120°</text>
+<path d="M420.0 262.0v4" stroke="#2b2724"/><text x="420" y="281" text-anchor="middle">0</text>
+<path d="M478.8 262.0v4" stroke="#2b2724"/><text x="479" y="281" text-anchor="middle">5</text>
+<path d="M537.5 262.0v4" stroke="#2b2724"/><text x="538" y="281" text-anchor="middle">10</text>
+<path d="M596.2 262.0v4" stroke="#2b2724"/><text x="596" y="281" text-anchor="middle">15</text>
+<path d="M655.0 262.0v4" stroke="#2b2724"/><text x="655" y="281" text-anchor="middle">20</text>
+<path d="M450.5 262.0V47" stroke="#2b2724" stroke-dasharray="3 4"/>
+<polyline points="453.7,51.8 455.2,83.9 456.8,108.6 458.7,128.4 460.9,144.5 463.2,158.0 465.8,169.3 468.6,179.1 471.7,187.5 475.0,194.8 478.7,201.3 482.6,206.9 486.9,212.0 491.5,216.5 496.6,220.5 502.0,224.1 507.9,227.3 514.2,230.3 521.1,232.9 528.5,235.3 536.5,237.5 545.1,239.5 554.4,241.3 564.5,242.9 575.3,244.5 587.0,245.8 599.7,247.1 613.3,248.3 628.1,249.3 644.0,250.3" fill="none" stroke="#8C3B2E" stroke-width="2.2"/>
+<polyline points="450.5,183.0 450.8,183.6 451.4,185.3 452.6,187.9 454.2,191.4 456.2,195.4 458.7,199.7 461.7,204.1 465.1,208.5 468.9,212.7 473.2,216.7 478.0,220.4 483.2,223.9 488.9,227.0 495.1,229.9 501.6,232.5 508.7,234.8 516.2,236.9 524.1,238.8 532.5,240.6 541.4,242.1 550.7,243.5 560.5,244.8 570.7,246.0 581.4,247.1 592.5,248.0 604.1,248.9 616.2,249.7 628.6,250.4 641.6,251.1 655.0,251.7" fill="none" stroke="#2F5D7C" stroke-width="2.2" stroke-dasharray="8 4"/>
+<path d="M560 66h28" stroke="#8C3B2E" stroke-width="2.2"/><text x="596" y="71">exact</text>
+<path d="M560 90h28" stroke="#2F5D7C" stroke-width="2.2" stroke-dasharray="8 4"/>
+<text x="596" y="95">4<tspan font-style="italic">GM</tspan>/<tspan font-style="italic">c</tspan>²<tspan font-style="italic">b</tspan></text>
+<text x="412" y="24">deflection α</text>
+<text x="538" y="304" text-anchor="middle"><tspan font-style="italic">b</tspan>/<tspan font-style="italic">r</tspan><tspan font-size="10" dy="3">s</tspan></text>
+</svg>

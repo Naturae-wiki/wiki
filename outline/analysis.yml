@@ -54,6 +54,26 @@ sections:
     summary: Dispersion relations linking real and imaginary parts of a causal response function.
     prerequisites:
     - analysis/complex-analysis/residue-theorem
+  - id: analysis/complex-analysis/liouville-and-maximum-modulus-theorems
+    title: "Liouville's and maximum modulus theorems"
+    summary: "Bounded entire functions are constant and a modulus peaks on the boundary, with the fundamental theorem of algebra."
+    prerequisites: [analysis/complex-analysis/cauchy-integral-theorem-and-formula]
+  - id: analysis/complex-analysis/argument-principle-and-rouches-theorem
+    title: "Argument principle and Rouché's theorem"
+    summary: "Counting zeros and poles by how often the image winds around the origin."
+    prerequisites: [analysis/complex-analysis/residue-theorem]
+  - id: analysis/complex-analysis/conformal-mappings
+    title: "Conformal mappings"
+    summary: "Holomorphic maps that keep angles, Möbius transformations, and moving a problem to a simpler region."
+    prerequisites: [analysis/complex-analysis/cauchy-riemann-equations]
+  - id: analysis/complex-analysis/riemann-mapping-theorem
+    title: "Riemann mapping theorem"
+    summary: "Every simply connected region other than the whole plane can be mapped conformally onto the disc."
+    prerequisites: [analysis/complex-analysis/conformal-mappings, analysis/complex-analysis/liouville-and-maximum-modulus-theorems, real-analysis/metric-spaces/arzela-ascoli-theorem]
+  - id: analysis/complex-analysis/harmonic-functions
+    title: "Harmonic functions"
+    summary: "Solutions of Laplace's equation in the plane, the mean value property and the Poisson kernel of the disc."
+    prerequisites: [analysis/complex-analysis/cauchy-integral-theorem-and-formula]
 - id: analysis/fourier-analysis-and-transforms
   title: Fourier analysis and transforms
   from: MAT.06
