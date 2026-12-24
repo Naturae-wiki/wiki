@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="440" viewBox="0 0 660 440" font-family="Helvetica, Arial, sans-serif">
+<line x1="70" y1="390" x2="630" y2="390" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="70" y1="390" x2="70" y2="172" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="65" y1="390" x2="70" y2="390" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<text x="61" y="395" font-size="13" fill="#2b2724" text-anchor="end">0</text>
+<line x1="65" y1="336.5" x2="70" y2="336.5" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<text x="61" y="341.5" font-size="13" fill="#2b2724" text-anchor="end">5</text>
+<line x1="65" y1="283" x2="70" y2="283" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<text x="61" y="288" font-size="13" fill="#2b2724" text-anchor="end">10</text>
+<line x1="65" y1="229.5" x2="70" y2="229.5" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<text x="61" y="234.5" font-size="13" fill="#2b2724" text-anchor="end">15</text>
+<line x1="65" y1="176" x2="70" y2="176" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<text x="61" y="181" font-size="13" fill="#2b2724" text-anchor="end">20</text>
+<line x1="70" y1="390" x2="70" y2="395" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<text x="70" y="410" font-size="13" fill="#2b2724" text-anchor="middle">0°</text>
+<line x1="163.3" y1="390" x2="163.3" y2="395" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<text x="163.3" y="410" font-size="13" fill="#2b2724" text-anchor="middle">60°</text>
+<line x1="256.7" y1="390" x2="256.7" y2="395" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<text x="256.7" y="410" font-size="13" fill="#2b2724" text-anchor="middle">120°</text>
+<line x1="350" y1="390" x2="350" y2="395" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<text x="350" y="410" font-size="13" fill="#2b2724" text-anchor="middle">180°</text>
+<line x1="443.3" y1="390" x2="443.3" y2="395" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<text x="443.3" y="410" font-size="13" fill="#2b2724" text-anchor="middle">240°</text>
+<line x1="536.7" y1="390" x2="536.7" y2="395" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<text x="536.7" y="410" font-size="13" fill="#2b2724" text-anchor="middle">300°</text>
+<line x1="630" y1="390" x2="630" y2="395" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<text x="630" y="410" font-size="13" fill="#2b2724" text-anchor="middle">360°</text>
+<text x="350" y="432" font-size="14" fill="#2b2724" text-anchor="middle">dihedral angle C–C–C–C</text>
+<text transform="translate(26,283) rotate(-90)" font-size="14" fill="#2b2724" text-anchor="middle">energy (kJ/mol)</text>
+<path d="M70,186.7L77.8,189.4L85.6,197.3L93.3,209.8L101.1,226.2L108.9,245.3L116.7,265.8L124.4,286.5L132.2,306L140,322.9L147.8,336.3L155.6,345.2L163.3,349.2L171.1,348L178.9,341.9L186.7,331.3L194.4,317.1L202.2,300.5L210,282.5L217.8,264.7L225.6,248.2L233.3,234.5L241.1,224.5L248.9,219.1L256.7,218.8L264.4,223.7L272.2,233.6L280,247.9L287.8,265.9L295.6,286.3L303.3,308L311.1,329.4L318.9,349.2L326.7,366.1L334.4,379.1L342.2,387.2L350,390L357.8,387.2L365.6,379.1L373.3,366.1L381.1,349.2L388.9,329.4L396.7,308L404.4,286.3L412.2,265.9L420,247.9L427.8,233.6L435.6,223.7L443.3,218.8L451.1,219.1L458.9,224.5L466.7,234.5L474.4,248.2L482.2,264.7L490,282.5L497.8,300.5L505.6,317.1L513.3,331.3L521.1,341.9L528.9,348L536.7,349.2L544.4,345.2L552.2,336.3L560,322.9L567.8,306L575.6,286.5L583.3,265.8L591.1,245.3L598.9,226.2L606.7,209.8L614.4,197.3L622.2,189.4L630,186.7" fill="none" stroke="#2F5D7C" stroke-width="2.6" stroke-linejoin="round"/>
+<text x="350" y="338" font-size="13" fill="#5B7F3A" text-anchor="middle">anti: 0</text>
+<text x="164.9" y="369.3" font-size="13" fill="#5B7F3A" text-anchor="middle">gauche: 3.8</text>
+<text x="535.1" y="369.3" font-size="13" fill="#5B7F3A" text-anchor="middle">gauche: 3.8</text>
+<text x="256.7" y="210.8" font-size="14" fill="#8C3B2E" text-anchor="middle">16</text>
+<text x="443.3" y="210.8" font-size="14" fill="#8C3B2E" text-anchor="middle">16</text>
+<text x="80" y="180.7" font-size="14" fill="#8C3B2E" text-anchor="start">19</text>
+<text x="620" y="180.7" font-size="14" fill="#8C3B2E" text-anchor="end">19</text>
+<line x1="87.8" y1="75.4" x2="91" y2="61.8" stroke="#2b2724" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="96.4" y1="103.6" x2="106.7" y2="113.1" stroke="#2b2724" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="67.7" y1="97" x2="54.4" y2="101.1" stroke="#2b2724" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="84" cy="92" r="17" fill="#fbf8f2" stroke="#2b2724" stroke-width="1.6"/>
+<line x1="84" y1="92" x2="84" y2="61" stroke="#2b2724" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="84" y1="92" x2="110.8" y2="107.5" stroke="#2b2724" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="84" y1="92" x2="57.2" y2="107.5" stroke="#2b2724" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="91.4" cy="59.8" r="6" fill="#fbf8f2" stroke="#8C3B2E" stroke-width="2"/>
+<circle cx="84" cy="59" r="6" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<text x="84" y="148" font-size="13" fill="#2b2724" text-anchor="middle" font-style="italic">eclipsed</text>
+<line x1="178.1" y1="83.5" x2="190.2" y2="76.5" stroke="#2b2724" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="163.3" y1="109" x2="163.3" y2="123" stroke="#2b2724" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="148.6" y1="83.5" x2="136.5" y2="76.5" stroke="#2b2724" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="163.3" cy="92" r="17" fill="#fbf8f2" stroke="#2b2724" stroke-width="1.6"/>
+<line x1="163.3" y1="92" x2="163.3" y2="61" stroke="#2b2724" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="163.3" y1="92" x2="190.2" y2="107.5" stroke="#2b2724" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="163.3" y1="92" x2="136.5" y2="107.5" stroke="#2b2724" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="191.9" cy="75.5" r="6" fill="#fbf8f2" stroke="#8C3B2E" stroke-width="2"/>
+<circle cx="163.3" cy="59" r="6" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<text x="163.3" y="148" font-size="13" fill="#2b2724" text-anchor="middle" font-style="italic">gauche</text>
+<line x1="269.1" y1="103.6" x2="279.3" y2="113.1" stroke="#2b2724" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="240.4" y1="97" x2="227" y2="101.1" stroke="#2b2724" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="260.5" y1="75.4" x2="263.6" y2="61.8" stroke="#2b2724" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="256.7" cy="92" r="17" fill="#fbf8f2" stroke="#2b2724" stroke-width="1.6"/>
+<line x1="256.7" y1="92" x2="256.7" y2="61" stroke="#2b2724" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="256.7" y1="92" x2="283.5" y2="107.5" stroke="#2b2724" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="256.7" y1="92" x2="229.8" y2="107.5" stroke="#2b2724" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="280.8" cy="114.5" r="6" fill="#fbf8f2" stroke="#8C3B2E" stroke-width="2"/>
+<circle cx="256.7" cy="59" r="6" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<text x="256.7" y="148" font-size="13" fill="#2b2724" text-anchor="middle" font-style="italic">eclipsed</text>
+<line x1="350" y1="109" x2="350" y2="123" stroke="#2b2724" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="335.3" y1="83.5" x2="323.2" y2="76.5" stroke="#2b2724" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="364.7" y1="83.5" x2="376.8" y2="76.5" stroke="#2b2724" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="350" cy="92" r="17" fill="#fbf8f2" stroke="#2b2724" stroke-width="1.6"/>
+<line x1="350" y1="92" x2="350" y2="61" stroke="#2b2724" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="350" y1="92" x2="376.8" y2="107.5" stroke="#2b2724" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="350" y1="92" x2="323.2" y2="107.5" stroke="#2b2724" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="350" cy="125" r="6" fill="#fbf8f2" stroke="#8C3B2E" stroke-width="2"/>
+<circle cx="350" cy="59" r="6" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<text x="350" y="148" font-size="13" fill="#2b2724" text-anchor="middle" font-style="italic">anti</text>
+<line x1="427.1" y1="97" x2="413.7" y2="101.1" stroke="#2b2724" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="447.2" y1="75.4" x2="450.3" y2="61.8" stroke="#2b2724" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="455.8" y1="103.6" x2="466" y2="113.1" stroke="#2b2724" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="443.3" cy="92" r="17" fill="#fbf8f2" stroke="#2b2724" stroke-width="1.6"/>
+<line x1="443.3" y1="92" x2="443.3" y2="61" stroke="#2b2724" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="443.3" y1="92" x2="470.2" y2="107.5" stroke="#2b2724" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="443.3" y1="92" x2="416.5" y2="107.5" stroke="#2b2724" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="411.8" cy="101.6" r="6" fill="#fbf8f2" stroke="#8C3B2E" stroke-width="2"/>
+<circle cx="443.3" cy="59" r="6" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<text x="443.3" y="148" font-size="13" fill="#2b2724" text-anchor="middle" font-style="italic">eclipsed</text>
+<line x1="521.9" y1="83.5" x2="509.8" y2="76.5" stroke="#2b2724" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="551.4" y1="83.5" x2="563.5" y2="76.5" stroke="#2b2724" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="536.7" y1="109" x2="536.7" y2="123" stroke="#2b2724" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="536.7" cy="92" r="17" fill="#fbf8f2" stroke="#2b2724" stroke-width="1.6"/>
+<line x1="536.7" y1="92" x2="536.7" y2="61" stroke="#2b2724" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="536.7" y1="92" x2="563.5" y2="107.5" stroke="#2b2724" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="536.7" y1="92" x2="509.8" y2="107.5" stroke="#2b2724" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="508.1" cy="75.5" r="6" fill="#fbf8f2" stroke="#8C3B2E" stroke-width="2"/>
+<circle cx="536.7" cy="59" r="6" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<text x="536.7" y="148" font-size="13" fill="#2b2724" text-anchor="middle" font-style="italic">gauche</text>
+<line x1="619.8" y1="75.4" x2="623" y2="61.8" stroke="#2b2724" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="628.4" y1="103.6" x2="638.7" y2="113.1" stroke="#2b2724" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="599.7" y1="97" x2="586.4" y2="101.1" stroke="#2b2724" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="616" cy="92" r="17" fill="#fbf8f2" stroke="#2b2724" stroke-width="1.6"/>
+<line x1="616" y1="92" x2="616" y2="61" stroke="#2b2724" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="616" y1="92" x2="642.8" y2="107.5" stroke="#2b2724" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="616" y1="92" x2="589.2" y2="107.5" stroke="#2b2724" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="623.4" cy="59.8" r="6" fill="#fbf8f2" stroke="#8C3B2E" stroke-width="2"/>
+<circle cx="616" cy="59" r="6" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<text x="616" y="148" font-size="13" fill="#2b2724" text-anchor="middle" font-style="italic">eclipsed</text>
+<circle cx="150" cy="20" r="6" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<text x="162" y="25" font-size="13" fill="#2b2724" text-anchor="start">front CH<tspan font-size="9.4" dy="3.6">3</tspan><tspan font-size="0.1" dy="-3.6">​</tspan></text>
+<circle cx="262" cy="20" r="6" fill="#fbf8f2" stroke="#8C3B2E" stroke-width="2"/>
+<text x="274" y="25" font-size="13" fill="#2b2724" text-anchor="start">rear CH<tspan font-size="9.4" dy="3.6">3</tspan><tspan font-size="0.1" dy="-3.6">​</tspan></text>
+<text x="372" y="25" font-size="13" fill="#2b2724" text-anchor="start">plain bond ends: H</text>
+</svg>

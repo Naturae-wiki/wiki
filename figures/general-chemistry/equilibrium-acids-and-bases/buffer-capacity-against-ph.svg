@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="400" viewBox="0 0 660 400" font-family="Helvetica, Arial, sans-serif">
+<rect x="174.2" y="70" width="108" height="260" rx="0" fill="#ece4d4" stroke="none" stroke-width="1.5"/>
+<line x1="80" y1="330" x2="620" y2="330" stroke="#d9d2c5" stroke-width="1" stroke-linecap="round"/>
+<text x="72" y="335" font-size="13" fill="#2b2724" text-anchor="end">0.00</text>
+<line x1="80" y1="290" x2="620" y2="290" stroke="#d9d2c5" stroke-width="1" stroke-linecap="round"/>
+<text x="72" y="295" font-size="13" fill="#2b2724" text-anchor="end">0.02</text>
+<line x1="80" y1="250" x2="620" y2="250" stroke="#d9d2c5" stroke-width="1" stroke-linecap="round"/>
+<text x="72" y="255" font-size="13" fill="#2b2724" text-anchor="end">0.04</text>
+<line x1="80" y1="210" x2="620" y2="210" stroke="#d9d2c5" stroke-width="1" stroke-linecap="round"/>
+<text x="72" y="215" font-size="13" fill="#2b2724" text-anchor="end">0.06</text>
+<line x1="80" y1="170" x2="620" y2="170" stroke="#d9d2c5" stroke-width="1" stroke-linecap="round"/>
+<text x="72" y="175" font-size="13" fill="#2b2724" text-anchor="end">0.08</text>
+<line x1="80" y1="130" x2="620" y2="130" stroke="#d9d2c5" stroke-width="1" stroke-linecap="round"/>
+<text x="72" y="135" font-size="13" fill="#2b2724" text-anchor="end">0.10</text>
+<line x1="80" y1="90" x2="620" y2="90" stroke="#d9d2c5" stroke-width="1" stroke-linecap="round"/>
+<text x="72" y="95" font-size="13" fill="#2b2724" text-anchor="end">0.12</text>
+<line x1="80" y1="330" x2="80" y2="335" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<text x="80" y="351" font-size="13" fill="#2b2724" text-anchor="middle">2</text>
+<line x1="134" y1="330" x2="134" y2="335" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<text x="134" y="351" font-size="13" fill="#2b2724" text-anchor="middle">3</text>
+<line x1="188" y1="330" x2="188" y2="335" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<text x="188" y="351" font-size="13" fill="#2b2724" text-anchor="middle">4</text>
+<line x1="242" y1="330" x2="242" y2="335" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<text x="242" y="351" font-size="13" fill="#2b2724" text-anchor="middle">5</text>
+<line x1="296" y1="330" x2="296" y2="335" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<text x="296" y="351" font-size="13" fill="#2b2724" text-anchor="middle">6</text>
+<line x1="350" y1="330" x2="350" y2="335" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<text x="350" y="351" font-size="13" fill="#2b2724" text-anchor="middle">7</text>
+<line x1="404" y1="330" x2="404" y2="335" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<text x="404" y="351" font-size="13" fill="#2b2724" text-anchor="middle">8</text>
+<line x1="458" y1="330" x2="458" y2="335" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<text x="458" y="351" font-size="13" fill="#2b2724" text-anchor="middle">9</text>
+<line x1="512" y1="330" x2="512" y2="335" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<text x="512" y="351" font-size="13" fill="#2b2724" text-anchor="middle">10</text>
+<line x1="566" y1="330" x2="566" y2="335" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<text x="566" y="351" font-size="13" fill="#2b2724" text-anchor="middle">11</text>
+<line x1="620" y1="330" x2="620" y2="335" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<text x="620" y="351" font-size="13" fill="#2b2724" text-anchor="middle">12</text>
+<line x1="80" y1="330" x2="620" y2="330" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="80" y1="330" x2="80" y2="70" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="350" y="382" font-size="14" fill="#2b2724" text-anchor="middle">pH</text>
+<text x="25" y="24" font-size="14" fill="#2b2724" text-anchor="start">buffer capacity β / (mol/L per pH unit)</text>
+<text x="228.2" y="62" font-size="13" fill="#2b2724" text-anchor="middle">pK<tspan font-size="9.4" dy="3.6">a</tspan><tspan font-size="0.1" dy="-3.6">​</tspan> ± 1</text>
+<line x1="228.2" y1="330" x2="228.2" y2="70" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="2 4"/>
+<path d="M80,282.3L86,292.2L92,299.6L98,305.1L104,308.9L110,311.3L116,312.5L122,312.6L128,311.6L134,309.4L140,306L146,301.2L152,294.8L158,286.5L164,276.2L170,263.5L176,248.3L182,230.5L188,210.5L194,188.7L200,166.2L206,144.3L212,125L218,110.2L224,101.5L230,100L236,105.9L242,118.5L248,136.3L254,157.4L260,179.9L266,202.2L272,223.2L278,242.1L284,258.5L290,272.5L296,284.1L302,293.6L308,301.3L314,307.4L320,312.3L326,316.2L332,319.2L338,321.6L344,323.5L350,324.9L356,326.1L362,327L368,327.6L374,328.2L380,328.6L386,328.9L392,329.1L398,329.3L404,329.5L410,329.6L416,329.7L422,329.8L428,329.8L434,329.8L440,329.9L446,329.9L452,329.9L458,329.9L464,329.9L470,329.9L476,329.9L482,329.9L488,329.8L494,329.8L500,329.7L506,329.6L512,329.5L518,329.4L524,329.2L530,329L536,328.7L542,328.3L548,327.9L554,327.2L560,326.4L566,325.4L572,324.1L578,322.3L584,320.1L590,317.2L596,313.4L602,308.6L608,302.4L614,294.3L620,283.9" fill="none" stroke="#2F5D7C" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M80,283.1L86,293.3L92,301L98,306.9L104,311.2L110,314.2L116,316.3L122,317.5L128,317.8L134,317.4L140,316.2L146,314.2L152,311.3L158,307.4L164,302.4L170,296.2L176,288.7L182,280L188,270L194,259.2L200,247.9L206,237.1L212,227.4L218,220L224,215.7L230,215L236,217.9L242,224.2L248,233.1L254,243.7L260,254.9L266,266.1L272,276.6L278,286L284,294.2L290,301.2L296,307L302,311.8L308,315.6L314,318.7L320,321.2L326,323.1L332,324.6L338,325.8L344,326.7L350,327.5L356,328L362,328.5L368,328.8L374,329.1L380,329.3L386,329.4L392,329.6L398,329.7L404,329.7L410,329.8L416,329.8L422,329.9L428,329.9L434,329.9L440,329.9L446,329.9L452,329.9L458,329.9L464,329.9L470,329.9L476,329.9L482,329.9L488,329.8L494,329.8L500,329.7L506,329.6L512,329.5L518,329.4L524,329.2L530,329L536,328.7L542,328.3L548,327.9L554,327.2L560,326.4L566,325.4L572,324.1L578,322.3L584,320.1L590,317.2L596,313.4L602,308.6L608,302.4L614,294.3L620,283.9" fill="none" stroke="#8C3B2E" stroke-width="2.6" stroke-linejoin="round" stroke-dasharray="9 4"/>
+<path d="M80,283.9L86,294.3L92,302.4L98,308.6L104,313.4L110,317.2L116,320.1L122,322.3L128,324.1L134,325.4L140,326.4L146,327.2L152,327.9L158,328.3L164,328.7L170,329L176,329.2L182,329.4L188,329.5L194,329.6L200,329.7L206,329.8L212,329.8L218,329.9L224,329.9L230,329.9L236,329.9L242,330L248,330L254,330L260,330L266,330L272,330L278,330L284,330L290,330L296,330L302,330L308,330L314,330L320,330L326,330L332,330L338,330L344,330L350,330L356,330L362,330L368,330L374,330L380,330L386,330L392,330L398,330L404,330L410,330L416,330L422,330L428,330L434,330L440,330L446,330L452,330L458,330L464,329.9L470,329.9L476,329.9L482,329.9L488,329.8L494,329.8L500,329.7L506,329.6L512,329.5L518,329.4L524,329.2L530,329L536,328.7L542,328.3L548,327.9L554,327.2L560,326.4L566,325.4L572,324.1L578,322.3L584,320.1L590,317.2L596,313.4L602,308.6L608,302.4L614,294.3L620,283.9" fill="none" stroke="#2b2724" stroke-width="2" stroke-linejoin="round" stroke-dasharray="2 3"/>
+<text x="296" y="140" font-size="14" fill="#2F5D7C" text-anchor="start">ethanoic acid + ethanoate,</text>
+<text x="296" y="162" font-size="14" fill="#2F5D7C" text-anchor="start">0.20 mol/L in total</text>
+<text x="296" y="220" font-size="14" fill="#8C3B2E" text-anchor="start">0.10 mol/L in total</text>
+<line x1="292.2" y1="215" x2="250.6" y2="225" stroke="#8C3B2E" stroke-width="1" stroke-linecap="round"/>
+<line x1="292.2" y1="135" x2="254.4" y2="145" stroke="#2F5D7C" stroke-width="1" stroke-linecap="round"/>
+<text x="566" y="282" font-size="13" fill="#2b2724" text-anchor="end">strong acid or base only</text>
+</svg>
