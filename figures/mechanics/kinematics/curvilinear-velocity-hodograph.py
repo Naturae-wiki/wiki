@@ -58,7 +58,7 @@ A, B, OM = 30.0, 20.0, 0.5      # semi-axes in m, angular frequency in rad/s
 POINTS = [(0, "1"), (45, "2"), (90, "3"), (135, "4")]
 CX, CY, S = 175, 152, 4.0       # path: centre and pixels per metre
 SV, SA = 4.6, 9.0               # pixels per m/s and per m/s^2
-OX, OY, HV, HA = 575, 152, 10.0, 7.0    # hodograph: origin, pixels per m/s, per m/s^2
+OX, OY, HV, HA = 528, 152, 8.0, 6.0    # hodograph: origin, pixels per m/s, per m/s^2
 
 
 def state(p):
@@ -67,11 +67,10 @@ def state(p):
 
 
 ring = [2 * pi * i / 72 for i in range(73)]
-ring_part = [p - pi / 6 for p in ring if p <= 7 * pi / 6 + 0.01]
 text(CX, 20, "path, with velocity and acceleration", "middle")
-text(OX - 40, 20, "hodograph: velocities from one origin", "middle")
+text(OX, 20, "hodograph: velocities from one origin", "middle")
 line([(CX + S * state(p)[0][0], CY - S * state(p)[0][1]) for p in ring], INK, 1.2)
-line([(OX + HV * state(p)[1][0], OY - HV * state(p)[1][1]) for p in ring_part], INK, 1, "4 4")
+line([(OX + HV * state(p)[1][0], OY - HV * state(p)[1][1]) for p in ring], INK, 1, "4 4")
 R_OFF = {"1": (12, 14), "2": (12, 2), "3": (8, -10), "4": (-6, -10)}
 V_OFF = {"1": (2, -7), "2": (8, -8), "3": (-14, 3), "4": (-14, 10)}
 for deg, name in POINTS:

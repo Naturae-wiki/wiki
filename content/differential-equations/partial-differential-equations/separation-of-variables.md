@@ -109,7 +109,7 @@ At the centre the first two terms are $0.2537\,V_0$ and $-0.0038\,V_0$, adding u
 
 - **Homogeneous conditions are essential.** A sum of functions that are each $20$ at an end is not $20$ there. If the ends are at $100\unit{^\circ C}$ and $20\unit{^\circ C}$, first subtract the straight-line steady state; the remainder has zero ends and can be separated.
 - **The boundary must follow the coordinates.** A disc calls for polar coordinates, a ball for spherical ones. For an irregular shape the method gives nothing, and one turns to numerical methods.
-- **Not every equation separates.** For $u_t = D(x + t)\,u_{xx}$ no division puts $x$ and $t$ on opposite sides.
+- **Not every equation separates.** If the diffusivity is proportional to $x + t$, so that $u_t = A\,(x + t)\,u_{xx}$ in dimensionless variables, no division puts $x$ and $t$ on opposite sides.
 - **A product is not the general solution.** A single term $X_nT_n$ fits only an initial profile of exactly that shape. The sum is what solves the problem.
 - **Overshoot near a jump.** Where $f$ does not match the boundary values, the partial sums overshoot however many terms are kept (the *Gibbs phenomenon*). The sine series continues $f$ as an odd function, so in the example it jumps from $-100$ to $+100\unit{K}$ at $x = 0$; the overshoot is about $9\%$ of that jump, the peaks near $118\unit{K}$ on the left of the figure. At any $t > 0$ the exponentials cure it.
 

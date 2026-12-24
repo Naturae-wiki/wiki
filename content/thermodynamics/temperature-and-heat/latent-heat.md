@@ -73,9 +73,9 @@ $$
 p\,\Delta v \approx 1.013\times10^5\times1.67 \approx 1.69\times10^5\unit{J/kg} = 169\unit{kJ/kg},
 $$
 
-only about $8\%$ of $L_v$. The other $2087\unit{kJ/kg}$ go into internal energy, that is, into overcoming the attraction between molecules. Per molecule, $L_v$ amounts to $0.42\unit{eV}$, about $13$ times $k_\text{B}T$ at the boiling point: an escape that costs this much is made only by the fastest molecules.
+only $7.5\%$ of $L_v$. The other $2087\unit{kJ/kg}$ go into internal energy, that is, into overcoming the attraction between molecules. Per molecule, $L_v$ amounts to $0.42\unit{eV}$, about $13$ times $k_\text{B}T$ at the boiling point: an escape that costs this much is made only by the fastest molecules.
 
-This also explains why boiling costs more than melting. In a liquid each molecule still touches almost as many neighbours as in the solid, though in a disordered and changing arrangement; in the vapour it has practically none. Melting loosens the structure, and boiling takes it apart.
+This also explains why boiling costs more than melting. In a liquid each molecule still touches about as many neighbours as in the solid, though in a disordered and changing arrangement; in the vapour it has practically none. Melting loosens the structure, and boiling takes it apart.
 
 ## Latent heat and entropy
 

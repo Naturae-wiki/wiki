@@ -115,7 +115,7 @@ $$
 C_V = 3R\,\frac{x^2e^{x}}{(e^{x} - 1)^2} .
 $$
 
-![Molar heat capacity against temperature in the Einstein model for lead ($\theta = 80$ K, solid), copper ($\theta = 240$ K, dashed) and diamond ($\theta = 1320$ K, dotted). Each curve climbs towards $3R$. The markers are measured constant-pressure values at 25 °C: circle for lead, square for copper, triangle for diamond.](../../../figures/thermodynamics/temperature-and-heat/molar-heat-capacity-solids.svg)
+![Molar heat capacity against temperature in the Einstein model for lead ($\theta = 80$ K, solid), copper ($\theta = 240$ K, dashed) and diamond ($\theta = 1320$ K, dotted). The curves are a model, not data: each $\theta$ is an illustrative value chosen to suit the solid. All climb towards $3R$. The markers are measured constant-pressure values at 25 °C: circle for lead, square for copper, triangle for diamond.](../../../figures/thermodynamics/temperature-and-heat/molar-heat-capacity-solids.svg)
 
 **Check of the limits.** When $T \gg \theta$, $x$ is small, $e^x - 1 \approx x$ and $C_V \to 3R$: the classical law returns. When $T \ll \theta$, $C_V \approx 3R\,x^2e^{-x} \to 0$: a typical thermal energy is too small to pay for even one step, and the vibrations are *frozen out*. Lead has heavy atoms and weak bonds, so slow vibrations and a small $\theta$; diamond, with light atoms and stiff bonds, is the opposite, and room temperature is cold for it.
 

@@ -82,7 +82,7 @@ Here $\Delta U$ is fixed by the end states and $W$ by the route, so $Q$ depends 
 A gas shows this without any stirring. Take one mole of a monatomic ideal gas, for which $U = \tfrac32RT$ with $R = 8.314\unit{J/(mol\,K)}$, and warm it from $300$ to $400\unit{K}$. In both cases below $\Delta U = \tfrac32\times 8.314\times 100 = 1247\unit{J}$.
 
 - **At constant volume** the gas does no work, so $Q = 1247\unit{J}$.
-- **At constant pressure** it expands and does work $p\,\Delta V = R\,\Delta T = 831\unit{J}$, so $Q = 1247 + 831 = 2079\unit{J}$, two thirds more for the same rise in temperature.
+- **At constant pressure** it expands and does work $p\,\Delta V = R\,\Delta T = 831\unit{J}$, so $Q = 1247 + 831 = 2078\unit{J}$, two thirds more for the same rise in temperature.
 
 This is why a [heat capacity](heat-capacity.md) means something only when the process is stated.
 

@@ -110,7 +110,7 @@ The negative root is not nonsense. It is the time at which a stone launched from
 ## Common mistakes
 
 - **"At the top the acceleration is zero."** Only the velocity is zero there. If the acceleration vanished too, the body would hang in the air.
-- **"Heavier bodies fall faster."** They do so in air, when drag matters, but not because gravity accelerates them more.
+- **"Heavier bodies fall faster."** In air, of two bodies with the same size and shape the heavier does fall faster, but because drag matters less for it, not because gravity accelerates it more.
 - **Putting the minus sign inside $g$.** With $g = -9.81$ and the formula $-\tfrac12 g t^2$ the body falls upwards. Keep $g$ positive.
 - **Using $v = gt$ for a thrown body.** That form holds only for a start from rest.
 

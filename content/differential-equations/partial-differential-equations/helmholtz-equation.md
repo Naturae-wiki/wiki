@@ -81,7 +81,7 @@ The case $(0,0,0)$ is a uniform pressure, with no oscillation. The lowest freque
 | $(1,0,1)$ | $66.7$ | length and height |
 | $(2,0,0)$ | $68.6$ | two nodal planes along the length |
 
-**Check.** For $(1,0,0)$ the wavelength is $343/34.3 = 10\unit{m}$, so exactly half a wave fits in the $5\unit{m}$ length. The frequencies are not whole-number multiples of the lowest, unlike those of a [string](../../mechanics/mechanical-waves/normal-modes-of-a-string.md). At low frequency they are far apart, so some bass notes are boosted and others are not. A smaller room raises them all: halving every side doubles every frequency.
+**Check.** For $(1,0,0)$ the wavelength is $343/34.3 = 10\unit{m}$, so exactly half a wave fits in the $5\unit{m}$ length. Most of the frequencies are not whole-number multiples of the lowest, unlike those of a [string](../../mechanics/mechanical-waves/normal-modes-of-a-string.md). At low frequency they are far apart, so some bass notes are boosted and others are not. A smaller room raises them all: halving every side doubles every frequency.
 
 ## Open space: plane and spherical waves
 

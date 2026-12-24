@@ -68,7 +68,7 @@ $$
 
 The right panel of the figure shows why: compressing a spike sideways without changing its height reduces its area. With $a=-1$ the rule says that the delta is even.
 
-**A function in the argument.** Let $g(x)$ be differentiable with simple zeros $x_i$, meaning $g(x_i)=0$ and $g'(x_i)\neq0$. The spike $\delta(g(x))$ is active only near each zero, where $g(x)\approx g'(x_i)(x-x_i)$. Applying the scaling rule at each,
+**A function in the argument.** Let $g(x)$ be continuously differentiable with simple zeros $x_i$, meaning $g(x_i)=0$ and $g'(x_i)\neq0$. The spike $\delta(g(x))$ is active only near each zero, where $g(x)\approx g'(x_i)(x-x_i)$. Applying the scaling rule at each,
 
 $$
 \delta\big(g(x)\big)=\sum_i\frac{\delta(x-x_i)}{|g'(x_i)|} .

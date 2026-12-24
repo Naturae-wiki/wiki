@@ -89,7 +89,7 @@ Start from $q_0 = 1$, $p_0 = 0$, so that $H = 0.5$, with $h = 0.1$ in the same u
 
 ## A real time step
 
-In molecular simulations the fastest motion is often the vibration of a bond to hydrogen, with a period of about $10\unit{fs}$, so $\omega = 2\pi/10 = 0.628\unit{fs^{-1}}$. In ordinary units the results above hold with $h$ replaced by the pure number $\omega h$. For leapfrog with $h = 1\unit{fs}$, $\omega h = 0.628$ and the energy of that vibration wobbles by $(\omega h)^2/4 = 9.9\%$, without drifting. The frequency comes out too high by about $(\omega h)^2/24 = 1.6\%$. At $\omega h = 2$, here $h = 3.2\unit{fs}$, the ellipse opens into a hyperbola and the method becomes unstable.
+In molecular simulations the fastest motion is often the vibration of a bond to hydrogen, with a period of about $10\unit{fs}$, so $\omega = 2\pi/10 = 0.628\unit{fs^{-1}}$. In ordinary units the results above hold with $h$ replaced by the pure number $\omega h$. For leapfrog with $h = 1\unit{fs}$, $\omega h = 0.628$ and the energy of that vibration wobbles by $(\omega h)^2/4 = 9.9\%$, without drifting. The frequency comes out too high by about $(\omega h)^2/24 = 1.6\%$. Beyond $\omega h = 2$, here $h = 3.2\unit{fs}$, the ellipse opens into a hyperbola and the method is unstable.
 
 ## Common mistakes and limits
 
@@ -97,7 +97,7 @@ In molecular simulations the fastest motion is often the vibration of a bond to 
 - **"Good energy means a good trajectory."** The timing error remains. For leapfrog with $\omega h = 0.1$ the phase runs ahead by $0.42$ radians after $t = 1000/\omega$, and this grows linearly with time. In a chaotic system the computed path soon departs from the true one, although its statistics can still be right.
 - **Changing the step on the fly.** Choosing $h$ from the current state at each step generally breaks the symplectic property, and the drift returns. Schemes with variable steps need special design.
 - **Using the old momentum in the drift.** This one-character slip turns symplectic Euler back into explicit Euler.
-- **Friction and driving.** With dissipation there is no conserved area to protect, and the argument above no longer applies.
+- **Friction and driving.** With dissipation there is no conserved area to protect, and the argument above no longer applies. A driving force that depends only on time and position still preserves area, but the energy itself then changes.
 - **Non-separable Hamiltonians.** If $H$ is not a sum of a function of $p$ and a function of $q$, simple kicks and drifts are not available, and symplectic schemes are usually implicit.
 
 **Dimensional check.** $h\,V'$ is a time multiplied by a force, a momentum; $h\,p/m$ is a time multiplied by a velocity, a length.

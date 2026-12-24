@@ -73,7 +73,7 @@ A point where $\phi$ is strictly larger than at all its neighbours is larger tha
 Two consequences follow.
 
 - **Uniqueness.** Let two solutions of Poisson's equation on a bounded region have the same source and the same boundary values. Their difference is harmonic and zero on the boundary, so its maximum and minimum are both zero: the solutions coincide. The [uniqueness theorems](../../electromagnetism/boundary-value-problems/uniqueness-theorems.md) page treats other boundary data, including Neumann data, which fix the solution only up to a constant.
-- **Earnshaw's theorem.** In a region free of charge the electrostatic potential has no minimum or maximum, so a charged particle cannot be held in stable equilibrium by static electric forces alone.
+- **Earnshaw's theorem.** In a region free of charge the electrostatic potential has no strict minimum or maximum, so a charged particle cannot be held in stable equilibrium by static electric forces alone.
 
 ## Worked example: between two spheres
 

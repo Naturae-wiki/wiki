@@ -90,7 +90,7 @@ $$
 u = \frac{2bV}{2c} = \frac{bV}{c} = \frac{0.1\times2}{100}\unit{m} = 2\unit{mm}.
 $$
 
-The string is left raised by $2\unit{mm}$ on a plateau whose edges spread out at $100\unit{m/s}$. An initial velocity therefore leaves a lasting displacement on an infinite string, while an initial shape passes by and leaves nothing. On a real string, reflections from the ends eventually bring it back.
+The string is left raised by $2\unit{mm}$ on a plateau whose edges spread out at $100\unit{m/s}$. An initial velocity whose integral over the string is not zero therefore leaves a lasting displacement on an infinite string, while an initial shape passes by and leaves nothing. On a real string, reflections from the ends eventually bring it back.
 
 ## Boundaries and more dimensions
 
@@ -101,7 +101,7 @@ The string is left raised by $2\unit{mm}$ on a plateau whose edges spread out at
 ## Common mistakes and limits
 
 - **Confusing the two speeds.** $c$ is the speed of the pattern. The medium itself moves at $u_t$, which for the pulse $f(x - ct)$ is $-c\,f'$, usually much smaller.
-- **"Waves always keep their shape."** That is special to one dimension with constant $c$. Spherical waves weaken, and in a *dispersive* medium, where the speed depends on wavelength, pulses spread out.
+- **"Waves always keep their shape."** That is special to one dimension, and to plane waves, with constant $c$. Spherical waves weaken, and in a *dispersive* medium, where the speed depends on wavelength, pulses spread out.
 - **Giving only the initial shape.** The equation is second order in time, so the initial velocity is needed too.
 - **Large amplitudes.** The equation is a linear approximation. For a string it needs slopes $|u_x| \ll 1$; for sound, pressure changes small compared with the ambient pressure.
 

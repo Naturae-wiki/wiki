@@ -50,7 +50,7 @@ $$
 G_t = -\frac{1}{2t\sqrt{Dt}}\,(g + \eta\,g'), \qquad D\,G_{xx} = \frac{1}{t\sqrt{Dt}}\,g'' .
 $$
 
-Equating them gives $g'' + \tfrac12(g + \eta g') = 0$. The second term is the derivative of $\tfrac12\eta g$, so $g' + \tfrac12\eta g$ is a constant. It is zero, because $g$ and $g'$ vanish far away. The remaining equation $g' = -\tfrac12\eta g$ has the solution $g = A\,e^{-\eta^2/4}$. The total is $\int G\,\dd x = A\int e^{-\eta^2/4}\,\dd\eta = A\sqrt{4\pi}$, and setting it to $1$ gives
+Equating them gives $g'' + \tfrac12(g + \eta g') = 0$. The second term is the derivative of $\tfrac12\eta g$, so $g' + \tfrac12\eta g$ is a constant. It is zero: nothing distinguishes left from right, so $g$ is even, and both $g'$ and $\eta g$ vanish at $\eta = 0$. The remaining equation $g' = -\tfrac12\eta g$ has the solution $g = A\,e^{-\eta^2/4}$. The total is $\int G\,\dd x = A\int e^{-\eta^2/4}\,\dd\eta = A\sqrt{4\pi}$, and setting it to $1$ gives
 
 $$
 G(x,t) = \frac{1}{\sqrt{4\pi Dt}}\,\exp\!\left(-\frac{x^2}{4Dt}\right), \qquad t > 0 .

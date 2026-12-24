@@ -84,7 +84,7 @@ $$
 a = \lim_{\Delta t\to0}\frac{|\Delta\vec v|}{\Delta t} = \frac{v}{r}\,\lim_{\Delta t\to0}\frac{|\Delta\vec r|}{\Delta t} = \frac{v^2}{r} .
 $$
 
-As $\Delta\theta \to 0$ the two sides $\vec v$ become nearly parallel, so $\Delta\vec v$ becomes perpendicular to them, that is, directed to the centre. The limit matters. The average acceleration over a finite angle is $v^2/r$ times $\sin(\Delta\theta/2)/(\Delta\theta/2)$: the factor is $0.900$ for a quarter turn, $0.989$ for $30^\circ$ and $0.9999$ for $1^\circ$.
+As $\Delta\theta \to 0$ the two sides $\vec v$ become nearly parallel, so $\Delta\vec v$ becomes perpendicular to them, that is, directed to the centre. The limit matters. The average acceleration over a finite angle is $v^2/r$ times $\sin(\Delta\theta/2)/(\Delta\theta/2)$: the factor is $0.900$ for a quarter turn, $0.989$ for $30^\circ$ and $0.99999$ for $1^\circ$.
 
 ## Worked example: a spinning drum
 

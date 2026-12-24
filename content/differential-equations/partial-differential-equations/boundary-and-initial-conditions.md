@@ -84,7 +84,7 @@ The right end is at $u(L) = 86.67\unit{^\circ C}$. As a check, the flux through 
 ## Common mistakes
 
 - **Getting the sign of the normal wrong.** At the left end of a rod the outward normal points towards $-x$, so $\partial u/\partial n = -u'(0)$. Using $+u'(0)$ in a Robin condition makes a cooling surface into a heating one.
-- **Prescribing both $u$ and $\partial u/\partial n$ on a closed boundary.** For an elliptic equation either one determines the solution, and the other follows from it.
+- **Prescribing both $u$ and $\partial u/\partial n$ on a closed boundary.** For Laplace's or Poisson's equation either one determines the solution (Neumann data only up to a constant), and the other follows from it.
 - **Reading "insulated" as "zero temperature".** Insulation fixes the gradient, not the value.
 - **Forgetting infinity.** On an unbounded region the behaviour far away is part of the data.
 

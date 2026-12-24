@@ -100,7 +100,7 @@ The same reasoning holds in space. A grid of spacing $a$ represents wavenumbers 
 
 ## Common mistakes
 
-- **Sampling at exactly $2B$.** The inequality is strict. The signal $\sin(2\pi Bt)$ sampled at $t=n/2B$ gives $\sin(\pi n)=0$ every time: the tone vanishes.
+- **Sampling at exactly $2B$.** For pure tones the inequality must be strict. The signal $\sin(2\pi Bt)$ sampled at $t=n/2B$ gives $\sin(\pi n)=0$ every time: the tone vanishes.
 - **Joining the dots.** Straight lines between samples are not the reconstruction. A sampled sine can look jagged and still contain all the information.
 - **Using the frequency of interest instead of the highest one present.** Unwanted noise above $f_s/2$ folds down onto the signal.
 - **Forgetting that "band-limited" is an idealization.** A signal that starts and stops cannot have a strictly limited spectrum. In practice one asks that the power above $f_s/2$ be negligible.

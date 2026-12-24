@@ -69,7 +69,7 @@ So $\nabla^2f>0$ where the point lies below the average of its neighbours, and $
 
 ## Harmonic functions
 
-A function with $\nabla^2f=0$ throughout a region is called **harmonic** there. It equals its average over every sphere that lies, with its interior, inside the region. One consequence is that a harmonic function that is not constant has no local maximum or minimum in the interior: at a strict maximum, the average over a small sphere would have to be lower than the centre. Its extreme values sit on the boundary.
+A function with $\nabla^2f=0$ throughout a region is called **harmonic** there. It equals its average over every sphere that lies, with its interior, inside the region. One consequence is that a harmonic function that is not constant has no local maximum or minimum in the interior: at a maximum no value on a small sphere exceeds the centre, so the average can equal the centre only if the function is constant around it. Its extreme values sit on the boundary.
 
 The most important example is $1/r$, with $r=\sqrt{x^2+y^2+z^2}$. Since $\partial_xr=x/r$,
 

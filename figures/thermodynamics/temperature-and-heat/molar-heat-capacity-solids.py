@@ -1,5 +1,5 @@
 """Molar heat capacity of solids in the Einstein model, C = 3R x^2 e^x/(e^x - 1)^2 with x = theta/T.
-The temperatures theta are chosen to suit each solid; points are measured C_p near 25 C.
+The temperatures theta are illustrative values chosen to suit each solid; points are measured C_p near 25 C.
 Used by content/thermodynamics/temperature-and-heat/heat-capacity.md.
 
 Writes a small hand-built SVG (no matplotlib) next to this script.
@@ -33,7 +33,7 @@ R = 8.314
 X0, X1, Y0, Y1 = 62, 520, 272, 24
 T_MAX, C_MAX = 600, 30
 # name, Einstein temperature (K), measured C_p at 25 C in J/(mol K), colour, dash, marker
-SOLIDS = [("lead", 80, 26.4, RED, "", "circle"), ("copper", 240, 24.47, BLUE, "8 4", "square"),
+SOLIDS = [("lead", 80, 26.65, RED, "", "circle"), ("copper", 240, 24.47, BLUE, "8 4", "square"),
           ("diamond", 1320, 6.115, GREEN, "2 4", "triangle")]
 
 
