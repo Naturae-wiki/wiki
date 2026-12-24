@@ -124,7 +124,7 @@ $$
 \frac1f = \frac1{100} - \frac1{50} + \frac{70}{5000} = 0.004\unit{mm^{-1}}, \qquad f = 250\unit{mm} .
 $$
 
-The back focal distance is $250\times0.30 = 75\unit{mm}$, so the system is $145\unit{mm}$ long from the first lens to the sensor. The plane $H'$ is $175\unit{mm}$ to the left of the second lens, out in the open air. The size of the image depends on $f$, the length of the tube does not.
+The back focal distance is $250\times0.30 = 75\unit{mm}$, so the system is $145\unit{mm}$ long from the first lens to the sensor. The plane $H'$ is $175\unit{mm}$ to the left of the second lens, out in the open air. The size of the image is that of a $250\unit{mm}$ lens, in a tube little more than half as long.
 
 **An afocal pair.** If $d = f_1 + f_2$, then $1/f = 0$. Parallel rays leave parallel, and there is no focal point and no principal plane. This is a telescope set for a distant object. A ray at height $h$ leaves at $h_2 = -hf_2/f_1$, so the width of a beam is multiplied by $|f_2/f_1|$.
 

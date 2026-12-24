@@ -73,8 +73,6 @@ out.append(f'<rect x="{bx[0]:.1f}" y="{bx[1]:.1f}" width="{bx[2]:.1f}" height="{
 K, X0, Y0 = 17.5, 300, 150
 U = lambda x: X0 + K * (104 - x)
 V = lambda y: Y0 - K * y
-line([(bx[0] + bx[2], bx[1]), (X0, V(8))], w=0.7, dash="2 3")
-line([(bx[0] + bx[2], bx[1] + bx[3]), (X0, V(-8))], w=0.7, dash="2 3")
 out.append(f'<rect x="{X0}" y="{V(8):.1f}" width="{20 * K:.0f}" height="{16 * K:.0f}" fill="#fff" fill-opacity=".6" stroke="{INK}"/>')
 line([(X0, Y0), (X0 + 20 * K, Y0)], w=0.8)
 for h in range(-80, 81, 10):

@@ -73,7 +73,7 @@ Dividing by $\dd V$ gives the Euler equation. The mass of the parcel is constant
 The Euler equation has three components, and continuity adds a fourth equation. The unknowns are five: $\rho$, $p$ and the three components of $\vec v$. One more relation is needed.
 
 - For an **incompressible** fluid of uniform density, $\rho$ is a known constant and continuity becomes $\nabla\cdot\vec v = 0$. Four equations determine $\vec v$ and $p$.
-- For a gas one needs a relation between $p$ and $\rho$. If no heat is exchanged between parcels, each keeps its entropy, and for an ideal gas $p/\rho^{\gamma}$ stays constant for each parcel, with $\gamma$ the ratio of the heat capacities.
+- For a gas one needs a relation between $p$ and $\rho$. If no heat is exchanged between parcels and there are no shock waves, each keeps its entropy, and for an ideal gas $p/\rho^{\gamma}$ stays constant for each parcel, with $\gamma$ the ratio of the heat capacities.
 
 **Boundary condition.** At a solid wall at rest fluid cannot pass through, so $\vec v\cdot\vers n = 0$, with $\vers n$ the normal to the wall. Without friction nothing restrains the component *along* the wall: an ideal fluid slips freely.
 
@@ -103,7 +103,7 @@ $$
 p_2 - p_1 = -\rho\int_{v_1}^{v_2} v\,\dd v = -\tfrac12\rho\left(v_2^2 - v_1^2\right) = -500\times(64 - 4)\unit{Pa} = -30\unit{kPa}.
 $$
 
-**The rotating bucket.** A bucket of water turns about its vertical axis at angular speed $\omega$ until the water turns with it like a solid. A parcel at distance $r$ from the axis has acceleration $\omega^2r$ towards the axis. With $z$ upwards, the Euler equation gives
+**The rotating bucket.** A bucket of water turns about its vertical axis at angular speed $\omega$ until the water turns with it like a solid. Viscosity brought the water to this state, but now no layer slides over another, so there is no friction and the Euler equation holds exactly. A parcel at distance $r$ from the axis has acceleration $\omega^2r$ towards the axis. With $z$ upwards, the Euler equation gives
 
 $$
 \frac{\partial p}{\partial r} = \rho\,\omega^2 r,\qquad \frac{\partial p}{\partial z} = -\rho g .
@@ -124,10 +124,10 @@ Both are satisfied by $p = p_\text{c} + \tfrac12\rho\,\omega^2r^2 - \rho g z$, w
 - **Thinking that pressure itself pushes the fluid.** Only its *differences* do. High uniform pressure accelerates nothing.
 - **Reading it as "speed causes low pressure".** The force that accelerates a parcel is the pressure difference, but the pressure field itself is not given in advance. Velocity and pressure adjust together, so as to satisfy the equation, continuity and the boundary conditions.
 - **Forgetting that the equation is nonlinear.** The term $(\vec v\cdot\nabla)\vec v$ contains $\vec v$ twice, so the sum of two solutions is not in general a solution.
-- **Using it near walls.** Real fluids stick to walls. Viscosity is negligible where the *Reynolds number* $\rho vL/\eta$ is large ($L$ is the size of the flow and $\eta$ the viscosity), but not in the thin *boundary layer* next to a surface. An ideal fluid that starts from rest exerts no drag on a body moving steadily through it, contrary to experience.
+- **Using it near walls.** Real fluids stick to walls. Viscosity is negligible where the *Reynolds number* $\rho vL/\eta$ is large ($L$ is the size of the flow and $\eta$ the viscosity), but not in the thin *boundary layer* next to a surface. An unbounded, incompressible ideal fluid that starts from rest exerts no drag on a body moving steadily through it, contrary to experience.
 
 ## Connections
 
 Euler published the equation, together with continuity, in 1757. The system was complete only for incompressible fluids; Laplace supplied the adiabatic condition for gases in 1816.
 
-The equation joins the [continuity equation](continuity-equation.md) as the second pillar of ideal flow. Integrated along a streamline it gives *Bernoulli's principle*, and its curl gives the laws of *vorticity*. For flows with zero curl it leads to *potential flow*. Small disturbances of a fluid at rest obey a wave equation, whose solutions are *sound waves*. Adding viscous friction gives the *Navier-Stokes equations*, and in a rotating frame the *Coriolis effect* appears as an extra force.
+The equation joins the [continuity equation](continuity-equation.md) as the second pillar of ideal flow. Integrated along a streamline it gives *Bernoulli's principle*, and its curl gives the laws of *vorticity*. For flows with zero curl it leads to *potential flow*. Small disturbances of a fluid at rest obey a wave equation, whose solutions are *sound waves*. Adding viscous friction gives the *Navier-Stokes equations*, and in a rotating frame the centrifugal force and the *Coriolis effect* appear as extra forces.

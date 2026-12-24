@@ -11,6 +11,11 @@ references:
     url: https://en.wikipedia.org/wiki/Archimedes'_principle
     license: CC-BY-SA-4.0
     note: Checked the statement for wholly and partly immersed bodies, the density from weight and apparent immersed weight, and that surface tension is not included.
+  - title: Buoyancy
+    author: Wikipedia contributors
+    url: https://en.wikipedia.org/wiki/Buoyancy
+    license: CC-BY-SA-4.0
+    note: Checked stability with the centre of mass below or above the centre of buoyancy, the loss of buoyancy on compression, and that a block touching the bottom need not be pushed up.
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -92,7 +97,7 @@ Equilibrium requires more than equal forces: the weight, acting at the centre of
 
 ![Left: pressure forces on a submerged cube grow with depth, so the push from below exceeds the push from above. Middle and right: two floating blocks with half the density of water, tilted by 12 degrees. On the wide block the centre of buoyancy B shifts so far that the vertical through it meets the axis at M above the centre of mass G, and the pair of forces turns the block back. On the tall block M is below G and the tilt grows](../../../figures/fluid-dynamics/fluid-statics/buoyancy-and-stability.svg)
 
-Tilt a floating block of width $b$, immersed to a depth $d$, by a small angle $\theta$. On the lower side a wedge enters the water, on the other side an equal wedge leaves it. At distance $x$ from the axis the added depth is $x\theta$. For a length $\ell$ of the block, the first moment of volume changes by
+Take a floating block of width $b$ and length $\ell \ge b$, immersed to a depth $d$, and tilt it by a small angle $\theta$ about its long axis, the direction in which it turns over most easily. On the lower side a wedge enters the water, on the other side an equal wedge leaves it. At distance $x$ from the axis the added depth is $x\theta$. The first moment of volume changes by
 
 $$
 \int_{-b/2}^{b/2} x\,(x\theta)\,\ell\,\dd x = \frac{b^3\ell}{12}\,\theta .
@@ -118,7 +123,7 @@ $$
 
 and the density is $0.500\unit{kg}/3.33\times10^{-5}\unit{m^3} = 1.50\times10^4\unit{kg/m^3}$. Pure gold has $1.93\times10^4\unit{kg/m^3}$ and would have given $4.651\unit{N}$. The object is not pure gold, and no one had to measure its shape.
 
-**A helium balloon.** At $20\,^\circ\mathrm{C}$ and one atmosphere, air has density $1.204\unit{kg/m^3}$ and helium $0.166\unit{kg/m^3}$. A balloon of radius $15\unit{cm}$ has volume $0.01414\unit{m^3}$. It displaces $17.0\unit{g}$ of air and contains $2.4\unit{g}$ of helium, if the small extra pressure inside is ignored. It can lift $14.7\unit{g}$, rubber and string included.
+**A helium balloon.** At $20\,^\circ\mathrm{C}$ and one atmosphere, air has density $1.204\unit{kg/m^3}$ and helium $0.166\unit{kg/m^3}$. A balloon of radius $15\unit{cm}$ has volume $0.01414\unit{m^3}$. It displaces $17.0\unit{g}$ of air and contains $2.35\unit{g}$ of helium, if the small extra pressure inside is ignored. It can lift $14.7\unit{g}$, rubber and string included.
 
 ## Checks and limiting cases
 

@@ -80,7 +80,7 @@ $$
 **Step 4: product rule.** The identity $\nabla\cdot(\vec A\times\vec B) = \vec B\cdot(\nabla\times\vec A) - \vec A\cdot(\nabla\times\vec B)$ gives $\vec A\cdot(\nabla\times\vec B) = B^2 - \nabla\cdot(\vec A\times\vec B)$. With the [divergence theorem](../../geometry/vector-and-tensor-calculus/divergence-theorem.md), over a volume with surface $S$,
 
 $$
-W = \frac1{2\mu_0}\int B^2\,\dd V - \frac1{2\mu_0}\oint_S(\vec A\times\vec B)\cdot\vers n\,\dd S
+W = \frac1{2\mu_0}\int B^2\,\dd V - \frac1{2\mu_0}\oint_S(\vec A\times\vec B)\cdot\vers n\,\dd A
 $$
 
 **Step 5: let the volume grow to all space.** Far from a limited set of closed currents, $A$ decreases at least as fast as $1/r^2$ and $B$ as $1/r^3$, while the surface grows as $r^2$. The surface term falls at least as fast as $1/r^3$ and vanishes. What remains is

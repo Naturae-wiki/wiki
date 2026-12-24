@@ -111,7 +111,7 @@ $$
 \vec A(\vec r) = \frac{\mu_0}{4\pi}\int\frac{\vec J(\vec r\,')}{|\vec r - \vec r\,'|}\,\dd V',\qquad \vec A(\vec r) = \frac{\mu_0I}{4\pi}\oint\frac{\dd\vec\ell}{|\vec r - \vec r\,'|}
 $$
 
-the second form being for a thin wire. There is no cross product: each element of current contributes a piece of $\vec A$ *parallel to itself*. The potential therefore tends to follow the current, while $\vec B$ circles round it.
+the second form being for a thin wire, with $\vec r\,'$ the position of the element $\dd\vec\ell$. This solution does satisfy $\nabla\cdot\vec A = 0$, as assumed, because steady currents have $\nabla\cdot\vec J = 0$. There is no cross product: each element of current contributes a piece of $\vec A$ *parallel to itself*. The potential therefore tends to follow the current, while $\vec B$ circles round it.
 
 ## Worked example: a long solenoid
 
@@ -127,7 +127,7 @@ $$
 
 Outside there is a potential although there is no field: its curl vanishes there, but its circulation does not. For $n = 2000\unit{m^{-1}}$, $I = 3.0\unit{A}$ and $R = 2.0\unit{cm}$, $B = 7.54\unit{mT}$. The potential is $7.5\times10^{-5}\unit{T\,m}$ at the winding and $3.0\times10^{-5}\unit{T\,m}$ at $r = 5.0\unit{cm}$.
 
-**What it does to a charge.** Switch the current off quickly with a charge $q$ at rest at $r = 5.0\unit{cm}$. The falling flux induces an electric field in circles, $2\pi rE = -\pi R^2\,\dd B/\dd t$ (*Faraday's law*), so $E = -\dd A/\dd t$. The charge receives the impulse $\int qE\,\dd t = qA$, with $A$ the value before switching off. So $\vec A$, in this gauge, is the momentum per unit charge that the field can hand over; its unit is indeed $\mathrm{(kg\,m/s)/C}$. For an electron the impulse is $4.8\times10^{-24}\unit{kg\,m/s}$, enough for a speed of $5.3\times10^6\unit{m/s}$.
+**What it does to a charge.** Put a charge $q$ at rest at $r = 5.0\unit{cm}$ and switch the current off, so quickly that the charge hardly moves in the meantime. The falling flux induces an electric field in circles, $2\pi rE = -\pi R^2\,\dd B/\dd t$ (*Faraday's law*), so $E = -\dd A/\dd t$. The charge receives the impulse $\int qE\,\dd t = qA$, with $A$ the value before switching off. So $\vec A$, in this gauge, is the momentum per unit charge that the field can hand over; its unit is indeed $\mathrm{(kg\,m/s)/C}$. For an electron the impulse is $4.8\times10^{-24}\unit{kg\,m/s}$, enough for a speed of $5.3\times10^6\unit{m/s}$.
 
 ![Left: a long solenoid. The field (dashed) is uniform inside and zero outside, while the vector potential (solid), in units of its value at the winding, grows to the winding and falls as 1/r beyond it. Right: section across two long wires with opposite currents. Curves of constant potential, drawn at equal steps, are the lines of the magnetic field, so equal flux passes between neighbouring curves](../../../figures/electromagnetism/magnetostatics/vector-potential-solenoid-and-wires.svg)
 

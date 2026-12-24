@@ -66,7 +66,7 @@ $$
 \frac{1}{|\vec r - \vec r\,'|} \approx \frac1r\left(1 - \frac{2\,\vers r\cdot\vec r\,'}{r}\right)^{-1/2} \approx \frac1r + \frac{\vers r\cdot\vec r\,'}{r^2}
 $$
 
-**Step 2: the first term vanishes.** It gives $\frac1r\oint\dd\vec r\,' = 0$. A closed current has no $1/r$ term: this is the absence of magnetic charge, seen from far away.
+**Step 2: the first term vanishes.** It gives $\frac1r\oint\dd\vec r\,' = 0$. A closed current has no $1/r$ term in $\vec A$, and so no $1/r^2$ term in its field, the kind a single magnetic charge would give.
 
 **Step 3: the second term.** We need $\vec K = \oint(\vers r\cdot\vec r\,')\,\dd\vec r\,'$, where $\vers r$ is constant. Two facts are enough. First, the product $(\vers r\cdot\vec r\,')\,\vec r\,'$ returns to its starting value after one turn, so the integral of its differential is zero:
 
@@ -152,7 +152,7 @@ $$
 \tan\delta = 2\tan\lambda
 $$
 
-At $\lambda = 45^\circ$ this gives $\delta = 63^\circ$: a needle free to turn in all directions points mostly into the ground. The Earth's moment points roughly to the *south*, which is why the field enters the ground in the northern hemisphere.
+At $\lambda = 45^\circ$ north this gives $\delta = 63^\circ$: the north end of a needle free to turn in all directions points mostly into the ground. The Earth's moment points roughly to the *south*, which is why the field enters the ground in the northern hemisphere.
 
 ## Moment and angular momentum
 
@@ -168,7 +168,7 @@ $$
 \mu_B = \frac{e\hbar}{2m_e} = 9.27\times10^{-24}\unit{J/T}
 $$
 
-the **Bohr magneton**, the natural unit of atomic magnetism. An electron also has a moment due to its spin, very close to $1\mu_B$ although the spin angular momentum is only $\hbar/2$. The ratio is about twice that of an orbiting charge, a fact no picture of a rotating ball explains.
+the **Bohr magneton**, the natural unit of atomic magnetism. An electron also has a moment due to its spin, very close to $1\mu_B$ although the spin angular momentum is only $\hbar/2$. The ratio is about twice that of an orbiting charge, a fact explained by relativistic quantum mechanics.
 
 ## Checks
 

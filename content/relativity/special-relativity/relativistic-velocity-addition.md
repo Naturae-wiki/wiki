@@ -25,7 +25,7 @@ Walk forward at $1\unit{m/s}$ in a train that runs at $30\unit{m/s}$, and the gr
 
 ## The idea in words
 
-A velocity is a distance divided by a time. When we pass from the train to the ground, the Galilean rule corrects the distance and assumes that the time is the same. In relativity both the distance and the time between two events change with the frame, and so their ratio changes in a more complicated way. The time correction depends on how far the object has moved, so it is important precisely when the object is fast. It always works in the direction of keeping the result below $c$.
+A velocity is a distance divided by a time. When we pass from the train to the ground, the Galilean rule corrects the distance and assumes that the time is the same. In relativity both the distance and the time between two events change with the frame, and so their ratio changes in a more complicated way. The time correction depends on how far the object has moved, so it matters most when the object is fast. Together the two corrections never let the result exceed $c$.
 
 The word "addition" is a tradition. What is meant is a change of frame: *the same* object has velocity $\vec u'$ for one observer and $\vec u$ for another.
 

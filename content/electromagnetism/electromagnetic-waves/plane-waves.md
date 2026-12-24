@@ -125,7 +125,7 @@ $$
 
 Let it travel along $+x$ with $\vec E$ along $+z$ at some instant. Then $\vec B$ is along $\uI\times\uK = -\uJ$.
 
-**Which field pushes harder?** On a charge $q$ of speed $v$ the electric force is $qE$ and the magnetic at most $qvB = qE\,v/c$. For an electron at $10^6\unit{m/s}$ the ratio is $0.0033$. For slow charges the electric field does nearly all the work of moving them.
+**Which field pushes harder?** On a charge $q$ of speed $v$ the electric force is $qE$ and the magnetic at most $qvB = qE\,v/c$. For an electron at $10^6\unit{m/s}$ the ratio is $0.0033$. For slow charges the force is almost entirely electric. The work is done by the electric field alone at any speed, since the magnetic force is perpendicular to the velocity.
 
 **Light in glass.** Green light of $500\unit{nm}$ in vacuum has $f = 6.00\times10^{14}\unit{Hz}$. In glass with $n = 1.50$ it travels at $2.00\times10^8\unit{m/s}$ with wavelength $333\unit{nm}$ and unchanged frequency.
 

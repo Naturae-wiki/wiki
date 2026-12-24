@@ -153,7 +153,7 @@ Plates of $100\unit{cm^2}$ at $1.0\unit{mm}$ have $C_0 = 88.5\unit{pF}$. A slab 
 ## Common mistakes and limits
 
 - **Using the applied field in $\vec P = \varepsilon_0\chi\vec E$.** The field is the total one inside.
-- **Dividing by $\varepsilon_r$ for every shape.** It is right for a filled capacitor and for an unlimited medium, not for a sphere.
+- **Dividing by $\varepsilon_r$ for every shape.** It is right for a filled capacitor and for an unlimited medium, when the free charge is kept fixed. It is wrong for a sphere, and for a capacitor held at constant voltage, where the field does not change at all.
 - **Mixing up permittivity and strength.** $\varepsilon_r$ says how much a material polarizes. The **dielectric strength** says what field it stands before it breaks down and conducts: about $3\unit{MV/m}$ for air, $20\unit{MV/m}$ for polystyrene, $118\unit{MV/m}$ for mica.
 - **Taking $\varepsilon_r$ as a constant of nature.** It depends on temperature (for water it falls to about $56$ at $100\,^\circ\mathrm C$) and above all on frequency. The dipoles of water cannot follow the very rapid oscillation of visible light, where $\varepsilon_r$ is only $1.77$, the square of the refractive index.
 - **Applying Clausius-Mossotti to water.** The relation assumes induced dipoles. Permanent ones, strongly bound to their neighbours, need a different theory.

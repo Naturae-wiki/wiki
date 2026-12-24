@@ -16,6 +16,11 @@ references:
     url: https://en.wikipedia.org/wiki/Poynting_vector
     license: CC-BY-SA-4.0
     note: Checked the unit, the flow into a resistive wire, the power VI of a coaxial cable, circulating flow in static fields, the freedom to add a curl, and the roles of Umov and Heaviside.
+  - title: Solar constant
+    author: Wikipedia contributors
+    url: https://en.wikipedia.org/wiki/Solar_constant
+    license: CC-BY-SA-4.0
+    note: Checked the solar energy flux above the atmosphere, 1361 W/m2, and that it varies by only about 0.1 percent over the sunspot cycle.
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -95,7 +100,7 @@ $$
 S = \frac{EB}{\mu_0} = \frac{EI}{2\pi a} = 258\unit{W/m^2}
 $$
 
-A length $\ell$ has side area $2\pi a\ell$, so the power entering is $S\,2\pi a\ell = (E\ell)I = VI$, where $V$ is the voltage along it: here $1.12\unit{W}$ per metre. This is exactly the heat $RI^2$ released inside. In the steady state $\partial u/\partial t = 0$, and the inflow balances $\vec J\cdot\vec E$. (Charges on the surface of the wire usually add a radial field outside. With $\vec B$ it gives a flow *along* the wire, towards the rest of the circuit, which does not enter the metal.)
+A length $\ell$ has side area $2\pi a\ell$, so the power entering is $S\,2\pi a\ell = (E\ell)I = VI$, where $V$ is the voltage along it: here $1.12\unit{W}$ per metre. This is exactly the heat $RI^2$ released inside. In the steady state $\partial u/\partial t = 0$, and the inflow balances $\vec J\cdot\vec E$. (Charges on the surface of the wire usually add a radial field outside. With $\vec B$ it gives a flow *along* the wire, from the battery towards the rest of the circuit, which does not enter the metal.)
 
 ![Left: a resistive wire. The electric field points along the current and the magnetic field circles it, so the energy flux S enters the wire from all sides. Right: a coaxial cable with outer radius five times the inner one. The energy flux (dashed, relative to its value at the inner conductor) falls as the inverse square of the distance; the solid curve is the fraction of the total power carried within a distance r of the axis](../../../figures/electromagnetism/maxwells-equations/energy-flow-wire-and-coax.svg)
 
@@ -150,4 +155,4 @@ John Henry Poynting published the theorem in 1884. Oliver Heaviside found it ind
 
 ## Connections
 
-The theorem does for energy what the continuity equation does for [charge](../electrostatics-in-vacuum/electric-charge.md), starting from [Maxwell's equations](maxwells-equations.md). The field also carries momentum, with density $\vec S/c^2$, and its balance leads to the *Maxwell stress tensor*. The flux of $\vec S$ through a distant sphere is the power radiated by an accelerated charge, given by the *Larmor formula*, and by *antennas*. The [transport of energy by mechanical waves](../../mechanics/mechanical-waves/energy-transport-by-waves.md) follows the same pattern.
+The theorem does for energy what the continuity equation does for [charge](../electrostatics-in-vacuum/electric-charge.md), starting from [Maxwell's equations](maxwells-equations.md). The field also carries momentum, with density $\vec S/c^2$, and its balance leads to the *Maxwell stress tensor*. The flux of $\vec S$ through a distant sphere is the power radiated by a source: the *Larmor formula* gives it for an accelerated charge, and the same method applies to *antennas*. The [transport of energy by mechanical waves](../../mechanics/mechanical-waves/energy-transport-by-waves.md) follows the same pattern.

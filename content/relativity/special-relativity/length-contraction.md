@@ -55,7 +55,7 @@ $$
 \Delta t' = \gamma\left(\Delta t - \frac{v\,\Delta x}{c^2}\right) = -\frac{\gamma v L}{c^2} = -\frac{v L_0}{c^2}.
 $$
 
-The time difference is not zero. According to $S'$ the front end was marked *earlier* than the rear end, by $vL_0/c^2$. In that interval the ruler of $S$ moved backwards along the rod by $v\times vL_0/c^2$. So $S'$ agrees that $S$ obtained a small number, and explains it by marks not made together. No observer finds an inconsistency; they disagree only about what "at the same time" means.
+The time difference is not zero. According to $S'$ the front end was marked *earlier* than the rear end, by $vL_0/c^2$. In that interval the ruler of $S$, with the front mark on it, moved backwards along the rod by $v\times vL_0/c^2$. By the time the rear is marked, the two marks are only $L_0(1 - v^2/c^2) = L_0/\gamma^2$ apart. The ruler of $S$ is itself contracted by $\gamma$ in $S'$, so this distance reads $\gamma\times L_0/\gamma^2 = L_0/\gamma$ on it. So $S'$ agrees on the number that $S$ obtained, and explains it by marks not made together. No observer finds an inconsistency; they disagree only about what "at the same time" means.
 
 ## A second derivation: timing the passage
 

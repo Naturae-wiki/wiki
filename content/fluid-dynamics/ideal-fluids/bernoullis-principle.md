@@ -38,7 +38,7 @@ $$
 
 which engineers call pressure head, velocity head and elevation head.
 
-In general the constant differs from one streamline to another. If the flow is also **irrotational**, $\nabla\times\vec v = 0$, it is the same everywhere in the fluid.
+In general the constant differs from one streamline to another. If the steady flow is also **irrotational**, $\nabla\times\vec v = 0$, it is the same everywhere in the fluid.
 
 ## Derivation from the Euler equation
 
@@ -96,26 +96,33 @@ $$
 v = \sqrt{2gh}.
 $$
 
-This is **Torricelli's law**: the same speed as a body falling freely from height $h$. For $h = 2.0\unit{m}$, $v = 6.3\unit{m/s}$. If the surface has area $A$ and the jet area $a$, its speed is $va/A$ and the exact result is $v = \sqrt{2gh/(1 - a^2/A^2)}$. For $a/A = 0.01$ the correction to the speed is only $0.005$ per cent.
+This is **Torricelli's law**: the same speed as a body falling freely from height $h$. For $h = 2.0\unit{m}$, $v = 6.3\unit{m/s}$. (The jet narrows just outside a sharp-edged hole, so the flow rate is less than $v$ times the area of the hole.) If the surface has area $A$ and the narrowed jet area $a$, its speed is $va/A$ and the exact result is $v = \sqrt{2gh/(1 - a^2/A^2)}$. For $a/A = 0.01$ the correction to the speed is only $0.005$ per cent.
 
-**Measuring the speed of an aircraft.** Air that meets the open end of a forward-facing tube is brought to rest there. At this *stagnation point* the pressure is $p_0 = p + \tfrac12\rho v^2$. Comparing it with the static pressure $p$, taken from holes in a side wall, gives $v = \sqrt{2(p_0 - p)/\rho}$. With $\rho = 1.225\unit{kg/m^3}$, a difference of $2205\unit{Pa}$ means $60\unit{m/s}$. The instrument is the *Pitot tube*.
+**Measuring the speed of an aircraft.** Use the frame of the aircraft, because only there is the flow steady. Air that meets the open end of a forward-facing tube is brought to rest there. At this *stagnation point* the pressure is $p_0 = p + \tfrac12\rho v^2$. Comparing it with the static pressure $p$, taken from holes in a side wall, gives $v = \sqrt{2(p_0 - p)/\rho}$. With $\rho = 1.225\unit{kg/m^3}$, a difference of $2205\unit{Pa}$ means $60\unit{m/s}$. The instrument is the *Pitot tube*.
 
 ## Checks and limits
 
 - **Dimensions.** $\rho v^2$ is in $\mathrm{(kg/m^3)(m^2/s^2) = kg\,m^{-1}\,s^{-2} = Pa}$, and $\rho gz$ likewise.
 - **Fluid at rest.** $v = 0$ gives $p + \rho gz$ constant, which is [Stevin's law](../fluid-statics/hydrostatic-pressure.md).
 - **Constant pressure.** If $p$ is the same at both ends, $\tfrac12v^2 + gz$ is constant, the motion of a free projectile. A jet in air behaves so.
-- **Pressure cannot fall without limit.** When the absolute pressure of a liquid drops to its vapour pressure, bubbles form, a phenomenon called *cavitation*. Water at $20\,^\circ\mathrm{C}$ (vapour pressure about $2.3\unit{kPa}$), accelerated from rest at atmospheric pressure and constant height, gets there at about $14\unit{m/s}$.
+- **Pressure cannot fall without limit.** When the absolute pressure of a liquid drops to its vapour pressure, bubbles of vapour normally form, a phenomenon called *cavitation*. Water at $20\,^\circ\mathrm{C}$ (vapour pressure about $2.3\unit{kPa}$), accelerated from rest at atmospheric pressure and constant height, gets there at about $14\unit{m/s}$.
 - **Gases.** The formula holds for a gas as long as its density is nearly constant, that is, for speeds well below that of sound. When density changes without exchange of heat, $p/\rho$ is replaced by $\int\dd p/\rho$, the enthalpy per unit mass. For air brought to rest from a Mach number of $0.3$, the simple formula underestimates the pressure rise by about $2$ per cent.
 - **Friction.** In a long pipe of constant section the speed is constant, and yet the pressure falls. Viscosity turns mechanical energy into heat, and the sum decreases downstream.
 
 ## Common mistakes
 
-- **Comparing points on different streamlines.** Blow over a sheet of paper and it rises, but not because "the moving air has lower pressure than the still air below". The jet and the room air do not have the same constant. The jet leaves the mouth at about atmospheric pressure. The paper rises because the jet bends along it, and pressure is lower on the inside of a bend.
-- **The equal-time story of the wing.** It is often said that air passing above a wing must be faster in order to rejoin the air passing below. Nothing requires them to meet again, and in fact the upper air arrives first. Bernoulli's equation relates the pressures to the true speeds, but it does not explain why the speeds differ.
+- **Comparing points on different streamlines of a rotational flow.** In water that turns like a solid at angular speed $\omega$, the [Euler equation](euler-equation.md) gives $p = p_\text{c} + \tfrac12\rho\omega^2r^2 - \rho gz$. With $v = \omega r$ the Bernoulli sum is $p_\text{c} + \rho\omega^2r^2$: constant on each circular streamline, but different from one to the next. Here the *faster* water has the *higher* pressure.
+- **Assuming that moving air must have lower pressure than still air.** Blow over a sheet of paper and it rises, but not because "the moving air has lower pressure than the still air below". The jet and the room air do not have the same constant. The jet leaves the mouth at about atmospheric pressure. The paper rises because the jet bends along it, and pressure is lower on the inside of a bend.
+- **The equal-time story of the wing.** It is often said that air passing above a wing must be faster in order to rejoin the air passing below. Nothing requires them to meet again, and in fact the upper air arrives first. Bernoulli's equation relates the pressures to the true speeds, but it does not explain why the speeds differ. A wing is lifted because it turns the air downwards: the streamlines curve, the pressure is lower above than below, and the air pushed down pushes the wing up. This is the same lift that Bernoulli's equation gives from the speeds, not a rival or additional one.
 - **Reading it as cause and effect.** Speed does not "produce" low pressure. The parcel is accelerated by the difference of pressure.
 - **Applying it across a pump, a fan or a turbine.** These add or remove energy, so a term for their work per unit volume is needed.
-- **Using it for unsteady flow.** While a tap is being opened, $\partial\vec v/\partial t$ is not zero, and the simple form fails.
+- **Using it for unsteady flow.** While a tap is being opened, $\partial\vec v/\partial t$ is not zero, and the simple form fails. Integrating the Euler equation at one instant along a streamline from point 1 to point 2 (the term with the curl is perpendicular to the path and drops out) gives an extra term:
+
+$$
+\rho\int_1^2\frac{\partial\vec v}{\partial t}\cdot\dd\vec s + \left[p + \tfrac12\rho v^2 + \rho gz\right]_1^2 = 0 .
+$$
+
+Part of the pressure difference is then spent in speeding up the whole column of water.
 
 ## Connections
 

@@ -151,7 +151,7 @@ The field between two charged plates is often drawn as uniform inside and zero o
 - **Thinking that $\nabla\cdot\vec B = 0$ is a theorem.** It is a fact of experience: no magnetic charge has ever been found. If one were, this law and Faraday's would need new terms.
 - **Pushing them too far.** They are the classical limit of quantum electrodynamics. The photoelectric effect and the spectrum of a hot body lie beyond them, as do fields of extreme strength.
 
-They need no correction for high speeds, on the contrary. The same $c$ in every frame is one of the [postulates of special relativity](../../relativity/special-relativity/postulates-of-special-relativity.md).
+High speeds, on the other hand, call for no correction: the equations already agree with relativity. That $c$ is the same in every inertial frame is one of the [postulates of special relativity](../../relativity/special-relativity/postulates-of-special-relativity.md).
 
 Maxwell published an early form in 1861 and 1862; his paper of 1865 had twenty equations written out in components. Oliver Heaviside gave them the compact vector form used today. Already in 1855 Weber and Kohlrausch had found, by electrical measurements alone, a value of $3.107\times10^8\unit{m/s}$ for the constant $1/\sqrt{\mu_0\varepsilon_0}$, close to the speed of light. Maxwell drew the conclusion that light is an electromagnetic wave.
 

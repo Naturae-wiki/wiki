@@ -61,7 +61,7 @@ $$
 c^2\Delta\tau^2 = c^2\Delta t^2 - v^2\Delta t^2\quad\Rightarrow\quad \Delta\tau = \Delta t\,\sqrt{1 - \frac{v^2}{c^2}} .
 $$
 
-Proper time is the interval divided by $c$, so all observers agree on its value, whatever they say about $\Delta t$.
+Proper time is $\sqrt{s^2}/c$, where $s^2$ is the interval, so all observers agree on its value, whatever they say about $\Delta t$.
 
 **Changing velocity.** Divide the journey into steps $\dd t$ so short that the velocity is nearly constant in each. In every step $\dd\tau = \dd t\sqrt{1 - v^2/c^2}$, and adding the steps gives the integral. One physical assumption enters here: at each instant the clock ticks at the same rate as an unaccelerated clock with the same velocity, so that acceleration has no effect of its own. This **clock hypothesis** has been tested. In 1977, muons kept on a circular orbit at CERN, with accelerations of up to about $10^{18}$ times $g$, were found to have the lifetime expected from their speed alone.
 
@@ -97,7 +97,7 @@ $$
 \Delta\tau_\text{air} - \Delta\tau_\text{ground} = -\frac{(V \pm u)^2 - V^2}{2c^2}\,T = -\frac{u^2 \pm 2Vu}{2c^2}\,T ,
 $$
 
-which is $-263\unit{ns}$ eastward and $+152\unit{ns}$ westward. The westbound clock gains because it is the ground clock that moves faster.
+which is $-263\unit{ns}$ eastward and $+152\unit{ns}$ westward. The westbound clock gains because, in the non-rotating frame, it is the ground clock that moves faster.
 
 In October 1971 Hafele and Keating carried four caesium clocks around the world on commercial flights. For their real routes, which were not along the equator, the predicted effect of motion was $-184\pm18\unit{ns}$ eastward and $+96\pm10\unit{ns}$ westward. Gravity adds a gain of $144\pm14$ and $179\pm18\unit{ns}$, because clocks higher up run faster, an effect of general relativity. The predicted totals were $-40\pm23$ and $+275\pm21\unit{ns}$. The clocks showed $-59\pm10$ and $+273\pm7\unit{ns}$.
 

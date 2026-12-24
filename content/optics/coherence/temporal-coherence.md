@@ -52,10 +52,10 @@ $$
 Write the field as a sum of components with different frequencies, $E(t) = \sum_n a_n e^{-2\pi i\nu_nt}$. Then
 
 $$
-\langle E^*(t)E(t+\tau)\rangle = \sum_{m,n}\langle a_m^*a_n\rangle\,e^{2\pi i(\nu_m-\nu_n)t}\,e^{-2\pi i\nu_n\tau} .
+\langle E^*(t)E(t+\tau)\rangle = \sum_{m,n}a_m^*a_n\,\langle e^{2\pi i(\nu_m-\nu_n)t}\rangle\,e^{-2\pi i\nu_n\tau} .
 $$
 
-For stationary light the left side cannot depend on $t$. So the terms with $m \neq n$ must be absent: $\langle a_m^*a_n\rangle = 0$, different frequencies are uncorrelated. What remains is $\sum_n\langle|a_n|^2\rangle e^{-2\pi i\nu_n\tau}$, where $\langle|a_n|^2\rangle$ is the intensity at the frequency $\nu_n$. For a continuous spectrum with spectral density $S(\nu)$, the intensity per unit frequency,
+If $m \neq n$, the factor $e^{2\pi i(\nu_m-\nu_n)t}$ turns many times during the averaging time and its average is zero: different frequencies do not interfere on average. Only the terms with $m = n$ remain, $\sum_n|a_n|^2e^{-2\pi i\nu_n\tau}$, where $|a_n|^2$ is the intensity at the frequency $\nu_n$. For a continuous spectrum with spectral density $S(\nu)$, the intensity per unit frequency,
 
 $$
 \gamma(\tau) = \int_0^\infty g(\nu)\,e^{-2\pi i\nu\tau}\,\dd\nu, \qquad g(\nu) = \frac{S(\nu)}{\int_0^\infty S\,\dd\nu} .
@@ -115,13 +115,13 @@ the estimate used for the interferometer. The number of fringes visible on each 
 
 ## Worked examples
 
-**White light.** For a rectangular band $100\unit{nm}$ wide around $550\unit{nm}$, $\ell_c = 550^2/100\unit{nm} = 3.0\unit{\mu m}$ and $\tau_c = 1.0\times10^{-14}\unit{s}$, about five periods.
+**White light.** For a rectangular band $100\unit{nm}$ wide around $550\unit{nm}$, $\ell_c = 550^2/100\unit{nm} = 3.0\unit{\mu m}$ and $\tau_c = 1.0\times10^{-14}\unit{s}$, between five and six periods.
 
 **A filter.** The filter transmits a Gaussian band $10\unit{nm}$ wide at $600\unit{nm}$, so $\Delta\nu = 8.3\times10^{12}\unit{Hz}$ and $\ell_c = 0.664\,c/\Delta\nu = 24\unit{\mu m}$. If the mirror is moved $10\unit{\mu m}$ from equal arms, the delay is $\tau = 20\unit{\mu m}/c = 6.7\times10^{-14}\unit{s}$ and $\pi\Delta\nu\,\tau = 1.75$. The visibility is $\exp(-1.75^2/2.77) = 0.33$: fringes are still visible, but weak.
 
-**A sodium lamp.** One line of sodium at $589\unit{nm}$ is broadened by the thermal motion of the atoms. In a vapour at $500\unit{K}$ the Doppler effect gives a Gaussian of width $\Delta\nu = \nu_0\sqrt{8\ln2\,kT/(mc^2)} = 1.7\times10^9\unit{Hz}$, where $k$ is Boltzmann's constant and $m$ the mass of the atom. Then $\tau_c = 0.39\unit{ns}$ and $\ell_c = 12\unit{cm}$. If the pressure in the lamp is higher, collisions broaden the line and $\ell_c$ is shorter.
+**A sodium lamp.** One line of sodium at $589\unit{nm}$ is broadened by the thermal motion of the atoms. In a vapour at $500\unit{K}$ the Doppler effect gives a Gaussian of width $\Delta\nu = \nu_0\sqrt{8\ln2\,kT/(mc^2)} = 1.7\times10^9\unit{Hz}$, where $k$ is Boltzmann's constant and $m$ the mass of the atom. Then $\tau_c = 0.39\unit{ns}$ and $\ell_c = 12\unit{cm}$. This leaves out the hyperfine structure of the line: it has two main components about $1.8\unit{GHz}$ apart, so the real spectrum is wider and the fringes fade sooner. If the pressure in the lamp is higher, collisions broaden the line and $\ell_c$ is shorter.
 
-**A laser.** With a Lorentzian line of width $1.0\unit{MHz}$, $\tau_c = 0.32\unit{\mu s}$ and $\ell_c = 95\unit{m}$. Stabilized helium-neon lasers reach about $300\unit{m}$. For this reason a laser gives fringes without any care in matching the arms.
+**A laser.** With a Lorentzian line of width $1.0\unit{MHz}$, $\tau_c = 0.32\unit{\mu s}$ and $\ell_c = 95\unit{m}$. Stabilized helium-neon lasers reach about $300\unit{m}$. For this reason a laser gives fringes on a laboratory bench without any care in matching the arms.
 
 ## Checks and limiting cases
 

@@ -146,7 +146,7 @@ The far field is the angular spectrum itself. Each plane wave has had room to se
 
 ## Worked examples
 
-**A grating that images itself.** A plane wave crosses a plate that leaves the field $U = 1 + m\cos(2\pi x/\Lambda)$, with $m$ constant. It has three components: $f_x = 0$ and $f_x = \pm1/\Lambda$. After a distance $z$, apart from the common factor $e^{ikz}$,
+**A grating that images itself.** A plane wave crosses a plate that leaves the field $U = 1 + m\cos(2\pi x/\Lambda)$, with $m$ a real constant smaller than 1. It has three components: $f_x = 0$ and $f_x = \pm1/\Lambda$. After a distance $z$, in the Fresnel approximation and apart from the common factor $e^{ikz}$,
 
 $$
 U = 1 + m\,e^{-i\pi\lambda z/\Lambda^2}\cos\frac{2\pi x}\Lambda .

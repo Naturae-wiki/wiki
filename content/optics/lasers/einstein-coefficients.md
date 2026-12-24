@@ -99,7 +99,7 @@ $$
 \frac{N_2^\infty}{N} = \frac{(g_2/g_1)\,\bar n}{1 + \bar n(1 + g_2/g_1)} .
 $$
 
-For weak light this is proportional to $\bar n$. For $\bar n \to \infty$ it tends to $g_2/(g_1+g_2)$, that is, to $N_2/g_2 = N_1/g_1$. The transition is **saturated**: absorption and stimulated emission cancel, and the material becomes transparent. In this model, radiation at the frequency of the transition can equalize two levels but never invert them. This is why a steady *population inversion* requires at least a third level.
+For weak light this is proportional to $\bar n$. For $\bar n \to \infty$ it tends to $g_2/(g_1+g_2)$, that is, to $N_2/g_2 = N_1/g_1$. The transition is **saturated**: absorption and stimulated emission cancel, and the material becomes transparent. In this model, radiation at the frequency of the transition can equalize two levels but never invert them. This is why a steady *population inversion* pumped by light requires at least a third level.
 
 ## From coefficients to cross-sections
 
@@ -123,7 +123,7 @@ where $\vec d$ is the matrix element of the electric dipole moment between the t
 
 **The ultraviolet line of hydrogen.** For the decay from the state 2p to 1s, $\lambda = 121.6\unit{nm}$, and the exact wave functions give $|\vec d| = (128\sqrt2/243)\,ea_0 = 6.32\times10^{-30}\unit{C\,m}$, with $a_0$ the Bohr radius. The formula gives $A_{21} = 6.26\times10^8\unit{s^{-1}}$ and a lifetime of $1.6\unit{ns}$.
 
-**A visible line.** Let $\lambda = 500\unit{nm}$ and $A_{21} = 1.0\times10^8\unit{s^{-1}}$. Then $A_{21}/B_{21} = 8\pi h/\lambda^3 = 1.33\times10^{-13}\unit{J\,s/m^3}$ and $B_{21} = 7.5\times10^{20}\unit{m^3\,J^{-1}\,s^{-2}}$. If the line is a Gaussian $1.0\unit{GHz}$ wide, $g$ at the centre is $0.94\times10^{-9}\unit{s}$, and $\sigma = 9.3\times10^{-16}\unit{m^2}$. The geometrical area of an atom is of order $10^{-20}\unit{m^2}$, tens of thousands of times smaller: near resonance an atom acts on light far beyond its own size.
+**A visible line.** Let $\lambda = 500\unit{nm}$ and $A_{21} = 1.0\times10^8\unit{s^{-1}}$. Then $A_{21}/B_{21} = 8\pi h/\lambda^3 = 1.33\times10^{-13}\unit{J\,s/m^3}$ and $B_{21} = 7.5\times10^{20}\unit{m^3\,J^{-1}\,s^{-2}}$. If the line is a Gaussian $1.0\unit{GHz}$ wide, $g$ at the centre is $0.94\times10^{-9}\unit{s}$, and $\sigma = 9.3\times10^{-16}\unit{m^2}$. The geometrical area of an atom is of order $10^{-20}\unit{m^2}$, almost a hundred thousand times smaller: near resonance an atom acts on light far beyond its own size.
 
 **The radio line of hydrogen.** At $\lambda = 21.1\unit{cm}$ the ground state of hydrogen has a transition with $A_{21} = 2.9\times10^{-15}\unit{s^{-1}}$, so an isolated excited atom waits about 11 million years. Now surround it with thermal radiation at $100\unit{K}$. Since $h\nu/kT = 6.8\times10^{-4}$, $\bar n = 1470$, and the rate of emission becomes $(1+\bar n)A_{21}$: the mean wait is only $7400$ years. For visible light at the same temperature, $\bar n$ is zero for every practical purpose.
 
