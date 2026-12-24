@@ -38,6 +38,10 @@ All bases of a given space $V$ contain the same number of vectors; this number i
 
 **Example.** Are $\vec a = (1,1,0)$, $\vec b = (0,1,1)$, $\vec c = (1,0,1)$ a basis of $\mathbb{R}^3$? Solve $c_1\vec a + c_2\vec b + c_3\vec c = \vec 0$. This gives $c_1 + c_3 = 0$, $c_1 + c_2 = 0$, $c_2 + c_3 = 0$. The first two give $c_3 = c_2$, and the third then gives $2c_2 = 0$, so $c_2 = c_3 = 0$ and $c_1 = 0$. They are independent, and three independent vectors in a 3-dimensional space form a basis. The vector $(2,3,1)$ has components $c_1 = 2$, $c_2 = 1$, $c_3 = 0$: indeed $2(1,1,0) + 1(0,1,1) = (2,3,1)$.
 
+The figure draws this example. On the left are the three basis vectors; on the right the vector $(2,3,1)$ is reached by following $\vec a$ twice and then $\vec b$ once, while $\vec c$ is not needed because its component is $0$. The same arrow has components $(2,3,1)$ in the standard basis and $(2,1,0)$ in the basis $\vec a, \vec b, \vec c$.
+
+![Left: the basis vectors a = (1, 1, 0), b = (0, 1, 1) and c = (1, 0, 1) drawn from the origin in a 3D view. Right: the vector v = (2, 3, 1) obtained tip to tail as a + a + b, so its components in this basis are 2, 1, 0](../../../figures/algebra/linear-algebra/basis-coordinates.svg)
+
 ## Use in physics
 
 Choosing coordinates in mechanics, or choosing a set of basis states in quantum mechanics (for example spin up and spin down for a two-level system, dimension $2$), is choosing a basis. The dimension counts the independent degrees of freedom. Changes of basis are handled by [linear operators](linear-operators.md), and lengths and angles require an [inner product](inner-product.md).

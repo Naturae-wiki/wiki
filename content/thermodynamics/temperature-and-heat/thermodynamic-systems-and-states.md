@@ -29,6 +29,10 @@ A **thermodynamic system** is the part of the world under study: a gas in a cyli
 
 An **adiabatic** wall prevents heat exchange (an ideal thermos flask); a **diathermal** wall allows it (a thin metal sheet).
 
+The figure draws the three rows of the table. For each system the arrow on the left stands for matter and the dashed arrow on the right for energy: an arrow that crosses the boundary means the wall lets it through, an arrow that stops at the wall and is crossed out means it does not.
+
+![The three kinds of thermodynamic system. Open: matter and energy cross the boundary. Closed: only energy crosses. Isolated: nothing crosses.](../../../figures/thermodynamics/temperature-and-heat/system-types.svg)
+
 ## State variables
 
 The macroscopic **state** of a system in equilibrium is fixed by a small number of **state variables**: for a simple fluid, $p$, $V$, $T$ and the amount of substance $n$. They are linked by an [equation of state](equations-of-state.md), so only two of $p, V, T$ are independent for fixed $n$.
