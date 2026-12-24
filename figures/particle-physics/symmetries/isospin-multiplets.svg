@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 330" width="660" height="330" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<path d="M90 30V290H520M90 290h-5M90 253h-5M90 216h-5M90 179h-5M90 141h-5M90 104h-5M90 67h-5M90 30h-5M144 290v5M198 290v5M251 290v5M305 290v5M359 290v5M412 290v5M466 290v5" fill="none" stroke="#2b2724"/>
+<g text-anchor="end">
+<text x="82" y="294">0</text>
+<text x="82" y="257">200</text>
+<text x="82" y="220">400</text>
+<text x="82" y="183">600</text>
+<text x="82" y="145">800</text>
+<text x="82" y="108">1000</text>
+<text x="82" y="71">1200</text>
+<text x="82" y="34">1400</text>
+</g>
+<g text-anchor="middle">
+<text x="144" y="309">−3/2</text>
+<text x="198" y="309">−1</text>
+<text x="251" y="309">−1/2</text>
+<text x="305" y="309">0</text>
+<text x="359" y="309">1/2</text>
+<text x="412" y="309">1</text>
+<text x="466" y="309">3/2</text>
+<text x="305" y="327">third component of isospin, I₃</text>
+<text transform="translate(24 160) rotate(-90)">mass (MeV)</text>
+<path d="M144 61H466" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="5 4" fill="none"/>
+<polygon points="144,54 138,66 150,66" fill="#8C3B2E"/>
+<text x="144" y="49" fill="#8C3B2E">Δ⁻</text>
+<polygon points="251,54 245,66 257,66" fill="#8C3B2E"/>
+<text x="251" y="49" fill="#8C3B2E">Δ⁰</text>
+<polygon points="359,54 353,66 365,66" fill="#8C3B2E"/>
+<text x="359" y="49" fill="#8C3B2E">Δ⁺</text>
+<polygon points="466,54 460,66 472,66" fill="#8C3B2E"/>
+<text x="466" y="49" fill="#8C3B2E">Δ⁺⁺</text>
+<path d="M251 116H359" stroke="#2F5D7C" stroke-width="2" stroke-dasharray="5 4" fill="none"/>
+<circle cx="251" cy="116" r="6" fill="#2F5D7C"/>
+<text x="251" y="104" fill="#2F5D7C">n</text>
+<circle cx="359" cy="116" r="6" fill="#2F5D7C"/>
+<text x="359" y="104" fill="#2F5D7C">p</text>
+<path d="M198 264H412" stroke="#5B7F3A" stroke-width="2" stroke-dasharray="5 4" fill="none"/>
+<rect x="193" y="259" width="11" height="11" fill="#5B7F3A"/>
+<text x="198" y="252" fill="#5B7F3A">π⁻</text>
+<rect x="300" y="260" width="11" height="11" fill="#5B7F3A"/>
+<text x="305" y="253" fill="#5B7F3A">π⁰</text>
+<rect x="407" y="259" width="11" height="11" fill="#5B7F3A"/>
+<text x="412" y="252" fill="#5B7F3A">π⁺</text>
+</g>
+<polygon points="540,49 534,61 546,61" fill="#8C3B2E"/>
+<text x="552" y="60" fill="#8C3B2E">Δ(1232), I = 3/2</text>
+<text x="552" y="76" font-size="11">all four 1232 MeV</text>
+<circle cx="540" cy="102" r="6" fill="#2F5D7C"/>
+<text x="552" y="106" fill="#2F5D7C">nucleon, I = 1/2</text>
+<text x="552" y="122" font-size="11">p: 938.272 MeV</text>
+<text x="552" y="138" font-size="11">n: 939.565 MeV</text>
+<rect x="535" y="159" width="11" height="11" fill="#5B7F3A"/>
+<text x="552" y="168" fill="#5B7F3A">pion, I = 1</text>
+<text x="552" y="184" font-size="11">π⁺: 139.570 MeV</text>
+<text x="552" y="200" font-size="11">π⁰: 134.977 MeV</text>
+<text x="552" y="216" font-size="11">π⁻: 139.570 MeV</text>
+</svg>
