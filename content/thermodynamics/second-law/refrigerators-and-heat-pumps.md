@@ -14,7 +14,7 @@ references:
     author: "Wikipedia contributors"
     url: "https://en.wikipedia.org/wiki/Coefficient_of_performance"
     license: "CC-BY-SA-4.0"
-    note: "Heating coefficient one greater than cooling; about 4.5 for the best ground-source units between 0 and 35 °C."
+    note: "Heating coefficient one greater than cooling."
 aliases: [frigoriferi e pompe di calore, macchine frigorifere, pompa di calore]
 status: ai-draft
 generated_by: claude-opus-5-5
@@ -88,7 +88,7 @@ With old radiators that need water at $55^\circ\mathrm{C}$, the limit falls to $
 
 ![Heat delivered per unit of work by a heat pump against the outdoor temperature. Thick lines: the reversible limit for delivery at 35 °C (solid) and at 55 °C (dashed). Thin lines: machines that reach 45 % of the limit. Performance drops as it gets colder outside and as the heat is delivered hotter. The dotted line is an electric heater.](../../../figures/thermodynamics/second-law/heat-pump-performance.svg)
 
-The figure shows the awkward side of heat pumps: they do worst on the coldest days, when most heat is needed. It also shows the remedy. Low delivery temperatures, meaning large floor or wall surfaces, help all year. So does taking heat from the ground, which stays warmer than the air in winter. The thin lines assume that a machine reaches 45 % of its limit, a reasonable round figure for illustration; tests of the best ground-source units, between $0^\circ\mathrm{C}$ and $35^\circ\mathrm{C}$, give about $4.5$.
+The figure shows the awkward side of heat pumps: they do worst on the coldest days, when most heat is needed. It also shows the remedy. Low delivery temperatures, meaning large floor or wall surfaces, help all year. So does taking heat from the ground, which stays warmer than the air in winter. The thin lines assume that a machine reaches 45 % of its limit, a reasonable round figure for illustration; tests of ground-source units, between $0^\circ\mathrm{C}$ and $35^\circ\mathrm{C}$, typically give about $4.4$, and the best about $5$.
 
 ## Inside a refrigerator
 

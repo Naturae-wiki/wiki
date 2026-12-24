@@ -8,6 +8,12 @@ aliases: [equazioni di Eulero]
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []
+references:
+  - title: "Chandler wobble"
+    author: Wikipedia contributors
+    url: https://en.wikipedia.org/wiki/Chandler_wobble
+    license: CC-BY-SA-4.0
+    note: "Observed period 433 days, 305 days predicted for a rigid Earth, and the reason for the difference."
 ---
 For a wheel on a fixed axle, torque equals moment of inertia times angular acceleration. What replaces this law when the body is free to turn in any direction, like a thrown phone or a satellite? The torque still equals the rate of change of the angular momentum, but there is a difficulty: seen from the ground, the mass is constantly being rearranged, so the [inertia tensor](inertia-tensor.md) changes from moment to moment. Euler's way out is to ride on the body. In axes attached to it the inertia is constant. The price is an extra term, because those axes are turning. The result is three equations for the components of the angular velocity along the body's own axes, and they contain a surprise: a free body with no torque on it can still change the way it spins.
 

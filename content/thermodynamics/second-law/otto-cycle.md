@@ -14,7 +14,7 @@ references:
     author: "Wikipedia contributors"
     url: "https://en.wikipedia.org/wiki/Otto_cycle"
     license: "CC-BY-SA-4.0"
-    note: "Four-stroke patent of Beau de Rochas (1861), steps of the cycle, heat capacity ratios 1.4 and 1.3, knock."
+    note: "Four-stroke patent of Beau de Rochas, steps of the cycle, heat capacity ratios 1.4 and 1.3, knock."
 aliases: [ciclo Otto]
 status: ai-draft
 generated_by: claude-opus-5-5
@@ -24,7 +24,7 @@ In a petrol engine a mixture of air and fuel is squeezed, set alight by a spark,
 
 ## From the engine to the model
 
-The real engine works in four strokes of the piston: intake of the mixture, compression, power and exhaust. The principle was patented by Alphonse Beau de Rochas in 1861; Nikolaus Otto built the first engine that made it practical, in 1876.
+The real engine works in four strokes of the piston: intake of the mixture, compression, power and exhaust. The principle was patented by Alphonse Beau de Rochas in 1862; Nikolaus Otto built the first engine that made it practical, in 1876.
 
 The *air-standard* model makes three simplifications. The working substance is a fixed amount of air, treated as an ideal gas with constant heat capacities. Burning is replaced by heat $Q_h$ supplied from outside. Exhaust and intake are replaced by cooling at constant volume, in which heat $Q_c$ is given out. With $V_1$ the largest volume and $V_2$ the smallest, the steps are:
 

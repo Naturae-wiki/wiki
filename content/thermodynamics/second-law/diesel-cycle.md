@@ -4,6 +4,12 @@ title: "Diesel cycle"
 summary: "The idealized compression-ignition cycle and its efficiency."
 prerequisites: [thermodynamics/second-law/otto-cycle]
 tags: [thermodynamics, cycles, engines]
+references:
+  - title: "Diesel engine"
+    author: "Wikipedia contributors"
+    url: "https://en.wikipedia.org/wiki/Diesel_engine"
+    license: "CC-BY-SA-4.0"
+    note: "Compression ratios, efficiencies of car, lorry and large two-stroke ship engines, and dates of Diesel's work."
 aliases: [ciclo Diesel]
 status: ai-draft
 generated_by: claude-opus-5-5
@@ -97,7 +103,7 @@ Which cycle is better depends on what is held fixed. Suppose instead that the *h
 
 ## Limits and common mistakes
 
-- **Real efficiencies are lower.** Typical diesel engines reach $35$ to $45\,\%$, the largest slow ones about $50\,\%$. Heat lost to the walls, friction and the fall of $\gamma$ with temperature are the main causes: with $\gamma = 1.3$ the example gives $53\,\%$.
+- **Real efficiencies are lower.** Typical diesel engines reach $35$ to $45\,\%$, the largest slow ship engines up to about $55\,\%$. Heat lost to the walls, friction and the fall of $\gamma$ with temperature are the main causes: with $\gamma = 1.3$ the example gives $53\,\%$.
 - **Constant pressure is an idealization.** In modern fast engines part of the fuel burns almost at constant volume and part at nearly constant pressure. The *dual cycle* contains both steps.
 - **Confusing $r$ with $V_1/V_3$.** The compression ratio is $V_1/V_2$; the expansion from corner 3 is smaller.
 - **Using $C_V$ for the heat supplied.** The gas does work during step 2, so $C_p$ belongs there. This is the origin of the $\gamma$ in the denominator.

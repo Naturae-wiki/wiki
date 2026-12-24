@@ -19,6 +19,11 @@ references:
     url: "https://en.wikipedia.org/wiki/Kepler%27s_laws_of_planetary_motion"
     license: "CC-BY-SA-4.0"
     note: "Dates of publication; semi-major axes and periods of the planets used in the table and the figure."
+  - title: "Approximate Positions of the Planets"
+    author: "Jet Propulsion Laboratory, Solar System Dynamics"
+    url: "https://ssd.jpl.nasa.gov/planets/approx_pos.html"
+    license: "public-domain"
+    note: "Table 1: semi-major axes and mean longitude rates, from which the periods in the table were checked; source of the period of Saturn."
 ---
 Before anyone knew why the planets move, Johannes Kepler found out *how*. Working from the naked-eye observations of Tycho Brahe, he gave up the ancient requirement of circular motion and extracted three regularities: the shape of an orbit, the way the speed varies along it, and the way the period grows from one planet to the next. The first two come from his work on Mars, published in 1609, and the third from 1619. Later in the century Newton showed that all three follow from the [law of universal gravitation](universal-gravitation.md). The picture to keep in mind is a planet on a slightly off-centre track, hurrying when it is near the Sun and dawdling when it is far.
 
@@ -101,10 +106,10 @@ $$
 | Mercury | $0.3871$ | $0.2408$ | $1.000$ |
 | Earth | $1.0000$ | $1.0000$ | $1.000$ |
 | Jupiter | $5.203$ | $11.863$ | $1.001$ |
-| Saturn | $9.537$ | $29.502$ | $0.997$ |
+| Saturn | $9.537$ | $29.448$ | $1.000$ |
 | Neptune | $30.07$ | $164.79$ | $1.001$ |
 
-The periods range over a factor of almost $700$, and the ratio stays constant to a few parts in a thousand.
+The periods range over a factor of almost $700$, and the ratio stays constant to about one part in a thousand.
 
 ## Limits of the laws
 

@@ -82,7 +82,7 @@ $$
 T_\text{F} = \frac{23.93}{0.753} = 31.8\unit{h} .
 $$
 
-With $l = 67\unit{m}$ the period of the swing is $2\pi\sqrt{l/g} = 16.4\unit{s}$. In one swing there and back the plane turns by $\Omega\times16.4\unit{s} = 9.0\times10^{-4}\unit{rad}$, or $0.05^\circ$. For an amplitude of, say, $a = 3.0\unit{m}$ the turning point moves along the circle by $2.7\unit{mm}$ each time. Foucault's audience could watch the bob cut a new notch in a ridge of sand at every pass. In Palermo, at $38.1^\circ$, a full turn takes $38.8\unit{h}$.
+With $l = 67\unit{m}$ the period of the swing is $2\pi\sqrt{l/g} = 16.4\unit{s}$. In one swing there and back the plane turns by $\Omega\times16.4\unit{s} = 9.0\times10^{-4}\unit{rad}$, or $0.05^\circ$. For an amplitude of, say, $a = 3.0\unit{m}$ the turning point moves along the circle by $2.7\unit{mm}$ each time. At the Panthéon a pointer under the bob traced its path in a thin layer of sand, so the audience could watch the line turn. In Palermo, at $38.1^\circ$, a full turn takes $38.8\unit{h}$.
 
 The release leaves a small trace. A bob let go *at rest relative to the floor* has, in the turning axes, a sideways velocity $\Omega a$. There it moves on a very thin ellipse, whose half-width is $a\,\Omega/\omega_0 = 0.43\unit{mm}$. The track misses the centre by this much, as the exaggerated figure shows.
 

@@ -5,6 +5,12 @@ summary: "A semiclassical approximation for solutions of ODEs with a large or sm
 prerequisites: [analysis/variational-and-asymptotic-methods/asymptotic-expansions, differential-equations/special-functions/airy-functions]
 tags: [wkb, semiclassical, quantum-mechanics, asymptotics]
 aliases: [approssimazione WKB]
+references:
+  - title: "WKB approximation"
+    author: "Wikipedia contributors"
+    url: "https://en.wikipedia.org/wiki/WKB_approximation"
+    license: "CC-BY-SA-4.0"
+    note: "Origin of the name and date of the application to quantum mechanics (Wentzel, Kramers, Brillouin, 1926)."
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

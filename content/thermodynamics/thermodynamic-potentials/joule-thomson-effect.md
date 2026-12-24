@@ -77,7 +77,7 @@ with $C_p$ per mole. Attraction, through $a$, cools; size, through $b$, warms; a
 
 One of the two terms $a/(RT)$ comes from the internal energy: molecules moving apart gain potential energy. The other, together with $-b$, comes from the change of $pV$, the difference between the work done on the gas and by it. This second part changes sign already at the Boyle temperature $a/(Rb)$, half of $T_\text{inv}$. So cooling by throttling is not just the cooling of a [free expansion](../first-law/free-expansion.md) under another name.
 
-Measured inversion temperatures at low pressure are about $764\unit{K}$ for oxygen, $621\unit{K}$ for nitrogen, $202\unit{K}$ for hydrogen and only about $40\unit{K}$ for helium. Van der Waals gives $852\unit{K}$ for nitrogen: the right idea, but a rough number.
+Measured inversion temperatures at low pressure are about $764\unit{K}$ for oxygen, $621\unit{K}$ for nitrogen, $202\unit{K}$ for hydrogen and only about $45\unit{K}$ for helium. Van der Waals gives $852\unit{K}$ for nitrogen: the right idea, but a rough number.
 
 ## Worked example: nitrogen from 200 bar
 

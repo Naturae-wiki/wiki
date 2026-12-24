@@ -5,6 +5,12 @@ summary: Rational relations between the frequencies of a nearly integrable syste
 prerequisites: [mechanics/integrable-systems-and-perturbations/canonical-perturbation-theory]
 tags: [hamiltonian-mechanics, resonance, perturbation-theory]
 aliases: [risonanze nei sistemi hamiltoniani]
+references:
+  - title: "Kirkwood gap"
+    author: "Wikipedia contributors"
+    url: "https://en.wikipedia.org/wiki/Kirkwood_gap"
+    license: "CC-BY-SA-4.0"
+    note: "Positions of the 3:1 (2.502 AU) and 3:2 (3.972 AU) resonances with Jupiter; few asteroids near 2.50 AU, Hilda asteroids at 3:2."
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

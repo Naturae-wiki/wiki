@@ -5,6 +5,12 @@ summary: Under small analytic perturbations of a non-degenerate integrable Hamil
 prerequisites: [mechanics/integrable-systems-and-perturbations/resonances-in-hamiltonian-systems]
 tags: [hamiltonian-mechanics, kam-theory, invariant-tori, perturbation-theory]
 aliases: [teorema KAM, teorema di Kolmogorov-Arnold-Moser]
+references:
+  - title: "Kolmogorov–Arnold–Moser theorem"
+    author: "Wikipedia contributors"
+    url: "https://en.wikipedia.org/wiki/Kolmogorov%E2%80%93Arnold%E2%80%93Moser_theorem"
+    license: "CC-BY-SA-4.0"
+    note: "Kolmogorov 1954, Moser 1962 (twist maps), Arnold 1963 (analytic Hamiltonian systems); Diophantine and non-degeneracy conditions."
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

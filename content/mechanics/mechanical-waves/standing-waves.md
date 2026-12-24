@@ -15,6 +15,11 @@ references:
     url: "https://www.lightandmatter.com/lm/"
     license: "CC-BY-SA-3.0"
     note: "Section \"Standing waves\"."
+  - title: "Kundt's tube"
+    author: "Wikipedia contributors"
+    url: "https://en.wikipedia.org/wiki/Kundt%27s_tube"
+    license: "CC-BY-SA-4.0"
+    note: "Powder gathering at the displacement nodes of a standing sound wave."
 aliases: [onde stazionarie]
 status: ai-draft
 generated_by: claude-opus-5-5

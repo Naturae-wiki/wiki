@@ -106,7 +106,7 @@ This sensitivity explains why the tail controls so much. Chemical reactions that
 
 - **Dimensions.** $(m/k_\text{B}T)^{3/2}$ has the dimensions of an inverse speed cubed; times $v^2$ it leaves $[L^{-1}T]$, as a density in speed must have.
 - **Limits.** As $T \to 0$ the peak moves to $v = 0$ and narrows. For slow molecules $f \propto v^2$, the pure shell factor.
-- **Experiment.** Stern in 1920, Zartman and Ko in the early 1930s, and Miller and Kusch with high precision in 1955 let molecules escape from an oven (for Stern, a hot silvered wire) and sorted them by speed with rotating devices. Fast molecules reach the hole more often, so the beam follows $v^3e^{-\alpha v^2}$ rather than $v^2e^{-\alpha v^2}$. With that correction theory and measurement agree.
+- **Experiment.** In 1920 Stern measured the mean speed of silver atoms leaving a hot silvered wire, from the shift of their trace when the apparatus rotated. Zartman and Ko in the early 1930s, and Miller and Kusch with high precision in 1955, let molecules escape from an oven and sorted them by speed with rotating devices. Fast molecules reach the hole more often, so the beam follows $v^3e^{-\alpha v^2}$ rather than $v^2e^{-\alpha v^2}$. With that correction theory and measurement agree.
 
 ## Common mistakes and limits
 

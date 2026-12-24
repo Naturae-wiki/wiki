@@ -15,6 +15,11 @@ references:
     url: "https://www.lightandmatter.com/sn/"
     license: "CC-BY-SA-3.0"
     note: "Ch. 4, section \"Application to planetary motion\"."
+  - title: "Halley's Comet"
+    author: "Wikipedia contributors"
+    url: "https://en.wikipedia.org/wiki/1P/Halley"
+    license: "CC-BY-SA-4.0"
+    note: "Perihelion and aphelion distances of the example, and the speed of 0.91 km/s at aphelion."
 aliases: [conservazione del momento angolare]
 status: ai-draft
 generated_by: claude-opus-5-5
@@ -58,7 +63,7 @@ This is the second of [Kepler's laws](../gravitation-and-central-forces/keplers-
 
 ![An elliptical orbit around a center of force $O$. The two shaded sectors are swept in equal times and have equal areas. At the nearest and farthest points the velocity is perpendicular to the radius, so $r_\text{p}v_\text{p} = r_\text{a}v_\text{a}$; here the farthest point is four times as far away and the speed there is four times smaller.](../../../figures/mechanics/angular-momentum/equal-areas.svg)
 
-At the nearest point (index p, periapsis) and the farthest point (index a, apoapsis) the velocity is perpendicular to the radius, and $L = mrv$ gives $r_\text{p}v_\text{p} = r_\text{a}v_\text{a}$. **Example.** Halley's comet passes $0.586$ astronomical units from the Sun at $54.6\unit{km/s}$, and its farthest point is at $35.1$ astronomical units. Its speed there is $54.6\times0.586/35.1 = 0.91\unit{km/s}$, sixty times smaller. The law of gravity was not needed for this step.
+At the nearest point (index p, periapsis) and the farthest point (index a, apoapsis) the velocity is perpendicular to the radius, and $L = mrv$ gives $r_\text{p}v_\text{p} = r_\text{a}v_\text{a}$. **Example.** Halley's comet passes $0.59$ astronomical units from the Sun at $54.4\unit{km/s}$, and its farthest point is at $35.1$ astronomical units. Its speed there is $54.4\times0.59/35.1 = 0.91\unit{km/s}$, sixty times smaller. The law of gravity was not needed for this step.
 
 ## Worked example: pulling in a puck
 

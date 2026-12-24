@@ -72,10 +72,10 @@ with $\gamma$ a constant of the metal and $T_c$ the transition temperature.
 
 *Is there a latent heat?* Integrating $C/T$ from zero gives $S_s = \gamma T^3/T_c^2$ and $S_n = \gamma T$. At $T_c$ both equal $\gamma T_c$, so $\Delta S = 0$ and there is none. *Does the heat capacity jump?* At $T_c$ it falls from $3\gamma T_c$ to $\gamma T_c$ on warming, a jump of $2\gamma T_c$. This is the left panel of the figure below.
 
-*What do the Ehrenfest equations add?* For lead $T_c = 7.19\unit{K}$, and the jump per unit volume, estimated from the critical field, is about $2.8\times10^3\unit{J/(m^3\,K)}$, higher in the superconducting state. Pressure lowers $T_c$ by roughly $0.4\unit{K}$ per gigapascal, so the line has slope $\dd p/\dd T \approx -2.5\times10^9\unit{Pa/K}$. The first equation then predicts
+*What do the Ehrenfest equations add?* For lead $T_c = 7.19\unit{K}$, and the jump per unit volume, found from measurements of the critical field, is about $3.1\times10^3\unit{J/(m^3\,K)}$, higher in the superconducting state. Pressure lowers $T_c$ by roughly $0.38\unit{K}$ per gigapascal, so the line has slope $\dd p/\dd T \approx -2.6\times10^9\unit{Pa/K}$. The first equation then predicts
 
 $$
-\Delta\beta = \frac{\Delta C_p/V}{T_c\,\dd p/\dd T} \approx \frac{2.8\times10^3}{7.19\times(-2.5\times10^9)} \approx -1.6\times10^{-7}\unit{K^{-1}} .
+\Delta\beta = \frac{\Delta C_p/V}{T_c\,\dd p/\dd T} \approx \frac{3.1\times10^3}{7.19\times(-2.6\times10^9)} \approx -1.7\times10^{-7}\unit{K^{-1}} .
 $$
 
 The expansion coefficient drops on entering the superconducting state, by an amount several hundred times smaller than the expansion coefficient of lead at room temperature, $8.7\times10^{-5}\unit{K^{-1}}$.

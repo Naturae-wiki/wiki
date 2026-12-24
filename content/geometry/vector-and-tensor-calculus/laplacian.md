@@ -5,6 +5,12 @@ summary: The divergence of the gradient, a second-order operator measuring how a
 prerequisites: [geometry/vector-and-tensor-calculus/divergence]
 tags: [vector-calculus, differential-operators, pde]
 aliases: [laplaciano, operatore di Laplace]
+references:
+  - title: "Thermal diffusivity"
+    author: "Wikipedia contributors"
+    url: "https://en.wikipedia.org/wiki/Thermal_diffusivity"
+    license: "CC-BY-SA-4.0"
+    note: "Table of values: 11.72 mm²/s for steel with 1% carbon."
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []
@@ -93,7 +99,7 @@ $$
 \nabla^2T\approx\frac{T_1+T_2+T_3+T_4-4T_0}{h^2}=\frac{90-84}{(0.01)^2}=6\times10^4\unit{K/m^2} .
 $$
 
-The neighbours average $22.5\unit{^\circ C}$, so the point is $1.5\unit{K}$ too cold and must warm up. How fast is given by the [heat equation](../../differential-equations/partial-differential-equations/heat-equation.md), $\partial_tT=D\,\nabla^2T$, where $D$ is the thermal diffusivity. With $D\approx1.2\times10^{-5}\unit{m^2/s}$, a typical value for carbon steel, the initial rate is $0.72\unit{K/s}$. The units agree: $\mathrm{m^2/s}$ times $\mathrm{K/m^2}$ is $\mathrm{K/s}$. This five-point formula is also how a computer solves such equations.
+The neighbours average $22.5\unit{^\circ C}$, so the point is $1.5\unit{K}$ too cold and must warm up. How fast is given by the [heat equation](../../differential-equations/partial-differential-equations/heat-equation.md), $\partial_tT=D\,\nabla^2T$, where $D$ is the thermal diffusivity. With $D\approx1.2\times10^{-5}\unit{m^2/s}$, the value for steel with $1\,\%$ of carbon, the initial rate is $0.72\unit{K/s}$. The units agree: $\mathrm{m^2/s}$ times $\mathrm{K/m^2}$ is $\mathrm{K/s}$. This five-point formula is also how a computer solves such equations.
 
 ## The Laplacian of a vector field
 

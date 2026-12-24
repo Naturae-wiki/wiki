@@ -61,7 +61,7 @@ $$
 
 or $2.5\unit{bar}$, enough to hold up a column of water $25\unit{m}$ high. The same solution has its freezing point lowered by only about $0.2\unit{K}$.
 
-**Sea water** contains about $1.15\unit{mol/L}$ of ions, counted one by one. The law gives $28.5\unit{bar}$ at $298\unit{K}$. The usual figure is about $27\unit{bar}$; the ions attract each other and are slightly less effective than independent particles. It corresponds to a column of some $270\unit{m}$.
+**Sea water** contains about $1.15\unit{mol/L}$ of ions, counted one by one. The law gives $28.5\unit{bar}$ at $298\unit{K}$. The measured value is lower, about $26\unit{bar}$, because the ions attract each other and are slightly less effective than independent particles. The round figure usually quoted, and used below, is $27\unit{bar}$. It corresponds to a column of some $270\unit{m}$.
 
 **Large molecules.** Take $1.0\unit{g}$ of a protein of molar mass $50\,000\unit{g/mol}$ in a litre: $c = 0.020\unit{mol/m^3}$ and $\Pi = 50\unit{Pa}$, a water column of $5\unit{mm}$. That can be measured. The freezing point would shift by $4\times10^{-5}\unit{K}$, which is very hard to detect. *Osmometry* is therefore a good way to find the molar mass of proteins and polymers. In practice $\Pi/c$ is measured at several concentrations and extrapolated to $c = 0$, because large molecules disturb each other even when few in number.
 

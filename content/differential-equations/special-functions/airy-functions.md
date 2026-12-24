@@ -5,6 +5,12 @@ summary: Solutions of the equation y'' = x y, describing behavior near a turning
 prerequisites: [differential-equations/ordinary-differential-equations/second-order-linear-odes]
 tags: [airy, turning-point, wkb]
 aliases: [funzioni di Airy]
+references:
+  - title: "Airy function"
+    author: "Wikipedia contributors"
+    url: "https://en.wikipedia.org/wiki/Airy_function"
+    license: "CC-BY-SA-4.0"
+    note: "Origin of the name in Airy's work on optics, the relation to Bessel functions, and the triangular potential well."
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

@@ -84,7 +84,7 @@ The second sum is zero by definition. In the first one $m_i\vec a_i$ is the forc
 
 ## Orbital and spin parts
 
-The two angular momenta are related by the second of [Koenig's theorems](koenigs-theorems.md):
+The two angular momenta are related by one of [Koenig's theorems](koenigs-theorems.md):
 
 $$
 \vec L_O = \vec r_\text{cm}\times M\vec v_\text{cm} + \vec L_\text{cm} .

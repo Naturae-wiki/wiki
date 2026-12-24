@@ -8,6 +8,12 @@ aliases: [risonanza parametrica]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []
+references:
+  - title: "Kapitza's pendulum"
+    author: Wikipedia contributors
+    url: https://en.wikipedia.org/wiki/Kapitza%27s_pendulum
+    license: CC-BY-SA-4.0
+    note: "History: stability of the shaken inverted pendulum, explained by Kapitza in 1951."
 ---
 A child on a swing needs nobody to push. By standing up and squatting at the right moments the child makes the swing go higher, changing not a force but a property of the oscillator itself. **Parametric resonance is the growth of an oscillation when one of its parameters, such as a length or a stiffness, is varied periodically**, and it is strongest when the variation has **twice** the natural frequency. The reason for the factor two is simple: an oscillator passes its turning points twice in each cycle, and each passage is an opportunity to feed in energy.
 

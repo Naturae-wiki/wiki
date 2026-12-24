@@ -5,6 +5,12 @@ summary: Integrals involving square roots of cubic or quartic polynomials and th
 prerequisites: [differential-equations/special-functions/gamma-and-beta-functions]
 tags: [elliptic-integrals, pendulum, jacobi-functions]
 aliases: [integrali ellittici e funzioni ellittiche, integrali ellittici, funzioni ellittiche]
+references:
+  - title: "Elliptic integral"
+    author: "Wikipedia contributors"
+    url: "https://en.wikipedia.org/wiki/Elliptic_integral"
+    license: "CC-BY-SA-4.0"
+    note: "Reduction to the three Legendre forms and computation of the complete integrals with the arithmetic–geometric mean."
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

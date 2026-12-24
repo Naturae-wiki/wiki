@@ -70,7 +70,7 @@ out.append(text(CX, 20, "shaded sectors: equal areas, equal times", anchor="midd
 
 # --- Right: periods of the planets ---
 PLANETS = [("Mercury", 0.38710, 87.9693), ("Venus", 0.72333, 224.7008), ("Earth", 1, 365.2564),
-           ("Mars", 1.52366, 686.9796), ("Jupiter", 5.20336, 4332.8201), ("Saturn", 9.53707, 10775.599),
+           ("Mars", 1.52366, 686.9796), ("Jupiter", 5.20336, 4332.8201), ("Saturn", 9.53707, 10755.9),
            ("Uranus", 19.1913, 30687.153), ("Neptune", 30.0690, 60190.03)]
 
 

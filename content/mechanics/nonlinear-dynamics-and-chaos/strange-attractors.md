@@ -8,6 +8,12 @@ aliases: [attrattori strani]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []
+references:
+  - title: "Hénon map"
+    author: Wikipedia contributors
+    url: https://en.wikipedia.org/wiki/H%C3%A9non_map
+    license: CC-BY-SA-4.0
+    note: "Introduction by Hénon in 1976, classical parameters, box-counting dimension 1.261 (compare 1.26 here)."
 ---
 Friction makes a system forget. A pendulum in air ends up hanging still, and a clock settles into its tick, whatever the start. One might expect every dissipative system to finish in some such dull state. Some do not: they settle, but onto a set on which the motion itself never becomes regular. A **strange attractor draws in all trajectories from its surroundings, yet drives them apart along itself**, and it has fine structure at every scale. The picture is a baker working dough: roll it out, fold it over, roll it out again. Two raisins that start side by side are soon far apart, but the dough never leaves the table.
 

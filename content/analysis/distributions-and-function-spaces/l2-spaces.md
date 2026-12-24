@@ -11,6 +11,11 @@ references:
     url: "https://en.wikipedia.org/wiki/Lp_space"
     license: "CC-BY-SA-4.0"
     note: "Identification of functions equal almost everywhere, completeness (Riesz-Fischer), comparison of the 1-norm and 2-norm by Cauchy-Schwarz."
+  - title: "Riesz–Fischer theorem"
+    author: "Wikipedia contributors"
+    url: "https://en.wikipedia.org/wiki/Riesz%E2%80%93Fischer_theorem"
+    license: "CC-BY-SA-4.0"
+    note: "Date and authors of the theorem (Riesz and Fischer, 1907) and its use as a name for the completeness of the space."
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

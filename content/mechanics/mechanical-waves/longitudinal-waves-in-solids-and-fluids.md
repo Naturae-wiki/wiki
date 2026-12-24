@@ -15,6 +15,11 @@ references:
     url: "https://www.lightandmatter.com/lm/"
     license: "CC-BY-SA-3.0"
     note: "Section \"Sound waves\"."
+  - title: "Speed of sound"
+    author: "Wikipedia contributors"
+    url: "https://en.wikipedia.org/wiki/Speed_of_sound"
+    license: "CC-BY-SA-4.0"
+    note: "Newton and Laplace, values for air and water, rods compared with bulk solids."
 aliases: [onde longitudinali]
 status: ai-draft
 generated_by: claude-opus-5-5

@@ -15,12 +15,17 @@ references:
     url: "https://www.lightandmatter.com/sn/"
     license: "CC-BY-SA-3.0"
     note: "Ch. 3, section \"The center of mass frame of reference\"."
+  - title: "König's theorem (kinetics)"
+    author: "Wikipedia contributors"
+    url: "https://en.wikipedia.org/wiki/K%C3%B6nig%27s_theorem_(kinetics)"
+    license: "CC-BY-SA-4.0"
+    note: "Origin of the name and statement of both parts, with the angular momentum listed first."
 aliases: [teoremi di König]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []
 ---
-A hammer thrown across a field flies and spins at the same time. How much of its kinetic energy belongs to the flight, and how much to the spin? In general such a question has no clean answer: the kinetic energy is quadratic in the velocities, and a sum of two motions gives mixed terms. **Koenig's theorems** (after Samuel König; also written König) say that one choice makes the mixed terms vanish. If the motion is split into that *of* the [center of mass](../newtonian-dynamics/center-of-mass.md) and that *about* it, then the kinetic energy and the angular momentum are both the plain sum of the two parts.
+A hammer thrown across a field flies and spins at the same time. How much of its kinetic energy belongs to the flight, and how much to the spin? In general such a question has no clean answer: the kinetic energy is quadratic in the velocities, and a sum of two motions gives mixed terms. **Koenig's theorems** (after Samuel König; also written König) say that one choice makes the mixed terms vanish. If the motion is split into that *of* the [center of mass](../newtonian-dynamics/center-of-mass.md) and that *about* it, then the kinetic energy and the angular momentum are both the plain sum of the two parts. Books differ on which of the two statements they call the first.
 
 ## Setting up
 
@@ -102,7 +107,7 @@ $$
 in general not zero. There are two useful consequences.
 
 - **Smallest kinetic energy.** Since $\frac12Mv_\text{cm}^2\ge0$, no frame in uniform motion shows less kinetic energy than the center-of-mass frame.
-- **Parallel axes.** If a [rigid body](../rigid-body/rigid-body-kinematics.md) turns at $\omega$ about a fixed axis at distance $d$ from its center of mass, then $v_\text{cm} = \omega d$ and $K = \frac12M\omega^2d^2 + \frac12I_\text{cm}\omega^2$. This must equal $\frac12I\omega^2$, so $I = I_\text{cm} + Md^2$: the [parallel axis theorem](../rigid-body/parallel-axis-theorem.md) is the first of Koenig's theorems in disguise. Here $I$ and $I_\text{cm}$ are moments of inertia, in $\mathrm{kg\,m^2}$.
+- **Parallel axes.** If a [rigid body](../rigid-body/rigid-body-kinematics.md) turns at $\omega$ about a fixed axis at distance $d$ from its center of mass, then $v_\text{cm} = \omega d$ and $K = \frac12M\omega^2d^2 + \frac12I_\text{cm}\omega^2$. This must equal $\frac12I\omega^2$, so $I = I_\text{cm} + Md^2$: the [parallel axis theorem](../rigid-body/parallel-axis-theorem.md) is the energy theorem in disguise. Here $I$ and $I_\text{cm}$ are moments of inertia, in $\mathrm{kg\,m^2}$.
 
 ## Where they are used
 

@@ -81,7 +81,7 @@ Release $Q = 1.0\times10^6\unit{J/m^2}$ on a plane inside a large block. The tem
 
 After $400\unit{s}$ the width has doubled to $0.305\unit{m}$ and the peak has halved to $0.38\unit{K}$, as in the figure.
 
-**Rule of thumb.** The time to diffuse over a distance $\ell$ is of order $\ell^2/D$. For copper this is $0.86\unit{s}$ over $1\unit{cm}$, but $8600\unit{s}$, about $2.4$ hours, over $1\unit{m}$. For wood, with $D \approx 1.5\times10^{-7}\unit{m^2/s}$, even $1\unit{cm}$ takes about eleven minutes, which is why a wooden handle protects your hand.
+**Rule of thumb.** The time to diffuse over a distance $\ell$ is of order $\ell^2/D$. For copper this is $0.86\unit{s}$ over $1\unit{cm}$, but $8600\unit{s}$, about $2.4$ hours, over $1\unit{m}$. For wood, with $D$ of order $10^{-7}\unit{m^2/s}$, even $1\unit{cm}$ takes of order a quarter of an hour, which is why a wooden handle protects your hand.
 
 ## What solutions look like
 

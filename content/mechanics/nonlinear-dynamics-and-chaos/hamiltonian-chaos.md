@@ -80,7 +80,7 @@ For $E<1/6$ a star that starts near the centre is held inside a triangular regio
 ## Common mistakes and limits
 
 - **"Chaotic means ergodic."** An ergodic system has almost every orbit exploring the whole energy surface evenly. A system with a positive measure of tori does not. Ergodicity has been proved for some special systems without tori, such as Sinai's dispersing billiards.
-- **"The chaotic sea is proved to have positive area."** Pictures leave little doubt, but for the standard map this is still an open problem. What is proved is that chaotic orbits exist.
+- **"The chaotic sea is proved to have positive area."** Pictures leave little doubt, but for the standard map this was an open problem for decades. Preprints of 2026 announce a proof for sufficiently large $K$; the only explicit bound is astronomical. At the moderate $K$ of the pictures, what is proved is that chaotic orbits exist.
 - **Trusting short runs.** Chaotic orbits can stick near an island for a very long time and look regular. This also makes correlations decay slowly, often as a power of time.
 - **Trusting any integrator.** A method that does not respect the Hamiltonian structure can add false damping; long runs use [symplectic integrators](../../numerical-analysis/differential-equations/symplectic-integrators.md).
 

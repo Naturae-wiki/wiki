@@ -5,6 +5,12 @@ summary: A family of series solving a second-order ODE with three regular singul
 prerequisites: [differential-equations/ordinary-differential-equations/frobenius-method, differential-equations/special-functions/gamma-and-beta-functions]
 tags: [hypergeometric, series, ode]
 aliases: [funzioni ipergeometriche]
+references:
+  - title: "Hypergeometric function"
+    author: "Wikipedia contributors"
+    url: "https://en.wikipedia.org/wiki/Hypergeometric_function"
+    license: "CC-BY-SA-4.0"
+    note: "Convergence for |z| < 1, continuation beyond the disk, and Riemann's characterization by three regular singular points."
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []

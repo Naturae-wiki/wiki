@@ -4,6 +4,12 @@ title: "Minimum entropy production"
 summary: "Prigogine's principle for linear non-equilibrium steady states."
 prerequisites: [thermodynamics/irreversible-thermodynamics/onsager-relations]
 tags: [thermodynamics, non-equilibrium, steady-states]
+references:
+  - title: "Prigogine's theorem"
+    author: "Wikipedia contributors"
+    url: "https://en.wikipedia.org/wiki/Prigogine%27s_theorem"
+    license: "CC-BY-SA-4.0"
+    note: "Conditions: linear laws, Onsager relations, constant coefficients. It dates the proof to 1947; Prigogine's Nobel autobiography gives 1945."
 aliases: [principio di minima produzione di entropia, teorema di Prigogine]
 status: ai-draft
 generated_by: claude-opus-5-5
