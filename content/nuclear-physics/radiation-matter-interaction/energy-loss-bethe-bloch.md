@@ -58,7 +58,7 @@ The symbols are:
 
 The result is a **mass stopping power**, usually quoted in $\mathrm{MeV\,cm^2/g}$; multiplying by the density gives the loss per centimetre. Hans Bethe derived the non-relativistic formula from quantum mechanics in 1930 and the relativistic one in 1932; Felix Bloch added corrections in 1933, hence the double name. The Particle Data Group quotes it as accurate to a few per cent for $0.1 \lesssim \beta\gamma \lesssim 1000$.
 
-Three features are worth reading off before any derivation. The particle's mass appears only inside the small correction to $W_\text{max}$: what counts is its **speed and its charge**, with the loss growing as $z^2$. The material enters mainly through $Z/A$, which is close to $1/2$ for everything except hydrogen, and through $I$, which sits inside a logarithm, so in grams per square centimetre all materials stop particles roughly alike. And the prefactor $1/\beta^2$ makes slow particles lose energy fast.
+Three features are worth reading off before any derivation. The particle's mass appears only inside the small correction to $W_\text{max}$: what counts is its **speed and its charge**, with the loss growing as $z^2$. The material enters mainly through $Z/A$, which is between about $0.4$ and $0.5$ for everything except hydrogen, and through $I$, which sits inside a logarithm, so in grams per square centimetre all materials stop particles roughly alike. And the prefactor $1/\beta^2$ makes slow particles lose energy fast.
 
 ## Where the formula comes from
 
@@ -82,7 +82,7 @@ $$
 
 Finally, $n = \rho N_A Z/A$ electrons per unit volume, so $4\pi n r_e^2 m_e c^2 = \rho K Z/A$, and the classical estimate becomes $K z^2 (Z/A)\beta^{-2}\ln(2m_e c^2\beta^2\gamma^2/I)$ per unit mass thickness. With $W_\text{max} \approx 2m_e c^2\beta^2\gamma^2$ this is exactly the logarithm of the Bethe formula. Bethe's quantum calculation, which treats each collision as a transition between atomic states, confirms this structure and supplies the extra $-\beta^2$.
 
-Two checks follow from the derivation. Collisions with **nuclei** are left out: the momentum kick is the same, but the energy $(\Delta p)^2/2M_N$ is smaller by the ratio of masses. Per nucleus of oxygen there are $8$ electrons, but the nucleus is about $3600$ times heavier than those $8$ electrons together, so electrons do almost all the stopping. **Dimensions**: $K$ has units $\mathrm{MeV\,cm^2/mol}$ and $Z/A$ units $\mathrm{mol/g}$, so the product is $\mathrm{MeV\,cm^2/g}$, an energy per mass thickness, as it must be.
+Two checks follow from the derivation. Collisions with **nuclei** are left out: a nucleus of charge $Ze$ gets a momentum kick $Z$ times larger, but the energy $(\Delta p)^2/2M_N$ has the much larger nuclear mass $M_N$ below it, so it is $Z^2 m_e/M_N$ times the energy given to one electron. Compared with the $Z$ electrons of the same atom together, the nucleus takes a fraction $Zm_e/M_N$, about $1/3600$ for oxygen, so electrons do almost all the stopping. **Dimensions**: $K$ has units $\mathrm{MeV\,cm^2/mol}$ and $Z/A$ units $\mathrm{mol/g}$, so the product is $\mathrm{MeV\,cm^2/g}$, an energy per mass thickness, as it must be.
 
 ## The shape of the curve
 
@@ -113,7 +113,7 @@ Take $T = 150\unit{MeV}$ and $Mc^2 = 938.27\unit{MeV}$. Then
 - prefactor $K\,(Z/A)/\beta^2 = 0.307075 \times 0.5551 / 0.2567 = 0.664\unit{MeV\,cm^2/g}$, with $Z/A = 10/18.015\unit{mol/g}$ for water;
 - bracket: $\tfrac12\ln[2 \times 0.511 \times 0.3453 \times 0.3524 / (75\times10^{-6})^2] - 0.257 = \tfrac12\ln(2.21\times10^{7}) - 0.257 = 8.456 - 0.257 = 8.20$.
 
-So $S/\rho = 0.664 \times 8.20 = 5.45\unit{MeV\,cm^2/g}$: the proton loses about $5.4\unit{MeV}$ in its first centimetre of water. Integrating $1/S$ numerically from $150\unit{MeV}$ down to $1\unit{MeV}$ gives $R = 15.77\unit{cm}$; the last megaelectronvolt adds only a few hundredths of a millimetre, so the uncertainty of the formula at low energy hardly matters. The NIST PSTAR tables give $15.77\unit{g/cm^2}$, the same to the quoted digits. Adding up Bohr's variance along the track gives a range straggling of $\sigma_R \approx 0.17\unit{cm}$, about $1.1\,\%$ of the range, which is why the solid curve of the figure has a peak a couple of millimetres wide.
+So $S/\rho = 0.664 \times 8.20 = 5.45\unit{MeV\,cm^2/g}$: the proton loses about $5.4\unit{MeV}$ in its first centimetre of water. Integrating $1/S$ numerically from $150\unit{MeV}$ down to $1\unit{MeV}$ gives $R = 15.77\unit{cm}$; the last megaelectronvolt adds only a few hundredths of a millimetre, so the uncertainty of the formula at low energy hardly matters. The NIST PSTAR tables give $15.77\unit{g/cm^2}$, the same to the quoted digits. Adding up Bohr's variance along the track gives a range straggling of $\sigma_R \approx 0.17\unit{cm}$, about $1.1\,\%$ of the range, which is why the solid curve of the figure has a rounded peak, about $1\unit{cm}$ wide at half its height.
 
 ## Checks
 

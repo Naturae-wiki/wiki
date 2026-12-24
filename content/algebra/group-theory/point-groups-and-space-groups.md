@@ -14,7 +14,7 @@ Molecules and crystals are invariant under certain rotations, reflections and tr
 
 ## Point groups
 
-A point group is a finite group of isometries of space that all leave one point fixed. The elements are rotations $C_n$ by $2\pi/n$, reflections $\sigma$, inversion $i$, and improper rotations $S_n$ (a rotation followed by a reflection in the perpendicular plane). A molecule has a point group as its symmetry group. The main families are $C_n$ (one rotation axis), $C_{nv}$ (axis plus $n$ mirror planes containing it, of order $2n$), $C_{nh}$, $D_n$, $D_{nh}$, and the cubic groups $T_d$, $O_h$ and $I_h$ for the tetrahedron, octahedron or cube, and icosahedron. In a crystal, translational symmetry allows only rotations of order $1,2,3,4,6$, which gives $32$ crystallographic point groups.
+A point group is a finite group of isometries of space that all leave one point fixed. The elements are rotations $C_n$ by $2\pi/n$, reflections $\sigma$, inversion $i$, and improper rotations $S_n$ (a rotation followed by a reflection in the perpendicular plane). A molecule has a point group as its symmetry group. The main families are $C_n$ (one rotation axis), $C_{nv}$ (axis plus $n$ mirror planes containing it, of order $2n$), $C_{nh}$, $D_n$, $D_{nh}$, and the polyhedral groups $T_d$, $O_h$ and $I_h$ for the tetrahedron, octahedron or cube, and icosahedron. In a crystal, translational symmetry allows only rotations of order $1,2,3,4,6$, which gives $32$ crystallographic point groups.
 
 ## Space groups
 
@@ -35,4 +35,4 @@ Take the two O–H bond stretches as a basis. $E$ leaves both unchanged ($\chi=2
 
 ## Limits and uses
 
-If the molecule is a linear molecule, such as $\mathrm{CO_2}$, the group has infinite order ($D_{\infty h}$) and the finite classification no longer suffices. Point groups determine the splitting of atomic levels by a crystal field, the number of independent elastic constants and the allowed tensor properties of a crystal (Neumann's principle). Space groups also enter band-structure calculations, where at special points of the Brillouin zone the little group is smaller and labels the bands.
+If the molecule is a linear molecule, such as $\mathrm{CO_2}$, the group has infinite order ($D_{\infty h}$) and the finite classification no longer suffices. Point groups determine the splitting of atomic levels by a crystal field, the number of independent elastic constants and the allowed tensor properties of a crystal (Neumann's principle). Space groups also enter band-structure calculations, where at special points of the Brillouin zone the little group (the operations that leave $\vec k$ unchanged up to a reciprocal lattice vector) is larger than at a general point, and its irreps label the bands.

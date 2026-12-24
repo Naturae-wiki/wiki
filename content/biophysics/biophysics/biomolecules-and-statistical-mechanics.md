@@ -121,7 +121,7 @@ $$
 k = \frac{3k_\text{B}T}{2PL} = \frac{3(4.11\unit{pN\,nm})}{1.65\times10^{6}\unit{nm^2}} = 7.5\times10^{-6}\unit{pN/nm},
 $$
 
-so by equipartition the end-to-end distance along a pulling axis fluctuates by $\sqrt{k_\text{B}T/k} = \sqrt{4.11/7.5\times10^{-6}}\unit{nm} \approx 0.74\unit{\mu m}$ when the ends are held loosely: thermal fluctuations are as large as the molecule itself. From the Marko-Siggia formula, with $k_\text{B}T/P = 0.082\unit{pN}$, extending the molecule to half its length ($x/L = 0.5$) takes $0.082\times(1 - 0.25 + 0.5)\unit{pN} = 0.10\unit{pN}$, while reaching $x/L = 0.9$ takes $0.082\times(25 - 0.25 + 0.9)\unit{pN} = 2.1\unit{pN}$. The last 40 % of the length costs twenty times more force than the first half, exactly the steep rise in the figure. These forces are in the range that optical and magnetic tweezers measure.
+so by equipartition the end-to-end distance along a pulling axis fluctuates by $\sqrt{k_\text{B}T/k} = \sqrt{4.11/7.5\times10^{-6}}\unit{nm} \approx 0.74\unit{\mu m}$ when the ends are held loosely: thermal fluctuations are as large as the molecule itself. From the Marko-Siggia formula, with $k_\text{B}T/P = 0.082\unit{pN}$, extending the molecule to half its length ($x/L = 0.5$) takes $0.082\times(1 - 0.25 + 0.5)\unit{pN} = 0.10\unit{pN}$, while reaching $x/L = 0.9$ takes $0.082\times(25 - 0.25 + 0.9)\unit{pN} = 2.1\unit{pN}$. Going from half to nine tenths of the length costs twenty times more force than the first half, exactly the steep rise in the figure. These forces are in the range that optical and magnetic tweezers measure.
 
 ## Common mistakes and limits of the models
 

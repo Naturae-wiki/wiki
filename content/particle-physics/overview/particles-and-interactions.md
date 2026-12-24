@@ -32,13 +32,13 @@ The matter particles are **fermions** of spin $\tfrac12$, measured in units of t
 
 | Generation | Up-type quark ($Q = +\tfrac23$) | Down-type quark ($Q = -\tfrac13$) | Charged lepton ($Q = -1$) | Neutrino ($Q = 0$) |
 |---|---|---|---|---|
-| 1 | up $u$, $2\unit{MeV}$ | down $d$, $4\unit{MeV}$ | electron $e$, $0.511\unit{MeV}$ | $\nu_e$ |
+| 1 | up $u$, $2\unit{MeV}$ | down $d$, $5\unit{MeV}$ | electron $e$, $0.511\unit{MeV}$ | $\nu_e$ |
 | 2 | charm $c$, $1.3\unit{GeV}$ | strange $s$, $90\unit{MeV}$ | muon $\mu$, $106\unit{MeV}$ | $\nu_\mu$ |
-| 3 | top $t$, $174\unit{GeV}$ | bottom $b$, $4.2\unit{GeV}$ | tau $\tau$, $1.78\unit{GeV}$ | $\nu_\tau$ |
+| 3 | top $t$, $173\unit{GeV}$ | bottom $b$, $4.2\unit{GeV}$ | tau $\tau$, $1.78\unit{GeV}$ | $\nu_\tau$ |
 
-Neutrinos have masses too, but they are so small that only upper limits of around an electronvolt are known. Ordinary matter is made entirely of the first generation: up and down quarks form protons and neutrons, and electrons complete the atoms. The heavier generations appear in cosmic rays and accelerators and decay quickly into lighter particles.
+Neutrinos have masses too, but they are so small that only upper limits of around an electronvolt are known. Ordinary matter is made entirely of the first generation: up and down quarks form protons and neutrons, and electrons complete the atoms. The heavier quarks and charged leptons appear in cosmic rays and accelerators and decay quickly into lighter particles.
 
-Each quark also carries one of three **colour** charges, the charge of the strong interaction. Quarks are never seen alone: they are confined inside **hadrons**, either three quarks (baryons, such as the proton) or a quark and an antiquark (mesons, such as the pion). Every particle has an antiparticle with the same mass and opposite charges; for a few neutral particles, such as the photon, the antiparticle is the particle itself.
+Each quark also carries one of three **colour** charges, the charge of the strong interaction. Quarks are never seen alone: they are confined inside **hadrons**, almost always three quarks (baryons, such as the proton) or a quark and an antiquark (mesons, such as the pion); a few exotic hadrons with four or five quarks and antiquarks are also known. Every particle has an antiparticle with the same mass and opposite charges; for a few neutral particles, such as the photon, the antiparticle is the particle itself.
 
 ![Masses of the elementary particles on a logarithmic scale from $0.1\unit{MeV}$ to $1\unit{TeV}$, one row each for charged leptons, up-type quarks, down-type quarks and the massive bosons; marker shape gives the generation. Neutrino masses lie far below the scale, under about $1\unit{eV}$; photon and gluons are massless.](../../../figures/particle-physics/overview/standard-model-masses.svg)
 
@@ -65,7 +65,7 @@ $$
 R \approx c\,\Delta t \approx \frac{\hbar}{mc} = \frac{\hbar c}{mc^2}.
 $$
 
-A more careful treatment gives the same length as the scale of a potential that falls off as $e^{-r/R}/r$, the form listed for the weak interaction. For a massless mediator, $R\to\infty$, and the potential becomes the long-range $1/r$ of Coulomb and Newton.
+A more careful treatment gives the same length as the scale of a potential that falls off as $e^{-r/R}/r$, the form expected for the weak interaction at low energy. For a massless mediator, $R\to\infty$, and the potential becomes the long-range $1/r$ of Coulomb and Newton.
 
 **Worked example.** With $\hbar c = 197.3\unit{MeV\,fm}$ and $1\unit{fm} = 10^{-15}\unit{m}$:
 

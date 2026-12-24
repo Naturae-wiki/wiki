@@ -73,7 +73,7 @@ The general-relativistic version of these results is the FLRW metric, the most g
 
 ## A static homogeneous universe and the dark night sky
 
-Homogeneity alone already leads to a striking puzzle. Suppose the universe were static, infinite and homogeneous, filled with stars of luminosity $L$ at a uniform number density $n$. A thin shell of radius $r$ and thickness $\dd r$ around us holds $4\pi r^2 n\,\dd r$ stars, each delivering a flux $L/(4\pi r^2)$, so the shell contributes
+Homogeneity alone already leads to a striking puzzle. Suppose the universe were static, infinite, infinitely old and homogeneous, filled with stars of luminosity $L$ at a uniform number density $n$. A thin shell of radius $r$ and thickness $\dd r$ around us holds $4\pi r^2 n\,\dd r$ stars, each delivering a flux $L/(4\pi r^2)$, so the shell contributes
 
 $$
 \dd F = 4\pi r^2 n\,\dd r \cdot \frac{L}{4\pi r^2} = nL\,\dd r ,
@@ -83,7 +83,7 @@ the same for every shell. Summed over infinitely many shells, the flux grows wit
 
 ## Observational status and stronger versions
 
-**Evidence.** The cosmic microwave background, with mean temperature $T_0 \approx 2.725\unit{K}$, is the most isotropic thing we observe. Its largest departure is a dipole of amplitude $\Delta T \approx 3.36\times10^{-3}\unit{K}$, interpreted as the Doppler effect of our motion: $v/c = \Delta T/T_0$ gives $v \approx 370\unit{km/s}$. Once the dipole is removed, the remaining fluctuations are of order $30\times10^{-6}\unit{K}$, a relative level $\Delta T/T \sim 10^{-5}$. Surveys of millions of galaxies show the density contrast smoothed on scales of order $100\unit{Mpc}$ falling well below $10$ per cent, with the scale above which the distribution is effectively uniform estimated between roughly $100$ and a few hundred megaparsecs depending on the method.
+**Evidence.** The cosmic microwave background, with mean temperature $T_0 \approx 2.725\unit{K}$, is the most isotropic thing we observe. Its largest departure is a dipole of amplitude $\Delta T \approx 3.36\times10^{-3}\unit{K}$, interpreted as the Doppler effect of our motion: $v/c = \Delta T/T_0$ gives $v \approx 370\unit{km/s}$. Once the dipole is removed, the remaining fluctuations are of order $30\times10^{-6}\unit{K}$, a relative level $\Delta T/T \sim 10^{-5}$. Surveys of millions of galaxies show the density contrast smoothed on scales of order $100\unit{Mpc}$ falling to about $10$ per cent and decreasing further on larger scales, with the scale above which the distribution is effectively uniform estimated between roughly $100$ and a few hundred megaparsecs depending on the method.
 
 **Open questions.** Some structures, such as large quasar groups and the largest galaxy walls, have been reported with sizes comparable to or above the homogeneity scale, and some studies of distant quasars and radio galaxies find a dipole larger than the one inferred from the cosmic background. Whether these are statistical flukes, systematic errors or real departures from the principle is still debated; within the standard model the principle remains an excellent approximation.
 

@@ -80,7 +80,7 @@ Expanding the left side gives $m\vec u\,[\partial n/\partial t + \nabla\cdot(n\v
 
 ## The closure problem
 
-The equation for $n$ contains $\vec u$; the equation for $\vec u$ contains $\mathsf P$. Taking the next moment to get an equation for $\mathsf P$ brings in a third-order moment, the heat flux $\vec Q = \frac{m}{2}\int|\vec w|^2\vec w\,f\,\dd^3v$, and so on without end: each moment equation involves the next. To stop, one must express some moment in terms of the lower ones. This choice is the **closure**, and it is the only assumption in the fluid description; the moment equations themselves follow from the kinetic equation with no approximation.
+The equation for $n$ contains $\vec u$; the equation for $\vec u$ contains $\mathsf P$. Taking the next moment to get an equation for $\mathsf P$ brings in a third-order moment, the heat flux $\vec Q = \frac{m}{2}\int|\vec w|^2\vec w\,f\,\dd^3v$, and so on without end: each moment equation involves the next. To stop, one must express some moment in terms of the lower ones. This choice is the **closure**, and in a collisionless plasma it is the only assumption in the fluid description (with collisions, $\vec R$ needs a model too); the moment equations themselves follow from the kinetic equation with no approximation.
 
 The usual closures take the pressure to be a scalar and relate it to the density along the flow:
 
@@ -113,7 +113,7 @@ The diamagnetic drift is a property of the fluid, not of the guiding centres: no
 
 ## Common mistakes
 
-- **"The fluid equations are an approximation from the start."** Continuity and momentum balance are exact moments of the kinetic equation. Only the closure is approximate.
+- **"The fluid equations are an approximation from the start."** Continuity and momentum balance are exact moments of the kinetic equation. Only the closure, and a model for $\vec R$ when collisions matter, are approximate.
 - **Treating $\vec u$ as the velocity of each particle.** It is an average. Individual particles move at thermal speeds that can be far larger than $\vec u$.
 - **Assuming isotropic pressure in a strong field.** Gyration couples the two directions across $\vec B$ but not the direction along it, so in a collisionless magnetized plasma the pressures along and across the field can differ.
 - **Using one $\gamma$ for every wave.** The right closure depends on the dimensionality of the compression and on how fast heat can flow; electron waves often need $\gamma = 3$, slow ion waves isothermal electrons.

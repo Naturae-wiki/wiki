@@ -29,7 +29,7 @@ The Lorentz algebra is, over the complex numbers, two copies of $\mathfrak{su}(2
 - left-handed $(\tfrac12,0)$: $\psi_L\to\exp\!\left[\,-\tfrac{\mathrm i}{2}\vec\theta\cdot\vec\sigma-\tfrac12\vec\varphi\cdot\vec\sigma\right]\psi_L$,
 - right-handed $(0,\tfrac12)$: $\psi_R\to\exp\!\left[\,-\tfrac{\mathrm i}{2}\vec\theta\cdot\vec\sigma+\tfrac12\vec\varphi\cdot\vec\sigma\right]\psi_R$,
 
-where $\vec\theta$ is the rotation vector and $\vec\varphi$ the rapidity vector (sign conventions for boosts vary between books). Both transform identically under rotations, and differ only under boosts. A massive particle, such as the electron, needs both chiralities: the Dirac spinor is the four-component object
+where $\vec\theta$ is the rotation vector and $\vec\varphi$ the rapidity vector (sign conventions for boosts vary between books). Both transform identically under rotations, and differ only under boosts. A massive charged particle, such as the electron, needs both chiralities: the Dirac spinor is the four-component object
 
 $$
 \Psi=\begin{pmatrix}\psi_L\\ \psi_R\end{pmatrix},

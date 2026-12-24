@@ -69,7 +69,7 @@ $$
 \left|P(Z_n \le z) - \Phi(z)\right| \le \frac{C\rho}{\sigma^3\sqrt n}, \qquad C < 0.4748 .
 $$
 
-So the error of the Gaussian approximation shrinks like $1/\sqrt n$, not faster.
+So the error of the Gaussian approximation shrinks at least as fast as $1/\sqrt n$, and for skewed distributions no faster.
 
 ## Seeing it happen
 

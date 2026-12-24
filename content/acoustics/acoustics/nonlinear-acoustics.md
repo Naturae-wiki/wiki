@@ -127,7 +127,7 @@ about $67$ wavelengths. The crest travels only $\beta v_0 \approx 0.8\unit{m/s}$
 - **The plane, lossless model is an idealisation.** Ordinary absorption grows with frequency, so it removes the harmonics as they are generated; a spherically spreading wave loses amplitude as $1/r$ and steepens more slowly. A shock forms only if nonlinearity wins this competition. The simplest equation containing both nonlinearity and dissipation is the Burgers equation, which adds to the simple-wave equation a term proportional to the second derivative of $v$ with respect to $\tau$; beams also need diffraction.
 - **"Nonlinear" does not mean "large compared with atmospheric pressure".** What matters is the distance in units of $\bar x$, as the ultrasound example shows.
 - **The wave speed and the particle velocity are different things.** The fluid moves at $v \sim 1\unit{m/s}$ or less; the waveform moves at $c_0 + \beta v$.
-- **Convection alone gives the wrong coefficient.** Using $c_0 + v$ instead of $c_0 + \beta v$ underestimates the effect by $20\,\%$ in air and by a factor $3.6$ in water.
+- **Convection alone gives the wrong coefficient.** Using $c_0 + v$ instead of $c_0 + \beta v$ underestimates the effect by $17\,\%$ in air and by a factor $3.6$ in water.
 - **Superposition fails.** Two waves of frequencies $\omega_1$ and $\omega_2$ generate sum and difference frequencies $\omega_1 \pm \omega_2$, which the linear theory forbids. Solutions can no longer be added.
 - **The Fubini series holds only for $\sigma < 1$.** After the shock forms, energy is dissipated and $\sum B_n^2$ falls below one.
 

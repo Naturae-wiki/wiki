@@ -14,7 +14,7 @@ Most equations $f(x) = 0$ that arise in physics, such as the quantisation condit
 
 ## Bisection
 
-If $f$ is continuous and $f(a)$, $f(b)$ have opposite signs, a root lies in $[a, b]$. Evaluate $f$ at the midpoint and keep the half-interval where the sign changes. After $n$ steps the interval has length $(b-a)/2^n$, so the error halves at every step:
+If $f$ is continuous and $f(a)$, $f(b)$ have opposite signs, a root lies in $[a, b]$. Evaluate $f$ at the midpoint and keep the half-interval where the sign changes. After $n$ steps the interval has length $(b-a)/2^n$, so the bound on the error halves at every step:
 
 $$
 |x_n - x^*| \le \frac{b-a}{2^{n+1}}
@@ -60,9 +60,9 @@ Stop when the step $|x_{n+1} - x_n|$ or $|f(x_n)|$ falls below a tolerance chose
 
 **Dimensional check.** In $x_{n+1} = x_n - f/f'$ the ratio $f/f'$ has the dimension of $x$, so the update is consistent.
 
-The figure compares the methods on $f(x)=x^2-2$. Panel (a) starts Newton's method further away, at $x_0=2.5$, so that the tangent construction is visible: the iterates are $1.65$, $1.431$ and $1.4143$. Panel (b) plots the error on a logarithmic scale. Bisection on $[1,2]$ follows its bound, a straight line that halves each step, and still has an error of order $10^{-6}$ after 20 steps; the secant method from $1$ and $2$ reaches the limit of double precision after 7 steps, and Newton's method from $1.5$ reaches $1.6\times10^{-12}$ after 3.
+The figure compares the methods on $f(x)=x^2-2$. Panel (a) starts Newton's method further away, at $x_0=2.5$, so that the tangent construction is visible: the iterates are $1.65$, $1.431$ and $1.4143$. Panel (b) plots the error on a logarithmic scale. Bisection on $[1,2]$ stays below its bound, a straight line that halves each step, and still has an error of about $10^{-7}$ after 20 steps; the secant method from $1$ and $2$ reaches the limit of double precision after 7 steps, and Newton's method from $1.5$ reaches $1.6\times10^{-12}$ after 3.
 
-![(a) Newton's method for f(x) = x² − 2 started at x₀ = 2.5: each tangent line crosses zero at the next iterate, 1.65 and then 1.431, closing in on the root at √2. (b) Error against step on a logarithmic scale for bisection on the interval from 1 to 2, the secant method and Newton's method from 1.5: bisection follows a straight line, the other two curve down ever faster](../../../figures/numerical-analysis/core-algorithms/root-finding-methods.svg)
+![(a) Newton's method for f(x) = x² − 2 started at x₀ = 2.5: each tangent line crosses zero at the next iterate, 1.65 and then 1.431, closing in on the root at √2. (b) Error against step on a logarithmic scale for bisection on the interval from 1 to 2, the secant method and Newton's method from 1.5: bisection scatters below a straight line, the other two curve down ever faster](../../../figures/numerical-analysis/core-algorithms/root-finding-methods.svg)
 
 ## Use in physics
 

@@ -61,8 +61,9 @@ In the toy population of the figure, two people (A and D) are already ill on 1 J
 
 Prevalence can be pictured as water in a basin: incidence is the tap that fills it with new cases, and recovery and death are the drain that empties it. The level depends on both. A condition can be highly prevalent because new cases are frequent, because it lasts a long time, or both; it can be rare at any moment because onsets are few, or because it ends quickly in recovery or death.
 
-The balance can be made exact. Consider a population of fixed size $N$, of whom $C$ have the condition, so $N - C$ are at risk. Assume that
+The balance can be made exact. Consider a population of fixed size $N$, of whom $C$ have the condition. Assume that
 
+- everyone without the condition can develop it, so $N - C$ people are at risk;
 - the incidence rate $I$ among people at risk is constant in time;
 - each episode lasts on average a time $D$ (ended by recovery or death), and this mean does not change;
 - the population is stable: people entering and leaving it do not change the number of cases or of people at risk;

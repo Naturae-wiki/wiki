@@ -109,7 +109,7 @@ In the hydrogen atom in an electric field $E$ along $z$, the perturbation is $eE
 
 ## Common mistakes
 
-- **Treating spherical components as Hermitian.** For a Hermitian vector, $V_{+1}^\dagger=-V_{-1}$, and in general $(T^k_q)^\dagger=(-1)^qT^k_{-q}$ for tensors built from Hermitian Cartesian operators. $V_{+1}$ is not an observable; it raises $m$ by one.
+- **Treating spherical components as Hermitian.** For a Hermitian vector, $V_{+1}^\dagger=-V_{-1}$, and in general $(T^k_q)^\dagger=(-1)^qT^k_{-q}$ for tensors whose $q=0$ component is Hermitian. $V_{+1}$ is not an observable; it raises $m$ by one.
 - **Dropping the minus sign in $V_{+1}$.** With $V_{+1}=+(V_x+\mathrm iV_y)/\sqrt2$ the $J_\pm$ commutators fail, and every Clebsch-Gordan coefficient used later picks up wrong signs.
 - **Counting indices instead of rank.** A Cartesian tensor with two indices is not a rank-2 spherical tensor; it contains ranks 0, 1 and 2. Only its symmetric traceless part has rank 2.
 - **Expecting rank to fix parity.** Rotations say nothing about inversion. Position and orbital angular momentum are both rank 1, but $\vec r$ is odd and $\vec L$ is even, so only $\vec r$ connects states of opposite parity. The rule $\Delta l=\pm1$ for dipole transitions needs both facts.

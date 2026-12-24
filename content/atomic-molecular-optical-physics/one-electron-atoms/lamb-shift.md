@@ -29,7 +29,7 @@ $$
 
 and the shift of states with $\ell>0$ is much smaller. Here $m$ is the electron mass, $mc^2 = 511.0\unit{keV}$, and $\alpha\approx 1/137.036$ is the fine-structure constant. The logarithm's argument is a ratio of two energies, the electron rest energy and an average atomic excitation energy $\bar E_n$ known as the **Bethe energy**. For $2s$ it is $\bar E_2 = 226\unit{eV}$, and for $1s$ it is $\bar E_1 = 269\unit{eV}$. This is the formula Hans Bethe obtained in 1947, a few weeks after the measurement. Compared with the fine structure, which goes as $\alpha^4 mc^2$, the Lamb shift has one more power of $\alpha$, the cost of emitting and reabsorbing one virtual photon, multiplied by a large logarithm.
 
-For a hydrogen-like ion of charge $Ze$, $\alpha^5$ becomes $\alpha(Z\alpha)^4$. The single $\alpha$ comes from the electron's coupling to the radiation field. The other four powers come from the atom's wavefunction at the nucleus and therefore follow $Z$.
+For a hydrogen-like ion of charge $Ze$, $\alpha^5$ becomes $\alpha(Z\alpha)^4$. The single $\alpha$ comes from the electron's coupling to the radiation field. The other four powers come from the nuclear Coulomb field, three through $|\psi(0)|^2$ and one through $\nabla^2V$, and therefore follow $Z$.
 
 ## Derivation: Welton's jittering electron
 
@@ -60,7 +60,7 @@ $$
 = \frac{2\alpha}{\pi}\left(\frac{\hbar}{mc}\right)^2\int_{\omega_\text{min}}^{\omega_\text{max}}\frac{\dd\omega}{\omega},
 $$
 
-where $e^2/\varepsilon_0 = 4\pi\alpha\hbar c$ was used. The integral diverges logarithmically at both ends, so physical cutoffs are needed. Above $\omega_\text{max}\approx mc^2/\hbar$ the non-relativistic response fails, because the electron's reduced Compton wavelength $\hbar/mc$ sets the smallest scale it can be localized to. Below a frequency of order $\bar E_n/\hbar$ the electron is no longer free: it is bound, and slow fields move the whole atom rather than shaking the electron relative to the nucleus. The integral is therefore $\ln(mc^2/\bar E_n)$. Substituting $\langle(\delta r)^2\rangle$ and $|\psi(0)|^2$,
+where $e^2/\varepsilon_0 = 4\pi\alpha\hbar c$ was used. The integral diverges logarithmically at both ends, so physical cutoffs are needed. Above $\omega_\text{max}\approx mc^2/\hbar$ the non-relativistic response fails, because the electron's reduced Compton wavelength $\hbar/mc$ sets the smallest scale it can be localized to. Below a frequency of order $\bar E_n/\hbar$ the electron is no longer free: it is bound, and the binding limits its response to slow fields, so the free-particle displacement, which grows as $1/\omega^2$, no longer applies. The integral is therefore $\ln(mc^2/\bar E_n)$. Substituting $\langle(\delta r)^2\rangle$ and $|\psi(0)|^2$,
 
 $$
 \Delta E_{ns} = \frac16\cdot\frac{2\alpha}{\pi}\frac{\hbar^2}{m^2c^2}\cdot 4\pi\alpha\hbar c\cdot\frac{m^3c^3\alpha^3}{\pi n^3\hbar^3}\,\ln\frac{mc^2}{\bar E_n}
