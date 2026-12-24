@@ -39,7 +39,7 @@ $V$ is the potential inside minus outside. Each ionic current is a conductance p
 
 *Dimensions.* In the customary units $C$ is in $\mathrm{\mu F/cm^2}$, $g$ in $\mathrm{mS/cm^2}$, $V$ in $\mathrm{mV}$ and $t$ in $\mathrm{ms}$. Then $\mathrm{\mu F\,mV/ms}$ and $\mathrm{mS\,mV}$ are both $\mathrm{\mu A}$, and every term is in $\mathrm{\mu A/cm^2}$.
 
-*Limit of frozen conductances.* If the $g$'s were constant, $V$ would relax exponentially to their weighted average
+*Limit of frozen conductances.* If the $g$'s were constant and no current were injected, $V$ would relax exponentially to their weighted average
 
 $$
 V_\infty = \frac{g_\text{Na}E_\text{Na} + g_\text{K}E_\text{K} + g_\text{L}E_\text{L}}{g_\text{Na} + g_\text{K} + g_\text{L}}, \qquad

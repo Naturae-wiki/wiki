@@ -109,7 +109,7 @@ $$
 
 now with $C$ for oxygen content and $a$ for arterial blood. *Check:* if arterial blood equals end-capillary blood the shunt is zero; if it equals venous blood the shunt is one. For the dead space the same reasoning is applied to carbon dioxide in expired gas (Bohr's method): $V_D/V_T = (P_{A\mathrm{CO_2}} - P_{\bar E\mathrm{CO_2}})/P_{A\mathrm{CO_2}}$, with $\bar E$ for mixed expired gas.
 
-Low ratios and true shunt look alike on room air, but part ways on pure oxygen. A poorly ventilated alveolus still receives some gas, and when that gas is all oxygen its blood fills. Shunted blood never meets it. For a shunt of 30% and the tissues taking $50\unit{mL}$ from each litre, the shunt equation gives an arterial oxygen pressure of about $56\unit{mmHg}$ on air and only about $114$ on pure oxygen, where an ideal lung would reach some $660$. The test has a flaw: with no nitrogen to hold them open, badly ventilated alveoli may collapse and turn into shunt.
+Low ratios and true shunt look alike on room air, but part ways on pure oxygen. A poorly ventilated alveolus still receives some gas, and when that gas is all oxygen its blood fills. Shunted blood never meets it. For a shunt of 30% and the tissues taking $50\unit{mL}$ from each litre, the shunt equation gives an arterial oxygen pressure of about $56\unit{mmHg}$ on air and only about $116$ on pure oxygen, where an ideal lung would reach some $670$. The test has a flaw: with no nitrogen to hold them open, badly ventilated alveoli may collapse and turn into shunt.
 
 ## How the lung restores the match
 

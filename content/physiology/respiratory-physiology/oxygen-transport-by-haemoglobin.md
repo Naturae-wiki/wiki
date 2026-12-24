@@ -94,7 +94,7 @@ $$
 
 the resting consumption we began with. Three quarters of the oxygen comes back unused, a reserve that exercise draws on.
 
-Two variations are instructive. Halve the haemoglobin to $75\unit{g/L}$ and leave the lungs healthy. The arterial pressure and saturation do not change, but the content falls to $104\unit{mL/L}$. To give up the same $50\unit{mL}$, the blood must leave the tissues at about $28\unit{mmHg}$ instead of $40$. Then restore the haemoglobin and give pure oxygen, which raises the alveolar pressure to about $660\unit{mmHg}$. The content rises only from $206$ to $229\unit{mL/L}$, and most of the gain is dissolved gas, because the haemoglobin was already nearly full.
+Two variations are instructive. Halve the haemoglobin to $75\unit{g/L}$ and leave the lungs healthy. The arterial pressure and saturation do not change, but the content falls to $104\unit{mL/L}$. To give up the same $50\unit{mL}$, the blood must leave the tissues at about $28\unit{mmHg}$ instead of $40$. Then restore the haemoglobin and give pure oxygen, which raises the alveolar pressure to about $670\unit{mmHg}$. The content rises only from $206$ to $230\unit{mL/L}$, and most of the gain is dissolved gas, because the haemoglobin was already nearly full.
 
 ## The curve moves
 

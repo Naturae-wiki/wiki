@@ -41,7 +41,7 @@ A microphone does the same for sound. It does not send sound down the wire; it s
 1. **The stimulus reaches the detector**, often through structures that filter it: the lens of the eye, the ear, the layers around a nerve ending in the skin.
 2. **Channels open or close**, directly or through a chain of enzymes.
 3. **The voltage changes.** This **receptor potential** is *graded*: a stronger stimulus gives a larger change. It spreads passively and fades within a short distance.
-4. **Impulses are produced.** If the receptor is the ending of a neuron, as in the skin, a large enough receptor potential starts [action potentials](../neurons-and-synapses/action-potential.md) in its own axon. If the receptor is a separate cell, as in the eye and ear, its voltage controls the release of transmitter onto a neuron, which then fires.
+4. **Impulses are produced.** If the receptor is the ending of a neuron, as in the skin, a large enough receptor potential starts [action potentials](../neurons-and-synapses/action-potential.md) in its own axon. If the receptor is a separate cell, as in the eye and ear, its voltage controls the release of transmitter onto a neuron. In the ear that neuron fires; in the retina most cells in between also respond with graded potentials, and the ganglion cells fire.
 
 The first signal is graded, the second all-or-none. Intensity, carried by *size* in the receptor potential, must be carried by *rate* in the axon.
 

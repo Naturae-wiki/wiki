@@ -12,7 +12,7 @@ references:
     license: "CC-BY-SA-4.0"
     note: "Alveolar, arterial and venous gas pressures, tidal volume and dead space, volume left in the lungs, share renewed per breath, thickness and area of the exchange surface."
   - title: "Pathophysiology and Clinical Meaning of Ventilation-Perfusion Mismatch in the Acute Respiratory Distress Syndrome"
-    author: "A. Slobod, F. Damia, M. Leali, E. Spinelli, T. Mauri"
+    author: "D. Slobod, A. Damia, M. Leali, E. Spinelli, T. Mauri"
     url: "https://doi.org/10.3390/biology12010067"
     license: "CC-BY-4.0"
     note: "Dead space as ventilation without blood flow, and its effect: carbon dioxide is cleared less well and more ventilation is needed."

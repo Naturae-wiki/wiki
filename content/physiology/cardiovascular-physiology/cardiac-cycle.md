@@ -109,7 +109,7 @@ $$
 ESV \approx V_0 + \frac{P_\text{end}}{E_\text{max}} .
 $$
 
-In the model $V_0 = 7.3\unit{mL}$, $E_\text{max} = 2.84\unit{mmHg/mL}$ (somewhat stiffer than that average) and the pressure at the end of ejection is $115\unit{mmHg}$, so $ESV \approx 7.3 + 40.4 = 48\unit{mL}$, as the curve shows. The formula also says what changes the residue: a higher arterial pressure leaves more blood behind, a stronger contraction less.
+In the model $V_0 = 7.3\unit{mL}$, $E_\text{max} = 2.84\unit{mmHg/mL}$ (somewhat stiffer than that average) and the pressure at the end of ejection is $115\unit{mmHg}$, so $ESV \approx 7.3 + 40.5 = 48\unit{mL}$, as the curve shows. The formula also says what changes the residue: a higher arterial pressure leaves more blood behind, a stronger contraction less.
 
 ## Misconceptions and limits
 

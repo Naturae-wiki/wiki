@@ -70,7 +70,7 @@ The eight **carpals** form two rows, named here from the thumb side:
 1. near row: *scaphoid*, *lunate*, *triquetrum*, *pisiform*;
 2. far row: *trapezium*, *trapezoid*, *capitate*, *hamate*.
 
-The far row is bound almost rigidly to the bases of the metacarpals. The wrist therefore moves at two levels, between the radius and the near row and between the two rows; bending and straightening are shared about evenly between them. The pisiform is a **sesamoid**, a bone lying inside a tendon.
+The far row is bound almost rigidly to the bases of the second and third metacarpals; the thumb's metacarpal, by contrast, moves freely on the trapezium. The wrist therefore moves at two levels, between the radius and the near row and between the two rows; bending and straightening are shared about evenly between them. The pisiform is a **sesamoid**, a bone lying inside a tendon.
 
 ## The lower limb
 
@@ -99,7 +99,7 @@ The model is too severe. When the same people walked, the measured lever arm of 
 - **"The girdles belong to the axial skeleton."** Clavicle, scapula and hip bone are appendicular. The sacrum is axial, although it closes the pelvic ring.
 - **"The arm" and "the leg" are the whole limbs.** In anatomical usage *arm* is only shoulder to elbow and *leg* only knee to ankle. The parts above and below are forearm, thigh, hand and foot.
 - **"Radius and ulna are front and back."** They lie side by side with the palm facing forwards, the radius on the thumb side.
-- **"Women have wider hips, so their hip muscles must work harder."** In the study above the distance between the hip joints did not differ clearly, $17.6\unit{cm}$ in women and $17.2\unit{cm}$ in men, and walking cost the same energy per kilogram. The difference was lower down: the pelvic outlet measured $12.8\unit{cm}$ across in women and $11.3\unit{cm}$ in men. These are averages of a small group, and individuals overlap.
+- **"Women have wider hips, so their hip muscles must work harder."** In the study above the distance between the hip joints did not differ clearly, $17.6\unit{cm}$ in women and $17.2\unit{cm}$ in men, and walking cost the same energy per kilogram. The women's abductors did have to work somewhat harder, but because their lever arm was shorter, $5.2\unit{cm}$ against $5.9\unit{cm}$. The width that differed was lower down: the pelvic outlet measured $12.8\unit{cm}$ across in women and $11.3\unit{cm}$ in men. These are averages of a small group, and individuals overlap.
 - **The number $206$ is a convention.** Accessory bones and small extra sesamoids are common in hands and feet, and a child has more separate pieces because growth plates and the three parts of the hip bone have not yet fused.
 
 ## Place in the wiki

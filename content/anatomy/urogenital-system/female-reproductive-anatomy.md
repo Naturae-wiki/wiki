@@ -41,7 +41,7 @@ The female reproductive organs do several jobs in sequence: they release an egg 
 
 The two **ovaries** are almond-shaped organs near the side walls of the pelvis. Each has an outer **cortex**, which contains the *follicles*, small sacs that each hold one immature egg cell, and an inner **medulla** with vessels and nerves. The ovaries also produce hormones, mainly oestrogens and progesterone.
 
-Their size changes through life. In a model built from almost $60\,000$ measurements the mean volume of one ovary is $0.7\unit{mL}$ at two years, rises to a peak of $7.7\unit{mL}$ at twenty, and falls to about $2.8\unit{mL}$ at the menopause. The spread is wide: at age twenty, volumes from about $4$ to $15\unit{mL}$ fall in the reference range.
+Their size changes through life. In a model built from almost $60\,000$ measurements the mean volume of one ovary is $0.7\unit{mL}$ at two years, rises to a peak of $7.7\unit{mL}$ at twenty, and falls to about $2.8\unit{mL}$ at the menopause. The spread is wide: at age twenty, about $95\,\%$ of volumes are expected between about $5$ and $12\unit{mL}$.
 
 Each ovary is held by two bands. The *ligament of the ovary* ties it to the uterus. The *suspensory ligament* reaches it from the side wall and carries its vessels.
 

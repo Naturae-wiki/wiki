@@ -48,7 +48,7 @@ Some accepted messengers bend the rules. Nitric oxide is a gas: it cannot be sto
 
 **Metabotropic** receptors have no pore. They activate a **G protein** inside the membrane, which acts on channels directly or through enzymes and second messengers (see *Cell receptors and second messengers*). The response is slower, lasts longer, and can change many targets at once, including the cell's metabolism and its genes.
 
-Most of the major transmitters use both kinds.
+Several of the major transmitters use both kinds.
 
 | Transmitter | Ionotropic receptors | Metabotropic receptors | Typical role |
 |---|---|---|---|

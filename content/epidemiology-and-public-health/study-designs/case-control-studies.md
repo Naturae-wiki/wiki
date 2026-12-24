@@ -107,7 +107,7 @@ using $1/p + 1/q = 1/(pq)$ when $p+q=1$. An unlimited supply of controls would l
 
 ## Worked example 2: matched pairs
 
-Controls are often **matched** to cases, for example by age and sex. The analysis must then keep the pairs. Suppose 100 pairs (invented): in 15 both members were exposed, in 43 neither, in 30 only the case, in 12 only the control.
+Controls are often **matched** to cases, for example by age and sex. The analysis must then take the matching into account. With variables such as age and sex, comparing cases and controls within strata of them is enough; the most direct way is to keep the pairs. Suppose 100 pairs (invented): in 15 both members were exposed, in 43 neither, in 30 only the case, in 12 only the control.
 
 Within a pair let $p_1$ and $p_0$ be the probabilities that the case and the control were exposed. Then
 

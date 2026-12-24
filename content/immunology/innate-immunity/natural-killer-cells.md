@@ -27,7 +27,7 @@ reviews: []
 ---
 Cytotoxic T cells kill infected cells that display foreign peptides on MHC class I molecules. A virus can escape them by a simple trick: it stops the cell from displaying anything. But a cell that shows nothing is itself suspicious. In a building where everyone must wear a badge, a guard need not know the face of every intruder; the missing badge is enough.
 
-**Natural killer cells**, or NK cells, are that guard. They are lymphocytes, one of the [immune cell lineages](immune-cell-lineages.md), but they belong to innate immunity: their receptors are inherited ready-made and not assembled by *V(D)J recombination*. They were discovered in the early 1970s as cells in the blood of animals and people never immunised that could kill tumour cells in the test tube. "Natural" means just this: without earlier immunisation.
+**Natural killer cells**, or NK cells, are that guard. They are lymphocytes, one of the [immune cell lineages](immune-cell-lineages.md), but they belong to innate immunity: their receptors are inherited ready-made and not assembled by *V(D)J recombination*. They were discovered in the early 1970s as cells of animals and people never immunised that could kill tumour cells in the test tube. "Natural" means just this: without earlier immunisation.
 
 ## Where they are
 
@@ -78,7 +78,7 @@ The killing method is shared with *cytotoxic T lymphocytes*.
 2. The granules release **perforin**, which makes openings in the membrane, and **granzymes**, proteases that enter and set off *apoptosis*.
 3. As a second route, the NK cell can bring the ligands **FasL** or **TRAIL** to death receptors on the target.
 
-In a study of a human NK cell line published in 2019, killing by granzymes took about 20 minutes from contact and killing by death receptors about an hour. Cells that killed several targets in succession used mainly granzymes for the first ones, and more often the slower route for the last.
+In a study of a human NK cell line published in 2019, killing by granzymes took about 20 minutes from contact and killing by death receptors about an hour. NK cells taken from blood donors that killed several targets in succession used mainly granzymes for the first ones, and more often the slower route for the last.
 
 Through CD16, NK cells also kill cells coated with antibodies. This **antibody-dependent cellular cytotoxicity** joins the innate killer to the precision of *antibodies*, and contributes to the action of some therapeutic antibodies.
 

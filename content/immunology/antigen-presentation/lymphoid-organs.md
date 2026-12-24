@@ -35,7 +35,7 @@ status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
 ---
-A microbe that enters through a scratch on the foot carries perhaps a few dozen shapes that an adaptive immune cell could recognise. The lymphocytes able to recognise any one of them are very rare, and at that moment they could be anywhere in the body. The two sides have to meet. The body solves the problem as a town solves the problem of buyers and sellers: it sets up markets. Antigen is brought to a small number of fixed places, and lymphocytes keep visiting them. Those places are the **secondary lymphoid organs**. The lymphocytes themselves are made elsewhere, in the **primary lymphoid organs**.
+A microbe that enters through a scratch on the foot carries many shapes that an adaptive immune cell could recognise. The lymphocytes able to recognise any one of them are very rare, and at that moment they could be anywhere in the body. The two sides have to meet. The body solves the problem as a town solves the problem of buyers and sellers: it sets up markets. Antigen is brought to a small number of fixed places, and lymphocytes keep visiting them. Those places are the **secondary lymphoid organs**. The lymphocytes themselves are made elsewhere, in the **primary lymphoid organs**.
 
 ## Two kinds of organ
 

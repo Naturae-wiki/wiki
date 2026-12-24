@@ -93,7 +93,7 @@ $$
 
 which gives 64 for $n=1$, 512 for $n=2$ and 4096 for $n=3$.
 
-The infectious dose for people is put at about 9 oocysts, varying between isolates, and fewer have caused infection in some individuals. Sixty-four new oocysts are therefore already several infectious doses, produced from a single one. This is why a little contamination of a water supply can matter so much, all the more because the thick-walled oocyst resists chlorine at the levels used for drinking water. Ultraviolet light inactivates it.
+The dose that infects half of healthy volunteers depends strongly on the isolate: in a 1999 study of three isolates by Okhuysen and colleagues it was about 9, 87 and 1000 oocysts. For the most infectious of these, sixty-four new oocysts are therefore already several infectious doses, produced from a single one. This is why a little contamination of a water supply can matter so much, all the more because the thick-walled oocyst resists chlorine at the levels used for drinking water. Ultraviolet light inactivates it.
 
 **Checking the size.** One infected host has been reported to shed up to $10^{10}$ oocysts. Setting $8^{\,n+1}=10^{10}$ gives $n+1=10/\log_{10}8\approx 11.1$, so about ten loss-free rounds would be enough. That is a lower bound on the rounds needed from one oocyst, since in reality many parasites are lost at every step, and the immune response stops the growth sooner or later. In people with a working immune system the diarrhoea is usually over within about two weeks. In people with severe immune deficiency, such as advanced HIV infection, repeated rounds and thin-walled oocysts can sustain a chronic and sometimes life-threatening illness. The parasite and its cycle are the same; the difference lies in the host.
 

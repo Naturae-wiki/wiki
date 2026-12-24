@@ -36,7 +36,7 @@ $$
 \Delta\mu = \frac{62.9\times10^{3}\unit{J/mol}}{6.022\times10^{23}\unit{mol^{-1}}} = 1.04\times10^{-19}\unit{J} = 104\unit{pN\,nm} \approx 25\,k_\text{B}T ,
 $$
 
-with $k_\text{B}T = 4.12\unit{pN\,nm}$ at $298\unit{K}$. The useful unit is the piconewton-nanometre.
+with $k_\text{B}T = 4.11\unit{pN\,nm}$ at $298\unit{K}$. The useful unit is the piconewton-nanometre.
 
 Kinesin takes steps of $d = 8.2\unit{nm}$, the repeat of the microtubule, and normally spends one ATP on each. If a load $F$ pulls backwards, one step does work $Fd$. The second law requires $Fd \le \Delta\mu$, so no motor with this step and one ATP per step can pull harder than
 

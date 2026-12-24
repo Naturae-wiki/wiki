@@ -126,7 +126,7 @@ $$
 i = (20\times10^{-12}\unit{S})(0.095\unit{V}) = 1.9\unit{pA} \approx 1.2\times10^7\ \text{ions per second}.
 $$
 
-How many ions must leave to change the voltage by $100\unit{mV}$? A spherical cell of radius $9\unit{\mu m}$ has an area of about $1.0\times10^{-9}\unit{m^2}$, and at $0.01\unit{F/m^2}$ a capacitance of $10\unit{pF}$. The charge is $(10\unit{pF})(0.1\unit{V}) = 1.0\unit{pC}$, or $6.4\times10^6$ ions. At a constant $1.9\unit{pA}$ one channel would move that in half a second, and a thousand channels in half a millisecond. The cell contains $2.6\times10^{11}$ potassium ions, so only about 1 in 40 000 has left. *Voltages change quickly while concentrations hardly change at all*: electrical signalling is cheap because it moves so few ions.
+How many ions must leave to change the voltage by $100\unit{mV}$? A spherical cell of radius $9\unit{\mu m}$ has an area of about $1.0\times10^{-9}\unit{m^2}$, and at $0.01\unit{F/m^2}$ a capacitance of $10\unit{pF}$. The charge is $(10\unit{pF})(0.1\unit{V}) = 1.0\unit{pC}$, or $6.2\times10^6$ ions. At a constant $1.9\unit{pA}$ one channel would move that in half a second, and a thousand channels in half a millisecond. The cell contains $2.6\times10^{11}$ potassium ions, so only about 1 in 40 000 has left. *Voltages change quickly while concentrations hardly change at all*: electrical signalling is cheap because it moves so few ions.
 
 ## Channels in medicine
 

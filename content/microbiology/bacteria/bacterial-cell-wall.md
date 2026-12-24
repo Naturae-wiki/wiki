@@ -50,7 +50,7 @@ Since strands are linked in both directions, the wall is in effect one bag-shape
 
 ## The two architectures
 
-**Gram-positive.** Many layers of peptidoglycan form a wall about $20$ to $80\unit{nm}$ thick (sources differ on the lower end), which makes up roughly $40$ to $90\,\%$ of the wall's dry weight. Through it run **teichoic acids**, long chains of glycerol phosphate or ribitol phosphate. Some are bonded to NAM (**wall teichoic acids**); others are anchored in the cytoplasmic membrane by a lipid (**lipoteichoic acids**). Their phosphate groups give the surface a negative charge. There is no outer membrane.
+**Gram-positive.** Many layers of peptidoglycan form a wall about $20$ to $80\unit{nm}$ thick (sources differ on the lower end); peptidoglycan makes up roughly $40$ to $90\,\%$ of its dry weight. Through it run **teichoic acids**, long chains of glycerol phosphate or ribitol phosphate. Some are bonded to NAM (**wall teichoic acids**); others are anchored in the cytoplasmic membrane by a lipid (**lipoteichoic acids**). Their phosphate groups give the surface a negative charge. There is no outer membrane.
 
 **Gram-negative.** The peptidoglycan is only a few nanometres thick and accounts for about $10\,\%$ of the dry weight. It lies in the **periplasm**, a gel-like space between the two membranes that is rich in binding proteins and enzymes. Outside comes the **outer membrane**, a bilayer with two different faces: ordinary phospholipids in the inner leaflet, and **lipopolysaccharide** (LPS) in the outer one. LPS has three parts:
 

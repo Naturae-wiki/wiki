@@ -95,7 +95,7 @@ Hold a cup and count how many independent rotations carry it, from shoulder to w
 
 The total is $3+1+1+2 = 7$. To place the cup at a given point takes three numbers, and to give it a chosen tilt and heading takes three more: six in all. The arm has $7-6 = 1$ to spare.
 
-*Check it on yourself.* Press your palm flat on a table and keep the hand and shoulder still. You can still swing the elbow up and down along an arc. That is the seventh freedom. Because of it, we can reach the same cup in many postures and pass around obstacles. If the elbow is locked, the count falls to six and the swing disappears.
+*Check it on yourself.* Press your palm flat on a table and keep the hand and shoulder still. You can still swing the elbow up and down along an arc. That is the seventh freedom. Because of it, we can reach the same cup in many postures and pass around obstacles. The angle of the elbow does not change during the swing; it is the shoulder, forearm and wrist that turn together. If the forearm could not rotate, the count would fall to six and the swing would disappear.
 
 The count takes the shoulder joint alone. The shoulder blade also slides over the chest wall, which adds further reach.
 

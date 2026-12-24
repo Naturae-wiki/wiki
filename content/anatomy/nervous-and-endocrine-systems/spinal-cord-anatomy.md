@@ -105,7 +105,7 @@ A single vertebra, T12, covers most of the lumbar segments. An injury there may 
 
 The root of L5 leaves its segment at about $92.5$ on the same scale, and exits below vertebra L5, at $129.0$. It descends $129.0 - 92.5 = 36.5$ units. With a cord of $45\unit{cm}$ this is $0.365\times45 = 16\unit{cm}$. For C5, which exits above its vertebra, the drop is only $2.8$ units, about $1\unit{cm}$.
 
-*Check:* the drop should grow steadily downwards, and it does: $1.3$, $2.9$, $7.8$ and $16\unit{cm}$ for C5, T6, L1 and L5. Below the conus the canal holds only these long roots, the **cauda equina**.
+*Check:* the drop should grow steadily downwards, and it does: $1.3$, $2.9$, $7.8$ and $16\unit{cm}$ for C5, T6, L1 and L5. Below the conus the canal holds no cord, but these long roots, the **cauda equina**, around the filum terminale.
 
 This explains why the space for sampling cerebrospinal fluid is reached between the lower lumbar vertebrae: the fluid is there, but the cord is not. How far down the cord reaches does vary. In magnetic resonance images of $629$ healthy Japanese adults it ended
 

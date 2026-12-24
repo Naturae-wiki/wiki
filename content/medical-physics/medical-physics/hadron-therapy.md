@@ -77,7 +77,7 @@ $$
 R = \alpha E_0^{\,p}, \qquad p = 1.74, \quad \alpha = 2.6\times10^{-3}\unit{cm\,MeV^{-p}} .
 $$
 
-If $S$ were exactly proportional to $1/v^2$, that is to $1/E$, the integral would give $p = 2$. The logarithm and relativity lower it. More digits, $p = 1.738$ and $\alpha = 0.002593$, are used in the numbers below.
+If $S$ were exactly proportional to $1/v^2$, that is to $1/E$, the integral would give $p = 2$. The logarithm and relativity lower it. More digits, $p = 1.738$ and $\alpha = 0.002593$, are needed for that accuracy and are used in the numbers below.
 
 ## The Bragg peak
 
@@ -91,7 +91,7 @@ The exponent is $1/1.738 - 1 = -0.425$: the loss grows without limit as $x \to R
 
 Real peaks are finite because collisions are random and protons of equal energy stop at slightly different depths. This **range straggling** has a standard deviation of about $1.1\,\%$ of the range (from Bohr's formula for the spread), here $1.7\unit{mm}$.
 
-![Left: dose against depth in water. The 10 MV photon curve peaks at 2.3 cm and falls slowly, still 36 per cent at 20 cm. The 150 MeV proton curve starts near 15 per cent, rises to a sharp peak at 15.6 cm and drops to zero beyond 16.5 cm. Right: twenty-one proton peaks with ranges between 10 and 15 cm, five of them drawn, add up to a flat dose across the shaded target; the sum begins at 49 per cent at the surface and falls to zero just beyond the target.](../../../figures/medical-physics/medical-physics/bragg-peak-and-spread-out-peak.svg)
+![Left: dose against depth in water. The 10 MV photon curve peaks at 2.3 cm and falls slowly, still 36 per cent at 20 cm. The 150 MeV proton curve starts near 15 per cent, rises to a sharp peak at 15.6 cm and drops to zero beyond 16.5 cm. Right: twenty-one proton peaks with ranges between 10 and 15 cm, six of them drawn, add up to a flat dose across the shaded target; the sum begins at 49 per cent at the surface and falls to zero just beyond the target.](../../../figures/medical-physics/medical-physics/bragg-peak-and-spread-out-peak.svg)
 
 The model in the figure omits **nuclear reactions**, which remove protons on the way in, and the spread of the initial energy. Both lower the peak relative to the entrance, so a measured peak is less tall.
 

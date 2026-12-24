@@ -82,7 +82,7 @@ Many endings also release something else, such as ATP, peptides or nitric oxide.
 
 The same transmitter can excite one tissue and calm another. Noradrenaline speeds the heart and quietens the gut. The difference lies in the receptor and in what it is connected to inside the cell.
 
-The heart shows this clearly. Its muscle carries mainly $\beta_1$ receptors, which act through the protein Gs and *raise* cyclic AMP: the rate goes up. Its $M_2$ muscarinic receptors act through Gi and *lower* cyclic AMP: the rate goes down. Two nerves turn the same internal dial in opposite directions.
+The heart shows this clearly. Its muscle carries mainly $\beta_1$ receptors, which act through the protein Gs and *raise* cyclic AMP: the rate goes up. Its $M_2$ muscarinic receptors act through Gi and *lower* cyclic AMP: the rate goes down. Gi also opens potassium channels directly, without any messenger, which slows the heart further. Two nerves turn the same internal dial in opposite directions, and the vagus has a second one.
 
 | Target | Sympathetic | Parasympathetic |
 |---|---|---|

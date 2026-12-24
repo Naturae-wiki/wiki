@@ -54,7 +54,7 @@ $$
 V = (26.7\unit{mV})\ln\frac{4 + 20\times145}{140 + 20\times12} = +54\unit{mV}.
 $$
 
-The voltage swings by about $120\unit{mV}$, although no concentration has changed noticeably. Only the permeabilities have. *Limit:* however large $\alpha$ becomes, $V$ cannot pass $E_\text{Na} = +67\unit{mV}$. The height is fixed by the ion gradients, not by the stimulus; that is why the impulse is all-or-none.
+The voltage swings by about $120\unit{mV}$, although no concentration has changed noticeably. Only the permeabilities have. *Limit:* however large $\alpha$ becomes, $V$ cannot pass $E_\text{Na} = +67\unit{mV}$. The height is set by the ion gradients and by how far the cell's own channels open, not by the stimulus; that is why the impulse is all-or-none.
 
 ## Why there is a threshold
 

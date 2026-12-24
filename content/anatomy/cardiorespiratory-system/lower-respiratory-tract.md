@@ -53,7 +53,7 @@ Each lung has an **apex**, which rises slightly above the first rib, a concave *
 - The **right lung** has three lobes, *upper*, *middle* and *lower*, separated by a **horizontal** and an **oblique fissure**. It is the heavier of the two.
 - The **left lung** has two, *upper* and *lower*, separated by an oblique fissure. The heart makes a hollow in its front edge, the **cardiac notch**, and a tongue of the upper lobe beside it, the **lingula**, matches the middle lobe of the other side.
 
-The fissures slope steeply from behind downwards to the front. The lower lobes therefore occupy most of the back, and from the front one sees mostly the upper and middle ones.
+The oblique fissures slope steeply from behind downwards to the front. The lower lobes therefore occupy most of the back, and from the front one sees mostly the upper and middle ones.
 
 Within a lobe, each segmental bronchus and its artery serve one **bronchopulmonary segment**: ten on the right, and eight to ten on the left, depending on whether some are counted as fused. A segment has its own air and arterial supply, so a surgeon can remove one and leave the rest.
 

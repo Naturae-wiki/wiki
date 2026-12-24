@@ -49,7 +49,7 @@ Anticipation is not universal. Friedreich ataxia, caused by GAA repeats in an in
 
 ## Mitochondrial inheritance: genes outside the nucleus
 
-Mitochondria carry their own DNA: a circle of about 16.5 thousand base pairs with 37 genes, 13 of them for protein subunits of oxidative phosphorylation, 22 for transfer RNAs and 2 for ribosomal RNAs. It is inherited from the mother. A mother with a mitochondrial DNA mutation may pass it to all her children, of either sex, while an affected father does not normally pass it on.
+Mitochondria carry their own DNA: a circle of about 16.6 thousand base pairs with 37 genes, 13 of them for protein subunits of oxidative phosphorylation, 22 for transfer RNAs and 2 for ribosomal RNAs. It is inherited from the mother. A mother with a mitochondrial DNA mutation may pass it to all her children, of either sex, while an affected father does not normally pass it on.
 
 A cell holds many copies of this DNA, so a mutation need not be all or nothing. A mixture of mutant and normal copies is called **heteroplasmy**. As the mutant fraction rises, little happens until a **threshold** is passed at which the remaining normal copies can no longer sustain respiration. The threshold differs between tissues.
 
@@ -73,7 +73,7 @@ Some studies have found imprinting disorders more often after assisted reproduct
 
 A mutation that arises in a cell of the embryo is inherited by that cell's descendants only. The result is a **mosaic**: one person, from one fertilised egg, with two or more genotypes. Timing decides the extent. An early mutation reaches many tissues and a late one a restricted patch, and with fewer affected cells the disease is often milder. Some mutations are seen only in mosaic form, presumably because they would be lethal in every cell.
 
-If the mutation is confined to body cells (**somatic** mosaicism), it is not passed on. If it is in the germ line (**gonadal** mosaicism), a healthy parent whose blood test is normal can have more than one affected child with an apparently new dominant mutation. This is why the recurrence risk after a *de novo* mutation is low but not zero. In one series of families with tuberous sclerosis, a parent was found to be mosaic in 6 of 62.
+If the mutation is confined to body cells (**somatic** mosaicism), it is not passed on. If it is in the germ line (**gonadal** mosaicism), a healthy parent whose blood test is normal can have more than one affected child with an apparently new dominant mutation. This is why the recurrence risk after a *de novo* mutation is low but not zero. In one series of families with tuberous sclerosis, a parent was found to be mosaic in 6 of 62; in five of the six that parent was mildly affected, and in one both parents were healthy.
 
 ## Worked example: heteroplasmy through a bottleneck
 

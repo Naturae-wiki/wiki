@@ -93,7 +93,7 @@ $$
 
 The disc now carries weight, box and muscle pull: $400 + 100 + 800 = 1300\unit{N}$, more than three times as much as before.
 
-**Check.** Hold the box at $0.20\unit{m}$ and the muscle force halves to $400\unit{N}$, giving $900\unit{N}$. Held at zero distance it would add only its own $100\unit{N}$. Most of the load on the lower spine comes from muscles working on short levers, not from body weight. The model leaves out trunk lean, abdominal pressure and motion.
+**Check.** Hold the box at $0.20\unit{m}$ and the muscle force halves to $400\unit{N}$, giving $900\unit{N}$. Held at zero distance it would add only its own $100\unit{N}$. When a load is held well in front of the body, most of the force on the lower spine comes from muscles working on short levers, not from body weight. The model leaves out trunk lean, abdominal pressure and motion.
 
 ## Common mistakes and limits
 

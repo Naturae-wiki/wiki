@@ -99,7 +99,7 @@ $$
 \text{RR} = u\,r + (1 - u) \quad\Longrightarrow\quad r = 1 - \frac{1 - \text{RR}}{u} = 1 - \frac{0.30}{0.71} = 0.58 .
 $$
 
-A systematic review that pooled five such trials found rate ratios of 0.76 (95 % interval 0.68 to 0.84) for those invited and 0.59 after allowing for attendance. For an older stool test (guaiac faecal occult blood) the pooled ratio among those invited was 0.88 (0.80 to 0.96). Neither showed a fall in deaths from *all* causes in the groups invited: the ratios were 1.02 and 1.00. Bowel cancer causes only a small share of all deaths, so an effect of this size would be lost among the others.
+A systematic review that pooled five such trials found rate ratios of 0.76 (95 % interval 0.68 to 0.84) for those invited and, from the two trials that reported it, 0.59 after allowing for attendance. For an older stool test (guaiac faecal occult blood) the pooled ratio among those invited was 0.88 (0.80 to 0.96). Neither showed a fall in deaths from *all* causes in the groups invited: the ratios were 1.02 and 1.00. Bowel cancer causes only a small share of all deaths, so an effect of this size would be lost among the others.
 
 ## Harms
 
