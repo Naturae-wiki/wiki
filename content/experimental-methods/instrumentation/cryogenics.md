@@ -73,7 +73,7 @@ the inverse of the Carnot coefficient of performance $K_\text{R,max} = T_c/(T_h 
 The physical mechanisms used are few:
 
 - **Expansion with work.** A gas that pushes a piston, or the gas in a resonant tube, cools as it expands. Closed-cycle cryocoolers of the Stirling, Gifford–McMahon and pulse-tube types work this way, using helium gas and a regenerator that stores the cold between half-cycles (the *[Stirling cycle](../../thermodynamics/second-law/stirling-and-brayton-cycles.md)* is the ideal version).
-- **Throttling.** A real gas forced through a valve keeps its enthalpy, and cools if it starts below its inversion temperature (*[Joule–Thomson effect](../../thermodynamics/thermodynamic-potentials/joule-thomson-effect.md)*). For nitrogen the inversion temperature at low pressure is about $621\unit{K}$, so throttling from room temperature works; for helium it is only about $40\unit{K}$, so helium must be precooled before a throttling stage can liquefy it.
+- **Throttling.** A real gas forced through a valve keeps its enthalpy, and cools if it starts below its inversion temperature (*[Joule–Thomson effect](../../thermodynamics/thermodynamic-potentials/joule-thomson-effect.md)*). For nitrogen the inversion temperature at low pressure is about $621\unit{K}$, so throttling from room temperature works; for helium it is only about $45\unit{K}$, so helium must be precooled before a throttling stage can liquefy it.
 - **Evaporation.** Pumping the vapour off a liquid makes the liquid boil and carries away its latent heat.
 - **Demagnetization.** A magnetic material's spins are aligned by a field while in contact with a heat sink; the contact is broken and the field slowly reduced, and the spins absorb entropy from the lattice.
 

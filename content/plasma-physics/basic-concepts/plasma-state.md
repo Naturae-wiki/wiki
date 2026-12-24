@@ -4,6 +4,7 @@ title: "The plasma state"
 summary: "An ionized gas of free charges that exhibits collective behavior and quasi-neutrality."
 prerequisites: []
 tags: [plasma-physics, plasma, quasi-neutrality, debye-length, plasma-frequency]
+aliases: [stato di plasma]
 references:
   - title: "Plasma (physics)"
     author: "Wikipedia contributors"
@@ -45,7 +46,7 @@ $$
 \lambda_D = \sqrt{\frac{\varepsilon_0 k_B T_e}{n_e e^2}} \approx 69\unit{m}\times\sqrt{\frac{T_e/(1\unit{K})}{n_e/(1\unit{m^{-3}})}} .
 $$
 
-This is the **Debye length**. A more careful calculation, done on the page on the *Debye length*, shows that the potential of a test charge $q$ placed in a plasma is not the bare Coulomb potential but is cut off at this distance, $\phi = \frac{q}{4\pi\varepsilon_0 r}\,e^{-r/\lambda_D}$: the surrounding electrons and ions rearrange themselves into a screening cloud. Beyond a few Debye lengths, the plasma looks neutral.
+This is the *[Debye length](debye-length.md)*. A more careful calculation, done on the page on the *Debye length*, shows that the potential of a test charge $q$ placed in a plasma is not the bare Coulomb potential but is cut off at this distance, $\phi = \frac{q}{4\pi\varepsilon_0 r}\,e^{-r/\lambda_D}$: the surrounding electrons and ions rearrange themselves into a screening cloud. Beyond a few Debye lengths, the plasma looks neutral.
 
 **Check of dimensions.** $\varepsilon_0$ has units $\mathrm{C^2/(J\,m)}$, $k_B T_e$ is in joules, $n_e$ in $\mathrm{m^{-3}}$ and $e^2$ in $\mathrm{C^2}$. Then $\varepsilon_0 k_B T_e/(n_e e^2)$ has units $\mathrm{C^2\,J\,m^3/(J\,m\,C^2)} = \mathrm{m^2}$, so $\lambda_D$ is a length. It grows with temperature, because hotter electrons can stray further, and shrinks with density, because more charges screen more strongly.
 

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 300" width="660" height="300" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" stroke-linejoin="round">
+<path d="M14.8 205H304" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M290 205V109.0" fill="none" stroke="#2b2724" stroke-width="1" stroke-dasharray="2 3"/>
+<path d="M34.0 205L290 109.0" fill="none" stroke="#2b2724" stroke-width="0.8" stroke-dasharray="6 3"/>
+<path d="M130.0 205L290 109.0" fill="none" stroke="#2b2724" stroke-width="0.8" stroke-dasharray="6 3"/>
+<path d="M226.0 205L290 109.0" fill="none" stroke="#2b2724" stroke-width="0.8" stroke-dasharray="6 3"/>
+<path d="M34.0 205.0L73.3 190.3" fill="none" stroke="#8C3B2E" stroke-width="2.2"/>
+<polygon points="80.8,187.4 74.5,193.4 72.1,187.1" fill="#8C3B2E"/>
+<path d="M34.0 205h46.8" fill="none" stroke="#2F5D7C" stroke-width="5" opacity="0.75"/>
+<circle cx="34.0" cy="205.0" r="5" fill="#2b2724"/>
+<text x="34.0" y="225.0" fill="#2b2724" text-anchor="middle">8 m</text>
+<path d="M130.0 205.0L166.0 183.4" fill="none" stroke="#8C3B2E" stroke-width="2.2"/>
+<polygon points="172.9,179.3 167.7,186.3 164.3,180.5" fill="#8C3B2E"/>
+<path d="M130.0 205h42.9" fill="none" stroke="#2F5D7C" stroke-width="5" opacity="0.75"/>
+<circle cx="130.0" cy="205.0" r="5" fill="#2b2724"/>
+<text x="130.0" y="225.0" fill="#2b2724" text-anchor="middle">5 m</text>
+<path d="M226.0 205.0L249.3 170.1" fill="none" stroke="#8C3B2E" stroke-width="2.2"/>
+<polygon points="253.7,163.4 252.1,171.9 246.5,168.2" fill="#8C3B2E"/>
+<path d="M226.0 205h27.7" fill="none" stroke="#2F5D7C" stroke-width="5" opacity="0.75"/>
+<circle cx="226.0" cy="205.0" r="5" fill="#2b2724"/>
+<text x="226.0" y="225.0" fill="#2b2724" text-anchor="middle">2 m</text>
+<circle cx="290.0" cy="109.0" r="6" fill="#2b2724"/>
+<text x="290.0" y="97.0" fill="#2b2724" text-anchor="middle">winch</text>
+<text x="295.0" y="165.0" fill="#2b2724" text-anchor="start">3 m</text>
+<text x="290.0" y="225.0" fill="#2b2724" text-anchor="middle">0</text>
+<text x="18.0" y="60.0" fill="#8C3B2E" text-anchor="start">pull of the rope, always 100 N</text>
+<text x="18.0" y="78.0" fill="#2F5D7C" text-anchor="start">its part along the track</text>
+<path d="M34.0 243.0L219.0 243.0" fill="none" stroke="#2b2724" stroke-width="1.2"/>
+<polygon points="226.0,243.0 219.0,245.9 219.0,240.1" fill="#2b2724"/>
+<text x="130.0" y="261.0" fill="#2b2724" text-anchor="middle">motion of the sled</text>
+<rect x="419.5" y="73.6" width="27.5" height="176.4" fill="#2F5D7C" fill-opacity="0.22" stroke="#2F5D7C" stroke-width="0.8"/>
+<rect x="447.0" y="77.5" width="27.5" height="172.5" fill="#2F5D7C" fill-opacity="0.22" stroke="#2F5D7C" stroke-width="0.8"/>
+<rect x="474.5" y="83.2" width="27.5" height="166.8" fill="#2F5D7C" fill-opacity="0.22" stroke="#2F5D7C" stroke-width="0.8"/>
+<rect x="502.0" y="91.9" width="27.5" height="158.1" fill="#2F5D7C" fill-opacity="0.22" stroke="#2F5D7C" stroke-width="0.8"/>
+<rect x="529.5" y="105.7" width="27.5" height="144.3" fill="#2F5D7C" fill-opacity="0.22" stroke="#2F5D7C" stroke-width="0.8"/>
+<rect x="557.0" y="128.4" width="27.5" height="121.6" fill="#2F5D7C" fill-opacity="0.22" stroke="#2F5D7C" stroke-width="0.8"/>
+<path d="M392 40V250H645.5" fill="none" stroke="#2b2724" stroke-width="1.0"/>
+<path d="M639.5 250v4M584.5 250v4M529.5 250v4M474.5 250v4M419.5 250v4M392 250.0h-4M392 202.5h-4M392 155.0h-4M392 107.5h-4M392 60.0h-4" fill="none" stroke="#2b2724" stroke-width="1.0"/>
+<text x="639.5" y="267.0" fill="#2b2724" text-anchor="middle">0</text>
+<text x="584.5" y="267.0" fill="#2b2724" text-anchor="middle">2</text>
+<text x="529.5" y="267.0" fill="#2b2724" text-anchor="middle">4</text>
+<text x="474.5" y="267.0" fill="#2b2724" text-anchor="middle">6</text>
+<text x="419.5" y="267.0" fill="#2b2724" text-anchor="middle">8</text>
+<text x="384.0" y="254.0" fill="#2b2724" text-anchor="end">0</text>
+<text x="384.0" y="206.5" fill="#2b2724" text-anchor="end">25</text>
+<text x="384.0" y="159.0" fill="#2b2724" text-anchor="end">50</text>
+<text x="384.0" y="111.5" fill="#2b2724" text-anchor="end">75</text>
+<text x="384.0" y="64.0" fill="#2b2724" text-anchor="end">100</text>
+<path d="M397.5 70.2L403.0 70.6L408.5 71.1L414.0 71.6L419.5 72.1L425.0 72.7L430.5 73.3L436.0 73.9L441.5 74.6L447.0 75.4L452.5 76.2L458.0 77.0L463.5 78.0L469.0 79.0L474.5 80.1L480.0 81.2L485.5 82.5L491.0 83.9L496.5 85.4L502.0 87.1L507.5 88.9L513.0 90.9L518.5 93.0L524.0 95.4L529.5 98.0L535.0 100.9L540.5 104.0L546.0 107.5L551.5 111.4L557.0 115.6L562.5 120.4L568.0 125.6L573.5 131.3L579.0 137.6L584.5 144.6L590.0 152.2L595.5 160.6L601.0 169.7L606.5 179.4L612.0 189.9L617.5 201.0L623.0 212.7L628.5 224.9L634.0 237.4L639.5 250.0" fill="none" stroke="#8C3B2E" stroke-width="2.2"/>
+<rect x="442.0" y="158.8" width="120" height="42" fill="#fff" fill-opacity="0.85"/>
+<text x="502.0" y="174.0" fill="#2F5D7C" text-anchor="middle">area = 494 J</text>
+<text x="502.0" y="193.0" fill="#2F5D7C" text-anchor="middle">six strips: 495 J</text>
+<text x="515.8" y="286.0" fill="#2b2724" text-anchor="middle">distance <tspan font-style="italic">x</tspan> still to go (m)</text>
+<text x="0.0" y="0.0" fill="#2b2724" text-anchor="middle" transform="translate(352 155) rotate(-90)">force along the track (N)</text>
+</svg>

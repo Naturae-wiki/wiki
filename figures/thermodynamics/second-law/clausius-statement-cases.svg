@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 280" width="660" height="280" font-family="DejaVu Sans, Verdana, sans-serif" font-size="13" fill="#2b2724">
+<text x="110.0" y="18.0" fill="#5B7F3A" text-anchor="middle" font-weight="bold">happens by itself</text>
+<rect x="20" y="32" width="180" height="32" fill="#f1d9d3" stroke="#2b2724"/>
+<text x="110.0" y="52.5" fill="#2b2724" text-anchor="middle">kitchen, 295 K</text>
+<rect x="20" y="212" width="180" height="32" fill="#d6e2ec" stroke="#2b2724"/>
+<text x="110.0" y="232.5" fill="#2b2724" text-anchor="middle">freezer, 255 K</text>
+<text x="330.0" y="18.0" fill="#8C3B2E" text-anchor="middle" font-weight="bold">impossible</text>
+<rect x="240" y="32" width="180" height="32" fill="#f1d9d3" stroke="#2b2724"/>
+<text x="330.0" y="52.5" fill="#2b2724" text-anchor="middle">kitchen, 295 K</text>
+<rect x="240" y="212" width="180" height="32" fill="#d6e2ec" stroke="#2b2724"/>
+<text x="330.0" y="232.5" fill="#2b2724" text-anchor="middle">freezer, 255 K</text>
+<text x="550.0" y="18.0" fill="#5B7F3A" text-anchor="middle" font-weight="bold">possible, with work</text>
+<rect x="460" y="32" width="180" height="32" fill="#f1d9d3" stroke="#2b2724"/>
+<text x="550.0" y="52.5" fill="#2b2724" text-anchor="middle">kitchen, 295 K</text>
+<rect x="460" y="212" width="180" height="32" fill="#d6e2ec" stroke="#2b2724"/>
+<text x="550.0" y="232.5" fill="#2b2724" text-anchor="middle">freezer, 255 K</text>
+<path d="M220 30V275M440 30V275" stroke="#2b2724" stroke-opacity=".3"/>
+<path d="M110.0 64.0L110.0 203.0" stroke="#8C3B2E" stroke-width="3"/>
+<polygon points="110.0,212.0 104.0,203.0 116.0,203.0" fill="#8C3B2E"/>
+<text x="122.0" y="142.0" fill="#8C3B2E" text-anchor="start">1000 J</text>
+<text x="110.0" y="268.0" fill="#5B7F3A" text-anchor="middle">ΔS = +0.53 J/K</text>
+<path d="M330.0 212.0L330.0 171.0" stroke="#2F5D7C" stroke-width="3"/>
+<polygon points="330.0,162.0 336.0,171.0 324.0,171.0" fill="#2F5D7C"/>
+<path d="M330.0 114.0L330.0 73.0" stroke="#8C3B2E" stroke-width="3"/>
+<polygon points="330.0,64.0 336.0,73.0 324.0,73.0" fill="#8C3B2E"/>
+<circle cx="330" cy="138" r="24" fill="white" stroke="#2b2724" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text x="330.0" y="143.0" fill="#2b2724" text-anchor="middle">cycle</text>
+<path d="M306 114l48 48M354 114l-48 48" stroke="#8C3B2E" stroke-width="2.5"/>
+<text x="342.0" y="193.0" fill="#2F5D7C" text-anchor="start">1000 J</text>
+<text x="342.0" y="93.0" fill="#8C3B2E" text-anchor="start">1000 J</text>
+<text x="330.0" y="268.0" fill="#8C3B2E" text-anchor="middle">ΔS = −0.53 J/K</text>
+<path d="M530.0 212.0L530.0 171.0" stroke="#2F5D7C" stroke-width="3"/>
+<polygon points="530.0,162.0 536.0,171.0 524.0,171.0" fill="#2F5D7C"/>
+<path d="M530.0 114.0L530.0 73.0" stroke="#8C3B2E" stroke-width="4.2"/>
+<polygon points="530.0,64.0 536.0,73.0 524.0,73.0" fill="#8C3B2E"/>
+<circle cx="530" cy="138" r="24" fill="white" stroke="#2b2724" stroke-width="1.5"/>
+<text x="530.0" y="143.0" fill="#2b2724" text-anchor="middle">cycle</text>
+<path d="M630.0 138.0L563.0 138.0" stroke="#2b2724" stroke-width="3"/>
+<polygon points="554.0,138.0 563.0,144.0 563.0,132.0" fill="#2b2724"/>
+<text x="542.0" y="193.0" fill="#2F5D7C" text-anchor="start">1000 J</text>
+<text x="542.0" y="93.0" fill="#8C3B2E" text-anchor="start">1400 J</text>
+<text x="597.0" y="128.0" fill="#2b2724" text-anchor="middle">400 J</text>
+<text x="597.0" y="157.0" fill="#2b2724" text-anchor="middle">work</text>
+<text x="550.0" y="268.0" fill="#5B7F3A" text-anchor="middle">ΔS = +0.82 J/K</text>
+</svg>
