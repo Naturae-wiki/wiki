@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" width="760" height="330" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724" stroke-linejoin="round" stroke-linecap="round">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2b2724"/></marker></defs>
+<rect x="130" y="30" width="170" height="50" rx="8" fill="white" stroke="#2b2724" stroke-width="1.6"/>
+<text x="215" y="51" text-anchor="middle" font-weight="bold">Sensor</text>
+<text x="215" y="68" text-anchor="middle" font-size="11" font-style="italic">thermoreceptors</text>
+<rect x="250" y="140" width="170" height="56" rx="8" fill="white" stroke="#2b2724" stroke-width="1.6"/>
+<text x="335" y="161" text-anchor="middle" font-weight="bold">Integrator</text>
+<text x="335" y="178" text-anchor="middle" font-size="11" font-style="italic">hypothalamus</text>
+<rect x="115" y="250" width="200" height="50" rx="8" fill="white" stroke="#2b2724" stroke-width="1.6"/>
+<text x="215" y="271" text-anchor="middle" font-weight="bold">Effector</text>
+<text x="215" y="288" text-anchor="middle" font-size="10" font-style="italic">skin vessels, sweat glands, muscle</text>
+<rect x="10" y="140" width="170" height="56" rx="8" fill="white" stroke="#2b2724" stroke-width="1.6"/>
+<text x="95" y="161" text-anchor="middle" font-weight="bold">Regulated variable</text>
+<text x="95" y="178" text-anchor="middle" font-size="11" font-style="italic">core temperature</text>
+<path d="M95 140L150 82" stroke="#2b2724" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
+<path d="M290 82L325 138" stroke="#2b2724" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
+<path d="M325 198L285 248" stroke="#2b2724" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
+<path d="M150 250L95 198" stroke="#2b2724" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
+<text x="335" y="110" font-size="11">signal</text>
+<text x="316" y="232" font-size="11">command</text>
+<text x="16" y="232" font-size="11">correction</text>
+<text x="40" y="110" font-size="11">change</text>
+<path d="M405 236V200" stroke="#5B7F3A" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="405" y="252" fill="#5B7F3A" font-size="11" text-anchor="middle">set point</text>
+<circle cx="215" cy="168" r="17" fill="none" stroke="#2F5D7C" stroke-width="2"/>
+<text x="215" y="174" text-anchor="middle" font-size="18" fill="#2F5D7C">−</text>
+<text x="215" y="206" text-anchor="middle" font-size="10" fill="#2F5D7C">opposes the change</text>
+<path d="M505 40V270H735M505 270v4M551 270v4M597 270v4M643 270v4M689 270v4M735 270v4M505 270h-4M505 165h-4M505 61h-4" fill="none" stroke="#2b2724"/>
+<path d="M505 165H735" stroke="#2b2724" stroke-width="0.5" stroke-dasharray="2 3"/>
+<polyline points="505,270 507,265 510,260 512,255 514,251 516,247 519,243 521,239 523,236 526,232 528,229 530,226 533,223 535,220 537,217 540,215 542,212 544,210 546,208 549,206 551,204 553,202 556,200 558,199 560,197 562,195 565,194 567,193 569,191 572,190 574,189 576,188 579,187 581,186 583,185 586,184 588,183 590,182 592,181 595,180 597,180 599,179 602,178 604,178 606,177 608,176 611,176 613,175 615,175 618,174 620,174 622,174 625,173 627,173 629,172 632,172 634,172 636,172 638,171 641,171 643,171 645,170 648,170 650,170 652,170 654,170 657,169 659,169 661,169 664,169 666,169 668,168 671,168 673,168 675,168 678,168 680,168 682,168 684,168 687,167 689,167 691,167 694,167 696,167 698,167 700,167 703,167 705,167 707,167 710,167 712,167 714,167 717,167 719,166 721,166 724,166 726,166 728,166 730,166 733,166 735,166" fill="none" stroke="#2b2724" stroke-width="2.2" stroke-dasharray="6 4"/>
+<polyline points="505,270 507,265 510,262 512,259 514,257 516,255 519,254 521,253 523,252 526,251 528,251 530,250 533,250 535,250 537,250 540,250 542,249 544,249 546,249 549,249 551,249 553,249 556,249 558,249 560,249 562,249 565,249 567,249 569,249 572,249 574,249 576,249 579,249 581,249 583,249 586,249 588,249 590,249 592,249 595,249 597,249 599,249 602,249 604,249 606,249 608,249 611,249 613,249 615,249 618,249 620,249 622,249 625,249 627,249 629,249 632,249 634,249 636,249 638,249 641,249 643,249 645,249 648,249 650,249 652,249 654,249 657,249 659,249 661,249 664,249 666,249 668,249 671,249 673,249 675,249 678,249 680,249 682,249 684,249 687,249 689,249 691,249 694,249 696,249 698,249 700,249 703,249 705,249 707,249 710,249 712,249 714,249 717,249 719,249 721,249 724,249 726,249 728,249 730,249 733,249 735,249" fill="none" stroke="#2F5D7C" stroke-width="2.2"/>
+<polyline points="505,270 507,265 510,260 512,255 514,250 516,245 519,241 521,236 523,232 526,228 528,224 530,220 533,216 535,212 537,208 540,205 542,201 544,198 546,194 549,191 551,188 553,185 556,182 558,179 560,176 562,173 565,170 567,167 569,165 572,162 574,160 576,157 579,155 581,153 583,150 586,148 588,146 590,144 592,142 595,140 597,138 599,136 602,134 604,132 606,131 608,129 611,127 613,125 615,124 618,122 620,121 622,119 625,118 627,116 629,115 632,114 634,112 636,111 638,110 641,109 643,108 645,106 648,105 650,104 652,103 654,102 657,101 659,100 661,99 664,98 666,97 668,96 671,95 673,95 675,94 678,93 680,92 682,91 684,91 687,90 689,89 691,89 694,88 696,87 698,87 700,86 703,85 705,85 707,84 710,84 712,83 714,82 717,82 719,81 721,81 724,80 726,80 728,79 730,79 733,79 735,78" fill="none" stroke="#8C3B2E" stroke-width="2.2" stroke-dasharray="2 4"/>
+<text x="505" y="287" text-anchor="middle">0</text>
+<text x="551" y="287" text-anchor="middle">1</text>
+<text x="597" y="287" text-anchor="middle">2</text>
+<text x="643" y="287" text-anchor="middle">3</text>
+<text x="689" y="287" text-anchor="middle">4</text>
+<text x="735" y="287" text-anchor="middle">5</text>
+<text x="497" y="274" text-anchor="end">0</text>
+<text x="497" y="169" text-anchor="end">1</text>
+<text x="497" y="65" text-anchor="end">2</text>
+<text x="620" y="308" text-anchor="middle">time / τ</text>
+<text transform="translate(475 155) rotate(-90)" text-anchor="middle">deviation / disturbance</text>
+<text x="735" y="65" fill="#8C3B2E" text-anchor="end">positive, G = 0.5 → 2</text>
+<text x="735" y="157" text-anchor="end">no feedback → 1</text>
+<text x="735" y="241" fill="#2F5D7C" text-anchor="end">negative, G = 4 → 0.2</text>
+<text x="620" y="20" text-anchor="middle" font-weight="bold">Response to a sustained disturbance</text>
+</svg>
