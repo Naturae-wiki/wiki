@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" width="720" height="340" font-family="sans-serif">
+<path d="M 80 40 L 80 260 L 330 260" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<line x1="80.0" y1="260" x2="80.0" y2="265" stroke="#2b2724"/>
+<text x="80.0" y="279.0" fill="#2b2724" font-size="12" text-anchor="middle">0</text>
+<line x1="163.3" y1="260" x2="163.3" y2="265" stroke="#2b2724"/>
+<text x="163.3" y="279.0" fill="#2b2724" font-size="12" text-anchor="middle">0.4</text>
+<line x1="246.7" y1="260" x2="246.7" y2="265" stroke="#2b2724"/>
+<text x="246.7" y="279.0" fill="#2b2724" font-size="12" text-anchor="middle">0.8</text>
+<line x1="330.0" y1="260" x2="330.0" y2="265" stroke="#2b2724"/>
+<text x="330.0" y="279.0" fill="#2b2724" font-size="12" text-anchor="middle">1.2</text>
+<line x1="75" y1="260.0" x2="80" y2="260.0" stroke="#2b2724"/>
+<text x="71.0" y="264.0" fill="#2b2724" font-size="12" text-anchor="end">0</text>
+<line x1="75" y1="216.0" x2="80" y2="216.0" stroke="#2b2724"/>
+<text x="71.0" y="220.0" fill="#2b2724" font-size="12" text-anchor="end">1</text>
+<line x1="75" y1="172.0" x2="80" y2="172.0" stroke="#2b2724"/>
+<text x="71.0" y="176.0" fill="#2b2724" font-size="12" text-anchor="end">2</text>
+<line x1="75" y1="128.0" x2="80" y2="128.0" stroke="#2b2724"/>
+<text x="71.0" y="132.0" fill="#2b2724" font-size="12" text-anchor="end">3</text>
+<line x1="75" y1="84.0" x2="80" y2="84.0" stroke="#2b2724"/>
+<text x="71.0" y="88.0" fill="#2b2724" font-size="12" text-anchor="end">4</text>
+<line x1="75" y1="40.0" x2="80" y2="40.0" stroke="#2b2724"/>
+<text x="71.0" y="44.0" fill="#2b2724" font-size="12" text-anchor="end">5</text>
+<text x="205.0" y="300.0" fill="#2b2724" font-size="13" text-anchor="middle">length L (m)</text>
+<text x="34.0" y="150.0" fill="#2b2724" font-size="13" text-anchor="middle" transform="rotate(-90 34 150.0)">T² (s²)</text>
+<text x="205.0" y="30.0" fill="#2b2724" font-size="13" text-anchor="middle">(a) linearized data and fit</text>
+<line x1="80.0" y1="260.2" x2="330.0" y2="47.2" stroke="#2F5D7C" stroke-width="2" stroke-dasharray="7 4"/>
+<circle cx="142.5" cy="206.5" r="4.5" fill="#8C3B2E"/>
+<circle cx="184.2" cy="172.1" r="4.5" fill="#8C3B2E"/>
+<circle cx="225.8" cy="135.7" r="4.5" fill="#8C3B2E"/>
+<circle cx="267.5" cy="101.2" r="4.5" fill="#8C3B2E"/>
+<circle cx="309.2" cy="64.4" r="4.5" fill="#8C3B2E"/>
+<text x="90.4" y="62.0" fill="#2F5D7C" font-size="12" text-anchor="start">slope 4.035 s²/m</text>
+<text x="90.4" y="78.0" fill="#2F5D7C" font-size="12" text-anchor="start">g = 9.78 ± 0.06 m/s²</text>
+<path d="M 460 40 L 460 260 L 690 260" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<line x1="460.0" y1="260" x2="460.0" y2="265" stroke="#2b2724"/>
+<text x="460.0" y="279.0" fill="#2b2724" font-size="12" text-anchor="middle">0</text>
+<line x1="517.5" y1="260" x2="517.5" y2="265" stroke="#2b2724"/>
+<text x="517.5" y="279.0" fill="#2b2724" font-size="12" text-anchor="middle">10</text>
+<line x1="575.0" y1="260" x2="575.0" y2="265" stroke="#2b2724"/>
+<text x="575.0" y="279.0" fill="#2b2724" font-size="12" text-anchor="middle">20</text>
+<line x1="632.5" y1="260" x2="632.5" y2="265" stroke="#2b2724"/>
+<text x="632.5" y="279.0" fill="#2b2724" font-size="12" text-anchor="middle">30</text>
+<line x1="690.0" y1="260" x2="690.0" y2="265" stroke="#2b2724"/>
+<text x="690.0" y="279.0" fill="#2b2724" font-size="12" text-anchor="middle">40</text>
+<line x1="455" y1="260.0" x2="460" y2="260.0" stroke="#2b2724"/>
+<text x="451.0" y="264.0" fill="#2b2724" font-size="12" text-anchor="end">0</text>
+<line x1="455" y1="197.1" x2="460" y2="197.1" stroke="#2b2724"/>
+<text x="451.0" y="201.1" fill="#2b2724" font-size="12" text-anchor="end">1</text>
+<line x1="455" y1="134.3" x2="460" y2="134.3" stroke="#2b2724"/>
+<text x="451.0" y="138.3" fill="#2b2724" font-size="12" text-anchor="end">2</text>
+<line x1="455" y1="71.4" x2="460" y2="71.4" stroke="#2b2724"/>
+<text x="451.0" y="75.4" fill="#2b2724" font-size="12" text-anchor="end">3</text>
+<text x="575.0" y="300.0" fill="#2b2724" font-size="13" text-anchor="middle">amplitude θ₀ (degrees)</text>
+<text x="414.0" y="150.0" fill="#2b2724" font-size="13" text-anchor="middle" transform="rotate(-90 414 150.0)">period increase (%)</text>
+<text x="575.0" y="30.0" fill="#2b2724" font-size="13" text-anchor="middle">(b) the small-angle error</text>
+<path d="M 460.0 260.0 L 471.5 259.5 L 483.0 258.1 L 494.5 255.7 L 506.0 252.3 L 517.5 248.0 L 529.0 242.7 L 540.5 236.5 L 552.0 229.2 L 563.5 221.0 L 575.0 211.8 L 586.5 201.6 L 598.0 190.4 L 609.5 178.1 L 621.0 164.9 L 632.5 150.6 L 644.0 135.2 L 655.5 118.8 L 667.0 101.3 L 678.5 82.7 L 690.0 63.0" fill="none" stroke="#5B7F3A" stroke-width="2"/>
+<path d="M 460.0 260.0 L 471.5 259.5 L 483.0 258.1 L 494.5 255.7 L 506.0 252.3 L 517.5 248.0 L 529.0 242.8 L 540.5 236.5 L 552.0 229.4 L 563.5 221.2 L 575.0 212.1 L 586.5 202.1 L 598.0 191.1 L 609.5 179.1 L 621.0 166.2 L 632.5 152.3 L 644.0 137.5 L 655.5 121.7 L 667.0 104.9 L 678.5 87.2 L 690.0 68.5" fill="none" stroke="#B07A2A" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="483.0" y="96.6" fill="#5B7F3A" font-size="12" text-anchor="start">exact</text>
+<text x="483.0" y="112.6" fill="#B07A2A" font-size="12" text-anchor="start">θ₀²/16 (dashed)</text>
+<circle cx="517.5" cy="248.0" r="4" fill="#8C3B2E"/>
+<text x="511.5" y="238.0" fill="#8C3B2E" font-size="12" text-anchor="end">10°: 0.19%</text>
+</svg>
