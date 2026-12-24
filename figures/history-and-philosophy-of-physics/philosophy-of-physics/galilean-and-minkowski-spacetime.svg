@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" width="720" height="340" font-family="sans-serif">
+<line x1="45.0" y1="180.0" x2="325.0" y2="180.0" stroke="#2b2724" stroke-width="1.5"/>
+<line x1="185.0" y1="300.0" x2="185.0" y2="50.0" stroke="#2b2724" stroke-width="1.5"/>
+<text x="331.0" y="184.0" fill="#2b2724" font-size="12" text-anchor="start">x</text>
+<text x="185.0" y="44.0" fill="#2b2724" font-size="12" text-anchor="middle">t</text>
+<text x="185.0" y="24.0" fill="#2b2724" font-size="13" text-anchor="middle">(a) Galilean spacetime</text>
+<line x1="50.0" y1="280.0" x2="320.0" y2="280.0" stroke="#2F5D7C" stroke-width="1" stroke-dasharray="5 4"/>
+<line x1="50.0" y1="230.0" x2="320.0" y2="230.0" stroke="#2F5D7C" stroke-width="1" stroke-dasharray="5 4"/>
+<line x1="50.0" y1="130.0" x2="320.0" y2="130.0" stroke="#2F5D7C" stroke-width="1" stroke-dasharray="5 4"/>
+<line x1="50.0" y1="80.0" x2="320.0" y2="80.0" stroke="#2F5D7C" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="195.0" y="274.0" fill="#2F5D7C" font-size="11" text-anchor="start">same time everywhere</text>
+<line x1="125.0" y1="295.0" x2="125.0" y2="60.0" stroke="#5B7F3A" stroke-width="2.5"/>
+<line x1="165.0" y1="295.0" x2="280.0" y2="65.0" stroke="#8C3B2E" stroke-width="2.5" stroke-dasharray="8 4"/>
+<text x="119.0" y="60.0" fill="#5B7F3A" font-size="12" text-anchor="end">body 1</text>
+<text x="286.0" y="69.0" fill="#8C3B2E" font-size="12" text-anchor="start">body 2</text>
+<text x="185.0" y="330.0" fill="#2b2724" font-size="12" text-anchor="middle">both inertial: no fact says which is at rest</text>
+<line x1="395.0" y1="180.0" x2="675.0" y2="180.0" stroke="#2b2724" stroke-width="1.5"/>
+<line x1="535.0" y1="300.0" x2="535.0" y2="50.0" stroke="#2b2724" stroke-width="1.5"/>
+<text x="681.0" y="184.0" fill="#2b2724" font-size="12" text-anchor="start">x</text>
+<text x="535.0" y="44.0" fill="#2b2724" font-size="12" text-anchor="middle">t</text>
+<text x="535.0" y="24.0" fill="#2b2724" font-size="13" text-anchor="middle">(b) Minkowski spacetime, c = 1</text>
+<line x1="415.0" y1="300.0" x2="655.0" y2="60.0" stroke="#B07A2A" stroke-width="1.5" stroke-dasharray="6 4"/>
+<line x1="415.0" y1="60.0" x2="655.0" y2="300.0" stroke="#B07A2A" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="659.0" y="62.0" fill="#B07A2A" font-size="11" text-anchor="start">light</text>
+<line x1="466.0" y1="295.0" x2="604.0" y2="65.0" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="8 4"/>
+<line x1="400.0" y1="261.0" x2="670.0" y2="99.0" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="8 4"/>
+<text x="610.0" y="69.0" fill="#8C3B2E" font-size="12" text-anchor="start">t′</text>
+<text x="674.0" y="97.0" fill="#8C3B2E" font-size="12" text-anchor="start">x′</text>
+<circle cx="535.0" cy="180.0" r="5" fill="#2F5D7C"/>
+<text x="539.0" y="198.0" fill="#2F5D7C" font-size="13" text-anchor="start">A</text>
+<circle cx="635.0" cy="180.0" r="5" fill="#2F5D7C"/>
+<text x="639.0" y="198.0" fill="#2F5D7C" font-size="13" text-anchor="start">B</text>
+<text x="535.0" y="330.0" fill="#2b2724" font-size="12" text-anchor="middle">A, B simultaneous at rest; for v = 0.6c, B is earlier</text>
+</svg>
