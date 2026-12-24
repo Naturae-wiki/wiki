@@ -67,3 +67,7 @@ P(S \mid +) = \frac{0.95 \cdot 0.01}{0.95 \cdot 0.01 + 0.02 \cdot 0.99} = \frac{
 $$
 
 Despite the accurate detector, a positive reading means only about a one-in-three chance of a real signal, because genuine samples are rare. The probabilities are dimensionless numbers, so no dimensional check is needed beyond confirming that the posteriors over all hypotheses sum to 1.
+
+Both examples are drawn below. In panel (a) the 36 outcomes of two dice are cells of a grid, so every probability is a count of cells divided by 36. With $B$ = "first die shows 5 or 6", the addition rule gives $P(A\cup B)=6/36+12/36-2/36=16/36$, and $P(A\mid B)=2/12=1/6=P(A)$, so $A$ and $B$ are independent. Panel (b) turns the detector example into expected counts in $10\,000$ samples: of the $95+198=293$ positives, only $95$ are genuine.
+
+![(a) The 36 outcomes of two fair dice: the event A, sum equal to 7, is marked with dots, the event B, first die 5 or 6, is shaded, and the two outcomes in both are ringed. (b) The detector example as expected counts in 10,000 samples: 100 contain the isotope and 95 of them are flagged, 9,900 are clean and 198 of them are flagged, so P(S | +) = 95/293 ≈ 0.324](../../../figures/probability-and-statistics/probability/dice-events-and-bayes-tree.svg)
