@@ -1,8 +1,8 @@
 """How the density of dark energy changes for different equations of state, and the effect on distances.
 
 Left: density divided by its present value, rho/rho_0 = a^(-3(1 + w0 + wa)) exp(-3 wa (1 - a)),
-against redshift for w = -1, for constant w = -0.9, and for w0 = -0.838, wa = -0.62 (best fit quoted
-in 2025 for DESI + microwave background + Pantheon+ supernovae). Matter is shown for comparison.
+against redshift for w = -1, for constant w = -0.9, and for w0 = -0.803, wa = -0.72 (fit of
+arXiv:2511.07517 to DESI + microwave background + recalibrated DES supernovae). Matter is shown for comparison.
 Right: change of the comoving distance relative to w = -1, in per cent, at fixed H0 and
 Omega_m = 0.31 in a flat universe (Simpson's rule).
 Used by content/cosmology/dark-matter-and-dark-energy/dark-energy-and-cosmological-constant.md.
@@ -63,7 +63,7 @@ out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W
 
 OM = 0.31
 MODELS = [("w = −1", -1.0, 0.0, INK, ""), ("w = −0.9", -0.9, 0.0, BLUE, "8 4"),
-          ("varying w", -0.838, -0.62, RED, "2 4")]
+          ("varying w", -0.803, -0.72, RED, "2 4")]
 
 
 def density(z, w0, wa):

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 330" width="660" height="330" font-family="DejaVu Sans, Verdana, sans-serif" font-size="13" fill="#2b2724">
+<path d="M60 190h144L60 74Z" fill="#2F5D7C" fill-opacity="0.1" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M204 190L60 74" stroke="#8C3B2E" stroke-width="3"/>
+<path d="M60 180h10v10" fill="none" stroke="#2b2724"/>
+<text x="132" y="208" text-anchor="middle">first mass, 36</text>
+<text transform="translate(50 132) rotate(-90)" text-anchor="middle">second, 29</text>
+<text x="146" y="122" fill="#8C3B2E">least final value: 46.2</text>
+<text x="20" y="20">Merger (in solar masses)</text>
+<rect x="20" y="258" width="260" height="14" fill="none" stroke="#2b2724"/>
+<rect x="20" y="258" width="229.6" height="14" fill="#2F5D7C" fill-opacity="0.45"/>
+<path d="M204.9 250v30" stroke="#8C3B2E" stroke-width="3"/>
+<g text-anchor="middle"><text x="205" y="245" fill="#8C3B2E">46.2</text><text x="250" y="288">57</text><text x="280" y="245">65</text></g>
+<text x="20" y="310">shaded: final irreducible mass</text>
+<polygon points="390.0,40.0 399.9,40.0 409.6,40.2 419.1,40.4 428.4,40.7 437.5,41.0 446.4,41.5 455.1,42.0 463.6,42.6 471.9,43.2 480.0,43.9 487.9,44.6 495.6,45.4 503.1,46.3 510.4,47.2 517.5,48.2 524.4,49.2 531.1,50.3 537.6,51.4 543.9,52.5 550.0,53.7 555.9,55.0 561.6,56.3 567.1,57.6 572.4,59.0 577.5,60.4 582.4,61.8 587.1,63.3 591.6,64.8 595.9,66.4 600.0,68.0 603.9,69.6 607.6,71.3 611.1,73.0 614.4,74.8 617.5,76.6 620.4,78.4 623.1,80.2 625.6,82.1 627.9,84.0 630.0,86.0 631.9,88.0 633.6,90.0 635.1,92.1 636.4,94.2 637.5,96.3 638.4,98.4 639.1,100.6 639.6,102.8 639.9,105.1 640.0,107.4 640.0,40.0" fill="#B07A2A" fill-opacity="0.3"/>
+<path d="M390 40H640" stroke="#2b2724" stroke-dasharray="2 3"/>
+<g fill="none" stroke-width="2.2"><polyline points="390.0,40.0 399.9,40.0 409.6,40.2 419.1,40.4 428.4,40.7 437.5,41.0 446.4,41.5 455.1,42.0 463.6,42.6 471.9,43.2 480.0,43.9 487.9,44.6 495.6,45.4 503.1,46.3 510.4,47.2 517.5,48.2 524.4,49.2 531.1,50.3 537.6,51.4 543.9,52.5 550.0,53.7 555.9,55.0 561.6,56.3 567.1,57.6 572.4,59.0 577.5,60.4 582.4,61.8 587.1,63.3 591.6,64.8 595.9,66.4 600.0,68.0 603.9,69.6 607.6,71.3 611.1,73.0 614.4,74.8 617.5,76.6 620.4,78.4 623.1,80.2 625.6,82.1 627.9,84.0 630.0,86.0 631.9,88.0 633.6,90.0 635.1,92.1 636.4,94.2 637.5,96.3 638.4,98.4 639.1,100.6 639.6,102.8 639.9,105.1 640.0,107.4" stroke="#2F5D7C"/><polyline points="390.0,40.0 399.9,40.1 409.6,40.4 419.1,40.8 428.4,41.4 437.5,42.1 446.4,43.0 455.1,44.0 463.6,45.2 471.9,46.5 480.0,48.0 487.9,49.6 495.6,51.3 503.1,53.2 510.4,55.2 517.5,57.3 524.4,59.6 531.1,62.0 537.6,64.5 543.9,67.3 550.0,70.1 555.9,73.1 561.6,76.3 567.1,79.7 572.4,83.2 577.5,86.9 582.4,90.7 587.1,94.8 591.6,99.1 595.9,103.5 600.0,108.2 603.9,113.1 607.6,118.2 611.1,123.6 614.4,129.3 617.5,135.2 620.4,141.4 623.1,147.9 625.6,154.7 627.9,161.9 630.0,169.4 631.9,177.3 633.6,185.6 635.1,194.3 636.4,203.5 637.5,213.1 638.4,223.3 639.1,234.1 639.6,245.4 639.9,257.3 640.0,270.0" stroke="#8C3B2E" stroke-dasharray="7 4"/></g>
+<path d="M390 32V270H646M390 270h-4M390 155h-4M390 40h-4M390 270v4M515 270v4M640 270v4" fill="none" stroke="#2b2724"/>
+<text x="382" y="274" text-anchor="end">0</text><text x="390" y="288" text-anchor="middle">0</text>
+<text x="382" y="159" text-anchor="end">0.5</text><text x="515" y="288" text-anchor="middle">0.5</text>
+<text x="382" y="44" text-anchor="end">1</text><text x="640" y="288" text-anchor="middle">1</text>
+<text x="515" y="310" text-anchor="middle">spin cJ / GM²</text>
+<text x="405" y="79" fill="#2F5D7C"><tspan font-style="italic">M</tspan><tspan dy="4" font-size="10">irr</tspan><tspan dy="-4">&#8203;</tspan> / <tspan font-style="italic">M</tspan></text>
+<text x="480" y="155" fill="#8C3B2E"><tspan font-style="italic">κ</tspan> / <tspan font-style="italic">κ</tspan>(no spin)</text>
+<text x="640" y="20" text-anchor="end">Hole of fixed mass <tspan font-style="italic">M</tspan></text>
+</svg>

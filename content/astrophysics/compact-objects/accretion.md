@@ -5,6 +5,12 @@ summary: Infall of matter onto a compact object, often through a disk, releasing
 prerequisites: [astrophysics/compact-objects/astrophysical-black-holes]
 tags: [astrophysics, compact-objects, accretion-disk, eddington-luminosity, x-ray-binaries, angular-momentum]
 aliases: [accrescimento, disco di accrescimento, luminosità di Eddington]
+references:
+  - title: "Accretion disk"
+    author: Wikipedia contributors
+    url: https://en.wikipedia.org/wiki/Accretion_disk
+    license: CC-BY-SA-4.0
+    note: Checked Shakura and Sunyaev 1973 (turbulent viscosity), Balbus and Hawley 1991 (rediscovery of the magnetorotational instability), efficiency against 0.7 percent for fusion.
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -45,7 +51,7 @@ so a parcel that starts circling at $10^{10}\unit m$ around a black hole of $10\
 
 To move inwards, the gas must hand its angular momentum to other gas farther out. The orbital angular velocity $\Omega = \sqrt{GM/r^3}$ decreases outwards, so each ring rubs against a slower neighbour. Friction brakes the inner ring, which sinks, and pushes the outer one, which receives the angular momentum. Mass flows in, angular momentum flows out, and the rubbing turns orbital energy into heat.
 
-![Left: a disk seen from above. The inner ring turns faster than the outer one; friction between them carries angular momentum outwards (dashed) and lets gas move inwards (solid). Right: computed spectra of thin disks around black holes of 10 and 100 million solar masses, both shining at a tenth of the Eddington limit. Each is a sum of blackbody rings. The small hole shines in X-rays, the large one in the ultraviolet](../../../figures/astrophysics/compact-objects/accretion-disk-torque-and-spectrum.svg)
+![Left: a disk seen from above. The inner ring turns faster than the outer one; friction between them carries angular momentum outwards (dashed) and lets gas move inwards (solid). Right: computed spectra of thin disks around two black holes, one of 10 solar masses and one of 100 million, both shining at a tenth of the Eddington limit. Each is a sum of blackbody rings. The small hole shines in X-rays, the large one in the ultraviolet](../../../figures/astrophysics/compact-objects/accretion-disk-torque-and-spectrum.svg)
 
 ## The temperature of a thin disk
 
@@ -77,11 +83,11 @@ $$
 L = \int_{r_\text{in}}^\infty 2D\,2\pi r\,\dd r = \frac{3GM\dot M}{2r_\text{in}}\int_1^\infty\left(x^{-2}-x^{-5/2}\right)\dd x = \frac{3GM\dot M}{2r_\text{in}}\left(1-\frac23\right) = \frac{GM\dot M}{2r_\text{in}} .
 $$
 
-This is half of the energy released down to $r_\text{in}$. The other half is still there as orbital motion. A star's surface stops the gas and radiates that half too; a black hole swallows it.
+This is half of the energy released down to $r_\text{in}$. The other half is still there as orbital motion. The surface of a slowly turning star stops the gas and radiates that half too; a black hole swallows it.
 
 ## What rubs?
 
-Collisions between molecules are hopelessly weak for the job: the disk would take far longer than the age of the universe to drain. The friction must come from turbulence. In 1973 Nikolai Shakura and Rashid Sunyaev avoided the unknown details by writing the effective kinematic viscosity as
+Collisions between single particles are hopelessly weak for the job, because the particles travel only a tiny distance between collisions. The friction is thought to come from turbulence. In 1973 Nikolai Shakura and Rashid Sunyaev avoided the unknown details by writing the effective kinematic viscosity as
 
 $$
 \nu = \alpha\,c_sh,\qquad \alpha\lesssim1,
@@ -105,7 +111,7 @@ $$
 L_\text{Edd} = \frac{4\pi GMm_pc}{\sigma_T} = 1.26\times10^{31}\unit W\times\frac{M}{M_\odot} .
 $$
 
-The distance cancels, because both forces fall as $1/r^2$. This is the **Eddington luminosity**. Above it a steady spherical inflow of ionized hydrogen would be blown away. For $1.4\,M_\odot$ it is $1.8\times10^{31}\unit W$, and the brightest steady neutron stars do lie near this value.
+The distance cancels, because both forces fall as $1/r^2$. This is the **Eddington luminosity**. Above it a steady spherical inflow of ionized hydrogen would be blown away. For $1.4\,M_\odot$ it is $1.8\times10^{31}\unit W$, and many of the brightest neutron stars in our Galaxy lie near this value. (A few neutron stars, mostly in other galaxies, far exceed it; see the limits below.)
 
 **How fast can a black hole grow?** Of the arriving mass the fraction $\eta$ is radiated and $1-\eta$ is kept. At the Eddington limit $\dot M_\text{hole} = \frac{1-\eta}{\eta}L_\text{Edd}/c^2$, proportional to $M$. The mass therefore grows exponentially, with the time constant
 
@@ -132,7 +138,7 @@ Let two non-rotating black holes shine at $0.1\,L_\text{Edd}$ with $\eta = 0.057
 
 - **"The black hole itself shines."** All the light comes from gas outside the horizon.
 - **"Friction supplies the energy."** Gravity does. Friction only decides how fast matter arrives and how much mass sits in the disk at a given $\dot M$.
-- **Taking the Eddington limit as absolute.** It assumes spherical symmetry, a steady state and scattering by free electrons only. A disk that radiates mainly along its axis while gas arrives along the plane can exceed it.
+- **Taking the Eddington limit as absolute.** It assumes spherical symmetry, a steady state and scattering by free electrons only. A disk that radiates mainly along its axis while gas arrives along the plane can exceed it. In the galaxy M82 a pulsating neutron star, found in 2014, appears about 100 times brighter than its limit, if it shines equally in all directions.
 - **Using the thin disk at every rate.** At very low $\dot M$ the gas is so thin that it cannot radiate its heat. The flow becomes hot and thick, and its efficiency falls far below 5.7 percent. This is the case of Sagittarius A\*. Near and above $L_\text{Edd}$ disks also swell.
 - **Extra components.** Many sources show X-rays harder than any disk can emit, attributed to a hot gas (*corona*) that boosts disk photons by *inverse Compton scattering*, and some launch narrow *jets*. How jets start is not fully understood.
 - **Strong fields.** The magnetic field of many neutron stars and some white dwarfs cuts the disk off and leads the gas to the magnetic poles. As the star turns we see an X-ray pulsar.

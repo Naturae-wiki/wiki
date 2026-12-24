@@ -5,6 +5,12 @@ summary: Weak-field expansion of the field equations around flat spacetime, givi
 prerequisites: [relativity/foundations-of-general-relativity/einstein-field-equations, relativity/foundations-of-general-relativity/newtonian-limit]
 tags: [general-relativity, gravitational-waves, linearized-gravity, lorenz-gauge, transverse-traceless-gauge, polarization]
 aliases: [gravità linearizzata, teoria linearizzata della gravitazione, onde gravitazionali]
+references:
+  - title: Linearized gravity
+    author: Wikipedia contributors
+    url: https://en.wikipedia.org/wiki/Linearized_gravity
+    license: CC-BY-SA-4.0
+    note: Checked the signature, the order of the steps, the trace-reversed perturbation and the transverse gauge; the formulas were derived independently.
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

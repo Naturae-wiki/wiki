@@ -10,7 +10,7 @@ generated_by: claude-opus-5-6
 reviews: []
 ---
 
-In 1963 Maarten Schmidt puzzled over the spectrum of a faint blue "star" at the position of the radio source 3C 273. Its emission lines fitted no known element, until he saw that they were ordinary hydrogen lines shifted to the red by 16 percent. The object was not a star of our Galaxy. If the shift came from the expansion of the universe, it was more than two billion light-years away, and to look as bright as it does it had to outshine whole galaxies. Such **quasars** ("quasi-stellar radio sources") are the extreme members of a family, the **active galactic nuclei** (AGN): centres of galaxies whose light does not come from stars. This page shows why the source must be a giant black hole that swallows gas, and why objects that look very different may be the same thing seen from different sides.
+In 1963 Maarten Schmidt puzzled over the spectrum of a faint blue "star" at the position of the radio source 3C 273. Its emission lines fitted no known element, until he saw that they were ordinary hydrogen lines shifted to the red by 16 percent. The object was not a star of our Galaxy. If the shift came from the expansion of the universe, it was about two billion light-years away, and to look as bright as it does it had to outshine whole galaxies. Such **quasars** ("quasi-stellar radio sources") are the extreme members of a family, the **active galactic nuclei** (AGN): centres of galaxies whose light does not come from stars. This page shows why the source must be a giant black hole that swallows gas, and why objects that look very different may be the same thing seen from different sides.
 
 ## How bright and how small
 
@@ -32,14 +32,14 @@ $$
 
 **Fuel.** If gas arrives at a rate $\dot M$ and a fraction $\eta$ of its rest energy is radiated, $L = \eta\dot Mc^2$. With $\eta = 0.1$, usual for gas spiralling into a black hole, $\dot M = 1.8\,M_\odot$ per year. Nuclear fusion, with $\eta = 0.007$, would need $25\,M_\odot$ per year and would pile up billions of solar masses of ash within the tiny source in $10^8$ years.
 
-A hundred million Suns inside the solar system, with an efficiency beyond that of fusion: only a **supermassive black hole** fed by a disk of gas satisfies all of this easily. Its Schwarzschild radius $2GM/c^2$ is $2\unit{AU}$ for $10^8\,M_\odot$, well within the limit of size.
+A hundred million Suns within a few times the size of the solar system, with an efficiency beyond that of fusion: only a **supermassive black hole** fed by a disk of gas satisfies all of this easily. Its Schwarzschild radius $2GM/c^2$ is $2\unit{AU}$ for $10^8\,M_\odot$, well within the limit of size.
 
 ## The parts
 
 The spectrum of an AGN reaches from radio waves to X-rays, and in some cases to gamma rays, because several components shine at once.
 
 - The **accretion disk** gives the ultraviolet and blue light. A hot gas near it adds X-rays.
-- **Broad-line clouds**, light-days to light-months away, are lit by the disk. They move at thousands of $\mathrm{km/s}$, so their emission lines are smeared out by the Doppler effect.
+- **Broad-line clouds**, light-days to light-months away (about 150 light-days in 3C 273), are lit by the disk. They move at thousands of $\mathrm{km/s}$, so their emission lines are smeared out by the Doppler effect.
 - A **dusty torus**, of roughly parsec size, surrounds the equator. It absorbs light and radiates infrared. "Torus" is a convenient word. The real structure is probably clumpy and changing.
 - **Narrow-line clouds**, hundreds of parsecs out and beyond, move at a few hundred $\mathrm{km/s}$.
 - In a minority, about one in ten of the luminous ones, two strong opposite **jets** of fast particles in a magnetic field shine by *synchrotron emission* in radio waves, in some sources far beyond the galaxy.
@@ -48,7 +48,7 @@ The spectrum of an AGN reaches from radio waves to X-rays, and in some cases to 
 
 ## One object, many names
 
-Observers found classes before they understood them. *Seyfert galaxies*, described by Carl Seyfert in 1943, are nearby spirals with a bright nucleus. **Type 1** shows broad and narrow lines, **type 2** only narrow ones. *Quasars* are the same with a nucleus that outshines its galaxy. *Radio galaxies* are ellipticals with great radio lobes. *Blazars* are strongly variable, polarized and rich in gamma rays.
+Observers found classes before they understood them. *Seyfert galaxies*, described by Carl Seyfert in 1943, are nearby spirals with a bright nucleus. **Type 1** shows broad and narrow lines, **type 2** only narrow ones. *Quasars* are the same with a nucleus that outshines its galaxy. *Radio galaxies* are mostly ellipticals, many with great radio lobes. *Blazars* are strongly variable, polarized and rich in gamma rays.
 
 The **unified model** explains much of this by direction. Over the edge of the torus we see the disk and the broad-line clouds: type 1. Through the torus these are hidden: type 2. When a jet points almost at us, it outshines everything else: a blazar. A strong argument came in 1985, when Robert Antonucci and Joseph Miller found broad lines in the *polarized* light of the type 2 galaxy NGC 1068. The hidden region was seen by reflection, as in a mirror, from gas above the torus.
 
@@ -76,7 +76,7 @@ $$
 
 For $\beta = 0.99$, $\gamma = 7.1$ and the greatest value is $7.0$, at $\theta = 8^\circ$. Conversely, an observed $\beta_\text{app}$ proves that $\gamma\ge\sqrt{1+\beta_\text{app}^2}$. (At cosmological distances $\Delta t_\text{obs}$ is stretched by $1+z$ in addition, which must be corrected first.) **Limits:** for $\theta = 90^\circ$, $\beta_\text{app} = \beta$; for slow motion $\beta_\text{app}\approx\beta\sin\theta$, ordinary projection.
 
-The same motion concentrates the light forwards. Frequencies are multiplied by the Doppler factor $\delta = 1/[\gamma(1-\beta\cos\theta)]$, and the flux by a high power of it, about $\delta^3$ to $\delta^4$. At $\theta = 10^\circ$ and $\beta = 0.99$ the approaching jet has $\delta = 5.6$, and with $\delta^3$ it looks $5\times10^5$ times brighter than its receding twin. That is why many jets appear one-sided, and why blazars, though rare, dominate the sky in gamma rays. It also shortens variations, so the simple limit $c\,\Delta t$ does not apply to them.
+The same motion concentrates the light forwards. Frequencies are multiplied by the Doppler factor $\delta = 1/[\gamma(1-\beta\cos\theta)]$, and the flux by a high power of it, about $\delta^3$ to $\delta^4$. At $\theta = 10^\circ$ and $\beta = 0.99$ the approaching jet has $\delta = 5.6$, and with $\delta^3$ it looks $5\times10^5$ times brighter than its receding twin. That is why many jets appear one-sided, and why blazars, though rare, are the most common identified gamma-ray sources outside our Galaxy. It also shortens variations, so the simple limit $c\,\Delta t$ does not apply to them.
 
 ## Weighing the engine
 

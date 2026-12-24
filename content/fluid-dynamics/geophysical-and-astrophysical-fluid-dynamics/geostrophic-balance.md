@@ -45,7 +45,7 @@ with $\rho$ in $\mathrm{kg/m^3}$, $p$ in pascals and $\vec v_\text{g}$ in $\math
 
 **No divergence.** If $\rho$ and $f$ may be treated as constant, $\partial v_x/\partial x + \partial v_y/\partial y = (-\partial_x\partial_yp + \partial_y\partial_xp)/(\rho f) = 0$. The quantity $\psi = p/(\rho f)$ is a stream function. The balance alone produces no convergence and therefore no vertical motion: rising air and rain come from the small departures from it.
 
-**Size of the pressure differences.** Reading the balance backwards, $\delta p \sim \rho|f|UL$. For a weather system with $U = 10\unit{m/s}$, $L = 1000\unit{km}$ and $f = 1.03\times10^{-4}\unit{s^{-1}}$ this gives $1.2\unit{kPa}$, or $12\unit{hPa}$. This is the order of the differences seen on ordinary weather maps.
+**Size of the pressure differences.** Reading the balance backwards, $\delta p \sim \rho|f|UL$. For a weather system with $U = 10\unit{m/s}$, $L = 1000\unit{km}$ $f = 1.03\times10^{-4}\unit{s^{-1}}$ and air of density $1.2\unit{kg/m^3}$ this gives $1.2\unit{kPa}$, or $12\unit{hPa}$. This is the order of the differences seen on ordinary weather maps.
 
 ## Slope of the sea surface
 

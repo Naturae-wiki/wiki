@@ -5,12 +5,18 @@ summary: Characterization of exoplanet atmospheres and the conditions allowing l
 prerequisites: [astrophysics/planetary-systems-and-exoplanets/exoplanet-detection-methods]
 tags: [astrophysics, exoplanets, planetary-atmospheres, transmission-spectroscopy, habitable-zone, greenhouse-effect]
 aliases: [atmosfere degli esopianeti, abitabilità planetaria, zona abitabile]
+references:
+  - title: "Identification of carbon dioxide in an exoplanet atmosphere"
+    author: JWST Transiting Exoplanet Community Early Release Science Team
+    url: https://arxiv.org/abs/2208.11692
+    license: CC-BY-4.0
+    note: Checked the detection of carbon dioxide in WASP-39 b by transmission spectroscopy with the Webb telescope, 2022.
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
 ---
 
-Venus and the Earth have almost the same size, mass and density. An astronomer near another star, knowing only what transits and Doppler shifts reveal, would call them twins. Yet one has oceans and the other a surface hot enough to melt lead. The difference is in the thin skin of gas around them. To know what a distant world is like we must therefore study its **atmosphere**: what it is made of, how hot it is, whether it exists at all. This page explains how that can be done for planets that nobody can see as more than a point, and then what is needed for liquid water, the usual working definition of a **habitable** surface.
+Venus and the Earth have similar size, mass and density. An astronomer near another star, knowing only what transits and Doppler shifts reveal, would call them twins. Yet one has oceans and the other a surface hot enough to melt lead. The difference is in the thin skin of gas around them. To know what a distant world is like we must therefore study its **atmosphere**: what it is made of, how hot it is, whether it exists at all. This page explains how that can be done for planets that nobody can see as more than a point, and then what is needed for liquid water, the usual working definition of a **habitable** surface.
 
 We use the symbols of [exoplanet detection methods](exoplanet-detection-methods.md): $M_*$, $R_*$ for the star, $m$, $R_p$ for the planet, $a$ for the distance between them, $\delta = (R_p/R_*)^2$ for the depth of a transit.
 
@@ -42,13 +48,13 @@ $$
 
 The rim looks opaque where $\tau$ is around 1. Setting $\tau$ to a fixed value and solving for $z$ gives $z = H\ln\sigma_\lambda+\text{constant}$. If the absorption in a line is 100 times that beside it, then $\Delta z = H\ln100 = 4.6\,H$. So a spectrum typically varies by a few scale heights, and the expected signal is about $2R_pH/R_*^2$ per scale height.
 
-**Example 1: a hot giant.** HD 209458 b has $m = 0.68$ and $R_p = 1.39$ in units of Jupiter, so $g = 8.7\unit{m/s^2}$. At $T = 1450\unit K$ with hydrogen and helium ($\mu = 2.35$), $H = 590\unit{km}$. With $R_* = 1.16\,R_\odot$ one scale height changes $\delta$ by $1.8\times10^{-4}$, and five by $9\times10^{-4}$. Sodium was found in this way in 2002, the first atmosphere detected on an exoplanet.
+**Example 1: a hot giant.** HD 209458 b has $m = 0.68$ and $R_p = 1.39$ in units of Jupiter, so $g = 8.7\unit{m/s^2}$. At $T = 1450\unit K$ with hydrogen and helium ($\mu = 2.35$), $H = 580\unit{km}$. With $R_* = 1.16\,R_\odot$ one scale height changes $\delta$ by $1.8\times10^{-4}$, and five by $9\times10^{-4}$. Sodium was found in this way, in a study published in 2002, the first atmosphere detected on an exoplanet.
 
 **Example 2: an Earth.** For the Earth before the Sun, with $H = 7.4\unit{km}$ at $255\unit K$, one scale height gives $2\times10^{-7}$, hopeless at present. Before a small red star of $0.12\,R_\odot$ it is $1.4\times10^{-5}$: extremely hard, but no longer absurd. That is why small stars are preferred targets.
 
 ![Left: at a wavelength absorbed by the atmosphere the planet blocks a larger disk (above), and the transit is deeper (below, invented line). The dashed line is the depth due to the solid planet alone. Right: band of distances where a planet receives between 1.1 and 0.36 times the starlight that the Earth receives, for stars of different luminosity](../../../figures/astrophysics/planetary-systems-and-exoplanets/transmission-and-habitable-zone.svg)
 
-**Other methods.** Just before the planet passes *behind* the star we see the light of both, and then the star's alone. The difference is the light of the planet's day side. For HD 209458 b, treated as a blackbody at $1450\unit K$ with a star at $6070\unit K$, it is $0.13$ percent at $4.5\unit{\mu m}$. With high resolving power one can also follow the planet's own lines as their Doppler shift swings with the orbit. Directly imaged planets give a spectrum at once. The *James Webb Space Telescope*, at work since 2022, has made infrared spectra of this kind much more precise. An early result was carbon dioxide in the hot giant WASP-39 b.
+**Other methods.** Just before the planet passes *behind* the star we see the light of both, and then the star's alone. The difference is the light of the planet's day side. For HD 209458 b, treated as a blackbody at $1450\unit K$ with a star at $6070\unit K$, it is $0.13$ percent at $4.5\unit{\mu m}$. With high resolving power one can also follow the planet's own lines as their Doppler shift swings with the orbit. Directly imaged planets give a spectrum at once. The *James Webb Space Telescope*, at work since 2022, has made infrared spectra of this kind much more precise. An early result, in 2022, was carbon dioxide in the hot giant WASP-39 b.
 
 ## Temperature without a greenhouse
 
@@ -69,7 +75,7 @@ $$
 
 The Earth's $288\unit K$ needs $\epsilon = 0.77$. A single layer can never exceed $2^{1/4}T_\text{eq} = 1.19\,T_\text{eq}$. Venus, at $3.2\,T_\text{eq}$, needs a deep atmosphere, equivalent to very many layers.
 
-**A test for air.** A planet so close to its star that it always shows it the same face, without air to carry heat to the night side, has a day side hotter than $T_\text{eq}$. Averaged for a distant observer facing it, this gives $(8/3)^{1/4} = 1.28$ times as much for a black surface. For the rocky planet TRAPPIST-1 b this means $508\unit K$ instead of $398\unit K$. The value measured with the Webb telescope in 2023 is close to the higher one, which speaks against a thick atmosphere.
+**A test for air.** A planet so close to its star that it always shows it the same face, without air to carry heat to the night side, has a day side hotter than $T_\text{eq}$. Averaged for a distant observer facing it, this gives $(8/3)^{1/4} = 1.28$ times as much for a black surface. For the rocky planet TRAPPIST-1 b this means $508\unit K$ instead of $397\unit K$. The heat measured with the Webb telescope (published in 2023) fits a day side that keeps its heat to itself, which speaks against a thick atmosphere.
 
 ## The habitable zone
 
@@ -90,7 +96,7 @@ For the Sun this gives $0.95$ and $1.7\unit{AU}$. (For red stars the limits shif
 
 ## Keeping an atmosphere
 
-A molecule of mass $\mu m_\mathrm H$ typically moves at $\sqrt{2k_BT/(\mu m_\mathrm H)}$. If this is not far below the [escape velocity](../../mechanics/gravitation-and-central-forces/escape-velocity.md), the fast tail of the gas leaks away. The Earth's upper atmosphere is near $1000\unit K$. There hydrogen atoms have $4.1\unit{km/s}$, a third of the $11.2\unit{km/s}$ needed, and escape steadily. For oxygen atoms ($1.0\unit{km/s}$) this loss is negligible. This is why small planets lack hydrogen. Ultraviolet light and particles from the star add stronger, collective kinds of escape, which can strip whole envelopes from close planets.
+A molecule of mass $\mu m_\mathrm H$ typically moves at $\sqrt{2k_BT/(\mu m_\mathrm H)}$. If this is not far below the [escape velocity](../../mechanics/gravitation-and-central-forces/escape-velocity.md), the fast tail of the gas leaks away. The Earth's upper atmosphere is near $1000\unit K$. There hydrogen atoms have $4.1\unit{km/s}$, a third of the $11.2\unit{km/s}$ needed, and escape steadily. For oxygen atoms ($1.0\unit{km/s}$) this loss is negligible. This is one reason why the Earth holds so little hydrogen gas. Ultraviolet light and particles from the star add stronger, collective kinds of escape, which can strip whole envelopes from close planets.
 
 ## Common mistakes and limits
 

@@ -5,6 +5,12 @@ summary: "The study of deformation and flow of matter, with constitutive models 
 prerequisites: [fluid-dynamics/complex-fluids-and-microfluidics/non-newtonian-fluids]
 tags: [fluid-dynamics, rheology, viscoelasticity, yield-stress, constitutive-equations]
 aliases: [reologia]
+references:
+  - title: "Herschel–Bulkley fluid"
+    author: "Wikipedia contributors"
+    url: "https://en.wikipedia.org/wiki/Herschel%E2%80%93Bulkley_fluid"
+    license: "CC-BY-SA-4.0"
+    note: "Checked the yield-stress model: rigid below the yield stress, power-law flow above it, and the Newtonian limit."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -131,7 +137,7 @@ $$
 
 **The putty.** Let us assume $G = 2.0\times10^5\unit{Pa}$, $\lambda = 0.50\unit{s}$ and so $\eta = G\lambda = 1.0\times10^5\unit{Pa\,s}$. A bounce lasts about $5\unit{ms}$, half a cycle at $\omega = \pi/(0.005\unit{s}) = 628\unit{rad/s}$. Then $\omega\lambda = 314$ and $G''/G' = 1/(\omega\lambda) = 0.003$: the material is almost perfectly elastic. On the table, a lump $3\unit{cm}$ high with density $1000\unit{kg/m^3}$ bears a stress of order $\rho gh = 294\unit{Pa}$. It flows at a rate of order $294/10^5 = 3\times10^{-3}\unit{s^{-1}}$ and changes its shape completely in a time of order $340\unit{s}$, some minutes.
 
-**Toothpaste.** Take $\tau_\text{y} = 200\unit{Pa}$, $\eta_\text{p} = 10\unit{Pa\,s}$, density $1300\unit{kg/m^3}$ and a nozzle with $R = 4.0\unit{mm}$, $L = 10\unit{mm}$.
+**Toothpaste.** Take $\tau_\text{y} = 200\unit{Pa}$, $\eta_\text{p} = 10\unit{Pa\,s}$, density $1300\unit{kg/m^3}$ and a nozzle with $R = 4.0\unit{mm}$, $L = 10\unit{mm}$, and neglect what happens at the two ends.
 
 - It begins to flow at $\Delta p = 2L\tau_\text{y}/R = 1.0\unit{kPa}$.
 - At $2.0\unit{kPa}$ the plug has $r_0 = 2.0\unit{mm}$ and moves at $2.0\unit{cm/s}$. $Q = 0.71\unit{mL/s}$.

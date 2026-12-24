@@ -5,6 +5,12 @@ summary: "Fluid motion in a rotating frame, with Rossby number, Taylor-Proudman 
 prerequisites: [fluid-dynamics/geophysical-and-astrophysical-fluid-dynamics/coriolis-effect]
 tags: [fluid-dynamics, rotating-frame, rossby-number, taylor-proudman-theorem, inertial-waves]
 aliases: [flussi in rotazione, teorema di Taylor-Proudman, onde inerziali]
+references:
+  - title: "Taylor–Proudman theorem"
+    author: "Wikipedia contributors"
+    url: "https://en.wikipedia.org/wiki/Taylor%E2%80%93Proudman_theorem"
+    license: "CC-BY-SA-4.0"
+    note: "Checked the statement and assumptions of the theorem (small Rossby number, no viscosity, constant density) and the description of Taylor columns."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -145,7 +151,7 @@ Towed at $10\unit{cm/s}$ the puck has $Ro = 1$ and there is no column.
 
 ## Common mistakes and limits
 
-- **Applying the theorem without its assumptions.** It needs uniform density (or density that depends on pressure only), slow and weak relative motion, and small viscosity. In the ocean and the atmosphere differences of density let the velocity change with height.
+- **Applying the theorem without its assumptions.** It needs uniform density, slow and weak relative motion, and small viscosity. In the ocean and the atmosphere differences of density let the velocity change with height.
 - **Judging by the speed of rotation alone.** What counts is $U/(2\Omega L)$. The Earth turns once a day, yet its rotation controls weather systems, because they are so large.
 - **Thinking that the column is glued to the puck by friction.** Pressure and Coriolis forces guide the flow. Viscosity in fact blurs the edges.
 - **Confusing inertial with internal gravity waves.** Both have frequencies that depend on direction only, but here the restoring force is the Coriolis force, and slow waves go *along* the axis. In a layered fluid without rotation slow waves spread almost horizontally.

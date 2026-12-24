@@ -7,6 +7,12 @@ prerequisites:
 - electromagnetism/electromagnetic-waves/plane-waves
 tags: [electromagnetism, radiation, dielectrics, refractive-index, shock-wave, particle-detection]
 aliases: [radiazione Cherenkov, effetto Cherenkov, luce Cherenkov]
+references:
+  - title: "On the rework and development of new Geant4 Cherenkov models"
+    author: "B. Đurnić, A. Potylitsyn, A. Bogdanov, S. Gogolev"
+    url: https://arxiv.org/abs/2409.20411
+    license: CC-BY-4.0
+    note: "Checked the emission angle, the threshold condition, the emission reaching soft X-rays, and the blurring of the cone on short paths."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -105,7 +111,7 @@ $$
 \frac{\dd N}{\dd x} = 2\pi\alpha Z^2\sin^2\theta_c\left(\frac{1}{\lambda_1} - \frac{1}{\lambda_2}\right)
 $$
 
-Per interval of wavelength this goes as $1/\lambda^2$, so the spectrum is continuous and rich in short waves. The glow looks blue. It does not go on for ever: at X-ray frequencies $n$ is generally slightly below 1, the condition $\beta n > 1$ fails, and the integral converges.
+Per interval of wavelength this goes as $1/\lambda^2$, so the spectrum is continuous and rich in short waves. The glow looks blue. It does not go on for ever: at X-ray frequencies $n$ is slightly below 1, apart from narrow bands near absorption edges of soft X-rays. The condition $\beta n > 1$ fails, and the integral converges.
 
 ![Left: wavelets from successive points of the path of a charge at 0.95 c in water, index 1.33. Their common tangent is the wake; the light leaves at right angles to it, at 37.7 degrees from the motion. Right: angle of the light in water against kinetic energy, on a logarithmic scale, for an electron (solid), a muon (dashed) and a proton (dotted). All tend to 41.2 degrees](../../../figures/electromagnetism/radiation/cherenkov-cone-and-threshold.svg)
 

@@ -5,6 +5,17 @@ summary: The statistical description of density fluctuations in Fourier space, s
 prerequisites: [cosmology/large-scale-structure/cosmological-perturbations]
 tags: [cosmology, large-scale-structure, power-spectrum, transfer-function, correlation-function, baryon-acoustic-oscillations]
 aliases: [spettro di potenza della materia, spettro di potenza]
+references:
+  - title: "Lambda-CDM model"
+    author: Wikipedia contributors
+    url: https://en.wikipedia.org/wiki/Lambda-CDM_model
+    license: CC-BY-SA-4.0
+    note: "Planck 2018 value of sigma_8, 0.811 +/- 0.006, and of the spectral index."
+  - title: "Matter power spectrum"
+    author: Wikipedia contributors
+    url: https://en.wikipedia.org/wiki/Matter_power_spectrum
+    license: CC-BY-SA-4.0
+    note: "Definition as transform of the correlation function; peak set by the horizon at matter-radiation equality; nonlinear small scales."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -52,7 +63,7 @@ If the initial fluctuations are Gaussian, as simple inflation predicts, $P(k)$ c
 
 Inflation, or whatever set the initial conditions, gives perturbations of the curvature $\zeta$ whose dimensionless spectrum hardly depends on scale: $\mathcal P_\zeta = A_s(k/k_0)^{n_s - 1}$ with $n_s \approx 0.965$ and $k_0 = 0.05\unit{Mpc^{-1}}$. The matter spectrum is far from flat, because waves of different length begin to grow at different times.
 
-A wave can respond to gravity only after it has *entered the horizon*, that is, once the Hubble radius $c/H$ exceeds its physical size, $aH/c = k$. At that moment its contrast is of order $\zeta$, whatever $k$ is. The growth afterwards decides the rest.
+A wave can respond to gravity only after it has *entered the horizon*, that is, once the Hubble radius $c/H$ exceeds its physical size, $aH/c = k$. At that moment its contrast is of order $\zeta$, whatever $k$ is (the factor of order one depends on which component dominates). The growth afterwards decides the rest.
 
 **Long waves enter in the matter era.** There $H \propto a^{-3/2}$, so $aH \propto a^{-1/2}$ and entry occurs at $a_\text{enter} \propto k^{-2}$. From then on $\delta \propto a$. The contrast now is $\delta_{\vec k} \propto \zeta_{\vec k}/a_\text{enter} \propto k^2\zeta_{\vec k}$, and
 
@@ -82,7 +93,7 @@ $$
 
 This holds for linear fluctuations of cold matter well inside the horizon today, in a flat universe with a cosmological constant. $T(k)$ comes from solving the equations for photons, neutrinos, baryons and dark matter. Programs do it numerically, and Eisenstein and Hu published accurate fitting formulas in 1998, used for the figure.
 
-![(a) Linear matter power spectrum today (solid), and the shape it would have if every wave had grown as the longest ones do (dashed). The two separate near the wavenumber that entered the horizon when matter and radiation had equal densities (dotted line). Small wiggles are visible to its right. (b) Correlation function multiplied by the squared separation. The wiggles add up to a single bump at 146 megaparsecs, the distance travelled by sound in the early plasma.](../../../figures/cosmology/large-scale-structure/power-spectrum-and-correlation-function.svg)
+![(a) Linear matter power spectrum today (solid), and the shape it would have if every wave had grown as the longest ones do (dashed). The two separate near the wavenumber that entered the horizon when matter and radiation had equal densities (dotted line). Small wiggles are visible to its right. (b) Correlation function multiplied by the squared separation. The wiggles add up to a single bump near 146 megaparsecs, close to the distance travelled by sound in the early plasma.](../../../figures/cosmology/large-scale-structure/power-spectrum-and-correlation-function.svg)
 
 **The wiggles.** Before the light was released, baryons were bound to photons and carried sound waves. Dark matter was not. When the light decoupled, the waves stopped, leaving a slight excess of baryons at the distance that sound had covered. In $\xi(r)$ this is a bump, and in $P(k)$ a series of small oscillations, the **baryon acoustic oscillations**. The bump is weak because baryons are only about a sixth of the matter. The length is known from physics before decoupling, so it serves as a standard ruler.
 
@@ -100,7 +111,7 @@ $$
 \sigma_R^2 = \int\Delta^2(k)\,W^2(kR)\,\frac{\dd k}{k} .
 $$
 
-By convention the amplitude is quoted at $R = 8\,h^{-1}\unit{Mpc}$, where $h = 0.70$ is $H_0$ in units of $100\unit{km\,s^{-1}\,Mpc^{-1}}$. This is $11.4\unit{Mpc}$, a ball that contains $2.6\times10^{14}$ solar masses on average, enough for a cluster of galaxies. The integral gives $\sigma_8 \approx 0.87$. The Planck analysis found $0.811 \pm 0.006$. The difference comes mainly from our rounded parameters: $\Omega_mh^2 = 0.152$ instead of $0.143$ makes equality earlier and growth longer. For $R = 100\unit{Mpc}$, $\sigma_R$ is only $0.11$.
+By convention the amplitude is quoted at $R = 8\,h^{-1}\unit{Mpc}$, where $h = 0.70$ is $H_0$ in units of $100\unit{km\,s^{-1}\,Mpc^{-1}}$. This is $11.4\unit{Mpc}$, a ball that contains $2.6\times10^{14}$ solar masses on average, enough for a cluster of galaxies. The integral gives $\sigma_8 \approx 0.87$. The Planck analysis found $0.811 \pm 0.006$. The difference comes from our rounded parameters. $\Omega_mh^2 = 0.152$ instead of $0.143$ makes equality earlier and growth longer, and $h = 0.70$ instead of $0.674$ makes the ball smaller. For $R = 100\unit{Mpc}$, $\sigma_R$ is only $0.11$.
 
 ## Measuring it
 
@@ -118,7 +129,7 @@ Only one universe can be observed. A survey of volume $\mathcal V$ contains abou
 - **Dimensions.** $ck/H_0$ is a pure number, so $\Delta^2$ is one too, and $P = 2\pi^2\Delta^2/k^3$ is a volume.
 - **Uncorrelated points.** If $\xi$ is non-zero only at $r = 0$, $P$ is a constant: white noise.
 - **Large scales.** $P \propto k^{n_s} \to 0$ as $k \to 0$. The universe approaches homogeneity faster than a random scatter of particles would.
-- **Hot dark matter.** Fast particles stream out of small clumps, and $P$ falls sharply at large $k$. That this is not observed limits the mass of neutrinos and excludes them as the main component.
+- **Hot dark matter.** Fast particles stream out of small clumps, and $P$ falls sharply at large $k$. That no such fall is observed limits the mass of neutrinos and excludes them as the main component.
 - **Nonlinear scales.** For $\Delta^2 \gtrsim 1$ waves no longer evolve independently. Collapsed objects raise $P$ above the linear curve at large $k$, and the acoustic bump is broadened. Simulations are needed there.
 
 ## Common mistakes

@@ -5,6 +5,12 @@ summary: "Fluids whose viscosity depends on the rate of deformation or its histo
 prerequisites: [fluid-dynamics/viscous-fluids/navier-stokes-equations]
 tags: [fluid-dynamics, non-newtonian-fluids, viscosity, shear-thinning, complex-fluids]
 aliases: [fluidi non newtoniani]
+references:
+  - title: "Herschel–Bulkley fluid"
+    author: "Wikipedia contributors"
+    url: "https://en.wikipedia.org/wiki/Herschel%E2%80%93Bulkley_fluid"
+    license: "CC-BY-SA-4.0"
+    note: "Checked the meaning of the flow index (below 1 thinning, above 1 thickening), the consistency index and the yield stress."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -124,7 +130,7 @@ $$
 \text{Deborah number } De = \frac{\lambda}{t_\text{flow}} ,
 $$
 
-where $t_\text{flow}$ is the time over which the flow changes. For $Wi \ll 1$ and $De \ll 1$ the fluid is Newtonian. A polymer solution with $\lambda = 0.1\unit{s}$ behaves normally when poured at $1\unit{s^{-1}}$ and very differently when stirred at $100\unit{s^{-1}}$.
+where $t_\text{flow}$ is the time over which the flow changes. For $Wi \ll 1$ and $De \ll 1$ the fluid behaves as Newtonian. A polymer solution with $\lambda = 0.1\unit{s}$ behaves normally when poured at $1\unit{s^{-1}}$ and very differently when stirred at $100\unit{s^{-1}}$.
 
 Stretched chains pull like rubber bands along the direction of flow. The stress then has a tension along the streamlines, besides the shear, which a Newtonian fluid in simple shear does not have. Around a rotating rod the streamlines are circles. Their tension squeezes the fluid inwards, and it *climbs* the rod, whereas water would be thrown outwards. For the same reason a jet of polymer often swells on leaving a nozzle.
 
@@ -132,7 +138,7 @@ Stretched chains pull like rubber bands along the direction of flow. The stress 
 
 - **Dimensions.** $GR/K$ is in $\mathrm{Pa/(Pa\,s}^n) = \mathrm{s}^{-n}$. Raised to $1/n$ it is in $\mathrm{s^{-1}}$, and multiplied by $R^3$ it is a flow rate.
 - **Newtonian limit.** With $n = 1$ and $K = \eta$, $Q = \pi GR^4/8\eta$, the Hagen-Poiseuille law.
-- **Slow flow.** By the Carreau model every such fluid becomes Newtonian with viscosity $\eta_0$ as $\dot\gamma \to 0$. The power law misses this. In the pipe it is wrong near the axis, where $\dot\gamma = 0$, although this region adds little to the friction.
+- **Slow flow.** A fluid that follows the Carreau model becomes Newtonian, with viscosity $\eta_0$, as $\dot\gamma \to 0$. The power law misses this. In the pipe it is wrong near the axis, where $\dot\gamma = 0$, although this region adds little to the friction.
 
 ## Common mistakes and limits
 

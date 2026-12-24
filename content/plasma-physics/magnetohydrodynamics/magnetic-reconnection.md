@@ -5,6 +5,12 @@ summary: "Rearrangement of magnetic field topology that converts magnetic energy
 prerequisites: [plasma-physics/magnetohydrodynamics/frozen-in-flux]
 tags: [plasma-physics, plasma, magnetohydrodynamics, magnetic-reconnection, current-sheet, solar-flares]
 aliases: [riconnessione magnetica, modello di Sweet-Parker]
+references:
+- title: Magnetic reconnection
+  author: Wikipedia contributors
+  url: https://en.wikipedia.org/wiki/Magnetic_reconnection
+  license: CC-BY-SA-4.0
+  note: Checked the origin of the Sweet–Parker model (1956) and its assumptions, Petschek (1964), and that uniform resistivity gives long sheets unless it is locally enhanced.
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -28,7 +34,7 @@ $$
 \frac{\partial A}{\partial t}+\vec u\cdot\nabla A=-\eta J_z .
 $$
 
-With $\eta=0$ each parcel keeps its value of $A$, and so its field line: this is the [frozen-in theorem](frozen-in-flux.md) again. At a point where $\vec B=0$, an **X-point** where two families of lines cross, $\nabla A=0$ and the flow term vanishes whatever $\vec u$ is. There
+With $\eta=0$ each parcel keeps its value of $A$, and so its field line: this is the [frozen-in theorem](frozen-in-flux.md) again. At a point where $\vec B=0$, an **X-point** where two field lines cross, $\nabla A=0$ and the flow term vanishes whatever $\vec u$ is. There
 
 $$
 \frac{\partial A}{\partial t}=-E_z=-\eta J_z .
@@ -78,14 +84,14 @@ Use the coronal plasma of the earlier pages: hydrogen with $n=10^{15}\unit{m^{-3
 
 - $v_A=6.9\times10^6\unit{m/s}$, so a wave crosses in $L/v_A=1.4\unit{s}$. The Lundquist number is $S\approx7\times10^{13}$.
 - **Pure diffusion** takes $L^2/\eta_m=10^{14}\unit{s}$, three million years.
-- **Sweet–Parker:** $u_\text{in}=v_A/\sqrt S=0.84\unit{m/s}$, and the field is used up in $L/u_\text{in}=1.2\times10^7\unit{s}$, about $140$ days. This is an enormous improvement, the geometric mean of the two other times, but a flare lasts minutes to hours.
+- **Sweet–Parker:** $u_\text{in}=v_A/\sqrt S=0.83\unit{m/s}$, and the field is used up in $L/u_\text{in}=1.2\times10^7\unit{s}$, about $140$ days. This is an enormous improvement, the geometric mean of the two other times, but a flare lasts minutes to hours.
 - **Energy available:** $B^2/2\mu_0=40\unit{J/m^3}$. In a volume $L^3$ this is $4\times10^{22}\unit{J}$. Shared among the ions it is about $250\unit{keV}$ each, some two thousand times their mean thermal energy $\frac32k_BT=0.13\unit{keV}$.
 
 The numbers also show what is wrong. The layer would be $\delta=L/\sqrt S=1.2\unit{m}$ thick, thinner than the ion skin depth $d_i=7.2\unit{m}$, below which resistive MHD no longer holds. The current $B/(\mu_0\delta)$ would need electrons moving at $4\times10^7\unit{m/s}$, faster than their thermal speed. The model predicts a layer in which it cannot be valid.
 
 ## Faster reconnection
 
-The bottleneck is the shape: all the plasma must squeeze out through a slot of width $\delta$. Every faster model opens the slot.
+The bottleneck is the shape: all the plasma must squeeze out through a slot of width $\delta$. The faster models open the slot or make it shorter.
 
 - **Petschek (1964)** made the diffusion region short and let most of the plasma be turned and accelerated by slow shocks spreading from its ends. The estimated maximum rate, about $\pi/(8\ln S)$, depends only weakly on $S$: $0.012$ in the example. In simulations with uniform resistivity this solution is not sustained and the layer lengthens again. A resistivity enhanced locally allows it.
 - **Plasmoids.** For $S$ above about $10^4$ the long Sweet–Parker sheet is itself unstable. It breaks into a chain of magnetic islands separated by short, thin sheets. Two-dimensional resistive simulations then give an average rate of about $0.01\,v_AB$, almost independent of $S$.
@@ -101,7 +107,7 @@ $$
 E_z=0.1\,v_AB=2.8\times10^{-3}\unit{V/m} .
 $$
 
-A proton leaving at $v_A$ has an energy $\frac12m_pv_A^2=9.9\unit{keV}$, the range of energies of the particles that light up the aurora.
+A proton leaving at $v_A$ has an energy $\frac12m_pv_A^2=9.9\unit{keV}$, of the same order as the energies, some keV, of the electrons that light up the aurora.
 
 ## Checks
 

@@ -5,6 +5,12 @@ summary: Upscattering of low-energy photons to high energies by relativistic ele
 prerequisites: [astrophysics/radiative-processes/astrophysical-synchrotron-emission]
 tags: [astrophysics, radiation, inverse-compton, relativistic-electrons, cosmic-microwave-background, gamma-rays]
 aliases: [effetto Compton inverso, diffusione Compton inversa, scattering Compton inverso]
+references:
+  - title: "Sunyaev–Zeldovich effect"
+    author: Wikipedia contributors
+    url: https://en.wikipedia.org/wiki/Sunyaev%E2%80%93Zeldovich_effect
+    license: CC-BY-SA-4.0
+    note: Checked that the effect is inverse Compton scattering of background photons by hot cluster electrons and that its size does not depend on redshift.
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -28,7 +34,7 @@ $$
 
 Each change of frame contributes a factor $\gamma$. The greatest gain comes from a head-on photon ($\cos\theta = -1$) thrown straight back along the electron's motion ($\cos\theta_1' = 1$): $\varepsilon_1 = \gamma^2(1+\beta)^2\varepsilon\approx4\gamma^2\varepsilon$ for $\gamma\gg1$. In the laboratory almost all scattered photons leave within an angle of about $1/\gamma$ of the electron's direction, by the same beaming as in [synchrotron emission](astrophysical-synchrotron-emission.md).
 
-![Left: a head-on collision in three steps. The photon gains a factor of about two gamma on entering the electron's frame, keeps its energy when it scatters, and gains the same factor again on return. Right: computed distribution of scattered energies when photons of a single energy arrive from all directions. Most photons are found at low energies (solid), but most of the energy is carried by those in the middle of the range (dashed). The dotted line marks the mean energy, a third of the maximum](../../../figures/astrophysics/radiative-processes/inverse-compton-two-boosts.svg)
+![Left: a head-on collision in three steps. The photon gains a factor of about two gamma on entering the electron's frame, keeps its energy when it scatters, and gains the same factor again on return. Right: computed distribution of scattered energies when photons of a single energy arrive from all directions. Most photons are found at low energies (solid), but most of the energy is carried by those above the mean (dashed). The dotted line marks the mean energy, a third of the maximum](../../../figures/astrophysics/radiative-processes/inverse-compton-two-boosts.svg)
 
 ## Power given to the light
 
@@ -70,7 +76,7 @@ The cosmic microwave background fills all space. Its temperature, $T_0 = 2.725\u
 
 **Which electrons make X-rays of $1\unit{keV}$?** From $\tfrac43\gamma^2\times6.34\times10^{-4}\unit{eV} = 1000\unit{eV}$ we get $\gamma = 1090$, or $0.56\unit{GeV}$. In a field of $0.5\unit{nT}$ the same electrons emit synchrotron light near $\tfrac32\gamma^2eB/2\pi m_e = 25\unit{MHz}$. So the lobes of a radio galaxy, which shine in radio waves, should also glow in X-rays.
 
-**What is it good for?** The synchrotron emissivity depends on the number of electrons *and* on the field; the X-rays depend only on the number, because the background is known exactly. The ratio of the two brightnesses gives $U_B$, and so $B$. This removes the ambiguity met on the synchrotron page. (If other sources contribute to the X-rays, one obtains only a lower limit for $B$.)
+**What is it good for?** The synchrotron emissivity depends on the number of electrons *and* on the field; the X-rays depend only on the number, because the background is known precisely. The ratio of the two brightnesses gives $U_B$, and so $B$. This removes the ambiguity met on the synchrotron page. (If other sources contribute to the X-rays, one obtains only a lower limit for $B$.)
 
 **How long do electrons live?** With $\gamma\gg1$ the time $\gamma m_ec^2/P$ is
 

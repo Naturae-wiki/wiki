@@ -7,6 +7,12 @@ prerequisites:
 - electromagnetism/electronics/operational-amplifiers
 tags: [electromagnetism, electronics, thermal-noise, shot-noise, flicker-noise, signal-to-noise-ratio]
 aliases: [rumore elettronico, rumore termico, rumore Johnson-Nyquist]
+references:
+- title: Johnson–Nyquist noise
+  author: Wikipedia contributors
+  url: https://en.wikipedia.org/wiki/Johnson%E2%80%93Nyquist_noise
+  license: CC-BY-SA-4.0
+  note: Checked the roles of Johnson and Nyquist, 13 nV per root hertz for 10 kilohm, 64 microvolts r.m.s. on 1 pF at 300 K, and the quantum limit in the terahertz range.
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -52,7 +58,7 @@ $$
 
 This is **thermal noise**, also named after Johnson, who measured it, and Nyquist, who explained it. It depends on $R$ and $T$ only, not on the material.
 
-**Is it really white?** Put a coil into the loop too, so that the circuit responds only near a resonance frequency $f_0$, with quality factor $Q = 1/(2\pi f_0RC)\gg1$. Near the peak $|H|^2 = Q^2/[1 + 4Q^2(f - f_0)^2/f_0^2]$, whose integral is $\tfrac\pi2f_0Q = 1/(4RC)$, as before. Equipartition still gives $k_BT/C$. Hence $S_V(f_0) = 4k_BTR$ at *any* $f_0$ we choose. The limit is that of classical physics. When $hf$, with $h$ Planck's constant, is no longer small compared with $k_BT$, the density falls below this value. At $300\unit K$ that happens above some terahertz.
+**Is it really white?** Put a coil into the loop too, so that the circuit responds only near a resonance frequency $f_0$, with quality factor $Q = 1/(2\pi f_0RC)\gg1$. Near the peak $|H|^2 = Q^2/[1 + 4Q^2(f - f_0)^2/f_0^2]$, whose integral is $\tfrac\pi2f_0Q = 1/(4RC)$, as before. Equipartition still gives $k_BT/C$. Hence $S_V(f_0) = 4k_BTR$ at *any* $f_0$ we choose. The limit is that of classical physics. When $hf$, with $h$ Planck's constant, is no longer small compared with $k_BT$, the density falls below this value. At $300\unit K$ this happens at frequencies of a few terahertz.
 
 **Sizes.** At $300\unit K$ a resistor of $1\unit{k\Omega}$ has $\sqrt{4k_BTR} = 4.07\unit{nV/\sqrt{Hz}}$, and one of $1\unit{M\Omega}$ has $129\unit{nV/\sqrt{Hz}}$. A capacitor of $1.0\unit{pF}$, charged through any resistor and then disconnected, keeps a random error of $\sqrt{k_BT/C} = 64\unit{\mu V}$ r.m.s. A larger $R$ makes more noise per hertz but lets through fewer hertz.
 
@@ -135,7 +141,7 @@ The root of the sum of the squares is $14.7$. The filter is equivalent to a shar
 ## Checks
 
 - **Dimensions.** $k_BTR$ is in $\mathrm{J\,\Omega = V\,A\,s\,V/A = V^2/Hz}$; $eI$ is in $\mathrm{C\,A = A^2\,s = A^2/Hz}$.
-- **Cold resistor.** For $T\to0$ the thermal noise vanishes. Shot noise doesn't depend on temperature explicitly.
+- **Cold resistor.** For $T\to0$ the classical thermal noise vanishes. Shot noise doesn't depend on temperature explicitly.
 - **Smooth charge.** For $e\to0$ at fixed $I$ shot noise disappears: it is due to the grains.
 
 ## Common mistakes and limits
@@ -144,7 +150,7 @@ The root of the sum of the squares is $14.7$. The filter is equivalent to a shar
 - **Quoting noise without a bandwidth.** "$5\unit{nV}$" means nothing until one says per root hertz or in which band.
 - **Attributing thermal noise to capacitors.** An ideal capacitor or coil doesn't dissipate and has none. The value $k_BT/C$ comes from the resistor.
 - **Adding a series resistor to match $R_s = e_n/i_n$.** It only adds noise. A transformer can change the apparent resistance without this penalty.
-- **Calling everything noise.** Hum from the mains is *interference*: it has a cause outside the circuit, and shielding can remove it.
+- **Calling everything noise.** Hum from the mains is *interference*: it has a cause outside the circuit, and shielding can reduce it.
 
 ## Connections
 

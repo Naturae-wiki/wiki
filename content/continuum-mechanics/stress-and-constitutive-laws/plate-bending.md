@@ -127,7 +127,7 @@ A uniform load is a [Fourier series](../../analysis/fourier-analysis-and-transfo
 
 **A round window.** A glass disc with $R=150\unit{mm}$, $h=10\unit{mm}$, $Y=70\unit{GPa}$ and $\nu=0.22$ holds a pressure difference of $50\unit{kPa}$. Then $D=6.13\unit{kN\,m}$. If the edge is clamped the centre moves by $0.065\unit{mm}$, and the greatest stress is $0.75\cdot50\unit{kPa}\cdot15^2=8.4\unit{MPa}$, at the edge. If the edge rests on a soft gasket and can tilt, the figures are $0.28\unit{mm}$ and $13.6\unit{MPa}$, at the centre. Real mounts lie in between.
 
-**A sheet that is too thin.** A steel sheet $1.0\unit{m}$ square and $2.0\unit{mm}$ thick ($Y=200\unit{GPa}$, $\nu=0.29$, $D=146\unit{N\,m}$) is simply supported on its four sides and carries its own weight, $q=\rho gh=154\unit{Pa}$. The formula gives $0.00406\cdot154/146=4.3\unit{mm}$. That is twice the thickness, so assumption 3 fails: the middle surface must stretch, it resists, and the true deflection is smaller if the sides cannot slide inwards.
+**A sheet that is too thin.** A steel sheet $1.0\unit{m}$ square and $2.0\unit{mm}$ thick ($Y=200\unit{GPa}$, $\nu=0.29$, $\rho=7850\unit{kg/m^3}$, $D=146\unit{N\,m}$) is simply supported on its four sides and carries its own weight, $q=\rho gh=154\unit{Pa}$. The formula gives $0.00406\cdot154/146=4.3\unit{mm}$. That is twice the thickness, so assumption 3 fails: the middle surface must stretch, it resists, and the true deflection is smaller, above all if the sides cannot slide inwards.
 
 ## Checks
 

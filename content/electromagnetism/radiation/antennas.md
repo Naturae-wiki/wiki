@@ -6,6 +6,12 @@ prerequisites:
 - electromagnetism/radiation/oscillating-dipole-radiation
 tags: [electromagnetism, radiation, half-wave-dipole, directivity, antenna-gain, radiation-resistance]
 aliases: [antenne, antenna a mezz'onda, dipolo a mezz'onda]
+references:
+  - title: "Physics of radio antennas"
+    author: "Mohammad Ful Hossain Seikh"
+    url: https://arxiv.org/abs/2411.07507
+    license: CC-BY-4.0
+    note: "Checked the half-wave field, 73 ohm, directivity 1.64 (2.15 dB), effective area, Friis equation, far-field distance, and resonance slightly below half a wavelength."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

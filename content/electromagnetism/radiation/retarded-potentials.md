@@ -5,6 +5,12 @@ summary: Solutions of the wave equations for the potentials in which the source 
 prerequisites: [electromagnetism/maxwells-equations/potentials-and-gauges, electromagnetism/boundary-value-problems/greens-functions-in-electrostatics]
 tags: [electromagnetism, radiation, retarded-potentials, retarded-time, causality, greens-functions]
 aliases: [potenziali ritardati, tempo ritardato]
+references:
+  - title: "Doppler Signature in Electrodynamic Retarded Potentials"
+    author: "G. Perosa, S. Di Mitri, W. A. Barletta, F. Parmigiani"
+    url: https://arxiv.org/abs/2202.05393
+    license: CC-BY-4.0
+    note: "Checked the Lorenz-gauge wave equations, the retarded Green's function, the retarded time, and the rejection of the advanced solution."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

@@ -16,6 +16,21 @@ references:
     url: https://en.wikipedia.org/wiki/Hubble%27s_law
     license: CC-BY-SA-4.0
     note: Hubble's 1929 value of 500, the values of H0 from Planck 2018, SH0ES 2021, Freedman et al. 2025 and the Local Distance Network 2026, disagreement above 5 sigma.
+  - title: "The Local Distance Network: a community consensus report on the measurement of the Hubble constant at 1% precision"
+    author: H0DN Collaboration
+    url: https://arxiv.org/abs/2510.23823
+    license: CC-BY-4.0
+    note: "Abstract: 73.50 +/- 0.81; 7.1 sigma from Planck+SPT+ACT, 5.0 sigma from nucleosynthesis plus baryon acoustic oscillations; list of indicators."
+  - title: "Status Report on the Chicago-Carnegie Hubble Program (CCHP)"
+    author: Freedman et al.
+    url: https://arxiv.org/abs/2408.06153
+    license: CC-BY-4.0
+    note: "Abstract: 70.39 +/- 1.22 (stat) +/- 1.33 (sys) +/- 0.70 from red giants; in quadrature 1.94."
+  - title: "SPT-3G D1: CMB temperature and polarization power spectra and cosmology from 2019 and 2020 observations"
+    author: Camphuis et al.
+    url: https://arxiv.org/abs/2506.20707
+    license: CC-BY-4.0
+    note: "Abstract: H0 = 67.19 +/- 0.38 from SPT, ACT and Planck combined."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -23,7 +38,7 @@ reviews: []
 
 The [Friedmann equations](friedmann-equations.md) say how any homogeneous universe expands. They do not say which universe is ours. To choose it we must supply a few numbers: how fast it expands now, and how much of each kind of matter and energy it contains. These are the **cosmological parameters**. Once they are known, the age of the universe, its geometry, its past and (if nothing unexpected happens) its future follow by integration.
 
-It is remarkable that so few are enough. A model with six adjustable numbers fits the microwave background and most surveys of galaxies. This page defines the parameters of the background expansion, explains what observations really measure, and describes the one number on which good measurements disagree, the Hubble constant.
+It is remarkable that so few are enough. A model with six adjustable numbers fits the microwave background and most surveys of galaxies. This page defines the parameters of the background expansion, explains what observations really measure, and describes the number on which good measurements disagree most clearly, the Hubble constant.
 
 ## The parameters and what they mean
 
@@ -109,7 +124,7 @@ One method alone leaves a long strip of possibilities. Two strips that cross lea
 
 ## The Hubble tension
 
-The Planck value of $H_0$ is not a direct measurement. It is the value that $\Lambda$CDM must have today to match a picture of the universe at an age of about $370\,000$ years. Local measurements do not need that extrapolation, and they tend to be higher (right panel). The distance ladder with Cepheid stars gave $73.04 \pm 1.04$ in 2021. An analysis based on red giant stars gave a lower $70.39 \pm 1.94$ in 2025, compatible with both sides. In April 2026 the Local Distance Network, which combines several kinds of local distance indicator, published $73.50 \pm 0.81$.
+The Planck value of $H_0$ is not a direct measurement. It is the value that $\Lambda$CDM must have today to match a picture of the universe at an age of about $370\,000$ years. Local measurements do not need that extrapolation, and they tend to be higher (right panel). The distance ladder with Cepheid stars gave $73.04 \pm 1.04$ in 2021. An analysis based on red giant stars gave a lower $70.39 \pm 1.94$ in 2025, compatible with both sides. In April 2026 the Local Distance Network, which combines several kinds of local distance indicator, published $73.50 \pm 0.81$. (The result had been made public in October 2025.)
 
 If the errors are independent and Gaussian, this last value differs from Planck's by
 
@@ -117,7 +132,7 @@ $$
 \frac{73.50 - 67.4}{\sqrt{0.81^2 + 0.5^2}} = 6.4
 $$
 
-standard deviations, a difference of $9\%$. Chance is not a plausible explanation. Either some measurement has an error that has not been recognised, or $\Lambda$CDM lacks an ingredient. As of late 2026 there is no agreed answer, and proposals that raise the inferred $H_0$ must also leave the other successes of the model intact.
+standard deviations, a difference of $9\%$. Newer microwave background data have not removed the disagreement. Planck combined with the ground-based telescopes ACT and SPT gives $67.2 \pm 0.4$, and the network's own comparison with that value is $7.1$ standard deviations. Nor does it rest on the microwave background alone: galaxy clustering, with the baryon density taken from nucleosynthesis, also gives a low value, $5.0$ standard deviations away. Chance is not a plausible explanation. Either some measurement has an error that has not been recognised, or $\Lambda$CDM lacks an ingredient. As of late 2026 there is no agreed answer, and proposals that raise the inferred $H_0$ must also leave the other successes of the model intact.
 
 The choice matters. With $\Omega_m = 0.315$, $H_0 = 67.4$ gives an age of $13.8$ billion years, while $73.5$ gives $12.6$.
 

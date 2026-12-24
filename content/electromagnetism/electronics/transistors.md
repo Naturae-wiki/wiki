@@ -6,6 +6,12 @@ prerequisites:
 - electromagnetism/electronics/diodes
 tags: [electromagnetism, electronics, transistor, amplifier, mosfet, bipolar-junction-transistor]
 aliases: [transistor, transistor a giunzione bipolare, transistor a effetto di campo]
+references:
+  - title: "Switched Mode Four-Quadrant Power Converters"
+    author: "Y. Thurel"
+    url: https://arxiv.org/abs/1607.01565
+    license: CC-BY-4.0
+    note: "Field-effect transistor only: checked the current source set by the gate voltage, the controlled resistance, the threshold, and the gate capacitance."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

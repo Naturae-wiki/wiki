@@ -6,6 +6,12 @@ prerequisites:
 - electromagnetism/magnetostatics/magnetic-dipole
 tags: [electromagnetism, fields-in-matter, magnetization, bound-current, magnetic-moment, permanent-magnet]
 aliases: [magnetizzazione, vettore magnetizzazione, intensità di magnetizzazione]
+references:
+  - title: "Physics and measurements of magnetic materials"
+    author: "S. Sgobba"
+    url: https://arxiv.org/abs/1103.1069
+    license: CC-BY-3.0
+    note: "Checked the relation between B, H and M, and the saturation of iron, about 2.15 T."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

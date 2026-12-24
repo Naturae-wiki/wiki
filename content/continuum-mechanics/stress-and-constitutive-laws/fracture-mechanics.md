@@ -5,6 +5,12 @@ summary: "The study of crack growth in solids, with stress concentration and the
 prerequisites: [continuum-mechanics/stress-and-constitutive-laws/elastic-moduli]
 tags: [continuum-mechanics, fracture, cracks, griffith-criterion, stress-intensity-factor, toughness]
 aliases: [meccanica della frattura, criterio di Griffith, tenacità alla frattura]
+references:
+  - title: "Fracture mechanics"
+    author: "Wikipedia contributors"
+    url: "https://en.wikipedia.org/wiki/Fracture_mechanics"
+    license: "CC-BY-SA-4.0"
+    note: "Checked the measured and theoretical strength of glass, Griffith's energy argument, the role of plastic dissipation in steel and the scaling of the plastic zone."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -18,7 +24,7 @@ Two facts explain this. First, a crack concentrates stress at its tip. Second, a
 
 To separate two planes of atoms one must create two new surfaces, each costing the **surface energy** $\gamma_s$, in $\mathrm{J/m^2}$ (the subscript distinguishes it from the shear strain). A rough estimate takes the planes a distance $d$ apart, with a pull that rises as $\sigma_\text{th}\sin(\pi x/d)$ with the extra separation $x$ and returns to zero at $x=d$. The initial slope must agree with [Young's modulus](elastic-moduli.md) $Y$, so $\sigma_\text{th}\,\pi/d=Y/d$ and $\sigma_\text{th}=Y/\pi$. If the range of the pull is fixed instead by requiring that its total work be $2\gamma_s$, the same steps give $\sigma_\text{th}=\sqrt{Y\gamma_s/d}$, of similar size: for glass, with $Y=70\unit{GPa}$, $\gamma_s\approx1\unit{J/m^2}$ and $d=0.3\unit{nm}$, about $15\unit{GPa}$.
 
-Ordinary glass breaks at some tens of megapascals, hundreds of times less. Something must multiply the stress locally.
+Ordinary glass breaks at some tens of megapascals, up to about a hundred: a hundred times less, or worse. Something must multiply the stress locally.
 
 ## Stress concentration
 
@@ -30,7 +36,7 @@ $$
 
 where $\rho_t=b^2/a$ is the radius of curvature at the tip. A circular hole triples the stress, whatever its size. A crack $1\unit{\mu m}$ in half-length with a tip of radius $1\unit{nm}$ multiplies it by $64$.
 
-For an ideally sharp crack $\rho_t\to0$ and the stress is infinite, for any load at all. A criterion based on the greatest stress would say that a sharply cracked body has no strength, which is false. This is why Griffith's argument uses energy.
+For an ideally sharp crack $\rho_t\to0$ and the stress is infinite, for any load at all. A criterion based on the greatest stress would say that a sharply cracked body has no strength, which is false. The way out, due to Griffith, is to compare energies.
 
 ## Griffith's energy balance
 
@@ -76,7 +82,7 @@ $$
 \mathcal G=\frac12\frac{\dd(\Delta U)}{\dd a}=\frac{\pi\sigma^2a}{Y} .
 $$
 
-The crack grows when $\mathcal G$ reaches a critical value $\mathcal G_c$. For Griffith's ideal brittle solid $\mathcal G_c=2\gamma_s$. In a metal, the material near the tip deforms plastically before it separates, and this dissipates thousands of times more energy than the surfaces cost. The argument survives if $\mathcal G_c$ is *measured* and the plastic zone is small compared with the crack and the body.
+The crack grows when $\mathcal G$ reaches a critical value $\mathcal G_c$. For Griffith's ideal brittle solid $\mathcal G_c=2\gamma_s$. In a metal, the material near the tip deforms plastically before it separates, and this can dissipate thousands of times more energy than the surfaces cost. The argument survives if $\mathcal G_c$ is *measured* and the plastic zone is small compared with the crack and the body.
 
 The same criterion can be stated with stresses. On the line of the crack, beyond its tip, the elastic solution is
 
@@ -96,7 +102,7 @@ $$
 \mathcal G=\frac{K_I^2}{Y}\quad\text{(plane stress)},\qquad \mathcal G=\frac{K_I^2(1-\nu^2)}{Y}\quad\text{(plane strain)},
 $$
 
-the second for thick plates, where the lateral contraction is prevented. Fracture occurs at $K_I=K_c$, the **fracture toughness**.
+the second for thick plates, where the lateral contraction is prevented. Fracture occurs at $K_I=K_c$, the **fracture toughness**. In metals its measured value depends on the thickness of the plate, and is lowest in thick plates, in plane strain.
 
 **Plastic zone.** The stress cannot exceed the yield stress $\sigma_y$ by much. Setting $K_I/\sqrt{2\pi r}=\sigma_y$ gives the order of magnitude of the size of the yielded region, $r_y\approx K_I^2/(2\pi\sigma_y^2)$.
 
@@ -110,7 +116,7 @@ $$
 a_c=\frac1\pi\left(\frac{K_c}{\sigma}\right)^2=\frac1\pi\left(\frac{50}{200}\right)^2\unit{m}=20\unit{mm} .
 $$
 
-The energy per unit area is $\mathcal G_c=K_c^2/Y=12.5\unit{kJ/m^2}$ (plane stress), about $10^4$ times that of glass surfaces. The plastic zone is $r_y\approx1.6\unit{mm}$, small compared with $a_c$, so the linear theory is acceptable. Doubling the stress divides $a_c$ by four, to $5\unit{mm}$.
+The energy per unit area is $\mathcal G_c=K_c^2/Y=12.5\unit{kJ/m^2}$ (plane stress), some $6000$ times the $2\gamma_s=2\unit{J/m^2}$ of the ideal glass above. The plastic zone is $r_y\approx1.6\unit{mm}$, small compared with $a_c$, so the linear theory is acceptable. Doubling the stress divides $a_c$ by four, to $5\unit{mm}$; the theory is then less accurate, because $r_y$ is no longer much smaller than $a_c$.
 
 ## Checks
 

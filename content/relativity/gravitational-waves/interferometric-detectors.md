@@ -16,7 +16,7 @@ generated_by: claude-opus-5-6
 reviews: []
 ---
 
-A gravitational wave stretches distances in one direction and squeezes them in the other, by about one part in $10^{21}$ for the strongest signals that reach the Earth. How can one measure this? Not with a ruler. The trick is to compare two perpendicular lengths using light. Split a laser beam, send the halves along two long arms at right angles, bring them back and let them interfere. If one arm becomes longer and the other shorter, the waves return out of step, and the brightness at the output changes.
+A gravitational wave stretches distances in one direction and squeezes them in the other, by about one part in $10^{21}$ for the strong signals recorded so far. How can one measure this? Not with a ruler. The trick is to compare two perpendicular lengths using light. Split a laser beam, send the halves along two long arms at right angles, bring them back and let them interfere. If one arm becomes longer and the other shorter, the waves return out of step, and the brightness at the output changes.
 
 This is a *Michelson interferometer*, with mirrors that hang freely so that they can follow the wave. The principle takes a few lines. The rest of the art consists in making the arms long, the light intense and everything else quiet.
 
@@ -115,7 +115,7 @@ The second value holds for frequencies well below $f_\text{c}$ and an ideal inst
 
 On 14 September 2015 the two LIGO detectors recorded a signal which rose from $35$ to $150\unit{Hz}$ in about $0.2\unit{s}$, with a peak strain of $1.0\times10^{-21}$. It came from two merging black holes some $410\unit{Mpc}$ away.
 
-**Displacement.** $4\times10^{-18}\unit{m}$, about $1/400$ of the size of a proton. With the factor 300 of the cavities quoted by the collaboration, the phase is about $1.4\times10^{-8}\unit{rad}$, still only two billionths of a fringe.
+**Displacement.** $4\times10^{-18}\unit{m}$, about $1/400$ of the size of a proton. With the factor 300 of the cavities quoted by the collaboration, the phase would be $1.4\times10^{-8}\unit{rad}$, two billionths of a fringe. This is an upper estimate: the peak came near $150\unit{Hz}$, above $f_\text{c}$, where the gain is lower.
 
 **Direction.** The signal reached Livingston $6.9\unit{ms}$ before Hanford. Light takes $10\unit{ms}$ between the sites. For a plane wave whose direction of travel makes an angle $\alpha$ with the line from Livingston to Hanford, the delay is $10\unit{ms}\times\cos\alpha$, so $\alpha = \arccos0.69 = 46^\circ$. The source lies somewhere on a ring in the sky. A third detector, such as Virgo in Italy, reduces the ring to small regions.
 

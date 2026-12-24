@@ -5,6 +5,12 @@ summary: Conformal diagrams that compactify spacetime to display causal structur
 prerequisites: [relativity/solutions/event-horizons]
 tags: [general-relativity, penrose-diagrams, causal-structure, conformal-map, kruskal-coordinates, black-holes]
 aliases: [diagrammi di Penrose, diagrammi di Carter-Penrose, diagrammi conformi]
+references:
+  - title: Penrose diagram
+    author: Wikipedia contributors
+    url: https://en.wikipedia.org/wiki/Penrose_diagram
+    license: CC-BY-SA-4.0
+    note: Checked the conformal factor, light at 45 degrees, the infinities, the spacelike Schwarzschild singularity, the collapse diagram and the vertical singularity of charged holes.
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

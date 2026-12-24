@@ -5,12 +5,18 @@ summary: The spacetime of a charged, non-rotating black hole, with inner and out
 prerequisites: [relativity/solutions/event-horizons]
 tags: [general-relativity, black-holes, exact-solutions, electric-charge, cauchy-horizon]
 aliases: [soluzione di Reissner-Nordström, metrica di Reissner-Nordström, buco nero carico]
+references:
+  - title: Reissner–Nordström metric
+    author: Wikipedia contributors
+    url: https://en.wikipedia.org/wiki/Reissner%E2%80%93Nordstr%C3%B6m_metric
+    license: CC-BY-SA-4.0
+    note: Checked the discoverers and the years 1916 to 1921, the event and Cauchy horizons, the extremal case and the naked singularity.
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
 ---
 
-A charged ball is surrounded by an electric field, and the field holds energy. In general relativity energy gravitates, so the space outside a charged ball is not empty: it is filled with a thin source that extends to infinity. What metric belongs to it? The answer, found by Hans Reissner in 1916 and Gunnar Nordström in 1918, differs from Schwarzschild's by a single term. That term matters little far away and changes everything deep inside. A charged black hole has two horizons instead of one, and in the exact solution the centre is no longer a fate that nobody can avoid.
+A charged ball is surrounded by an electric field, and the field holds energy. In general relativity energy gravitates, so the space outside a charged ball is not empty: it is filled with a thin source that extends to infinity. What metric belongs to it? The answer, found independently between 1916 and 1921 by Hans Reissner, Hermann Weyl, Gunnar Nordström and George Barker Jeffery, differs from Schwarzschild's by a single term. That term matters little far away and changes everything deep inside. A charged black hole has two horizons instead of one, and in the exact solution the centre is no longer a fate that nobody can avoid.
 
 ## The metric
 
@@ -69,7 +75,7 @@ $$
 m(r) = M-\frac{Q^2}{8\pi\varepsilon_0c^2\,r} .
 $$
 
-The quantity subtracted is $\int_r^\infty4\pi r'^2u\,\dd r'$ divided by $c^2$, the mass of the field outside $r$. $M$ is the total mass seen from infinity, field included. A body at $r$ does not feel the part outside it. Close to the centre $m(r)$ is negative, and gravity repels.
+The quantity subtracted is $\int_r^\infty4\pi r'^2u\,\dd r'$ divided by $c^2$, the mass of the field outside $r$. $M$ is the total mass seen from infinity, field included. A body at $r$ does not feel the part outside it. Close to the centre gravity repels: $A$ grows inwards for $r<2r_Q^2/r_\text s$, and $m(r)$ is negative below half that radius.
 
 ## Two horizons, one or none
 

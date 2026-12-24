@@ -5,6 +5,22 @@ summary: Small temperature fluctuations in the cosmic microwave background and t
 prerequisites: [cosmology/large-scale-structure/cosmological-perturbations]
 tags: [cosmology, cosmic-microwave-background, acoustic-peaks, angular-power-spectrum, sound-horizon]
 aliases: [anisotropie della radiazione cosmica di fondo, anisotropie della CMB]
+references:
+  - title: "Cosmic microwave background"
+    author: Wikipedia contributors
+    url: https://en.wikipedia.org/wiki/Cosmic_microwave_background
+    license: CC-BY-SA-4.0
+    note: "COBE discovery of anisotropy (1992), first peak from TOCO, BOOMERanG and MAXIMA (1999-2000), what each peak measures."
+  - title: "SPT-3G D1: CMB temperature and polarization power spectra and cosmology from 2019 and 2020 observations"
+    author: Camphuis et al.
+    url: https://arxiv.org/abs/2506.20707
+    license: CC-BY-4.0
+    note: "Abstract: SPT consistent with Planck and ACT in the standard model; 2.8 sigma difference between CMB and DESI DR2."
+  - title: "The Atacama Cosmology Telescope: DR6 Power Spectra, Likelihoods and LCDM Parameters"
+    author: Louis et al.
+    url: https://arxiv.org/abs/2503.14452
+    license: CC-BY-4.0
+    note: "Abstract: spectra well fit by the standard model; no departure from flatness."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -94,7 +110,7 @@ $$
 
 ![(a) Square of the observed temperature contrast against wavenumber at the moment of release, in the simple model of the text without damping. With baryons (solid, R = 0.62) the compression peaks tower over the rarefaction peaks. Without them (dashed) all are equal. (b) Full numerical spectrum for a flat universe. The first three peaks are numbered, and the band is the cosmic variance for multipoles below 400. With half the baryons and the same total matter (dashed) the first peak is lower and the second higher.](../../../figures/cosmology/large-scale-structure/acoustic-oscillations-and-angular-spectrum.svg)
 
-The simple model exaggerates the contrast between odd and even peaks. In reality the potential decays while radiation is important, which boosts waves that entered the horizon early, and the motion of the fluid adds a Doppler contribution between the peaks. The amount of the boost depends on the density of dark matter, which is mainly read from the third and higher peaks. The right panel was computed with CAMB, a program that solves the full equations.
+The simple model exaggerates the contrast between odd and even peaks. In reality the potential decays while radiation is important, which boosts waves that entered the horizon early, and the motion of the fluid adds a Doppler contribution between the peaks. The more matter there is, the smaller the boost. The density of dark matter is therefore read mainly from the third and higher peaks. The right panel was computed with CAMB, a program that solves the full equations.
 
 ## Worked examples
 
@@ -108,15 +124,15 @@ $$
 r_s = \int_{1090}^\infty\frac{c_s\,\dd z}{H(z)} = 142\unit{Mpc},\qquad d_M = \int_0^{1090}\frac{c\,\dd z}{H(z)} = 1.344\times10^4\unit{Mpc} .
 $$
 
-The sound horizon covers $r_s/d_M = 0.0106\unit{rad} = 0.61^\circ$, a little more than the full Moon. The peak spacing should be $\pi d_M/r_s = 297$. In the computed spectrum the first three peaks are at $\ell = 218$, $529$ and $800$, with spacings of $311$ and $271$. The first is not at 297 because the potentials were still decaying when those waves began to oscillate, which shifts the phase. All the peaks move together with $d_M/r_s$.
+The sound horizon covers $r_s/d_M = 0.0106\unit{rad} = 0.61^\circ$, a little more than the full Moon. The peak spacing should be $\pi d_M/r_s = 297$. In the computed spectrum the first three peaks are at $\ell = 218$, $529$ and $800$, with spacings of $311$ and $271$. The first is not at 297, mainly because the potentials were still decaying when those waves began to oscillate, which shifts the phase, and partly because each wave is spread over a range of $\ell$ below $kd_M$. All the peaks move together with $d_M/r_s$.
 
 **Weighing the curvature.** Change $\Omega_K$ from $0$ to $0.05$ at fixed $H_0$ and physical densities of matter and radiation. $r_s$ is unchanged. In an open space distant objects cover smaller angles, and CAMB finds the first peak at $\ell = 233$ instead of $218$. The measured position fits a space that is flat to within about half a per cent, once other data are used to fix $H_0$.
 
-**Size of the plateau.** Inflation-like fluctuations have curvature amplitude $\sqrt{A_s} = 4.6\times10^{-5}$, and in the matter era $\phi = \frac35c^2\zeta$ in magnitude. So $\Delta T/T = \zeta/5$, which is $25\unit{\mu K}$ per unit interval of $\ln \ell$, or $D_\ell \approx 620\unit{\mu K^2}$. The full calculation gives about $820$ at $\ell = 10$. The difference comes from the slight tilt of the initial spectrum and from effects along the path of the light.
+**Size of the plateau.** Inflation-like fluctuations have curvature amplitude $\sqrt{A_s} = 4.6\times10^{-5}$, and in the matter era $\phi = \frac35c^2\zeta$ in magnitude. So $\Delta T/T = \zeta/5$, which is $25\unit{\mu K}$ per unit interval of $\ln \ell$, or $D_\ell \approx 620\unit{\mu K^2}$. The full calculation gives about $820$ at $\ell = 10$. The difference comes from the slight tilt of the initial spectrum, from the motion of the fluid and from effects along the path of the light.
 
 ## Measurements
 
-The COBE satellite first detected the anisotropies in 1992, at angles above about $7^\circ$. Balloon and ground experiments located the first peak around 2000. The WMAP and Planck satellites then mapped the whole sky, Planck to about $5$ arcminutes, limited by cosmic variance over most of the range shown. Telescopes in Chile and at the South Pole extend the spectrum to smaller angles. The model with six parameters fits all the peaks.
+The discovery of the anisotropies with the COBE satellite was announced in 1992, at angles above about $7^\circ$. Balloon and ground experiments located the first peak around 2000. The WMAP and Planck satellites then mapped the whole sky, Planck to about $5$ arcminutes, limited by cosmic variance over much of the range shown. Telescopes in Chile (ACT) and at the South Pole (SPT) extend the spectrum to smaller angles. Their results of 2025 agree with Planck, and the model with six parameters fits the microwave background data well. Tensions appear when other data are added: in the 2025 SPT analysis the parameters from the background differ by $2.8$ standard deviations from those that the galaxy distances of the DESI survey prefer.
 
 **Polarisation.** Light scattered by electrons that see an uneven sky is partly polarised. The CMB is polarised at a level of a few microkelvin, with peaks that fall between those of the temperature, because polarisation follows the velocity of the fluid. This confirms the acoustic picture independently. A swirling component on large angles would reveal *primordial gravitational waves*. None has been identified as of 2026.
 

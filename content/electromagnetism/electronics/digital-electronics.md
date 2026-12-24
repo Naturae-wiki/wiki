@@ -6,6 +6,12 @@ prerequisites:
 - electromagnetism/electronics/transistors
 tags: [electromagnetism, electronics, logic-gates, cmos, flip-flop, boolean-algebra]
 aliases: [elettronica digitale, porte logiche, circuiti logici]
+references:
+- title: CMOS
+  author: Wikipedia contributors
+  url: https://en.wikipedia.org/wiki/CMOS
+  license: CC-BY-SA-4.0
+  note: Checked the structure of the inverter and of NAND, the near absence of static power, the switching power with an activity factor, and leakage.
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -48,7 +54,7 @@ $$
 V_{IL} = \frac{3V_{DD} + 2V_\text{th}}{8},\qquad V_{IH} = V_{DD} - V_{IL} = \frac{5V_{DD} - 2V_\text{th}}{8}
 $$
 
-The second follows from the symmetry of the circuit. For $V_{DD} = 3.3\unit V$ and $V_\text{th} = 0.7\unit V$, $V_{IL} = 1.41\unit V$ and $V_{IH} = 1.89\unit V$. An input anywhere up to $1.41\unit V$ gives an output of at least $V_{DD} - u = 3.06\unit V$. The next gate needs only $1.89\unit V$ to read a 1. The difference, $1.17\unit V$, is the **noise margin**: a disturbance smaller than this on the wire between them is harmless.
+The second follows from the symmetry of the circuit. For $V_{DD} = 3.3\unit V$ and $V_\text{th} = 0.7\unit V$, $V_{IL} = 1.41\unit V$ and $V_{IH} = 1.89\unit V$. An input anywhere up to $1.41\unit V$ gives an output of at least $V_{DD} - u = 3.06\unit V$. The next gate needs only $1.89\unit V$ to read a 1. The difference, about $1.2\unit V$, is the **noise margin**: a disturbance smaller than this on the wire between them is harmless.
 
 ## Gates and combinational circuits
 
@@ -107,7 +113,9 @@ $$
 t \approx \frac{C\,V_{DD}/2}{I} = \frac{50\unit{fF}\times1.65\unit V}{5.8\unit{mA}} = 14\unit{ps}
 $$
 
-If a full adder passes on its carry in $30\unit{ps}$, a chain of 32 needs about $1\unit{ns}$, and the clock can't exceed $1\unit{GHz}$. Faster adders compute carries in parallel.
+(Below $2.6\unit V$ the transistor is no longer saturated and its current falls. Integrating with the full law gives $14.5\unit{ps}$, hardly different.)
+
+If a full adder passes on its carry in $30\unit{ps}$, a chain of 32 needs about $1\unit{ns}$, and the clock can't go much beyond $1\unit{GHz}$. Faster adders compute carries in parallel.
 
 **Energy.** To charge $C$ from $0$ to $V_{DD}$ the supply delivers the charge $CV_{DD}$ at constant voltage, so the energy $CV_{DD}^2$. The capacitor stores half of it, $\tfrac12CV_{DD}^2$. The other half has become heat in the p-type transistor, whatever its resistance. On the way down the stored half becomes heat in the n-type. With $N$ gates, of which a fraction $\alpha$ makes a full cycle in each clock period, at frequency $f$:
 
@@ -115,7 +123,7 @@ $$
 P = \alpha NCV_{DD}^2f
 $$
 
-Take, as an illustration, $10^9$ gates with $1\unit{fF}$ each, $\alpha = 0.02$, $V_{DD} = 0.8\unit V$ and $f = 3\unit{GHz}$. Then $P = 38\unit W$. At $1.6\unit V$ it would be four times as much, $154\unit W$. This square is the reason why supply voltages were lowered as chips grew.
+Take, as an illustration, $10^9$ gates with $1\unit{fF}$ each, $\alpha = 0.02$, $V_{DD} = 0.8\unit V$ and $f = 3\unit{GHz}$. Then $P = 38\unit W$. At $1.6\unit V$ it would be four times as much, $154\unit W$. This square is a main reason why supply voltages were lowered as chips grew.
 
 ## Checks
 

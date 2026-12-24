@@ -5,12 +5,18 @@ summary: "Elastic waves guided along a free surface or a layered structure, impo
 prerequisites: [continuum-mechanics/stress-and-constitutive-laws/elastic-waves]
 tags: [continuum-mechanics, elasticity, surface-waves, seismology, dispersion]
 aliases: [onde di Rayleigh, onde di Love, onde superficiali]
+references:
+  - title: "Rayleigh wave"
+    author: "Wikipedia contributors"
+    url: "https://en.wikipedia.org/wiki/Rayleigh_wave"
+    license: "CC-BY-SA-4.0"
+    note: "Checked the retrograde motion at the surface and prograde motion at depth, the speed slightly below that of shear waves, and when the waves are dispersive."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
 ---
 
-The record of a distant shallow earthquake usually begins with two modest arrivals, the P and S waves that have crossed the Earth's interior. Then, minutes later, comes the largest part: a long train of slow oscillations. These waves have not travelled through the interior. They have crept along the surface, and that is why they are still large: they spread over a line, not over a volume.
+The record of a distant shallow earthquake usually begins with two modest arrivals, the P and S waves that have crossed the Earth's interior. Then, minutes later, comes the largest part: a long train of slow oscillations. These waves have not travelled through the interior. They have crept along the surface, and that is why they are still large: their energy spreads along a surface, not through a volume.
 
 A free surface can hold a wave because the material there has nothing above it to push against. **Rayleigh waves** need only the surface itself; the ground moves in vertical ellipses. **Love waves** need a softer layer on top of a stiffer medium; the ground moves horizontally, across the direction of travel, and the wave is trapped in the layer as light is in an optical fibre.
 
@@ -105,13 +111,13 @@ This **Love equation** contains $kH$, so $c$ depends on the frequency: the waves
 | $60$ | $4.34$ | $4.06$ | $738$ |
 | $100$ | $4.44$ | $4.33$ | $692$ |
 
-A short shock at the source becomes a train more than three minutes long, with the slow oscillations first. Read backwards, the record gives $U$ at each period, and from it the thickness and stiffness of the crust.
+A short shock at the source becomes a train more than three minutes long, with the slow oscillations first. Read backwards, the record gives $U$ at each period, and these values constrain the thickness and stiffness of the crust.
 
 ## Checks
 
 - **Dimensions.** The Rayleigh equation contains only ratios of speeds; $\kappa H$ is a pure number.
 - **No layer.** If $\mu_1=\mu_2$ and $v_1=v_2$, the interval $v_1<c<v_2$ is empty: no Love wave.
-- **Spreading.** The energy from a point source crosses circles of length $2\pi r$, so the amplitude falls as $r^{-1/2}$, against $r^{-1}$ for body waves in a uniform medium. At $r=100$ times a reference distance that is $1/10$ against $1/100$. Absorption and the Earth's curvature are ignored.
+- **Spreading.** The energy from a point source crosses circles of length $2\pi r$, so the amplitude falls as $r^{-1/2}$, against $r^{-1}$ for body waves in a uniform medium. At $r=100$ times a reference distance that is $1/10$ against $1/100$. Absorption, dispersion (which lengthens the train and lowers it further) and the Earth's curvature are ignored.
 
 ## Common mistakes and limits
 

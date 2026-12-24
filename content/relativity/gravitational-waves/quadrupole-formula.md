@@ -121,7 +121,7 @@ $$
 \dot f = \frac{96}{5}\pi^{8/3}\left(\frac{G\mathcal M}{c^3}\right)^{5/3}f^{11/3},\qquad \mathcal M = \mu^{3/5}M^{2/5} .
 $$
 
-Only the combination $\mathcal M$, the **chirp mass**, enters. An observer who measures $f$ and $\dot f$ can weigh the pair. An observer on the axis of the orbit sees both polarizations with amplitude
+Only the combination $\mathcal M$, the **chirp mass**, enters. An observer who measures $f$ and $\dot f$ obtains this mass directly from the signal. An observer on the axis of the orbit sees both polarizations with amplitude
 
 $$
 h = \frac{4G\mu\omega^2a^2}{c^4r} = \frac{4(G\mathcal M)^{5/3}(\pi f)^{2/3}}{c^4r} .
@@ -143,14 +143,14 @@ $$
 
 so $\dot P_b = -2.40\times10^{-12}$, or $-76\unit{\mu s}$ a year. More than thirty years of timing give, after correction for the motion of the system in the Galaxy, $(-2.398\pm0.004)\times10^{-12}$. The ratio to the prediction is $0.998\pm0.002$.
 
-**GW150914.** The first signal detected directly, in September 2015, came from black holes of about $36$ and $29$ solar masses, so $\mathcal M = 28$. The expansion of the universe, with redshift $0.09$, makes it appear $9\%$ larger, $31$. The formulas give $t_\text{merge} = 0.16\unit{s}$ from $f = 35\unit{Hz}$, and at $410\unit{Mpc}$ a strain of $1.5\times10^{-21}$ at $75\unit{Hz}$, seen along the axis. The measured peak was $1.0\times10^{-21}$. The order of magnitude is right, although at the end the bodies move at about half the speed of light and the formula is being used beyond its range.
+**GW150914.** The first signal detected directly, in September 2015, came from black holes of about $36$ and $29$ solar masses, so $\mathcal M = 28$. The expansion of the universe, with redshift $0.09$, makes it appear $9\%$ larger, $31$. The formulas give $t_\text{merge} = 0.16\unit{s}$ from $f = 35\unit{Hz}$, and at $410\unit{Mpc}$ a strain of $1.5\times10^{-21}$ at $75\unit{Hz}$, seen along the axis. The peak recorded, at about $150\unit{Hz}$, was $1.0\times10^{-21}$, where the formula gives $2.5\times10^{-21}$. Part of the difference is geometry: neither the orbit nor the detectors need face the line of sight. The order of magnitude is right, although at the end the bodies move at about half the speed of light and the formula is being used beyond its range.
 
 ## Checks and limiting cases
 
 - **Dimensions.** $\dddot Q$ is in $\mathrm{kg\,m^2/s^3} = \mathrm{W}$ and $G/c^5$ in $\mathrm{W^{-1}}$, so $P$ is in watts.
 - **Spheres.** For any spherical motion $Q_{ij} = 0$, and $P = 0$.
 - **Test mass.** For $\mu\to0$ the power vanishes as $\mu^2$, and the orbit no longer decays.
-- **A natural scale.** With $v = \omega a$, $P = \frac{32}5\left(\frac\mu M\right)^2\left(\frac vc\right)^{10}\frac{c^5}{G}$, where $c^5/G = 3.6\times10^{52}\unit{W}$. The tenth power explains why only compact, fast binaries matter.
+- **A natural scale.** With $v = \omega a$, $P = \frac{32}5\left(\frac\mu M\right)^2\left(\frac vc\right)^{10}\frac{c^5}{G}$, where $c^5/G = 3.6\times10^{52}\unit{W}$. The tenth power explains why the strong sources are compact, fast binaries.
 
 ## Common mistakes and limits
 

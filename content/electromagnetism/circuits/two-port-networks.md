@@ -6,6 +6,12 @@ prerequisites:
 - electromagnetism/circuits/network-theorems
 tags: [electromagnetism, circuits, two-port-network, impedance-matrix, transmission-matrix, reciprocity]
 aliases: [quadripoli, reti due porte, doppi bipoli]
+references:
+- title: Two-port network
+  author: Wikipedia contributors
+  url: https://en.wikipedia.org/wiki/Two-port_network
+  license: CC-BY-SA-4.0
+  note: Checked the port condition, reciprocity and symmetry in the z, h and chain parameters, the conversion from z to chain parameters, and the warning on interconnections.
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -113,7 +119,7 @@ $$
 AD - BC = \frac{z_{11}z_{22} - (z_{11}z_{22} - z_{12}z_{21})}{z_{21}^2} = \frac{z_{12}}{z_{21}}
 $$
 
-so a reciprocal box has $AD - BC = 1$, and only three of its parameters are independent. Both bricks satisfy this, and determinants multiply along a chain. If the box is also **symmetric**, the same from both ends, then $z_{11} = z_{22}$, or $A = D$, and two parameters are left. The transistor above has $z_{12}\ne z_{21}$: it passes signals one way, as an amplifier should.
+so a reciprocal box has $AD - BC = 1$, and only three of its parameters are independent. Both bricks satisfy this, and determinants multiply along a chain. If the box is also **symmetric**, the same from both ends, then $z_{11} = z_{22}$, or $A = D$, and two parameters are left. In hybrid parameters, solving for the voltages gives $z_{12} = h_{12}/h_{22}$ and $z_{21} = -h_{21}/h_{22}$, so reciprocity reads $h_{12} = -h_{21}$. The transistor above, with $h_{21} = 150$ and $h_{12}\approx0$, is far from it: it passes signals almost only one way, as an amplifier should.
 
 ## Worked example: an attenuator
 
@@ -153,7 +159,7 @@ Squaring the ratio of one section would give $(1 + iu)^2$. The extra $iu$ is the
 
 - **Forgetting the direction of $I_2$.** It enters the box for $\mathbf Z$, $\mathbf Y$ and $\mathbf h$, and leaves it in the chain matrix as used here. Other texts may choose differently.
 - **Multiplying voltage gains.** This is right only if the second box draws negligible current, or if each gain was computed with the next box connected.
-- **Inverting single elements.** $y_{11}$ is not $1/z_{11}$. One is measured with the other port shorted, the other with it open.
+- **Inverting single elements.** In general $y_{11}$ is not $1/z_{11}$. One is measured with the other port shorted, the other with it open.
 - **Assuming that ports stay ports.** Interconnecting boxes in other ways, for example with inputs in series, can make the currents at the two terminals of a port differ. Then adding the matrices gives a wrong result.
 - **Using small-signal parameters for large signals.** Those of a transistor hold near one working point.
 - **Applying reciprocity to everything.** Besides controlled sources, some devices with magnetized materials violate it.

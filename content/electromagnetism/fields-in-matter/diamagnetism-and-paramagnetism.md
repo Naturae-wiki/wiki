@@ -6,6 +6,12 @@ prerequisites:
 - electromagnetism/fields-in-matter/h-field
 tags: [electromagnetism, fields-in-matter, diamagnetism, paramagnetism, magnetic-susceptibility, curie-law]
 aliases: [diamagnetismo e paramagnetismo, legge di Curie, funzione di Langevin]
+references:
+  - title: "Physics and measurements of magnetic materials"
+    author: "S. Sgobba"
+    url: https://arxiv.org/abs/1103.1069
+    license: CC-BY-3.0
+    note: "Checked the sign and origin of the two responses, that every atom has a diamagnetic part, and that nitrogen is diamagnetic and oxygen paramagnetic."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

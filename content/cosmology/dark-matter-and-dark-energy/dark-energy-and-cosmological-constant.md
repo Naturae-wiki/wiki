@@ -5,6 +5,22 @@ summary: The unknown component driving cosmic acceleration, modeled by a cosmolo
 prerequisites: [cosmology/dark-matter-and-dark-energy/accelerating-expansion]
 tags: [cosmology, dark-energy, cosmological-constant, vacuum-energy, equation-of-state, quintessence]
 aliases: [energia oscura, costante cosmologica]
+references:
+  - title: "DESI DR2 Results II: Measurements of Baryon Acoustic Oscillations and Cosmological Constraints"
+    author: DESI Collaboration
+    url: https://arxiv.org/abs/2503.14738
+    license: CC-BY-4.0
+    note: "Abstract: preference for varying dark energy 3.1 sigma with the CMB, 2.8 to 4.2 sigma with supernovae."
+  - title: "The Dark Energy Survey Supernova Program: A Reanalysis Of Cosmology Results"
+    author: Popovic et al.
+    url: https://arxiv.org/abs/2511.07517
+    license: CC-BY-SA-4.0
+    note: "Abstract: recalibrated sample, w0 = -0.803 +/- 0.054, wa = -0.72 +/- 0.21, significance 3.2 sigma instead of 4.2."
+  - title: "DESI DR2 Results IV: Alcock-Paczynski Measurements from the Lyman Alpha Forest and Cosmological Constraints"
+    author: DESI Collaboration
+    url: https://arxiv.org/abs/2607.27410
+    license: CC-BY-4.0
+    note: "Abstract: varying dark energy preferred at 2.7 sigma with the CMB, 3.2 sigma with supernovae added; effective redshift 2.33."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -16,19 +32,19 @@ The general name is **dark energy**. The simplest version is the **cosmological 
 
 ## The cosmological constant
 
-Conventions: metric signature $(+,-,-,-)$, coordinate $x^0 = ct$. With $G_{\mu\nu}$ the Einstein tensor, which measures curvature, and $T_{\mu\nu}$ the energy-momentum tensor of matter, the field equations with a cosmological term are
+Conventions: metric signature $(-,+,+,+)$, coordinate $x^0 = ct$. With $G_{\mu\nu}$ the Einstein tensor, which measures curvature, and $T_{\mu\nu}$ the energy-momentum tensor of matter, the field equations with a cosmological term are
 
 $$
-G_{\mu\nu} - \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4}\,T_{\mu\nu},
+G_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4}\,T_{\mu\nu},
 $$
 
-where $\Lambda$ is a constant in $\mathrm{m^{-2}}$. Now move the term to the right, and compare it with the tensor of a uniform fluid of mass density $\rho$, pressure $p$ and four-velocity $u_\mu$ (with $u_\mu u^\mu = c^2$):
+where $\Lambda$ is a constant in $\mathrm{m^{-2}}$. Now move the term to the right, and compare it with the tensor of a uniform fluid of mass density $\rho$, pressure $p$ and four-velocity $U_\mu$ (with $U_\mu U^\mu = -c^2$):
 
 $$
-T_{\mu\nu} = \left(\rho + \frac{p}{c^2}\right)u_\mu u_\nu - p\,g_{\mu\nu} .
+T_{\mu\nu} = \left(\rho + \frac{p}{c^2}\right)U_\mu U_\nu + p\,g_{\mu\nu} .
 $$
 
-The term $\Lambda g_{\mu\nu}$ equals $8\pi G/c^4$ times such a tensor if the part with $u_\mu$ vanishes and $-p = \Lambda c^4/8\pi G$. So
+On the right the term is $-\Lambda g_{\mu\nu}$. It equals $8\pi G/c^4$ times such a tensor if the part with $U_\mu$ vanishes, that is $\rho = -p/c^2$, and if $p = -\Lambda c^4/8\pi G$. So
 
 $$
 \boxed{\;\rho_\Lambda = \frac{\Lambda c^2}{8\pi G},\qquad p_\Lambda = -\rho_\Lambda c^2\;}
@@ -99,19 +115,19 @@ For $V \ge 0$, $w$ lies between $-1$ and $1$. It is close to $-1$ when the field
 
 **Changed gravity.** Acceleration might also mean that general relativity fails at the largest distances. Models of this kind usually also change the growth of structure. They are tested by comparing growth with expansion.
 
-![(a) Density of dark energy divided by its present value against redshift. It is constant for w = -1 (thick), grows slowly into the past for constant w = -0.9 (dashed), and rises and then falls for the varying form with present value -0.838 and slope parameter -0.62 (dotted). The thin curve is the density of matter in units of the present dark energy density. (b) Change of comoving distance relative to w = -1, with the same matter density and expansion rate today. The differences are one or two per cent.](../../../figures/cosmology/dark-matter-and-dark-energy/dark-energy-density-and-distances.svg)
+![(a) Density of dark energy divided by its present value against redshift. It is constant for w = -1 (thick), grows slowly into the past for constant w = -0.9 (dashed), and rises and then falls for the varying form with present value -0.803 and slope parameter -0.72 (dotted), fitted to data in 2025. The thin curve is the density of matter in units of the present dark energy density. (b) Change of comoving distance relative to w = -1, with the same matter density and expansion rate today. The differences are one or two per cent.](../../../figures/cosmology/dark-matter-and-dark-energy/dark-energy-density-and-distances.svg)
 
 ## Worked example: what must be measured
 
-Suppose $w = -0.9$ instead of $-1$, with $H_0$ and $\Omega_m = 0.31$ unchanged. At redshift 1, $a = \frac12$, the density of dark energy would be higher by $2^{0.3} = 1.23$. Dark energy was then only a fifth of the total, so $H$ changes little, and the comoving distance decreases by $2.0\%$. The change in the brightness of a supernova is twice that, $4\%$ or $0.04$ magnitudes. A single supernova scatters by about $0.15$ magnitudes. Hundreds are needed, and the calibration must be better than a few hundredths of a magnitude between near and far samples. This is why claims about $w$ depend so much on systematic errors.
+Suppose $w = -0.9$ instead of $-1$, with $H_0$ and $\Omega_m = 0.31$ unchanged. At redshift 1, $a = \frac12$, the density of dark energy would be higher by $2^{0.3} = 1.23$. Dark energy was then only about a quarter of the total, so $H$ changes little, and the comoving distance decreases by $2.0\%$. The change in the brightness of a supernova is twice that, $4\%$ or $0.04$ magnitudes. A single supernova scatters by about $0.15$ magnitudes. Hundreds are needed for a clear result, and the calibration between near and far samples must be good to about a hundredth of a magnitude. This is why claims about $w$ depend so much on systematic errors.
 
 ## What the data say
 
-Assuming a constant $w$, combinations of the microwave background, supernovae and galaxy clustering have given values close to $-1$, with uncertainties of a few per cent.
+Assuming a constant $w$, combinations of the microwave background, supernovae and galaxy clustering have given values close to $-1$, with uncertainties of a few per cent: $-0.981 \pm 0.022$ in an analysis led by the Dark Energy Survey in January 2026.
 
-Allowing $w$ to vary has given a more interesting result. In March 2025 the DESI collaboration published distances from the clustering of millions of galaxies and quasars. Combined with the microwave background and supernovae, they fit better with $w_0 > -1$ and $w_a < 0$. The preference over a constant $\Lambda$ was $2.8$, $3.8$ or $4.2$ standard deviations, depending on which of three supernova collections was used. In late 2025 the Dark Energy Survey recalibrated its supernovae, the collection with the strongest signal, and its value fell to roughly $3$.
+Allowing $w$ to vary has given a more interesting result. In March 2025 the DESI collaboration published distances from the clustering of millions of galaxies and quasars. Combined with the microwave background and supernovae, they fit better with $w_0 > -1$ and $w_a < 0$. The preference over a constant $\Lambda$ was $2.8$, $3.8$ or $4.2$ standard deviations, depending on which of three supernova collections was used. In November 2025 the Dark Energy Survey recalibrated its supernovae, the collection with the strongest signal. Its value fell from $4.2$ to $3.2$, with $w_0 = -0.803 \pm 0.054$ and $w_a = -0.72 \pm 0.21$. In July 2026 DESI added a new measurement from hydrogen absorption at redshift $2.3$ and found $2.7$ standard deviations with the microwave background alone, and $3.2$ with supernovae.
 
-At the end of 2026 this is a hint, not a discovery. The significance depends on the data chosen, and the fitted curve passes through $w = -1$ at redshift near $0.4$, which simple quintessence cannot do. New data from DESI, the Euclid satellite and the Rubin Observatory should decide.
+At the end of 2026 this is a hint, not a discovery. It appears only when different kinds of data are combined, each with its own systematic errors, and the fitted curve passes through $w = -1$ at a redshift a little below $0.4$, which simple quintessence cannot do. More data are coming from DESI, the Euclid satellite, whose first products for cosmological analysis are planned for June 2027, and the Rubin Observatory.
 
 ## The future
 
@@ -129,7 +145,7 @@ With a true cosmological constant, matter thins out and $H$ tends to $H_0\sqrt{\
 - **Using dark energy and cosmological constant as synonyms.** The second is one model of the first.
 - **Quoting "120 orders of magnitude" as a failed prediction.** It is an estimate that depends on an assumed cut-off.
 - **Looking for lost energy.** The energy in an expanding volume of vacuum grows. In general relativity an expanding universe has no conserved total energy, only the local law used above.
-- **Mixing sign conventions.** With signature $(-,+,+,+)$ the term is written $+\Lambda g_{\mu\nu}$. The physics is the same.
+- **Mixing sign conventions.** With signature $(+,-,-,-)$ the term is written $-\Lambda g_{\mu\nu}$. The physics is the same.
 
 ## Connections
 

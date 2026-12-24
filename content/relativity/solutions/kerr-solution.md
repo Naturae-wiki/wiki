@@ -5,6 +5,12 @@ summary: The spacetime of a rotating black hole, with ergosphere and frame dragg
 prerequisites: [relativity/solutions/event-horizons]
 tags: [general-relativity, black-holes, exact-solutions, rotation, frame-dragging, ergosphere]
 aliases: [soluzione di Kerr, metrica di Kerr, buco nero rotante]
+references:
+  - title: Kerr metric
+    author: Wikipedia contributors
+    url: https://en.wikipedia.org/wiki/Kerr_metric
+    license: CC-BY-SA-4.0
+    note: Checked the discovery by Kerr in 1963, the ergosphere touching the horizon at the poles, the lack of a known exact stellar interior and the unstable interior.
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -82,7 +88,7 @@ $$
 r_\text E(\theta) = \frac{r_\text s}2+\sqrt{\frac{r_\text s^2}4-a^2\cos^2\theta} .
 $$
 
-Below $r_\text E$, $g_{tt}>0$ and both $\Omega_+$ and $\Omega_-$ are positive. Everything must turn with the hole, light included. This is not a horizon: one can still leave.
+Between the horizon, found next, and $r_\text E$, $g_{tt}>0$ and both $\Omega_+$ and $\Omega_-$ are positive. Everything must turn with the hole, light included. This is not a horizon: one can still leave.
 
 **The horizons.** When $\Delta = 0$ the two roots merge, and for $\Delta<0$ there are none: no body stays at fixed $r$. The zeros of $\Delta$ are
 

@@ -5,12 +5,23 @@ summary: Quantum fluctuations stretched to cosmic scales that seed density pertu
 prerequisites: [cosmology/inflation/slow-roll-inflation]
 tags: [cosmology, inflation, quantum-fluctuations, spectral-index, tensor-to-scalar-ratio, primordial-gravitational-waves]
 aliases: [perturbazioni primordiali, fluttuazioni primordiali]
+references:
+  - title: "The Atacama Cosmology Telescope: DR6 Power Spectra, Likelihoods and LCDM Parameters"
+    author: Louis et al.
+    url: https://arxiv.org/abs/2503.14452
+    license: CC-BY-4.0
+    note: "Abstract: spectral index 0.974 +/- 0.003 from ACT, Planck, CMB lensing and DESI DR1 distances."
+  - title: "Lambda-CDM model"
+    author: Wikipedia contributors
+    url: https://en.wikipedia.org/wiki/Lambda-CDM_model
+    license: CC-BY-SA-4.0
+    note: "Planck 2018 spectral index, 0.965 +/- 0.004."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
 ---
 
-A perfectly uniform inflaton would leave a perfectly uniform universe, with no galaxies in it. Quantum mechanics does not allow this. A field cannot be exactly uniform any more than a pendulum can hang exactly still: each of its modes has a zero-point motion. Normally these fluctuations are tiny, short-lived and confined to small scales. During inflation they are stretched. A ripple smaller than an atomic nucleus grows in wavelength until it exceeds the distance over which anything can act coherently, the Hubble radius $c/H$. From then on it cannot oscillate and is left as a frozen pattern.
+A perfectly uniform inflaton would leave a perfectly uniform universe, with no galaxies in it. Quantum mechanics does not allow this. A field cannot be exactly uniform any more than a pendulum can hang exactly still: each of its modes has a zero-point motion. Normally these fluctuations are tiny, short-lived and confined to small scales. During inflation they are stretched. A ripple that begins much shorter than the Hubble radius $c/H$, roughly the distance over which anything can act coherently while the universe expands appreciably, grows in wavelength until it exceeds it. (During inflation this radius may have been as small as $10^{-30}\unit m$.) From then on it cannot oscillate and is left as a frozen pattern.
 
 Where the pattern sets the field back along its slope, inflation ends a little later. Where it pushes the field ahead, inflation ends a little earlier. After inflation these delays have become differences in density, the seeds of all later structure. The same stretching acts on the gravitational field and leaves a background of gravitational waves. This page derives the size of both effects for a single slowly rolling field.
 
@@ -66,7 +77,7 @@ $$
 
 Since $k|\tau| = k/(aH)$, the second term is $\left(k/aH\right)^2$. Inside the horizon it dominates and the fluctuation falls as $1/a$, like any wave that loses energy to expansion. Outside it vanishes, and a constant remains: $\delta\phi \approx H/2\pi$, whatever $k$ is. The left panel shows three modes. They leave the horizon at different times and freeze at the same height.
 
-![(a) Mean square fluctuation of a massless field per logarithmic interval of wavenumber, for wavenumbers k, 7.4 k and 55 k, in a space expanding at constant H. Dots mark horizon exit. Each falls while inside the horizon and then freezes at the same value. (b) Spectral index and tensor-to-scalar ratio predicted for three potentials, 50 (open) and 60 (filled) e-folds before the end of inflation. The shaded area satisfies both limits used in the text, and only the plateau model enters it.](../../../figures/cosmology/inflation/quantum-fluctuations-freeze-and-ns-r-plane.svg)
+![(a) Mean square fluctuation of a massless field per logarithmic interval of wavenumber, for wavenumbers k, 7.4 k and 55 k, in a space expanding at constant H. Dots mark horizon exit. Each falls while inside the horizon and then freezes at the same value. (b) Spectral index and tensor-to-scalar ratio predicted for three potentials, 50 (open) and 60 (filled) e-folds before the end of inflation. The shaded area is within two standard errors of the Planck spectral index, 0.957 to 0.973, and below the limit 0.036 on the ratio. Of the three, only the plateau model enters it.](../../../figures/cosmology/inflation/quantum-fluctuations-freeze-and-ns-r-plane.svg)
 
 ## From field to curvature
 
@@ -138,10 +149,10 @@ A limit $r < 0.036$ means $H < 4.7\times10^{13}\unit{GeV}$ and $V^{1/4} < 1.4\ti
 
 Four predictions can be compared with data, mostly those of the cosmic microwave background.
 
-- **Nearly scale-invariant.** The Planck analysis published in 2018 gives $n_s = 0.965 \pm 0.004$ within the standard cosmological model: close to 1, and different from it. Combinations with newer data have given somewhat higher values, above $0.97$ in a 2025 analysis including the Atacama Cosmology Telescope, so the ranking of models near the edge is not settled.
-- **Adiabatic.** One field produces one kind of perturbation, in which all components vary together. No other kind has been detected.
-- **Nearly Gaussian.** Independent oscillators in their ground states have Gaussian amplitudes. No deviation has been found.
-- **Gravitational waves.** They would leave a swirling pattern in the polarisation of the background radiation. None has been identified as of 2026. The BICEP/Keck result of 2021 is $r < 0.036$ at $95\%$ confidence. With the limits in the right panel, the quadratic and linear potentials are excluded, and a plateau survives.
+- **Nearly scale-invariant.** The Planck analysis published in 2018 gives $n_s = 0.965 \pm 0.004$ within the standard cosmological model: close to 1, and different from it. In 2025 an analysis that added the Atacama Cosmology Telescope, lensing of the background radiation and the galaxy distances of the DESI survey gave a higher value, $0.974 \pm 0.003$. A shift of this size matters when plateau models are compared, so their ranking is not settled.
+- **Adiabatic.** One field produces one kind of perturbation, in which all components vary together. No other kind has been detected so far.
+- **Nearly Gaussian.** Independent oscillators in their ground states have Gaussian amplitudes. No primordial deviation has been found.
+- **Gravitational waves.** They would leave a swirling pattern in the polarisation of the background radiation. None has been identified as of 2026. The BICEP/Keck result of 2021, which includes data taken up to 2018, is $r < 0.036$ at $95\%$ confidence, and the collaboration was still preparing its next result, with data up to 2024, in August 2026. This limit excludes the quadratic and linear potentials in the right panel, and leaves the plateau.
 
 These successes support inflation without proving it. Other mechanisms can give similar scalar perturbations, and many potentials fit.
 

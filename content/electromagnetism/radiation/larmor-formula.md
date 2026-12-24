@@ -7,6 +7,12 @@ prerequisites:
 - electromagnetism/radiation/retarded-potentials
 tags: [electromagnetism, radiation, larmor-formula, accelerated-charge, radiated-power]
 aliases: [formula di Larmor, potenza irraggiata da una carica accelerata]
+references:
+  - title: "High-Intensity Synchrotron Radiation Effects"
+    author: "Y. Suetsugu"
+    url: https://arxiv.org/abs/1608.02462
+    license: CC-BY-4.0
+    note: "Checked the relativistic power on a circular path, which reduces to the Larmor formula at low speed, and the narrow forward beam."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

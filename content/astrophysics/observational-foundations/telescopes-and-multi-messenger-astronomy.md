@@ -10,7 +10,7 @@ generated_by: claude-opus-5-6
 reviews: []
 ---
 
-People often think that a telescope is there to magnify. Its two real tasks are others: to *collect* light, because the sources are faint, and to *separate* directions, because they are small on the sky. For more than three centuries after Galileo this meant visible light. Then radio dishes, satellites for X-rays and gamma rays, and infrared cameras opened the rest of the spectrum. Today some instruments register no light at all. They catch neutrinos, fast nuclei, or tremors of space itself. Each messenger leaves the source from a different place and tells a different part of the story. Using them together is **multi-messenger astronomy**.
+People often think that a telescope is there to magnify. Its two real tasks are others: to *collect* light, because the sources are faint, and to *separate* directions, because they are small on the sky. For more than three centuries after Galileo this meant almost entirely visible light. Then radio dishes, satellites for X-rays and gamma rays, and infrared cameras opened the rest of the spectrum. Today some instruments register no light at all. They catch neutrinos, fast nuclei, or tremors of space itself. Each messenger leaves the source from a different place and tells a different part of the story. Using them together is **multi-messenger astronomy**.
 
 ## Collecting light
 
@@ -24,7 +24,7 @@ $$
 \frac{\text{signal}}{\text{noise}} = \frac{S\sqrt t}{\sqrt{S+B}}\quad\Longrightarrow\quad t = \left(\frac{\text{signal}}{\text{noise}}\right)^2\frac{S+B}{S^2} .
 $$
 
-**Example.** In the visual band a star of magnitude $0$ sends about $8.8\times10^9$ photons per second through each square metre. A star of magnitude $25$ is $10^{10}$ times fainter. An $8\unit m$ mirror ($50\unit{m^2}$) with 30 percent of the light finally detected gives $S = 13$ per second. Let the dark sky have magnitude $21.5$ per square arcsecond, and let the blurred star cover half a square arcsecond: $B = 170$ per second, much more than the star. A signal ten times the noise then takes $t = 100\times181/13.3^2\approx100\unit s$. Because $B\gg S$, a star ten times fainter needs a hundred times longer.
+**Example.** In the visual band a star of magnitude $0$ sends about $8.8\times10^9$ photons per second through each square metre. A star of magnitude $25$ is $10^{10}$ times fainter. An $8\unit m$ mirror ($50\unit{m^2}$) with 30 percent of the light finally detected gives $S = 13$ per second. Let the dark sky have magnitude $21.5$ per square arcsecond, and let the blurred star cover half a square arcsecond: $B = 170$ per second, much more than the star. A signal ten times the noise then takes $t = 100\times180/13.3^2\approx100\unit s$. Because $B\gg S$, a star ten times fainter needs a hundred times longer.
 
 ## Separating directions
 
@@ -58,7 +58,7 @@ The air passes visible light, parts of the near infrared, and radio waves betwee
 
 X-rays would enter an ordinary mirror instead of being reflected. They are reflected only when they almost skim along the surface. At infrared wavelengths a warm telescope glows itself, so it must be cold: the James Webb telescope hides behind a sunshield.
 
-**Detectors.** In a silicon chip (CCD or CMOS) a photon frees an electron, and the charge in each pixel is counted. Good chips register up to about 90 percent of the photons, a photographic plate a few percent at most. In the infrared, semiconductors with a smaller energy gap serve. In X-rays one photon frees many electrons, in proportion to its energy, so the camera is a [spectrograph](astronomical-spectroscopy.md) at the same time.
+**Detectors.** In a silicon chip (CCD or CMOS) a photon frees an electron, and the charge in each pixel is counted. Good chips register about 90 percent of the photons at the best wavelengths, a photographic plate a few percent at most. In the infrared, semiconductors with a smaller energy gap serve. In X-rays one photon frees many electrons, in proportion to its energy, so the camera is a [spectrograph](astronomical-spectroscopy.md) at the same time.
 
 ## Messengers without light
 
@@ -86,7 +86,7 @@ where $\theta$ is the angle between the source and the line joining the detector
 
 - **SN 1987A.** On 23 February 1987 three detectors registered about two dozen neutrinos within 13 seconds, two to three hours before the light of a supernova was seen in the Large Magellanic Cloud. The neutrinos came from the collapsing core; the light had to wait for the shock to reach the surface.
 - **GW170817.** On 17 August 2017 LIGO and Virgo recorded two merging neutron stars about $40\unit{Mpc}$ away. A short burst of gamma rays followed $1.7\unit s$ later, and within half a day telescopes found a new point of light in a galaxy, whose spectrum showed freshly made heavy elements. The waves gave the masses and the distance, the gamma rays the jet, the light the chemistry. The journey lasted 130 million years, $4\times10^{15}\unit s$. So light and gravitational waves have the same speed to within a few parts in $10^{15}$, allowing for an unknown delay of some seconds at the source.
-- **TXS 0506+056.** In September 2017 IceCube caught an energetic neutrino and sent out an alert. Its direction agreed with a blazar that was flaring in gamma rays. The chance of a coincidence was small but not negligible, about three standard deviations, so this is strong evidence rather than proof.
+- **TXS 0506+056.** On 22 September 2017 IceCube caught a neutrino of about $290\unit{TeV}$ and sent out an alert. Its direction agreed with a blazar that was flaring in gamma rays. The chance of a coincidence was small but not negligible, about three standard deviations, so this is strong evidence rather than proof.
 
 Such work depends on speed. Automatic alerts now reach observatories within minutes or less.
 

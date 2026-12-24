@@ -6,6 +6,12 @@ prerequisites:
 - electromagnetism/circuits/phasors
 tags: [electromagnetism, circuits, impedance, reactance, admittance, alternating-current]
 aliases: [impedenza, impedenza elettrica, reattanza]
+references:
+  - title: "RF engineering basic concepts: the Smith chart"
+    author: "F. Caspers"
+    url: https://arxiv.org/abs/1201.4068
+    license: CC-BY-3.0
+    note: "Checked impedance as resistance plus j times reactance, positive for inductive and negative for capacitive, and the use of admittance for parallel elements."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

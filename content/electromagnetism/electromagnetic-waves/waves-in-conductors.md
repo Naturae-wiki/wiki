@@ -5,6 +5,12 @@ summary: Attenuation and skin depth of electromagnetic waves in conducting media
 prerequisites: [electromagnetism/electromagnetic-waves/plane-waves, electromagnetism/electric-current/ohms-law]
 tags: [electromagnetism, electromagnetic-waves, skin-depth, skin-effect, conductors, attenuation]
 aliases: [onde elettromagnetiche nei conduttori, profondità di penetrazione, effetto pelle]
+references:
+  - title: "RF Cavity Design"
+    author: "E. Jensen"
+    url: https://arxiv.org/abs/1601.05230
+    license: CC-BY-4.0
+    note: "Checked the surface resistance, its link with skin depth and conductivity, and its value for copper (about 8 milliohm at 1 GHz)."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

@@ -5,6 +5,12 @@ summary: "Materials that combine elastic and viscous response, modeled by Maxwel
 prerequisites: [continuum-mechanics/stress-and-constitutive-laws/elastic-moduli]
 tags: [continuum-mechanics, viscoelasticity, creep, stress-relaxation, maxwell-model, polymers]
 aliases: [viscoelasticità, modello di Maxwell, modello di Kelvin-Voigt]
+references:
+  - title: "Viscoelasticity"
+    author: "Wikipedia contributors"
+    url: "https://en.wikipedia.org/wiki/Viscoelasticity"
+    license: "CC-BY-SA-4.0"
+    note: "Checked the strengths and failures of the Maxwell, Kelvin-Voigt and standard linear models in creep and relaxation, and the examples of viscoelastic materials."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -69,7 +75,7 @@ $$
 \gamma(t)=\frac{\sigma_0}{G}\left(1-e^{-t/t_K}\right),\qquad t_K=\frac{\eta}{G} .
 $$
 
-The elastic strain is reached, but late; after unloading it disappears with the same delay. This is a *solid* with internal friction. Its relaxation is unphysical, though: a sudden strain needs an infinite stress for an instant, and after it the stress is $G\gamma_0$ for ever. Each two-element model fails at one of the two experiments.
+The elastic strain is reached, but late; after unloading it disappears with the same delay. This is a *solid* with internal friction. Its relaxation is unphysical, though: a sudden strain needs an infinite stress for an instant, and after it the stress is $G\gamma_0$ for ever. Neither two-element model describes a real solid in both experiments: Maxwell's flows without end in creep, and Kelvin-Voigt's cannot take a sudden strain.
 
 ## Three elements: the standard linear solid
 

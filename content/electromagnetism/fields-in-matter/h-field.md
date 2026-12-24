@@ -7,6 +7,12 @@ prerequisites:
 - electromagnetism/magnetostatics/amperes-law
 tags: [electromagnetism, fields-in-matter, h-field, free-current, amperes-law, boundary-conditions]
 aliases: [campo magnetizzante, campo H, intensità del campo magnetico]
+references:
+  - title: "Physics and measurements of magnetic materials"
+    author: "S. Sgobba"
+    url: https://arxiv.org/abs/1103.1069
+    license: CC-BY-3.0
+    note: "Checked the definitions and units of H, M, susceptibility and permeability, and that the permeability of iron depends on field and history."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

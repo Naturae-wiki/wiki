@@ -56,9 +56,9 @@ YC = 262
 out.append(text(XC, 194, "From above, near the surface"))
 for psi in (-54, -36, -20, -7, 7, 20, 36, 54):
     pts = []
-    for i in range(-12, 13):
-        x, y = i * 10, psi
-        for _ in range(60):          # solve y = psi / (1 - A^2 / r^2) by damped iteration
+    for i in range(-30, 31):
+        x, y = i * 4, psi
+        for _ in range(300):         # solve y = psi / (1 - A^2 / r^2) by damped iteration
             y = .5 * y + .5 * (psi + y * A * A / (x * x + y * y))
         pts.append(f"{XC + x:.0f},{YC - y:.1f}")
     out.append(f'<polyline points="{" ".join(pts)}" stroke="{BLUE}" stroke-width="1.2"/>')

@@ -51,7 +51,7 @@ def sample(f, top):
     return [(U(r), V(f(r))) for r in grid if f(r) <= top]
 
 
-al = range(0, 43)
+al = range(0, 37)
 o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" '
      f'font-family="DejaVu Sans, Verdana, sans-serif" font-size="13" fill="{INK}">',
      f'<path fill="none" stroke="{INK}" d="M62 45V285M62 165H310'

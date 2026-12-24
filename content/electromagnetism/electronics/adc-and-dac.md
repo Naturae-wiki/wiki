@@ -7,6 +7,12 @@ prerequisites:
 - electromagnetism/electronics/digital-electronics
 tags: [electromagnetism, electronics, analog-to-digital-converter, digital-to-analog-converter, quantization, sampling]
 aliases: [convertitori analogico-digitali e digitale-analogici, convertitore A/D, convertitore D/A]
+references:
+- title: Analog-to-digital converter
+  author: Wikipedia contributors
+  url: https://en.wikipedia.org/wiki/Analog-to-digital_converter
+  license: CC-BY-SA-4.0
+  note: Checked the principles of flash, successive-approximation, dual-slope and sigma-delta converters, oversampling, dither, and the dependence of the jitter error on frequency.
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -66,7 +72,7 @@ $$
 
 $R$ and $C$ drop out, and so does the clock frequency, since both times are counted with the same clock. If $V_\text{in}$ varies, its *average* over $T_1$ is measured. With $T_1 = 20\unit{ms}$, a disturbance at $50\unit{Hz}$ averages to zero. The method is slow and accurate, and suits a digital voltmeter.
 
-**Sigma-delta.** An integrator accumulates the difference between the input and a feedback voltage, which a comparator switches between two values so as to push the integrator back towards zero. If the output of the integrator stays bounded, the mean difference over a time $T$ tends to zero as $1/T$. So the *average* of the two-valued output equals the input, and a digital filter extracts it. One coarse decision taken very often replaces a fine one taken rarely.
+**Sigma-delta.** An integrator accumulates the difference between the input and a feedback voltage, which a comparator switches between two values so as to push the integrator back towards zero. If the output of the integrator stays bounded, the mean difference over a time $T$ tends to zero as $1/T$. So the *average* of the two-valued output tends to the input, and a digital filter extracts it. One coarse decision taken very often replaces a fine one taken rarely.
 
 ## Rounding error
 
@@ -96,7 +102,7 @@ $$
 
 the same readings. This is **aliasing**. The [sampling theorem](../../analysis/fourier-analysis-and-transforms/sampling-theorem.md) states the remedy: if the signal contains only frequencies below $f_s/2$, the samples determine it completely. A low-pass filter must enforce this *before* the converter.
 
-The instant of sampling matters too. If it fluctuates by $\sigma_t$ (r.m.s., in seconds), a sinusoid $V_0\sin2\pi ft$ is read with an error equal to its slope times the shift. The mean square of the slope is $(2\pi fV_0)^2/2$, that of the signal $V_0^2/2$, so the ratio of the r.m.s. error to the r.m.s. signal is $2\pi f\sigma_t$, as long as this is small. At $f = 10\unit{MHz}$, a jitter of only $10\unit{ps}$ gives $6.3\times10^{-4}$, or $64\unit{dB}$. The converter is then worth $10.3$ bits, however many it has.
+The instant of sampling matters too. If it fluctuates by $\sigma_t$ (r.m.s., in seconds), a sinusoid $V_0\sin2\pi ft$ is read with an error equal to its slope times the shift. The mean square of the slope is $(2\pi fV_0)^2/2$, that of the signal $V_0^2/2$, so the ratio of the r.m.s. error to the r.m.s. signal is $2\pi f\sigma_t$, as long as this is small. At $f = 10\unit{MHz}$, a jitter of only $10\unit{ps}$ gives $6.3\times10^{-4}$, or $64\unit{dB}$. The converter is then worth at most about $10.3$ bits, however many it has.
 
 ## Checks
 

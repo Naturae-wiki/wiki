@@ -63,10 +63,10 @@ def V(v):
     return 270 - 150 * (v - 3.2)
 
 
-def line(pts, c, d=""):
+def line(pts, c, d="", step=5):
     last, keep = None, []
-    for i, p in enumerate(pts):  # thin the curve: at least 5 px between points
-        if last is None or i == len(pts) - 1 or abs(p[0] - last[0]) + abs(p[1] - last[1]) > 5:
+    for i, p in enumerate(pts):  # thin the curve: at least step px between points
+        if last is None or i == len(pts) - 1 or abs(p[0] - last[0]) + abs(p[1] - last[1]) > step:
             keep.append(p)
             last = p
     dash = f' stroke-dasharray="{d}"' if d else ""
@@ -75,7 +75,7 @@ def line(pts, c, d=""):
 
 
 m0, m1 = curve(0, 5), curve(1, 5)
-depth = [i / 50 for i in range(101)]
+depth = [i / 100 for i in range(201)]
 o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" '
      f'font-family="DejaVu Sans, Verdana, sans-serif" font-size="13" fill="{INK}">',
      f'<path fill="none" stroke="{INK}" d="M48 60H270M{X(0)} 60V270'
@@ -83,8 +83,8 @@ o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}"
      + "M375 60V270H635" + "".join(f"M{T(t):.0f} 270v5" for t in range(0, 101, 20))
      + "".join(f"M375 {V(v):.0f}h-5" for v in (3.5, 4, 4.5)) + '"/>',
      f'<path stroke="{INK}" stroke-dasharray="2 3" d="M375 {V(V1):.0f}H635M375 {V(V2):.0f}H635"/>',
-     line([(X(uz(d) / uz(0)), Y(d)) for d in depth], BLUE),
-     line([(X(ux(d) / uz(0)), Y(d)) for d in depth], RED, "8 4"),
+     line([(X(uz(d) / uz(0)), Y(d)) for d in depth], BLUE, "", 2),
+     line([(X(ux(d) / uz(0)), Y(d)) for d in depth], RED, "8 4", 2),
      line([(T(t), V(c)) for t, c, _ in m0], BLUE), line([(T(t), V(u)) for t, _, u in m0], RED, "8 4"),
      line([(T(t), V(c)) for t, c, _ in m1], GREEN, "2 4")]
 for x, y, c, s in ((40, 24, INK, "amplitude (surface vertical = 1)"), (186, 150, BLUE, "vertical"),
@@ -100,6 +100,6 @@ o.append('<g text-anchor="middle">' + "".join(
     + "".join(f'<text x="{T(t):.0f}" y="291">{t}</text>' for t in range(0, 101, 20))
     + '<text x="505" y="317">period (s)</text>'
     + '<text transform="translate(28 165) rotate(-90)">depth / wavelength</text></g>')
-o.append('<g text-anchor="end">' + "".join(f'<text x="71" y="{Y(d) + 4.5:.0f}">{d}</text>' for d in (1, 2))
+o.append('<g text-anchor="end">' + "".join(f'<text x="{X(0) - 26 if d == 1 else 71}" y="{Y(d) + 4.5:.0f}">{d}</text>' for d in (1, 2))
          + "".join(f'<text x="366" y="{V(v) + 4.5:.0f}">{v:.1f}</text>' for v in (3.5, 4, 4.5)) + "</g></svg>")
 Path(__file__).with_suffix(".svg").write_text("\n".join(o) + "\n", encoding="utf-8")

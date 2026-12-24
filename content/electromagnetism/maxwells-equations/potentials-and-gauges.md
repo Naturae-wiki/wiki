@@ -5,6 +5,12 @@ summary: Scalar and vector potentials for time-dependent fields, gauge freedom, 
 prerequisites: [electromagnetism/maxwells-equations/maxwells-equations, electromagnetism/magnetostatics/magnetic-vector-potential]
 tags: [electromagnetism, maxwells-equations, vector-potential, scalar-potential, gauge-freedom, lorenz-gauge]
 aliases: [potenziali elettromagnetici, trasformazioni di gauge, gauge di Lorenz, gauge di Coulomb]
+references:
+  - title: "Note on the transformation from the Lorenz gauge to the Coulomb gauge"
+    author: "V. Hnizdo, G. Vaman"
+    url: https://arxiv.org/abs/2405.16530
+    license: CC-BY-4.0
+    note: "Checked the signs of the gauge transformation, the instantaneous Coulomb potential, and that one gauge function links the Lorenz and Coulomb potentials."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

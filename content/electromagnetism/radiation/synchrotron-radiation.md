@@ -7,6 +7,12 @@ prerequisites:
 - electromagnetism/radiation/lienard-wiechert-potentials
 tags: [electromagnetism, radiation, synchrotron, relativistic-beaming, storage-rings, x-rays]
 aliases: [radiazione di sincrotrone, luce di sincrotrone]
+references:
+  - title: "High-Intensity Synchrotron Radiation Effects"
+    author: "Y. Suetsugu"
+    url: https://arxiv.org/abs/1608.02462
+    license: CC-BY-4.0
+    note: "Checked the power, the 88.5 keV loss constant, the 1/m^4 law, the 1/gamma cone, and the critical frequency that halves the power."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

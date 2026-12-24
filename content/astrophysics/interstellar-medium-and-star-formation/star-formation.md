@@ -5,12 +5,18 @@ summary: The collapse and fragmentation of molecular cloud cores into protostars
 prerequisites: [astrophysics/interstellar-medium-and-star-formation/jeans-instability]
 tags: [astrophysics, star-formation, protostars, protostellar-disks, initial-mass-function, pre-main-sequence]
 aliases: [formazione stellare, protostella, funzione iniziale di massa]
+references:
+  - title: "Insights into the first and second hydrostatic core stages from numerical simulations"
+    author: Alison K. Young
+    url: https://arxiv.org/abs/2312.03039
+    license: CC-BY-4.0
+    note: Checked the first core (size, mass, lifetime), molecular dissociation near 2000 K, and the initial mass of the second core, 0.0015 to about 0.02 solar masses.
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
 ---
 
-The [Jeans criterion](jeans-instability.md) says which lumps of cold gas must collapse. It does not say what they become. Between a dense core and a star like the Sun the size shrinks by a factor of two million and the density grows by about twenty powers of ten. On the way the gas must get rid of almost all its rotation and much of its energy, and the young star must stop growing at some mass. **Star formation** is the story of how this happens. It ends with a striking fact: wherever we can count newborn stars, small ones greatly outnumber large ones, in nearly the same proportions.
+The [Jeans criterion](jeans-instability.md) says which lumps of cold gas must collapse. It does not say what they become. Between a dense core and a star like the Sun the size shrinks by a factor of two million and the density grows by about nineteen powers of ten. On the way the gas must get rid of almost all its rotation and much of its energy, and the young star must stop growing at some mass. **Star formation** is the story of how this happens. It ends with a striking fact: wherever we can count newborn stars, small ones greatly outnumber large ones, in nearly the same proportions.
 
 ## Collapse from the inside out
 
@@ -32,7 +38,7 @@ At $T = 10\unit K$, $c_s = 188\unit{m/s}$ and $\dot M = 1.5\times10^{-6}\,M_\odo
 
 ## Two collapses and a protostar
 
-While heat escapes, the gas stays near $10\unit K$. When the centre becomes opaque to its own infrared light, at about $10^{10}$ to $10^{11}$ molecules per $\mathrm{cm^3}$, it warms, pressure builds up and the fall halts. This **first core** has a size of a few astronomical units and lives only briefly. Near $2000\unit K$ hydrogen molecules begin to break up. The breaking absorbs energy, so compression raises the pressure too slowly to resist gravity (the effective exponent $\gamma$ drops below $\tfrac43$), and a second collapse follows. It ends when hydrogen is mostly ionized and the pressure stiffens again. What is left in the middle is a **protostar**, at first only about a hundredth of a solar mass, growing by accretion.
+While heat escapes, the gas stays near $10\unit K$. When the centre becomes opaque to its own infrared light, at about $10^{10}$ to $10^{11}$ molecules per $\mathrm{cm^3}$, it warms, pressure builds up and the fall halts. This **first core** has a radius of roughly five astronomical units, more if it rotates, and in most models lasts only hundreds to a few thousand years. Near $2000\unit K$ hydrogen molecules begin to break up. The breaking absorbs energy, so compression raises the pressure too slowly to resist gravity (the effective exponent $\gamma$ drops below $\tfrac43$), and a second collapse follows. It ends when hydrogen is mostly ionized and the pressure stiffens again. What is left in the middle is a **protostar**, at first only some thousandths to a few hundredths of a solar mass, growing by accretion.
 
 **How large can it be?** By the virial theorem, half of the gravitational energy $|W|$ released stays as heat, and the rest is available for breaking molecules, stripping atoms, and radiation. If nothing were radiated,
 
@@ -62,7 +68,7 @@ $$
 r_\text{d} = \frac{\omega^2R_c^4}{GM} .
 $$
 
-In our example $r_\text{d} = 110\unit{AU}$, comparable with observed disks. The mass that forms the star passes through the disk, handing its angular momentum outwards. Some gas is flung out along the axis in fast **jets**, which carry away angular momentum and drive the outflows seen around almost all protostars. Magnetic fields help earlier too, by braking the turning core. If a core has much rotation or turbulence, it can also break into two or more pieces, which is one reason why many stars are born in pairs.
+In our example $r_\text{d} = 110\unit{AU}$, comparable with observed disks. The mass that forms the star passes through the disk, handing its angular momentum outwards. Some gas is flung out along the axis in fast **jets**, which carry away angular momentum and drive the outflows seen around most protostars. Magnetic fields help earlier too, by braking the turning core. If a core has much rotation or turbulence, it can also break into two or more pieces, which is one reason why many stars are born in pairs.
 
 ## From protostar to star
 
@@ -98,7 +104,7 @@ with the two pieces joined continuously.
 
 The mean mass is $0.58\,M_\odot$. A cluster of $1000\,M_\odot$ contains about 1700 stars, but only 11 heavy enough to explode as supernovae. Yet the luminosity rises so steeply with mass that these few give most of the light. In a galaxy that makes $2\,M_\odot$ of stars per year, like ours, one star in every $92\,M_\odot$ formed ends as a supernova: about two per century, close to what is estimated for the Milky Way.
 
-**Where does the shape come from?** The answer is still debated. The Jeans mass of dense gas sets a scale of around a solar mass or less, and turbulence compresses gas into lumps of many sizes. The masses of dense cores follow a curve of similar shape, shifted to masses a few times larger, as if a core gave a fixed share of its gas to its star. Others stress competition: stars near the centre of a cluster collect more gas. The IMF looks much the same in most places measured in our Galaxy, but whether it is universal is not settled.
+**Where does the shape come from?** The answer is still debated. The Jeans mass of dense gas sets a scale of around a solar mass or less, and turbulence compresses gas into lumps of many sizes. The masses of dense cores follow a curve of similar shape, shifted to masses about three times larger in one well-studied cloud, as if a core gave a fixed share of its gas to its star. Others stress competition: stars near the centre of a cluster collect more gas. The IMF looks much the same in most places measured in our Galaxy, but whether it is universal is not settled.
 
 ## Common mistakes and limits
 

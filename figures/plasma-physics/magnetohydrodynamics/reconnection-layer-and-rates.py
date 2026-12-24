@@ -109,12 +109,12 @@ o.append(f'<path d="M{px(2):.1f} {ry(.1):.1f}L{px(14):.1f} {ry(1e-7):.1f}" strok
 pet = " ".join(f"{px(k / 2):.1f},{ry(pi / 8 / log(10 ** (k / 2))):.1f}" for k in range(6, 29))
 o.append(f'<polyline points="{pet}" fill="none" stroke="{GREEN}" stroke-width="2" '
          'stroke-dasharray="8 4"/>')
-o.append(f'<path d="M{px(4):.1f} {ry(.0085):.1f}H{X1}" stroke="{BLUE}" stroke-width="2.4" '
+o.append(f'<path d="M{px(4):.1f} {ry(.01):.1f}H{X1}" stroke="{BLUE}" stroke-width="2.4" '
          'stroke-dasharray="2 4"/>')
 o.append(f'<path d="M{px(2):.1f} {ry(.1):.1f}H{X1}" stroke="{INK}" stroke-width="1.6"/>')
 o.append(f'<text x="{X1}" y="{ry(.1) - 7:.1f}" text-anchor="end">collisionless, about 0.1</text>')
 o.append(f'<text x="{X1}" y="{ry(.03) + 3:.1f}" text-anchor="end" fill="{GREEN}">Petschek</text>')
-o.append(f'<text x="{X1}" y="{ry(.0085) + 17:.1f}" text-anchor="end" fill="{BLUE}">'
+o.append(f'<text x="{X1}" y="{ry(.01) + 17:.1f}" text-anchor="end" fill="{BLUE}">'
          'plasmoids, about 0.01</text>')
 o.append(f'<text x="{px(3.1):.1f}" y="{ry(1e-6):.1f}" fill="{RED}">Sweet–Parker</text>')
 o.append(f'<path d="M{px(8):.1f} {ry(1e-6) - 9:.1f}L{px(10.1):.1f} {ry(10 ** -5.0):.1f}" '

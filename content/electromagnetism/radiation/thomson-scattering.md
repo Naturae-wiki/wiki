@@ -6,6 +6,12 @@ prerequisites:
 - electromagnetism/radiation/larmor-formula
 tags: [electromagnetism, radiation, scattering, cross-section, polarization, free-electron]
 aliases: [diffusione Thomson, scattering Thomson]
+references:
+  - title: "First Determination of the True Mass of Coronal Mass Ejections: A Novel Approach to Using the Two STEREO Viewpoints"
+    author: "Robin C. Colaninno, Angelos Vourlidas"
+    url: https://arxiv.org/abs/0903.4344
+    license: public-domain
+    note: "Checked that light of the solar corona is sunlight scattered by electrons through Thomson scattering, with a strength that depends on the angle."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

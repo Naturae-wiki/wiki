@@ -5,6 +5,12 @@ summary: "Permanent deformation beyond the elastic limit, with yield criteria an
 prerequisites: [continuum-mechanics/stress-and-constitutive-laws/elastic-moduli]
 tags: [continuum-mechanics, plasticity, yield-criterion, von-mises, tresca, hardening]
 aliases: [plasticità, criteri di snervamento, criterio di von Mises]
+references:
+  - title: "Von Mises yield criterion"
+    author: "Wikipedia contributors"
+    url: "https://en.wikipedia.org/wiki/Von_Mises_yield_criterion"
+    license: "CC-BY-SA-4.0"
+    note: "Checked the yield value in pure shear for von Mises (0.577) and Tresca (0.5), the plane-stress ellipse and the distortion-energy interpretation."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -70,7 +76,7 @@ $$
 
 It is an assumption, but a well-tested one. It gives $\dd\varepsilon^p_{kk}=0$ because $s_{kk}=0$, and it makes the plastic work $\sigma_{ij}\,\dd\varepsilon^p_{ij}=\dd\Lambda\,s_{ij}s_{ij}$ positive: plastic flow dissipates. Note that the stress fixes the *increment* of the strain, not the strain. For a bar in tension the rule gives $\dd\varepsilon^p_{22}=-\tfrac12\dd\varepsilon^p_{11}$: in plastic flow the bar contracts as if Poisson's ratio were $\tfrac12$.
 
-The multiplier $\dd\Lambda$ is not free. During flow the stress must stay on the yield limit, and that condition determines it.
+The multiplier $\dd\Lambda$ is not free. During flow the stress must stay on the yield limit. That condition, together with the imposed deformation or with the hardening law of the next section, determines it.
 
 ## Hardening
 
@@ -84,13 +90,13 @@ with $H$, in pascals, the hardening modulus. Add the increments $\dd\sigma/Y$ an
 
 After unloading, the metal remains elastic up to the greatest stress it has already borne. This is why cold-drawn wire is stronger than annealed wire. Real metals pulled into the plastic range also yield *earlier* when they are then compressed, the **Bauschinger effect**. It is described by **kinematic hardening**, in which the elastic region shifts instead of growing.
 
-**Necking.** At large strain one must use the true stress $\sigma=F/A$ and the logarithmic strain $\varepsilon=\ln(L/L_0)$. The volume is constant, so $A=A_0e^{-\varepsilon}$ and $F=\sigma A_0e^{-\varepsilon}$. The force stops growing when $\dd F=0$, that is
+**Necking.** At large strain one must use the true stress $\sigma=F/A$ and the logarithmic strain $\varepsilon=\ln(L/L_0)$. With the small elastic strain neglected the volume is constant, so $A=A_0e^{-\varepsilon}$ and $F=\sigma A_0e^{-\varepsilon}$. The force stops growing when $\dd F=0$, that is
 
 $$
 \frac{\dd\sigma}{\dd\varepsilon}=\sigma .
 $$
 
-Beyond that point a slightly thinner section can no longer make up by hardening for its loss of area, so all further strain concentrates there: a **neck** forms. For a power law $\sigma=C\varepsilon^n$, with elastic strain neglected, the condition gives $\varepsilon=n$.
+Beyond that point a slightly thinner section can no longer make up by hardening for its loss of area, so all further strain concentrates there: a **neck** forms. For a power law $\sigma=C\varepsilon^n$ the condition gives $\varepsilon=n$.
 
 ## Worked examples
 
@@ -100,7 +106,7 @@ Take a mild steel with $\sigma_y=250\unit{MPa}$ and $Y=200\unit{GPa}$, treated a
 
 **A shaft bent and twisted.** At the surface of a shaft of diameter $40\unit{mm}$, a bending moment of $600\unit{N\,m}$ gives $\sigma_{11}=32M/(\pi d^3)=95.5\unit{MPa}$ and a torque of $800\unit{N\,m}$ gives $\sigma_{12}=16T/(\pi d^3)=63.7\unit{MPa}$. Then $\sigma_\text{eq}=\sqrt{95.5^2+3\cdot63.7^2}=146\unit{MPa}$, a safety factor of $1.71$. Tresca gives $\sigma_1-\sigma_3=\sqrt{95.5^2+4\cdot63.7^2}=159\unit{MPa}$ and a factor of $1.57$.
 
-**A beam at its limit.** A bar of rectangular section, $b=20\unit{mm}$ wide and $h=40\unit{mm}$ deep, is bent. While it is elastic, the stress grows in proportion to the distance from the middle. The surface yields at the moment $M_y=\sigma_y\,bh^2/6=1.33\unit{kN\,m}$. The bar does not collapse: the interior is still elastic. If the bending continues, the yielded zone spreads towards the middle until the whole upper half pulls with $\sigma_y$ and the lower half pushes. Each half carries $\sigma_ybh/2$, and their centres are $h/2$ apart, so
+**A beam at its limit.** A bar of rectangular section, $b=20\unit{mm}$ wide and $h=40\unit{mm}$ deep, is bent. While it is elastic, the stress grows in proportion to the distance from the middle. The surface yields at the moment $M_y=\sigma_y\,bh^2/6=1.33\unit{kN\,m}$. The bar does not collapse: the interior is still elastic. If the bending continues, the yielded zone spreads towards the middle until the whole of one half pulls with $\sigma_y$ and the whole of the other pushes. Each half carries $\sigma_ybh/2$, and their centres are $h/2$ apart, so
 
 $$
 M_p=\sigma_y\,\frac{bh}2\cdot\frac h2=\sigma_y\,\frac{bh^2}4=2.00\unit{kN\,m} .

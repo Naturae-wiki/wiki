@@ -5,6 +5,17 @@ summary: Bending of light by mass concentrations, used to map matter distributio
 prerequisites: [cosmology/large-scale-structure/matter-power-spectrum]
 tags: [cosmology, gravitational-lensing, einstein-radius, weak-lensing, cosmic-shear, dark-matter]
 aliases: [lente gravitazionale, lensing gravitazionale]
+references:
+  - title: "Weak gravitational lensing"
+    author: Wikipedia contributors
+    url: https://en.wikipedia.org/wiki/Weak_gravitational_lensing
+    license: CC-BY-SA-4.0
+    note: "First cosmic shear detections by four groups in 2000; tangential alignment; shape noise; no assumption on the dynamical state."
+  - title: "KiDS-Legacy: Cosmological constraints from cosmic shear with the complete Kilo-Degree Survey"
+    author: Wright et al.
+    url: https://arxiv.org/abs/2503.19441
+    license: CC-BY-4.0
+    note: "Abstract: S8 = 0.815 +0.016 -0.021, 0.73 sigma from Planck."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -59,7 +70,7 @@ $$
 
 one image outside the Einstein radius and one inside, on the other side of the lens.
 
-**Magnification.** Lensing changes the size of an image but not its surface brightness, because no photons are created and the bending is the same for all wavelengths. The flux therefore grows with the area. A small patch of sky at $\beta$ has area $\beta\,\dd\beta\,\dd\varphi$ and its image $\theta\,\dd\theta\,\dd\varphi$, so the magnification is $\mu = (\theta/\beta)(\dd\theta/\dd\beta)$. For the point mass, with $u = \beta/\theta_E$, adding the absolute values for the two images gives
+**Magnification.** Lensing changes the size of an image but not its surface brightness, because a static lens neither creates photons nor changes their energy, and the brightness along a ray in empty space is conserved. The flux therefore grows with the area. A small patch of sky at $\beta$ has area $\beta\,\dd\beta\,\dd\varphi$ and its image $\theta\,\dd\theta\,\dd\varphi$, so the magnification is $\mu = (\theta/\beta)(\dd\theta/\dd\beta)$. For the point mass, with $u = \beta/\theta_E$, adding the absolute values for the two images gives
 
 $$
 \mu = \frac{u^2 + 2}{u\sqrt{u^2 + 4}} .
@@ -129,7 +140,7 @@ $$
 
 The convergence is a weighted projection of the matter field. Its angular statistics follow from an integral over the [matter power spectrum](matter-power-spectrum.md), and those of the shear, called **cosmic shear**, are the same. The weight is greatest about half way to the source. For sources at redshift 1 and a present amplitude $\sigma_8 = 0.81$, a numerical integration gives an rms of about $0.8\%$ per unit interval of $\ln \ell$ around angles of $10'$ (multipoles $\ell \approx 1000$).
 
-Cosmic shear was first detected in 2000. Surveys now use tens of millions of galaxies or more. They measure mainly a combination of $\sigma_8$ and $\Omega_m$. Some analyses found it slightly below the value expected from the microwave background, others did not, and the significance has depended on the treatment of the data. The microwave background is itself lensed by everything in front of it, which gives an independent map.
+Four groups independently announced the first detections of cosmic shear in 2000. The final analysis of the Dark Energy Survey, published in January 2026, used the shapes of 140 million galaxies. Such surveys measure mainly the combination $S_8 = \sigma_8\sqrt{\Omega_m/0.3}$. Several found it slightly below the value expected from the microwave background, and the disagreement has depended on the survey and on the treatment of the data. The completed Kilo-Degree Survey (2025) found $0.815$ with an error of about $0.02$, in agreement. The Dark Energy Survey, combining shear with galaxy clustering, found $0.789 \pm 0.012$, lower by $2.6$ standard deviations. The microwave background is itself lensed by everything in front of it, which gives an independent map.
 
 ## Checks and limits
 

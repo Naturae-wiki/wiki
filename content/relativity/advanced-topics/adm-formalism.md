@@ -5,12 +5,18 @@ summary: A Hamiltonian formulation of general relativity splitting spacetime int
 prerequisites: [relativity/foundations-of-general-relativity/einstein-field-equations]
 tags: [general-relativity, hamiltonian-mechanics, extrinsic-curvature, constraints, initial-value-problem, numerical-relativity]
 aliases: [formalismo ADM, formalismo 3+1, formulazione hamiltoniana della relatività generale]
+references:
+  - title: ADM formalism
+    author: Wikipedia contributors
+    url: https://en.wikipedia.org/wiki/ADM_formalism
+    license: CC-BY-SA-4.0
+    note: Checked the authors, the first publication in 1959, the roles of lapse and shift as multipliers, the two constraints and the energy at infinity.
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
 ---
 
-A film is a stack of still pictures. Run it, and the stack becomes motion. The ADM formalism, named after Richard Arnowitt, Stanley Deser and Charles Misner, who developed it around 1960, treats spacetime in the same way: it cuts the four-dimensional whole into a stack of three-dimensional spaces, one for each value of a time coordinate, and asks how the geometry of space changes from one picture to the next.
+A film is a stack of still pictures. Run it, and the stack becomes motion. The ADM formalism, named after Richard Arnowitt, Stanley Deser and Charles Misner, who first published it in 1959, treats spacetime in the same way: it cuts the four-dimensional whole into a stack of three-dimensional spaces, one for each value of a time coordinate, and asks how the geometry of space changes from one picture to the next.
 
 Two things come out. General relativity takes the form of [Hamilton's equations](../../mechanics/hamiltonian-mechanics/hamiltons-equations.md), with the metric of space as the coordinate and its rate of change as the momentum. And four of the ten field equations turn out not to be laws of motion at all. They are conditions that each single picture must satisfy, as Gauss's law restricts the electric field at one instant.
 
@@ -109,7 +115,7 @@ $$
 {}^{(3)}\!R+K^2-K_{ij}K^{ij} = \frac{16\pi G}{c^4}\,E ,
 $$
 
-where $E = T_{\mu\nu}n^\mu n^\nu$ is the energy density for observers moving along the normals. The other six equations are $\dot\gamma_{ij} = \delta H/\delta\pi^{ij}$ and $\dot\pi^{ij} = -\delta H/\delta\gamma_{ij}$. The first returns the definition of $K_{ij}$; the second holds the dynamics. Thanks to the Bianchi identity, exact evolution keeps the constraints satisfied if they hold on the first slice.
+where $E = T_{\mu\nu}n^\mu n^\nu$ is the energy density for observers moving along the normals. The other six field equations are contained in Hamilton's equations, $\dot\gamma_{ij} = \delta H/\delta\pi^{ij}$ and $\dot\pi^{ij} = -\delta H/\delta\gamma_{ij}$. The first returns the definition of $K_{ij}$; the second holds the dynamics. Thanks to the Bianchi identity, exact evolution keeps the constraints satisfied if they hold on the first slice.
 
 **Counting.** Each point has $6+6$ variables. Four constraints and the freedom to choose four coordinates remove $8$. The remaining $4$ are two coordinates and two momenta: gravity has **two degrees of freedom per point**, the two polarizations of gravitational waves.
 
