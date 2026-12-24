@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 340" width="660" height="340" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724" stroke-linejoin="round">
+<g fill="none" stroke="#2b2724">
+<path d="M62 22V290H630M62 290v4M133 290v4M204 290v4M275 290v4M346 290v4M417 290v4M488 290v4M559 290v4M630 290v4M62 290h-4M62 223h-4M62 156h-4M62 89h-4M62 22h-4"/>
+<path d="M62 205H630" stroke="#B07A2A" stroke-dasharray="1 4"/>
+<path d="M579 290V22" stroke="#8C3B2E" stroke-dasharray="8 3 2 3"/>
+<polyline points="112,61 119,71 126,79 133,87 140,93 147,99 154,104 161,108 168,112 176,116 183,120 190,123 197,126 204,129 211,131 218,134 225,136 232,138 240,140 247,142 254,144 261,146 268,147 275,149 282,150 289,152 296,153 303,155 310,156 318,157 325,158 332,160 339,161 346,162 353,163 360,164 367,165 374,166 382,167 389,168 396,169 403,169 410,170 417,171 424,172 431,173 438,173 445,174 452,175 460,175 467,176 474,177 481,177 488,178 495,179 502,179 509,180 516,180 524,181 531,182 538,182 545,183 552,183 559,184 566,184 573,185 580,185 587,186 594,186 602,187 609,187 616,187 623,188 630,188" stroke="#2F5D7C" stroke-width="2" stroke-dasharray="6 4"/>
+<polyline points="96,32 101,46 108,60 116,72 125,85 135,96 147,107 160,117 175,127 192,137 209,146 229,154 249,162 271,170 293,177 316,185 338,191 361,198 382,204 403,210 423,215 442,220 459,225 475,230 489,234 502,239 513,243 523,246 532,250 539,253 546,256 551,259 556,261 560,264 563,266 566,268 568,270 570,272 572,274 573,275 574,277 575,278 576,279 577,280 577,281 577,282 578,283 578,283 578,284 578,285 578,285 579,286 579,286 579,287 579,287 579,287 579,288 579,288 579,290" stroke-width="2"/>
+<path d="M330 40h28" stroke-width="2"/>
+<path d="M330 60h28" stroke="#2F5D7C" stroke-width="2" stroke-dasharray="6 4"/>
+</g>
+<rect x="418" y="210" width="10" height="10" fill="#5B7F3A"/>
+<rect x="339" y="75" width="10" height="10" fill="#5B7F3A"/>
+<g text-anchor="middle">
+<text x="62" y="307">0.0</text>
+<text x="133" y="307">0.2</text>
+<text x="204" y="307">0.4</text>
+<text x="275" y="307">0.6</text>
+<text x="346" y="307">0.8</text>
+<text x="417" y="307">1.0</text>
+<text x="488" y="307">1.2</text>
+<text x="559" y="307">1.4</text>
+<text x="630" y="307">1.6</text>
+<text x="346" y="328">mass (solar masses)</text>
+<text transform="translate(16 156) rotate(-90)">radius (thousands of km)</text>
+</g>
+<g text-anchor="end">
+<text x="55" y="294">0</text>
+<text x="55" y="227">5</text>
+<text x="55" y="160">10</text>
+<text x="55" y="93">15</text>
+<text x="55" y="26">20</text>
+<text x="573" y="132" fill="#8C3B2E">Chandrasekhar</text>
+<text x="573" y="148" fill="#8C3B2E">limit, 1.46 solar masses</text>
+</g>
+<text x="366" y="44">exact degenerate electron gas</text>
+<text x="366" y="64" fill="#2F5D7C">slow electrons only, <tspan font-style="italic">R</tspan> ∝ <tspan font-style="italic">M</tspan><tspan dy="-5" font-size="9">−1/3</tspan></text>
+<text x="366" y="84" fill="#5B7F3A">Sirius B (measured)</text>
+<text x="70" y="220" fill="#B07A2A">radius of the Earth</text>
+</svg>
