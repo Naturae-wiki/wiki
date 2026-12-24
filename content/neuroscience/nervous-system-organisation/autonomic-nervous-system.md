@@ -131,7 +131,7 @@ Speed is modest. Preganglionic axons conduct at about $3$ to $15\unit{m/s}$, pos
 
 ## Common mistakes and limits
 
-- **"All or nothing: fight or flight."** The sympathetic division is not a single alarm. Recordings show separate pathways to muscle vessels, skin vessels and sweat glands, each with its own reflexes. In the heat, sweating rises while the nerves to the skin vessels fall quiet.
+- **"All or nothing: fight or flight."** The sympathetic division is not a single alarm. Recordings show separate pathways to muscle vessels, skin vessels and sweat glands, each with its own reflexes. In the heat, sweating rises while the nerves that narrow the skin vessels fall quiet.
 - **"The two divisions always oppose each other."** They often cooperate, and many organs listen to only one.
 - **"Sympathetic means noradrenaline, parasympathetic means acetylcholine."** True at the organ, with exceptions. In the ganglia both use acetylcholine, so a substance that blocks ganglionic transmission affects both.
 - **"Sympathetic means excitation."** It inhibits the gut.

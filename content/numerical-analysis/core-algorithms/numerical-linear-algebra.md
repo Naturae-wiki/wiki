@@ -68,7 +68,7 @@ so the number of steps to a fixed accuracy grows like $\sqrt\kappa$. Lanczos and
 
 ![Relative error against iteration number for Jacobi, Gauss-Seidel and conjugate gradients on the 60 by 60 one-dimensional Poisson matrix, with the conjugate-gradient error bound](../../../figures/numerical-analysis/core-algorithms/iterative-solvers-convergence.svg)
 
-The figure solves the $60\times60$ tridiagonal matrix with $2$ on the diagonal and $-1$ beside it (the discrete second derivative, $\kappa \approx 1.5\times10^3$) with a random right-hand side. After 60 iterations Jacobi and Gauss-Seidel have reduced the error only to $0.71$ and $0.66$ of its initial size, while conjugate gradients stays below the bound $2q^k$ with $q = 0.950$ and then, at $k = n = 60$, drops to the rounding level $9\times10^{-15}$.
+The figure solves the $60\times60$ tridiagonal matrix with $2$ on the diagonal and $-1$ beside it (the discrete second derivative with its sign reversed, $\kappa \approx 1.5\times10^3$) with a random right-hand side. After 60 iterations Jacobi and Gauss-Seidel have reduced the error only to $0.71$ and $0.66$ of its initial size, while conjugate gradients stays below the bound $2q^k$ with $q = 0.950$ and then, at $k = n = 60$, drops to the rounding level $9\times10^{-15}$.
 
 **Limiting cases.** For $A$ the identity, $\kappa = 1$, the bound is zero after one step and every method is exact at once. For a singular $A$, $\kappa = \infty$, the bound gives no decrease at all.
 

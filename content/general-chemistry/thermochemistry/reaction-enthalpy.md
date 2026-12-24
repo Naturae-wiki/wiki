@@ -28,7 +28,7 @@ Constant pressure is the natural choice because most reactions are run in vessel
 
 Take a mixture of reactants at temperature $T$ and pressure $p$, in contact with surroundings at the same $T$ and $p$. It reacts, and we wait until the products are again at $T$ and $p$. The mixture may become hot on the way; only the two end states matter.
 
-The [first law](../../thermodynamics/first-law/first-law-of-thermodynamics.md) gives the change of internal energy as heat absorbed plus work done on the system, $\Delta U = Q + W$. If the only work is that of expansion against the constant external pressure $p$, then $W = -p\,(V_2 - V_1)$, where $V_1$ and $V_2$ are the initial and final volumes. So
+The [first law](../../thermodynamics/first-law/first-law-of-thermodynamics.md) gives the change of internal energy as heat absorbed plus work done on the system, $\Delta U = Q + W$ (the linked page counts the work done by the system, so there it is $Q - W$). If the only work is that of expansion against the constant external pressure $p$, then $W = -p\,(V_2 - V_1)$, where $V_1$ and $V_2$ are the initial and final volumes. So
 
 $$
 Q_p = \Delta U + p\,(V_2 - V_1) = (U_2 + pV_2) - (U_1 + pV_1) = H_2 - H_1 = \Delta H

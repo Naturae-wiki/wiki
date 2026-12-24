@@ -132,7 +132,7 @@ Most systems combine the two ideas. The standard implementations of Python and J
 
 A **just-in-time** compiler goes one step further. Typically the program starts in an interpreter, which counts how often each part is executed, and the parts that prove "hot" are translated into machine code while the program runs. Compilation time is thus spent where the break-even point will probably be passed. The running system also knows things that an ahead-of-time compiler can only guess, such as the types that actually occur.
 
-A **cross-compiler** runs on one kind of machine and produces code for another, which is how programs for small embedded devices are built. A compiler may also be written in the language it compiles. An older or simpler compiler is needed to translate it the first time, a process called bootstrapping.
+A **cross-compiler** runs on one kind of machine and produces code for another, which is how programs for small embedded devices are built. A compiler may also be written in the language it compiles. An older or simpler compiler, or an interpreter to run it, is then needed the first time; getting it started in this way is called bootstrapping.
 
 ## Common mistakes
 

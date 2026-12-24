@@ -56,7 +56,7 @@ $$
 
 ![Circular motion with changing speed, anticlockwise: the acceleration has an inward part $v^2/r$ and a tangential part $\dd v/\dd t$; it leans forward when the particle speeds up and backward when it slows down.](../../../figures/mechanics/kinematics/nonuniform-circular-motion.svg)
 
-The same formula follows from [polar coordinates](kinematics-in-polar-coordinates.md) with $r$ constant, or from [tangential and normal acceleration](tangential-and-normal-acceleration.md) with radius of curvature $r$.
+The same formula follows from [polar coordinates](kinematics-in-polar-coordinates.md) with $r$ constant (there $a_r$ is the component along $\vers r$, with its sign, so on a circle it is $-\omega^2r$; here it is a magnitude), or from [tangential and normal acceleration](tangential-and-normal-acceleration.md) with radius of curvature $r$.
 
 ## Constant angular acceleration
 

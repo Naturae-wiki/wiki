@@ -63,7 +63,7 @@ The client's question is **recursive**: it wants a final answer. The resolver's 
 
 ![The messages of a first lookup, in order from top to bottom. The resolver puts the same question to four servers; the first three reply with a referral and the fourth with the address. The client sees a single question and a single answer.](../../../figures/computer-networks/internet-protocols/dns-resolution.svg)
 
-Each step goes at least one level down the tree. If every referral includes the address of the next server no alias is met and every server replies, the number of servers asked for one name is therefore at most the number of zones on the path from the root to it. Let the round trip to the resolver take $5\unit{ms}$ and those to the four servers $20$, $30$, $25$ and $15\unit{ms}$ (invented values). The first lookup takes $5 + 20 + 30 + 25 + 15 = 95\unit{ms}$.
+Each step goes at least one level down the tree. If every referral includes the address of the next server, no alias is met and every server replies, the number of servers asked for one name is therefore at most the number of zones on the path from the root to it. Let the round trip to the resolver take $5\unit{ms}$ and those to the four servers $20$, $30$, $25$ and $15\unit{ms}$ (invented values). The first lookup takes $5 + 20 + 30 + 25 + 15 = 95\unit{ms}$.
 
 ## Caching
 

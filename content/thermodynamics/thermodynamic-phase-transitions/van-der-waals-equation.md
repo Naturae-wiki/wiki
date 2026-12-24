@@ -105,7 +105,7 @@ $$
 v_c = 3b, \qquad T_c = \frac{8a}{27Rb}, \qquad p_c = \frac{a}{27b^2} .
 $$
 
-**Constants from measurements.** Inverting the last two, $b = RT_c/(8p_c)$ and $a = 27R^2T_c^2/(64p_c)$. For CO₂, with $T_c = 304.2\unit{K}$ and $p_c = 7.38\unit{MPa}$, these give $b = 4.28\times10^{-5}\unit{m^3/mol}$ and $a = 0.366\unit{Pa\,m^6/mol^2}$, as in the table. This is how such constants are usually obtained.
+**Constants from measurements.** Inverting the last two, $b = RT_c/(8p_c)$ and $a = 27R^2T_c^2/(64p_c)$. For CO₂, with $T_c = 304.1\unit{K}$ and $p_c = 7.38\unit{MPa}$, these give $b = 4.28\times10^{-5}\unit{m^3/mol}$ and $a = 0.365\unit{Pa\,m^6/mol^2}$, within half a per cent of the table. This is how such constants are usually obtained.
 
 ## How far to trust it
 

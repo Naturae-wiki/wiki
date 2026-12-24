@@ -57,7 +57,7 @@ If output is halved while resistance rises by two thirds, the pressure falls muc
 | cardiogenic | the pump | low | high | high | large infarct, arrhythmia |
 | distributive | tone of the vessels | often high at first, may fall | low | low or normal | sepsis, anaphylaxis, spinal cord injury |
 
-Many authors list a fourth, **obstructive** type, in which the heart is healthy but cannot fill or empty: a large embolus in the lung arteries (see [thrombosis](thrombosis.md)), fluid compressing the heart in the pericardium, or air under pressure in the pleura. Its pattern resembles the cardiogenic one.
+Many authors list a fourth, **obstructive** type, in which the heart is healthy but cannot fill or empty: a large embolus in the lung arteries (see [embolism](embolism.md)), fluid compressing the heart in the pericardium, or air under pressure in the pleura. Its pattern resembles the cardiogenic one.
 
 - In **hypovolaemic** shock too little blood returns to the heart, and stroke volume falls because the ventricle is poorly filled.
 - In **cardiogenic** shock the ventricle is full but contracts too weakly. Blood is held up behind it, often in the lungs.

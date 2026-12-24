@@ -62,7 +62,7 @@ The table is a guide, not a set of switches. Most functions use several nuclei, 
 
 ## How it knows
 
-The **blood–brain barrier** keeps most substances in blood away from brain tissue. At a few places beside the third ventricle, the *circumventricular organs*, the barrier is open. Neurons there can sample salt, angiotensin and other signals. The hypothalamus also contains neurons that respond to their own temperature. Nerves add reports from the skin, the gut and the great vessels.
+The **blood–brain barrier** keeps most substances in blood away from brain tissue. At a few places near the midline, the *circumventricular organs*, several of them beside the third ventricle, the barrier is open. Neurons there can sample salt, angiotensin and other signals. The hypothalamus also contains neurons that respond to their own temperature. Nerves add reports from the skin, the gut and the great vessels.
 
 With these inputs it acts as the *integrator* of several [feedback loops](../../physiology/homeostasis/homeostasis-and-feedback.md).
 
