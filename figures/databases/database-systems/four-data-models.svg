@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" width="800" height="470" font-family="sans-serif">
+<path d="M120 116 L164 116" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M478 345 Q512.5 345 547 345" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M601.2 335.1 Q647.5 317.5 693.8 299.9" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M601.2 354.9 Q647.5 372.5 693.8 390.1" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="6" y="6" width="388" height="223" fill="none" stroke="#8a837c" stroke-width="1" rx="6"/>
+<rect x="406" y="6" width="388" height="223" fill="none" stroke="#8a837c" stroke-width="1" rx="6"/>
+<rect x="6" y="241" width="388" height="223" fill="none" stroke="#8a837c" stroke-width="1" rx="6"/>
+<rect x="406" y="241" width="388" height="223" fill="none" stroke="#8a837c" stroke-width="1" rx="6"/>
+<rect x="24" y="86" width="96" height="60" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M164 116 L155.7 112.5 L155.7 119.5 Z" fill="#2b2724"/>
+<rect x="166" y="66" width="214" height="100" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="20" y="312" width="84" height="62" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="112" y="312" width="90" height="31" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="112" y="343" width="90" height="31" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="202" y="312" width="90" height="31" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="202" y="343" width="90" height="31" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="292" y="312" width="90" height="31" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="292" y="343" width="90" height="31" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M547 345 L538.7 341.5 L538.7 348.5 Z" fill="#2b2724"/>
+<path d="M693.8 299.9 L684.8 299.6 L687.3 306.1 Z" fill="#2b2724"/>
+<circle cx="720" cy="290" r="28" fill="#dfe8d5" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M693.8 390.1 L687.3 383.9 L684.8 390.4 Z" fill="#2b2724"/>
+<circle cx="720" cy="400" r="28" fill="#dfe8d5" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="450" cy="345" r="28" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="575" cy="345" r="28" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<text x="22" y="31.2" font-size="15" fill="#2b2724" font-weight="bold">key-value</text>
+<text x="422" y="31.2" font-size="15" fill="#2b2724" font-weight="bold">document</text>
+<text x="22" y="266.2" font-size="15" fill="#2b2724" font-weight="bold">wide-column</text>
+<text x="422" y="266.2" font-size="15" fill="#2b2724" font-weight="bold">graph</text>
+<text x="72" y="120.9" font-size="14" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">order:1</text>
+<text x="273" y="86.5" font-size="13" fill="#8a837c" text-anchor="middle" font-family="monospace" xml:space="preserve">7b 22 63 75 73 74 6f 6d</text>
+<text x="273" y="108.5" font-size="13" fill="#8a837c" text-anchor="middle" font-family="monospace" xml:space="preserve">65 72 22 3a 20 22 61 64</text>
+<text x="273" y="130.6" font-size="13" fill="#8a837c" text-anchor="middle" font-family="monospace" xml:space="preserve">61 22 2c 20 22 6c 69 6e</text>
+<text x="273" y="152.6" font-size="13" fill="#8a837c" text-anchor="middle" font-family="monospace" xml:space="preserve">65 73 22 3a 20 5b 7b …</text>
+<text x="200" y="204.6" font-size="13" fill="#2b2724" text-anchor="middle">120 bytes, not interpreted</text>
+<text x="422" y="58.5" font-size="13" fill="#2F5D7C" font-weight="bold" font-family="monospace" xml:space="preserve">order:1</text>
+<text x="422" y="82.5" font-size="13" fill="#2b2724" font-family="monospace" xml:space="preserve">{ customer: ada,</text>
+<text x="422" y="102.5" font-size="13" fill="#2b2724" font-family="monospace" xml:space="preserve">  lines: [</text>
+<text x="422" y="122.5" font-size="13" fill="#2b2724" font-family="monospace" xml:space="preserve">    { product: p1, name: Lamp, qty: 1 },</text>
+<text x="422" y="142.6" font-size="13" fill="#2b2724" font-family="monospace" xml:space="preserve">    { product: p2, name: Desk, qty: 1 }</text>
+<text x="422" y="162.6" font-size="13" fill="#2b2724" font-family="monospace" xml:space="preserve">  ]</text>
+<text x="422" y="182.6" font-size="13" fill="#2b2724" font-family="monospace" xml:space="preserve">}</text>
+<text x="600" y="216.6" font-size="13" fill="#2b2724" text-anchor="middle">every field can be searched</text>
+<text x="62" y="300.2" font-size="12" fill="#8a837c" text-anchor="middle">row key</text>
+<text x="62" y="347.6" font-size="13" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">order:1</text>
+<text x="157" y="332.1" font-size="13" fill="#2b2724" text-anchor="middle">customer</text>
+<text x="157" y="363.1" font-size="13" fill="#2b2724" text-anchor="middle">ada</text>
+<text x="247" y="332.1" font-size="13" fill="#2b2724" text-anchor="middle">line:p1</text>
+<text x="247" y="363.1" font-size="13" fill="#2b2724" text-anchor="middle">Lamp ×1</text>
+<text x="337" y="332.1" font-size="13" fill="#2b2724" text-anchor="middle">line:p2</text>
+<text x="337" y="363.1" font-size="13" fill="#2b2724" text-anchor="middle">Desk ×1</text>
+<text x="247" y="300.2" font-size="12" fill="#8a837c" text-anchor="middle">column keys, in sorted order</text>
+<text x="200" y="434.6" font-size="13" fill="#2b2724" text-anchor="middle">neighbouring cells are read together</text>
+<text x="512.5" y="335.6" font-size="13" fill="#2b2724" text-anchor="middle">placed</text>
+<text x="645" y="298.2" font-size="12" fill="#2b2724" text-anchor="middle">contains 1</text>
+<text x="720" y="294.6" font-size="13" fill="#2b2724" text-anchor="middle">Lamp</text>
+<text x="645" y="400.2" font-size="12" fill="#2b2724" text-anchor="middle">contains 1</text>
+<text x="720" y="404.6" font-size="13" fill="#2b2724" text-anchor="middle">Desk</text>
+<text x="450" y="349.6" font-size="13" fill="#2b2724" text-anchor="middle">Ada</text>
+<text x="575" y="349.2" font-size="12" fill="#2b2724" text-anchor="middle">order 1</text>
+<text x="520" y="449.6" font-size="13" fill="#2b2724" text-anchor="middle">edges are followed directly</text>
+</svg>

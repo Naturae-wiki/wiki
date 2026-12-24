@@ -113,7 +113,7 @@ with $\Delta_{ij}=\Delta m^2_{ij}L/4E$. At $E=4\unit{MeV}$ the slow phase is $\D
 
 ## Worked example 2: a beam of muon neutrinos
 
-The T2K experiment sends $\nu_\mu$ of about $0.6\unit{GeV}$ over $295\unit{km}$. With $\Delta m^2_{31}$ the phase is $1.267\times2.514\times10^{-3}\times295/0.6=1.566$, very close to $\pi/2=1.571$. The experiment sits at the first oscillation maximum. In vacuum the three-flavour formula gives probabilities $0.006$ for $\nu_\mu$, $0.048$ for $\nu_e$ and $0.946$ for $\nu_\tau$. Their sum is 1: neutrinos are not lost, they are relabelled. A $\nu_\tau$ of this energy cannot produce a tau, so it goes unseen in this channel.
+The T2K experiment sends $\nu_\mu$ of about $0.6\unit{GeV}$ over $295\unit{km}$. With $\Delta m^2_{31}$ the phase is $1.267\times2.514\times10^{-3}\times295/0.6=1.566$, very close to $\pi/2=1.571$. The experiment sits at the first oscillation maximum. In vacuum the three-flavour formula, with the complex phase of $U$ at its best-fit value of $207°$, gives probabilities $0.006$ for $\nu_\mu$, $0.048$ for $\nu_e$ and $0.946$ for $\nu_\tau$. Their sum is 1: neutrinos are not lost, they are relabelled. A $\nu_\tau$ of this energy cannot produce a tau, so it goes unseen in this channel.
 
 ## How it was discovered
 

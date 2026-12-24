@@ -1,0 +1,33 @@
+import sys
+from pathlib import Path
+sys.path.insert(0, str(next(p for p in Path(__file__).resolve().parents if p.name == "figures")))
+from naturae import plt, np, INK, RED, BLUE, GREEN, OCHRE, arrow, bare, save
+
+fig, (a, b) = plt.subplots(1, 2, figsize=(7.2, 3), gridspec_kw=dict(width_ratios=[1.3, 1]))
+g = lambda s: (np.cos(2 * np.pi * s), np.sin(2 * np.pi * s))
+near = np.array([0.9, 0.95, 0.98])
+a.plot([0.25, 1], [0, 0], color=INK, lw=2)
+a.plot([0, 0.25], [0, 0], color=RED, lw=4)
+a.plot([0], [0], "o", color=RED, ms=8)
+a.plot([0.25], [0], "o", mfc="white", mec=RED, ms=8)
+a.plot([1], [0], "o", mfc="white", mec=INK, ms=8)
+a.plot(near, 0 * near, "o", color=BLUE, ms=5)
+for s, t in [(0, "0"), (0.25, "1/4"), (1, "1")]:
+    a.text(s, -0.09, t, ha="center", va="top")
+a.set_xlim(-0.08, 1.35)
+a.set_ylim(-0.5, 0.5)
+arrow(a, (1.12, 0), (0.2, 0))
+a.text(1.22, 0.05, "$g$", ha="center", va="bottom")
+bare(a)
+s = np.linspace(0.25, 1, 100)
+b.plot(*g(s), color=INK, lw=2)
+s = np.linspace(0, 0.25, 40)
+b.plot(*g(s), color=RED, lw=4)
+b.plot(*g(0), "o", color=RED, ms=8)
+b.plot(*g(0.25), "o", mfc="white", mec=RED, ms=8)
+b.plot(*g(near), "o", color=BLUE, ms=5)
+b.text(1.12, 0.02, "$g(0)$", va="center")
+b.set_xlim(-1.15, 1.6)
+b.set_ylim(-1.2, 1.2)
+bare(b)
+save(fig)

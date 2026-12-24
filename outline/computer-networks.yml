@@ -51,6 +51,22 @@ sections:
         title: "Hypertext Transfer Protocol"
         summary: "The request and response protocol of the Web, its methods, status codes, caching and versions."
         prerequisites: [computer-networks/internet-protocols/transmission-control-protocol, computer-networks/internet-protocols/domain-name-system]
+      - id: computer-networks/internet-protocols/network-address-translation-and-firewalls
+        title: "Network address translation and firewalls"
+        summary: "Sharing one public address among many machines, and filtering what crosses the border."
+        prerequisites: [computer-networks/internet-protocols/ip-addressing, computer-networks/internet-protocols/transmission-control-protocol]
+      - id: computer-networks/internet-protocols/electronic-mail
+        title: "Electronic mail"
+        summary: "How a message travels between servers, and how its sender can be checked."
+        prerequisites: [computer-networks/internet-protocols/domain-name-system, computer-networks/internet-protocols/transmission-control-protocol]
+      - id: computer-networks/internet-protocols/content-delivery-and-load-balancing
+        title: "Content delivery and load balancing"
+        summary: "Copying content near its readers and sharing requests among servers."
+        prerequisites: [computer-networks/internet-protocols/hypertext-transfer-protocol, computer-networks/distributed-systems/consistent-hashing]
+      - id: computer-networks/internet-protocols/quality-of-service
+        title: "Quality of service"
+        summary: "Giving voice and video what they need on a shared network, with queues, shaping and priorities."
+        prerequisites: [computer-networks/network-foundations/packet-switching, computer-networks/internet-protocols/congestion-control]
   - id: computer-networks/distributed-systems
     title: "Distributed systems"
     pages:
@@ -74,3 +90,27 @@ sections:
         title: "MapReduce"
         summary: "Processing large data sets on many machines with two functions, a shuffle in between and automatic recovery."
         prerequisites: [algorithms-and-data-structures/searching-and-sorting/merge-sort, computer-networks/network-foundations/packet-switching]
+      - id: computer-networks/distributed-systems/replication-and-consistency-models
+        title: "Replication and consistency models"
+        summary: "Keeping copies of data on several machines, and what readers are promised about their freshness."
+        prerequisites: [computer-networks/distributed-systems/cap-theorem, computer-networks/distributed-systems/logical-clocks]
+      - id: computer-networks/distributed-systems/two-phase-commit
+        title: "Two-phase commit"
+        summary: "Making a transaction commit on every machine or on none, and why it can block."
+        prerequisites: [databases/database-systems/transactions, computer-networks/distributed-systems/consensus]
+      - id: computer-networks/distributed-systems/byzantine-fault-tolerance
+        title: "Byzantine fault tolerance"
+        summary: "Agreement when some participants may lie, and why more than two thirds must be honest."
+        prerequisites: [computer-networks/distributed-systems/consensus]
+      - id: computer-networks/distributed-systems/peer-to-peer-networks-and-distributed-hash-tables
+        title: "Peer-to-peer networks and distributed hash tables"
+        summary: "Finding data among millions of equal machines without a central index."
+        prerequisites: [computer-networks/distributed-systems/consistent-hashing]
+      - id: computer-networks/distributed-systems/conflict-free-replicated-data-types
+        title: "Conflict-free replicated data types"
+        summary: "Data that can be changed on every copy at once and still converge."
+        prerequisites: [computer-networks/distributed-systems/replication-and-consistency-models, discrete-mathematics/logic-and-proof/equivalence-relations-and-partial-orders]
+      - id: computer-networks/distributed-systems/blockchains
+        title: "Blockchains"
+        summary: "A shared ledger ordered by computation or stake instead of a trusted party."
+        prerequisites: [computer-networks/distributed-systems/byzantine-fault-tolerance, cryptography/public-key-cryptography/digital-signatures]

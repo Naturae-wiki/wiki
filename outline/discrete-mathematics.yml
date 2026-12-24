@@ -36,6 +36,10 @@ sections:
         title: "Gödel's incompleteness theorems"
         summary: "A consistent, effectively axiomatised theory containing arithmetic leaves some arithmetic sentences undecided and cannot prove its own consistency."
         prerequisites: [theory-of-computation/computability/halting-problem]
+      - id: discrete-mathematics/logic-and-proof/natural-deduction
+        title: "Natural deduction"
+        summary: "Proofs as trees built with introduction and elimination rules for each connective and quantifier."
+        prerequisites: [discrete-mathematics/logic-and-proof/predicate-logic, discrete-mathematics/graph-theory/trees]
   - id: discrete-mathematics/combinatorics
     title: "Combinatorics"
     pages:
@@ -55,6 +59,22 @@ sections:
         title: "Counting with generating functions"
         summary: "Encoding a sequence as the coefficients of a power series, to count objects and solve recurrences."
         prerequisites: [discrete-mathematics/combinatorics/recurrence-relations, discrete-mathematics/combinatorics/permutations-and-combinations]
+      - id: discrete-mathematics/combinatorics/catalan-numbers
+        title: "Catalan numbers"
+        summary: "One sequence that counts balanced brackets, binary trees and triangulations, and why."
+        prerequisites: [discrete-mathematics/combinatorics/counting-with-generating-functions, discrete-mathematics/graph-theory/trees]
+      - id: discrete-mathematics/combinatorics/counting-up-to-symmetry
+        title: "Counting up to symmetry"
+        summary: "Counting colourings that differ after rotation or reflection, with Burnside's lemma."
+        prerequisites: [discrete-mathematics/combinatorics/permutations-and-combinations, algebra/group-theory/finite-groups]
+      - id: discrete-mathematics/combinatorics/ramsey-theory
+        title: "Ramsey theory"
+        summary: "Large enough structures contain order, shown by the party problem and its bounds."
+        prerequisites: [discrete-mathematics/combinatorics/inclusion-exclusion-and-pigeonhole, discrete-mathematics/graph-theory/graph-colouring]
+      - id: discrete-mathematics/combinatorics/combinatorial-games-and-nim
+        title: "Combinatorial games and Nim"
+        summary: "Games without chance or hidden information, winning positions and the theory of Sprague and Grundy."
+        prerequisites: [discrete-mathematics/logic-and-proof/mathematical-induction, computer-architecture/digital-logic/binary-and-hexadecimal-numbers]
   - id: discrete-mathematics/graph-theory
     title: "Graph theory"
     pages:
@@ -78,6 +98,14 @@ sections:
         title: "Graph colouring"
         summary: "Assigning colours so that neighbours differ, the chromatic number, greedy colouring and bipartite graphs."
         prerequisites: [discrete-mathematics/graph-theory/graphs]
+      - id: discrete-mathematics/graph-theory/matchings-in-graphs
+        title: "Matchings in graphs"
+        summary: "Pairing vertices along edges, Hall's condition, augmenting paths and König's theorem."
+        prerequisites: [discrete-mathematics/graph-theory/graph-colouring, algorithms-and-data-structures/graph-algorithms/maximum-flow]
+      - id: discrete-mathematics/graph-theory/random-graphs
+        title: "Random graphs"
+        summary: "Graphs whose edges are drawn by chance, and the sudden appearance of a giant component."
+        prerequisites: [discrete-mathematics/graph-theory/graphs, probability-and-statistics/probability/expectation-and-variance]
   - id: discrete-mathematics/number-theory
     title: "Number theory"
     pages:
@@ -109,3 +137,11 @@ sections:
         title: "Primality testing"
         summary: "Deciding whether a number is prime without factoring it, from trial division to the Miller-Rabin test."
         prerequisites: [discrete-mathematics/number-theory/fermat-and-euler-theorems]
+      - id: discrete-mathematics/number-theory/linear-diophantine-equations
+        title: "Linear Diophantine equations"
+        summary: "Integer solutions of linear equations, when they exist and how to list them all."
+        prerequisites: [discrete-mathematics/number-theory/euclidean-algorithm]
+      - id: discrete-mathematics/number-theory/integer-factorisation
+        title: "Integer factorisation"
+        summary: "Splitting a number into primes, from trial division to Pollard's rho and the idea of sieves."
+        prerequisites: [discrete-mathematics/number-theory/primality-testing, algorithms-and-data-structures/foundations/analysis-of-algorithms]

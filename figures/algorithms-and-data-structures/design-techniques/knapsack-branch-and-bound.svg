@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 410" width="720" height="410" font-family="sans-serif">
+<path d="M450 74 L300 104" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M300 152 L180 182" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M180 230 L180 260" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M180 308 L100 338" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M180 308 L260 338" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M300 152 L420 182" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M450 74 L600 104" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="394" y="26" width="112" height="48" fill="#ffffff" stroke="#2b2724" stroke-width="1.5" rx="6"/>
+<rect x="244" y="104" width="112" height="48" fill="#ffffff" stroke="#2b2724" stroke-width="1.5" rx="6"/>
+<rect x="124" y="182" width="112" height="48" fill="#ffffff" stroke="#2b2724" stroke-width="1.5" rx="6"/>
+<rect x="124" y="260" width="112" height="48" fill="#ffffff" stroke="#2b2724" stroke-width="1.5" rx="6"/>
+<rect x="44" y="338" width="112" height="48" fill="#dfe8d5" stroke="#2b2724" stroke-width="1.5" rx="6"/>
+<rect x="204" y="338" width="112" height="48" fill="#ffffff" stroke="#2b2724" stroke-width="1.5" rx="6"/>
+<rect x="364" y="182" width="112" height="48" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5" rx="6" stroke-dasharray="5 4"/>
+<rect x="544" y="104" width="112" height="48" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5" rx="6" stroke-dasharray="5 4"/>
+<text x="450" y="46.4" font-size="13" fill="#2b2724" text-anchor="middle">value 0</text>
+<text x="450" y="62.7" font-size="13" fill="#2b2724" text-anchor="middle">bound 50.5</text>
+<text x="510" y="40.2" font-size="12" fill="#8a837c">(1)</text>
+<text x="357" y="88.5" font-size="13" fill="#2b2724" text-anchor="end">take 1</text>
+<text x="300" y="124.4" font-size="13" fill="#2b2724" text-anchor="middle">value 12</text>
+<text x="300" y="140.7" font-size="13" fill="#2b2724" text-anchor="middle">bound 50.5</text>
+<text x="360" y="118.2" font-size="12" fill="#8a837c">(2)</text>
+<text x="222" y="166.6" font-size="13" fill="#2b2724" text-anchor="end">take 2</text>
+<text x="180" y="202.4" font-size="13" fill="#2b2724" text-anchor="middle">value 37</text>
+<text x="180" y="218.7" font-size="13" fill="#2b2724" text-anchor="middle">bound 50.5</text>
+<text x="240" y="196.2" font-size="12" fill="#8a837c">(3)</text>
+<text x="188" y="249.6" font-size="13" fill="#2b2724">leave 3 (too heavy)</text>
+<text x="180" y="280.4" font-size="13" fill="#2b2724" text-anchor="middle">value 37</text>
+<text x="180" y="296.7" font-size="13" fill="#2b2724" text-anchor="middle">bound 49</text>
+<text x="240" y="274.2" font-size="12" fill="#8a837c">(4)</text>
+<text x="122" y="322.6" font-size="13" fill="#2b2724" text-anchor="end">take 4</text>
+<text x="100" y="358.4" font-size="13" fill="#2b2724" text-anchor="middle">value 49</text>
+<text x="100" y="374.7" font-size="13" fill="#2b2724" text-anchor="middle">bound 49</text>
+<text x="160" y="352.2" font-size="12" fill="#8a837c">(5)</text>
+<text x="238" y="322.6" font-size="13" fill="#2b2724">leave 4</text>
+<text x="260" y="358.4" font-size="13" fill="#2b2724" text-anchor="middle">value 37</text>
+<text x="260" y="374.7" font-size="13" fill="#2b2724" text-anchor="middle">bound 37</text>
+<text x="320" y="352.2" font-size="12" fill="#8a837c">(6)</text>
+<text x="378" y="166.6" font-size="13" fill="#2b2724">leave 2</text>
+<text x="420" y="202.4" font-size="13" fill="#2b2724" text-anchor="middle">value 12</text>
+<text x="420" y="218.7" font-size="13" fill="#2b2724" text-anchor="middle">bound 42</text>
+<text x="480" y="196.2" font-size="12" fill="#8a837c">(7)</text>
+<text x="420" y="246.2" font-size="12" fill="#2b2724" text-anchor="middle">cut: not above 49</text>
+<text x="543" y="88.5" font-size="13" fill="#2b2724">leave 1</text>
+<text x="600" y="124.4" font-size="13" fill="#2b2724" text-anchor="middle">value 0</text>
+<text x="600" y="140.7" font-size="13" fill="#2b2724" text-anchor="middle">bound 47</text>
+<text x="660" y="118.2" font-size="12" fill="#8a837c">(8)</text>
+<text x="600" y="168.2" font-size="12" fill="#2b2724" text-anchor="middle">cut: not above 49</text>
+</svg>

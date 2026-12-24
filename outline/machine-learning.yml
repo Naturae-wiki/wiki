@@ -20,6 +20,18 @@ sections:
         title: "Gradient descent"
         summary: "Minimising a function by small steps downhill, the choice of the step, and the stochastic version used for large data."
         prerequisites: [machine-learning/learning-foundations/supervised-learning, geometry/vector-and-tensor-calculus/gradient]
+      - id: machine-learning/learning-foundations/feature-engineering
+        title: "Preparing data for learning"
+        summary: "Cleaning, scaling and encoding data without leaking the answer into the training set."
+        prerequisites: [machine-learning/learning-foundations/model-evaluation-and-cross-validation, probability-and-statistics/statistics/descriptive-statistics]
+      - id: machine-learning/learning-foundations/statistical-learning-theory
+        title: "Statistical learning theory"
+        summary: "How many examples are enough to trust what was learned, with uniform convergence and the VC dimension."
+        prerequisites: [machine-learning/learning-foundations/overfitting-and-regularisation, probability-and-statistics/probability/concentration-inequalities]
+      - id: machine-learning/learning-foundations/fairness-and-interpretability
+        title: "Fairness and interpretability"
+        summary: "Explaining what a model relies on, and why reasonable definitions of fairness can conflict."
+        prerequisites: [machine-learning/learning-foundations/model-evaluation-and-cross-validation, probability-and-statistics/probability/conditional-probability-and-independence]
   - id: machine-learning/classical-models
     title: "Classical models"
     pages:
@@ -55,6 +67,34 @@ sections:
         title: "Principal component analysis"
         summary: "The directions along which data vary most, from the eigenvectors of the covariance matrix."
         prerequisites: [machine-learning/learning-foundations/supervised-learning, algebra/linear-algebra/spectral-theorem]
+      - id: machine-learning/classical-models/boosting
+        title: "Boosting"
+        summary: "Adding weak models one after another, each correcting the errors of those before."
+        prerequisites: [machine-learning/classical-models/decision-trees-and-random-forests, machine-learning/learning-foundations/gradient-descent]
+      - id: machine-learning/classical-models/hierarchical-and-density-based-clustering
+        title: "Hierarchical and density-based clustering"
+        summary: "Grouping points by merging the nearest or by following dense regions."
+        prerequisites: [machine-learning/classical-models/k-means-clustering]
+      - id: machine-learning/classical-models/gaussian-mixtures-and-the-em-algorithm
+        title: "Gaussian mixtures and the EM algorithm"
+        summary: "Soft clusters found by alternating guesses of membership and of parameters."
+        prerequisites: [machine-learning/classical-models/k-means-clustering, probability-and-statistics/probability/multivariate-gaussian-distribution]
+      - id: machine-learning/classical-models/hidden-markov-models
+        title: "Hidden Markov models"
+        summary: "Sequences driven by unseen states, with the forward and Viterbi algorithms."
+        prerequisites: [probability-and-statistics/stochastic-processes/markov-chains, algorithms-and-data-structures/design-techniques/dynamic-programming, probability-and-statistics/probability/bayes-theorem]
+      - id: machine-learning/classical-models/bayesian-networks
+        title: "Bayesian networks"
+        summary: "Graphs that factor a joint distribution, reveal independences and answer queries."
+        prerequisites: [probability-and-statistics/probability/bayes-theorem, algorithms-and-data-structures/graph-algorithms/topological-sorting]
+      - id: machine-learning/classical-models/gaussian-processes
+        title: "Gaussian processes"
+        summary: "Predicting functions with uncertainty from the assumption that nearby points have similar values."
+        prerequisites: [probability-and-statistics/probability/multivariate-gaussian-distribution, probability-and-statistics/statistics/bayesian-inference]
+      - id: machine-learning/classical-models/recommender-systems
+        title: "Recommender systems"
+        summary: "Predicting what someone will like from the ratings of others, by neighbours and matrix factorisation."
+        prerequisites: [machine-learning/learning-foundations/gradient-descent, machine-learning/classical-models/k-nearest-neighbours]
   - id: machine-learning/neural-networks
     title: "Neural networks"
     pages:
@@ -98,6 +138,22 @@ sections:
         title: "Generative models"
         summary: "Learning to produce new samples, with autoencoders, adversarial networks and diffusion models."
         prerequisites: [machine-learning/neural-networks/backpropagation, information-theory/information-and-entropy/relative-entropy]
+      - id: machine-learning/neural-networks/graph-neural-networks
+        title: "Graph neural networks"
+        summary: "Learning on graphs by letting each node combine messages from its neighbours."
+        prerequisites: [machine-learning/neural-networks/training-deep-networks, discrete-mathematics/graph-theory/graphs]
+      - id: machine-learning/neural-networks/transfer-learning
+        title: "Transfer learning"
+        summary: "Reusing a trained network on a new task with little data."
+        prerequisites: [machine-learning/neural-networks/convolutional-neural-networks, machine-learning/neural-networks/language-models]
+      - id: machine-learning/neural-networks/adversarial-examples
+        title: "Adversarial examples"
+        summary: "Tiny changes to an input that fool a network, why they exist and how to resist them."
+        prerequisites: [machine-learning/neural-networks/training-deep-networks]
+      - id: machine-learning/neural-networks/tokenisation
+        title: "Tokenisation"
+        summary: "Cutting text into the units a language model reads, with byte pair encoding."
+        prerequisites: [machine-learning/neural-networks/language-models, computer-architecture/digital-logic/character-encoding]
   - id: machine-learning/decisions-and-learning
     title: "Decisions and learning"
     pages:
@@ -113,3 +169,19 @@ sections:
         title: "Game tree search"
         summary: "Playing two-player games by looking ahead, with minimax, alpha-beta pruning and Monte Carlo tree search."
         prerequisites: [algorithms-and-data-structures/graph-algorithms/depth-first-search, algorithms-and-data-structures/design-techniques/randomised-algorithms]
+      - id: machine-learning/decisions-and-learning/multi-armed-bandits
+        title: "Multi-armed bandits"
+        summary: "Choosing among uncertain options while learning about them, and measuring the regret."
+        prerequisites: [machine-learning/decisions-and-learning/reinforcement-learning, probability-and-statistics/probability/concentration-inequalities]
+      - id: machine-learning/decisions-and-learning/policy-gradient-methods
+        title: "Policy gradient methods"
+        summary: "Improving a randomised strategy directly by gradient ascent on the reward."
+        prerequisites: [machine-learning/decisions-and-learning/reinforcement-learning, machine-learning/neural-networks/backpropagation]
+      - id: machine-learning/decisions-and-learning/constraint-satisfaction-problems
+        title: "Constraint satisfaction problems"
+        summary: "Assigning values under constraints, with propagation to prune the search."
+        prerequisites: [algorithms-and-data-structures/design-techniques/backtracking-and-branch-and-bound, discrete-mathematics/graph-theory/graph-colouring]
+      - id: machine-learning/decisions-and-learning/automated-planning
+        title: "Automated planning"
+        summary: "Finding a sequence of actions that reaches a goal, described by preconditions and effects."
+        prerequisites: [algorithms-and-data-structures/graph-algorithms/a-star-search, discrete-mathematics/logic-and-proof/propositional-logic]
