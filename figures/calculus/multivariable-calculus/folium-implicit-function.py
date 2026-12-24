@@ -1,0 +1,28 @@
+import sys
+from pathlib import Path
+sys.path.insert(0, str(next(p for p in Path(__file__).resolve().parents if p.name == "figures")))
+from naturae import plt, np, INK, RED, BLUE, GREEN, OCHRE, arrow, bare, save
+
+# x^3 + y^3 = 3xy in polar form: r = 3 cos t sin t / (cos^3 t + sin^3 t)
+t = np.linspace(-0.62, np.pi / 2 + 0.62, 190)
+r = 3 * np.cos(t) * np.sin(t) / (np.cos(t)**3 + np.sin(t)**3)
+fig, ax = plt.subplots(figsize=(5, 4.6))
+ax.axhline(0, color=INK, lw=0.6)
+ax.axvline(0, color=INK, lw=0.6)
+ax.plot(r * np.cos(t), r * np.sin(t), color=BLUE, lw=2)
+d = np.array([-0.4, 0.4])
+ax.plot(1.5 + d, 1.5 - d, color=RED, lw=1.5)
+ax.plot(1.5, 1.5, "o", color=RED)
+ax.text(1.68, 1.55, "A: slope $-1$", color=RED)
+bx, by = 4**(1 / 3), 2**(1 / 3)
+ax.plot([bx, bx], [by - 0.5, by + 0.5], color=GREEN, lw=1.5)
+ax.plot(bx, by, "o", color=GREEN)
+ax.text(bx + 0.1, by - 0.52, "B: $F_y = 0$", color=GREEN)
+ax.plot(0, 0, "o", color=OCHRE)
+ax.text(-1.25, -0.3, "$F_x = F_y = 0$", color=OCHRE)
+ax.set_xlim(-1.6, 2.9)
+ax.set_ylim(-1.6, 2.4)
+ax.set_aspect("equal")
+ax.set_xlabel("$x$")
+ax.set_ylabel("$y$")
+save(fig)

@@ -67,6 +67,18 @@ sections:
         title: "Superscalar and out-of-order execution"
         summary: "Starting several instructions per cycle, in the order their data is ready, with register renaming."
         prerequisites: [computer-architecture/processors/branch-prediction]
+      - id: computer-architecture/processors/interrupts-and-input-output
+        title: "Interrupts and input/output"
+        summary: "How devices get a processor's attention and move data without its help."
+        prerequisites: [computer-architecture/processors/instruction-sets-and-assembly-language]
+      - id: computer-architecture/processors/vector-instructions
+        title: "Vector instructions"
+        summary: "One instruction that works on several numbers at once, and what stops a loop from using it."
+        prerequisites: [computer-architecture/processors/instruction-sets-and-assembly-language, computer-architecture/processors/processor-performance]
+      - id: computer-architecture/processors/programmable-logic
+        title: "Programmable logic"
+        summary: "Chips whose circuits are defined after manufacture, from lookup tables to hardware description languages."
+        prerequisites: [computer-architecture/digital-logic/finite-state-machines]
   - id: computer-architecture/memory-and-parallelism
     title: "Memory and parallelism"
     pages:
@@ -94,3 +106,11 @@ sections:
         title: "Graphics processing units"
         summary: "Processors with many simple lanes running the same instruction on different data, and when they win."
         prerequisites: [computer-architecture/memory-and-parallelism/multicore-processors-and-cache-coherence, computer-architecture/memory-and-parallelism/amdahl-law]
+      - id: computer-architecture/memory-and-parallelism/memory-consistency-models
+        title: "Memory consistency models"
+        summary: "Which orders of reads and writes other cores may observe, and the fences that restore order."
+        prerequisites: [computer-architecture/memory-and-parallelism/multicore-processors-and-cache-coherence, operating-systems/concurrency/race-conditions-and-mutual-exclusion]
+      - id: computer-architecture/memory-and-parallelism/raid
+        title: "Redundant arrays of discs"
+        summary: "Joining several drives for speed and to survive failures, with mirrors and parity."
+        prerequisites: [computer-architecture/memory-and-parallelism/storage-devices, computer-architecture/digital-logic/boolean-algebra-and-logic-gates]

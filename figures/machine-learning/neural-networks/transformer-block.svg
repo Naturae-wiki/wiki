@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 210" width="800" height="210" font-family="sans-serif">
+<path d="M30 120 L88 120" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M172 120 L200 120" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M330 120 L366 120" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M394 120 L452 120" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M536 120 L564 120" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M684 120 L712 120" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M740 120 L776 120" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M56 120 L56 50 L380 50 L380 106" fill="none" stroke="#2b2724" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M420 120 L420 50 L726 50 L726 106" fill="none" stroke="#2b2724" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M88 120 L79.7 116.5 L79.7 123.5 Z" fill="#2b2724"/>
+<rect x="88" y="96" width="84" height="48" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M200 120 L191.7 116.5 L191.7 123.5 Z" fill="#2b2724"/>
+<rect x="200" y="86" width="130" height="68" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M366 120 L357.7 116.5 L357.7 123.5 Z" fill="#2b2724"/>
+<circle cx="380" cy="120" r="14" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M452 120 L443.7 116.5 L443.7 123.5 Z" fill="#2b2724"/>
+<rect x="452" y="96" width="84" height="48" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M564 120 L555.7 116.5 L555.7 123.5 Z" fill="#2b2724"/>
+<rect x="564" y="86" width="120" height="68" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M712 120 L703.7 116.5 L703.7 123.5 Z" fill="#2b2724"/>
+<circle cx="726" cy="120" r="14" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M776 120 L767.7 116.5 L767.7 123.5 Z" fill="#2b2724"/>
+<path d="M380 106 L383.5 97.7 L376.5 97.7 Z" fill="#2b2724"/>
+<path d="M726 106 L729.5 97.7 L722.5 97.7 Z" fill="#2b2724"/>
+<text x="12" y="125.6" font-size="16" fill="#2b2724" font-weight="bold">X</text>
+<text x="130" y="116.4" font-size="13" fill="#2b2724" text-anchor="middle">layer</text>
+<text x="130" y="132.7" font-size="13" fill="#2b2724" text-anchor="middle">norm</text>
+<text x="265" y="116.2" font-size="14" fill="#2b2724" text-anchor="middle">multi-head</text>
+<text x="265" y="133.7" font-size="14" fill="#2b2724" text-anchor="middle">self-attention</text>
+<text x="380" y="126.3" font-size="18" fill="#2b2724" text-anchor="middle">+</text>
+<text x="494" y="116.4" font-size="13" fill="#2b2724" text-anchor="middle">layer</text>
+<text x="494" y="132.7" font-size="13" fill="#2b2724" text-anchor="middle">norm</text>
+<text x="624" y="116.2" font-size="14" fill="#2b2724" text-anchor="middle">feedforward</text>
+<text x="624" y="133.7" font-size="14" fill="#2b2724" text-anchor="middle">network</text>
+<text x="726" y="126.3" font-size="18" fill="#2b2724" text-anchor="middle">+</text>
+<text x="788" y="125.6" font-size="16" fill="#2b2724" text-anchor="middle" font-weight="bold">X′</text>
+<text x="218" y="40.5" font-size="13" fill="#2b2724" text-anchor="middle">residual connection</text>
+<text x="573" y="40.5" font-size="13" fill="#2b2724" text-anchor="middle">residual connection</text>
+<text x="265" y="180.6" font-size="13" fill="#2F5D7C" text-anchor="middle">mixes the positions (rows)</text>
+<text x="624" y="180.6" font-size="13" fill="#8C3B2E" text-anchor="middle">same map at each position</text>
+</svg>
