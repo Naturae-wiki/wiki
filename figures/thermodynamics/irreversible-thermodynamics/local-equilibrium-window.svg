@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 352" width="660" height="352" font-family="DejaVu Sans, Verdana, sans-serif" fill="#2b2724">
+<rect x="219.4" y="30" width="270.5" height="270" fill="#5B7F3A" fill-opacity="0.14"/>
+<text x="354.7" y="50.0" text-anchor="middle" fill="#5B7F3A" font-size="12">usable cells: both below 0.1 %</text>
+<path d="M78 30V300H630" stroke="#2b2724" stroke-width="1.0" fill="none"/>
+<path d="M78 131.2H630" stroke="#2b2724" stroke-width="0.8" fill="none" stroke-dasharray="2 4"/>
+<text x="630.0" y="125.2" text-anchor="end" fill="#2b2724" font-size="12">0.1 %</text>
+<path d="M78.0 300v5" stroke="#2b2724" stroke-width="1.0" fill="none"/>
+<text x="78.0" y="319.0" text-anchor="middle" fill="#2b2724" font-size="12">10 nm</text>
+<path d="M170.0 300v5" stroke="#2b2724" stroke-width="1.0" fill="none"/>
+<text x="170.0" y="319.0" text-anchor="middle" fill="#2b2724" font-size="12">100 nm</text>
+<path d="M262.0 300v5" stroke="#2b2724" stroke-width="1.0" fill="none"/>
+<text x="262.0" y="319.0" text-anchor="middle" fill="#2b2724" font-size="12">1 µm</text>
+<path d="M354.0 300v5" stroke="#2b2724" stroke-width="1.0" fill="none"/>
+<text x="354.0" y="319.0" text-anchor="middle" fill="#2b2724" font-size="12">10 µm</text>
+<path d="M446.0 300v5" stroke="#2b2724" stroke-width="1.0" fill="none"/>
+<text x="446.0" y="319.0" text-anchor="middle" fill="#2b2724" font-size="12">100 µm</text>
+<path d="M538.0 300v5" stroke="#2b2724" stroke-width="1.0" fill="none"/>
+<text x="538.0" y="319.0" text-anchor="middle" fill="#2b2724" font-size="12">1 mm</text>
+<path d="M630.0 300v5" stroke="#2b2724" stroke-width="1.0" fill="none"/>
+<text x="630.0" y="319.0" text-anchor="middle" fill="#2b2724" font-size="12">1 cm</text>
+<path d="M78 30.0h-5" stroke="#2b2724" stroke-width="1.0" fill="none"/>
+<text x="69.0" y="34.0" text-anchor="end" fill="#2b2724" font-size="12">1</text>
+<path d="M78 97.5h-5" stroke="#2b2724" stroke-width="1.0" fill="none"/>
+<text x="69.0" y="101.5" text-anchor="end" fill="#2b2724" font-size="12">10⁻²</text>
+<path d="M78 165.0h-5" stroke="#2b2724" stroke-width="1.0" fill="none"/>
+<text x="69.0" y="169.0" text-anchor="end" fill="#2b2724" font-size="12">10⁻⁴</text>
+<path d="M78 232.5h-5" stroke="#2b2724" stroke-width="1.0" fill="none"/>
+<text x="69.0" y="236.5" text-anchor="end" fill="#2b2724" font-size="12">10⁻⁶</text>
+<path d="M78 300.0h-5" stroke="#2b2724" stroke-width="1.0" fill="none"/>
+<text x="69.0" y="304.0" text-anchor="end" fill="#2b2724" font-size="12">10⁻⁸</text>
+<path d="M78.0 53.4L526.1 300.0" stroke="#8C3B2E" stroke-width="2.2" fill="none"/>
+<path d="M78.0 282.4L630.0 79.9" stroke="#2F5D7C" stroke-width="2.2" fill="none" stroke-dasharray="8 4"/>
+<path d="M154.6 300V64" stroke="#B07A2A" stroke-width="1.8" fill="none" stroke-dasharray="3 3"/>
+<text x="154.6" y="56.0" text-anchor="middle" fill="#B07A2A" font-size="12">mean free path</text>
+<text x="357.8" y="247.9" text-anchor="end" fill="#8C3B2E" font-size="12">fluctuations</text>
+<text x="357.8" y="263.9" text-anchor="end" fill="#8C3B2E" font-size="12">1/√N</text>
+<text x="630.0" y="162.3" text-anchor="end" fill="#2F5D7C" font-size="12">change of T across</text>
+<text x="630.0" y="178.3" text-anchor="end" fill="#2F5D7C" font-size="12">the cell, a|∇T|/T</text>
+<text x="354.0" y="342.0" text-anchor="middle" fill="#2b2724" font-size="12">side of the cell, a</text>
+<text x="18.0" y="165.0" text-anchor="middle" fill="#2b2724" font-size="12" transform="rotate(-90 18.0 165.0)">relative size</text>
+</svg>

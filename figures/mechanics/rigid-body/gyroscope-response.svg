@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 290" width="660" height="290" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<text x="165.0" y="20.0" fill="#2b2724" text-anchor="middle">pushing the axle of a spinning rotor</text>
+<text x="515.0" y="20.0" fill="#2b2724" text-anchor="middle">the same, seen from above</text>
+<path d="M50.6 150.0L165.0 150.0" fill="none" stroke="#2b2724" stroke-width="4"/>
+<path d="M194.7 128.9L194.1 115.6L192.1 103.9L189.0 94.1L184.9 86.8L179.8 82.3L174.2 80.7L168.1 82.2L161.9 86.6L155.8 93.8L150.2 103.4L145.1 115.1L141.0 128.3L137.9 142.4L135.9 156.9L135.3 171.1L135.9 184.4L137.9 196.1L141.0 205.9L145.1 213.2L150.1 217.7L155.8 219.3L161.9 217.8L168.1 213.4L174.2 206.2L179.8 196.6L184.9 184.9L189.0 171.7L192.1 157.6L194.1 143.1L194.7 128.9" fill="#e6e1d8" stroke="#2b2724" stroke-width="3"/>
+<path d="M165.0 150.0L279.4 150.0" fill="none" stroke="#2b2724" stroke-width="4"/>
+<path d="M164.6 80.1L159.3 88.0L154.4 97.4L150.0 108.1L146.1 119.9L142.9 132.3L140.5 145.3L138.9 158.3L138.2 171.2L138.4 183.5" fill="none" stroke="#2F5D7C" stroke-width="2"/><path d="M138.4 183.5L139.4 195.0" fill="none" stroke="#2F5D7C" stroke-width="2"/><polygon points="139.4,195.0 139.4,195.0 139.4,195.0" fill="#2F5D7C"/><path d="M138.9 158.3L139.3 187.0" fill="none" stroke="#2F5D7C" stroke-width="0.1"/><polygon points="139.4,195.0 135.9,187.0 142.6,186.9" fill="#2F5D7C"/>
+<text x="54.0" y="95.0" fill="#2F5D7C" text-anchor="start">spin</text>
+<path d="M279.4 150.0L332.0 150.0" fill="none" stroke="#2F5D7C" stroke-width="3"/><polygon points="341.0,150.0 332.0,153.8 332.0,146.2" fill="#2F5D7C"/>
+<text x="346.0" y="154.0" fill="#2F5D7C" text-anchor="start"><tspan font-style="italic">L</tspan></text>
+<path d="M279.4 150.0L279.4 203.0" fill="none" stroke="#8C3B2E" stroke-width="2.5"/><polygon points="279.4,212.0 275.6,203.0 283.2,203.0" fill="#8C3B2E"/>
+<text x="286.4" y="208.0" fill="#8C3B2E" text-anchor="start">push <tspan font-style="italic">F</tspan></text>
+<path d="M279.4 150.0L309.7 128.5" fill="none" stroke="#B07A2A" stroke-width="2.5" stroke-dasharray="6 3"/><polygon points="317.0,123.2 311.9,131.5 307.5,125.4" fill="#B07A2A"/>
+<text x="292.0" y="102.2" fill="#B07A2A" text-anchor="middle">torque <tspan font-style="italic">τ</tspan>: the end</text>
+<text x="292.0" y="116.2" fill="#B07A2A" text-anchor="middle">moves this way</text>
+<text x="165.0" y="262.0" fill="#2b2724" text-anchor="middle">the push is down, the motion is away from you</text>
+<path d="M420.0 195.0L596.0 195.0" fill="none" stroke="#2F5D7C" stroke-width="3"/><polygon points="605.0,195.0 596.0,198.8 596.0,191.2" fill="#2F5D7C"/>
+<path d="M420.0 195.0L580.8 123.4" fill="none" stroke="#2F5D7C" stroke-width="3" stroke-dasharray="8 4"/><polygon points="589.0,119.8 582.3,126.9 579.2,120.0" fill="#2F5D7C"/>
+<path d="M605.0 195.0L590.9 128.6" fill="none" stroke="#B07A2A" stroke-width="2.5" stroke-dasharray="6 3"/><polygon points="589.0,119.8 594.6,127.8 587.2,129.3" fill="#B07A2A"/>
+<text x="515.0" y="213.0" fill="#2F5D7C" text-anchor="middle"><tspan font-style="italic">L</tspan> at time <tspan font-style="italic">t</tspan></text>
+<text x="492.0" y="143.0" fill="#2F5D7C" text-anchor="middle" transform="rotate(-24 492 153)"><tspan font-style="italic">L</tspan> at time <tspan font-style="italic">t</tspan> + Δ<tspan font-style="italic">t</tspan></text>
+<text x="607.0" y="155.0" fill="#B07A2A" text-anchor="start"><tspan font-style="italic">τ</tspan> Δ<tspan font-style="italic">t</tspan></text>
+<path d="M502.0 195.0L501.8 189.3L501.2 183.6L500.2 178.0L498.8 172.4L497.1 167.0L494.9 161.6" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="510.0" y="182.0" fill="#2b2724" text-anchor="start"><tspan font-style="italic">Ω</tspan> Δ<tspan font-style="italic">t</tspan></text>
+<text x="515.0" y="262.0" fill="#2b2724" text-anchor="middle"><tspan font-style="italic">L</tspan> <tspan font-style="italic">Ω</tspan> Δ<tspan font-style="italic">t</tspan> = <tspan font-style="italic">τ</tspan> Δ<tspan font-style="italic">t</tspan>, so <tspan font-style="italic">Ω</tspan> = <tspan font-style="italic">τ</tspan>/<tspan font-style="italic">L</tspan></text>
+</svg>

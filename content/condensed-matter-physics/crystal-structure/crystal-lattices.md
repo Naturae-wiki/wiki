@@ -4,6 +4,7 @@ title: "Crystal lattices and the unit cell"
 summary: "A crystal as a periodic arrangement of atoms described by a lattice plus a basis, with primitive and conventional unit cells."
 prerequisites: []
 tags: [condensed-matter, crystallography, lattice, basis, unit-cell, wigner-seitz]
+aliases: [reticoli cristallini, cella elementare]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

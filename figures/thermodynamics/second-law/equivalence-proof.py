@@ -44,7 +44,7 @@ ax.text(-0.4, 0, "K", ha="center", va="center")
 ax.annotate("", xy=(-0.4, 0.45), xytext=(-0.4, 1.1), arrowprops=dict(arrowstyle="-|>", color=RED, lw=2.5))
 ax.text(-0.3, 0.75, "$Q$", color=RED)
 ax.annotate("", xy=(0.75, 0), xytext=(0.05, 0), arrowprops=dict(arrowstyle="-|>", color=INK, lw=2.5))
-ax.text(0.25, 0.12, "$W = Q$")
+ax.text(0.4, 0.28, "$W = Q$", ha="center", fontsize=9)
 device(ax, 1.2, "R", "$Q_c + W$", "$Q_c$", "", up=True)
 ax.set_title("no Kelvin-Planck → no Clausius", fontsize=10)
 for ax in axs:
