@@ -70,7 +70,7 @@ r = 5 * STEP / M
 out.append(poly([c, (c[0] + r * sin(mu), Y - r * cos(mu))], INK, 1.5))
 out.append(f'<circle cx="{X}" cy="{Y}" r="5" fill="{INK}"/><path d="M{X + 8} {Y}h30m-8 -4l8 4l-8 4" stroke="{INK}" stroke-width="2"/>')
 out.append(f'<path d="M{X - 60} {Y}A60 60 0 0 1 {X - 60 * cos(mu):.1f} {Y - 60 * sin(mu):.1f}" stroke="{INK}"/>')
-out.append(text(X - 20, Y - 4, "μ") + text(c[0] + 14, Y - 40, "ct", anchor="end") + text(X + 24, Y + 20, "v"))
+out.append(text(X - 40, Y - 5, "μ") + text(c[0] + 14, Y - 40, "ct", anchor="end") + text(X + 24, Y + 20, "v"))
 out.append(text(X - 20, Y - 90, "no signal yet") + text(X - 20, Y + 98, "no signal yet"))
 out.append(text(145, 332, "sin μ = ct / vt = 1/M"))
 

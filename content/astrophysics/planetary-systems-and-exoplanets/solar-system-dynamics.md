@@ -74,7 +74,7 @@ At the perihelion of Pluto $\lambda_\text{P} = \varpi_\text{P}$, so $\varphi = 2
 
 Panel (b) is a numerical integration with a massless Pluto, a circular orbit for Neptune, and all motion in one plane. The resonant body, started $82^\circ$ from the centre, swings by that much on each side with a period of about $19\,000$ years and never comes within $16\unit{au}$ of Neptune in the $60\,000$ years computed. The body started $1.2\%$ farther out has no protection. It passes within $0.3\unit{au}$ of Neptune in the first $20\,000$ years, and its orbit changes completely.
 
-**Moons.** The mean motions of Io, Europa and Ganymede, from periods of $1.769138$, $3.551181$ and $7.154553$ days, are $203.489$, $101.375$ and $50.318$ degrees per day. Neighbours are near $2:1$ but miss it by the same amount, $0.739$ degrees per day in both pairs. So $n_1 - 3n_2 + 2n_3 = 0$ within the precision of the data. One consequence is that the three moons are never in line on the same side of Jupiter.
+**Moons.** The mean motions of Io, Europa and Ganymede, from periods of $1.769138$, $3.551181$ and $7.154553$ days, are $203.489$, $101.375$ and $50.318$ degrees per day. Neighbours are near $2:1$ but miss it by the same amount, $0.739$ degrees per day in both pairs. So $n_1 - 3n_2 + 2n_3 = 0$ within the precision of the data. The combination of longitudes $\lambda_1 - 3\lambda_2 + 2\lambda_3$ therefore stays constant, and observation gives the value $180^\circ$, apart from a tiny libration. If the three moons were in line on the same side of Jupiter it would be $0$, so that never happens.
 
 **Near misses.** Jupiter and Saturn have periods of $4332.6$ and $10759.2$ days, with ratio $2.483$, close to $5/2$ but not locked. The combination $5\lambda_\text{S} - 2\lambda_\text{J}$ turns once in $1/(5/P_\text{S} - 2/P_\text{J}) = 883$ years, and the two planets run slightly ahead and behind their mean positions with that period.
 
@@ -116,7 +116,7 @@ $$
 C = \sum_k m_k\sqrt{GMa_k}\left(1 - \sqrt{1-e_k^2}\cos i_k\right),
 $$
 
-where $i_k$ is the inclination to the plane perpendicular to the total angular momentum. If one planet becomes more circular, another must become more eccentric or inclined.
+where $i_k$ is the inclination to the plane perpendicular to the total angular momentum. If the orbit of one planet becomes more circular without becoming more inclined, another must become more eccentric or more inclined.
 
 ## Is the solar system stable?
 

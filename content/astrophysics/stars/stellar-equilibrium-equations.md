@@ -56,7 +56,7 @@ Three functions describing matter close the system: the equation of state $\rho(
 
 **Generation.** The shell between $r$ and $r + \dd r$ has mass $4\pi r^2\rho\,\dd r$ and releases the power $4\pi r^2\rho\,\varepsilon\,\dd r$. In a steady state the shell does not store energy, so what leaves exceeds what enters by just this amount: $L(r + \dd r) - L(r) = 4\pi r^2\rho\,\varepsilon\,\dd r$. Dividing by $\dd r$ gives the third equation. Neutrinos escape directly, so their energy is left out of $\varepsilon$. When a star contracts or expands, the heat its gas gives up or absorbs must be added.
 
-**Radiative transport.** Stellar gas is extremely opaque. A photon travels a mean free path $1/\kappa\rho$, typically a fraction of a millimetre, before being absorbed or scattered. Locally the radiation is therefore almost perfect blackbody radiation, with pressure
+**Radiative transport.** Stellar gas is extremely opaque. A photon travels a mean free path $1/\kappa\rho$, a fraction of a millimetre in the deep interior, before being absorbed or scattered. Locally the radiation is therefore almost perfect blackbody radiation, with pressure
 
 $$
 P_\text{rad} = \frac13a_\text{rad}T^4 .
@@ -97,7 +97,7 @@ In the deep interior convection is so efficient that the true gradient exceeds $
 
 Four first-order equations need four conditions. Two hold at the centre, $m = 0$ and $L = 0$ at $r = 0$. Two hold at the surface $r = R$, in the simplest form $P \approx 0$ and $T \approx 0$ compared with the interior. More precisely, $T$ there equals the effective temperature, defined by $L = 4\pi R^2\sigma T_\text{eff}^4$ with $\sigma$ the Stefan-Boltzmann constant.
 
-Because the conditions sit at both ends, one cannot simply start at the centre and integrate outwards. One guesses the central pressure and temperature, the radius and the luminosity, integrates from both ends, and corrects the guesses until the two solutions meet. The mass is the only free number: given $M$ and the composition, everything else follows. This statement, the *Vogt-Russell theorem*, is a very good working rule, not a strict mathematical theorem, since special cases with more than one solution are known.
+Because the conditions sit at both ends, one cannot simply start at the centre and integrate outwards. One guesses the central pressure and temperature, the radius and the luminosity, integrates from both ends, and corrects the guesses until the two solutions meet. The mass is the only free number: given $M$ and the composition at every depth, everything else follows. This statement, the *Vogt-Russell theorem*, is a very good working rule, not a strict mathematical theorem, since special cases with more than one solution are known.
 
 ![Left: solution of the four equations for a uniform star of one solar mass. The luminosity (dashed) is complete within a third of the radius, while the enclosed mass (solid) grows further out and the temperature (dotted) falls throughout. Right: gradient that radiation would need, against enclosed mass. The star of 5 solar masses (dashed) exceeds 0.4 in its inner quarter by mass, so its core convects; the star of 1 solar mass (solid) stays just below](../../../figures/astrophysics/stars/four-equations-solved.svg)
 
@@ -117,7 +117,7 @@ The two terms of $\varepsilon$ are the ways of fusing hydrogen: the proton-proto
 
 **What was tuned.** The factor $t$ corrects Kramers' law for details of the atoms. It varies between about 1 and 100 with density and temperature. Here it is replaced by a single number, chosen so that the model of $1\,M_\odot$ shines with exactly $1\,L_\odot$, which takes $t = 10.2$. The model therefore does not predict the Sun's luminosity: that was put in. Everything else is a result.
 
-**The solution.** It has $R = 0.86\,R_\odot$, $T_c = 1.46\times10^7\unit{K}$ and $P_c = 1.8\times10^{16}\unit{Pa}$. The radius is too small partly because the model leaves out the changes that burning has made to the Sun's core and the convection in its outer layers.
+**The solution.** It has $R = 0.86\,R_\odot$, $T_c = 1.46\times10^7\unit{K}$ and $P_c = 1.8\times10^{16}\unit{Pa}$. The radius is too small partly because the model leaves out the changes that burning has made to the Sun's core: the Sun has grown since it began to burn hydrogen.
 
 **Checking one layer.** Where half the mass is enclosed, the solution gives $r = 1.75\times10^8\unit{m}$, $P = 2.69\times10^{15}\unit{Pa}$, $T = 8.0\times10^6\unit{K}$, $\rho = 2.5\times10^4\unit{kg/m^3}$, $\kappa = 0.283\unit{m^2/kg}$ and $L = 0.983\,L_\odot = 3.76\times10^{26}\unit{W}$. The transport equation gives
 
@@ -137,7 +137,7 @@ $$
 L \propto \frac{R\,T^4}{\kappa\rho} \propto \frac{R\,(\mu M/R)^4}{\kappa\,M/R^3} = \frac{\mu^4M^3}{\kappa}.
 $$
 
-The radius cancels, and so does any mention of nuclear reactions. The luminosity is set by how fast radiation leaks out; the core adjusts its temperature until burning supplies it. With constant $\kappa$, $5\,M_\odot$ would give a factor $125$. The computed factor of $800$ is larger mainly because hotter gas is also more transparent: the Kramers term falls as $T^{-7/2}$.
+The radius cancels, and so does any mention of nuclear reactions. The luminosity is set by how fast radiation leaks out; the core adjusts its temperature until burning supplies it. With constant $\kappa$, $5\,M_\odot$ would give a factor $125$. The computed factor of $800$ is larger mainly because hotter and thinner gas is also more transparent: the Kramers term varies as $\rho T^{-7/2}$.
 
 The program confirms the point about nuclear reactions. Doubling both burning rates in the model of $1\,M_\odot$ does not double $L$; it lowers it by $5\%$. The star simply settles with a cooler centre, $1.32\times10^7\unit{K}$. Halving the Kramers term, by contrast, raises $L$ by $83\%$.
 
@@ -150,7 +150,7 @@ The program confirms the point about nuclear reactions. Doubling both burning ra
 
 ## Common mistakes
 
-- **Thinking fusion sets the luminosity.** Opacity and mass do, as the scaling shows. Fusion decides how long the star can keep it up.
+- **Thinking fusion sets the luminosity.** Mass, composition and opacity do, as the scaling shows. Fusion decides how long the star can keep it up.
 - **Confusing $L(r)$ with the surface luminosity.** $L(r)$ grows from zero at the centre to the full value at the edge of the burning region.
 - **Assuming convection wherever the gas is hot.** What counts is the gradient needed, $\nabla_\text{rad}$, compared with $\nabla_\text{ad}$.
 - **Reading equilibrium as permanence.** Burning changes the composition, and the solution drifts with it. A sequence of such solutions is *stellar evolution*.

@@ -39,7 +39,7 @@ $$
 4p + 2e^- \to {}^4\mathrm{He} + 2\nu_e + 26.7\unit{MeV}.
 $$
 
-The electrons on the left annihilate the positrons. On average the two neutrinos carry off about $0.6\unit{MeV}$, leaving $Q\approx26.1\unit{MeV} = 4.19\times10^{-12}\unit J$ of heat. The Sun is steady, so its luminosity $L = 3.83\times10^{26}\unit W$ fixes the number of reactions per second, $L/Q$, and each gives two neutrinos. At a distance $d = 1.496\times10^{11}\unit m$ the flux is
+The electrons on the left annihilate the positrons. On average the two neutrinos carry off about $0.6\unit{MeV}$, leaving $Q\approx26.1\unit{MeV} = 4.18\times10^{-12}\unit J$ of heat. The Sun is steady, so its luminosity $L = 3.83\times10^{26}\unit W$ fixes the number of reactions per second, $L/Q$, and each gives two neutrinos. At a distance $d = 1.496\times10^{11}\unit m$ the flux is
 
 $$
 \Phi = \frac{2L}{4\pi d^2Q} = 6.5\times10^{14}\unit{m^{-2}\,s^{-1}},
@@ -47,7 +47,7 @@ $$
 
 or 65 billion through every square centimetre each second, by night too, since the Earth is transparent. Hardly any solar model was needed (only for the small energy the neutrinos carry off), just the energy balance.
 
-The first experiment to look, at Homestake, found between a third and a half of the electron neutrinos that models predicted. For decades either the Sun or the neutrino was at fault. The Sudbury Neutrino Observatory, which could count all flavours as well as electron neutrinos alone, settled it: the total is right, but most of the energetic neutrinos arrive as $\nu_\mu$ or $\nu_\tau$. The Sun was understood correctly, and neutrinos have mass.
+The first experiment to look, at Homestake, found only about a third of the electron neutrinos that models predicted. For decades either the Sun or the neutrino was at fault. The Sudbury Neutrino Observatory, which could count all flavours as well as electron neutrinos alone, settled it: the total is right, but most of the energetic neutrinos arrive as $\nu_\mu$ or $\nu_\tau$. The Sun was understood correctly, and neutrinos have mass.
 
 ## Supernovae: a star's energy in ten seconds
 
@@ -85,7 +85,7 @@ $$
 \Delta t = \frac dv-\frac dc\approx\frac{d}{2c}\left(\frac{mc^2}{E}\right)^2 .
 $$
 
-For SN 1987A, $d/c = 5.29\times10^{12}\unit s$ (168 000 years). If $mc^2 = 16\unit{eV}$, a neutrino of $10\unit{MeV}$ is late by $6.8\unit s$, and one of $30\unit{MeV}$ by only $0.75\unit s$. The whole burst lasted less than 13 seconds, so the mass cannot be much larger; careful analysis gave a limit of $16\unit{eV}$. Laboratory experiments now do better: KATRIN's limit of $0.45\unit{eV}$ corresponds to a lag of $5\unit{ms}$.
+For SN 1987A, $d/c = 5.29\times10^{12}\unit s$ (168 000 years). If $mc^2 = 16\unit{eV}$, a neutrino of $10\unit{MeV}$ is late by $6.8\unit s$, and one of $30\unit{MeV}$ by only $0.75\unit s$. The whole burst lasted less than 13 seconds, so the mass cannot be much larger; careful analysis gave a limit of $16\unit{eV}$. Laboratory experiments now do better: KATRIN's limit of $0.45\unit{eV}$ corresponds to a lag of $5\unit{ms}$ at $10\unit{MeV}$.
 
 **Checks.** $\Delta t\to0$ as $m\to0$, and it scales with distance, which is why a supernova beats any laboratory flight path. The ratio $mc^2/E$ is dimensionless and $d/c$ is a time.
 

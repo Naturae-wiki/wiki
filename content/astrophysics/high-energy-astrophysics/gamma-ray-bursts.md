@@ -21,11 +21,11 @@ generated_by: claude-opus-5-6
 reviews: []
 ---
 
-About once a day, somewhere in the sky, a point that showed nothing before outshines every other source of gamma rays. A fraction of a second or a few minutes later it is gone. These **gamma-ray bursts** (GRBs) come from galaxies billions of light-years away, and in seconds each releases about as much energy as the Sun will emit in its whole life. The picture that explains them has three parts: a stellar-mass black hole or neutron star being born, a narrow jet leaving it at almost the speed of light, and light made far out in the jet, compressed in time and boosted in energy by relativity.
+About once a day, somewhere in the sky, a point that showed nothing before outshines every other source of gamma rays. A fraction of a second or a few minutes later it is gone. These **gamma-ray bursts** (GRBs) mostly come from galaxies billions of light-years away, and in seconds a typical one releases about as much energy as the Sun will emit in its whole life. The picture that explains them has three parts: a stellar-mass black hole or neutron star being born, a narrow jet leaving it at almost the speed of light, and light made far out in the jet, compressed in time and boosted in energy by relativity.
 
 ## How we know what they are
 
-The Vela satellites, built to watch for nuclear tests, recorded the first bursts in 1967; the discovery was published in 1973. For two decades nobody knew their distance. From 1991 the BATSE instrument showed that they arrive evenly from all directions, with no preference for the plane of the Milky Way, which pointed to sources far outside it. The proof came in 1997. A fading X-ray and visible glow was found after GRB 970228, and a few months later the light of GRB 970508 gave a redshift of $0.835$, a distance of billions of light-years. (The names are dates: year, month, day.)
+The Vela satellites, built to watch for nuclear tests, recorded the first bursts in 1967; the discovery was published in 1973. For two decades nobody knew their distance. From 1991 the BATSE instrument showed that they arrive evenly from all directions, with no preference for the plane of the Milky Way, which pointed to sources far outside it. The proof came in 1997. A fading X-ray and visible glow was found after GRB 970228, and in May the light of GRB 970508 gave a redshift of $0.835$, a distance of billions of light-years. (The names are dates: year, month, day.)
 
 The durations fall into two groups, divided at about 2 seconds:
 
@@ -93,7 +93,7 @@ $$
 E = (1-\cos\theta)\,E_\text{iso} = 0.015\times10^{46}\unit J = 1.5\times10^{44}\unit J .
 $$
 
-Over $10^{10}$ years the Sun emits $1.2\times10^{44}\unit J$. A tenth of a solar mass falling into a black hole, with one percent of its rest energy going into the jets, supplies $1.8\times10^{44}\unit J$. The energy is extreme but not impossible. The same factor says that for every burst we see, about $1/0.015\approx66$ others point elsewhere.
+Over $10^{10}$ years the Sun emits $1.2\times10^{44}\unit J$. A tenth of a solar mass falling into a black hole, with one percent of its rest energy going into the jets, supplies $1.8\times10^{44}\unit J$. The energy is extreme but not impossible. The same factor says that for every burst we see, about 65 others point elsewhere.
 
 **A test of gravity.** Light and gravitational waves from the 2017 merger travelled 130 million years, $4.1\times10^{15}\unit s$, and arrived $1.7\unit s$ apart. If they left together, their speeds differ by only $4\times10^{-16}$ of $c$. Allowing for an unknown delay at the source, the published bounds are $-3\times10^{-15}$ and $+7\times10^{-16}$.
 

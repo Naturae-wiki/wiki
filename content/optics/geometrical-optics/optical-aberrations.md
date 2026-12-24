@@ -21,7 +21,7 @@ generated_by: claude-opus-5-6
 reviews: []
 ---
 
-On a sunny day, look at the bottom of an empty white cup. The light reflected by its curved wall does not gather at a point. It draws a bright curve with a sharp cusp. The simple theory of [mirrors and lenses](mirrors-and-lenses.md) promises that all rays from a point meet again at a point, but that promise holds only for rays close to the axis, and for one colour. Real instruments need wide openings to collect light, wide fields to show more than one point, and all the colours. **Aberrations** are the ways in which the image then departs from the ideal one. They are not faults of manufacture: a perfectly polished spherical lens has them all.
+On a sunny day, look at the bottom of an empty white cup. The light reflected by its curved wall does not gather at a point. It draws a bright curve with a sharp cusp. The simple theory of [mirrors and lenses](mirrors-and-lenses.md) promises that all rays from a point meet again at a point, but that promise holds only for rays close to the axis, and for one colour. Real instruments need wide openings to collect light, wide fields to show more than one point, and all the colours. **Aberrations** are the ways in which the image then departs from the ideal one. They are not faults of manufacture: a perfectly polished spherical lens in general has them all.
 
 The picture to keep in mind is a set of rings. Divide the lens into concentric rings, like a target. Each ring, taken alone, forms a fairly good image, but different rings place it at different depths, or at different heights, or with different sizes. The superposition is a blur with a characteristic shape, and the shape tells which aberration is at work.
 
@@ -79,7 +79,7 @@ $$
 
 The last bracket never exceeds 1 in modulus: it equals $-1$ at $q = \tfrac12$ and $+1$ at $q = 1$. No other $z$ does better, because it would increase one of these two extremes. The **circle of least confusion** thus has a radius four times smaller than the blur in the paraxial plane.
 
-**Cures.** A mirror can be shaped to avoid the defect. A paraboloid $x = h^2/(4f)$ sends every parallel ray exactly to its focus: the distance from the surface to the focus is $\sqrt{h^2 + (f-x)^2} = \sqrt{4fx + (f-x)^2} = f + x$, which compensates exactly for the distance $x$ that the ray did not travel, so all optical paths are equal. For a lens with spherical faces the defect cannot be zero, but it depends strongly on how the bending is shared between the faces.
+**Cures.** A mirror can be shaped to avoid the defect. A paraboloid $x = h^2/(4f)$ sends every parallel ray exactly to its focus: the distance from the surface to the focus is $\sqrt{h^2 + (f-x)^2} = \sqrt{4fx + (f-x)^2} = f + x$, which compensates exactly for the distance $x$ that the ray did not travel, so all optical paths are equal. For a single thin glass lens with spherical faces, in parallel light, the defect cannot be zero, but it depends strongly on how the bending is shared between the faces.
 
 ## Off-axis defects
 
@@ -97,7 +97,7 @@ As $\varphi$ varies, this describes a circle of radius $a_2y'h^2$ whose centre i
 
 ## Chromatic aberration
 
-The index of glass is greater for blue than for red, so blue focuses closer to the lens. For a thin lens $1/f = (n-1)K$, with $K = 1/R_1 - 1/R_2$. A small change $\delta n$ gives $\delta(1/f) = K\,\delta n = \delta n/[(n-1)f]$. Between a blue wavelength F ($486\unit{nm}$) and a red one C ($656\unit{nm}$),
+The index of glass is greater for blue than for red, so a converging lens focuses blue closer to itself. For a thin lens $1/f = (n-1)K$, with $K = 1/R_1 - 1/R_2$. A small change $\delta n$ gives $\delta(1/f) = K\,\delta n = \delta n/[(n-1)f]$. Between a blue wavelength F ($486\unit{nm}$) and a red one C ($656\unit{nm}$),
 
 $$
 \frac1{f_F} - \frac1{f_C} = \frac{1}{Vf}, \qquad V = \frac{n_d-1}{n_F-n_C} ,

@@ -84,7 +84,7 @@ $$
 H = \exp\left[-2\pi z\sqrt{f_x^2+f_y^2-\frac1{\lambda^2}}\,\right] .
 $$
 
-These are **evanescent waves**. They exist only near the surface and carry no energy along $z$. A few wavelengths away they have practically disappeared, and with them all information on details finer than $\lambda$. Free space is a filter that passes low spatial frequencies. This is the deepest root of the limit of resolution of a microscope.
+These are **evanescent waves**. They exist only near the surface and carry no energy along $z$. Except for frequencies very close to $1/\lambda$, they have practically disappeared a few wavelengths away, and with them the information on details finer than $\lambda$. Free space is a filter that passes low spatial frequencies. This is the deepest root of the limit of resolution of a microscope.
 
 ## Back to wavelets
 
@@ -154,7 +154,7 @@ $$
 
 At $z_T = 2\Lambda^2/\lambda$ the phase factor is 1 and the original field reappears, without any lens. This is the **Talbot effect**, observed by Henry Fox Talbot in 1836. For $\Lambda = 50\unit{\mu m}$ and $\lambda = 633\unit{nm}$, $z_T = 7.9\unit{mm}$. At $z_T/2$ the factor is $-1$, and the image is shifted by half a period. At $z_T/4$ it is $-i$ and $|U|^2 = 1 + m^2\cos^2(2\pi x/\Lambda)$: the stripes are weaker and twice as many. The neglected phase, $\pi\lambda^3z/(4\Lambda^4)$, is $2.5\times10^{-4}\unit{rad}$ at $z_T$.
 
-**Details below the wavelength.** A surface with stripes of period $200\unit{nm}$ is illuminated at $500\unit{nm}$. The amplitude of that component falls as $e^{-z/\ell}$ with $\ell = \left(2\pi\sqrt{1/200^2 - 1/500^2}\right)^{-1}\unit{nm} = 35\unit{nm}$. At $20\unit{nm}$ from the surface it is $56\%$ of the initial value, at $500\unit{nm}$ it is $6\times10^{-7}$. A very fine probe held close to the surface can detect it; a lens cannot.
+**Details below the wavelength.** A surface with stripes of period $200\unit{nm}$ is illuminated perpendicularly with light of $500\unit{nm}$. The amplitude of that component falls as $e^{-z/\ell}$ with $\ell = \left(2\pi\sqrt{1/200^2 - 1/500^2}\right)^{-1}\unit{nm} = 35\unit{nm}$. At $20\unit{nm}$ from the surface it is $56\%$ of the initial value, at $500\unit{nm}$ it is $6\times10^{-7}$. A very fine probe held close to the surface can detect it; a lens cannot.
 
 **A small hole, exactly.** The integral over the disc is the on-axis field behind a circular hole lit by a unit plane wave. With $a = 2.0\unit{\mu m}$, $z = 5.0\unit{\mu m}$ and $\lambda = 500\unit{nm}$, it gives $I/I_0 = 1.63$. The Huygens-Fresnel page, with obliquity factor 1, has $4\sin^2[k(s_a-z)/2] = 1.75$. At such short distances the obliquity factor $z/s_a = 0.93$ already counts.
 

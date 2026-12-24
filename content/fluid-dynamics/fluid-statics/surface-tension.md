@@ -66,7 +66,7 @@ $$
 F\,\dd x = \gamma\,(2L\,\dd x)\quad\Rightarrow\quad F = 2\gamma L .
 $$
 
-Each face pulls with $\gamma L$, that is, with $\gamma$ per unit length. The pull does not depend on how far the film is already stretched. In this a liquid surface differs from a rubber sheet: stretching brings new molecules up from the interior, and does not pull the old ones further apart.
+Each face pulls with $\gamma L$, that is, with $\gamma$ per unit length. As long as $\gamma$ stays the same, the pull does not depend on how far the film is already stretched. In this a liquid surface differs from a rubber sheet: stretching brings new molecules up from the interior, and does not pull the old ones further apart.
 
 ![Left: a soap film on a wire frame; moving the sliding wire of length L by dx creates new area on both faces of the film, so the film pulls with a force 2γL. Right: the left half of a drop; the surface of the missing half pulls on the rim to the right, the excess pressure of its liquid pushes on the disc to the left, and the balance of the two gives the pressure jump](../../../figures/fluid-dynamics/fluid-statics/surface-tension-film-and-drop.svg)
 
@@ -121,7 +121,7 @@ $$
 \rho\,\frac{\pi d^2}{4}\,L\,g = 1.19\times10^{-3}\unit{N}.
 $$
 
-The surface pulls along both sides of the needle, so the greatest upward force, reached if the surface were vertical there, is about $2\gamma L = 5.8\times10^{-3}\unit{N}$. That is about five times the weight, so the needle can rest on the surface, slightly dented under it. A thicker needle sinks: the weight grows as $d^2$, while the pull along the sides does not grow at all.
+The surface pulls along both sides of the needle, so the greatest upward force, reached if the surface were vertical there, is about $2\gamma L = 5.8\times10^{-3}\unit{N}$. That is about five times the weight, so the needle can rest on the surface, slightly dented under it. A needle that is thick enough sinks: the weight grows as $d^2$, while the pull along the sides does not grow at all.
 
 **The cost of a mist.** Turning one litre of water into droplets of radius $r = 10\unit{\mu m}$ creates an area $3V/r = 300\unit{m^2}$, because each sphere has area over volume $3/r$. The energy is $\gamma A = 0.0728\times300 = 22\unit{J}$, as much as lifting that litre by about two metres. A single round litre has less than $0.05\unit{m^2}$ of surface.
 

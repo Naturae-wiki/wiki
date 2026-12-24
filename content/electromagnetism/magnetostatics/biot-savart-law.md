@@ -48,7 +48,7 @@ $$
 
 The value $4\pi\times10^{-7}$ was exact before 2019. Now $\mu_0$ is a measured quantity, but it agrees with the old value to about one part in $10^{10}$.
 
-Two features of the [cross product](../../geometry/vector-algebra/cross-product.md) shape every magnetic field. The contribution of an element is largest at right angles to it and zero straight ahead or behind, because $|\dd\vec\ell\times\vers R|=\dd\ell\sin\alpha$, with $\alpha$ the angle between them. And its direction is perpendicular to both: if the thumb of the right hand points along the current, the curled fingers show how the field circles the element.
+Two features of the [cross product](../../geometry/vector-algebra/cross-product.md) shape every magnetic field. At a given distance, the contribution of an element is largest at right angles to it and zero straight ahead or behind, because $|\dd\vec\ell\times\vers R|=\dd\ell\sin\alpha$, with $\alpha$ the angle between them. And its direction is perpendicular to both: if the thumb of the right hand points along the current, the curled fingers show how the field circles the element.
 
 ## Volume currents, and what the elements mean
 
@@ -145,7 +145,7 @@ At the centre $B=\mu_0I/(2a)$. A flat coil with $100$ turns, radius $5.0\unit{cm
 ## Common mistakes and limits
 
 - **Reversing $\vec R$.** It goes from the source to the field point. Swapping it flips the sign of $\vec B$.
-- **Adding magnitudes.** Contributions are vectors. In the loop only the axial parts survive; adding the full magnitudes would give too large a field everywhere except at the centre.
+- **Adding magnitudes.** Contributions are vectors. On the axis of the loop only the axial parts survive; adding the full magnitudes would give too large a field at every point of the axis except the centre.
 - **Using it for changing currents.** The law assumes a steady state. It remains a good approximation when the currents change slowly compared with the time light takes to cross the apparatus. Fast changes require *retarded potentials*.
 - **Using it inside iron.** Magnetized matter contributes currents of its own, which must be included in $\vec J$.
 - **Letting $d\to0$.** The result for a thin wire diverges at the wire. A real wire has a thickness, and inside it the volume form applies and gives a finite field.

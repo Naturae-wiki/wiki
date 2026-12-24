@@ -107,20 +107,20 @@ $$
 \sigma(\omega) = \frac{\sigma_0}{1 - i\omega\tau}
 $$
 
-The limits make sense. For $\omega\tau\ll1$ the electrons collide many times in each cycle and $\sigma\to\sigma_0$. For $\omega\tau\gg1$ collisions hardly matter, $\sigma\to ine^2/(m\omega)$ is imaginary, and the electrons simply shake back and forth, a quarter of a cycle out of step with the field, absorbing no energy on average. In copper $\omega\tau = 1$ corresponds to a frequency of $6.4\times10^{12}\unit{Hz}$, in the infrared. For mains and radio frequencies the static value is excellent.
+The limits make sense. For $\omega\tau\ll1$ the electrons collide many times in each cycle and $\sigma\to\sigma_0$. For $\omega\tau\gg1$ collisions hardly matter, $\sigma\to ine^2/(m\omega)$ is imaginary, and the electrons simply shake back and forth, their velocity a quarter of a cycle out of step with the field, absorbing no energy on average. In copper $\omega\tau = 1$ corresponds to a frequency of $6.4\times10^{12}\unit{Hz}$, in the infrared. For mains and radio frequencies the static value is excellent.
 
 ## Successes, failures and common mistakes
 
 The model explains why Ohm's law holds, links conductivity to microscopic quantities, and gives a natural reason why good electrical conductors also [conduct heat](../../thermodynamics/temperature-and-heat/thermal-conduction.md) well: the same electrons do both. It fails where quantum mechanics matters.
 
 - **Heat capacity.** A classical electron gas would add $\tfrac32k_B$ per electron to the heat capacity of a metal. The electronic contribution actually found at room temperature is about a hundred times smaller.
-- **Temperature dependence.** With a fixed mean free path $\ell$, $\tau = \ell/v$ and $v\propto\sqrt T$ would give $\rho\propto\sqrt T$. Measured resistivities grow roughly in proportion to $T$, because what scatters electrons is not the ions themselves but their vibrations, and defects.
+- **Temperature dependence.** With a fixed mean free path $\ell$, $\tau = \ell/v$ and $v\propto\sqrt T$ would give $\rho\propto\sqrt T$. Near room temperature the measured resistivities of pure metals grow roughly in proportion to $T$, because what scatters electrons is not the ions themselves but their vibrations, and defects.
 - **Sign of the carriers.** The *Hall effect* reveals the sign of the moving charges. In some metals it comes out positive, which free electrons cannot explain.
 
 Mistakes to avoid:
 
 - **Writing $v_\text{d} = eE\tau/2m$.** It seems that one should average the velocity over an interval of length $\tau$. But an electron picked at random at a given moment had its last collision, on average, a full time $\tau$ earlier, since long intervals are more likely to be caught than short ones.
-- **Confusing the three speeds.** Drift ($10^{-4}\unit{m/s}$), random motion ($10^5$ to $10^6\unit{m/s}$) and the propagation of the electric signal (comparable with the speed of light) are unrelated.
+- **Confusing the three speeds.** Drift ($10^{-4}\unit{m/s}$), random motion ($10^5$ to $10^6\unit{m/s}$) and the propagation of the electric signal (comparable with the speed of light) are three different things.
 - **Taking $\tau$ as a prediction.** It is a parameter fitted to the data.
 
 ## Connections

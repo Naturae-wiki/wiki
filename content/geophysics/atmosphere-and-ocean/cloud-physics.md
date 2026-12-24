@@ -21,7 +21,7 @@ generated_by: claude-opus-5-6
 reviews: []
 ---
 
-A cloud looks like steam but is made of liquid drops, each about a hundredth of a millimetre in size and so light that the slightest updraught holds it up. A raindrop is about a hundred times wider and holds the water of a million cloud droplets. Cloud physics answers two questions that turn out to be surprisingly hard. How does vapour manage to start a droplet at all? And how do some droplets grow a millionfold in the hour or less that a shower cloud lives? The first answer is dust and salt. The second is collisions, or ice.
+A low cloud is not vapour: like the white plume of a kettle, it is made of liquid drops, each about a hundredth of a millimetre in size and so light that the slightest updraught holds it up. A raindrop is about a hundred times wider and holds the water of a million cloud droplets. Cloud physics answers two questions that turn out to be surprisingly hard. How does vapour manage to start a droplet at all? And how do some droplets grow a millionfold in the hour or less that a shower cloud lives? The first answer is dust and salt. The second is collisions, or ice.
 
 ## Supersaturation and the cost of a surface
 

@@ -10,7 +10,12 @@ references:
     author: Wikipedia contributors
     url: https://en.wikipedia.org/wiki/Cosmic_inflation
     license: CC-BY-SA-4.0
-    note: Checked the flat-potential condition, reheating failure of Guth's model, new inflation (Linde; Albrecht, Steinhardt), n_s = 0.968 +/- 0.006, r at most 0.06 (2018).
+    note: Checked the flat-potential condition, reheating failure of Guth's model, new inflation (Linde; Albrecht, Steinhardt), r at most 0.06 (2018).
+  - title: Lambda-CDM model
+    author: Wikipedia contributors
+    url: https://en.wikipedia.org/wiki/Lambda-CDM_model
+    license: CC-BY-SA-4.0
+    note: "Planck 2018 spectral index, 0.965 +/- 0.004; r below 0.06."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -129,9 +134,9 @@ $$
 evaluated about 50 to 60 e-folds before the end. The derivation belongs to *primordial perturbations from inflation*.
 
 - **Quadratic potential**, $N = 60$: $n_s = 0.967$ and $r = 0.13$.
-- **Plateau potential**, $V = V_0\left(1 - e^{-b\phi/M}\right)^2$ with $b = \sqrt{2/3}$. For large $\phi$, $V'/V \approx 2b\,e^{-b\phi/M}/M$ and $N \approx e^{b\phi/M}/2b^2$. Eliminating the exponential, $\epsilon_V \approx 1/(2b^2N^2) = 3/4N^2$ and $\eta_V \approx -1/N$. For $N = 60$, $n_s \approx 0.966$ and $r \approx 0.003$.
+- **Plateau potential**, $V = V_0\left(1 - e^{-b\phi/M}\right)^2$ with $b = \sqrt{2/3}$. For large $\phi$, $V'/V \approx 2b\,e^{-b\phi/M}/M$ and $N \approx e^{b\phi/M}/2b^2$. Eliminating the exponential, $\epsilon_V \approx 1/(2b^2N^2) = 3/4N^2$ and $\eta_V \approx -1/N$. To first order in $1/N$, $n_s \approx 1 - 2/N$ and $r \approx 12/N^2$. For $N = 60$, $n_s \approx 0.967$ and $r \approx 0.003$.
 
-Planck data give $n_s = 0.968 \pm 0.006$, which fits both. The gravitational waves have not been seen, and by 2018 the limit was about $r \le 0.06$. Later data have tightened it. The quadratic model, the simplest of all, is therefore excluded in this basic form, while plateau models survive. The data thus test particular potentials. They do not single out one.
+The Planck analysis published in 2018 gives $n_s = 0.965 \pm 0.004$, which fits both. The gravitational waves have not been seen. The limit was about $r < 0.06$ in 2018, and the BICEP/Keck result of 2021 lowered it to $r < 0.036$, at $95\%$ confidence. The quadratic model, the simplest of all, is therefore excluded in this basic form, while plateau models pass this test. (Analyses of 2025 that add other data give a somewhat higher $n_s$, so the ranking of the plateau models is not settled.) The data thus test particular potentials. They do not single out one.
 
 ## The end of inflation
 

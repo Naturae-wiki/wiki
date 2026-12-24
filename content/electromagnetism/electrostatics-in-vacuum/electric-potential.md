@@ -108,7 +108,7 @@ $$
 \phi(x) = 8.988\times10^9\left(\frac{3.0\times10^{-9}}{|x|} - \frac{1.0\times10^{-9}}{|x - 0.10|}\right)\unit{V}
 $$
 
-with $x$ in metres. It vanishes where $3|x - 0.10| = |x|$: at $x = 7.5\unit{cm}$, between the charges, and at $x = 15\unit{cm}$, beyond the negative one. The field is far from zero there: at $7.5\unit{cm}$ both charges push to the right and $E = 1.92\times10^4\unit{V/m}$.
+with $x$ in metres. It vanishes where $3|x - 0.10| = |x|$: at $x = 7.5\unit{cm}$, between the charges, and at $x = 15\unit{cm}$, beyond the negative one. The field is far from zero there: at $7.5\unit{cm}$ the fields of both charges point to the right and $E = 1.92\times10^4\unit{V/m}$.
 
 The field vanishes instead where $3/x^2 = 1/(x - 0.10)^2$ beyond the negative charge, at $x = 0.10\sqrt3/(\sqrt3 - 1)\unit{m} = 23.7\unit{cm}$. The potential at that point is $48\unit{V}$. Zero potential and zero field are unrelated conditions: one concerns the height, the other the slope.
 

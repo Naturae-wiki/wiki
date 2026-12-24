@@ -36,7 +36,7 @@ $$
 \beta=\frac{\langle p\rangle}{B^2/2\mu_0},
 $$
 
-the ratio of the average plasma pressure to the magnetic pressure. In tokamaks it is typically a few per cent, because instabilities appear at higher values.
+the ratio of the average plasma pressure to the magnetic pressure. In conventional tokamaks it is typically a few per cent, because instabilities appear at higher values.
 
 ## The two fields and the safety factor
 
@@ -62,7 +62,7 @@ $$
 q(r)=\frac{\dd\varphi}{\dd\theta}=\frac{rB_\varphi}{R_0B_\theta}=\frac{2\pi r^2B_0}{\mu_0R_0I(r)} .
 $$
 
-The name comes from stability. A current-carrying column buckles into a helix, the *kink*, if a line at its edge closes on itself after one turn or less, $q(a)\le1$. Tokamaks work in practice with $q$ at the edge above 2, commonly around 3. For a given field and size this limits the current.
+The name comes from stability. A current-carrying column buckles into a helix, the *kink*, if a line at its edge completes a turn the short way within one turn the long way, $q(a)\le1$. Tokamaks work in practice with $q$ at the edge above 2, commonly around 3. For a given field and size this limits the current.
 
 ## Why the twist cures the drift
 
@@ -111,7 +111,7 @@ The concept came from Igor Tamm and Andrei Sakharov around 1950. In 1968 the Sov
 Take the design values $R_0=6.2\unit{m}$, $a=2.0\unit{m}$, $B_0=5.3\unit{T}$, $I=15\unit{MA}$.
 
 - **Safety factor.** With a circular section $B_\theta(a)=1.5\unit{T}$ and $q(a)=aB_0/(R_0B_\theta)=(2.0\times5.3)/(6.2\times1.5)=1.14$, far too low. Stretching the section vertically by a factor $\kappa$ lengthens the way round, and multiplies $q$ by roughly $(1+\kappa^2)/2$. For $\kappa=1.7$ this gives $2.2$. The finite thickness of the torus and the triangular shape bring the real value to about 3. This is one reason why modern tokamaks are D-shaped.
-- **Shift of the orbits.** A deuteron with $v_\parallel=\sqrt{k_BT/m}=6.9\times10^5\unit{m/s}$ at $10\unit{keV}$ has $r_L=2.7\unit{mm}$. With $q=2$ the shift is $5.5\unit{mm}$. Untwisted, a drift of $300\unit{m/s}$ would carry it $2\unit{m}$ in $6.6\unit{ms}$. An alpha particle of $3.5\unit{MeV}$ moving along the field has $r_L=5.1\unit{cm}$ (its charge is $2e$), and is shifted by $10\unit{cm}$: confining the alphas is what requires a current of many megaamperes.
+- **Shift of the orbits.** A deuteron with $v_\parallel=\sqrt{k_BT/m}=6.9\times10^5\unit{m/s}$ at $10\unit{keV}$ has $r_L=2.7\unit{mm}$. With $q=2$ the shift is $5.5\unit{mm}$. Untwisted, a drift of $300\unit{m/s}$ would carry it $2\unit{m}$ in $6.6\unit{ms}$. An alpha particle of $3.5\unit{MeV}$ moving along the field has $r_L=5.1\unit{cm}$ (its charge is $2e$), and is shifted by $10\unit{cm}$: confining the alphas is one reason why a current of many megaamperes is needed.
 - **Pressure.** For an average $n=10^{20}\unit{m^{-3}}$ and $T=9\unit{keV}$, $p=2nk_BT=0.29\unit{MPa}$, about three atmospheres. The magnetic pressure is $11.2\unit{MPa}$, so $\beta=2.6\,\%$.
 - **Confinement time.** The volume is about $2\pi^2R_0a^2\kappa=830\unit{m^3}$ and the thermal energy $\tfrac32pV=360\unit{MJ}$. At $Q=10$ the heating is $50\unit{MW}$ from outside plus $100\unit{MW}$ from alphas. All losses together, radiation included, must then take $360/150=2.4\unit{s}$ to drain the plasma.
 
@@ -119,14 +119,14 @@ Take the design values $R_0=6.2\unit{m}$, $a=2.0\unit{m}$, $B_0=5.3\unit{T}$, $I
 
 **Turbulence.** Collisions alone would give very long confinement times in a large machine. Measured losses are much higher, especially through the electrons, because the gradients of temperature and density drive small-scale turbulence. Confinement times are extrapolated with empirical laws and, increasingly, simulations.
 
-**Operating limits.** Too much current gives kinks, too much pressure gives pressure-driven modes. Density has an empirical ceiling near $I/(\pi a^2)$, in units of $10^{20}\unit{m^{-3}}$ with $I$ in $\mathrm{MA}$ and $a$ in metres; here it is $1.2$. Beyond these limits a **disruption** may follow: the plasma loses its energy and then its current within milliseconds, with large forces on the vessel.
+**Operating limits.** Too much current gives kinks, too much pressure gives pressure-driven modes. Density has an empirical ceiling near $I/(\pi a^2)$, in units of $10^{20}\unit{m^{-3}}$ with $I$ in $\mathrm{MA}$ and $a$ in metres; here it is $1.2$. Beyond these limits a **disruption** may follow: the plasma loses first its energy and then its current, in a time between milliseconds and tenths of a second depending on the size of the machine, with large forces on the vessel.
 
 **Magnetic field.** At fixed temperature between about 10 and 20 keV, the fusion power density varies roughly as $p^2=\beta^2B^4/(2\mu_0)^2$. Doubling the field at constant $\beta$ gives sixteen times the power. This is the reason for the interest in high-temperature superconductors, which stand higher fields.
 
 ## Where the experiments are
 
-- **Fusion energy.** The Joint European Torus (JET) reached $16\unit{MW}$ of fusion power with $Q=0.67$, and in its final deuterium–tritium campaign, in 2023, released $69\unit{MJ}$ in a single pulse.
-- **Duration.** In February 2025 the French tokamak WEST held a plasma for $1337\unit{s}$. It contained no tritium and was far from reactor conditions: duration and triple product are separate achievements.
+- **Fusion energy.** The Joint European Torus (JET) reached $16\unit{MW}$ of fusion power with $Q=0.67$ in 1997, and in its final deuterium–tritium campaign, in autumn 2023, released $69\unit{MJ}$ in a single pulse.
+- **Duration.** On 12 February 2025 the French tokamak WEST held a plasma for $1337\unit{s}$, at that date the record for a tokamak. It contained no tritium and was far from reactor conditions: duration and triple product are separate achievements.
 - **Machines being built.** ITER, in France, is designed for $Q=10$. SPARC, in the United States, is smaller, uses a higher field and aims at $Q>2$. Both were still under construction in early 2026.
 
 **Stellarators** produce the twist with external coils of complicated shape. They need no net plasma current, so they are suited to continuous operation and avoid the disruptions that a large current causes. The price is a geometry without axial symmetry, in which confining trapped particles requires careful optimization.

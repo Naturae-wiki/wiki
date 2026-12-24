@@ -17,7 +17,7 @@ reviews: []
 ---
 Nothing special happens to sound at $20\unit{kHz}$. That is roughly where the hearing of a healthy young adult ends, and sound above it is called **ultrasound**. The waves obey the same [acoustic wave equation](acoustic-wave-equation.md) as a voice. A dog hears up to about $45\unit{kHz}$, and some bats beyond $100\unit{kHz}$.
 
-What changes with frequency is the wavelength, and with it what sound can be used for. A voice has wavelengths from centimetres to metres, so it bends round furniture and fills a room. At $5\unit{MHz}$ the wavelength in water is $0.3\unit{mm}$. Such a wave can be formed into a narrow beam, and small objects throw back distinct echoes. High frequency also means large accelerations, so an intense wave can tear a liquid apart. Three questions decide every application: how narrow is the beam, how far does it reach, and how strong is the motion?
+What changes with frequency is the wavelength, and with it what sound can be used for. A voice has wavelengths from centimetres to metres, so it bends round furniture and fills a room. At $5\unit{MHz}$ the wavelength in water is $0.3\unit{mm}$. Such a wave can be formed into a narrow beam, and small objects throw back distinct echoes. An intense wave can also tear a liquid apart, because in part of each cycle its pressure puts the liquid under tension. Three questions decide every application: how narrow is the beam, how far does it reach, and how intense is it?
 
 ## Why short wavelengths make beams
 

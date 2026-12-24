@@ -62,7 +62,7 @@ $$
 \frac d{R_E}=\left(\frac{2\,(3.1\times10^{-5})^2}{4\pi\times10^{-7}\times1.34\times10^{-9}}\right)^{1/6}=10.2 .
 $$
 
-The observed value is about $10$ Earth radii, some $65\,000\unit{km}$ from the centre. Just inside the boundary the field is $58\unit{nT}$, ten times that of the wind.
+The observed value is about $10$ Earth radii, some $64\,000\unit{km}$ from the centre. Just inside the boundary the field is $58\unit{nT}$, ten times that of the wind.
 
 **A storm.** Suppose that a cloud of plasma ejected by the Sun raises $\rho u^2$ tenfold. The distance is divided by $10^{1/6}=1.47$, and falls to $7.0\,R_E$. Geostationary satellites orbit at $6.6\,R_E$, normally well inside the magnetosphere. A slightly stronger storm leaves them, on the day side, exposed to the wind.
 
@@ -81,9 +81,9 @@ If the wind has constant speed and its density falls as the inverse square of th
 
 For a model with no adjustable parameters the agreement is remarkable, but it should not be over-read: the wind varies, and Uranus and Neptune have been visited by a single probe. Their dipoles are also strongly tilted and off-centre.
 
-**Jupiter is the instructive exception.** Its magnetosphere is almost twice as large as calculated, because the assumption of negligible internal pressure fails. The volcanic moon Io supplies about a tonne of material per second, which is ionised and dragged round by the planet's rapid rotation. The hot plasma, pushed outwards as in a centrifuge, inflates the field. It also makes the boundary softer than a sixth-root law: it moves a long way when the wind changes.
+**Jupiter is the instructive exception.** Its magnetosphere is typically about 1.7 times as large as calculated, because the assumption of negligible internal pressure fails. The volcanic moon Io supplies about a tonne of material per second, which is ionised and dragged round by the planet's rapid rotation. The hot plasma, pushed outwards as in a centrifuge, inflates the field. It also makes the boundary softer than a sixth-root law: it moves a long way when the wind changes.
 
-![Left: section of an Earth-like magnetosphere through the Sun–planet line and the poles, with the Sun on the left. Field lines (thin) are traced in a simple model of a dipole, a compressing field and a current sheet in the tail. They are compressed by day and drawn out by night. The outer dashed curve is the bow shock, sketched. Right: calculated distance of the magnetopause from the planet, in planetary radii, against the typical one, on logarithmic scales; the dashed line marks equality. Jupiter lies well above it](../../../figures/plasma-physics/fusion-and-space-plasmas/magnetosphere-model.svg)
+![Left: section of an Earth-like magnetosphere through the Sun–planet line and the poles, with the Sun on the left. Field lines (thin) are traced in a simple model of a dipole, a compressing field and a current sheet in the tail. They are compressed by day and drawn out by night. Lines that reach the magnetopause (thick) are cut there, because the simple model does not confine them exactly. The outer dashed curve is the bow shock, sketched. Right: calculated distance of the magnetopause from the planet, in planetary radii, against the typical one, on logarithmic scales; the dashed line marks equality. Jupiter lies well above it](../../../figures/plasma-physics/fusion-and-space-plasmas/magnetosphere-model.svg)
 
 ## From the outside in
 

@@ -10,7 +10,7 @@ references:
     author: "Wikipedia contributors"
     url: "https://en.wikipedia.org/wiki/De_Laval_nozzle"
     license: "CC-BY-SA-4.0"
-    note: "Checked de Laval's 1888 nozzle for a steam turbine, sonic throat and choking, the assumptions of ideal gas and steady isentropic flow, and separation when the ambient pressure is too high."
+    note: "Checked de Laval's 1888 nozzle for an impulse turbine, sonic throat and choking, the assumptions of ideal gas and steady isentropic flow, and separation when the ambient pressure is too high."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -153,7 +153,7 @@ At a corner that turns *away* from the stream the gas expands instead, through a
 - **Thinking that any converging-diverging tube gives supersonic flow.** The pressure ratio must also be sufficient.
 - **Believing that a choked nozzle has a fixed mass flow.** It is fixed against changes *downstream*. Raising $p_0$ raises it.
 - **Using the pressure formula across a shock.** $T_0$ is preserved, $p_0$ is reduced.
-- **Extending constant $\gamma$ to very high speed.** At $M = 5$ and beyond, the gas brought to rest may be so hot that its molecules vibrate and dissociate.
+- **Extending constant $\gamma$ to very high speed.** The faster the flow, the hotter the gas when it is brought to rest. At $M = 5$ the formula gives $T_0 = 6T$, enough for the molecules of air to vibrate, which changes $\gamma$; at still higher Mach numbers they dissociate.
 - **Forgetting the assumption of steady, nearly one-dimensional flow.** Rapidly widening nozzles and boundary layers need more complete models.
 
 ## Connections

@@ -61,7 +61,7 @@ The quantity $-\rho\langle u_iu_j\rangle$, in pascals, acts on the mean flow lik
 
 ## Eddy viscosity
 
-In 1877 Joseph Boussinesq proposed to treat the eddies like the molecules of a gas. In modern form, with the mean strain rate $S_{ij} = \tfrac12(\partial V_i/\partial x_j + \partial V_j/\partial x_i)$ and the kinetic energy of the fluctuations per unit mass $K = \tfrac12\langle u_iu_i\rangle$,
+In 1877 Joseph Boussinesq proposed to relate the turbulent stresses to the mean flow through an increased viscosity. In modern form, with the mean strain rate $S_{ij} = \tfrac12(\partial V_i/\partial x_j + \partial V_j/\partial x_i)$ and the kinetic energy of the fluctuations per unit mass $K = \tfrac12\langle u_iu_i\rangle$,
 
 $$
 -\langle u_iu_j\rangle = 2\nu_\text{t}S_{ij} - \tfrac23K\delta_{ij} .
@@ -105,7 +105,7 @@ The constant of integration $B$ depends on the viscous layer below. Experiments 
 
 ## Large-eddy simulation
 
-LES replaces the average by a **filter**: a local mean over a region of width $\Delta$, usually close to the spacing of the computational grid. Denote it by a tilde. If $\Delta$ is uniform, the filter commutes with derivatives, and the same steps as before give the Navier-Stokes equations for $\tilde v_i$ with a **subgrid stress** $-\rho\left(\widetilde{v_iv_j} - \tilde v_i\tilde v_j\right)$. It represents what is lost below $\Delta$. In the model of Joseph Smagorinsky it is written with the eddy viscosity
+LES replaces the average by a **filter**: a local mean over a region of width $\Delta$, usually close to the spacing of the computational grid. Denote it by a tilde. If $\Delta$ is uniform, the filter commutes with derivatives, and the same steps as before give the Navier-Stokes equations for $\tilde v_i$ with a **subgrid stress** $-\rho\left(\widetilde{v_iv_j} - \tilde v_i\tilde v_j\right)$. It represents what is lost below $\Delta$. In the model of Joseph Smagorinsky it has the same form as the Boussinesq formula, with $\tilde S_{ij}$, the strain rate of $\tilde v_i$, in place of $S_{ij}$ (the part proportional to $\delta_{ij}$ is simply added to the pressure), and with the eddy viscosity
 
 $$
 \nu_\text{t} = (C_\text{s}\Delta)^2\,S,\qquad S = \sqrt{2\tilde S_{ij}\tilde S_{ij}} ,
@@ -134,7 +134,7 @@ for $C = 1.5$. In flows with strong mean shear and near walls this value drains 
 
 At $y = 1\unit{cm}$ we have $u_*y/\nu = 200$, and the law of the wall gives $V = 0.30\,(\ln200/0.41 + 5)\unit{m/s} = 5.4\unit{m/s}$. With the same formulas the eddy viscosity is $\kappa u_*y = 1.2\times10^{-3}\unit{m^2/s}$, about $80$ times that of air. Integrating the mixing-length model across the channel, with a correction that shortens $\ell_\text{m}$ in the viscous layer, gives an average speed of $5.7\unit{m/s}$. If the flow could stay laminar, the same pressure drop would drive it at $u_*^2h/(3\nu) = 100\unit{m/s}$.
 
-**LES of the wind.** On the page on the cascade, a wind with eddies of $L = 100\unit{m}$ and $\varepsilon = 0.010\unit{W/kg}$ needed some $2\times10^{15}$ points. Choose instead $\Delta = 5\unit{m}$, that is $20^3 = 8000$ points in a cube of side $L$. The filter then cuts at $k_\text{c} = \pi/\Delta$, ten times $2\pi/L$. By the estimate made there, eddies beyond this cut hold about $22$ per cent of the energy, so the simulation follows nearly $80$ per cent.
+**LES of the wind.** On the page on the cascade, a wind with eddies of $L = 100\unit{m}$ and $\varepsilon = 0.010\unit{W/kg}$ needed some $2\times10^{15}$ points. Choose instead $\Delta = 5\unit{m}$, that is $20^3 = 8000$ points in a cube of side $L$. The filter then cuts at $k_\text{c} = \pi/\Delta$, ten times $2\pi/L$. By the estimate made there, eddies smaller than this cut hold about $22$ per cent of the energy, so the simulation follows nearly $80$ per cent.
 
 With $C_\text{s}\Delta = 0.85\unit{m}$, the balance $\varepsilon = (C_\text{s}\Delta)^2S^3$ gives $S = 0.24\unit{s^{-1}}$ and $\nu_\text{t} = 0.17\unit{m^2/s}$, some ten thousand times the viscosity of air. The length $(\nu_\text{t}^3/\varepsilon)^{1/4}$ is now $0.85\unit{m}$. It equals $C_\text{s}\Delta$ exactly, since $\nu_\text{t}^3 = (C_\text{s}\Delta)^6S^3$. The model has moved the end of the cascade from a millimetre to a size that the grid can almost resolve.
 

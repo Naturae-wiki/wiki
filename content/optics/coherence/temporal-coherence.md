@@ -63,7 +63,7 @@ $$
 
 The degree of coherence is the [Fourier transform](../../analysis/fourier-analysis-and-transforms/fourier-transform.md) of the normalized spectrum. This is the **Wiener-Khinchin theorem**. It has a simple meaning: each frequency produces its own fringes, and $\gamma$ adds them, each with its weight. The broader the spectrum, the sooner the fringes get out of step.
 
-![Top: a wave whose phase jumps at random moments (dashed marks) and a copy of it, delayed by two periods. In the shaded intervals both belong to the same uninterrupted train and keep a fixed phase relation; elsewhere the relation is random. Bottom left: three spectra with the same full width at half maximum. Bottom right: the corresponding visibility of the fringes against the delay. For all three, the visibility is small once the delay exceeds the inverse of the spectral width.](../../../figures/optics/coherence/spectral-width-and-fringe-visibility.svg)
+![Top: a wave whose phase jumps at random moments (dashed marks) and a copy of it, delayed by two periods. In the shaded intervals both belong to the same uninterrupted train and keep a fixed phase relation; elsewhere the relation is random. Bottom left: three spectra with the same full width at half maximum. Bottom right: the corresponding visibility of the fringes against the delay. For all three, the visibility stays below about 0.2 once the delay exceeds the inverse of the spectral width.](../../../figures/optics/coherence/spectral-width-and-fringe-visibility.svg)
 
 **Three spectra.** Let $\Delta\nu$ be the full width at half maximum, in $\mathrm{Hz}$, centred on $\nu_0$.
 
@@ -121,7 +121,7 @@ the estimate used for the interferometer. The number of fringes visible on each 
 
 **A sodium lamp.** One line of sodium at $589\unit{nm}$ is broadened by the thermal motion of the atoms. In a vapour at $500\unit{K}$ the Doppler effect gives a Gaussian of width $\Delta\nu = \nu_0\sqrt{8\ln2\,kT/(mc^2)} = 1.7\times10^9\unit{Hz}$, where $k$ is Boltzmann's constant and $m$ the mass of the atom. Then $\tau_c = 0.39\unit{ns}$ and $\ell_c = 12\unit{cm}$. This leaves out the hyperfine structure of the line: it has two main components about $1.8\unit{GHz}$ apart, so the real spectrum is wider and the fringes fade sooner. If the pressure in the lamp is higher, collisions broaden the line and $\ell_c$ is shorter.
 
-**A laser.** With a Lorentzian line of width $1.0\unit{MHz}$, $\tau_c = 0.32\unit{\mu s}$ and $\ell_c = 95\unit{m}$. Stabilized helium-neon lasers reach about $300\unit{m}$. For this reason a laser gives fringes on a laboratory bench without any care in matching the arms.
+**A laser.** With a Lorentzian line of width $1.0\unit{MHz}$, $\tau_c = 0.32\unit{\mu s}$ and $\ell_c = 95\unit{m}$. Stabilized helium-neon lasers can reach $300\unit{m}$ and more. Such a laser gives fringes on a laboratory bench without any care in matching the arms. A laser that emits several frequencies at once has a much shorter coherence length.
 
 ## Checks and limiting cases
 
@@ -136,7 +136,7 @@ the estimate used for the interferometer. The number of fringes visible on each 
 - **Taking the average lifetime of an atomic state as $\tau_c$.** The finite lifetime alone would give a coherence time of that order. In a lamp, Doppler shifts and collisions usually broaden the spectrum much more, and shorten $\tau_c$.
 - **Thinking that a filter adds something to the light.** It removes frequencies. The remaining light is more coherent, and there is less of it.
 - **Expecting to recover the whole spectrum from $V(\tau)$ alone.** The visibility gives $|\gamma|$ but not its phase. The position of the fringes is also needed, unless the spectrum is known to be symmetric.
-- **Confusing it with spatial coherence.** A delay compares the wave with itself at one point. Whether two points across the beam are in step is a separate property, which depends on the size of the source.
+- **Confusing it with spatial coherence.** A delay compares the wave with itself at one point. Whether two points across the beam are in step is a separate property, which depends on the angular size of the source.
 - **Pulses.** The averages assume stationary light. For a train of pulses, a definition with the total energy is used, and the frequencies can have fixed phase relations that $\gamma$ does not show.
 
 ## Connections

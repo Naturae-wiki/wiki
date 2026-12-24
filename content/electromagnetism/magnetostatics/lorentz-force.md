@@ -21,7 +21,7 @@ generated_by: claude-opus-5-6
 reviews: []
 ---
 
-A charge at rest next to a magnet feels nothing. Set it moving, and a force appears that pushes it sideways: never forwards, never backwards, always at right angles to its motion. That sideways push bends the paths of electrons in a vacuum tube, holds protons on a circle in an accelerator, and turns every electric motor. Together with the familiar electric force it makes up the Lorentz force, the complete rule for how electromagnetic fields act on charges.
+A charge at rest next to a magnet feels nothing. Set it moving, and a force appears that pushes it sideways: never forwards, never backwards, always at right angles to its motion. That sideways push bends the paths of electrons in a vacuum tube, holds protons on a circle in an accelerator, and turns the common kinds of electric motor. Together with the familiar electric force it makes up the Lorentz force, the complete rule for how electromagnetic fields act on charges.
 
 The rule does a second job. Just as the [electric field](../electrostatics-in-vacuum/electric-field.md) is defined as the force per unit charge on a charge at rest, the magnetic field is defined by the extra force that appears when the charge moves.
 
@@ -41,7 +41,7 @@ $$
 
 The [cross product](../../geometry/vector-algebra/cross-product.md) carries all the geometry. If $\theta$ is the angle between $\vec v$ and $\vec B$, the magnetic part has magnitude $|q|vB\sin\theta$. It is perpendicular to both vectors, and for positive $q$ its direction follows the right-hand rule; for negative $q$ it is reversed. A charge that moves along $\vec B$ feels no magnetic force at all.
 
-**How the law defines the magnetic field.** First measure the force on a test charge at rest: this gives $\vec E$. Then send the charge through the same point with different velocities and subtract $q\vec E$. Along one line of directions the remaining force is zero: that line is the direction of $\vec B$. The force at right angles to it gives the magnitude, $B=F/(|q|v)$, and the right-hand rule fixes the sense. It is an experimental fact that a single vector $\vec B$ accounts for the force at every velocity.
+**How the law defines the magnetic field.** First measure the force on a test charge at rest: this gives $\vec E$. Then send the charge through the same point with different velocities and subtract $q\vec E$. Along one line of directions the remaining force is zero: that line is the direction of $\vec B$. The force on a charge moving at right angles to that line gives the magnitude, $B=F/(|q|v)$, and the right-hand rule fixes the sense. It is an experimental fact that a single vector $\vec B$ accounts for the force at every velocity.
 
 ## The magnetic force does no work
 
@@ -85,7 +85,7 @@ $$
 \vec v_E=\frac{\vec E\times\vec B}{B^2} .
 $$
 
-Using $(\vec a\times\vec b)\times\vec c=\vec b(\vec a\cdot\vec c)-\vec a(\vec b\cdot\vec c)$ and $\vec E\cdot\vec B=0$, we get $\vec v_E\times\vec B=-\vec E$, as needed. A particle with this velocity goes straight, whatever its charge or mass. Its speed is $E/B$. A pair of slits behind such a region therefore picks out one speed, which makes a **velocity selector**.
+Using $(\vec a\times\vec b)\times\vec c=\vec b(\vec a\cdot\vec c)-\vec a(\vec b\cdot\vec c)$ and $\vec E\cdot\vec B=0$, we get $\vec v_E\times\vec B=-\vec E$, as needed. A particle with this velocity goes straight, whatever its charge or mass. Its speed is $E/B$, assumed here to be small compared with that of light. A pair of slits behind such a region therefore picks out one speed, which makes a **velocity selector**.
 
 For any other particle, write $\vec v=\vec v_E+\vec u$. The electric force cancels against $q\vec v_E\times\vec B$, leaving $m\dot{\vec u}=q\,\vec u\times\vec B$: circular motion (plus a steady motion along $\vec B$ if there is any), seen from a frame that moves with $\vec v_E$. The path is a circle carried along at the drift velocity. A charge released from rest traces the cycloid on the right of the figure. On average it moves neither along $\vec E$ nor along $\vec B$, but at right angles to both.
 

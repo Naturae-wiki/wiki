@@ -15,7 +15,7 @@ status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
 ---
-Clap your hands in an empty stone church and the sound lingers for seconds. Clap in a furnished bedroom and it is gone at once. The clap is the same; the difference is what the walls do with it. In a room, sound meets a surface roughly every hundredth of a second, and each meeting removes some of its energy. Hard surfaces remove little, so the sound is reflected hundreds of times before it fades. Soft ones remove much.
+Clap your hands in an empty stone church and the sound lingers for seconds. Clap in a furnished bedroom and it is gone at once. The clap is the same; the difference is how often the sound meets a surface and what the surface does to it. In a classroom, sound meets a surface roughly every hundredth of a second, and each meeting removes some of its energy. Hard surfaces remove little, so the sound is reflected hundreds of times before it fades. Soft ones remove much.
 
 Architectural acoustics asks two separate questions about this. How does sound behave *inside* a room: how long does it last and how loud does it become? And how much of it passes *through* a wall into the next room? The first is governed by absorption, the second by the mass of the wall, and materials that do well at one are often bad at the other.
 
@@ -27,7 +27,7 @@ $$
 \alpha = 1-\frac{I_r}{I_i}.
 $$
 
-It is a pure number between $0$ and $1$ and depends on frequency. For a plane wave at normal incidence on a surface of specific impedance $z_w$, the [reflection coefficient](acoustic-impedance.md) of the pressure is $r=(z_w-z_0)/(z_w+z_0)$, with $z_0=\rho_0c$ the characteristic impedance of air, so $\alpha=1-|r|^2$. A heavy hard wall has $|z_w|\gg z_0$ and reflects almost everything. An open window reflects nothing and counts as $\alpha=1$.
+It is a pure number between $0$ and $1$ and depends on frequency. For a plane wave at normal incidence on a surface of specific impedance $z_w$, the [reflection coefficient](acoustic-impedance.md) of the pressure is $r=(z_w-z_0)/(z_w+z_0)$, with $z_0=\rho_0c$ the characteristic impedance of air, so $\alpha=1-|r|^2$. A heavy hard wall has $|z_w|\gg z_0$ and reflects almost everything. An open window reflects almost nothing and counts as $\alpha=1$.
 
 A room has surfaces of areas $S_j$ with coefficients $\alpha_j$. Its **total absorption** is
 

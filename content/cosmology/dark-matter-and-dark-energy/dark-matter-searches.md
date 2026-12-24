@@ -87,11 +87,11 @@ If no excess is seen, one quotes a limit. With no background and no event, any m
 
 **The neutrino fog.** Detectors are now so sensitive that they see neutrinos from the Sun scattering on xenon nuclei. LZ reported this at $4.5$ standard deviations in December 2025, and XENONnT at $3.3$ in 2026. For a particle of about $5\unit{GeV}$ the signal looks nearly the same, so more data help only slowly. In XENONnT, $93\%$ more exposure improved the sensitivity at that mass by $10\%$.
 
-**An odd event.** In September 2026 LZ reported one event compatible with a nuclear recoil of about $248\unit{keV}$, where little background is expected. Its significance over all models tested is $2.6$ standard deviations. An ordinary WIMP would give many more recoils at low energy, which are not seen, so an explanation by dark matter needs less simple interactions. One event is not a discovery.
+**An odd event.** In September 2026 LZ reported, from $2.84$ tonne-years, one event compatible with a nuclear recoil of about $248\unit{keV}$ (uncertain by some $30\unit{keV}$), where little background is expected. The tension with background alone is at most $3.4$ standard deviations for a single model, and $2.6$ once the number of models tested is taken into account. An ordinary WIMP would give many more recoils at low energy, which are not seen, so an explanation by dark matter needs less simple interactions. One event is not a discovery.
 
 ## A seasonal signal
 
-The Sun moves through the halo at more than $200\unit{km/s}$. The Earth's $30\unit{km/s}$ orbital velocity makes an angle of about $60^\circ$ with that motion, so it adds $30\cos60^\circ = 15\unit{km/s}$ around the beginning of June and subtracts it six months later. The rate should vary by a few per cent in the year.
+The Sun moves through the halo at more than $200\unit{km/s}$. The plane of the Earth's orbit is inclined by about $60^\circ$ to that motion, so the orbital velocity of $30\unit{km/s}$ adds at most $30\cos60^\circ = 15\unit{km/s}$ around the beginning of June, and subtracts as much six months later. The rate should typically vary by a few per cent in the year.
 
 The DAMA experiments, with sodium iodide crystals in Italy, have reported such a modulation for more than two decades. Under the usual assumptions, the cross-section it needs is excluded by other targets. The cleanest test uses the same material. In 2025 the combination of ANAIS-112 (Spain) and COSINE-100 (South Korea), with six years of data each, was consistent with no modulation. It disagrees with DAMA by $4.7$ and $3.5$ standard deviations in the two energy ranges studied. The origin of the DAMA signal is not known.
 
@@ -124,16 +124,16 @@ The first factor is particle physics. The second, the **$J$-factor**, is astrono
 | Target or messenger | Advantage | Difficulty |
 |---|---|---|
 | Galactic centre, gamma rays | largest $J$ | bright ordinary sources |
-| Dwarf galaxies, gamma rays | almost no other gamma rays | few photons |
-| Positrons and antiprotons | rare in ordinary matter | directions lost in magnetic fields |
-| Neutrinos from the Sun | little ordinary background at GeV energies and above | need a large detector |
+| Dwarf galaxies, gamma rays | almost no gamma rays from ordinary sources in the galaxy itself | few photons |
+| Positrons and antiprotons | rare among cosmic rays | directions lost in magnetic fields |
+| Neutrinos from the Sun | the neutrinos of solar fusion have much lower energies | need a large detector; background from cosmic rays in the atmosphere |
 | Microwave background | does not depend on halos | limits total energy only |
 
 **Results.** The Fermi satellite sees more gamma rays of a few GeV around the Galactic centre than models of ordinary sources predict. Annihilation could explain them, and so could a population of faint millisecond pulsars, or errors in the model of the diffuse emission. In the dwarf galaxies, $14$ years of Fermi data (2023) show no significant signal, though there are slight local excesses. The limits reach the thermal value for masses up to some tens of GeV, depending on the products and on the assumed $J$, and are in tension with some interpretations of the Galactic centre excess.
 
 ## Colliders: what is missing
 
-A $\chi$ made in a proton collision leaves the detector unseen. The momentum transverse to the beams is zero before the collision, so if the visible particles do not balance, something invisible has gone. At least one visible particle, such as a jet of hadrons, is needed to notice it. Neutrinos produce the same pattern, and their contribution has to be predicted and subtracted.
+A $\chi$ made in a proton collision leaves the detector unseen. The momentum transverse to the beams is practically zero before the collision, so if the visible particles do not balance, something invisible has gone. At least one visible particle, such as a jet of hadrons, is needed to notice it. Neutrinos produce the same pattern, and their contribution has to be predicted and subtracted.
 
 If $\chi$ is lighter than half the Higgs boson mass, the Higgs boson could decay to it. ATLAS found in 2023 that at most $10.7\%$ of Higgs decays are invisible ($95\%$ confidence).
 

@@ -61,7 +61,7 @@ The first factor is a broad **envelope** set by the shape of one slit. The secon
 - **Zeros.** The numerator vanishes while the denominator does not at $\delta = 2\pi m + 2\pi q/N$, with $q = 1, 2, \dots, N-1$. There are $N-1$ zeros between neighbouring principal maxima and $N-2$ weak subsidiary maxima between the zeros. For large $N$ the strongest of these, next to a principal maximum, reaches $4.7\%$ of it.
 - **Missing orders.** If a principal maximum falls on a zero of the envelope, it disappears. For $d = 4a$ the zero $a\sin\theta = \lambda$ coincides with $d\sin\theta = 4\lambda$, so the fourth order is absent.
 
-![Computed intensity, divided by the square of the number of slits N, for gratings with N = 2, 5 and 12 slits whose spacing d is four times the slit width. The principal maxima stay at whole values of d sin θ/λ and become narrower as N grows. The dashed line is the single-slit envelope, whose zero removes the fourth order](../../../figures/optics/wave-optics/grating-orders-and-slit-number.svg)
+![Computed intensity, divided by the square of the number of slits N, for gratings with N = 2, 5 and 12 slits whose spacing d is four times the slit width. The principal maxima stay at whole values of d sin θ/λ (for small N the sloping envelope shifts them slightly) and become narrower as N grows. The dashed line is the single-slit envelope, whose zero removes the fourth order](../../../figures/optics/wave-optics/grating-orders-and-slit-number.svg)
 
 **Width of a line.** The first zero beside the order $m$ is at $\delta = 2\pi m + 2\pi/N$, which means a change $\Delta(\sin\theta) = \lambda/(Nd)$. For a small change $\Delta(\sin\theta) = \cos\theta\,\Delta\theta$, so the angular half-width of a principal maximum is
 

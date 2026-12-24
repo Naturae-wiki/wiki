@@ -130,13 +130,13 @@ $$
 \frac{\dd p}{\dd z} = -\frac{p}{H_s},\qquad H_s = \frac{R_s T}{g}\quad\Rightarrow\quad p(z) = p_0\,e^{-z/H_s}.
 $$
   At $T = 288\unit{K}$ the scale height is $H_s \approx 8.4\unit{km}$. For $z \ll H_s$, $e^{-z/H_s} \approx 1 - z/H_s$ gives back the linear law with the density at the ground. At $100\unit{m}$ the two differ by only $7\unit{Pa}$; at $1\unit{km}$ the linear law gives $89.3\unit{kPa}$ and the exponential $90.0\unit{kPa}$. The real atmosphere also cools with height, so this too is an approximation.
-- **Fluid in motion.** The law requires zero acceleration. In a moving fluid, pressure also changes with speed. In a tank that accelerates, $\vec g$ must be replaced by $\vec g - \vec a$, and the surface tilts.
+- **Fluid in motion.** The law requires zero acceleration. In a moving fluid, pressure also changes with speed. In a tank that accelerates, $\vec g$ must be replaced by $\vec g - \vec a$; if it accelerates sideways, the surface tilts.
 
 ## Common mistakes
 
 - **Mixing up depth and height.** With $z$ upwards the sign is minus; with $h$ downwards it is plus. Choose one and check that the pressure grows downwards.
 - **Forgetting $p_0$, or adding it twice.** Use absolute pressures throughout or gauge pressures throughout.
-- **Comparing levels across different liquids.** Equal height means equal pressure only if the two points can be joined through the *same* resting fluid. In a U-tube with oil on water, start from the interface and work up each side with its own density.
+- **Comparing levels across different liquids.** Equal height guarantees equal pressure only if the two points can be joined through the *same* resting fluid. In a U-tube with oil on water, start from the interface and work up each side with its own density.
 - **Multiplying $\rho g H$ by the area of a vertical wall.** The pressure varies along the wall; use the integral, or the mean pressure $\tfrac12\rho g H$.
 
 ## Connections

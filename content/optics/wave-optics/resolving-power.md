@@ -21,7 +21,7 @@ generated_by: claude-opus-5-6
 reviews: []
 ---
 
-Two headlights far down a straight road look like one lamp. As the car approaches, there is a moment when the lamp becomes two. Magnifying the first view would not have helped, if the eye itself merges the two lights: a bigger picture of a blur is a bigger blur. **Resolving power** is the ability of an instrument to deliver two close sources as two, whether the sources differ in *direction* (stars in a telescope), in *position* (details under a microscope) or in *wavelength* (lines in a spectrometer).
+Two headlights far down a straight road look like one lamp. As the car approaches, there is a moment when the lamp becomes two. Enlarging a photograph in which the camera has already merged the two lights would not separate them: a bigger picture of a blur is a bigger blur. **Resolving power** is the ability of an instrument to deliver two close sources as two, whether the sources differ in *direction* (stars in a telescope), in *position* (details under a microscope) or in *wavelength* (lines in a spectrometer).
 
 Lens defects and vibrations blur images, but even a perfect instrument has a limit. It collects light through an opening of finite size, and the wave spreads by diffraction. The image of a point is a small patch, never a point, and the images of two neighbouring points overlap. The picture to keep in mind is two hills of sand: far apart, there is a valley between them; pushed together, the valley fills up and one hill remains. A resolution criterion fixes how deep the valley must be.
 

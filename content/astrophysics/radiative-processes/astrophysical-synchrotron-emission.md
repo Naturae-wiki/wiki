@@ -19,7 +19,7 @@ reviews: []
 
 Some of the brightest objects in the radio sky are not hot. The Crab Nebula, the jets of active galaxies and the thin haze of our own Galaxy shine with spectra that no temperature can explain: they are straight lines on a logarithmic plot, running over many decades of frequency, and the light is strongly polarized. What they share is a magnetic field threaded by electrons moving at almost the speed of light. The field bends the electrons' paths, the bending makes them radiate, and relativity turns that radiation into a searchlight beam. This is **synchrotron emission**, named after the accelerators where physicists see the same light.
 
-Hannes Alfvén and Nicolai Herlofson proposed it for radio sources in 1950, and Iosif Shklovsky applied it to nebulae in 1953. Jan Oort and Theodore Walraven identified it in the Crab Nebula in 1956, and a few months later Geoffrey Burbidge found it in the jet of the galaxy M87.
+Hannes Alfvén and Nicolai Herlofson proposed it for radio sources in 1950, and Iosif Shklovsky applied it to nebulae in 1953. Jan Oort and Theodore Walraven confirmed it in the Crab Nebula in 1956, and a few months later Geoffrey Burbidge found it in the jet of the galaxy M87.
 
 ## Power radiated by one electron
 

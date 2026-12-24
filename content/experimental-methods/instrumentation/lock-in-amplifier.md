@@ -92,7 +92,7 @@ $$
 \frac A{\sigma_X} = \frac A{\sqrt{2S(f_r)B}} \propto\sqrt\tau .
 $$
 
-What counts is the density at $f_r$ alone. That is the reason for choosing $f_r$ well above the corner frequency of the flicker noise, and away from the harmonics of the mains.
+With a sinusoidal reference, what counts is the density near $f_r$. That is the reason for choosing $f_r$ well above the corner frequency of the flicker noise, and away from the harmonics of the mains.
 
 **The price.** The output follows changes of the signal only as fast as the filter allows. After a step, one stage needs $4.6\,\tau$ to come within $1\%$ of the final value, two stages $6.6\,\tau$ and four stages $10\,\tau$. More stages reject nearby frequencies better, but respond more slowly for the same $\tau$.
 
@@ -129,7 +129,7 @@ A lock-in at $f_r$ measures $aF'(x_0)$: the *derivative* of the response. Set to
 ## Checks and limiting cases
 
 - **Dimensions.** $S B$ is $\mathrm{(V^2/Hz)\,Hz = V^2}$.
-- **Zero frequency.** With $f_r\to0$ and $\theta = 0$ the lock-in would be an ordinary averaging voltmeter, exposed to all the low-frequency noise.
+- **Zero frequency.** If $f_r$ is lowered towards zero, the window moves into the flicker noise and drift. Once $f_r$ is no longer large compared with $1/\tau$, the term at $2f_r$ is not removed either, and the instrument has no advantage over a voltmeter that averages.
 - **Long averaging.** For $\tau\to\infty$ the window closes on $f_r$ and $\sigma_X\to0$, as long as signal and reference stay in step.
 
 ## Common mistakes and limits
@@ -143,4 +143,4 @@ A lock-in at $f_r$ measures $aF'(x_0)$: the *derivative* of the response. Set to
 
 ## Connections
 
-The page puts to work the spectra and the averaging of [noise in measurements](noise-in-measurements.md), and the RC filter of [signals and signal processing](signals-and-signal-processing.md). In the language of the [Fourier transform](../../analysis/fourier-analysis-and-transforms/fourier-transform.md), multiplication by the reference shifts the spectrum by $f_r$, the same operation that a radio receiver uses. The instrument is older than its usual attribution to Robert Dicke, who made it popular and whose company sold it: a paper by C. R. Cosens dates from 1934, and one by Michels and Curtis, with the name "lock-in amplifier" in its title, from 1941.
+The page puts to work the spectra and the averaging of [noise in measurements](noise-in-measurements.md), and the RC filter of [signals and signal processing](signals-and-signal-processing.md). In the language of the [Fourier transform](../../analysis/fourier-analysis-and-transforms/fourier-transform.md), multiplication by the reference shifts the spectrum by $f_r$, the same operation that a radio receiver uses. The instrument is older than its usual attribution to Robert Dicke, who made it popular and whose company sold it: a paper by C. R. Cosens on a detector for alternating-current bridges dates from 1934, and one by Michels and Curtis, with the name "lock-in amplifier" in its title, from 1941.

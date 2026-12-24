@@ -78,7 +78,7 @@ $$
 
 This is one reason why salt dissolves in water: at distances of many molecules, the attraction between its ions is about 80 times weaker than in vacuum.
 
-**In a capacitor.** Plates of area $A$ and distance $d$, with free charge density $\sigma_\text{f} = Q/A$, have $D = \sigma_\text{f}$ whatever is between them. With a dielectric filling the gap, $E = \sigma_\text{f}/\varepsilon$, the voltage is $V = Ed = Qd/(\varepsilon A)$ and the capacitance is
+**In a capacitor.** Plates of area $A$ and distance $d$, with free charge density $\sigma_\text{f} = Q/A$, have $D = \sigma_\text{f}$ whatever uniform layers lie between them. With a dielectric filling the gap, $E = \sigma_\text{f}/\varepsilon$, the voltage is $V = Ed = Qd/(\varepsilon A)$ and the capacitance is
 
 $$
 C = \frac QV = \frac{\varepsilon_0\varepsilon_rA}{d} = \varepsilon_rC_0
@@ -102,7 +102,7 @@ $$
 
 This field is uniform, so by the linear law $\vec P$ is uniform too: the assumption is consistent. Since the [solution is unique](../boundary-value-problems/uniqueness-theorems.md), it is the right one. A flat slab across the field has instead the bound-charge field $-\vec P/\varepsilon_0$, which leads to $E = E_0/\varepsilon_r$. A long needle along the field has its bound charge only at the far ends, and inside $E \approx E_0$.
 
-![Left: lines of D near a sphere with relative permittivity 4 in a uniform field. The sphere draws the lines in; inside they are straight and twice as dense in D as far away, while E is half the applied field. The signs mark the bound charge. Right: field inside a needle, a sphere and a slab, divided by the applied field. The same material weakens the field by different amounts depending on its shape](../../../figures/electromagnetism/fields-in-matter/dielectric-sphere-and-shapes.svg)
+![Left: lines of D near a sphere with relative permittivity 4 in a uniform field. The sphere draws the lines in; inside they are straight. There D is twice its value far away (in this plane the lines are only 1.4 times closer, because they also crowd together in the direction not drawn), while E is half the applied field. The signs mark the bound charge. Right: field inside a needle, a sphere and a slab, divided by the applied field. The same material weakens the field by different amounts depending on its shape](../../../figures/electromagnetism/fields-in-matter/dielectric-sphere-and-shapes.svg)
 
 ## From one molecule to the material
 
@@ -158,7 +158,7 @@ Plates of $100\unit{cm^2}$ at $1.0\unit{mm}$ have $C_0 = 88.5\unit{pF}$. A slab 
 - **Taking $\varepsilon_r$ as a constant of nature.** It depends on temperature (for water it falls to about $56$ at $100\,^\circ\mathrm C$) and above all on frequency. The dipoles of water cannot follow the very rapid oscillation of visible light, where $\varepsilon_r$ is only $1.77$, the square of the refractive index.
 - **Applying Clausius-Mossotti to water.** The relation assumes induced dipoles. Permanent ones, strongly bound to their neighbours, need a different theory.
 
-Some crystals polarize along a direction different from $\vec E$, and $\chi$ becomes a tensor. *Ferroelectrics* keep a polarization with no field at all. In strong fields, such as those of lasers, $\vec P$ also contains terms in $E^2$ and $E^3$.
+Some crystals polarize along a direction different from $\vec E$, and $\chi$ becomes a tensor. *Ferroelectrics* keep a polarization with no field at all. In strong fields, such as those of lasers, $\vec P$ also contains terms in $E^3$ and, in some crystals, in $E^2$.
 
 ## Connections
 

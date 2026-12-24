@@ -141,8 +141,8 @@ Let it travel along $+x$ with $\vec E$ along $+z$ at some instant. Then $\vec B$
 - **Thinking that $\vec E$ and $\vec B$ take turns.** In a travelling wave in vacuum they peak at the same place and time. The quarter-period shift belongs to standing waves.
 - **Reading the drawing as a snake in space.** The curves are graphs of field strength along one line. The arrows show fields *at* points of the axis, and nothing moves sideways.
 - **Judging $\vec B$ unimportant because $B_0$ is a small number.** Teslas and volts per metre are different units; the energies are equal.
-- **Using $B = E/c$ everywhere.** It holds for one travelling plane wave, not for a sum of waves in different directions, nor close to an antenna.
-- **Expecting transversality always.** It relies on the fields depending on a single coordinate and on empty space or a simple medium. In a hollow metal pipe one of the fields can have a component along the axis.
+- **Using $B = E/c$ everywhere.** It holds for one travelling plane wave in vacuum, not for a sum of waves in different directions, nor close to an antenna.
+- **Expecting transversality always.** It relies on the fields depending on a single coordinate and on empty space or a simple medium. In a hollow metal pipe at least one of the fields must have a component along the axis.
 
 In 1865 Maxwell derived these waves, and from the agreement of their speed with the measured speed of light he concluded that light is one of them.
 

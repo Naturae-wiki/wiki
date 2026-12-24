@@ -73,7 +73,7 @@ $$
 T_p = C(\theta_0)\sqrt{\frac{l}{g}} .
 $$
 
-Without solving any equation of motion we have learnt that the mass does not matter, and that a pendulum four times as long swings twice as slowly. What remains unknown is the function $C(\theta_0)$. Mechanics gives $C = 2\pi$ for small swings. A single set of measurements at different amplitudes, with *one* pendulum, gives $C$ for every pendulum on every planet.
+Without solving any equation of motion we have learnt that the mass does not matter, and that a pendulum four times as long, swinging with the same amplitude, takes twice the time. What remains unknown is the function $C(\theta_0)$. Mechanics gives $C = 2\pi$ for small swings. A single set of measurements at different amplitudes, with *one* pendulum, gives $C$ for every pendulum on every planet.
 
 ![Left: exact period against amplitude for four pendulums of different length, on the Earth and on the Moon; each has its own curve. Right: the same points with the period multiplied by the square root of g/l. They all fall on one curve, which starts at 2π for small swings](../../../figures/experimental-methods/measurement-and-uncertainty/pendulum-data-collapse.svg)
 
@@ -121,7 +121,7 @@ $$
 
 where $\mathrm{Re} = \rho vd/\mu$ is the **Reynolds number**. A table of $F$ against four variables, with ten values each, would need $10^4$ measurements. The function $\varphi$ of one variable needs about ten.
 
-The same reasoning, with $d$ any characteristic length, governs tests on models: if the shape and the Reynolds number are the same, so is $F/(\rho v^2d^2)$. To test a car that travels at $100\unit{km/h} = 27.8\unit{m/s}$ with a model on a scale of $1:5$ in the same air, the speed must be five times larger, $139\unit{m/s}$ or $500\unit{km/h}$. That is a sizeable fraction of the speed of sound, so a further group, $v$ divided by the speed of sound, would no longer be negligible. This is why wind tunnels are large, or use compressed or cold gas.
+The same reasoning, with $d$ any characteristic length, governs tests on models: if the shape and the Reynolds number are the same, so is $F/(\rho v^2d^2)$. To test a car that travels at $100\unit{km/h} = 27.8\unit{m/s}$ with a model on a scale of $1:5$ in the same air, the speed must be five times larger, $139\unit{m/s}$ or $500\unit{km/h}$. That is a sizeable fraction of the speed of sound, so a further group, $v$ divided by the speed of sound, would no longer be negligible. This is one reason why some wind tunnels are very large, or use compressed or cold gas.
 
 ## Checks
 
@@ -137,7 +137,7 @@ The same reasoning, with $d$ any characteristic length, governs tests on models:
 - **Taking equal dimensions for equal meaning.** Torque and energy both have $[M][L]^2[T]^{-2}$, yet they are different quantities.
 - **Mixing up dimensions and units.** Metres and feet are two units of one dimension. Homogeneity does not protect against using both in one calculation.
 
-Fourier stated the principle of homogeneity in 1822, and Rayleigh made the "method of dimensions" popular from 1877. The theorem was proved by Bertrand in 1878 and generalized by Vaschy in 1892, but it bears the name of Buckingham, who presented it in 1914.
+Fourier stated the principle of homogeneity in 1822, and Rayleigh made the "method of dimensions" popular from 1877. The theorem was proved for special cases by Bertrand in 1878 and generalized by Vaschy in 1892, but it bears the name of Buckingham, who presented it in 1914.
 
 ## Connections
 

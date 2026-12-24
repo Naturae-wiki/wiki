@@ -16,7 +16,7 @@ generated_by: claude-opus-5-6
 reviews: []
 ---
 
-Water flowing through a pipe with a narrow section has a *lower* pressure in the narrow part, where it is fastest. Many people expect the opposite, thinking of the water as "squeezed" there. But follow a drop of water into the narrow section. It speeds up, so something must be pushing it forward, and the only thing that can is a higher pressure behind it than in front. Fast water has come from a place of higher pressure. Bernoulli's principle turns this remark into an exact balance.
+Water flowing through a horizontal pipe with a narrow section has a *lower* pressure in the narrow part, where it is fastest. Many people expect the opposite, thinking of the water as "squeezed" there. But follow a drop of water into the narrow section. It speeds up, so something must be pushing it forward, and the only thing that can is a higher pressure behind it than in front. Fast water has come from a place of higher pressure. Bernoulli's principle turns this remark into an exact balance.
 
 ## The idea in words
 

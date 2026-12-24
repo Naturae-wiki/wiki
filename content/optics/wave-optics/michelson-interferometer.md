@@ -67,7 +67,7 @@ The two outputs are complementary: when one is bright, the other is dark. It fol
 
 ## Rings and stripes
 
-Seen from the detector, the splitter forms an image of $M_1$ close to $M_2$. The light seems to be reflected by two parallel surfaces a distance $|\ell|$ apart, exactly as by an air film. With an extended source, light also arrives at an angle $\theta$ to the axis. The extra path is then the one found for a film in *thin-film interference*,
+Seen from the detector, the splitter forms an image of $M_2$ close to $M_1$. The light seems to be reflected by two parallel surfaces a distance $|\ell|$ apart, exactly as by an air film. With an extended source, light also arrives at an angle $\theta$ to the axis. The extra path is then the one found for a film in *thin-film interference*,
 
 $$
 \Delta = 2\ell\cos\theta .
@@ -93,7 +93,7 @@ $$
 
 The second cosine gives the rapid fringes. The first varies slowly, and its modulus is the visibility. It vanishes when its argument is $\pi/2$, at $\Delta = \lambda_1\lambda_2/[2(\lambda_2 - \lambda_1)]$, and from there on at every further increase of $\lambda_1\lambda_2/(\lambda_2 - \lambda_1)$.
 
-For a continuous band of width $\Delta\lambda$ around $\lambda$, the fringes do not come back. They fade once the path difference exceeds roughly
+For a continuous band of width $\Delta\lambda$ around $\lambda$, the fringes never come back at full strength. They fade once the path difference exceeds roughly
 
 $$
 \ell_c \sim \frac{\lambda^2}{\Delta\lambda} ,

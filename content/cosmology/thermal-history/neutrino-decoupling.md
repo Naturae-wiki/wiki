@@ -147,4 +147,4 @@ A larger $N_\text{eff}$ makes the universe expand faster, which alters both the 
 
 ## Connections
 
-The page applies the rate criterion and entropy bookkeeping of [early universe thermodynamics](early-universe-thermodynamics.md). The same weak interaction converts neutrons and protons into each other, through reactions such as $n + \nu_e \leftrightarrow p + e^-$. Its freeze-out at nearly the same time fixes how many neutrons survive, which is where *Big Bang nucleosynthesis* begins. The photons decouple in their turn hundreds of thousands of years later, at *recombination*, leaving the *cosmic microwave background*.
+The page applies the rate criterion and entropy bookkeeping of [early universe thermodynamics](early-universe-thermodynamics.md). The same weak interaction converts neutrons and protons into each other, through reactions such as $n + \nu_e \leftrightarrow p + e^-$. Its freeze-out at nearly the same time largely fixes how many neutrons survive, which is where *Big Bang nucleosynthesis* begins. The photons decouple in their turn hundreds of thousands of years later, at *recombination*, leaving the *cosmic microwave background*.

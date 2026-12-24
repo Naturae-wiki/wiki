@@ -113,7 +113,7 @@ $$
 
 The number of turns appears squared: once because more turns make a stronger field, once because more turns collect it. Take $N = 500$, $\ell = 25\unit{cm}$ and radius $2.0\unit{cm}$, so $S = 1.26\times10^{-3}\unit{m^2}$. Then $L = 1.58\unit{mH}$. The field weakens near the ends, which the formula ignores; summing the Neumann integral over the winding numerically gives $1.48\unit{mH}$, about $6\%$ less.
 
-If a current of $2.0\unit A$ is brought steadily to zero in $10\unit{ms}$, the electromotive force is $1.58\times10^{-3}\times200 = 0.32\unit V$. If a switch interrupts it in $10\unit{\mu s}$, a thousand times faster, the same coil produces about $320\unit V$. That is where the spark comes from.
+If a current of $2.0\unit A$ is brought steadily to zero in $10\unit{ms}$, the electromotive force is $1.58\times10^{-3}\times200 = 0.32\unit V$. If a switch interrupts it in $10\unit{\mu s}$, a thousand times faster, the same coil produces about $320\unit V$. The faster the break, the higher the voltage: that is where the spark comes from.
 
 **A second winding.** Wrap $N_2 = 50$ turns closely around the whole solenoid. Each receives the flux $BS$, so $M = \mu_0NN_2S/\ell = 0.158\unit{mH}$, and the slow switch-off induces $32\unit{mV}$ in it. In this ideal model $L_2 = \mu_0N_2^2S/\ell$, hence $M = \sqrt{L_1L_2}$ and $k = 1$. Computing $M$ the other way, from a current in the 50-turn winding, would give the same value, as it must.
 

@@ -143,7 +143,7 @@ For a coil, multiply the loop equation by $I$: $\mathcal EI = RI^2 + LI\,\dd I/\
 - **Taking $R$ from the wrong circuit.** It is the resistance through which the capacitor or coil actually charges or discharges, and it may differ in the two positions of the switch.
 - **Letting the wrong quantity be continuous.** The current of a capacitor jumps freely; its charge doesn't.
 - **Thinking that after $\tau$ the process is over.** Only $63\%$ of the change has taken place.
-- **Forgetting stray elements.** Every real coil has resistance, every wire a little inductance and capacitance. With $R \to 0$ in an RC circuit the inductance of the wires can no longer be ignored, and the circuit may oscillate.
+- **Forgetting stray elements.** Every ordinary coil has resistance, every wire a little inductance and capacitance. With $R \to 0$ in an RC circuit the inductance of the wires can no longer be ignored, and the circuit may oscillate.
 
 The model also assumes constant $R$, $L$ and $C$. A coil with an iron core or a filament lamp that heats up gives curves that are not pure exponentials.
 

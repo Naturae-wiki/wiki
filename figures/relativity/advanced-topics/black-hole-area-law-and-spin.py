@@ -1,6 +1,6 @@
 """Area law of black holes. Left: for two holes without spin the irreducible mass after a merger is at
 least the hypotenuse of a triangle with the initial masses as legs (36 and 29 solar masses, final mass
-62 with spin 0.7). Right: irreducible mass and surface gravity against spin, at fixed mass.
+62 with spin 0.67). Right: irreducible mass and surface gravity against spin, at fixed mass.
 Used by content/relativity/advanced-topics/black-hole-thermodynamics.md.
 
 Writes a small hand-built SVG (no matplotlib) next to this script.
@@ -11,7 +11,7 @@ from pathlib import Path
 
 INK, RED, BLUE, OCHRE = "#2b2724", "#8C3B2E", "#2F5D7C", "#B07A2A"  # as in figures/naturae.py
 W, H = 660, 330
-M1, M2, MF, SPIN = 36.0, 29.0, 62.0, 0.7
+M1, M2, MF, SPIN = 36.0, 29.0, 62.0, 0.67
 
 
 def m_irr(s):

@@ -114,7 +114,7 @@ The amplifier of the figure has $\sqrt{S_0} = 10\unit{nV/\sqrt{Hz}}$, so $S_0 = 
 
 **The best time.** The sum of the white and drift terms is least when they are equal, at $T = \sqrt{3S_0/(4\pi^2D)} = 0.87\unit s$. There $\sigma_A = 39\unit{nV}$. Averaging for $100\unit s$ gives $89\unit{nV}$, more than twice as bad.
 
-**The way out.** If the signal could be made to appear at $1\unit{kHz}$ instead of at zero frequency, essentially white noise would remain. In a bandwidth of $1/(2T)$ around that frequency, the r.m.s. noise would be $\sqrt{S_0/(2T)} = 0.71\unit{nV}$ for $T = 100\unit s$: over a hundred times better, with the same amplifier. This is the reason for *modulating* a signal, for example by chopping a light beam.
+**The way out.** If the signal could be made to appear at $1\unit{kHz}$ instead of at zero frequency, essentially white noise would remain. A filter that averages for a time $T$ while following that frequency passes a band of width $1/T$, namely $1/(2T)$ on each side. The r.m.s. noise would be $\sqrt{S_0/T} = 1.0\unit{nV}$ for $T = 100\unit s$: almost ninety times less than the $89\unit{nV}$ above, with the same amplifier. Modulation usually costs a part of the signal, a factor of order one, but the gain is far larger. This is the reason for *modulating* a signal, for example by chopping a light beam.
 
 ## Worked example: which noise limits a photodiode?
 
@@ -126,7 +126,7 @@ $$
 IR > \frac{2k_BT_\text{abs}}e = 52\unit{mV}\quad\text{at }300\unit K .
 $$
 
-Here $IR = 100\unit{mV}$. Beyond this point a larger resistor or a colder one brings little. The relative noise $\sqrt{2eI}/I\propto1/\sqrt I$ then improves only with more light.
+Here $IR = 100\unit{mV}$. Well beyond this point a larger resistor or a colder one brings little. The relative noise $\sqrt{2eI}/I\propto1/\sqrt I$ then improves only with more light.
 
 ## Measuring a noise spectrum
 
@@ -142,7 +142,7 @@ A narrow line behaves differently from noise. Its *power* is fixed, so in a plot
 
 ## Common mistakes and limits
 
-- **Quoting the uncertainty as $s/\sqrt n$ without checking.** The rule needs independent readings. With flicker noise or drift, successive readings are correlated and it is too optimistic.
+- **Quoting the uncertainty as $s/\sqrt n$ without checking.** The rule needs independent readings. With flicker noise or drift, successive readings are correlated and the rule is too optimistic.
 - **Adding r.m.s. values.** For independent sources the squares add. The largest dominates, so it is the one to attack first.
 - **Reading faster to gain information.** Samples taken closer than the response time of the filter repeat nearly the same noise.
 - **Believing that averaging cures a wrong zero.** A constant offset has no fluctuation, and no average reveals it.

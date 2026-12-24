@@ -17,7 +17,7 @@ generated_by: claude-opus-5-6
 reviews: []
 ---
 
-A toaster wire glows, a phone charger gets warm, a fuse melts when the current is too large. All three are the same effect: a current flowing through a material with resistance turns electrical energy into heat. This is Joule heating. Sometimes it is the purpose, as in a kettle; more often it is the price paid for moving energy or information with electric currents.
+A toaster wire glows, an extension lead gets warm, a fuse melts when the current is too large. All three are the same effect: a current flowing through a material with resistance turns electrical energy into heat. This is Joule heating. Sometimes it is the purpose, as in a kettle; more often it is the price paid for moving energy or information with electric currents.
 
 The picture is one of a push without acceleration. The field pulls the charge carriers forward and does work on them, yet in a steady current they do not go faster and faster. They keep handing over what they gain to the atoms of the material, in collisions. The atoms vibrate more strongly, and that is what a higher temperature is. The question for this page is how much energy per second is delivered, first at a point of the material and then in a whole device.
 
@@ -36,7 +36,7 @@ $$
 
 With several kinds of carrier, each contributes a term $n_kq_k\vec v_k\cdot\vec E$, and the sum is again $\vec J\cdot\vec E$. The quantity $p$ is the power per unit volume, in $\mathrm{W/m^3}$. Dimensional check: $(\mathrm{A/m^2})(\mathrm{V/m}) = \mathrm{A\,V/m^3} = \mathrm{W/m^3}$.
 
-So far this is only the work done by the field. In a steady state the average kinetic energy of the carriers does not change, so all this energy must pass to the material as heat. In a conductor that obeys [Ohm's law](ohms-law.md), $\vec J = \sigma\vec E$, where $\sigma$ is the conductivity (not a surface charge density) and $\rho = 1/\sigma$ the resistivity (not a charge density). Then
+So far this is only the work done by the field. In a steady state the average kinetic energy of the carriers does not change, so in a plain conductor at rest all this energy must pass to the material as heat. In a conductor that obeys [Ohm's law](ohms-law.md), $\vec J = \sigma\vec E$, where $\sigma$ is the conductivity (not a surface charge density) and $\rho = 1/\sigma$ the resistivity (not a charge density). Then
 
 $$
 p = \sigma E^2 = \rho J^2

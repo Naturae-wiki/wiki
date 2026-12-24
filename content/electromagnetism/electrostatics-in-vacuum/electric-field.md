@@ -99,11 +99,11 @@ $$
 E = \frac{\sigma}{2\varepsilon_0}
 $$
 
-directed away from the plane if $\sigma > 0$. The distance has dropped out: the field is **uniform** on each side. Moving away weakens the push of each patch, but the patches farther out now push at a less oblique angle, and the two effects balance exactly. Close to any flat charged sheet, and far from its edges, this is a good approximation.
+directed away from the plane if $\sigma > 0$. The distance has dropped out: the field is **uniform** on each side. Moving away weakens the push of each patch, but the patches farther out now push at a less oblique angle, and the two effects balance exactly. Close to any flat, uniformly charged sheet, and far from its edges, this is a good approximation.
 
 ## Field lines
 
-A **field line** is a curve whose tangent at each point is along $\vec E$. Lines start on positive charges, or at infinity, and end on negative charges, or at infinity. They never cross at a point where $\vec E \neq 0$, since the field there has only one direction. In three dimensions, if the number of lines leaving each charge is proportional to the charge, the number of lines per unit area crossing a perpendicular surface is proportional to $|\vec E|$: crowded lines mean a strong field.
+A **field line** is a curve whose tangent at each point is along $\vec E$. Lines start on positive charges, or at infinity, and end on negative charges, or at infinity; a few exceptional lines run into, or out of, a point where $\vec E = 0$. They never cross at a point where $\vec E \neq 0$, since the field there has only one direction. In three dimensions, if the number of lines leaving each charge is proportional to the charge, the number of lines per unit area crossing a perpendicular surface is proportional to $|\vec E|$: crowded lines mean a strong field.
 
 ![Left: computed field lines in a plane through charges +2q and −q. Of the sixteen lines drawn from the positive charge, eight end on the negative one and eight go to infinity; the cross marks the point where the field is zero. Right: field on the axis of a charged ring (solid), with its maximum at 0.71 radii, and field of the same charge concentrated at the centre (dashed); far away the two agree](../../../figures/electromagnetism/electrostatics-in-vacuum/electric-field-lines-and-ring.svg)
 
@@ -123,7 +123,7 @@ $$
 
 At $x = 50\unit{cm}$ the formula gives $70.8\unit{V/m}$; a point charge of the same size would give $71.9\unit{V/m}$, only $1.5\%$ more.
 
-**An electron in that field.** At the maximum an electron feels $eE = (1.602\times10^{-19}\unit{C})(2.77\times10^3\unit{V/m}) = 4.4\times10^{-16}\unit{N}$, towards the ring. Divided by its mass, $9.11\times10^{-31}\unit{kg}$, this is an acceleration of $4.9\times10^{14}\unit{m/s^2}$. Gravity is entirely negligible for charged particles in everyday fields.
+**An electron in that field.** At the maximum an electron feels $eE = (1.602\times10^{-19}\unit{C})(2.77\times10^3\unit{V/m}) = 4.4\times10^{-16}\unit{N}$, towards the ring. Divided by its mass, $9.11\times10^{-31}\unit{kg}$, this is an acceleration of $4.9\times10^{14}\unit{m/s^2}$. Gravity is entirely negligible for electrons and ions in everyday fields.
 
 ## Checks
 

@@ -18,7 +18,7 @@ reviews: []
 
 Imagine a garden sprinkler inside a closed net. However the net is shaped, all the water the sprinkler sends out must cross it, so by measuring what crosses the net you learn how strong the sprinkler is without looking inside. A sprinkler outside the net tells a different story: its water comes in on one side and goes out on the other, and adds nothing to the balance. Gauss's law says that electric fields behave in the same way. What plays the part of the water is the flux of the field, and the sprinklers are the charges.
 
-The law was formulated by Joseph-Louis Lagrange in 1773 and by Carl Friedrich Gauss in 1835, both working on the gravitational attraction of ellipsoids. It is the first of Maxwell's equations.
+The law was formulated by Joseph-Louis Lagrange in 1773 and by Carl Friedrich Gauss in 1835, both working on the gravitational attraction of ellipsoids. It is one of Maxwell's four equations.
 
 ## Flux of the electric field
 
@@ -132,7 +132,7 @@ and by symmetry each of the six faces receives $18.8\unit{N\,m^2/C}$, whatever t
 - **Concluding that zero flux means zero field.** A closed surface in a uniform field has zero flux and a field at every point.
 - **Thinking that outside charges do not matter.** They do not change the total flux; they do change $\vec E$ on the surface.
 - **Pulling $E$ out of the integral without symmetry.** For a cube around a charge the law holds, but $E$ varies over each face, so it gives the flux and not the field.
-- **Using infinite formulas near edges.** The line and plane results hold near the middle of long wires and wide sheets.
+- **Using infinite formulas near edges.** The line and plane results hold close to long wires and wide sheets, away from their ends and edges.
 - **Placing a point charge on the surface.** The law then has no definite meaning; choose another surface.
 
 Unlike [Coulomb's law](coulombs-law.md), Gauss's law remains true for moving charges and changing fields.

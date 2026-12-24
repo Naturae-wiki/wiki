@@ -118,12 +118,12 @@ about $24\unit{nC}$, or $1.5\times10^{11}$ elementary charges. The angle does no
 
 - **Dimensions.** $q_1q_2/(\varepsilon_0r^2)$ has units $\mathrm{C^2}/[\mathrm{C^2/(N\,m^2)}\cdot\mathrm{m^2}] = \mathrm{N}$.
 - **Limits.** As $r \to \infty$ the force vanishes, but slowly, with no distance beyond which it is strictly zero. If either charge goes to zero, so does the force.
-- **A coulomb is huge.** Two charges of $1\unit{C}$ a kilometre apart would repel with $k_e/(10^3\unit{m})^2\times1\unit{C^2} \approx 9.0\times10^{3}\unit{N}$, the weight of almost a tonne. Laboratory static charges are measured in nanocoulombs.
+- **A coulomb is huge.** Two charges of $1\unit{C}$ a kilometre apart would repel with $k_e/(10^3\unit{m})^2\times1\unit{C^2} \approx 9.0\times10^{3}\unit{N}$, the weight of almost a tonne. The static charges of everyday objects and tabletop experiments are typically nanocoulombs to microcoulombs.
 - **Comparison with gravity.** [Universal gravitation](../../mechanics/gravitation-and-central-forces/universal-gravitation.md) has the same inverse-square form, so for a proton and an electron the ratio of the two forces does not depend on distance: $k_ee^2/(Gm_pm_e) \approx 2.3\times10^{39}$. At $5.29\times10^{-11}\unit{m}$, the radius of a hydrogen atom, the electric force is $8.2\times10^{-8}\unit{N}$. Gravity wins on the scale of planets only because planets are almost perfectly neutral.
 
 ## Common mistakes and limits of the model
 
-- **Using signs twice.** Either put signed charges in the vector formula, or compute magnitudes and decide the direction from attraction or repulsion. Doing both flips the answer.
+- **Using signs twice.** Either put signed charges in the vector formula, or compute magnitudes and decide the direction from attraction or repulsion. Doing both reverses the answer for unlike charges.
 - **Thinking the larger charge pushes harder.** The two forces are equal and opposite whatever the charges; the accelerations differ only through the masses.
 - **Forgetting to square the distance**, or using the distance from the origin instead of the distance between the charges.
 - **Applying it to extended bodies.** The formula is for points. It also holds exactly between two uniformly charged spheres that do not overlap, with $r$ measured between centres, by the same [shell theorem](../../mechanics/gravitation-and-central-forces/shell-theorem.md) as for gravity. Two metal spheres close together are different: each rearranges the charge on the other, and the force is no longer that of two points at the centres.

@@ -22,7 +22,7 @@ Something else has changed, though: the hole has gained mass, and its horizon ha
 
 ## The quantities
 
-We use the area $A$ of the horizon (in $\mathrm{m^2}$) and the surface gravity $\kappa$ (in $\mathrm{m/s^2}$), the acceleration needed to hold a body still just above the horizon, as measured through a rope from far away. For a hole of mass $M$ without rotation or charge, the page on [event horizons](../solutions/event-horizons.md) found
+We use the area $A$ of the horizon (in $\mathrm{m^2}$) and the surface gravity $\kappa$ (in $\mathrm{m/s^2}$), which, for a hole that does not rotate, is the acceleration needed to hold a body still just above the horizon, as measured through a rope from far away. For a hole of mass $M$ without rotation or charge, the page on [event horizons](../solutions/event-horizons.md) found
 
 $$
 A = \frac{16\pi G^2M^2}{c^4},\qquad \kappa = \frac{c^4}{4GM} .
@@ -91,7 +91,7 @@ $$
 
 the final mass is at least the hypotenuse of a right triangle whose sides are the two initial masses. For equal masses, the limit on the energy radiated is again $29.3\%$.
 
-![Left: the area law for two holes without spin, drawn as a right triangle. The legs are the masses 36 and 29 of the first observed merger, in solar masses; the final irreducible mass cannot be shorter than the hypotenuse, 46.2. The bar below shows the value reached, about 57, and the total initial mass, 65. Right: irreducible mass (solid) and surface gravity (dashed) of a hole of fixed mass against spin; the shaded part is the energy that rotation can give up](../../../figures/relativity/advanced-topics/black-hole-area-law-and-spin.svg)
+![Left: the area law for two holes without spin, drawn as a right triangle. The legs are the masses 36 and 29 of the first observed merger, in solar masses; the final irreducible mass cannot be shorter than the hypotenuse, 46.2. The bar below shows the value reached, about 58, and the total initial mass, 65. Right: irreducible mass (solid) and surface gravity (dashed) of a hole of fixed mass against spin; the shaded part is the energy that rotation can give up](../../../figures/relativity/advanced-topics/black-hole-area-law-and-spin.svg)
 
 ## From analogy to entropy
 
@@ -119,7 +119,7 @@ This is the **Bekenstein-Hawking [entropy](../../thermodynamics/second-law/entro
 
 **One kilogram falls in.** The area grows by $32\pi G^2M/c^4\times1\unit{kg} = 1.1\times10^{-21}\unit{m^2}$, tiny, but this is $4\times10^{48}$ Planck areas. The entropy grows by $c^2\times1\unit{kg}/T_\text H = 1.5\times10^{25}\unit{J/K}$. The kilogram of tea carried a few thousand $\mathrm{J/K}$.
 
-**The first observed merger.** For the 2015 event the estimated masses were $36$ and $29$ solar masses before, and $62$ after. The area law requires $M_\text{irr}\ge\sqrt{36^2+29^2} = 46.2$. (If the initial holes had spin, their areas were smaller, and the bound is weaker.) With a final spin of about $0.7$ of the maximum, $M_\text{irr} = 0.926\times62 = 57.4$. The area grew by a factor of about $1.5$, although three solar masses were radiated. The louder signal GW250114, of 2025, allowed a sharper test: the final area exceeds the initial total with high credibility.
+**The first observed merger.** For the 2015 event the estimated masses were $36$ and $29$ solar masses before, and $62$ after. The area law requires $M_\text{irr}\ge\sqrt{36^2+29^2} = 46.2$. (If the initial holes had spin, their areas were smaller, and the bound is weaker.) With the estimated final spin, $0.67$ of the maximum, $M_\text{irr} = 0.933\times62 = 57.9$. Neglecting the initial spins, the area grew by a factor of about $1.6$, although three solar masses were radiated. The louder signal GW250114, of 2025, allowed a sharper test: the final area exceeds the initial total with high credibility.
 
 ## Checks
 

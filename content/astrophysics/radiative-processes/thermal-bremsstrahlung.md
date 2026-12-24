@@ -25,7 +25,7 @@ The electron does nearly all the radiating. In an encounter the forces on electr
 
 ![Left: an electron passing an ion at impact parameter b is pulled off its straight path and emits a photon; the arrow shows the force at closest approach. Right: computed spectrum of a hydrogen cloud at 8000 K, 1 pc deep, with a billion electrons per cubic metre. Below the frequency where the optical depth is 1 it follows the blackbody (dashed); above, it is almost flat until the exponential cut-off near 10¹⁴ Hz](../../../figures/astrophysics/radiative-processes/bremsstrahlung-encounter-and-spectrum.svg)
 
-A charge $e$ with acceleration $a$ much slower than light radiates the power given by Larmor's formula, $P = e^2a^2/(6\pi\varepsilon_0c^3)$. It is convenient to write $\kappa = e^2/4\pi\varepsilon_0 = 2.307\times10^{-28}\unit{J\,m}$, so that $P = 2\kappa a^2/3c^3$.
+A charge $e$ moving much slower than light with acceleration $a$ radiates the power given by Larmor's formula, $P = e^2a^2/(6\pi\varepsilon_0c^3)$. It is convenient to write $\kappa = e^2/4\pi\varepsilon_0 = 2.307\times10^{-28}\unit{J\,m}$, so that $P = 2\kappa a^2/3c^3$.
 
 To find the spectrum, split $a(t)$ into frequencies with $\tilde a(\omega) = \int a(t)e^{i\omega t}\dd t$. Parseval's theorem says $\int a^2\,\dd t = \frac1\pi\int_0^\infty|\tilde a|^2\,\dd\omega$, so the energy radiated per unit angular frequency is
 

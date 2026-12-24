@@ -103,7 +103,7 @@ with three figures, as in the data; $4\pi^2$ is exact. Had we rounded halfway, $
 
 ## With a stated uncertainty
 
-When the uncertainty is known, it decides the digits. The usual practice is to round the uncertainty to one or two figures, then the value to the same decimal place: $9.80 \pm 0.06\unit{m/s^2}$, not $9.8047 \pm 0.06$ nor $9.8 \pm 0.06$. In the pendulum example, half a unit in the last digit of $T_p$ and of $l$ allows $g$ to run from $9.75$ to $9.86\unit{m/s^2}$, so $\pm0.06$ is a fair statement, while the bare "$9.80$" suggests $\pm0.005$ and is too optimistic. The square of $T_p$ doubles its relative error, and the counting rule does not see that.
+When the uncertainty is known, it decides the digits. The usual practice is to round the uncertainty to one or two figures, then the value to the same decimal place: $9.80 \pm 0.06\unit{m/s^2}$, not $9.8047 \pm 0.06$ nor $9.8 \pm 0.06$. In the pendulum example, half a unit in the last digit of $T_p$ and of $l$ allows $g$ to run from $9.75$ to $9.86\unit{m/s^2}$, so $\pm0.06$ is a fair statement, while the bare "$9.80$" suggests $\pm0.005$ and is too optimistic. There are two reasons. Three figures claim about five times more relative precision in $9.80$ than in $1.85$, because the first digit is larger; and the square of $T_p$ doubles its relative error. The counting rule sees neither.
 
 ## Limits and common mistakes
 

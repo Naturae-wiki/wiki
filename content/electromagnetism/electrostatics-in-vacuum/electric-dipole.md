@@ -23,7 +23,7 @@ reviews: []
 
 A water molecule has no net charge, yet salt dissolves in water because water molecules pull on ions. The reason is that the molecule's positive and negative charges, although equal, are not centred on the same point. Seen from afar the two almost cancel, but not quite, and what survives is the field of an **electric dipole**: the simplest object that is neutral and still has an electric field.
 
-Dipoles matter for two reasons. They are what most neutral things look like from a distance, molecules above all. And they respond to an external field in a characteristic way: they turn to line up with it, and they are pulled to where it is strongest.
+Dipoles matter for two reasons. They are what a neutral object looks like from a distance, unless its moment happens to vanish, as it does by symmetry in an isolated atom or in $\mathrm{CO_2}$. And they respond to an external field in a characteristic way: they turn to line up with it, and once aligned they are pulled towards where it is stronger.
 
 ## The dipole moment
 
@@ -123,9 +123,9 @@ $$
 \phi = 8.988\times10^9\times\frac{1.0\times10^{-10}}{0.20^2}\unit{V} = 22.5\unit{V},\qquad E = 8.988\times10^9\times\frac{2\times1.0\times10^{-10}}{0.20^3}\unit{V/m} = 225\unit{V/m}
 $$
 
-The exact two-charge formula gives $\phi = 22.48\unit{V}$ against $22.47\unit{V}$ from the dipole formula: with $r = 20\,d$ the approximation is good to better than one part in a thousand. One of the charges alone would give $2.2\times10^3\unit{V/m}$, ten times the field of the pair. In a uniform field of $1.0\times10^5\unit{V/m}$ at $30^\circ$ to $\vec p$ the torque is $pE\sin30^\circ = 5.0\times10^{-6}\unit{N\,m}$.
+The exact two-charge formula gives $\phi = 22.48\unit{V}$ against $22.47\unit{V}$ from the dipole formula: with $r = 20\,d$ the potential is good to better than one part in a thousand. One of the charges alone would give $2.2\times10^3\unit{V/m}$, ten times the field of the pair. In a uniform field of $1.0\times10^5\unit{V/m}$ at $30^\circ$ to $\vec p$ the torque is $pE\sin30^\circ = 5.0\times10^{-6}\unit{N\,m}$.
 
-**Water in a strong field.** An isolated water molecule has $p = 1.85\unit{D} = 6.17\times10^{-30}\unit{C\,m}$. In a field of $1.0\times10^6\unit{V/m}$, very strong by laboratory standards, turning it from aligned to opposed costs $2pE = 1.2\times10^{-23}\unit{J}$. The thermal energy at room temperature is $k_BT = 4.1\times10^{-21}\unit{J}$, over three hundred times more. Collisions keep the directions almost random, and the field produces only a slight average alignment.
+**Water in a strong field.** An isolated water molecule has $p = 1.85\unit{D} = 6.17\times10^{-30}\unit{C\,m}$. In a field of $1.0\times10^6\unit{V/m}$, a third of what makes air break down, turning it from aligned to opposed costs $2pE = 1.2\times10^{-23}\unit{J}$. The thermal energy at room temperature is $k_BT = 4.1\times10^{-21}\unit{J}$, over three hundred times more. Collisions keep the directions almost random, and the field produces only a slight average alignment.
 
 **Water next to an ion.** The field of one elementary charge at $0.30\unit{nm}$ is far stronger. With the dipole aligned, $U = -ep/(4\pi\varepsilon_0r^2) = -9.9\times10^{-20}\unit{J} = -0.62\unit{eV}$, about 24 times $k_BT$: now the field wins. At such a short distance the ideal dipole is only a rough model, but the size of the energy explains why ions in water carry a shell of oriented molecules.
 

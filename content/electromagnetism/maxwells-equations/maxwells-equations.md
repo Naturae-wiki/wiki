@@ -21,9 +21,9 @@ generated_by: claude-opus-5-6
 reviews: []
 ---
 
-Coulomb measured forces between charged balls, Ampere forces between wires, Faraday currents in coils. Each law seemed to concern its own kind of apparatus. Maxwell's equations say that there is a single object behind them all, the electromagnetic field, and that four statements are enough to describe everything it does.
+Coulomb measured forces between charged balls, Ampere forces between wires, Faraday currents in coils. Each law seemed to concern its own kind of apparatus. Maxwell's equations say that there is a single object behind them all, the electromagnetic field, and that four statements are enough to say how it arises and how it changes.
 
-Two kinds of question exhaust what we can ask of a vector field: how much of it flows out of a closed surface, and how much it circulates round a closed loop. There are two fields, $\vec E$ and $\vec B$, and so there are four questions. Each equation answers one of them. Charges make $\vec E$ flow outwards; nothing makes $\vec B$ do so. A changing $\vec B$ makes $\vec E$ circulate; currents and a changing $\vec E$ make $\vec B$ circulate.
+Two kinds of question are enough to pin down a vector field that fades away at large distances: how much of it flows out of a closed surface, and how much it circulates round a closed loop. There are two fields, $\vec E$ and $\vec B$, and so there are four questions. Each equation answers one of them. Charges make $\vec E$ flow outwards; nothing makes $\vec B$ do so. A changing $\vec B$ makes $\vec E$ circulate; currents and a changing $\vec E$ make $\vec B$ circulate.
 
 ![The four laws in pictures. Gauss: field lines leave a closed surface (dashed) that contains a positive charge. Magnetic Gauss: every line of B that enters a closed surface leaves it again. Faraday: round a magnetic field growing out of the page, E circles clockwise. Ampere-Maxwell: round a current out of the page, or an electric field growing in that direction, B circles anticlockwise](../../../figures/electromagnetism/maxwells-equations/four-equations-in-pictures.svg)
 
@@ -141,7 +141,7 @@ The field between two charged plates is often drawn as uniform inside and zero o
 
 - **Dimensions.** $\nabla\times\vec E$ has units $\mathrm{V/m^2}$, and $\partial B/\partial t$ has $\mathrm{T/s} = \mathrm{V\,s/(m^2\,s)}$, the same. $\mu_0\varepsilon_0$ is an inverse speed squared, $\mathrm{s^2/m^2}$.
 - **Statics.** With no time dependence the set splits into two unrelated halves: $\nabla\cdot\vec E = \rho/\varepsilon_0$ and $\nabla\times\vec E = 0$ for electrostatics, $\nabla\cdot\vec B = 0$ and $\nabla\times\vec B = \mu_0\vec J$ for magnetostatics. Electricity and magnetism look like separate subjects only here.
-- **Slow changes.** In circuits much smaller than the wavelength $c/f$ the displacement current matters only inside capacitors.
+- **Slow changes.** In circuits much smaller than the wavelength $c/f$ the displacement current matters mainly inside capacitors.
 
 ## Common mistakes and limits
 

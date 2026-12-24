@@ -112,7 +112,7 @@ Then some light ray leaving $S$ towards the future is incomplete, with affine le
 
 ## Common mistakes
 
-- **"The theorems prove infinite curvature."** They prove that some history ends. They do not say why, nor where, nor what an observer would see.
+- **"The theorems prove infinite curvature."** They prove that some history ends. They do not say why, nor where, nor what an observer would see. In Penrose's case the ray may even continue into a region where assumption 2 fails, as happens inside an ideal rotating hole.
 - **"They prove that a black hole forms."** That the singularity is hidden behind a horizon is a separate, unproved conjecture, *cosmic censorship*.
 - **"Focusing is the singularity."** It is a crossing of paths. The contradiction with the global hypotheses is what gives incompleteness.
 - **Forgetting the hypotheses.** Quantum fields can violate the energy conditions, and Hawking radiation is an example. The theorems tell us where classical general relativity ceases to be complete, not what happens there.

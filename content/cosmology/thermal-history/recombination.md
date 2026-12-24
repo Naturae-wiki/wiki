@@ -20,7 +20,7 @@ For its first few hundred thousand years the universe was a glowing fog. Hydroge
 
 ## The puzzle: why so late?
 
-Removing the electron from a hydrogen atom takes $B = 13.6\unit{eV}$. Setting $k_BT = B$ gives $T \approx 1.6\times10^5\unit{K}$, so one might expect atoms to form there. In fact they form at $3000$ to $4000\unit{K}$, about fifty times colder.
+Removing the electron from a hydrogen atom takes $B = 13.6\unit{eV}$. Setting $k_BT = B$ gives $T \approx 1.6\times10^5\unit{K}$, so one might expect atoms to form there. In fact they form at $3000$ to $4000\unit{K}$, some forty to fifty times colder.
 
 The reason is that matter is extremely dilute compared with what it could be. There are about $1.6\times10^9$ photons for every proton or neutron, and an electron set free has an enormous number of quantum states to choose from, while the bound state is just one. At each temperature, the balance is between energy, which favours the atom, and the number of available states, which favours freedom. Energy wins only when the Boltzmann factor $e^{B/k_BT}$ is larger than the number of free states per particle, and that number is about $10^{18}$.
 
@@ -81,7 +81,7 @@ A photon scatters off free electrons at the rate $\Gamma = n_e\sigma_\text{T}c$,
 
 At $z = 1100$, $n = 2.5\times10^8\unit{m^{-3}}$. If all the hydrogen were still ionised, the mean free path would be $1/(n\sigma_\text{T}) = 5.9\times10^{19}\unit{m}$, about $6000$ light-years. This is only a hundredth of the distance $c/H$ that light covers in an expansion time, so the universe would be opaque. With the actual $x_e = 0.15$ the ratio $\Gamma/H$ is still $14$, but it falls to $4$ at $z = 1000$ and to $1$ at $z \approx 900$.
 
-Most photons had their last collision before that. The right panel shows the probability per unit redshift that a photon seen today last scattered at $z$. It peaks at $z \approx 1080$, when $T \approx 2940\unit{K}$, and exceeds half its maximum between about $970$ and $1170$. Integrating the Friedmann equation with matter and radiation gives an age of about $370\,000$ years at $z = 1090$. The *surface of last scattering* we see is therefore a shell of finite thickness.
+Most photons had their last collision before that. The right panel shows the probability per unit redshift that a photon seen today last scattered at $z$. It peaks at $z \approx 1080$, when $T \approx 2945\unit{K}$, and exceeds half its maximum between about $970$ and $1170$. Integrating the Friedmann equation with matter and radiation gives an age of about $370\,000$ years at $z = 1090$. The *surface of last scattering* we see is therefore a shell of finite thickness.
 
 ## Checks and limits
 

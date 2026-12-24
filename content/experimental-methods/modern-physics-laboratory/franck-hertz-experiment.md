@@ -86,7 +86,7 @@ A student finds maxima at $7.0$, $11.9$, $16.9$, $21.7$ and $26.7\unit{V}$ (illu
 
 **Spacing.** A straight line $V_n = A+n\,\Delta V$ fitted by *least squares* gives $\Delta V = 4.92\pm0.03\unit{V}$ and $A = 2.1\pm0.1\unit{V}$. So $E_1 = 4.92\pm0.03\unit{eV}$, corresponding to $\lambda = 252\pm2\unit{nm}$, in agreement with the ultraviolet line.
 
-**The offset.** The first maximum is at $7.0\unit{V}$ and not at $4.9\unit{V}$. Cathode and grid are made of different metals, and this creates a **contact potential difference** between their surfaces, which adds to or subtracts from the voltmeter reading. It shifts all the maxima by the same amount, here about $2\unit{V}$, and drops out of the spacing. Quoting the position of the first maximum as the excitation energy would be wrong by $40\,\%$.
+**The offset.** The first maximum is at $7.0\unit{V}$ and not at $4.9\unit{V}$. Cathode and grid are made of different metals, and this creates a **contact potential difference** between their surfaces, which adds to or subtracts from the voltmeter reading. It shifts all the maxima by the same amount, here about $2\unit{V}$, and drops out of the spacing. Quoting the position of the first maximum as the excitation energy would be wrong by more than $40\,\%$.
 
 **Electron speed.** At $4.9\unit{eV}$, $v = \sqrt{2E_1/m} = 1.3\times10^6\unit{m/s}$, far below the speed of light, so the classical formulas are safe.
 

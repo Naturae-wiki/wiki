@@ -21,7 +21,7 @@ generated_by: claude-opus-5-6
 reviews: []
 ---
 
-Carry a good clock on a fast journey, bring it back, and set it beside an identical clock that stayed at home. The travelling clock is behind. It was not damaged, and it never ran badly by the standards of anyone travelling with it. Less time has passed along its path. Time dilation is the rule which says how much less.
+Carry a good clock on a fast journey, bring it back, and set it beside an identical clock that stayed at rest in one inertial frame. The travelling clock is behind. It was not damaged, and it never ran badly by the standards of anyone travelling with it. Less time has passed along its path. Time dilation is the rule which says how much less.
 
 ## The idea in words
 

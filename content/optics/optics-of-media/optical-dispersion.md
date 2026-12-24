@@ -124,7 +124,7 @@ usually given in $\mathrm{ps/(nm\,km)}$. A signal of spectral width $\Delta\lamb
 
 All the values come from the Sellmeier coefficients in the reference.
 
-**BK7 glass.** The equation gives $n_F = 1.5224$, $n_d = 1.5168$ and $n_C = 1.5143$. The Abbe number is $V_d = 0.5168/0.00806 = 64.1$.
+**BK7 glass.** The equation gives $n_F = 1.5224$, $n_d = 1.5168$ and $n_C = 1.5143$. The Abbe number is $V_d = 0.5168/0.008054 = 64.2$.
 
 **A prism.** With $A = 60^\circ$, the minimum deviation is $\Theta_\text{min} = 2\arcsin(n\sin30^\circ) - 60^\circ$. It is $39.14^\circ$ for the blue line and $38.43^\circ$ for the red. The difference, $0.71^\circ$, separates the two colours by about $12\unit{mm}$ on a screen one metre away.
 

@@ -28,7 +28,7 @@ reviews: []
 
 Sunlight crosses empty space and warms your hand. The energy left the Sun some eight minutes earlier; in between it was in neither body. It was in the field, and it was moving. If energy is really conserved, we should be able to do for it what the continuity equation does for charge: say how much there is in each cubic metre, how fast it flows through each square metre, and check that the accounts balance everywhere.
 
-Poynting's theorem does this. It follows from Maxwell's equations alone, and it brings some surprises. The energy that heats a wire, for example, does not come along the metal. It enters from the side.
+Poynting's theorem does this. It follows from Maxwell's equations and the Lorentz force, and it brings some surprises. The energy that heats a wire, for example, does not come along the metal. It enters from the side.
 
 ## Statement
 
@@ -144,7 +144,7 @@ Sunlight above the atmosphere brings about $1.36\unit{kW/m^2}$. A single wave of
 
 ## Common mistakes and limits
 
-- **Thinking that the drifting electrons carry the energy to the lamp.** They move far less than a metre per second. The energy travels in the surrounding field, and the wires guide it.
+- **Thinking that the drifting electrons carry the energy to the lamp.** They drift at far less than a metre per second. The energy travels in the surrounding field, and the wires guide it.
 - **Averaging the fields instead of the flux.** The mean of $\vec E$ in a wave is zero; that of $\vec S$ is not. And because $\vec S$ is quadratic, that of a sum of waves is in general not the sum of the separate ones.
 - **Using complex fields directly.** Take real parts first, or use $\langle\vec S\rangle = \frac{1}{2\mu_0}\text{Re}(\vec{\mathcal E}\times\vec{\mathcal B}^*)$ for complex amplitudes of the same frequency.
 - **Reading too much into $\vec S$ at one point.** The theorem contains only $\nabla\cdot\vec S$, so adding the curl of any field to $\vec S$ would leave it true. Only the net flux through a closed surface follows from the theorem.

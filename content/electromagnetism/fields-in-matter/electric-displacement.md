@@ -21,7 +21,7 @@ Put a slab of glass between the plates of a charged capacitor. The charge on the
 
 The electric displacement is a way out of this circle. It is a second vector field, $\vec D$, built from the electric field and the polarization in such a way that the charges of the material drop out of [Gauss's law](../electrostatics-in-vacuum/gauss-law.md). Only the charges we control remain as sources. When the arrangement is symmetric enough, $\vec D$ can be written down at once, without knowing anything about the material.
 
-A word of warning goes with the idea. $\vec D$ is a tool for organising the calculation, not a second kind of electric field. The force on a charge $q$ is $q\vec E$, always.
+A word of warning goes with the idea. $\vec D$ is a tool for organising the calculation, not a second kind of electric field. The electric force on a charge $q$ is still $q\vec E$.
 
 ## Free and bound charge
 
@@ -127,7 +127,7 @@ $$
 \vec D = \varepsilon_0\left(-\frac{\vec P}{3\varepsilon_0}\right) + \vec P = \tfrac23\vec P
 $$
 
-With $P = 1.0\times10^{-5}\unit{C/m^2}$, $D = 6.7\times10^{-6}\unit{C/m^2}$. Without free charge the lines of $\vec D$ have no beginning and no end, so they close on themselves: they go along $\vec P$ inside and return outside. The spherical *shape* does not help Gauss's law here, since the direction of $\vec P$ breaks the symmetry.
+With $P = 1.0\times10^{-5}\unit{C/m^2}$, $D = 6.7\times10^{-6}\unit{C/m^2}$. Without free charge the lines of $\vec D$ have no beginning and no end, and here they close on themselves: they go along $\vec P$ inside and return outside. The spherical *shape* does not help Gauss's law here, since the direction of $\vec P$ breaks the symmetry.
 
 **Check at the surface.** The outside field is that of a dipole $\tfrac43\pi R^3\vec P$, whose radial component at $r = R$ is $E_r = 2P\cos\theta/3\varepsilon_0$, with $\theta$ measured from $\vec P$. So $D_r = \tfrac23P\cos\theta$, equal to the value inside: the normal component is continuous, as it must be with $\sigma_\text{f} = 0$. The tangential component of $\vec D$ is not. On the equator it is $+\tfrac23P$ inside and $-\tfrac13P$ outside.
 

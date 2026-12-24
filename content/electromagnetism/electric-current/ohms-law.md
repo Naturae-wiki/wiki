@@ -79,7 +79,7 @@ $$
 
 The voltage along the wire is $V=E\ell=1.1\unit{V}$ and its resistance $R=V/I=0.11\unit{\Omega}$. A field of a tenth of a volt per metre is enough to drive a large current, because the metal holds so many carriers.
 
-Now join one metre of this wire to one metre of iron wire of the same section. The current is the same, and so is $J$. The field is $0.11\unit{V/m}$ in the copper and $\rho_\text{Fe}J=0.65\unit{V/m}$ in the iron. Almost all of the total voltage of $0.76\unit{V}$ drops along the iron, as on the right of the figure.
+Now join one metre of this wire to one metre of iron wire of the same section. The current is the same, and so is $J$. The field is $0.11\unit{V/m}$ in the copper and $\rho_\text{Fe}J=0.65\unit{V/m}$ in the iron. About $85\%$ of the total voltage of $0.76\unit{V}$ drops along the iron, as on the right of the figure.
 
 ## Worked example: current spreading into the ground
 

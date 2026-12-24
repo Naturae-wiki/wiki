@@ -21,7 +21,7 @@ generated_by: claude-opus-5-6
 reviews: []
 ---
 
-Put your thumb over the end of a garden hose and the water shoots out faster. The thumb only makes the opening smaller. While the tap keeps delivering the same amount of water each second, that same amount must leave through the smaller opening, and it can do so only by moving faster. The continuity equation is this piece of bookkeeping written for every point of a fluid: mass is neither created nor destroyed, so if the density at a place changes, mass must have flowed in or out.
+Put your thumb over the end of a garden hose and the water shoots out faster. The thumb only makes the opening smaller. As long as the tap keeps delivering the same amount of water each second, that same amount must leave through the smaller opening, and it can do so only by moving faster. The continuity equation is this piece of bookkeeping written for every point of a fluid: mass is neither created nor destroyed, so if the density at a place changes, mass must have flowed in or out.
 
 ## The idea in words
 
@@ -75,7 +75,7 @@ $$
 \nabla\cdot\vec v = 0 .
 $$
 
-This is an excellent approximation for liquids. It also works for gases in steady flow that is slow compared with sound; the usual limit is a Mach number (speed divided by the speed of sound) of about $0.3$. The density need not be the same *everywhere*: with fresh water lying over salt water, each parcel can keep its own density.
+This is an excellent approximation for liquids. It also works for gases in steady flow that is slow compared with sound, if they are not strongly heated or cooled on the way; the usual limit is a Mach number (speed divided by the speed of sound) of about $0.3$. The density need not be the same *everywhere*: with fresh water lying over salt water, each parcel can keep its own density.
 
 ## Steady flow in a pipe
 

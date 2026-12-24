@@ -17,7 +17,7 @@ generated_by: claude-opus-5-6
 reviews: []
 ---
 
-Nobody can put a thermometer in a star: the only thing that reaches us is light. Yet astronomers quote stellar temperatures to within a few tens of kelvins. They can do it because matter that is thick enough to trap its own light, and hot enough to be in thermal balance with it, shines with a spectrum that depends on one number only, the temperature. What the body is made of drops out. This universal spectrum is that of a **blackbody**, and it is the reference against which almost every astronomical source is compared: stars follow it roughly, planets follow it in the infrared, and the cosmic background follows it superbly.
+Nobody can put a thermometer in a star: almost all we receive from it is light. Yet astronomers quote stellar temperatures to within a few tens of kelvins. They can do it because matter that is thick enough to trap its own light, and hot enough to be in thermal balance with it, shines with a spectrum that depends on one number only, the temperature. What the body is made of drops out. This universal spectrum is that of a **blackbody**, and it is the reference against which almost every astronomical source is compared: stars follow it roughly, planets follow it in the infrared, and the cosmic background follows it superbly.
 
 ## Why thick matter forgets its composition
 
@@ -91,13 +91,13 @@ The peak lies at $502\unit{nm}$ in $B_\lambda$, and integrating the Planck law f
 
 ## Redshifted blackbodies stay blackbodies
 
-When the Universe expands, or a source recedes, every frequency falls by the same factor, $\nu_\text{obs} = \nu/(1+z)$. The number of photons per mode is unchanged by the shift, and for a blackbody it is $1/(e^{h\nu/k_BT}-1)$, a function of $\nu/T$ alone. Lowering $\nu$ by $1+z$ is therefore the same as lowering $T$ by $1+z$: the spectrum is still exactly Planckian, with $T_\text{obs} = T/(1+z)$. This is why the cosmic background, released by gas at about $3000\unit K$, appears today as a perfect blackbody at $2.725\unit K$.
+When the Universe expands, or a source recedes, every frequency falls by the same factor, $\nu_\text{obs} = \nu/(1+z)$. The number of photons per mode is unchanged by the shift, and for a blackbody it is $1/(e^{h\nu/k_BT}-1)$, a function of $\nu/T$ alone. Lowering $\nu$ by $1+z$ is therefore the same as lowering $T$ by $1+z$: the spectrum is still exactly Planckian, with $T_\text{obs} = T/(1+z)$. This is why the cosmic background, released by gas at about $3000\unit K$, appears today as a nearly perfect blackbody at $2.725\unit K$.
 
 ## Common mistakes and limits
 
 - **Taking $c/\nu_\text{peak}$ as the peak wavelength.** For the Sun that gives $883\unit{nm}$, not $502\unit{nm}$. The two peaks belong to different densities, per hertz and per metre.
 - **Thinking a cooler blackbody can win somewhere.** $B_\nu$ increases with $T$ at every frequency. A cool star outshines a hot one in the infrared only if its surface is larger.
-- **Reading $T_\text{eff}$ as the temperature of the star.** It describes the light-emitting layer; the interior is thousands of times hotter.
+- **Reading $T_\text{eff}$ as the temperature of the star.** It describes the light-emitting layer; the Sun's centre is nearly three thousand times hotter.
 - **Applying the Planck law to thin gas.** An optically thin nebula at $8000\unit K$ emits far less than $B_\nu$ at most frequencies, whatever its temperature.
 - **Forgetting the factor $\pi$.** Intensity is $B_\nu$; the flux from a surface is $\pi B_\nu$, not $2\pi B_\nu$ or $4\pi B_\nu$.
 

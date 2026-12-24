@@ -23,7 +23,7 @@ reviews: []
 
 Send a laser beam through a narrow slit and catch it on a distant wall. The patch of light is much wider than the slit, and it is flanked by fainter patches with dark gaps between them. Narrow the slit and the pattern becomes *wider*. Far enough away, the pattern also stops changing its shape: it only grows in proportion to the distance, so it is really a pattern of *angles*. This regime, in which each point of the screen corresponds to one direction of travel, is **Fraunhofer** or **far-field** diffraction. It is the simplest case of diffraction to calculate and the most useful, since the image of a star in a telescope and the spectrum made by a grating are both patterns of this kind.
 
-The idea in words: every point of the opening sends wavelets in all directions. Straight ahead they are in step. In a slanted direction, wavelets from one side of the opening have farther to go than those from the other side. Once this difference amounts to one wavelength across the opening, the wavelets can be paired so that every pair cancels, and that direction is dark. The wider the opening, the smaller the angle at which this happens.
+The idea in words: every point of the opening sends wavelets in all directions. Straight ahead they are in step. In a slanted direction, wavelets from one side of the opening have farther to go than those from the other side. For a slit, once this difference amounts to one wavelength across the opening, the wavelets can be paired so that every pair cancels, and that direction is dark. The wider the opening, the smaller the angle at which this happens.
 
 ## The far-field condition
 
@@ -119,7 +119,7 @@ $$
 1.22\,\frac{\lambda f}{D} = 1.22\times\frac{550\times10^{-9}\times0.100}{0.025}\unit{m} = 2.7\unit{\mu m}.
 $$
 
-No lens of this aperture and focal length can make it smaller.
+At this wavelength, aperture and focal length, better glass cannot make it smaller.
 
 ## Checks
 

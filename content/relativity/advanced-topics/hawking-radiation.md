@@ -112,7 +112,7 @@ The true prefactor is different. It depends on the transmission $\Gamma_\omega$ 
 
 **Balance.** $T_\text H = 2.725\unit K$ at $M = 4.5\times10^{22}\unit{kg}$, about $0.6$ times the mass of the Moon, in a hole of radius $0.07\unit{mm}$.
 
-**Holes ending now.** If small black holes formed in the early universe, which ones would be ending now? Setting $t_\text{ev} = 13.8$ billion years in the estimate gives $1.7\times10^{11}\unit{kg}$. Detailed calculations, which count several kinds of particle, give about $4\times10^{11}\unit{kg}$. Such a hole has $k_\text BT_\text H = 26\unit{MeV}$ and is smaller than a proton. Its last burst would be of gamma rays. Searches have found none so far.
+**Holes ending now.** If small black holes formed in the early universe, which ones would be ending now? Setting $t_\text{ev} = 13.8$ billion years in the estimate gives $1.7\times10^{11}\unit{kg}$. Detailed calculations, which count several kinds of particle, give about $4\times10^{11}\unit{kg}$. Such a hole has $k_\text BT_\text H = 26\unit{MeV}$ and is smaller than a proton. Its last burst would include gamma rays. Searches had found none as of January 2024.
 
 **The last second.** In the estimate $t_\text{ev} = 1\unit s$ for $M = 2.3\times10^5\unit{kg}$, an energy of $2\times10^{22}\unit J$.
 

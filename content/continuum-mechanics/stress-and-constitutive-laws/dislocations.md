@@ -32,7 +32,7 @@ $$
 \tau_\text{max} = \frac{Gb}{2\pi a} .
 $$
 
-Since $b$ and $a$ are similar, this is roughly $G/6$. For metals it amounts to several gigapascals. More realistic force laws lower the result, but it stays in the gigapascals for typical metals. Soft single crystals, instead, are measured to yield at $0.5$ to $10\unit{MPa}$, about a thousand times less.
+Since $b$ and $a$ are similar, this is roughly $G/6$. For metals it amounts to several gigapascals. More realistic force laws lower the result, but it stays in the gigapascals for typical metals. Soft single crystals, instead, are measured to yield at $0.5$ to $10\unit{MPa}$, hundreds to thousands of times less.
 
 In 1934 Egon Orowan, Michael Polanyi and G. I. Taylor independently proposed the way out: slip happens a little at a time, by the motion of line defects that are already there. The elastic fields of such defects had been worked out by Vito Volterra in 1907. Images from the electron microscope showed the lines in 1956.
 
@@ -139,7 +139,7 @@ Treat copper as isotropic, with $G = 48\unit{GPa}$ and a cubic lattice constant 
 - **Thinking that atoms travel with the dislocation.** The pattern crosses the crystal. Each atom moves by about one step.
 - **Taking a dislocation for a crack.** The bonds across the slip plane are re-formed behind it. After a complete passage the lattice inside is perfect.
 - **Concluding that defects always weaken.** A few mobile lines make a crystal soft; many entangled ones make it hard.
-- **Forgetting that a dislocation moves easily only in the plane that contains the line and $\vec b$.** An edge dislocation leaves its plane by **climb**, which needs atoms or vacancies to diffuse to it. This happens mainly in hot metals and contributes to creep.
+- **Forgetting that a dislocation glides in a plane that contains both the line and $\vec b$.** For a screw this leaves several planes open, and it can change from one to another (*cross-slip*). For an edge there is a single one, which it leaves by **climb**, which needs atoms or vacancies to diffuse to it. This happens mainly in hot metals and contributes to creep.
 - **Assuming that all crystals slip easily.** In crystals with strong directional bonds, such as silicon, the lattice itself resists the motion of the lines, and at room temperature they usually break first.
 - **Using the elastic formulas in the core.** There the individual atoms must be treated.
 

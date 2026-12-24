@@ -15,7 +15,7 @@ status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
 ---
-The ordinary Big Bang model needs a strange beginning: regions that had never been in contact must start at the same temperature, and space must start flat to dozens of decimal places. The page on the [horizon and flatness problems](horizon-and-flatness-problems.md) traced both to one feature, an expansion that has always been *slowing down*. Inflation removes that feature. It proposes that the universe, before the hot era we have evidence for, went through a short phase in which the expansion *sped up*, and in which all lengths grew by a factor of at least about $10^{26}$.
+The ordinary Big Bang model needs a strange beginning: regions that had never been in contact must start at the same temperature, and space must start flat to dozens of decimal places. The page on the [horizon and flatness problems](horizon-and-flatness-problems.md) traced both to one feature, an expansion that has always been *slowing down*. Inflation removes that feature. It proposes that the universe, before the hot era we have evidence for, went through a short phase in which the expansion *sped up*, and in which cosmic distances grew by a factor of at least about $10^{26}$.
 
 The picture is simple. Take a region small enough to have reached a uniform temperature in the ordinary way, and stretch it until it is larger than everything we can see today. Uniformity is no longer a mystery, because the whole visible universe was once one small patch. Curvature is no longer a mystery either: a small piece of a very large sphere looks flat.
 

@@ -116,14 +116,14 @@ Only $532\unit{nm}$ is visible: the film looks green. The dark ones are $798$ an
 
 Viewed at $\theta_1 = 45^\circ$, the same film has $\sin\theta_2 = 0.707/1.33$, so $\theta_2 = 32.1^\circ$ and $\cos\theta_2 = 0.847$. The bright wavelength becomes $532\times0.847 = 451\unit{nm}$, blue. This is why a bubble changes colour with the viewing angle.
 
-**A coated lens.** Magnesium fluoride has $n = 1.38$. To suppress reflection at $550\unit{nm}$ on glass with $n_2 = 1.52$, the layer needs $d = 550/(4\times1.38) = 99.6\unit{nm}$. The factors are $r_1 = -0.160$ and $r_2 = -0.048$, which do not match, because the ideal index would be $\sqrt{1.52} = 1.23$. The reflections cancel only partly: $R = (0.160 - 0.048)^2 = 1.2\,\%$, against $4.3\,\%$ for bare glass. The gain adds up: with ten bare surfaces in a row, a fraction $0.957^{10} = 65\,\%$ of the light gets through, and with ten coated ones about $88\,\%$.
+**A coated lens.** Magnesium fluoride has $n = 1.38$. To suppress reflection at $550\unit{nm}$ on glass with $n_2 = 1.52$, the layer needs $d = 550/(4\times1.38) = 99.6\unit{nm}$. The factors are $r_1 = -0.160$ and $r_2 = -0.048$, which do not match, because the ideal index would be $\sqrt{1.52} = 1.23$. The reflections cancel only partly: $R = (0.160 - 0.048)^2 = 1.2\,\%$, against $4.3\,\%$ for bare glass. The gain adds up: with ten bare surfaces in a row, a fraction $0.9574^{10} = 65\,\%$ of the light gets through, and with ten coated ones about $88\,\%$.
 
 **An air wedge.** Two glass plates touch along one edge and are held apart by a $50\unit{\mu m}$ wire at the other end, $10\unit{cm}$ away. The film is now the air between them. Neighbouring dark fringes differ by $\lambda_0$ in $\Delta = 2d$, so by $\lambda_0/2$ in thickness. The wedge angle is $\alpha = 50\unit{\mu m}/10\unit{cm} = 5.0\times10^{-4}\unit{rad}$, and in yellow light of $589\unit{nm}$ the fringes are $\lambda_0/(2\alpha) = 0.59\unit{mm}$ apart, about $170$ across the plate. Each fringe is a contour line of equal thickness, which makes this a sensitive test of flatness: a bump half a wavelength high shifts the pattern by a whole fringe.
 
 ## Checks and limiting cases
 
 - **Dimensions.** $\Delta$ is a pure number times a length, and $\delta = 2\pi\Delta/\lambda_0$ is a pure number, as a phase must be.
-- **Vanishing film.** As $d \to 0$ a soap film gives $R \to 0$ at every wavelength. With no film there is no reflection. This is why a draining soap film turns black at the top just before it breaks. A film $20\unit{nm}$ thick already reflects only $9\,\%$ of its maximum at $550\unit{nm}$.
+- **Vanishing film.** As $d \to 0$ a soap film gives $R \to 0$ at every wavelength. With no film there is no reflection. This is why a draining soap film turns black at the top before it breaks. A film $20\unit{nm}$ thick already reflects only $9\,\%$ of its maximum at $550\unit{nm}$.
 - **Vanishing coating.** For the coated glass, $d \to 0$ gives $R = (r_1 + r_2)^2 = 4.3\,\%$, in agreement with bare glass to this accuracy.
 - **Energy.** Nothing absorbs light here, so what is missing from the reflection is transmitted. The transmitted light shows the complementary colours, much paler, because it varies only between about $92$ and $100\,\%$.
 

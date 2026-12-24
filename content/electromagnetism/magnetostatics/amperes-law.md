@@ -26,7 +26,7 @@ generated_by: claude-opus-5-6
 reviews: []
 ---
 
-Walk round a wire that carries a current, keeping to a circle, and the magnetic field points along your path at every step. Walk round a circle that leaves the wire outside, and the field helps you on one stretch and hinders you on another, so that the total is zero. Ampere's law turns this into a precise statement: add up the component of the magnetic field along any closed path, and the result depends on one thing only, the current that passes through the loop.
+Walk round a long straight wire that carries a current, on a circle centred on the wire and in the right sense, and the magnetic field points along your path at every step. Walk round a circle that leaves the wire outside, and the field helps you on one stretch and hinders you on another, so that the total is zero. Ampere's law turns this into a precise statement: add up the component of the magnetic field along any closed path, and the result depends on one thing only, the current that passes through the loop.
 
 The law contains the same physics as the [Biot-Savart law](biot-savart-law.md) for steady currents, but it is organised differently. Biot-Savart builds the field piece by piece from the sources. Ampere's law constrains the field as a whole, and when the arrangement is symmetric enough, that constraint gives the answer in one line.
 
@@ -143,7 +143,7 @@ The distance of the inner side from the axis does not appear, so the field insid
 - **"If $I_\text{enc}=0$, then $\vec B=0$."** Only the circulation is zero. Currents outside the loop do produce a field on it; their contributions cancel over the whole path.
 - **Using the law without symmetry.** It is always true for steady currents but gives $B$ only if $B$ can be taken out of the integral. For a finite loop of wire, or a short solenoid, use Biot-Savart.
 - **Applying it to a piece of wire.** A finite segment is not a steady current by itself. The law then has no definite right-hand side, because different surfaces are crossed by different currents.
-- **Forgetting the sign of the current.** Two opposite currents through the loop cancel, which is why a coaxial cable has no field outside.
+- **Forgetting the sign of the current.** Equal and opposite currents through the loop cancel. This, together with its symmetry, is why a coaxial cable has no field outside.
 
 The law fails when charge accumulates. The divergence of a curl is always zero, so $\nabla\times\vec B=\mu_0\vec J$ forces $\nabla\cdot\vec J=0$, while the continuity equation demands $\nabla\cdot\vec J=-\partial\rho/\partial t$. While a capacitor charges, a surface cut by the wire is crossed by the current, but a surface with the same edge passing between the plates is not. The repair is an extra term with $\partial\vec E/\partial t$.
 

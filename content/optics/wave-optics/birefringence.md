@@ -108,7 +108,7 @@ $$
 I = I_0\sin^2(2\alpha)\sin^2\frac\Gamma2 ,
 $$
 
-with $I_0$ the intensity after the first polarizer. Without the plate nothing would pass. As $\Gamma$ depends on $\lambda$, white light comes out coloured. This is how geologists identify minerals in thin sections, and how engineers see stress: glass and plastics under load become slightly birefringent.
+with $I_0$ the intensity after the first polarizer. Without the plate nothing would pass. As $\Gamma$ depends on $\lambda$, white light comes out coloured if the plate delays it by no more than a few wavelengths. This is how geologists identify minerals in thin sections, and how engineers see stress: glass and plastics under load become slightly birefringent.
 
 ## Worked examples
 
@@ -135,4 +135,4 @@ The model covers uniaxial, transparent crystals. Crystals of lower symmetry have
 
 ## Connections
 
-The page builds on the states and Jones vectors of [polarization of light](polarization-of-light.md). Rasmus Bartholin described the double image in calcite in 1669; it became understandable only in the nineteenth century, when Augustin-Jean Fresnel recognized that light waves are transverse. *Crystal optics* extends the treatment to two optic axes with the index ellipsoid. In nonlinear optics, *phase matching* uses birefringence to make waves of two frequencies travel at the same speed.
+The page builds on the states and Jones vectors of [polarization of light](polarization-of-light.md). Rasmus Bartholin described the double image in calcite in 1669; why the two beams are polarized became understandable only in the nineteenth century, when Augustin-Jean Fresnel recognized that light waves are transverse. *Crystal optics* extends the treatment to two optic axes with the index ellipsoid. In nonlinear optics, *phase matching* uses birefringence to make waves of two frequencies travel at the same speed.

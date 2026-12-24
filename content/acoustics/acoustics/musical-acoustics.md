@@ -67,7 +67,7 @@ $$
 b_n=\frac{2h}{\pi^2q(1-q)}\,\frac{\sin(n\pi q)}{n^2}.
 $$
 
-Every mode with a node at the plucking point is missing. Plucking in the middle, $q=\tfrac12$, removes all the even harmonics and gives a hollow sound. Plucking near the end makes $\sin(n\pi q)$ grow with $n$ at first, so high harmonics are relatively strong and the sound is bright. The string itself moves too little air to be heard. It pulls on the bridge with a force $F\,\partial y/\partial x$, whose harmonics go as $n\,b_n\propto\sin(n\pi q)/n$, and the bridge drives the body of the instrument.
+Every mode with a node at the plucking point is missing. Plucking in the middle, $q=\tfrac12$, removes all the even harmonics and gives a hollow sound. Plucking near the end makes $\sin(n\pi q)$ grow with $n$ at first, so high harmonics are relatively strong and the sound is bright. The string itself moves too little air to be heard well. It pulls on the bridge with a force $F\,\partial y/\partial x$, whose harmonics go as $n\,b_n\propto\sin(n\pi q)/n$, and the bridge drives the body of the instrument.
 
 ![(a) Harmonics of the force on the bridge for a string plucked in the middle and at one fifth of its length, relative to the first harmonic: a mode with a node at the plucking point is absent. (b) Positions of the first partials, as multiples of the lowest, for a string or a pipe open at both ends, a cylinder closed at one end, and an ideal circular membrane.](../../../figures/acoustics/acoustics/musical-partials.svg)
 
@@ -92,10 +92,10 @@ The partials are sharp, and increasingly so at high $n$. Piano tuners allow for 
 The player drives the air column at one end, and the way it is driven fixes the condition there.
 
 - **Flute.** The mouth hole is open to the air, so the pressure there is nearly zero, as at the far end. The resonances are $f_n=nc/2L$, all the harmonics.
-- **Clarinet.** The reed nearly closes the pipe, so it is a place of maximum pressure. The resonances are $f=(2n-1)c/4L$: a note an octave lower than a flute of the same length, with weak even harmonics in the low register. Blown harder into its next resonance, the flute jumps by a factor $2$, an octave, and the clarinet by a factor $3$, an octave and a fifth.
+- **Clarinet.** The reed nearly closes the pipe, so it is a place of maximum pressure. The resonances are $f=(2n-1)c/4L$: a note an octave lower than a flute of the same length, with weak even harmonics in the low register. Made to sound at its next resonance, the flute jumps by a factor $2$, an octave, and the clarinet by a factor $3$, an octave and a fifth.
 - **Saxophone.** It also has a reed, but its bore is a cone. In a cone the wave is spherical, $p=B\sin(kr)/r$, where $r$ is the distance from the apex and $B$ a constant; the sine keeps the pressure finite at $r=0$. The open end at $r=L$ requires $\sin kL=0$, so $f_n=nc/2L$. A complete cone closed at the tip has the same resonances as an open cylinder, and the saxophone jumps by an octave.
 
-A blown or bowed instrument is not merely a resonator ringing down. The reed, jet or bow feeds energy in a repeating cycle, which locks the partials into exact harmonics even when the resonances are slightly out of tune.
+A blown or bowed instrument is not merely a resonator ringing down. The reed, jet or bow feeds energy in a repeating cycle, which in a steady note locks the partials into exact harmonics even when the resonances are slightly out of tune.
 
 ## Drums: an inharmonic resonator
 

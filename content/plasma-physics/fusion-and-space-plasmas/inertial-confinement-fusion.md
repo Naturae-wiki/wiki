@@ -79,7 +79,7 @@ Compression also costs surprisingly little, provided that the fuel stays cold. T
 
 ## Why a hot spot
 
-Heating is the expensive part. Bringing the same $1.3\unit{mg}$ to $10\unit{keV}$ takes $3k_BT$ per ion–electron pair, or $1.4\unit{MJ}$: eighty times the energy of the cold compression. The yield is then only about eighty times the energy delivered to the fuel. Since only a small fraction of the driver's energy ends up in the fuel (at most a few per cent), little gain would be left.
+Heating is the expensive part. Bringing the same $1.3\unit{mg}$ to $10\unit{keV}$ takes $3k_BT$ per ion–electron pair, or $1.4\unit{MJ}$: eighty times the energy of the cold compression. The yield is then only about eighty times the energy delivered to the fuel. Since only a small fraction of the driver's energy ends up in the fuel (typically a few per cent at most), little gain would be left.
 
 The solution is to heat a small part and let the fusion reactions heat the rest. At the end of the implosion the fuel forms a **hot spot**, of low density and high temperature, surrounded by a dense, cold shell. Pressure is roughly equal in the two. The alpha particles of $3.5\unit{MeV}$ must stop in the hot spot, which at these temperatures requires about
 
@@ -121,15 +121,17 @@ The National Ignition Facility (NIF), in California, sends 192 beams of ultravio
 
 | Date | Laser (MJ) | Fusion (MJ) | $G$ |
 |---|---|---|---|
-| 8 August 2021 | 1.8 | 1.3 | 0.7 |
+| 8 August 2021 | 1.9 | 1.3 | 0.7 |
 | 5 December 2022 | 2.05 | 3.15 | 1.5 |
 | 30 July 2023 | 2.05 | 3.88 | 1.9 |
 | February 2024 | 2.2 | 5.2 | 2.4 |
-| 2025 | about 2.1 | 8.6 | about 4 |
+| 7 April 2025 | 2.08 | 8.6 | 4.1 |
+
+The shot of April 2025 was the highest yield and gain in the laboratory's review of that year.
 
 **How much burned?** Each reaction releases $17.6\unit{MeV}=2.82\times10^{-12}\unit{J}$ and consumes $2\bar m=8.35\times10^{-27}\unit{kg}$. The shot of December 2022 thus had $3.15\times10^6/2.82\times10^{-12}=1.1\times10^{18}$ reactions, which burned $9.3\unit{\mu g}$. The $8.6\unit{MJ}$ shot burned $25\unit{\mu g}$. If the capsule held about $0.2\unit{mg}$ of fuel, these are 5% and 13%.
 
-**And the electricity?** The lasers draw about $300\unit{MJ}$ from the grid for each shot. Even $8.6\unit{MJ}$ is less than 3% of that. NIF was built to study burning plasmas, not to produce power.
+**And the electricity?** The lasers draw at least about $300\unit{MJ}$ from the grid for each shot. Even $8.6\unit{MJ}$ is less than 3% of that. NIF was built to study burning plasmas, not to produce power.
 
 **What would a power plant need?** Let $\eta_D$ be the efficiency of the driver (light out over electricity in) and $\eta_T$ that of the conversion of heat to electricity. One unit of driver energy costs $1/\eta_D$ and returns $G\eta_T$. The plant breaks even when $G\eta_D\eta_T=1$. With $\eta_D=10\,\%$ and $\eta_T=40\,\%$ this means $G=25$. If at most a quarter of the electricity may go back to the driver, $G=100$. It would also need several shots each second, whereas each NIF target today is prepared and fired individually.
 

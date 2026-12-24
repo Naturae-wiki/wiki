@@ -123,9 +123,9 @@ The surface density is $\varepsilon_0E = 2.7\times10^{-5}\unit{C/m^2}$, or $1.7\
 - **Taking "equipotential" for "at zero potential".** A conductor can be at any potential; only the differences within it vanish. A connection to earth fixes the value at that of the earth.
 - **Assuming a uniform surface charge.** It is uniform on an isolated sphere, thanks to the symmetry. In general $\sigma$ varies, even in sign, while $\phi$ does not.
 - **Using $\sigma/\varepsilon_0$ with only the local charge in mind.** The formula contains the effect of all charges, near and far.
-- **Thinking that a neutral conductor feels nothing.** Charge separates in it, and the nearer, opposite charge is pulled more strongly than the farther one is pushed. It is attracted.
+- **Thinking that a neutral conductor feels nothing near a charge.** Charge separates in it, and the nearer, opposite charge is pulled more strongly than the farther one is pushed. It is attracted.
 - **Extending this to currents.** A wire carrying current is not in equilibrium: there is a field inside it, which drives the charges.
-- **Expecting screening of everything.** The argument is for static electric fields. Static magnetic fields pass through an ordinary metal box, and a mesh stops rapidly varying fields only if its holes are much smaller than the wavelength.
+- **Expecting screening of everything.** The argument is for static electric fields. Static magnetic fields pass through a copper or aluminium box, and a mesh stops rapidly varying fields only if its holes are much smaller than the wavelength.
 - **Looking at atomic scale.** The surface charge occupies a thin layer, not a mathematical surface, and the field between the nuclei is anything but zero. The statements hold for averages over many atoms.
 
 ## Connections

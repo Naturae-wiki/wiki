@@ -122,7 +122,7 @@ The same calculation applies to every pair of species, with the reduced mass and
 
 1. **Electrons with ions and with each other.** Electrons lose their direction in a time $1/\nu$, and exchange energy among themselves in a comparable time. They become Maxwellian first.
 2. **Ions with each other.** At equal temperature and $Z=1$, $\nu\propto1/(m^2v^3)$ with $v\propto m^{-1/2}$ gives $\nu\propto m^{-1/2}$. Ions are slower by about $\sqrt{m_i/m_e}\approx43$ for hydrogen.
-3. **Electrons with ions, in energy.** In a nearly elastic collision a light particle gives a heavy one only a fraction of order $m_e/m_i$ of its energy. The two temperatures equalize in a time of order $(m_i/m_e)/\nu$, nearly two thousand times longer than step 1.
+3. **Electrons with ions, in energy.** In a nearly elastic collision a light particle gives a heavy one only a fraction of order $m_e/m_i$ of its energy. The two temperatures equalize in a time of order $(m_i/m_e)/\nu$, for hydrogen nearly two thousand times longer than step 1.
 
 This is why electrons and ions can keep different temperatures for a long time. The friction of step 1 is also the source of electrical **resistivity**. A steady current requires $eE=m\nu u$, with $E$ the electric field and $u$ the drift velocity, so $\eta=E/(neu)\approx m\nu/(ne^2)$. Since $\nu\propto n\,T^{-3/2}$, the resistivity is almost independent of density and falls as $T^{-3/2}$: a hot plasma is an excellent conductor.
 

@@ -23,7 +23,7 @@ reviews: []
 
 Connect a capacitor to a battery. While it charges, a current flows in the wire on one side and in the wire on the other, and a compass needle near either wire feels a magnetic field. In the gap between the plates no charge moves at all. Does the magnetic field stop there too?
 
-It does not. Something else is happening in the gap: the electric field between the plates is growing. Maxwell's proposal was that a changing electric field is accompanied by a magnetic field, just as a current is. The rate of change of the electric field, multiplied by $\varepsilon_0$, takes over exactly where the current leaves off. He called it the displacement current. Nothing is displaced in empty space, and the name is a relic of his mechanical picture of the vacuum. What survives is a term in an equation, without which charge would not be conserved and light would not exist.
+It does not. Something else is happening in the gap: the electric field between the plates is growing. Maxwell's proposal was that a changing electric field is accompanied by a magnetic field, just as a current is. The rate of change of the electric field, multiplied by $\varepsilon_0$, takes over exactly where the current leaves off. He called it the displacement current. Nothing is displaced in empty space, and the name is a relic of his mechanical picture of the vacuum. What survives is a term in an equation, without which the equations would contradict the conservation of charge and would not allow light.
 
 ## What is wrong with Ampere's law
 
@@ -129,7 +129,7 @@ The sum is zero at every point, and so $\nabla\times\vec B = 0$: this current ma
 
 - **Dimensions.** $\varepsilon_0\,\partial E/\partial t$ has units $(\mathrm{C/(V\,m)})(\mathrm{V/(m\,s)}) = \mathrm{C/(m^2\,s)} = \mathrm{A/m^2}$, those of $\vec J$.
 - **Steady state.** With $\partial\vec E/\partial t = 0$ Ampere's law returns.
-- **Inside a metal.** For a field oscillating as $\cos\omega t$ in a conductor with $\vec J = \vec E/\rho_\text{r}$, where $\rho_\text{r}$ is the resistivity, the ratio of the amplitudes is $J_\text{d}/J = \omega\varepsilon_0\rho_\text{r}$. For copper, $\rho_\text{r} = 1.68\times10^{-8}\unit{\Omega\,m}$, this is $4.7\times10^{-17}$ at $50\unit{Hz}$ and $9\times10^{-10}$ at $1\unit{GHz}$. In wires the term is utterly negligible, which is why it was not found by experiments with circuits.
+- **Inside a metal.** For a field oscillating as $\cos\omega t$ in a conductor with $\vec J = \vec E/\rho_\text{r}$, where $\rho_\text{r}$ is the resistivity, the ratio of the amplitudes is $J_\text{d}/J = \omega\varepsilon_0\rho_\text{r}$. For copper, $\rho_\text{r} = 1.68\times10^{-8}\unit{\Omega\,m}$, this is $4.7\times10^{-17}$ at $50\unit{Hz}$ and $9\times10^{-10}$ at $1\unit{GHz}$. In wires the term is utterly negligible, which helps to explain why it was not found by experiments with circuits.
 - **In empty space** $\vec J = 0$ and it is the only term left: $\nabla\times\vec B = \mu_0\varepsilon_0\,\partial\vec E/\partial t$.
 
 ## Common mistakes and limits
@@ -141,7 +141,7 @@ The sum is zero at every point, and so $\nabla\times\vec B = 0$: this current ma
 - **Taking $E$ and $B$ here as exact.** The changing $\vec B$ in turn induces an electric field, by [Faraday's law](../induction/faradays-law.md). The correction is negligible while the current changes little in the time light takes to cross the plates.
 - **Forgetting matter.** In a dielectric, bound charges do shift, and their motion adds a genuine current to the vacuum term.
 
-Maxwell introduced the idea in 1861, arguing from an elastic medium rather than from charge conservation as here; historians still discuss his motives. In 1865 he used it to derive the wave equation.
+Maxwell introduced the idea in a paper published in parts in 1861 and 1862, arguing from an elastic medium rather than from charge conservation as here; historians still discuss his motives. In 1865 he used it to derive the wave equation.
 
 ## Connections
 

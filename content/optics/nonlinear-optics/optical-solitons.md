@@ -7,6 +7,12 @@ prerequisites:
 - optics/optics-of-media/optical-dispersion
 tags: [optics, nonlinear-optics, solitons, nonlinear-schrodinger-equation, optical-fibers, ultrashort-pulses]
 aliases: [solitoni ottici, solitoni temporali, solitoni in fibra ottica]
+references:
+  - title: Soliton (optics)
+    author: Wikipedia contributors
+    url: https://en.wikipedia.org/wiki/Soliton_(optics)
+    license: CC-BY-SA-4.0
+    note: "Hasegawa and Tappert 1973, dark soliton in a fibre 1987, need for anomalous dispersion, periodic higher-order solitons, instability with two transverse dimensions."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -126,13 +132,13 @@ At $\lambda = 1550\unit{nm}$ a standard fibre has about $D = 17\unit{ps/(nm\,km)
 
 **Dispersion.** $\beta_2 = -(1.55\times10^{-6})^2\times1.7\times10^{-5}/(2\pi c) = -2.17\times10^{-26}\unit{s^2/m}$, or $-21.7\unit{ps^2/km}$.
 
-**A 10 ps pulse.** $T_0 = 10/1.763 = 5.67\unit{ps}$. The soliton power is $P_0 = |\beta_2|/(\gamma T_0^2) = 0.52\unit W$ and the energy $W = 5.9\unit{pJ}$. The lengths are $L_D = 1.48\unit{km}$ and $z_0 = 2.33\unit{km}$. A weak pulse of the same shape would be $49\unit{ps}$ long after $10\unit{km}$. The soliton stays at $10\unit{ps}$, as long as losses can be neglected.
+**A 10 ps pulse.** $T_0 = 10/1.763 = 5.67\unit{ps}$. The soliton power is $P_0 = |\beta_2|/(\gamma T_0^2) = 0.52\unit W$ and the energy $W = 5.9\unit{pJ}$. The lengths are $L_D = 1.48\unit{km}$ and $z_0 = 2.33\unit{km}$. A weak pulse of the same shape would be $49\unit{ps}$ long after $10\unit{km}$. Without losses the soliton would stay at $10\unit{ps}$.
 
 **How small is the cause?** With $n_2 = 2.6\times10^{-20}\unit{m^2/W}$ and $A_\text{eff} = 80\unit{\mu m^2}$, the index at the peak rises by $1.7\times10^{-10}$. It is enough because the light travels over kilometres, that is, over billions of wavelengths.
 
 **Shorter pulses.** For $1\unit{ps}$ the power is $52\unit W$ and $L_D = 15\unit m$. For $100\unit{fs}$ it would be $5.2\unit{kW}$ and $15\unit{cm}$, but there the simple equation begins to fail.
 
-**Losses.** At $0.20\unit{dB/km}$ the energy falls by a factor $\mathrm e$ in $21.7\unit{km}$, many times $L_D$ for the $10\unit{ps}$ pulse. The soliton then adapts slowly. Its duration grows as $1/W$ to preserve the balance, and an amplifier must restore the energy.
+**Losses.** At $0.20\unit{dB/km}$ the energy falls by a factor $\mathrm e$ in $21.7\unit{km}$, many times $L_D$ for the $10\unit{ps}$ pulse. The soliton then adapts slowly. Its duration grows roughly as $1/W$ to preserve the balance. After $10\unit{km}$, with $63\%$ of the energy left, a numerical solution gives $15\unit{ps}$, still far less than the $49\unit{ps}$ of the weak pulse. Over longer distances amplifiers must restore the energy.
 
 ## Checks and limiting cases
 
