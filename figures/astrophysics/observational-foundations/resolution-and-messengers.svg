@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 350" width="660" height="350" font-family="DejaVu Sans, Verdana, sans-serif" font-size="13" fill="#2b2724">
+<path d="M77.7 195.4L119.2 160.0" stroke="#8C3B2E" stroke-width="2.5"/>
+<path d="M109.0 183.9L153.2 146.2" stroke="#2F5D7C" stroke-width="2.5" stroke-dasharray="7 4"/>
+<path d="M227.2 115.0L313.0 42.1" stroke="#B07A2A" stroke-width="2.5"/>
+<path d="M239.7 178.3L313.0 116.0" stroke="#5B7F3A" stroke-width="2.5" stroke-dasharray="7 4"/>
+<path d="M214.9 272.4L295.2 204.1" stroke="#2b2724" stroke-width="2.5"/>
+<text x="81.7" y="209.8" text-anchor="start" fill="#8C3B2E">2.4 m, space</text>
+<text x="159.6" y="153.6" text-anchor="start" fill="#2F5D7C">8 m mirror</text>
+<text x="247.7" y="81.4" text-anchor="end" fill="#B07A2A">100 m dish</text>
+<text x="313.0" y="153.6" text-anchor="middle" fill="#5B7F3A">36 km</text>
+<text x="317.0" y="228.5" text-anchor="middle" fill="#2b2724">Earth</text>
+<text x="317.0" y="243.5" text-anchor="middle" fill="#2b2724">size</text>
+<path d="M91.2 144.9H153.2" stroke="#2b2724" stroke-dasharray="3 3"/>
+<text x="91.2" y="137.9" text-anchor="start" fill="#2b2724">blur of the air</text>
+<path d="M75 45V285H330M75.0 285v5M109.0 285v5M143.0 285v5M177.0 285v5M211.0 285v5M245.0 285v5M279.0 285v5M313.0 285v5M75 285.0h-5M75 256.1h-5M75 227.2h-5M75 198.3h-5M75 169.3h-5M75 140.4h-5M75 111.5h-5M75 82.6h-5M75 53.7h-5" fill="none" stroke="#2b2724"/>
+<text x="109.0" y="305.0" text-anchor="middle" fill="#2b2724">1 μm</text>
+<text x="211.0" y="305.0" text-anchor="middle" fill="#2b2724">1 mm</text>
+<text x="313.0" y="305.0" text-anchor="middle" fill="#2b2724">1 m</text>
+<text x="67.0" y="290.0" text-anchor="end" fill="#2b2724">0.00001</text>
+<text x="67.0" y="232.2" text-anchor="end" fill="#2b2724">0.001</text>
+<text x="67.0" y="174.3" text-anchor="end" fill="#2b2724">0.1</text>
+<text x="67.0" y="116.5" text-anchor="end" fill="#2b2724">10</text>
+<text x="67.0" y="58.7" text-anchor="end" fill="#2b2724">1000</text>
+<text x="202.5" y="327.0" text-anchor="middle" fill="#2b2724">wavelength</text>
+<text x="12.0" y="24.0" text-anchor="start" fill="#2b2724">smallest angle (arcseconds)</text>
+<text x="389.0" y="24.0" text-anchor="middle" fill="#2b2724">source</text>
+<text x="622.0" y="24.0" text-anchor="middle" fill="#2b2724">Earth</text>
+<circle cx="385" cy="70" r="6" fill="#8C3B2E"/><circle cx="632" cy="70" r="7" fill="#2F5D7C"/>
+<circle cx="385" cy="140" r="6" fill="#8C3B2E"/><circle cx="632" cy="140" r="7" fill="#2F5D7C"/>
+<circle cx="385" cy="215" r="6" fill="#8C3B2E"/><circle cx="632" cy="215" r="7" fill="#2F5D7C"/>
+<circle cx="385" cy="285" r="6" fill="#8C3B2E"/><circle cx="632" cy="285" r="7" fill="#2F5D7C"/>
+<ellipse cx="505" cy="70" rx="26" ry="17" fill="#2b2724" fill-opacity="0.25"/>
+<path d="M395 65H494M395 75H494" stroke="#B07A2A" stroke-width="2"/>
+<path d="M526 70H612" stroke="#B07A2A" stroke-width="1" stroke-dasharray="4 3"/>
+<path d="M0 0l-10 -5v10z" transform="translate(620 70) rotate(0)" fill="#B07A2A"/>
+<text x="505.0" y="103.0" text-anchor="middle" fill="#2b2724">light: dust and gas may absorb it</text>
+<path d="M395 140c40 -30 60 30 90 5s40 -40 62 -10s25 40 70 14" fill="none" stroke="#8C3B2E" stroke-width="2"/>
+<path d="M0 0l-10 -5v10z" transform="translate(625 142) rotate(-38)" fill="#8C3B2E"/>
+<text x="505.0" y="176.0" text-anchor="middle" fill="#2b2724">cosmic rays: magnetic fields bend them</text>
+<path d="M395 215H612" stroke="#5B7F3A" stroke-width="2"/>
+<path d="M0 0l-10 -5v10z" transform="translate(621 215) rotate(0)" fill="#5B7F3A"/>
+<text x="505.0" y="242.0" text-anchor="middle" fill="#2b2724">neutrinos: straight, rarely caught</text>
+<path d="M393 285q5 -8 10 0t10 0q5 -8 10 0t10 0q5 -8 10 0t10 0q5 -8 10 0t10 0q5 -8 10 0t10 0q5 -8 10 0t10 0q5 -8 10 0t10 0q5 -8 10 0t10 0q5 -8 10 0t10 0q5 -8 10 0t10 0q5 -8 10 0t10 0" fill="none" stroke="#2F5D7C" stroke-width="2"/>
+<path d="M0 0l-10 -5v10z" transform="translate(622 285) rotate(0)" fill="#2F5D7C"/>
+<text x="505.0" y="312.0" text-anchor="middle" fill="#2b2724">gravitational waves: straight, faint</text>
+</svg>

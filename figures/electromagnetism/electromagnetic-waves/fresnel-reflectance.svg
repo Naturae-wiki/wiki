@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" width="720" height="340" font-family="DejaVu Sans, Verdana, sans-serif" font-size="13" fill="#2b2724">
+<rect x="15" y="165" width="260" height="130" fill="#2b2724" fill-opacity=".09"/><path d="M15 165H275" stroke="#2b2724" stroke-width="2"/><path d="M145 45V290" stroke="#2b2724" stroke-dasharray="2 4"/>
+<path d="M45.4 81.4L138.9 159.9" stroke="#2F5D7C" stroke-width="2.6"/><polygon points="145.0,165.0 140.6,156.0 135.4,162.3" fill="#2F5D7C"/>
+<circle cx="81.3" cy="111.5" r="4" fill="#8C3B2E"/>
+<path d="M98.1 125.7L91.6 133.5" stroke="#5B7F3A" stroke-width="2"/><polygon points="88.5,137.2 93.9,134.5 90.1,131.4" fill="#5B7F3A"/>
+<path d="M98.1 125.7L104.7 117.8" stroke="#5B7F3A" stroke-width="2"/><polygon points="107.8,114.2 102.4,116.8 106.1,119.9" fill="#5B7F3A"/>
+<path d="M145.0 165.0L238.5 86.6" stroke="#2F5D7C" stroke-width="2.6"/><polygon points="244.6,81.4 235.0,84.2 240.2,90.4" fill="#2F5D7C"/>
+<circle cx="206.7" cy="113.2" r="4" fill="#8C3B2E"/>
+<path d="M223.6 99.0L230.2 106.9" stroke="#5B7F3A" stroke-width="2"/><polygon points="233.2,110.5 231.6,104.8 227.8,107.9" fill="#5B7F3A"/>
+<path d="M223.6 99.0L217.0 91.2" stroke="#5B7F3A" stroke-width="2"/><polygon points="214.0,87.6 215.6,93.3 219.4,90.2" fill="#5B7F3A"/>
+<path d="M145.0 165.0L207.3 269.9" stroke="#2F5D7C" stroke-width="2.6"/><polygon points="211.4,276.8 210.2,266.8 203.2,271.0" fill="#2F5D7C"/>
+<circle cx="186.2" cy="234.3" r="4" fill="#8C3B2E"/>
+<path d="M197.4 253.2L188.6 258.4" stroke="#5B7F3A" stroke-width="2"/><polygon points="184.5,260.9 190.5,260.2 188.0,256.0" fill="#5B7F3A"/>
+<path d="M197.4 253.2L206.2 248.0" stroke="#5B7F3A" stroke-width="2"/><polygon points="210.3,245.6 204.3,246.2 206.8,250.5" fill="#5B7F3A"/>
+<text x="45" y="66" text-anchor="middle" fill="#2F5D7C">incident</text>
+<text x="243" y="66" text-anchor="middle" fill="#2F5D7C">reflected</text>
+<text x="246" y="266" text-anchor="middle" fill="#2F5D7C">refracted</text>
+<path d="M145 123A42 42 0 0 0 112.8 138.0" fill="none" stroke="#2b2724"/>
+<path d="M145 123A42 42 0 0 1 177.2 138.0" fill="none" stroke="#2b2724"/>
+<path d="M145 217A52 52 0 0 0 171.6 209.7" fill="none" stroke="#2b2724"/>
+<text x="123" y="117" text-anchor="middle" fill="#2b2724">θ₁</text>
+<text x="167" y="117" text-anchor="middle" fill="#2b2724">θ₁</text>
+<text x="159" y="235" text-anchor="middle" fill="#2b2724">θ₂</text>
+<text x="24" y="157" text-anchor="start" fill="#2b2724">n₁ = 1</text>
+<text x="24" y="185" text-anchor="start" fill="#2b2724">n₂ = 1.50</text>
+<circle cx="28" cy="313" r="4" fill="#8C3B2E"/>
+<text x="38" y="318" text-anchor="start" fill="#8C3B2E">E for s</text>
+<path d="M130.0 313.0L137.2 313.0" stroke="#5B7F3A" stroke-width="2"/><polygon points="142.0,313.0 136.5,310.6 136.5,315.4" fill="#5B7F3A"/>
+<path d="M130.0 313.0L122.8 313.0" stroke="#5B7F3A" stroke-width="2"/><polygon points="118.0,313.0 123.5,315.4 123.5,310.6" fill="#5B7F3A"/>
+<text x="150" y="318" text-anchor="start" fill="#5B7F3A">E for p</text>
+<path d="M330 30V285H700M330.0 285v5M391.7 285v5M453.3 285v5M515.0 285v5M576.7 285v5M638.3 285v5M700.0 285v5M330 285.0h-5M330 234.0h-5M330 183.0h-5M330 132.0h-5M330 81.0h-5M330 30.0h-5" fill="none" stroke="#2b2724"/>
+<text x="330" y="305" text-anchor="middle" fill="#2b2724">0°</text>
+<text x="392" y="305" text-anchor="middle" fill="#2b2724">15°</text>
+<text x="453" y="305" text-anchor="middle" fill="#2b2724">30°</text>
+<text x="515" y="305" text-anchor="middle" fill="#2b2724">45°</text>
+<text x="577" y="305" text-anchor="middle" fill="#2b2724">60°</text>
+<text x="638" y="305" text-anchor="middle" fill="#2b2724">75°</text>
+<text x="700" y="305" text-anchor="middle" fill="#2b2724">90°</text>
+<text x="321" y="289" text-anchor="end" fill="#2b2724">0.0</text>
+<text x="321" y="238" text-anchor="end" fill="#2b2724">0.2</text>
+<text x="321" y="187" text-anchor="end" fill="#2b2724">0.4</text>
+<text x="321" y="136" text-anchor="end" fill="#2b2724">0.6</text>
+<text x="321" y="85" text-anchor="end" fill="#2b2724">0.8</text>
+<text x="321" y="34" text-anchor="end" fill="#2b2724">1.0</text>
+<text x="515" y="327" text-anchor="middle" fill="#2b2724">angle of incidence θ₁</text>
+<text x="338" y="18" text-anchor="start" fill="#2b2724">reflectance R</text>
+<polyline points="330.0,274.8 344.7,274.7 359.0,274.6 373.1,274.3 386.8,274.0 400.3,273.5 413.5,272.9 426.3,272.2 438.9,271.4 451.2,270.4 463.2,269.3 474.9,268.0 486.3,266.5 497.4,264.8 508.2,262.9 518.7,260.7 528.9,258.3 538.8,255.5 548.4,252.3 557.8,248.8 566.8,244.9 575.5,240.6 584.0,235.8 592.1,230.5 600.0,224.8 607.5,218.5 614.8,211.7 621.7,204.4 628.4,196.6 634.7,188.3 640.8,179.5 646.6,170.3 652.0,160.8 657.2,151.0 662.1,140.9 666.7,130.8 671.0,120.5 675.0,110.4 678.7,100.4 682.1,90.6 685.2,81.3 688.0,72.4 690.5,64.2 692.7,56.6 694.7,49.8 696.3,43.9 697.6,39.0 698.7,35.1 699.4,32.3 699.9,30.6 700.0,30.0" fill="none" stroke="#8C3B2E" stroke-width="2.8"/>
+<polyline points="330.0,274.8 344.7,274.9 359.0,275.0 373.1,275.3 386.8,275.6 400.3,276.0 413.5,276.5 426.3,277.1 438.9,277.7 451.2,278.4 463.2,279.2 474.9,280.0 486.3,280.8 497.4,281.6 508.2,282.4 518.7,283.1 528.9,283.8 538.8,284.3 548.4,284.8 557.8,285.0 566.8,285.0 575.5,284.6 584.0,283.9 592.1,282.7 600.0,281.0 607.5,278.7 614.8,275.7 621.7,271.9 628.4,267.2 634.7,261.6 640.8,254.9 646.6,247.1 652.0,238.2 657.2,228.2 662.1,217.0 666.7,204.8 671.0,191.5 675.0,177.4 678.7,162.5 682.1,147.1 685.2,131.5 688.0,115.9 690.5,100.6 692.7,86.0 694.7,72.5 696.3,60.3 697.6,49.8 698.7,41.3 699.4,35.1 699.9,31.3 700.0,30.0" fill="none" stroke="#5B7F3A" stroke-width="2.8" stroke-dasharray="7 4"/>
+<polyline points="330.0,274.8 336.8,274.8 343.5,274.7 350.0,274.6 356.4,274.4 362.7,274.2 368.8,273.9 374.8,273.6 380.6,273.2 386.3,272.8 391.9,272.4 397.3,271.8 402.6,271.2 407.8,270.6 412.8,269.9 417.7,269.0 422.4,268.2 427.0,267.2 431.5,266.1 435.8,264.9 440.0,263.6 444.1,262.1 448.0,260.6 451.8,258.8 455.4,256.9 458.9,254.8 462.3,252.5 465.5,250.0 468.6,247.2 471.6,244.1 474.4,240.7 477.1,237.0 479.6,233.0 482.0,228.5 484.3,223.6 486.4,218.2 488.4,212.2 490.3,205.6 492.0,198.4 493.6,190.5 495.0,181.8 496.3,172.2 497.5,161.7 498.5,150.1 499.4,137.3 500.2,123.4 500.8,108.0 501.3,91.1 501.6,72.6 501.8,52.3 501.9,30.0" fill="none" stroke="#8C3B2E" stroke-width="1.3"/>
+<polyline points="330.0,274.8 336.8,274.8 343.5,274.9 350.0,275.0 356.4,275.2 362.7,275.4 368.8,275.6 374.8,275.9 380.6,276.3 386.3,276.6 391.9,277.0 397.3,277.4 402.6,277.9 407.8,278.3 412.8,278.8 417.7,279.4 422.4,279.9 427.0,280.4 431.5,281.0 435.8,281.5 440.0,282.1 444.1,282.6 448.0,283.2 451.8,283.6 455.4,284.1 458.9,284.4 462.3,284.7 465.5,284.9 468.6,285.0 471.6,284.9 474.4,284.6 477.1,284.1 479.6,283.3 482.0,282.2 484.3,280.6 486.4,278.6 488.4,275.9 490.3,272.6 492.0,268.4 493.6,263.2 495.0,256.7 496.3,248.8 497.5,239.1 498.5,227.2 499.4,212.8 500.2,195.3 500.8,173.9 501.3,147.9 501.6,116.2 501.8,77.4 501.9,30.0" fill="none" stroke="#5B7F3A" stroke-width="1.3" stroke-dasharray="7 4"/>
+<path d="M501.9 30.0H700" stroke="#2b2724" stroke-width="1.3"/>
+<circle cx="561.5" cy="285" r="4" fill="#5B7F3A"/>
+<circle cx="468.5" cy="285" r="4" fill="#5B7F3A"/>
+<text x="561" y="276" text-anchor="middle" fill="#2b2724">56.3°</text>
+<path d="M468.5 285L432.8 254.4" stroke="#2b2724" stroke-width=".8"/>
+<text x="433" y="249" text-anchor="end" fill="#2b2724">33.7°</text>
+<text x="510" y="48" text-anchor="start" fill="#2b2724">total reflection from</text>
+<text x="510" y="65" text-anchor="start" fill="#2b2724">41.8° (glass to air)</text>
+<text x="420" y="178" text-anchor="middle" fill="#2b2724">glass to air</text>
+<text x="577" y="178" text-anchor="middle" fill="#2b2724">air to glass</text>
+<text x="595" y="216" text-anchor="middle" fill="#8C3B2E">s</text>
+<text x="651" y="265" text-anchor="middle" fill="#5B7F3A">p</text>
+<text x="478" y="216" text-anchor="end" fill="#8C3B2E">s</text>
+<text x="508" y="216" text-anchor="start" fill="#5B7F3A">p</text>
+</svg>

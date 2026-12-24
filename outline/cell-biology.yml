@@ -1,0 +1,118 @@
+area: cell-biology
+title: "Cell biology"
+sections:
+  - id: cell-biology/organelles-and-compartments
+    title: "Organelles and compartments"
+    pages:
+      - id: cell-biology/organelles-and-compartments/cell-size-and-surface-to-volume-ratio
+        title: "Cell size and surface-to-volume ratio"
+        summary: "Why most cells are micrometres across: exchange through the surface, supply by diffusion, and the shapes and compartments that get around the limit."
+        prerequisites: [microbiology/bacteria/prokaryotic-and-eukaryotic-cells, differential-equations/partial-differential-equations/heat-equation]
+      - id: cell-biology/organelles-and-compartments/nucleus-and-nuclear-pores
+        title: "Nucleus and nuclear pores"
+        summary: "The double envelope around the genome, the pores that sort traffic between nucleus and cytoplasm, and the Ran gradient that gives transport its direction."
+        prerequisites: [microbiology/bacteria/prokaryotic-and-eukaryotic-cells]
+      - id: cell-biology/organelles-and-compartments/endoplasmic-reticulum
+        title: "Endoplasmic reticulum"
+        summary: "The membrane network where secreted and membrane proteins are made and folded and where most lipids are assembled."
+        prerequisites: [microbiology/bacteria/prokaryotic-and-eukaryotic-cells, biophysics/biophysics/biological-membranes]
+      - id: cell-biology/organelles-and-compartments/golgi-apparatus
+        title: "Golgi apparatus"
+        summary: "The stack of cisternae that modifies and sorts proteins and lipids from the endoplasmic reticulum, and the models of how cargo crosses it."
+        prerequisites: [cell-biology/organelles-and-compartments/endoplasmic-reticulum]
+      - id: cell-biology/organelles-and-compartments/lysosomes-and-peroxisomes
+        title: "Lysosomes and peroxisomes"
+        summary: "Two small organelles that break molecules down: acid hydrolases in lysosomes, oxidative enzymes and catalase in peroxisomes."
+        prerequisites: [cell-biology/organelles-and-compartments/golgi-apparatus]
+      - id: cell-biology/organelles-and-compartments/mitochondria
+        title: "Mitochondria"
+        summary: "The structure of the organelle that makes most of the ATP of aerobic eukaryotic cells, its own genome, and its fusion, fission and turnover."
+        prerequisites: [microbiology/bacteria/prokaryotic-and-eukaryotic-cells, physiology/cell-physiology/cellular-energy-metabolism]
+      - id: cell-biology/organelles-and-compartments/chloroplasts-and-plastids
+        title: "Chloroplasts and plastids"
+        summary: "The membranes and compartments of the chloroplast, the family of plastids it belongs to, and how both grow and divide."
+        prerequisites: [cell-biology/organelles-and-compartments/mitochondria]
+
+  - id: cell-biology/trafficking-and-cytoskeleton
+    title: "Trafficking and cytoskeleton"
+    pages:
+      - id: cell-biology/trafficking-and-cytoskeleton/protein-sorting
+        title: "Protein sorting"
+        summary: "How short signal sequences send each protein to the right compartment, and how it crosses or enters the membrane it meets."
+        prerequisites: [cell-biology/organelles-and-compartments/endoplasmic-reticulum, cell-biology/organelles-and-compartments/nucleus-and-nuclear-pores]
+      - id: cell-biology/trafficking-and-cytoskeleton/vesicle-transport
+        title: "Vesicle transport"
+        summary: "Coat proteins that bud vesicles, Rab proteins that address them and SNARE proteins that fuse them with the target membrane."
+        prerequisites: [cell-biology/organelles-and-compartments/golgi-apparatus]
+      - id: cell-biology/trafficking-and-cytoskeleton/endocytosis-and-exocytosis
+        title: "Endocytosis and exocytosis"
+        summary: "How cells take in and release material in vesicles, from receptor-mediated uptake to regulated secretion, and the balance of membrane area."
+        prerequisites: [cell-biology/trafficking-and-cytoskeleton/vesicle-transport, physiology/cell-physiology/membrane-transport]
+      - id: cell-biology/trafficking-and-cytoskeleton/microtubules
+        title: "Microtubules"
+        summary: "Hollow polymers of tubulin that grow and suddenly shrink, the dynamic instability that explains it, and the centrosome that organises them."
+        prerequisites: [biophysics/biophysics/molecular-motors]
+      - id: cell-biology/trafficking-and-cytoskeleton/actin-filaments
+        title: "Actin filaments"
+        summary: "The polar polymer of actin, its critical concentrations and treadmilling, and the networks that shape and move the cell surface."
+        prerequisites: [biophysics/biophysics/molecular-motors]
+      - id: cell-biology/trafficking-and-cytoskeleton/intermediate-filaments
+        title: "Intermediate filaments"
+        summary: "Rope-like filaments of keratins, vimentin and lamins that resist stretching, and how they differ from the other two cytoskeletal polymers."
+        prerequisites: [cell-biology/trafficking-and-cytoskeleton/actin-filaments, cell-biology/trafficking-and-cytoskeleton/microtubules]
+      - id: cell-biology/trafficking-and-cytoskeleton/cilia-and-flagella
+        title: "Cilia and flagella"
+        summary: "The nine-plus-two axoneme whose dyneins bend it, the primary cilium as an antenna, and the unrelated flagella of bacteria and archaea."
+        prerequisites: [cell-biology/trafficking-and-cytoskeleton/microtubules]
+      - id: cell-biology/trafficking-and-cytoskeleton/cell-crawling
+        title: "Cell crawling"
+        summary: "The cycle of protrusion, adhesion and contraction that moves a cell over a surface, and how it follows a chemical gradient."
+        prerequisites: [cell-biology/trafficking-and-cytoskeleton/actin-filaments, cell-biology/cells-in-tissues/cell-adhesion-and-junctions]
+
+  - id: cell-biology/cells-in-tissues
+    title: "Cells in tissues"
+    pages:
+      - id: cell-biology/cells-in-tissues/cell-adhesion-and-junctions
+        title: "Cell adhesion and junctions"
+        summary: "Cadherins, integrins and the junctions that seal, anchor and connect the cells of animal tissues."
+        prerequisites: [anatomy/tissues/epithelial-tissue, biophysics/biophysics/biological-membranes]
+      - id: cell-biology/cells-in-tissues/extracellular-matrix
+        title: "Extracellular matrix"
+        summary: "Collagen, elastin, proteoglycans and basement membranes: what surrounds animal cells, its mechanics and the signals it gives."
+        prerequisites: [cell-biology/cells-in-tissues/cell-adhesion-and-junctions, anatomy/tissues/connective-tissue]
+      - id: cell-biology/cells-in-tissues/kinase-cascades
+        title: "Kinase cascades"
+        summary: "How chains of protein kinases carry and amplify a signal, how phosphatases switch it off, and why a cascade can behave like a switch."
+        prerequisites: [physiology/cell-physiology/receptors-and-second-messengers]
+      - id: cell-biology/cells-in-tissues/stem-cells
+        title: "Stem cells"
+        summary: "Self-renewal and differentiation, the grades of potency, stem cell niches, and the reprogramming of adult cells."
+        prerequisites: [cell-biology/cell-division/mitosis, developmental-biology/patterning-and-differentiation/cell-differentiation]
+      - id: cell-biology/cells-in-tissues/cellular-senescence-and-telomeres
+        title: "Cellular senescence and telomeres"
+        summary: "Why normal cells stop dividing after a number of rounds, the shortening of chromosome ends and its repair by telomerase."
+        prerequisites: [cell-biology/cell-division/control-of-the-cell-cycle, cell-biology/cell-division/chromosomes-and-chromatin]
+
+  - id: cell-biology/cell-division
+    title: "Cell division"
+    pages:
+      - id: cell-biology/cell-division/cell-cycle
+        title: "Cell cycle"
+        summary: "The phases between one division and the next, their typical lengths, and how they are measured from cell populations."
+        prerequisites: [cell-biology/organelles-and-compartments/nucleus-and-nuclear-pores]
+      - id: cell-biology/cell-division/control-of-the-cell-cycle
+        title: "Control of the cell cycle"
+        summary: "Cyclins and cyclin-dependent kinases as the engine of the cycle, and the checkpoints that halt it when something is wrong."
+        prerequisites: [cell-biology/cell-division/cell-cycle, cell-biology/cells-in-tissues/kinase-cascades]
+      - id: cell-biology/cell-division/chromosomes-and-chromatin
+        title: "Chromosomes and chromatin"
+        summary: "How two metres of DNA fit in a nucleus: nucleosomes, loops and territories, and the parts every linear chromosome needs."
+        prerequisites: [cell-biology/organelles-and-compartments/nucleus-and-nuclear-pores]
+      - id: cell-biology/cell-division/mitosis
+        title: "Mitosis"
+        summary: "The stages by which duplicated chromosomes are shared equally between two nuclei, the spindle and its forces, and the division of the cytoplasm."
+        prerequisites: [cell-biology/cell-division/cell-cycle, cell-biology/cell-division/chromosomes-and-chromatin, cell-biology/trafficking-and-cytoskeleton/microtubules]
+      - id: cell-biology/cell-division/meiosis
+        title: "Meiosis"
+        summary: "Two divisions after one replication that halve the chromosome number, pair and recombine homologues, and shuffle them between gametes."
+        prerequisites: [cell-biology/cell-division/mitosis]

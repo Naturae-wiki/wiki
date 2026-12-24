@@ -153,3 +153,96 @@ sections:
     summary: Homotopy, homology and characteristic classes as tools for classifying topological defects and gauge sectors.
     prerequisites:
     - geometry/differential-geometry/manifolds
+- id: geometry/euclidean-geometry
+  title: "Euclidean and projective geometry"
+  pages:
+  - id: geometry/euclidean-geometry/triangles
+    title: "Triangles"
+    summary: "Congruence, similarity, the Pythagorean theorem and the laws of sines and cosines."
+    prerequisites: [calculus/functions-and-numbers/trigonometric-functions]
+  - id: geometry/euclidean-geometry/circles
+    title: "Circles"
+    summary: "Chords, tangents and inscribed angles, the power of a point, and the circle's equation."
+    prerequisites: [geometry/euclidean-geometry/triangles]
+  - id: geometry/euclidean-geometry/conic-sections
+    title: "Conic sections"
+    summary: "Ellipse, parabola and hyperbola as slices of a cone, by foci and by equation."
+    prerequisites: [geometry/euclidean-geometry/circles]
+  - id: geometry/euclidean-geometry/lines-and-planes-in-space
+    title: "Lines and planes in space"
+    summary: "Equations of lines and planes, their intersections, angles and distances."
+    prerequisites: [geometry/vector-algebra/dot-product, geometry/vector-algebra/cross-product]
+  - id: geometry/euclidean-geometry/isometries-and-affine-transformations
+    title: "Isometries and affine transformations"
+    summary: "Motions that keep distances or straight lines, classified in the plane, with matrices for each."
+    prerequisites: [algebra/linear-algebra/matrices, algebra/group-theory/groups-and-subgroups, geometry/euclidean-geometry/triangles]
+  - id: geometry/euclidean-geometry/regular-polyhedra
+    title: "Regular polyhedra"
+    summary: "Why there are exactly five Platonic solids, their duality and their symmetry groups."
+    prerequisites: [geometry/euclidean-geometry/triangles, discrete-mathematics/graph-theory/planar-graphs]
+  - id: geometry/euclidean-geometry/projective-geometry
+    title: "Projective geometry"
+    summary: "Geometry with points at infinity, homogeneous coordinates, duality, the cross ratio and Desargues's theorem."
+    prerequisites: [geometry/euclidean-geometry/isometries-and-affine-transformations, geometry/euclidean-geometry/conic-sections]
+  - id: geometry/euclidean-geometry/spherical-geometry
+    title: "Spherical geometry"
+    summary: "Great circles as straight lines, triangles whose angles exceed two right angles, and distances on the globe."
+    prerequisites: [geometry/euclidean-geometry/triangles, geometry/vector-algebra/dot-product]
+  - id: geometry/euclidean-geometry/hyperbolic-geometry
+    title: "Hyperbolic geometry"
+    summary: "A plane with many parallels through a point, its disc and half-plane models, and areas from angles."
+    prerequisites: [geometry/euclidean-geometry/spherical-geometry, analysis/complex-analysis/conformal-mappings, calculus/functions-and-numbers/hyperbolic-functions]
+- id: geometry/curves-and-surfaces
+  title: "Curves and surfaces"
+  pages:
+  - id: geometry/curves-and-surfaces/curves-in-space
+    title: "Curves in space"
+    summary: "Arc length, curvature and torsion, and the frame that turns along a curve."
+    prerequisites: [geometry/vector-algebra/vector-functions-of-a-scalar, calculus/integrals/areas-volumes-and-arc-length]
+  - id: geometry/curves-and-surfaces/first-fundamental-form
+    title: "Surfaces and the first fundamental form"
+    summary: "Parametrised surfaces, tangent planes, and the metric that gives lengths, angles and areas on them."
+    prerequisites: [geometry/curves-and-surfaces/curves-in-space, calculus/multivariable-calculus/surface-integrals]
+  - id: geometry/curves-and-surfaces/gaussian-curvature
+    title: "Gaussian curvature"
+    summary: "Principal curvatures, the second fundamental form, and Gauss's discovery that their product is intrinsic."
+    prerequisites: [geometry/curves-and-surfaces/first-fundamental-form, algebra/linear-algebra/quadratic-forms]
+  - id: geometry/curves-and-surfaces/geodesics-on-surfaces
+    title: "Geodesics on surfaces"
+    summary: "The straightest and locally shortest curves on a surface, with Clairaut's relation on surfaces of revolution."
+    prerequisites: [geometry/curves-and-surfaces/gaussian-curvature, analysis/variational-and-asymptotic-methods/euler-lagrange-equation]
+  - id: geometry/curves-and-surfaces/gauss-bonnet-theorem
+    title: "Gauss-Bonnet theorem"
+    summary: "The total curvature of a closed surface depends only on its shape up to deformation."
+    prerequisites: [geometry/curves-and-surfaces/geodesics-on-surfaces, topology/algebraic-topology/simplicial-complexes-and-euler-characteristic]
+  - id: geometry/curves-and-surfaces/minimal-surfaces
+    title: "Minimal surfaces"
+    summary: "Surfaces of zero mean curvature, such as soap films, the catenoid and the helicoid."
+    prerequisites: [geometry/curves-and-surfaces/gaussian-curvature, analysis/variational-and-asymptotic-methods/euler-lagrange-equation, calculus/functions-and-numbers/hyperbolic-functions]
+- id: geometry/algebraic-geometry
+  title: "Algebraic geometry"
+  pages:
+  - id: geometry/algebraic-geometry/affine-varieties
+    title: "Affine varieties"
+    summary: "Solution sets of polynomial equations, their coordinate rings and the Zariski topology."
+    prerequisites: [abstract-algebra/rings/noetherian-rings, topology/general-topology/topological-spaces]
+  - id: geometry/algebraic-geometry/hilberts-nullstellensatz
+    title: "Hilbert's Nullstellensatz"
+    summary: "The dictionary between varieties and radical ideals over an algebraically closed field."
+    prerequisites: [geometry/algebraic-geometry/affine-varieties, abstract-algebra/fields-and-galois-theory/field-extensions]
+  - id: geometry/algebraic-geometry/projective-varieties
+    title: "Projective varieties"
+    summary: "Varieties in projective space, homogeneous ideals and how adding infinity makes intersections behave."
+    prerequisites: [geometry/algebraic-geometry/hilberts-nullstellensatz, geometry/euclidean-geometry/projective-geometry]
+  - id: geometry/algebraic-geometry/bezouts-theorem
+    title: "Bézout's theorem"
+    summary: "Two plane curves of degrees m and n meet in mn points, counted properly."
+    prerequisites: [geometry/algebraic-geometry/projective-varieties]
+  - id: geometry/algebraic-geometry/algebraic-curves-and-genus
+    title: "Algebraic curves and genus"
+    summary: "Plane curves, their singular points, and the number that links their algebra to the topology of a surface."
+    prerequisites: [geometry/algebraic-geometry/bezouts-theorem, topology/algebraic-topology/classification-of-surfaces]
+  - id: geometry/algebraic-geometry/schemes
+    title: "Schemes"
+    summary: "The spectrum of a ring with its sheaf of functions, spaces that remember multiplicity and work over the integers."
+    prerequisites: [geometry/algebraic-geometry/hilberts-nullstellensatz, abstract-algebra/rings/localisation-of-rings, abstract-algebra/modules-and-categories/categories-and-functors]

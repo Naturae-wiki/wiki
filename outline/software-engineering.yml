@@ -1,0 +1,57 @@
+area: software-engineering
+title: "Software engineering"
+sections:
+  - id: software-engineering/designing-software
+    title: "Designing software"
+    pages:
+      - id: software-engineering/designing-software/modularity-and-abstraction
+        title: "Modularity and abstraction"
+        summary: "Dividing a program into parts that hide their decisions behind small interfaces."
+        prerequisites: [programming-languages/language-concepts/programming-paradigms]
+      - id: software-engineering/designing-software/software-requirements
+        title: "Software requirements"
+        summary: "Finding out and writing down what a system must do, and how well, before and while building it."
+        prerequisites: []
+      - id: software-engineering/designing-software/design-patterns
+        title: "Design patterns"
+        summary: "Named solutions to recurring design problems, shown with strategy, observer and adapter."
+        prerequisites: [software-engineering/designing-software/modularity-and-abstraction, programming-languages/language-concepts/polymorphism]
+      - id: software-engineering/designing-software/software-architecture
+        title: "Software architecture"
+        summary: "The large decisions that are costly to change: layers, services, events and their trade-offs."
+        prerequisites: [software-engineering/designing-software/modularity-and-abstraction, software-engineering/designing-software/software-requirements]
+      - id: software-engineering/designing-software/interface-design-for-programs
+        title: "Designing programming interfaces"
+        summary: "Making functions and web services easy to use right and hard to use wrong, and changing them safely."
+        prerequisites: [software-engineering/designing-software/modularity-and-abstraction, computer-networks/internet-protocols/hypertext-transfer-protocol]
+  - id: software-engineering/building-software
+    title: "Building software"
+    pages:
+      - id: software-engineering/building-software/version-control
+        title: "Version control"
+        summary: "Keeping the history of a project as a graph of snapshots, with branches and merges."
+        prerequisites: [discrete-mathematics/graph-theory/graphs, cryptography/symmetric-cryptography/cryptographic-hash-functions]
+      - id: software-engineering/building-software/software-testing
+        title: "Software testing"
+        summary: "Finding errors by running a program on chosen inputs, from unit tests to coverage and its limits."
+        prerequisites: [algorithms-and-data-structures/foundations/loop-invariants-and-correctness, software-engineering/designing-software/modularity-and-abstraction]
+      - id: software-engineering/building-software/property-based-testing-and-fuzzing
+        title: "Property-based testing and fuzzing"
+        summary: "Letting a machine invent the inputs and checking general properties of the outputs."
+        prerequisites: [software-engineering/building-software/software-testing, algorithms-and-data-structures/design-techniques/randomised-algorithms]
+      - id: software-engineering/building-software/debugging
+        title: "Debugging"
+        summary: "Finding the cause of a failure by method: reproduce, reduce, bisect and explain."
+        prerequisites: [software-engineering/building-software/software-testing, algorithms-and-data-structures/searching-and-sorting/binary-search]
+      - id: software-engineering/building-software/refactoring-and-technical-debt
+        title: "Refactoring and technical debt"
+        summary: "Improving the structure of working code in small safe steps, and the cost of not doing it."
+        prerequisites: [software-engineering/building-software/software-testing, software-engineering/designing-software/design-patterns]
+      - id: software-engineering/building-software/continuous-integration-and-delivery
+        title: "Continuous integration and delivery"
+        summary: "Merging often, testing every change automatically and releasing in small steps."
+        prerequisites: [software-engineering/building-software/version-control, software-engineering/building-software/software-testing]
+      - id: software-engineering/building-software/model-checking
+        title: "Model checking"
+        summary: "Exploring every state of a system to prove that something bad never happens."
+        prerequisites: [theory-of-computation/automata-and-languages/finite-automata, algorithms-and-data-structures/graph-algorithms/breadth-first-search, operating-systems/concurrency/deadlock]

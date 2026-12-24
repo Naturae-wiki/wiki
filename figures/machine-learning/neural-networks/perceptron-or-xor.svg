@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 330" width="660" height="330" font-family="sans-serif">
+<path d="M40 47 L40 290 L283 290" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M365 47 L365 290 L608 290" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M52 137 L197.5 282.5" fill="none" stroke="#2b2724" stroke-width="2.5"/>
+<path d="M122.5 207.5 L152.5 177.5" fill="none" stroke="#5B7F3A" stroke-width="2.5"/>
+<path d="M410 95 L560 245" fill="none" stroke="#2F5D7C" stroke-width="2"/>
+<path d="M410 245 L560 95" fill="none" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="7 4"/>
+<circle cx="85" cy="245" r="13" fill="#ecd9d4" stroke="#8C3B2E" stroke-width="1.5"/>
+<circle cx="85" cy="95" r="13" fill="#d5e1ea" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="235" cy="245" r="13" fill="#d5e1ea" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="235" cy="95" r="13" fill="#d5e1ea" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="410" cy="245" r="13" fill="#ecd9d4" stroke="#8C3B2E" stroke-width="1.5"/>
+<circle cx="410" cy="95" r="13" fill="#d5e1ea" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="560" cy="245" r="13" fill="#d5e1ea" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="560" cy="95" r="13" fill="#ecd9d4" stroke="#8C3B2E" stroke-width="1.5"/>
+<path d="M152.5 177.5 L144.2 180.9 L149.1 185.8 Z" fill="#5B7F3A"/>
+<circle cx="485" cy="170" r="5" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<text x="85" y="309.9" font-size="14" fill="#2b2724" text-anchor="middle">0</text>
+<text x="26" y="249.9" font-size="14" fill="#2b2724" text-anchor="middle">0</text>
+<text x="235" y="309.9" font-size="14" fill="#2b2724" text-anchor="middle">1</text>
+<text x="26" y="99.9" font-size="14" fill="#2b2724" text-anchor="middle">1</text>
+<text x="272.5" y="309.9" font-size="14" fill="#2b2724" text-anchor="middle">x₁</text>
+<text x="26" y="62.4" font-size="14" fill="#2b2724" text-anchor="middle">x₂</text>
+<text x="160" y="24.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">OR: a line separates the classes</text>
+<text x="85" y="251.3" font-size="18" fill="#2b2724" text-anchor="middle" font-weight="bold">−</text>
+<text x="85" y="101.3" font-size="18" fill="#2b2724" text-anchor="middle" font-weight="bold">+</text>
+<text x="235" y="251.3" font-size="18" fill="#2b2724" text-anchor="middle" font-weight="bold">+</text>
+<text x="235" y="101.3" font-size="18" fill="#2b2724" text-anchor="middle" font-weight="bold">+</text>
+<text x="410" y="309.9" font-size="14" fill="#2b2724" text-anchor="middle">0</text>
+<text x="351" y="249.9" font-size="14" fill="#2b2724" text-anchor="middle">0</text>
+<text x="560" y="309.9" font-size="14" fill="#2b2724" text-anchor="middle">1</text>
+<text x="351" y="99.9" font-size="14" fill="#2b2724" text-anchor="middle">1</text>
+<text x="597.5" y="309.9" font-size="14" fill="#2b2724" text-anchor="middle">x₁</text>
+<text x="351" y="62.4" font-size="14" fill="#2b2724" text-anchor="middle">x₂</text>
+<text x="485" y="24.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">XOR: the segments cross</text>
+<text x="410" y="251.3" font-size="18" fill="#2b2724" text-anchor="middle" font-weight="bold">−</text>
+<text x="410" y="101.3" font-size="18" fill="#2b2724" text-anchor="middle" font-weight="bold">+</text>
+<text x="560" y="251.3" font-size="18" fill="#2b2724" text-anchor="middle" font-weight="bold">+</text>
+<text x="560" y="101.3" font-size="18" fill="#2b2724" text-anchor="middle" font-weight="bold">−</text>
+<text x="160.5" y="176.4" font-size="14" fill="#5B7F3A">(w₁, w₂)</text>
+<text x="501" y="174.9" font-size="14" fill="#2b2724">(½, ½)</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 310" width="680" height="310" font-family="DejaVu Sans, Verdana, sans-serif" font-size="13" fill="#2b2724">
+<path d="M30 95L157 190L350 95" stroke="#2b2724" fill="none" stroke-dasharray="5 4"/>
+<path d="M30 95H350" stroke="#8C3B2E" stroke-width="2.2"/>
+<path d="M157 190V95" stroke="#2F5D7C" stroke-width="1.8"/>
+<path d="M157 104h9v-9" stroke="#2F5D7C" fill="none"/>
+<path d="M102 95l-10 -5v10zM258 95l-10 -5v10z" fill="#8C3B2E"/>
+<circle cx="157" cy="190" r="26" fill="#2b2724"/>
+<circle cx="30" cy="95" r="7" fill="#2F5D7C"/><circle cx="350" cy="95" r="6" fill="#8C3B2E"/>
+<text x="22" y="77">Earth</text><text x="362" y="77" text-anchor="end">Mars</text><text x="157" y="234" text-anchor="middle">Sun</text>
+<text x="95" y="83" text-anchor="middle"><tspan font-style="italic">x</tspan><tspan font-size="10" dy="3">E</tspan></text><text x="255" y="83" text-anchor="middle"><tspan font-style="italic">x</tspan><tspan font-size="10" dy="3">P</tspan></text>
+<text x="165" y="142" fill="#2F5D7C"><tspan font-style="italic">b</tspan></text>
+<text x="80" y="155" text-anchor="end"><tspan font-style="italic">r</tspan><tspan font-size="10" dy="3">E</tspan></text><text x="268" y="155"><tspan font-style="italic">r</tspan><tspan font-size="10" dy="3">P</tspan></text>
+<text x="190" y="270" text-anchor="middle">not to scale</text>
+<path d="M435 245H655M435 245V40" stroke="#2b2724" fill="none"/>
+<path d="M435 245.0h-4" stroke="#2b2724"/><text x="427" y="250" text-anchor="end">0</text>
+<path d="M435 176.7h-4" stroke="#2b2724"/><text x="427" y="182" text-anchor="end">100</text>
+<path d="M435 108.3h-4" stroke="#2b2724"/><text x="427" y="113" text-anchor="end">200</text>
+<path d="M435 40.0h-4" stroke="#2b2724"/><text x="427" y="45" text-anchor="end">300</text>
+<path d="M435.0 245v4" stroke="#2b2724"/><text x="435" y="264" text-anchor="middle">−100</text>
+<path d="M490.0 245v4" stroke="#2b2724"/><text x="490" y="264" text-anchor="middle">−50</text>
+<path d="M545.0 245v4" stroke="#2b2724"/><text x="545" y="264" text-anchor="middle">0</text>
+<path d="M600.0 245v4" stroke="#2b2724"/><text x="600" y="264" text-anchor="middle">50</text>
+<path d="M655.0 245v4" stroke="#2b2724"/><text x="655" y="264" text-anchor="middle">100</text>
+<polyline points="543.9,76.4 543.9,77.0 543.8,79.4 543.6,84.0 543.2,90.1 542.7,97.1 542.0,104.4 541.1,111.6 539.9,118.4 538.6,124.8 536.9,130.9 535.1,136.5 532.9,141.8 530.5,146.8 527.7,151.4 524.7,155.8 521.3,159.9 517.6,163.9 513.6,167.6 509.2,171.1 504.4,174.5 499.3,177.7 493.8,180.8 487.9,183.7 481.6,186.5 474.9,189.3 467.8,191.9 460.2,194.4 452.3,196.9 443.9,199.3 435.0,201.6" fill="none" stroke="#8C3B2E" stroke-width="2.2"/>
+<polyline points="546.1,76.4 546.1,77.0 546.2,79.4 546.4,84.0 546.8,90.1 547.3,97.1 548.0,104.4 548.9,111.6 550.1,118.4 551.4,124.8 553.1,130.9 554.9,136.5 557.1,141.8 559.5,146.8 562.3,151.4 565.3,155.8 568.7,159.9 572.4,163.9 576.4,167.6 580.8,171.1 585.6,174.5 590.7,177.7 596.2,180.8 602.1,183.7 608.4,186.5 615.1,189.3 622.2,191.9 629.8,194.4 637.7,196.9 646.1,199.3 655.0,201.6" fill="none" stroke="#8C3B2E" stroke-width="2.2"/>
+<text x="427" y="22">extra time of the echo, μs</text>
+<text x="553" y="66">Mars behind</text><text x="553" y="82">the Sun</text>
+<text x="545" y="288" text-anchor="middle">days from conjunction</text>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 300" width="700" height="300" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<text x="38.0" y="66.0" text-anchor="end">|ψ&gt;</text>
+<path d="M44 62H352" stroke="#2b2724"/>
+<text x="38.0" y="106.0" text-anchor="end">|0&gt;</text>
+<path d="M44 102H352" stroke="#2b2724"/>
+<text x="38.0" y="146.0" text-anchor="end">|0&gt;</text>
+<path d="M44 142H352" stroke="#2b2724"/>
+<text x="38.0" y="200.0" text-anchor="end">|0&gt;</text>
+<path d="M44 196H316" stroke="#2b2724"/>
+<text x="38.0" y="240.0" text-anchor="end">|0&gt;</text>
+<path d="M44 236H316" stroke="#2b2724"/>
+<path d="M72 62V110M64 102h16" stroke="#2b2724" fill="none"/><circle cx="72" cy="62" r="4" fill="#2b2724"/><circle cx="72" cy="102" r="8" stroke="#2b2724" fill="none"/>
+<path d="M96 62V150M88 142h16" stroke="#2b2724" fill="none"/><circle cx="96" cy="62" r="4" fill="#2b2724"/><circle cx="96" cy="142" r="8" stroke="#2b2724" fill="none"/>
+<rect x="133" y="89" width="26" height="26" fill="white" stroke="#8C3B2E" stroke-width="2"/>
+<text x="146.0" y="107.0" text-anchor="middle" fill="#8C3B2E" font-weight="bold">X</text>
+<path d="M196 62V204M188 196h16" stroke="#2F5D7C" fill="none"/><circle cx="196" cy="62" r="4" fill="#2F5D7C"/><circle cx="196" cy="196" r="8" stroke="#2F5D7C" fill="none"/>
+<path d="M220 102V204M212 196h16" stroke="#2F5D7C" fill="none"/><circle cx="220" cy="102" r="4" fill="#2F5D7C"/><circle cx="220" cy="196" r="8" stroke="#2F5D7C" fill="none"/>
+<path d="M256 102V244M248 236h16" stroke="#5B7F3A" fill="none"/><circle cx="256" cy="102" r="4" fill="#5B7F3A"/><circle cx="256" cy="236" r="8" stroke="#5B7F3A" fill="none"/>
+<path d="M280 142V244M272 236h16" stroke="#5B7F3A" fill="none"/><circle cx="280" cy="142" r="4" fill="#5B7F3A"/><circle cx="280" cy="236" r="8" stroke="#5B7F3A" fill="none"/>
+<rect x="304" y="184" width="30" height="24" fill="white" stroke="#2b2724"/><path d="M310 202a9 9 0 0 1 18 0M319 202l6 -13" stroke="#2b2724" fill="none"/>
+<text x="341.0" y="201.0" fill="#2F5D7C" font-weight="bold">−1</text>
+<rect x="304" y="224" width="30" height="24" fill="white" stroke="#2b2724"/><path d="M310 242a9 9 0 0 1 18 0M319 242l6 -13" stroke="#2b2724" fill="none"/>
+<text x="341.0" y="241.0" fill="#5B7F3A" font-weight="bold">−1</text>
+<text x="84.0" y="30.0" text-anchor="middle" font-weight="bold">encode</text>
+<text x="146.0" y="30.0" text-anchor="middle" font-weight="bold">error</text>
+<text x="238.0" y="30.0" text-anchor="middle" font-weight="bold">measure parities</text>
+<path d="M116 38V250M176 38V250" stroke="#2b2724" stroke-dasharray="3 4"/>
+<path d="M436 30V250H684M445.2 250v4M481.9 250v4M518.7 250v4M555.4 250v4M592.1 250v4M628.9 250v4M665.6 250v4M436 39.6h-4M436 87.4h-4M436 135.2h-4M436 183.0h-4M436 230.9h-4" fill="none" stroke="#2b2724"/>
+<text x="445.2" y="267.0" text-anchor="middle">3</text>
+<text x="481.9" y="267.0" text-anchor="middle">7</text>
+<text x="518.7" y="267.0" text-anchor="middle">11</text>
+<text x="555.4" y="267.0" text-anchor="middle">15</text>
+<text x="592.1" y="267.0" text-anchor="middle">19</text>
+<text x="628.9" y="267.0" text-anchor="middle">23</text>
+<text x="665.6" y="267.0" text-anchor="middle">27</text>
+<text x="429.0" y="43.6" text-anchor="end">10⁻²</text>
+<text x="429.0" y="91.4" text-anchor="end">10⁻³</text>
+<text x="429.0" y="139.2" text-anchor="end">10⁻⁴</text>
+<text x="429.0" y="187.0" text-anchor="end">10⁻⁵</text>
+<text x="429.0" y="234.9" text-anchor="end">10⁻⁶</text>
+<text x="560.0" y="288.0" text-anchor="middle">code distance d</text>
+<text x="0.0" y="0.0" transform="translate(388 140) rotate(-90)" text-anchor="middle">logical error per cycle</text>
+<path d="M481.9 80.0L674.8 245.9" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="6 4"/>
+<circle cx="445.2" cy="48.5" r="4.5" fill="#2F5D7C"/>
+<circle cx="463.6" cy="64.4" r="4.5" fill="#2F5D7C"/>
+<circle cx="481.9" cy="80.0" r="4.5" fill="#2F5D7C"/>
+<text x="491.1" y="58.6" fill="#2F5D7C">measured, 2024</text>
+<text x="555.4" y="118.8" fill="#8C3B2E">extrapolation,</text>
+<text x="555.4" y="133.8" fill="#8C3B2E">÷ 2.14 when d → d + 2</text>
+<path d="M436 230.9H665.6V250" stroke="#2b2724" stroke-dasharray="2 3" fill="none"/>
+<rect x="661.6" y="234.0" width="8" height="8" fill="white" stroke="#8C3B2E" stroke-width="2"/>
+</svg>

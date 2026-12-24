@@ -20,6 +20,18 @@ sections:
         title: "Kolmogorov complexity"
         summary: "The length of the shortest program that prints a string, a definition of randomness that no program can compute."
         prerequisites: [information-theory/information-and-entropy/shannon-entropy, theory-of-computation/computability/halting-problem]
+      - id: information-theory/information-and-entropy/differential-entropy
+        title: "Differential entropy"
+        summary: "Entropy for continuous variables, how it differs from the discrete case, and why the Gaussian maximises it."
+        prerequisites: [information-theory/information-and-entropy/relative-entropy, probability-and-statistics/probability/gaussian-distribution]
+      - id: information-theory/information-and-entropy/entropy-rate
+        title: "Entropy rate"
+        summary: "The information per symbol of a source with memory, computed for Markov chains and estimated for text."
+        prerequisites: [information-theory/information-and-entropy/mutual-information, probability-and-statistics/stochastic-processes/markov-chains]
+      - id: information-theory/information-and-entropy/data-processing-inequality
+        title: "Data processing inequality"
+        summary: "No processing of data can increase what they tell about their source."
+        prerequisites: [information-theory/information-and-entropy/mutual-information, probability-and-statistics/probability/conditional-probability-and-independence]
   - id: information-theory/source-coding
     title: "Source coding"
     pages:
@@ -70,3 +82,15 @@ sections:
         title: "Reed-Solomon codes"
         summary: "Codes made of polynomial values over a finite field, which correct bursts of errors on discs and in QR codes."
         prerequisites: [information-theory/channel-coding/hamming-distance-and-error-correction, discrete-mathematics/number-theory/finite-fields]
+      - id: information-theory/channel-coding/gaussian-channel
+        title: "Gaussian channel"
+        summary: "The capacity of a channel with noise and limited power and bandwidth, the formula of Shannon and Hartley."
+        prerequisites: [information-theory/channel-coding/channel-capacity, information-theory/information-and-entropy/differential-entropy]
+      - id: information-theory/channel-coding/convolutional-codes-and-the-viterbi-algorithm
+        title: "Convolutional codes and the Viterbi algorithm"
+        summary: "Codes with memory and the dynamic programming that finds the most likely message."
+        prerequisites: [information-theory/channel-coding/linear-codes-and-hamming-codes, algorithms-and-data-structures/design-techniques/dynamic-programming, computer-architecture/digital-logic/finite-state-machines]
+      - id: information-theory/channel-coding/low-density-parity-check-codes
+        title: "Low-density parity-check codes"
+        summary: "Sparse codes decoded by passing messages on a graph, with performance close to capacity."
+        prerequisites: [information-theory/channel-coding/linear-codes-and-hamming-codes, information-theory/channel-coding/channel-capacity]

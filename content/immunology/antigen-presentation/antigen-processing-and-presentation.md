@@ -40,7 +40,7 @@ references:
     author: "Wikipedia contributors"
     url: "https://en.wikipedia.org/wiki/Dendritic_cell"
     license: "CC-BY-SA-4.0"
-    note: "Immature and mature states, CD80, CD86, CD40 and CCR7, migration to nodes, cDC1 and cDC2, discovery by Steinman and Cohn."
+    note: "Immature and mature states, CD80, CD86, CD40 and CCR7, migration to nodes, cDC1 and cDC2, named by Steinman and Cohn in 1973."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

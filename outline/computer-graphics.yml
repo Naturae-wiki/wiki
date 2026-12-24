@@ -1,0 +1,57 @@
+area: computer-graphics
+title: "Computer graphics"
+sections:
+  - id: computer-graphics/images
+    title: "Images"
+    pages:
+      - id: computer-graphics/images/digital-images-and-colour
+        title: "Digital images and colour"
+        summary: "Pictures as grids of samples, colour spaces and why brightness is stored nonlinearly."
+        prerequisites: [computer-architecture/digital-logic/binary-and-hexadecimal-numbers]
+      - id: computer-graphics/images/image-filtering
+        title: "Image filtering"
+        summary: "Blurring, sharpening and removing noise by combining neighbouring pixels."
+        prerequisites: [computer-graphics/images/digital-images-and-colour, analysis/fourier-analysis-and-transforms/convolution]
+      - id: computer-graphics/images/edge-detection-and-segmentation
+        title: "Edge detection and segmentation"
+        summary: "Finding boundaries and regions in an image from gradients and thresholds."
+        prerequisites: [computer-graphics/images/image-filtering, geometry/vector-and-tensor-calculus/gradient]
+      - id: computer-graphics/images/image-resampling-and-antialiasing
+        title: "Image resampling and antialiasing"
+        summary: "Resizing and rotating images without jagged edges or false patterns."
+        prerequisites: [computer-graphics/images/image-filtering, analysis/fourier-analysis-and-transforms/sampling-theorem]
+  - id: computer-graphics/rendering
+    title: "Rendering"
+    pages:
+      - id: computer-graphics/rendering/geometric-transformations-in-graphics
+        title: "Geometric transformations in graphics"
+        summary: "Moving, rotating and projecting points with matrices in homogeneous coordinates."
+        prerequisites: [geometry/vector-algebra/vector-components]
+      - id: computer-graphics/rendering/line-and-triangle-rasterisation
+        title: "Line and triangle rasterisation"
+        summary: "Deciding which pixels a shape covers, with incremental tests and barycentric coordinates."
+        prerequisites: [computer-graphics/images/digital-images-and-colour, geometry/vector-algebra/cross-product]
+      - id: computer-graphics/rendering/hidden-surface-removal
+        title: "Hidden surface removal"
+        summary: "Showing only what is in front, with depth buffers and space partitions."
+        prerequisites: [computer-graphics/rendering/line-and-triangle-rasterisation, computer-graphics/rendering/geometric-transformations-in-graphics]
+      - id: computer-graphics/rendering/shading-and-reflection-models
+        title: "Shading and reflection models"
+        summary: "Computing the colour of a surface from light, normal and viewer."
+        prerequisites: [computer-graphics/rendering/hidden-surface-removal, geometry/vector-algebra/dot-product]
+      - id: computer-graphics/rendering/texture-mapping
+        title: "Texture mapping"
+        summary: "Wrapping images on surfaces with correct perspective and filtering."
+        prerequisites: [computer-graphics/rendering/shading-and-reflection-models, computer-graphics/images/image-resampling-and-antialiasing]
+      - id: computer-graphics/rendering/ray-tracing
+        title: "Ray tracing"
+        summary: "Following light backwards from the eye, with intersections, shadows, mirrors and a tree to skip most objects."
+        prerequisites: [computer-graphics/rendering/shading-and-reflection-models, discrete-mathematics/graph-theory/trees]
+      - id: computer-graphics/rendering/path-tracing-and-the-rendering-equation
+        title: "Path tracing and the rendering equation"
+        summary: "Full light transport as an integral, estimated by random paths."
+        prerequisites: [computer-graphics/rendering/ray-tracing, numerical-analysis/core-algorithms/monte-carlo-methods]
+      - id: computer-graphics/rendering/bezier-curves-and-splines
+        title: "Bézier curves and splines"
+        summary: "Smooth curves controlled by a few points, drawn by repeated interpolation."
+        prerequisites: [geometry/vector-algebra/vector-functions-of-a-scalar]

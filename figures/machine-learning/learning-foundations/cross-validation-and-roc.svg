@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 390" width="740" height="390" font-family="sans-serif">
+<path d="M450 70 L450 330 L710 330" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M450 330 L450 335" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M502 330 L502 335" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M554 330 L554 335" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M606 330 L606 335" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M658 330 L658 335" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M710 330 L710 335" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M445 330 L450 330" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M445 278 L450 278" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M445 226 L450 226" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M445 174 L450 174" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M445 122 L450 122" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M445 70 L450 70" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M450 330 L710 70" fill="none" stroke="#8a837c" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M450 330 L450 278 L450 226 L502 226 L502 174 L502 122 L554 122 L606 122 L606 70 L658 70 L710 70" fill="none" stroke="#2F5D7C" stroke-width="2.5"/>
+<rect x="20" y="90" width="46" height="34" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="66" y="90" width="46" height="34" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="112" y="90" width="46" height="34" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="158" y="90" width="46" height="34" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="20" y="142" width="46" height="34" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="66" y="142" width="46" height="34" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="112" y="142" width="46" height="34" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="158" y="142" width="46" height="34" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="20" y="194" width="46" height="34" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="66" y="194" width="46" height="34" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="112" y="194" width="46" height="34" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="158" y="194" width="46" height="34" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="20" y="246" width="46" height="34" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="66" y="246" width="46" height="34" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="112" y="246" width="46" height="34" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="158" y="246" width="46" height="34" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="20" y="312" width="22" height="18" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="450" cy="330" r="4" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="450" cy="278" r="4" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="450" cy="226" r="4" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="502" cy="226" r="4" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="502" cy="174" r="4" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="502" cy="122" r="4" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="554" cy="122" r="4" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="606" cy="122" r="4" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="606" cy="70" r="4" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="658" cy="70" r="4" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="710" cy="70" r="4" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="554" cy="122" r="6" fill="#8C3B2E" stroke="#2b2724" stroke-width="1.5"/>
+<text x="20" y="24.9" font-size="14" fill="#2b2724" font-weight="bold">(a) Each point is held out once</text>
+<text x="100" y="62.5" font-size="13" fill="#2b2724" text-anchor="middle">points (x, y)</text>
+<text x="252" y="62.5" font-size="13" fill="#2b2724" text-anchor="middle">slope</text>
+<text x="330" y="62.5" font-size="13" fill="#2b2724" text-anchor="middle">squared</text>
+<text x="330" y="78.5" font-size="13" fill="#2b2724" text-anchor="middle">error</text>
+<text x="43" y="111.9" font-size="14" fill="#2b2724" text-anchor="middle">1, 2</text>
+<text x="89" y="111.9" font-size="14" fill="#2b2724" text-anchor="middle">2, 3</text>
+<text x="135" y="111.9" font-size="14" fill="#2b2724" text-anchor="middle">3, 5</text>
+<text x="181" y="111.9" font-size="14" fill="#2b2724" text-anchor="middle">4, 8</text>
+<text x="252" y="111.9" font-size="14" fill="#2b2724" text-anchor="middle">1.828</text>
+<text x="330" y="111.9" font-size="14" fill="#2b2724" text-anchor="middle">0.030</text>
+<text x="43" y="163.9" font-size="14" fill="#2b2724" text-anchor="middle">1, 2</text>
+<text x="89" y="163.9" font-size="14" fill="#2b2724" text-anchor="middle">2, 3</text>
+<text x="135" y="163.9" font-size="14" fill="#2b2724" text-anchor="middle">3, 5</text>
+<text x="181" y="163.9" font-size="14" fill="#2b2724" text-anchor="middle">4, 8</text>
+<text x="252" y="163.9" font-size="14" fill="#2b2724" text-anchor="middle">1.885</text>
+<text x="330" y="163.9" font-size="14" fill="#2b2724" text-anchor="middle">0.592</text>
+<text x="43" y="215.9" font-size="14" fill="#2b2724" text-anchor="middle">1, 2</text>
+<text x="89" y="215.9" font-size="14" fill="#2b2724" text-anchor="middle">2, 3</text>
+<text x="135" y="215.9" font-size="14" fill="#2b2724" text-anchor="middle">3, 5</text>
+<text x="181" y="215.9" font-size="14" fill="#2b2724" text-anchor="middle">4, 8</text>
+<text x="252" y="215.9" font-size="14" fill="#2b2724" text-anchor="middle">1.905</text>
+<text x="330" y="215.9" font-size="14" fill="#2b2724" text-anchor="middle">0.510</text>
+<text x="43" y="267.9" font-size="14" fill="#2b2724" text-anchor="middle">1, 2</text>
+<text x="89" y="267.9" font-size="14" fill="#2b2724" text-anchor="middle">2, 3</text>
+<text x="135" y="267.9" font-size="14" fill="#2b2724" text-anchor="middle">3, 5</text>
+<text x="181" y="267.9" font-size="14" fill="#2b2724" text-anchor="middle">4, 8</text>
+<text x="252" y="267.9" font-size="14" fill="#2b2724" text-anchor="middle">1.643</text>
+<text x="330" y="267.9" font-size="14" fill="#2b2724" text-anchor="middle">2.041</text>
+<text x="50" y="325.6" font-size="13" fill="#2b2724">held out; the others give the slope</text>
+<text x="410" y="24.9" font-size="14" fill="#2b2724" font-weight="bold">(b) ROC curve of ten scored examples</text>
+<text x="450" y="349.2" font-size="12" fill="#2b2724" text-anchor="middle">0</text>
+<text x="502" y="349.2" font-size="12" fill="#2b2724" text-anchor="middle">0.2</text>
+<text x="554" y="349.2" font-size="12" fill="#2b2724" text-anchor="middle">0.4</text>
+<text x="606" y="349.2" font-size="12" fill="#2b2724" text-anchor="middle">0.6</text>
+<text x="658" y="349.2" font-size="12" fill="#2b2724" text-anchor="middle">0.8</text>
+<text x="710" y="349.2" font-size="12" fill="#2b2724" text-anchor="middle">1</text>
+<text x="441" y="334.2" font-size="12" fill="#2b2724" text-anchor="end">0</text>
+<text x="441" y="282.2" font-size="12" fill="#2b2724" text-anchor="end">0.2</text>
+<text x="441" y="230.2" font-size="12" fill="#2b2724" text-anchor="end">0.4</text>
+<text x="441" y="178.2" font-size="12" fill="#2b2724" text-anchor="end">0.6</text>
+<text x="441" y="126.2" font-size="12" fill="#2b2724" text-anchor="end">0.8</text>
+<text x="441" y="74.2" font-size="12" fill="#2b2724" text-anchor="end">1</text>
+<text x="580" y="368.6" font-size="13" fill="#2b2724" text-anchor="middle">false positive rate</text>
+<text x="450" y="60.5" font-size="13" fill="#2b2724">true positive rate</text>
+<text x="512.4" y="144.8" font-size="13" fill="#8C3B2E">threshold 0.5</text>
+<text x="606" y="225.4" font-size="13" fill="#8a837c">random scores</text>
+<text x="567" y="295.6" font-size="13" fill="#2F5D7C">area under curve = 0.80</text>
+</svg>

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 372" width="720" height="372" font-family="sans-serif">
+<path d="M14 190 L42 190" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M49.2 175.6 C34.8 143.2 85.2 143.2 70.8 175.6" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M78 190 Q112.5 190 147 190" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M183 190 Q217.5 190 252 190" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M355 190 L387 190" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M435.6 171.1 Q475 135 514.4 98.9" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M398.2 167.6 C375.8 117.2 454.2 117.2 431.8 167.6" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M555.2 99.4 Q592.5 135 629.8 170.6" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M541 107.4 Q559 190 541 272.6" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M529 272.6 Q511 190 529 107.4" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M514.4 281.1 Q475 245 435.6 208.9" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M633.2 167.6 C610.8 117.2 689.2 117.2 666.8 167.6" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M629.8 209.4 Q592.5 245 555.2 280.6" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M42 190 L33.7 186.5 L33.7 193.5 Z" fill="#2b2724"/>
+<path d="M70.8 175.6 L77.4 169.5 L71 166.6 Z" fill="#2b2724"/>
+<path d="M147 190 L138.7 186.5 L138.7 193.5 Z" fill="#2b2724"/>
+<path d="M252 190 L243.7 186.5 L243.7 193.5 Z" fill="#2b2724"/>
+<circle cx="60" cy="190" r="18" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="165" cy="190" r="18" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="270" cy="190" r="18" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="270" cy="190" r="14" fill="none" stroke="#2b2724"/>
+<path d="M387 190 L378.7 186.5 L378.7 193.5 Z" fill="#2b2724"/>
+<path d="M514.4 98.9 L505.9 101.9 L510.6 107.1 Z" fill="#2b2724"/>
+<path d="M431.8 167.6 L438.4 161.5 L432 158.6 Z" fill="#2b2724"/>
+<path d="M629.8 170.6 L626.2 162.4 L621.4 167.4 Z" fill="#2b2724"/>
+<path d="M541 272.6 L546.2 265.3 L539.3 263.8 Z" fill="#2b2724"/>
+<path d="M529 107.4 L523.8 114.7 L530.7 116.2 Z" fill="#2b2724"/>
+<path d="M435.6 208.9 L439.4 217.1 L444.1 211.9 Z" fill="#2b2724"/>
+<path d="M666.8 167.6 L673.4 161.5 L667 158.6 Z" fill="#2b2724"/>
+<path d="M555.2 280.6 L563.6 277.4 L558.8 272.4 Z" fill="#2b2724"/>
+<circle cx="415" cy="190" r="28" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="535" cy="80" r="28" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="650" cy="190" r="28" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="650" cy="190" r="24" fill="none" stroke="#2b2724"/>
+<circle cx="535" cy="300" r="28" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="535" cy="300" r="24" fill="none" stroke="#2b2724"/>
+<text x="20" y="24.9" font-size="14" fill="#2b2724" font-weight="bold">(a) NFA with 3 states</text>
+<text x="60" y="145.5" font-size="13" fill="#2b2724" text-anchor="middle">a, b</text>
+<text x="112.5" y="180.6" font-size="13" fill="#2b2724" text-anchor="middle">a</text>
+<text x="217.5" y="180.6" font-size="13" fill="#2b2724" text-anchor="middle">a, b</text>
+<text x="60" y="194.9" font-size="14" fill="#2b2724" text-anchor="middle">0</text>
+<text x="165" y="194.9" font-size="14" fill="#2b2724" text-anchor="middle">1</text>
+<text x="270" y="194.9" font-size="14" fill="#2b2724" text-anchor="middle">2</text>
+<text x="20" y="256.6" font-size="13" fill="#2b2724">On a, state 0 may stay</text>
+<text x="20" y="274.6" font-size="13" fill="#2b2724">or move to 1: a guess.</text>
+<text x="350" y="24.9" font-size="14" fill="#2b2724" font-weight="bold">(b) DFA of the reachable sets</text>
+<text x="465.5" y="129.2" font-size="13" fill="#2b2724" text-anchor="middle">a</text>
+<text x="415" y="124" font-size="13" fill="#2b2724" text-anchor="middle">b</text>
+<text x="602.2" y="129.4" font-size="13" fill="#2b2724" text-anchor="middle">a</text>
+<text x="561" y="194.6" font-size="13" fill="#2b2724" text-anchor="middle">b</text>
+<text x="509" y="194.6" font-size="13" fill="#2b2724" text-anchor="middle">a</text>
+<text x="465.5" y="259.9" font-size="13" fill="#2b2724" text-anchor="middle">b</text>
+<text x="650" y="124" font-size="13" fill="#2b2724" text-anchor="middle">a</text>
+<text x="602.2" y="259.7" font-size="13" fill="#2b2724" text-anchor="middle">b</text>
+<text x="415" y="194.2" font-size="12" fill="#2b2724" text-anchor="middle">{0}</text>
+<text x="535" y="84.2" font-size="12" fill="#2b2724" text-anchor="middle">{0,1}</text>
+<text x="650" y="194.2" font-size="12" fill="#2b2724" text-anchor="middle">{0,1,2}</text>
+<text x="535" y="304.2" font-size="12" fill="#2b2724" text-anchor="middle">{0,2}</text>
+<text x="535" y="360.6" font-size="13" fill="#2b2724" text-anchor="middle">double ring: contains state 2, accepting</text>
+</svg>

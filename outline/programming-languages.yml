@@ -32,6 +32,34 @@ sections:
         title: "Garbage collection"
         summary: "Reclaiming memory that a program can no longer reach, by reference counting or by tracing."
         prerequisites: [operating-systems/memory-and-storage/memory-allocation, algorithms-and-data-structures/graph-algorithms/depth-first-search]
+      - id: programming-languages/language-concepts/higher-order-functions
+        title: "Higher-order functions"
+        summary: "Functions that take or return functions, such as map, filter and fold."
+        prerequisites: [programming-languages/language-concepts/scope-and-binding]
+      - id: programming-languages/language-concepts/algebraic-data-types-and-pattern-matching
+        title: "Algebraic data types and pattern matching"
+        summary: "Types built from choices and combinations, taken apart by cases the compiler can check."
+        prerequisites: [programming-languages/language-concepts/type-systems, algorithms-and-data-structures/foundations/recursion]
+      - id: programming-languages/language-concepts/exceptions-and-error-handling
+        title: "Exceptions and error handling"
+        summary: "Reporting failures by unwinding the stack or by returning them as values."
+        prerequisites: [programming-languages/language-concepts/scope-and-binding, programming-languages/language-concepts/type-systems]
+      - id: programming-languages/language-concepts/coroutines-and-generators
+        title: "Coroutines and generators"
+        summary: "Functions that pause and resume, for lazy sequences and cooperative tasks."
+        prerequisites: [programming-languages/language-concepts/scope-and-binding, operating-systems/concurrency/event-driven-programming]
+      - id: programming-languages/language-concepts/logic-programming
+        title: "Logic programming"
+        summary: "Programs as facts and rules, run by unification and search."
+        prerequisites: [discrete-mathematics/logic-and-proof/predicate-logic, programming-languages/language-concepts/type-inference, algorithms-and-data-structures/design-techniques/backtracking-and-branch-and-bound]
+      - id: programming-languages/language-concepts/propositions-as-types
+        title: "Propositions as types"
+        summary: "Proofs correspond to programs and statements to types, the basis of proof assistants."
+        prerequisites: [discrete-mathematics/logic-and-proof/natural-deduction, theory-of-computation/computability/lambda-calculus, programming-languages/language-concepts/type-systems]
+      - id: programming-languages/language-concepts/ownership-and-memory-safety
+        title: "Ownership and memory safety"
+        summary: "The errors that manual memory allows, and how ownership and borrowing exclude them at compile time."
+        prerequisites: [programming-languages/language-concepts/garbage-collection, programming-languages/language-concepts/type-systems]
   - id: programming-languages/compilers
     title: "Compilers"
     pages:
@@ -59,3 +87,11 @@ sections:
         title: "Operational semantics and Hoare logic"
         summary: "Defining exactly what a program does with inference rules, and proving properties of it."
         prerequisites: [algorithms-and-data-structures/foundations/loop-invariants-and-correctness, discrete-mathematics/logic-and-proof/predicate-logic, programming-languages/language-concepts/programming-paradigms]
+      - id: programming-languages/compilers/linking-and-loading
+        title: "Linking and loading"
+        summary: "Joining separately compiled pieces into one program and placing it in memory."
+        prerequisites: [programming-languages/compilers/compilers-and-interpreters, operating-systems/memory-and-storage/virtual-memory-and-paging]
+      - id: programming-languages/compilers/just-in-time-compilation
+        title: "Just-in-time compilation"
+        summary: "Compiling the busy parts of a program while it runs, with guesses that may be undone."
+        prerequisites: [programming-languages/compilers/code-optimisation]

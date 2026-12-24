@@ -101,6 +101,15 @@ Medicine pages explain how the body, disease and drugs work. They are not medica
 - **Codes and standards:** explain the principle and name the standard if useful. Do not present a page as a design rule: values from codes are examples and vary by country and edition.
 - **Safety:** explain how hazards arise and how protection works. No instructions for working on live circuits or for making weapons.
 
+## Biology
+
+- **Names of organisms:** the scientific name in italics, genus with a capital, in full at first mention (*Drosophila melanogaster*, then *D. melanogaster*), with the common name when there is one. Groups above the genus are not in italics.
+- **Genes and proteins:** gene symbols in italics (*bicoid*), proteins upright (Bicoid). Alleles in formulas as `$A$`, `$a$`, with frequencies $p$ and $q$.
+- **Ages:** `Ma` and `Ga` for dates in millions and billions of years before present, `Myr` for durations.
+- **Evolution:** no goals and no ladder: living species are not "more evolved" than one another, and traits do not arise "in order to" do something.
+- **Uncertainty:** where biologists disagree (origin of life, branches of the tree, causes of extinctions) the page says so and gives the main positions.
+- **Safety:** principles and mechanisms only, no laboratory protocols.
+
 ## Figures
 
 - Generated from code in `figures/` (see `figures/README.md`), never hand-drawn or downloaded from the web. One exception: Medicine pages may use an image from an open source, under the rules in [figures/README.md](figures/README.md#images-from-open-sources-medicine).
