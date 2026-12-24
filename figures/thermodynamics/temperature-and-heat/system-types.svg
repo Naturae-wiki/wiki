@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 250" width="660" height="250" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724" stroke-linejoin="round">
+<g fill="none">
+<rect x="58" y="78" width="104" height="90" stroke="#2b2724" stroke-dasharray="5 4"/>
+<path d="M14 102H88M21 98L14 102l7 4M81 98L88 102l-7 4" stroke="#2F5D7C" stroke-width="2"/>
+<path d="M206 144H132M199 140L206 144l-7 4M139 140L132 144l7 4" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="6 3"/>
+<rect x="278" y="78" width="104" height="90" stroke="#2b2724" stroke-width="2"/>
+<path d="M234 102H272M265 98L272 102l-7 4" stroke="#2F5D7C" stroke-width="2"/><path d="M245 95l10 14m0 -14l-10 14" stroke="#2b2724" stroke-width="2"/>
+<path d="M426 144H352M419 140L426 144l-7 4M359 140L352 144l7 4" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="6 3"/>
+<rect x="498" y="78" width="104" height="90" stroke="#2b2724" stroke-width="2"/>
+<rect x="492" y="72" width="116" height="102" stroke="#2b2724" stroke-width="2"/>
+<path d="M448 102H486M479 98L486 102l-7 4" stroke="#2F5D7C" stroke-width="2"/><path d="M459 95l10 14m0 -14l-10 14" stroke="#2b2724" stroke-width="2"/>
+<path d="M652 144H614M621 140L614 144l7 4" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="6 3"/><path d="M631 137l10 14m0 -14l-10 14" stroke="#2b2724" stroke-width="2"/>
+<path d="M150 228h34" stroke="#2F5D7C" stroke-width="2"/>
+<path d="M330 228h34" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="6 3"/>
+</g>
+<g text-anchor="middle">
+<text x="110" y="22" font-size="14" font-weight="bold">open system</text>
+<text x="110" y="42" font-size="11">no wall</text>
+<text x="110" y="127">system</text>
+<text x="110" y="198">lets through: matter and energy</text>
+<text x="330" y="22" font-size="14" font-weight="bold">closed system</text>
+<text x="330" y="42" font-size="11">impermeable, diathermal wall</text>
+<text x="330" y="127">system</text>
+<text x="330" y="198">lets through: energy</text>
+<text x="550" y="22" font-size="14" font-weight="bold">isolated system</text>
+<text x="550" y="42" font-size="11">impermeable, adiabatic, rigid wall</text>
+<text x="550" y="127">system</text>
+<text x="550" y="198">lets through: nothing</text>
+</g>
+<text x="190" y="232">matter</text>
+<text x="370" y="232">energy (heat and work)</text>
+</svg>
