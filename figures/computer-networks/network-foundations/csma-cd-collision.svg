@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 415" width="760" height="415" font-family="sans-serif">
+<path d="M230.0 70.0 L500.0 214.0 L230.0 358.0 Z" fill="#d5e1ea"/>
+<path d="M530.0 198.0 L500.0 214.0 L530.0 230.0 Z" fill="#f0e3cc"/>
+<path d="M500.0 214.0 L530.0 230.0 L530.0 390.0 L230.0 390.0 L230.0 358.0 Z" fill="#ecd9d4"/>
+<path d="M230 70 L530 230.0" stroke="#2F5D7C" stroke-width="2.5"/>
+<path d="M530 198.0 L230 358.0" stroke="#8C3B2E" stroke-width="2.5"/>
+<path d="M230 58 L230 390.0" stroke="#2b2724" stroke-width="2"/>
+<path d="M530 58 L530 390.0" stroke="#2b2724" stroke-width="2"/>
+<text x="230" y="28.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">station A</text>
+<text x="530" y="28.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">station B</text>
+<text x="230" y="48.2" font-size="12" fill="#2b2724" text-anchor="middle">0 m</text>
+<text x="530" y="48.2" font-size="12" fill="#2b2724" text-anchor="middle">1000 m</text>
+<text x="216" y="74.5" font-size="13" fill="#2b2724" text-anchor="end">0 µs: A starts</text>
+<text x="544" y="197.6" font-size="13" fill="#2b2724">4 µs: B hears nothing, starts</text>
+<text x="544" y="239.6" font-size="13" fill="#2b2724">5 µs: B detects collision</text>
+<text x="216" y="362.6" font-size="13" fill="#2b2724" text-anchor="end">9 µs: A detects collision</text>
+<text x="296" y="189.8" font-size="13" fill="#2b2724" text-anchor="middle">signal of A only</text>
+<text x="410" y="336.9" font-size="13" fill="#2b2724" text-anchor="middle">both signals overlap</text>
+<text x="416" y="113" font-size="13" fill="#2b2724" text-anchor="middle">cable silent</text>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 726 300" width="726" height="300" font-family="sans-serif">
+<path d="M130 32 L130 272" fill="none" stroke="#c9c3bb" stroke-width="1" stroke-dasharray="3 4"/>
+<path d="M194 32 L194 272" fill="none" stroke="#c9c3bb" stroke-width="1" stroke-dasharray="3 4"/>
+<path d="M258 32 L258 272" fill="none" stroke="#c9c3bb" stroke-width="1" stroke-dasharray="3 4"/>
+<path d="M322 32 L322 272" fill="none" stroke="#c9c3bb" stroke-width="1" stroke-dasharray="3 4"/>
+<path d="M386 32 L386 272" fill="none" stroke="#c9c3bb" stroke-width="1" stroke-dasharray="3 4"/>
+<path d="M450 32 L450 272" fill="none" stroke="#c9c3bb" stroke-width="1" stroke-dasharray="3 4"/>
+<path d="M514 32 L514 272" fill="none" stroke="#c9c3bb" stroke-width="1" stroke-dasharray="3 4"/>
+<path d="M578 32 L578 272" fill="none" stroke="#c9c3bb" stroke-width="1" stroke-dasharray="3 4"/>
+<path d="M642 32 L642 272" fill="none" stroke="#c9c3bb" stroke-width="1" stroke-dasharray="3 4"/>
+<path d="M706 32 L706 272" fill="none" stroke="#c9c3bb" stroke-width="1" stroke-dasharray="3 4"/>
+<path d="M130 38 L162 38 L162 62 L194 62 L194 38 L226 38 L226 62 L258 62 L258 38 L290 38 L290 62 L322 62 L322 38 L354 38 L354 62 L386 62 L386 38 L418 38 L418 62 L450 62 L450 38 L482 38 L482 62 L514 62 L514 38 L546 38 L546 62 L578 62 L578 38 L610 38 L610 62 L642 62 L642 38 L674 38 L674 62 L706 62" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M130 88 L194 88 L194 112 L258 112 L258 88 L322 88 L322 112 L386 112 L386 88 L450 88 L450 88 L514 88 L514 112 L578 112 L578 88 L642 88 L642 112 L706 112" fill="none" stroke="#2b2724" stroke-width="2"/>
+<path d="M130 212 L194 212 L194 212 L258 212 L258 212 L322 212 L322 188 L386 188 L386 212 L450 212 L450 188 L514 188 L514 212 L578 212 L578 212 L642 212 L642 188 L706 188" fill="none" stroke="#5B7F3A" stroke-width="2"/>
+<path d="M130 262 L194 262 L194 262 L258 262 L258 238 L322 238 L322 262 L386 262 L386 238 L450 238 L450 262 L514 262 L514 262 L578 262 L578 238 L642 238 L642 262 L706 262" fill="none" stroke="#8C3B2E" stroke-width="2"/>
+<rect x="132" y="137" width="60" height="26" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="196" y="137" width="60" height="26" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="260" y="137" width="60" height="26" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="324" y="137" width="60" height="26" fill="#dfe8d5" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="388" y="137" width="60" height="26" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="452" y="137" width="60" height="26" fill="#dfe8d5" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="516" y="137" width="60" height="26" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="580" y="137" width="60" height="26" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="644" y="137" width="60" height="26" fill="#dfe8d5" stroke="#2b2724" stroke-width="1.5"/>
+<text x="116" y="54.5" font-size="13" fill="#2b2724" text-anchor="end">clock</text>
+<text x="116" y="104.5" font-size="13" fill="#2b2724" text-anchor="end">input x</text>
+<text x="116" y="154.6" font-size="13" fill="#2b2724" text-anchor="end">Moore state</text>
+<text x="116" y="204.6" font-size="13" fill="#2b2724" text-anchor="end">Moore z</text>
+<text x="116" y="254.6" font-size="13" fill="#2b2724" text-anchor="end">Mealy z</text>
+<text x="162" y="104.5" font-size="13" fill="#2b2724" text-anchor="middle">1</text>
+<text x="162" y="154.6" font-size="13" fill="#2b2724" text-anchor="middle">S0</text>
+<text x="162" y="22.2" font-size="12" fill="#2b2724" text-anchor="middle">1</text>
+<text x="226" y="101.5" font-size="13" fill="#2b2724" text-anchor="middle">0</text>
+<text x="226" y="154.6" font-size="13" fill="#2b2724" text-anchor="middle">S1</text>
+<text x="226" y="22.2" font-size="12" fill="#2b2724" text-anchor="middle">2</text>
+<text x="290" y="104.5" font-size="13" fill="#2b2724" text-anchor="middle">1</text>
+<text x="290" y="154.6" font-size="13" fill="#2b2724" text-anchor="middle">S2</text>
+<text x="290" y="22.2" font-size="12" fill="#2b2724" text-anchor="middle">3</text>
+<text x="354" y="101.5" font-size="13" fill="#2b2724" text-anchor="middle">0</text>
+<text x="354" y="154.6" font-size="13" fill="#2b2724" text-anchor="middle">S3</text>
+<text x="354" y="22.2" font-size="12" fill="#2b2724" text-anchor="middle">4</text>
+<text x="418" y="104.5" font-size="13" fill="#2b2724" text-anchor="middle">1</text>
+<text x="418" y="154.6" font-size="13" fill="#2b2724" text-anchor="middle">S2</text>
+<text x="418" y="22.2" font-size="12" fill="#2b2724" text-anchor="middle">5</text>
+<text x="482" y="104.5" font-size="13" fill="#2b2724" text-anchor="middle">1</text>
+<text x="482" y="154.6" font-size="13" fill="#2b2724" text-anchor="middle">S3</text>
+<text x="482" y="22.2" font-size="12" fill="#2b2724" text-anchor="middle">6</text>
+<text x="546" y="101.5" font-size="13" fill="#2b2724" text-anchor="middle">0</text>
+<text x="546" y="154.6" font-size="13" fill="#2b2724" text-anchor="middle">S1</text>
+<text x="546" y="22.2" font-size="12" fill="#2b2724" text-anchor="middle">7</text>
+<text x="610" y="104.5" font-size="13" fill="#2b2724" text-anchor="middle">1</text>
+<text x="610" y="154.6" font-size="13" fill="#2b2724" text-anchor="middle">S2</text>
+<text x="610" y="22.2" font-size="12" fill="#2b2724" text-anchor="middle">8</text>
+<text x="674" y="101.5" font-size="13" fill="#2b2724" text-anchor="middle">0</text>
+<text x="674" y="154.6" font-size="13" fill="#2b2724" text-anchor="middle">S3</text>
+<text x="674" y="22.2" font-size="12" fill="#2b2724" text-anchor="middle">9</text>
+<text x="116" y="22.2" font-size="12" fill="#2b2724" text-anchor="end">cycle</text>
+</svg>

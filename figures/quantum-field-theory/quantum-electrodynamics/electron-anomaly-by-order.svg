@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" width="680" height="300" font-family="DejaVu Sans, Verdana, sans-serif" fill="#2b2724">
+<g fill="none" stroke-width="2" stroke-linejoin="round">
+<path d="M140.0 42.0Q131.0 47.4 140.0 52.8Q149.0 58.2 140.0 63.6Q131.0 69.0 140.0 74.4Q149.0 79.8 140.0 85.2Q131.0 90.6 140.0 96.0" stroke="#8C3B2E"/>
+<path d="M28.0 214.0L72.0 168.0" stroke="#2F5D7C"/><path d="M49.8 197.7L52.8 188.1L43.3 191.5z" fill="#2F5D7C" stroke="none"/>
+<path d="M72.0 168.0L140.0 96.0" stroke="#2F5D7C"/><path d="M105.8 138.7L108.7 129.1L99.3 132.5z" fill="#2F5D7C" stroke="none"/>
+<path d="M140.0 96.0L208.0 168.0" stroke="#2F5D7C"/><path d="M167.3 131.5L176.7 134.9L173.8 125.3z" fill="#2F5D7C" stroke="none"/>
+<path d="M208.0 168.0L252.0 214.0" stroke="#2F5D7C"/><path d="M223.3 190.5L232.8 193.9L229.8 184.3z" fill="#2F5D7C" stroke="none"/>
+<path d="M72.0 168.0Q77.2 177.0 82.5 168.0Q87.7 159.0 92.9 168.0Q98.2 177.0 103.4 168.0Q108.6 159.0 113.8 168.0Q119.1 177.0 124.3 168.0Q129.5 159.0 134.8 168.0Q140.0 177.0 145.2 168.0Q150.5 159.0 155.7 168.0Q160.9 177.0 166.2 168.0Q171.4 159.0 176.6 168.0Q181.8 177.0 187.1 168.0Q192.3 159.0 197.5 168.0Q202.8 177.0 208.0 168.0" stroke="#8C3B2E"/>
+<circle cx="140" cy="96" r="4" fill="#2b2724" stroke="none"/>
+<circle cx="72" cy="168" r="4" fill="#2b2724" stroke="none"/>
+<circle cx="208" cy="168" r="4" fill="#2b2724" stroke="none"/>
+<path d="M390 45V235H660" stroke="#2b2724" stroke-width="1"/>
+<path d="M390 213.9h-5" stroke="#2b2724" stroke-width="1"/>
+<path d="M390 171.7h-5" stroke="#2b2724" stroke-width="1"/>
+<path d="M390 129.4h-5" stroke="#2b2724" stroke-width="1"/>
+<path d="M390 87.2h-5" stroke="#2b2724" stroke-width="1"/>
+<path d="M390 45.0h-5" stroke="#2b2724" stroke-width="1"/>
+<rect x="406" y="64.8" width="40" height="170.2" fill="#fff" stroke="#2F5D7C"/>
+<rect x="470" y="124.3" width="40" height="110.7" fill="#2F5D7C" stroke="#2F5D7C"/>
+<rect x="534" y="168.1" width="40" height="66.9" fill="#fff" stroke="#2F5D7C"/>
+<rect x="598" y="220.1" width="40" height="14.9" fill="#2F5D7C" stroke="#2F5D7C"/>
+</g>
+<text x="154.0" y="68.0" text-anchor="start" font-size="12">q = p′ − p</text>
+<text x="36.0" y="184.0" text-anchor="end" font-size="12">p</text>
+<text x="244.0" y="184.0" text-anchor="start" font-size="12">p′</text>
+<text x="96.0" y="122.0" text-anchor="end" font-size="12">k (x)</text>
+<text x="184.0" y="122.0" text-anchor="start" font-size="12">k′ = k + q (y)</text>
+<text x="140.0" y="194.0" text-anchor="middle" font-size="12">p − k (z)</text>
+<text x="140.0" y="24.0" text-anchor="middle" font-size="12">One-loop vertex</text>
+<text x="382.0" y="217.9" text-anchor="end" font-size="12">10⁻¹⁰</text>
+<text x="382.0" y="175.7" text-anchor="end" font-size="12">10⁻⁸</text>
+<text x="382.0" y="133.4" text-anchor="end" font-size="12">10⁻⁶</text>
+<text x="382.0" y="91.2" text-anchor="end" font-size="12">10⁻⁴</text>
+<text x="382.0" y="49.0" text-anchor="end" font-size="12">10⁻²</text>
+<text x="426.0" y="57.8" text-anchor="middle" font-size="11">1.2·10⁻³</text>
+<text x="426.0" y="253.0" text-anchor="middle" font-size="12">0</text>
+<text x="490.0" y="117.3" text-anchor="middle" font-size="11">1.8·10⁻⁶</text>
+<text x="490.0" y="253.0" text-anchor="middle" font-size="12">1</text>
+<text x="554.0" y="161.1" text-anchor="middle" font-size="11">1.5·10⁻⁸</text>
+<text x="554.0" y="253.0" text-anchor="middle" font-size="12">2</text>
+<text x="618.0" y="213.1" text-anchor="middle" font-size="11">5.1·10⁻¹¹</text>
+<text x="618.0" y="253.0" text-anchor="middle" font-size="12">3</text>
+<text x="350.0" y="24.0" text-anchor="start" font-size="12">|measured a − series up to n loops|</text>
+<text x="525.0" y="275.0" text-anchor="middle" font-size="12">n (n = 0: Dirac, a = 0)</text>
+</svg>

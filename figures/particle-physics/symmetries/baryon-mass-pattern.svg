@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 350" width="640" height="350" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<path d="M60 26V300H620" fill="none" stroke="#2b2724"/>
+<path d="M60 284.8h-4" stroke="#2b2724"/><text x="52" y="288.8" text-anchor="end" font-size="11">900</text>
+<path d="M60 254.3h-4" stroke="#2b2724"/><text x="52" y="258.3" text-anchor="end" font-size="11">1000</text>
+<path d="M60 223.9h-4" stroke="#2b2724"/><text x="52" y="227.9" text-anchor="end" font-size="11">1100</text>
+<path d="M60 193.4h-4" stroke="#2b2724"/><text x="52" y="197.4" text-anchor="end" font-size="11">1200</text>
+<path d="M60 163.0h-4" stroke="#2b2724"/><text x="52" y="167.0" text-anchor="end" font-size="11">1300</text>
+<path d="M60 132.6h-4" stroke="#2b2724"/><text x="52" y="136.6" text-anchor="end" font-size="11">1400</text>
+<path d="M60 102.1h-4" stroke="#2b2724"/><text x="52" y="106.1" text-anchor="end" font-size="11">1500</text>
+<path d="M60 71.7h-4" stroke="#2b2724"/><text x="52" y="75.7" text-anchor="end" font-size="11">1600</text>
+<path d="M60 41.2h-4" stroke="#2b2724"/><text x="52" y="45.2" text-anchor="end" font-size="11">1700</text>
+<path d="M120 300v4" stroke="#2b2724"/><text x="120" y="318" text-anchor="middle">1</text>
+<path d="M260 300v4" stroke="#2b2724"/><text x="260" y="318" text-anchor="middle">0</text>
+<path d="M400 300v4" stroke="#2b2724"/><text x="400" y="318" text-anchor="middle">−1</text>
+<path d="M540 300v4" stroke="#2b2724"/><text x="540" y="318" text-anchor="middle">−2</text>
+<text x="330.0" y="340" text-anchor="middle">hypercharge <tspan font-style="italic">Y</tspan></text>
+<text transform="translate(13 163) rotate(-90)" text-anchor="middle">mass (MeV)</text>
+<path d="M120 183.7L540 46.2" stroke="#8C3B2E" stroke-width="1.5" stroke-dasharray="6 4"/>
+<circle cx="120" cy="183.7" r="5" fill="#8C3B2E"/>
+<text x="120" y="205.7" text-anchor="middle" fill="#8C3B2E">Δ 1232</text>
+<circle cx="260" cy="137.1" r="5" fill="#8C3B2E"/>
+<text x="260" y="159.1" text-anchor="middle" fill="#8C3B2E">Σ* 1385</text>
+<circle cx="400" cy="92.1" r="5" fill="#8C3B2E"/>
+<text x="400" y="114.1" text-anchor="middle" fill="#8C3B2E">Ξ* 1533</text>
+<circle cx="540" cy="49.7" r="5" fill="#8C3B2E"/>
+<text x="540" y="73.7" text-anchor="middle" fill="#8C3B2E">Ω⁻ 1672</text>
+<text x="449.0" y="44.3" text-anchor="end" fill="#8C3B2E">equal spacing gives Ω⁻ at 1684</text>
+<path d="M94 272.0h52" stroke="#2F5D7C" stroke-width="2"/>
+<rect x="115.5" y="268.4" width="9" height="9" fill="#2F5D7C"/>
+<text x="152" y="276.9" fill="#2F5D7C">N 939</text>
+<path d="M234 220.4h52" stroke="#2F5D7C" stroke-width="2"/>
+<rect x="255.5" y="214.5" width="9" height="9" fill="#2F5D7C"/>
+<text x="292" y="223.0" fill="#2F5D7C">Λ 1116</text>
+<path d="M234 196.0h52" stroke="#2F5D7C" stroke-width="2"/>
+<rect x="255.5" y="191.1" width="9" height="9" fill="#2F5D7C"/>
+<text x="292" y="199.6" fill="#2F5D7C">Σ 1193</text>
+<path d="M374 156.6h52" stroke="#2F5D7C" stroke-width="2"/>
+<rect x="395.5" y="153.0" width="9" height="9" fill="#2F5D7C"/>
+<text x="432" y="161.5" fill="#2F5D7C">Ξ 1318</text>
+<circle cx="380" cy="258" r="5" fill="#8C3B2E"/><text x="394" y="262">decuplet, spin 3/2, measured</text>
+<rect x="375.5" y="235.5" width="9" height="9" fill="#2F5D7C"/><text x="394" y="244">octet, spin 1/2, measured</text>
+<path d="M368 276h22" stroke="#2F5D7C" stroke-width="2"/><text x="394" y="280">octet mass formula, fitted</text>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 430" width="620" height="430" font-family="sans-serif">
+<path d="M60 39 L60 380 L500 380" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M60 380 L60 385" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M170 380 L170 385" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M280 380 L280 385" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M390 380 L390 385" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M500 380 L500 385" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M55 380 L60 380" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M55 270 L60 270" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M55 160 L60 160" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M55 50 L60 50" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M64.4 409.7 L495.6 86.3" fill="none" stroke="#8a837c" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M71 336 L104 380" fill="none" stroke="#B07A2A" stroke-width="2"/>
+<path d="M225 358 L192 314" fill="none" stroke="#B07A2A" stroke-width="2"/>
+<path d="M401 226 L368 182" fill="none" stroke="#B07A2A" stroke-width="2"/>
+<path d="M423 72 L456 116" fill="none" stroke="#B07A2A" stroke-width="2"/>
+<path d="M280 248 L419.1 143.6" fill="none" stroke="#8C3B2E" stroke-width="3"/>
+<path d="M280 248 L247 204" fill="none" stroke="#2F5D7C" stroke-width="3"/>
+<path d="M384 350 L404 350" fill="none" stroke="#B07A2A" stroke-width="2"/>
+<rect x="100" y="376" width="8" height="8" fill="#ffffff" stroke="#B07A2A" stroke-width="2"/>
+<circle cx="71" cy="336" r="5" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="188" y="310" width="8" height="8" fill="#ffffff" stroke="#B07A2A" stroke-width="2"/>
+<circle cx="225" cy="358" r="5" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="280" cy="248" r="5" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="364" y="178" width="8" height="8" fill="#ffffff" stroke="#B07A2A" stroke-width="2"/>
+<circle cx="401" cy="226" r="5" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="452" y="112" width="8" height="8" fill="#ffffff" stroke="#B07A2A" stroke-width="2"/>
+<circle cx="423" cy="72" r="5" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M419.1 143.6 L410.4 145.8 L414.6 151.4 Z" fill="#8C3B2E"/>
+<path d="M247 204 L249.2 212.7 L254.8 208.5 Z" fill="#2F5D7C"/>
+<circle cx="395" cy="300" r="5" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="391" y="321" width="8" height="8" fill="none" stroke="#B07A2A" stroke-width="2"/>
+<text x="60" y="399.2" font-size="12" fill="#2b2724" text-anchor="middle">0</text>
+<text x="170" y="399.2" font-size="12" fill="#2b2724" text-anchor="middle">10</text>
+<text x="280" y="399.2" font-size="12" fill="#2b2724" text-anchor="middle">20</text>
+<text x="390" y="399.2" font-size="12" fill="#2b2724" text-anchor="middle">30</text>
+<text x="500" y="399.2" font-size="12" fill="#2b2724" text-anchor="middle">40</text>
+<text x="51" y="384.2" font-size="12" fill="#2b2724" text-anchor="end">0</text>
+<text x="51" y="274.2" font-size="12" fill="#2b2724" text-anchor="end">10</text>
+<text x="51" y="164.2" font-size="12" fill="#2b2724" text-anchor="end">20</text>
+<text x="51" y="54.2" font-size="12" fill="#2b2724" text-anchor="end">30</text>
+<text x="280" y="418.6" font-size="13" fill="#2b2724" text-anchor="middle">first variable</text>
+<text x="60" y="29.6" font-size="13" fill="#2b2724">second variable</text>
+<text x="423.1" y="125.2" font-size="16" fill="#8C3B2E" text-anchor="middle" font-weight="bold">v₁</text>
+<text x="233" y="199.6" font-size="16" fill="#2F5D7C" text-anchor="middle" font-weight="bold">v₂</text>
+<text x="292" y="272.6" font-size="13" fill="#2b2724">mean</text>
+<text x="410" y="304.6" font-size="13" fill="#2b2724">data point</text>
+<text x="410" y="329.6" font-size="13" fill="#2b2724">its projection on the first axis</text>
+<text x="410" y="354.6" font-size="13" fill="#2b2724">what the projection loses</text>
+</svg>

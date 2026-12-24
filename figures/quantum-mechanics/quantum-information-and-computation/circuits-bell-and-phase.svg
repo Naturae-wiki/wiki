@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" width="680" height="330" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724" stroke-linejoin="round">
+<text x="14.0" y="20.0" text-anchor="start" fill="#2F5D7C">Bell pair</text>
+<path d="M52 54H320M52 104H320M196 54V114" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="46.0" y="58.0" text-anchor="end" fill="#2b2724">|0&gt;</text>
+<text x="46.0" y="108.0" text-anchor="end" fill="#2b2724">|0&gt;</text>
+<rect x="96.0" y="40.0" width="28.0" height="28.0" fill="white" stroke="#2b2724"/>
+<text x="110.0" y="58.0" text-anchor="middle" fill="#2b2724">H</text>
+<circle cx="196.0" cy="54.0" r="4.5" fill="#2b2724" stroke="#2b2724"/>
+<circle cx="196.0" cy="104.0" r="10" fill="white" stroke="#2b2724"/>
+<path d="M186 104h20M196 94v20" fill="none" stroke="#2b2724" stroke-width="1"/>
+<rect x="272.0" y="40.0" width="36.0" height="28.0" fill="white" stroke="#2b2724"/>
+<path d="M279 61a11 11 0 0 1 22 0M290 61l7 -13" fill="none" stroke="#2b2724" stroke-width="1"/>
+<rect x="272.0" y="90.0" width="36.0" height="28.0" fill="white" stroke="#2b2724"/>
+<path d="M279 111a11 11 0 0 1 22 0M290 111l7 -13" fill="none" stroke="#2b2724" stroke-width="1"/>
+<path d="M74 36V122" fill="none" stroke="#8C3B2E" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="74.0" y="138.0" text-anchor="middle" fill="#8C3B2E">ψ<tspan dy="3" font-size="9">0</tspan><tspan dy="-3"> </tspan></text>
+<path d="M152 36V122" fill="none" stroke="#8C3B2E" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="152.0" y="138.0" text-anchor="middle" fill="#8C3B2E">ψ<tspan dy="3" font-size="9">1</tspan><tspan dy="-3"> </tspan></text>
+<path d="M240 36V122" fill="none" stroke="#8C3B2E" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="240.0" y="138.0" text-anchor="middle" fill="#8C3B2E">ψ<tspan dy="3" font-size="9">2</tspan><tspan dy="-3"> </tspan></text>
+<text x="14.0" y="184.0" text-anchor="start" fill="#2F5D7C">Reading a phase</text>
+<path d="M52 218H320M52 268H320M180 218V254" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="46.0" y="222.0" text-anchor="end" fill="#2b2724">|0&gt;</text>
+<text x="46.0" y="272.0" text-anchor="end" fill="#2b2724">|1&gt;</text>
+<rect x="96.0" y="204.0" width="28.0" height="28.0" fill="white" stroke="#2b2724"/>
+<text x="110.0" y="222.0" text-anchor="middle" fill="#2b2724">H</text>
+<circle cx="180.0" cy="218.0" r="4.5" fill="#2b2724" stroke="#2b2724"/>
+<rect x="159.0" y="254.0" width="42.0" height="28.0" fill="white" stroke="#2b2724"/>
+<text x="180.0" y="272.0" text-anchor="middle" fill="#2b2724">P(φ)</text>
+<rect x="226.0" y="204.0" width="28.0" height="28.0" fill="white" stroke="#2b2724"/>
+<text x="240.0" y="222.0" text-anchor="middle" fill="#2b2724">H</text>
+<rect x="272.0" y="204.0" width="36.0" height="28.0" fill="white" stroke="#2b2724"/>
+<path d="M279 225a11 11 0 0 1 22 0M290 225l7 -13" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="326.0" y="272.0" text-anchor="start" fill="#2b2724">|1&gt;</text>
+<text x="180.0" y="314.0" text-anchor="middle" fill="#2b2724">time runs from left to right</text>
+<path d="M420 40V268H660" fill="none" stroke="#2b2724" stroke-width="1"/>
+<path d="M420.0 268v4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="420.0" y="285.0" text-anchor="middle" fill="#2b2724">0</text>
+<path d="M480.0 268v4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="480.0" y="285.0" text-anchor="middle" fill="#2b2724">π/2</text>
+<path d="M540.0 268v4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="540.0" y="285.0" text-anchor="middle" fill="#2b2724">π</text>
+<path d="M600.0 268v4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="600.0" y="285.0" text-anchor="middle" fill="#2b2724">3π/2</text>
+<path d="M660.0 268v4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="660.0" y="285.0" text-anchor="middle" fill="#2b2724">2π</text>
+<path d="M420 268.0h-4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="413.0" y="272.0" text-anchor="end" fill="#2b2724">0</text>
+<path d="M420 154.0h-4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="413.0" y="158.0" text-anchor="end" fill="#2b2724">0.5</text>
+<path d="M420 40.0h-4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="413.0" y="44.0" text-anchor="end" fill="#2b2724">1</text>
+<path d="M420.0 40.0L425.0 41.0L430.0 43.9L435.0 48.7L440.0 55.3L445.0 63.6L450.0 73.4L455.0 84.6L460.0 97.0L465.0 110.4L470.0 124.5L475.0 139.1L480.0 154.0L485.0 168.9L490.0 183.5L495.0 197.6L500.0 211.0L505.0 223.4L510.0 234.6L515.0 244.4L520.0 252.7L525.0 259.3L530.0 264.1L535.0 267.0L540.0 268.0L545.0 267.0L550.0 264.1L555.0 259.3L560.0 252.7L565.0 244.4L570.0 234.6L575.0 223.4L580.0 211.0L585.0 197.6L590.0 183.5L595.0 168.9L600.0 154.0L605.0 139.1L610.0 124.5L615.0 110.4L620.0 97.0L625.0 84.6L630.0 73.4L635.0 63.6L640.0 55.3L645.0 48.7L650.0 43.9L655.0 41.0L660.0 40.0" fill="none" stroke="#2F5D7C" stroke-width="2"/>
+<path d="M420.0 268.0L425.0 267.0L430.0 264.1L435.0 259.3L440.0 252.7L445.0 244.4L450.0 234.6L455.0 223.4L460.0 211.0L465.0 197.6L470.0 183.5L475.0 168.9L480.0 154.0L485.0 139.1L490.0 124.5L495.0 110.4L500.0 97.0L505.0 84.6L510.0 73.4L515.0 63.6L520.0 55.3L525.0 48.7L530.0 43.9L535.0 41.0L540.0 40.0L545.0 41.0L550.0 43.9L555.0 48.7L560.0 55.3L565.0 63.6L570.0 73.4L575.0 84.6L580.0 97.0L585.0 110.4L590.0 124.5L595.0 139.1L600.0 154.0L605.0 168.9L610.0 183.5L615.0 197.6L620.0 211.0L625.0 223.4L630.0 234.6L635.0 244.4L640.0 252.7L645.0 259.3L650.0 264.1L655.0 267.0L660.0 268.0" fill="none" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="7 4"/>
+<path d="M450.0 73.4V234.6" fill="none" stroke="#2b2724" stroke-width="1" stroke-dasharray="1 4"/>
+<circle cx="450.0" cy="73.4" r="4.5" fill="#2F5D7C" stroke="#2F5D7C"/>
+<text x="460.0" y="69.4" text-anchor="start" fill="#2b2724">T</text>
+<path d="M480.0 154.0V154.0" fill="none" stroke="#2b2724" stroke-width="1" stroke-dasharray="1 4"/>
+<circle cx="480.0" cy="154.0" r="4.5" fill="#2F5D7C" stroke="#2F5D7C"/>
+<text x="492.0" y="158.0" text-anchor="start" fill="#2b2724">S</text>
+<path d="M540.0 268.0V40.0" fill="none" stroke="#2b2724" stroke-width="1" stroke-dasharray="1 4"/>
+<circle cx="540.0" cy="268.0" r="4.5" fill="#2F5D7C" stroke="#2F5D7C"/>
+<text x="547.0" y="232.0" text-anchor="start" fill="#2b2724">Z</text>
+<text x="626.4" y="49.1" text-anchor="end" fill="#2F5D7C">result 0</text>
+<text x="626.4" y="258.9" text-anchor="end" fill="#8C3B2E">result 1</text>
+<text x="540.0" y="308.0" text-anchor="middle" fill="#2b2724">phase φ of the controlled gate</text>
+<text transform="translate(382 154) rotate(-90)" text-anchor="middle">probability</text>
+</svg>

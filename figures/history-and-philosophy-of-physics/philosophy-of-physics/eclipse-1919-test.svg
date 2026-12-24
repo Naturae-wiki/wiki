@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 290" width="680" height="290" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<path d="M170 232H660" stroke="#2b2724"/>
+<path d="M189.6 232v5" stroke="#2b2724"/><text x="189.6" y="251" text-anchor="middle">0</text>
+<path d="M287.6 232v5" stroke="#2b2724"/><text x="287.6" y="251" text-anchor="middle">0.5</text>
+<path d="M385.6 232v5" stroke="#2b2724"/><text x="385.6" y="251" text-anchor="middle">1</text>
+<path d="M483.6 232v5" stroke="#2b2724"/><text x="483.6" y="251" text-anchor="middle">1.5</text>
+<path d="M581.6 232v5" stroke="#2b2724"/><text x="581.6" y="251" text-anchor="middle">2</text>
+<text x="415.0" y="274" text-anchor="middle">deflection at the limb of the Sun (arcseconds)</text>
+<path d="M189.6 50V232" stroke="#2b2724" stroke-width="2" stroke-dasharray="2 4"/><text x="189.6" y="26" text-anchor="middle">no deflection</text><text x="189.6" y="42" text-anchor="middle">0</text>
+<path d="M361.2 50V232" stroke="#2F5D7C" stroke-width="2" stroke-dasharray="8 4"/><text x="361.2" y="26" text-anchor="middle">Newtonian</text><text x="361.2" y="42" text-anchor="middle">0.88</text>
+<path d="M532.8 50V232" stroke="#8C3B2E" stroke-width="2"/><text x="532.8" y="26" text-anchor="middle">Einstein 1915</text><text x="532.8" y="42" text-anchor="middle">1.75</text>
+<text x="156" y="96" text-anchor="end">Sobral, 4-inch lens</text>
+<path d="M542.8 92H612.6M542.8 86v12M612.6 86v12" stroke="#2b2724" stroke-width="1.8"/><circle cx="577.7" cy="92" r="5"/>
+<text x="156" y="146" text-anchor="end">Principe</text>
+<path d="M418.0 142H592.3M418.0 136v12M592.3 136v12" stroke="#2b2724" stroke-width="1.8"/><circle cx="505.2" cy="142" r="5"/>
+<text x="156" y="196" text-anchor="end">Sobral, astrographic</text>
+<circle cx="371.9" cy="192" r="5" fill="white" stroke="#2b2724" stroke-width="1.8"/><text x="385.9" y="196">out of focus, set aside</text>
+</svg>

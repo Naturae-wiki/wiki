@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 300" width="660" height="300" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724" stroke-linejoin="round">
+<rect x="98" y="40" width="28" height="212" rx="4" fill="#5B7F3A" fill-opacity="0.18" stroke="#5B7F3A"/>
+<rect x="160" y="40" width="28" height="212" rx="4" fill="#5B7F3A" fill-opacity="0.18" stroke="#5B7F3A"/>
+<rect x="191" y="40" width="28" height="212" rx="4" fill="#5B7F3A" fill-opacity="0.18" stroke="#5B7F3A"/>
+<rect x="253" y="40" width="28" height="212" rx="4" fill="#5B7F3A" fill-opacity="0.18" stroke="#5B7F3A"/>
+<rect x="315" y="40" width="28" height="212" rx="4" fill="#5B7F3A" fill-opacity="0.18" stroke="#5B7F3A"/>
+<g text-anchor="middle">
+<text x="112" y="62">0</text>
+<text x="143" y="62">1</text>
+<text x="174" y="62">1</text>
+<text x="205" y="62">0</text>
+<text x="236" y="62">1</text>
+<text x="267" y="62">0</text>
+<text x="298" y="62">0</text>
+<text x="329" y="62">1</text>
+<text x="112" y="97">Z</text>
+<text x="143" y="97">X</text>
+<text x="174" y="97">Z</text>
+<text x="205" y="97">X</text>
+<text x="236" y="97">X</text>
+<text x="267" y="97">Z</text>
+<text x="298" y="97">Z</text>
+<text x="329" y="97">X</text>
+<text x="112" y="132">|0&gt;</text>
+<text x="143" y="132">|−&gt;</text>
+<text x="174" y="132">|1&gt;</text>
+<text x="205" y="132">|+&gt;</text>
+<text x="236" y="132">|−&gt;</text>
+<text x="267" y="132">|0&gt;</text>
+<text x="298" y="132">|0&gt;</text>
+<text x="329" y="132">|−&gt;</text>
+<text x="112" y="167">Z</text>
+<text x="143" y="167">Z</text>
+<text x="174" y="167">Z</text>
+<text x="205" y="167">X</text>
+<text x="236" y="167">Z</text>
+<text x="267" y="167">Z</text>
+<text x="298" y="167">X</text>
+<text x="329" y="167">X</text>
+<text x="112" y="202">0</text>
+<text x="143" y="202">0</text>
+<text x="174" y="202">1</text>
+<text x="205" y="202">0</text>
+<text x="236" y="202">1</text>
+<text x="267" y="202">0</text>
+<text x="298" y="202">1</text>
+<text x="329" y="202">1</text>
+<text x="112" y="237" font-weight="bold">0</text>
+<text x="143" y="237" font-weight="bold">·</text>
+<text x="174" y="237" font-weight="bold">1</text>
+<text x="205" y="237" font-weight="bold">0</text>
+<text x="236" y="237" font-weight="bold">·</text>
+<text x="267" y="237" font-weight="bold">0</text>
+<text x="298" y="237" font-weight="bold">·</text>
+<text x="329" y="237" font-weight="bold">1</text>
+<text x="220" y="18">eight rounds without an eavesdropper</text></g>
+<text x="6" y="62">Alice: bit</text>
+<text x="6" y="97">Alice: basis</text>
+<text x="6" y="132">state sent</text>
+<text x="6" y="167">Bob: basis</text>
+<text x="6" y="202">Bob: result</text>
+<text x="6" y="237">sifted key</text>
+<path d="M6 215H345" stroke="#2b2724" stroke-dasharray="3 3"/>
+<text x="6" y="276">boxed columns: equal bases, round kept</text>
+<g fill="none" stroke="#2b2724"><path d="M420 34V246H640"/><path d="M420.0 246v4M456.7 246v4M493.3 246v4M530.0 246v4M566.7 246v4M603.3 246v4M640.0 246v4M420 246.0h-4M420 193.0h-4M420 140.0h-4M420 87.0h-4M420 34.0h-4"/>
+<polyline points="420.0,34.0 421.1,40.9 422.2,46.5 423.3,51.6 424.4,56.4 425.5,61.0 426.6,65.4 427.7,69.7 428.8,73.8 429.9,77.8 431.0,81.6 432.1,85.4 433.2,89.1 434.3,92.8 435.4,96.3 436.5,99.8 437.6,103.3 438.7,106.6 439.8,109.9 440.9,113.2 442.0,116.4 443.1,119.6 444.2,122.7 445.3,125.8 446.4,128.8 447.5,131.8 448.6,134.8 449.7,137.7 450.8,140.6 451.9,143.4 453.0,146.3 454.1,149.0 455.2,151.8 456.3,154.5 457.4,157.2 458.5,159.9 459.6,162.5 460.7,165.2 461.8,167.7 462.9,170.3 464.0,172.8 465.1,175.3 466.2,177.8 467.3,180.3 468.4,182.7 469.5,185.2 470.6,187.6 471.7,189.9 472.8,192.3 473.9,194.6 475.0,196.9 476.1,199.2 477.2,201.5 478.3,203.8 479.4,206.0 480.5,208.2 481.6,210.4 482.7,212.6 483.8,214.8 484.9,216.9 486.0,219.1 487.1,221.2 488.2,223.3 489.3,225.4 490.4,227.4 491.5,229.5 492.6,231.5 493.7,233.5 494.8,235.5 495.9,237.5 497.0,239.5 498.1,241.4 499.2,243.4 500.3,245.3 500.7,246" stroke="#2F5D7C" stroke-width="2.4"/>
+<path d="M603.3 246V104" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="6 3"/></g>
+<circle cx="500.7" cy="246" r="4.5" fill="#2F5D7C"/>
+<text x="504" y="236" fill="#2F5D7C">11.0 %</text>
+<text x="457" y="115" fill="#2F5D7C">1 − 2h(Q)</text>
+<g text-anchor="middle">
+<text x="589" y="80" fill="#8C3B2E">every photon</text>
+<text x="589" y="95" fill="#8C3B2E">intercepted</text>
+<text x="420.0" y="263">0</text>
+<text x="493.3" y="263">10</text>
+<text x="566.7" y="263">20</text>
+<text x="640.0" y="263">30</text>
+<text x="530.0" y="284">error rate Q (%)</text>
+<text x="530.0" y="18">secret bits per sifted bit</text></g>
+<g text-anchor="end">
+<text x="412" y="250.0">0</text>
+<text x="412" y="197.0">0.25</text>
+<text x="412" y="144.0">0.5</text>
+<text x="412" y="91.0">0.75</text>
+<text x="412" y="38.0">1</text>
+</g></svg>

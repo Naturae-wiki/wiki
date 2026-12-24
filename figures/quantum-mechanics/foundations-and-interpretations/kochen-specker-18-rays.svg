@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 270" width="660" height="270" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724" text-anchor="middle">
+<text x="50.0" y="28" font-weight="bold">basis 1</text>
+<rect x="17" y="42" width="66" height="40" fill="#5B7F3A" fill-opacity="0.25" stroke="#2b2724" stroke-width="2"/>
+<text x="50.0" y="58" font-weight="bold">A = 1</text>
+<text x="50.0" y="74" font-size="11">0 0 0 1</text>
+<rect x="17" y="86" width="66" height="40" fill="none" stroke="#2b2724" stroke-width="0.7"/>
+<text x="50.0" y="102" font-weight="bold">B</text>
+<text x="50.0" y="118" font-size="11">0 0 1 0</text>
+<rect x="17" y="130" width="66" height="40" fill="none" stroke="#2b2724" stroke-width="0.7"/>
+<text x="50.0" y="146" font-weight="bold">C</text>
+<text x="50.0" y="162" font-size="11">1 1 0 0</text>
+<rect x="17" y="174" width="66" height="40" fill="none" stroke="#2b2724" stroke-width="0.7"/>
+<text x="50.0" y="190" font-weight="bold">D</text>
+<text x="50.0" y="206" font-size="11">1 −1 0 0</text>
+<text x="50.0" y="234">sum 1</text>
+<text x="120.0" y="28" font-weight="bold">basis 2</text>
+<rect x="87" y="42" width="66" height="40" fill="#5B7F3A" fill-opacity="0.25" stroke="#2b2724" stroke-width="2"/>
+<text x="120.0" y="58" font-weight="bold">A = 1</text>
+<text x="120.0" y="74" font-size="11">0 0 0 1</text>
+<rect x="87" y="86" width="66" height="40" fill="none" stroke="#2b2724" stroke-width="0.7"/>
+<text x="120.0" y="102" font-weight="bold">E</text>
+<text x="120.0" y="118" font-size="11">0 1 0 0</text>
+<rect x="87" y="130" width="66" height="40" fill="none" stroke="#2b2724" stroke-width="0.7"/>
+<text x="120.0" y="146" font-weight="bold">F</text>
+<text x="120.0" y="162" font-size="11">1 0 1 0</text>
+<rect x="87" y="174" width="66" height="40" fill="none" stroke="#2b2724" stroke-width="0.7"/>
+<text x="120.0" y="190" font-weight="bold">G</text>
+<text x="120.0" y="206" font-size="11">1 0 −1 0</text>
+<text x="120.0" y="234">sum 1</text>
+<text x="190.0" y="28" font-weight="bold">basis 3</text>
+<rect x="157" y="42" width="66" height="40" fill="none" stroke="#2b2724" stroke-width="0.7"/>
+<text x="190.0" y="58" font-weight="bold">B</text>
+<text x="190.0" y="74" font-size="11">0 0 1 0</text>
+<rect x="157" y="86" width="66" height="40" fill="none" stroke="#2b2724" stroke-width="0.7"/>
+<text x="190.0" y="102" font-weight="bold">E</text>
+<text x="190.0" y="118" font-size="11">0 1 0 0</text>
+<rect x="157" y="130" width="66" height="40" fill="none" stroke="#2b2724" stroke-width="0.7"/>
+<text x="190.0" y="146" font-weight="bold">H</text>
+<text x="190.0" y="162" font-size="11">1 0 0 1</text>
+<rect x="157" y="174" width="66" height="40" fill="#5B7F3A" fill-opacity="0.25" stroke="#2b2724" stroke-width="2"/>
+<text x="190.0" y="190" font-weight="bold">I = 1</text>
+<text x="190.0" y="206" font-size="11">1 0 0 −1</text>
+<text x="190.0" y="234">sum 1</text>
+<text x="260.0" y="28" font-weight="bold">basis 4</text>
+<rect x="227" y="42" width="66" height="40" fill="#5B7F3A" fill-opacity="0.25" stroke="#2b2724" stroke-width="2"/>
+<text x="260.0" y="58" font-weight="bold">J = 1</text>
+<text x="260.0" y="74" font-size="11">1 −1 1 −1</text>
+<rect x="227" y="86" width="66" height="40" fill="none" stroke="#2b2724" stroke-width="0.7"/>
+<text x="260.0" y="102" font-weight="bold">K</text>
+<text x="260.0" y="118" font-size="11">1 −1 −1 1</text>
+<rect x="227" y="130" width="66" height="40" fill="none" stroke="#2b2724" stroke-width="0.7"/>
+<text x="260.0" y="146" font-weight="bold">C</text>
+<text x="260.0" y="162" font-size="11">1 1 0 0</text>
+<rect x="227" y="174" width="66" height="40" fill="none" stroke="#2b2724" stroke-width="0.7"/>
+<text x="260.0" y="190" font-weight="bold">L</text>
+<text x="260.0" y="206" font-size="11">0 0 1 1</text>
+<text x="260.0" y="234">sum 1</text>
+<text x="330.0" y="28" font-weight="bold">basis 5</text>
+<rect x="297" y="42" width="66" height="40" fill="#5B7F3A" fill-opacity="0.25" stroke="#2b2724" stroke-width="2"/>
+<text x="330.0" y="58" font-weight="bold">J = 1</text>
+<text x="330.0" y="74" font-size="11">1 −1 1 −1</text>
+<rect x="297" y="86" width="66" height="40" fill="none" stroke="#2b2724" stroke-width="0.7"/>
+<text x="330.0" y="102" font-weight="bold">M</text>
+<text x="330.0" y="118" font-size="11">1 1 1 1</text>
+<rect x="297" y="130" width="66" height="40" fill="none" stroke="#2b2724" stroke-width="0.7"/>
+<text x="330.0" y="146" font-weight="bold">G</text>
+<text x="330.0" y="162" font-size="11">1 0 −1 0</text>
+<rect x="297" y="174" width="66" height="40" fill="none" stroke="#2b2724" stroke-width="0.7"/>
+<text x="330.0" y="190" font-weight="bold">N</text>
+<text x="330.0" y="206" font-size="11">0 1 0 −1</text>
+<text x="330.0" y="234">sum 1</text>
+<text x="400.0" y="28" font-weight="bold">basis 6</text>
+<rect x="367" y="42" width="66" height="40" fill="none" stroke="#2b2724" stroke-width="0.7"/>
+<text x="400.0" y="58" font-weight="bold">K</text>
+<text x="400.0" y="74" font-size="11">1 −1 −1 1</text>
+<rect x="367" y="86" width="66" height="40" fill="none" stroke="#2b2724" stroke-width="0.7"/>
+<text x="400.0" y="102" font-weight="bold">M</text>
+<text x="400.0" y="118" font-size="11">1 1 1 1</text>
+<rect x="367" y="130" width="66" height="40" fill="#5B7F3A" fill-opacity="0.25" stroke="#2b2724" stroke-width="2"/>
+<text x="400.0" y="146" font-weight="bold">I = 1</text>
+<text x="400.0" y="162" font-size="11">1 0 0 −1</text>
+<rect x="367" y="174" width="66" height="40" fill="none" stroke="#2b2724" stroke-width="0.7"/>
+<text x="400.0" y="190" font-weight="bold">O</text>
+<text x="400.0" y="206" font-size="11">0 1 −1 0</text>
+<text x="400.0" y="234">sum 1</text>
+<text x="470.0" y="28" font-weight="bold">basis 7</text>
+<rect x="437" y="42" width="66" height="40" fill="#5B7F3A" fill-opacity="0.25" stroke="#2b2724" stroke-width="2"/>
+<text x="470.0" y="58" font-weight="bold">P = 1</text>
+<text x="470.0" y="74" font-size="11">1 1 −1 1</text>
+<rect x="437" y="86" width="66" height="40" fill="none" stroke="#2b2724" stroke-width="0.7"/>
+<text x="470.0" y="102" font-weight="bold">Q</text>
+<text x="470.0" y="118" font-size="11">1 1 1 −1</text>
+<rect x="437" y="130" width="66" height="40" fill="none" stroke="#2b2724" stroke-width="0.7"/>
+<text x="470.0" y="146" font-weight="bold">D</text>
+<text x="470.0" y="162" font-size="11">1 −1 0 0</text>
+<rect x="437" y="174" width="66" height="40" fill="none" stroke="#2b2724" stroke-width="0.7"/>
+<text x="470.0" y="190" font-weight="bold">L</text>
+<text x="470.0" y="206" font-size="11">0 0 1 1</text>
+<text x="470.0" y="234">sum 1</text>
+<text x="540.0" y="28" font-weight="bold">basis 8</text>
+<rect x="507" y="42" width="66" height="40" fill="#5B7F3A" fill-opacity="0.25" stroke="#2b2724" stroke-width="2"/>
+<text x="540.0" y="58" font-weight="bold">P = 1</text>
+<text x="540.0" y="74" font-size="11">1 1 −1 1</text>
+<rect x="507" y="86" width="66" height="40" fill="none" stroke="#2b2724" stroke-width="0.7"/>
+<text x="540.0" y="102" font-weight="bold">R</text>
+<text x="540.0" y="118" font-size="11">−1 1 1 1</text>
+<rect x="507" y="130" width="66" height="40" fill="none" stroke="#2b2724" stroke-width="0.7"/>
+<text x="540.0" y="146" font-weight="bold">F</text>
+<text x="540.0" y="162" font-size="11">1 0 1 0</text>
+<rect x="507" y="174" width="66" height="40" fill="none" stroke="#2b2724" stroke-width="0.7"/>
+<text x="540.0" y="190" font-weight="bold">N</text>
+<text x="540.0" y="206" font-size="11">0 1 0 −1</text>
+<text x="540.0" y="234">sum 1</text>
+<text x="610.0" y="28" font-weight="bold">basis 9</text>
+<rect x="577" y="42" width="66" height="40" fill="none" stroke="#2b2724" stroke-width="0.7"/>
+<text x="610.0" y="58" font-weight="bold">Q</text>
+<text x="610.0" y="74" font-size="11">1 1 1 −1</text>
+<rect x="577" y="86" width="66" height="40" fill="none" stroke="#2b2724" stroke-width="0.7"/>
+<text x="610.0" y="102" font-weight="bold">R</text>
+<text x="610.0" y="118" font-size="11">−1 1 1 1</text>
+<rect x="577" y="130" width="66" height="40" fill="none" stroke="#2b2724" stroke-width="0.7"/>
+<text x="610.0" y="146" font-weight="bold">H</text>
+<text x="610.0" y="162" font-size="11">1 0 0 1</text>
+<rect x="577" y="174" width="66" height="40" fill="none" stroke="#2b2724" stroke-width="0.7"/>
+<text x="610.0" y="190" font-weight="bold">O</text>
+<text x="610.0" y="206" font-size="11">0 1 −1 0</text>
+<text x="610.0" y="234" fill="#8C3B2E" font-weight="bold">sum 0 !</text>
+<text x="330.0" y="258" font-size="11.5">Same letter = same ray. Every ray sits in two columns, so the nine sums always add up to an even number.</text>
+</svg>

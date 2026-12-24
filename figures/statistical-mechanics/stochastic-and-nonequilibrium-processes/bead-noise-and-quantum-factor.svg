@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 296" width="660" height="296" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12">
+<path d="M62 24V250H310" fill="none" stroke="#2b2724"/>
+<path d="M62.0 250v4" stroke="#2b2724"/>
+<text x="62.0" y="267.0" text-anchor="middle" fill="#2b2724">10</text>
+<path d="M144.7 250v4" stroke="#2b2724"/>
+<text x="144.7" y="267.0" text-anchor="middle" fill="#2b2724">100</text>
+<path d="M227.3 250v4" stroke="#2b2724"/>
+<text x="227.3" y="267.0" text-anchor="middle" fill="#2b2724">1000</text>
+<path d="M310.0 250v4" stroke="#2b2724"/>
+<text x="310.0" y="267.0" text-anchor="middle" fill="#2b2724">10⁴</text>
+<path d="M62 216.9h-4" stroke="#2b2724"/>
+<text x="55.0" y="220.9" text-anchor="end" fill="#2b2724">10⁻³</text>
+<path d="M62 161.8h-4" stroke="#2b2724"/>
+<text x="55.0" y="165.8" text-anchor="end" fill="#2b2724">10⁻²</text>
+<path d="M62 106.7h-4" stroke="#2b2724"/>
+<text x="55.0" y="110.7" text-anchor="end" fill="#2b2724">0.1</text>
+<path d="M62 51.6h-4" stroke="#2b2724"/>
+<text x="55.0" y="55.6" text-anchor="end" fill="#2b2724">1</text>
+<text x="186.0" y="286.0" text-anchor="middle" fill="#2b2724">frequency (Hz)</text>
+<text transform="translate(24 137) rotate(-90)" text-anchor="middle">position noise (nm²/Hz)</text>
+<path d="M167.7 250V24" stroke="#2b2724" stroke-dasharray="1 3"/>
+<text x="173.7" y="36.0" text-anchor="start" fill="#2b2724">190 Hz</text>
+<polyline points="62.0,43.9 66.1,43.9 70.3,43.9 74.4,44.0 78.5,44.0 82.7,44.1 86.8,44.1 90.9,44.2 95.1,44.3 99.2,44.4 103.3,44.5 107.5,44.7 111.6,44.9 115.7,45.1 119.9,45.5 124.0,45.9 128.1,46.4 132.3,47.0 136.4,47.7 140.5,48.6 144.7,49.7 148.8,51.0 152.9,52.6 157.1,54.4 161.2,56.5 165.3,58.9 169.5,61.7 173.6,64.7 177.7,68.1 181.9,71.7 186.0,75.7 190.1,79.8 194.3,84.2 198.4,88.8 202.5,93.6 206.7,98.4 210.8,103.4 214.9,108.5 219.1,113.7 223.2,119.0 227.3,124.3 231.5,129.6 235.6,135.0 239.7,140.4 243.9,145.8 248.0,151.3 252.1,156.7 256.3,162.2 260.4,167.7 264.5,173.1 268.7,178.6 272.8,184.1 276.9,189.6 281.1,195.1 285.2,200.6 289.3,206.1 293.5,211.6 297.6,217.1 301.7,222.7 305.9,228.2 310.0,233.7" fill="none" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="70.3" cy="44.6" r="3.5" fill="white" stroke="#8C3B2E" stroke-width="1.5"/>
+<circle cx="86.8" cy="42.8" r="3.5" fill="white" stroke="#8C3B2E" stroke-width="1.5"/>
+<circle cx="103.3" cy="44.9" r="3.5" fill="white" stroke="#8C3B2E" stroke-width="1.5"/>
+<circle cx="119.9" cy="45.1" r="3.5" fill="white" stroke="#8C3B2E" stroke-width="1.5"/>
+<circle cx="136.4" cy="48.0" r="3.5" fill="white" stroke="#8C3B2E" stroke-width="1.5"/>
+<circle cx="152.9" cy="53.2" r="3.5" fill="white" stroke="#8C3B2E" stroke-width="1.5"/>
+<circle cx="169.5" cy="61.8" r="3.5" fill="white" stroke="#8C3B2E" stroke-width="1.5"/>
+<circle cx="186.0" cy="76.2" r="3.5" fill="white" stroke="#8C3B2E" stroke-width="1.5"/>
+<circle cx="202.5" cy="93.7" r="3.5" fill="white" stroke="#8C3B2E" stroke-width="1.5"/>
+<circle cx="219.1" cy="113.6" r="3.5" fill="white" stroke="#8C3B2E" stroke-width="1.5"/>
+<circle cx="235.6" cy="134.9" r="3.5" fill="white" stroke="#8C3B2E" stroke-width="1.5"/>
+<circle cx="252.1" cy="156.7" r="3.5" fill="white" stroke="#8C3B2E" stroke-width="1.5"/>
+<circle cx="268.7" cy="178.6" r="3.5" fill="white" stroke="#8C3B2E" stroke-width="1.5"/>
+<circle cx="285.2" cy="200.5" r="3.5" fill="white" stroke="#8C3B2E" stroke-width="1.5"/>
+<circle cx="301.7" cy="222.1" r="3.5" fill="white" stroke="#8C3B2E" stroke-width="1.5"/>
+<path d="M206 54h26" stroke="#2F5D7C" stroke-width="2"/>
+<text x="238.0" y="58.0" text-anchor="start" fill="#2F5D7C">from dissipation</text>
+<circle cx="219" cy="72" r="3.5" fill="white" stroke="#8C3B2E" stroke-width="1.5"/>
+<text x="238.0" y="76.0" text-anchor="start" fill="#8C3B2E">simulated noise</text>
+<path d="M400 24V250H640" fill="none" stroke="#2b2724"/>
+<path d="M400.0 250v4" stroke="#2b2724"/>
+<text x="400.0" y="267.0" text-anchor="middle" fill="#2b2724">0</text>
+<path d="M440.0 250v4" stroke="#2b2724"/>
+<text x="440.0" y="267.0" text-anchor="middle" fill="#2b2724">1</text>
+<path d="M480.0 250v4" stroke="#2b2724"/>
+<text x="480.0" y="267.0" text-anchor="middle" fill="#2b2724">2</text>
+<path d="M520.0 250v4" stroke="#2b2724"/>
+<text x="520.0" y="267.0" text-anchor="middle" fill="#2b2724">3</text>
+<path d="M560.0 250v4" stroke="#2b2724"/>
+<text x="560.0" y="267.0" text-anchor="middle" fill="#2b2724">4</text>
+<path d="M600.0 250v4" stroke="#2b2724"/>
+<text x="600.0" y="267.0" text-anchor="middle" fill="#2b2724">5</text>
+<path d="M640.0 250v4" stroke="#2b2724"/>
+<text x="640.0" y="267.0" text-anchor="middle" fill="#2b2724">6</text>
+<path d="M400 250.0h-4" stroke="#2b2724"/>
+<text x="393.0" y="254.0" text-anchor="end" fill="#2b2724">0</text>
+<path d="M400 179.4h-4" stroke="#2b2724"/>
+<text x="393.0" y="183.4" text-anchor="end" fill="#2b2724">1</text>
+<path d="M400 108.8h-4" stroke="#2b2724"/>
+<text x="393.0" y="112.8" text-anchor="end" fill="#2b2724">2</text>
+<path d="M400 38.1h-4" stroke="#2b2724"/>
+<text x="393.0" y="42.1" text-anchor="end" fill="#2b2724">3</text>
+<text x="520.0" y="286.0" text-anchor="middle" fill="#2b2724">ħω / kT</text>
+<text transform="translate(362 137) rotate(-90)" text-anchor="middle">mean energy / thermal energy</text>
+<polyline points="400.0,179.4 640.0,179.4" fill="none" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="7 4"/>
+<polyline points="400.0,250.0 640.0,38.1" fill="none" stroke="#5B7F3A" stroke-width="2" stroke-dasharray="2 4"/>
+<polyline points="400.0,179.4 402.0,179.4 404.0,179.3 406.0,179.2 408.0,179.1 410.0,179.0 412.0,178.8 414.0,178.7 416.0,178.4 418.0,178.2 420.0,177.9 422.0,177.6 424.0,177.3 426.0,176.9 428.0,176.5 430.0,176.1 432.0,175.6 434.0,175.2 436.0,174.7 438.0,174.1 440.0,173.6 442.0,173.0 444.0,172.4 446.0,171.8 448.0,171.1 450.0,170.4 452.0,169.7 454.0,169.0 456.0,168.2 458.0,167.4 460.0,166.6 462.0,165.8 464.0,164.9 466.0,164.0 468.0,163.1 470.0,162.2 472.0,161.3 474.0,160.3 476.0,159.3 478.0,158.3 480.0,157.3 482.0,156.2 484.0,155.1 486.0,154.1 488.0,153.0 490.0,151.8 492.0,150.7 494.0,149.5 496.0,148.3 498.0,147.1 500.0,145.9 502.0,144.7 504.0,143.5 506.0,142.2 508.0,140.9 510.0,139.6 512.0,138.3 514.0,137.0 516.0,135.7 518.0,134.3 520.0,133.0 522.0,131.6 524.0,130.2 526.0,128.8 528.0,127.4 530.0,126.0 532.0,124.5 534.0,123.1 536.0,121.6 538.0,120.2 540.0,118.7 542.0,117.2 544.0,115.7 546.0,114.2 548.0,112.7 550.0,111.2 552.0,109.7 554.0,108.1 556.0,106.6 558.0,105.0 560.0,103.5 562.0,101.9 564.0,100.3 566.0,98.8 568.0,97.2 570.0,95.6 572.0,94.0 574.0,92.4 576.0,90.8 578.0,89.1 580.0,87.5 582.0,85.9 584.0,84.3 586.0,82.6 588.0,81.0 590.0,79.3 592.0,77.7 594.0,76.0 596.0,74.4 598.0,72.7 600.0,71.0 602.0,69.4 604.0,67.7 606.0,66.0 608.0,64.3 610.0,62.7 612.0,61.0 614.0,59.3 616.0,57.6 618.0,55.9 620.0,54.2 622.0,52.5 624.0,50.8 626.0,49.1 628.0,47.4 630.0,45.7 632.0,43.9 634.0,42.2 636.0,40.5 638.0,38.8 640.0,37.1" fill="none" stroke="#2F5D7C" stroke-width="2"/>
+<path d="M412 40h26" stroke="#2F5D7C" stroke-width="2"/>
+<text x="444.0" y="44.0" text-anchor="start" fill="#2F5D7C">quantum</text>
+<path d="M412 60h26" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="7 4"/>
+<text x="444.0" y="64.0" text-anchor="start" fill="#8C3B2E">classical</text>
+<path d="M412 80h26" stroke="#5B7F3A" stroke-width="2" stroke-dasharray="2 4"/>
+<text x="444.0" y="84.0" text-anchor="start" fill="#5B7F3A">zero-point only</text>
+</svg>
