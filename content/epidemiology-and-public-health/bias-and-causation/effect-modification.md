@@ -11,11 +11,6 @@ references:
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC2020496/"
     license: "CC-BY-4.0"
     note: "PLoS Med 2007, items 12b, 16, 17 and Box 8: additive and multiplicative scales, factor V Leiden and oral contraceptives (3.7, 6.9, 34.7), RERI, errors in comparing P-values between subgroups."
-  - title: "CONSORT 2025 explanation and elaboration: updated guideline for reporting randomised trials"
-    author: "S. Hopewell, A.-W. Chan, G. S. Collins, A. Hróbjartsson, D. Moher, K. F. Schulz, et al."
-    url: "https://doi.org/10.1136/bmj-2024-081124"
-    license: "CC-BY-4.0"
-    note: "Item 26: the risk difference depends on the baseline risk and carries over to other populations less well than the relative risk; both should be reported."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
