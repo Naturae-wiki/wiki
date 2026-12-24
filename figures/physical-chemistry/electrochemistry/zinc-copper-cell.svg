@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="440" viewBox="0 0 660 440" font-family="Helvetica, Arial, sans-serif">
+<rect x="90" y="220" width="170" height="150" rx="0" fill="#eeeae0" stroke="none" stroke-width="0"/>
+<path d="M90,190L90,370L260,370L260,190" fill="none" stroke="#2b2724" stroke-width="2" stroke-linejoin="round"/>
+<line x1="90" y1="220" x2="260" y2="220" stroke="#8a94a0" stroke-width="1" stroke-linecap="round"/>
+<rect x="400" y="220" width="170" height="150" rx="0" fill="#cfe0ea" stroke="none" stroke-width="0"/>
+<path d="M400,190L400,370L570,370L570,190" fill="none" stroke="#2b2724" stroke-width="2" stroke-linejoin="round"/>
+<line x1="400" y1="220" x2="570" y2="220" stroke="#8a94a0" stroke-width="1" stroke-linecap="round"/>
+<path d="M205,290L205,152L455,152L455,290L431,290L431,176L229,176L229,290Z" fill="#f3e3c3" stroke="#B07A2A" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="330" y="143" font-size="14" fill="#2b2724" text-anchor="middle">salt bridge, KNO<tspan font-size="10.1" dy="3.9">3</tspan><tspan font-size="0.1" dy="-3.9">​</tspan></text>
+<rect x="120" y="120" width="26" height="215" rx="0" fill="#b9bcc0" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="514" y="120" width="26" height="215" rx="0" fill="#d08a5e" stroke="#2b2724" stroke-width="1.5"/>
+<text x="133" y="270" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">Zn</text>
+<text x="527" y="270" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">Cu</text>
+<path d="M133,120L133,62L300,62" fill="none" stroke="#2b2724" stroke-width="2" stroke-linejoin="round"/>
+<path d="M360,62L527,62L527,120" fill="none" stroke="#2b2724" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="330" cy="62" r="30" fill="#ffffff" stroke="#2b2724" stroke-width="2"/>
+<text x="330" y="67" font-size="14" fill="#2b2724" text-anchor="middle">load</text>
+<line x1="165" y1="47" x2="239" y2="47" stroke="#8C3B2E" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="245,47 237,43.4 237,50.6" fill="#8C3B2E"/>
+<text x="205" y="38" font-size="14" fill="#8C3B2E" text-anchor="middle">e<tspan font-size="10.1" dy="-5.3">−</tspan><tspan font-size="0.1" dy="5.3">​</tspan></text>
+<line x1="415" y1="47" x2="489" y2="47" stroke="#8C3B2E" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="495,47 487,43.4 487,50.6" fill="#8C3B2E"/>
+<text x="455" y="38" font-size="14" fill="#8C3B2E" text-anchor="middle">e<tspan font-size="10.1" dy="-5.3">−</tspan><tspan font-size="0.1" dy="5.3">​</tspan></text>
+<text x="108" y="112" font-size="22" fill="#2b2724" text-anchor="middle" font-weight="bold">−</text>
+<text x="552" y="112" font-size="22" fill="#2b2724" text-anchor="middle" font-weight="bold">+</text>
+<line x1="148" y1="312" x2="180" y2="312" stroke="#2b2724" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="186,312 178,308.4 178,315.6" fill="#2b2724"/>
+<text x="190" y="330" font-size="14" fill="#2b2724" text-anchor="start">Zn<tspan font-size="10.1" dy="-5.3">2+</tspan><tspan font-size="0.1" dy="5.3">​</tspan></text>
+<line x1="478" y1="312" x2="506" y2="312" stroke="#2b2724" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="512,312 504,308.4 504,315.6" fill="#2b2724"/>
+<text x="474" y="330" font-size="14" fill="#2b2724" text-anchor="end">Cu<tspan font-size="10.1" dy="-5.3">2+</tspan><tspan font-size="0.1" dy="5.3">​</tspan></text>
+<line x1="278" y1="164" x2="242" y2="164" stroke="#2F5D7C" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 4"/>
+<polygon points="236,164 244,167.6 244,160.4" fill="#2F5D7C"/>
+<text x="283" y="169" font-size="14" fill="#2F5D7C" text-anchor="start">NO<tspan font-size="10.1" dy="3.9">3</tspan><tspan font-size="0.1" dy="-3.9">​</tspan><tspan font-size="10.1" dy="-5.3">−</tspan><tspan font-size="0.1" dy="5.3">​</tspan></text>
+<line x1="382" y1="164" x2="418" y2="164" stroke="#2F5D7C" stroke-width="2" stroke-linecap="round"/>
+<polygon points="424,164 416,160.4 416,167.6" fill="#2F5D7C"/>
+<text x="377" y="169" font-size="14" fill="#2F5D7C" text-anchor="end">K<tspan font-size="10.1" dy="-5.3">+</tspan><tspan font-size="0.1" dy="5.3">​</tspan></text>
+<text x="175" y="360" font-size="13" fill="#2b2724" text-anchor="middle">ZnSO<tspan font-size="9.4" dy="3.6">4</tspan><tspan font-size="0.1" dy="-3.6">​</tspan> (aq)</text>
+<text x="485" y="360" font-size="13" fill="#2b2724" text-anchor="middle">CuSO<tspan font-size="9.4" dy="3.6">4</tspan><tspan font-size="0.1" dy="-3.6">​</tspan> (aq)</text>
+<text x="175" y="396" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">anode: oxidation</text>
+<text x="175" y="420" font-size="15" fill="#2b2724" text-anchor="middle">Zn → Zn<tspan font-size="10.8" dy="-5.7">2+</tspan><tspan font-size="0.1" dy="5.7">​</tspan> + 2 e<tspan font-size="10.8" dy="-5.7">−</tspan><tspan font-size="0.1" dy="5.7">​</tspan></text>
+<text x="485" y="396" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">cathode: reduction</text>
+<text x="485" y="420" font-size="15" fill="#2b2724" text-anchor="middle">Cu<tspan font-size="10.8" dy="-5.7">2+</tspan><tspan font-size="0.1" dy="5.7">​</tspan> + 2 e<tspan font-size="10.8" dy="-5.7">−</tspan><tspan font-size="0.1" dy="5.7">​</tspan> → Cu</text>
+</svg>
