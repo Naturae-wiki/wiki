@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" width="680" height="330" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724" text-anchor="middle">
+<path d="M30 166H650" stroke="#2b2724" stroke-width="0.6"/>
+<g fill="none" stroke-width="2.2">
+<path d="M30 92H146" stroke="#2F5D7C"/>
+<path d="M88 92c-50 -60 50 -60 0 0" stroke="#8C3B2E" stroke-dasharray="6 3"/>
+<path d="M190 92H322" stroke="#2F5D7C"/>
+<path d="M230 92c-46 -56 46 -56 0 0M282 92c-46 -56 46 -56 0 0" stroke="#8C3B2E" stroke-dasharray="6 3"/>
+<path d="M366 92H482" stroke="#2F5D7C"/>
+<path d="M424 92C398 80 398 60 424 52C450 60 450 80 424 92M424 52c-40 -46 40 -46 0 0" stroke="#8C3B2E" stroke-dasharray="6 3"/>
+<path d="M526 92H558M626 92H658" stroke="#2F5D7C"/>
+<path d="M558 92H626M558 92A34 30 0 0 1 626 92M558 92A34 30 0 0 0 626 92" stroke="#8C3B2E" stroke-dasharray="6 3"/>
+<path d="M82 198L158 262M82 262L158 198" stroke="#2F5D7C"/>
+<path d="M272 198L306 230L272 262M408 198L374 230L408 262" stroke="#2F5D7C"/>
+<path d="M306 230A34 24 0 0 1 374 230M306 230A34 24 0 0 0 374 230" stroke="#8C3B2E" stroke-dasharray="6 3"/>
+<path d="M560 230c-60 -46 -60 46 0 0c60 -46 60 46 0 0" stroke="#8C3B2E" stroke-dasharray="6 3"/>
+</g>
+<circle cx="88" cy="92" r="4.5"/>
+<circle cx="230" cy="92" r="4.5"/>
+<circle cx="282" cy="92" r="4.5"/>
+<circle cx="424" cy="92" r="4.5"/>
+<circle cx="424" cy="52" r="4.5"/>
+<circle cx="558" cy="92" r="4.5"/>
+<circle cx="626" cy="92" r="4.5"/>
+<circle cx="120" cy="230" r="4.5"/>
+<circle cx="306" cy="230" r="4.5"/>
+<circle cx="374" cy="230" r="4.5"/>
+<circle cx="560" cy="230" r="4.5"/>
+<text x="88" y="124">(a) tadpole</text>
+<text x="88" y="141">order λ, S = 2</text>
+<text x="256" y="124">(b) chain</text>
+<text x="256" y="141">order λ², S = 4</text>
+<text x="424" y="124">(c) double loop</text>
+<text x="424" y="141">order λ², S = 4</text>
+<text x="592" y="138">(d) sunset</text>
+<text x="592" y="155">order λ², S = 6</text>
+<text x="120" y="290">(e) four-point vertex</text>
+<text x="120" y="307">order λ, S = 1</text>
+<text x="340" y="290">(f) one-loop four-point</text>
+<text x="340" y="307">order λ², S = 2</text>
+<text x="560" y="290">(g) vacuum bubble</text>
+<text x="560" y="307">order λ, S = 8</text>
+</svg>

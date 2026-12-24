@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 310" width="700" height="310" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<path d="M50 34V256H246M50 256.0h-4M50 190.7h-4M50 125.4h-4M50 60.1h-4" fill="none" stroke="#2b2724"/>
+<text x="42.0" y="260.0" text-anchor="end">0</text>
+<text x="42.0" y="194.7" text-anchor="end">5</text>
+<text x="42.0" y="129.4" text-anchor="end">10</text>
+<text x="42.0" y="64.1" text-anchor="end">15</text>
+<text x="0.0" y="0.0" transform="translate(16 145) rotate(-90)" text-anchor="middle">energy / h, in GHz</text>
+<text x="150.0" y="274.0" text-anchor="middle">phase φ across the junction</text>
+<polyline points="81.0,41.3 85.6,60.6 90.2,80.7 94.8,101.0 99.4,121.3 104.0,141.2 108.6,160.4 113.2,178.6 117.8,195.5 122.4,210.7 127.0,224.0 131.6,235.3 136.2,244.2 140.8,250.7 145.4,254.7 150.0,256.0 154.6,254.7 159.2,250.7 163.8,244.2 168.4,235.3 173.0,224.0 177.6,210.7 182.2,195.5 186.8,178.6 191.4,160.4 196.0,141.2 200.6,121.3 205.2,101.0 209.8,80.7 214.4,60.6 219.0,41.3" fill="none" stroke="#2F5D7C" stroke-width="2"/>
+<polyline points="94.8,65.3 99.4,95.8 104.0,123.6 108.6,148.7 113.2,171.3 117.8,191.1 122.4,208.3 127.0,222.9 131.6,234.8 136.2,244.1 140.8,250.7 145.4,254.7 150.0,256.0 154.6,254.7 159.2,250.7 163.8,244.1 168.4,234.8 173.0,222.9 177.6,208.3 182.2,191.1 186.8,171.3 191.4,148.7 196.0,123.6 200.6,95.8 205.2,65.3" fill="none" stroke="#2b2724" stroke-dasharray="3 4"/>
+<path d="M128.5 228.1H171.5" stroke="#2F5D7C" stroke-width="2"/>
+<text x="150.0" y="224.1" text-anchor="middle" fill="#2F5D7C">|0&gt;</text>
+<path d="M256 227.4h34" stroke="#2b2724" stroke-dasharray="3 4"/>
+<path d="M300 228.1h34" stroke="#2F5D7C" stroke-width="2"/>
+<path d="M111.9 173.6H188.1" stroke="#2F5D7C" stroke-width="2"/>
+<text x="150.0" y="169.6" text-anchor="middle" fill="#2F5D7C">|1&gt;</text>
+<path d="M256 170.2h34" stroke="#2b2724" stroke-dasharray="3 4"/>
+<path d="M300 173.6h34" stroke="#2F5D7C" stroke-width="2"/>
+<text x="338.0" y="204.8" fill="#2F5D7C" font-size="11">4.17</text>
+<path d="M99.6 122.1H200.4" stroke="#2F5D7C" stroke-width="2"/>
+<text x="150.0" y="118.1" text-anchor="middle" fill="#2F5D7C">|2&gt;</text>
+<path d="M256 112.9h34" stroke="#2b2724" stroke-dasharray="3 4"/>
+<path d="M300 122.1h34" stroke="#2F5D7C" stroke-width="2"/>
+<text x="338.0" y="151.8" fill="#2F5D7C" font-size="11">3.94</text>
+<path d="M88.6 73.8H211.4" stroke="#2F5D7C" stroke-width="2"/>
+<text x="150.0" y="69.8" text-anchor="middle" fill="#2F5D7C">|3&gt;</text>
+<path d="M256 55.7h34" stroke="#2b2724" stroke-dasharray="3 4"/>
+<path d="M300 73.8h34" stroke="#2F5D7C" stroke-width="2"/>
+<text x="338.0" y="101.9" fill="#2F5D7C" font-size="11">3.69</text>
+<text x="273.0" y="274.0" text-anchor="middle">LC</text>
+<text x="322.0" y="274.0" text-anchor="middle">transmon</text>
+<text x="200.0" y="18.0" text-anchor="middle" font-weight="bold">transmon levels</text>
+<path d="M396 256H684M396.0 256v4M421.0 256v4M446.1 256v4M471.1 256v4M496.2 256v4M521.2 256v4M546.3 256v4M571.3 256v4M596.3 256v4M621.4 256v4M646.4 256v4M671.5 256v4" fill="none" stroke="#2b2724"/>
+<text x="446.1" y="274.0" text-anchor="middle">1 µs</text>
+<text x="521.2" y="274.0" text-anchor="middle">1 ms</text>
+<text x="596.3" y="274.0" text-anchor="middle">1 s</text>
+<text x="671.5" y="274.0" text-anchor="middle">1000 s</text>
+<text x="540.0" y="18.0" text-anchor="middle" font-weight="bold">gate time ● and coherence time ■</text>
+<text x="396.0" y="54.0" fill="#2F5D7C">superconducting circuit, 2024</text>
+<path d="M411.6 78H494.9" stroke="#2F5D7C" stroke-width="2"/><circle cx="411.6" cy="78" r="5" fill="#2F5D7C"/><rect x="489.9" y="73" width="10" height="10" fill="#2F5D7C"/>
+<text x="411.6" y="97.0" text-anchor="middle" font-size="11">42 ns</text>
+<text x="494.9" y="97.0" text-anchor="middle" font-size="11">89 µs</text>
+<text x="396.0" y="122.0" fill="#8C3B2E">trapped ions, 2025 and 2017</text>
+<path d="M492.3 146H665.9" stroke="#8C3B2E" stroke-width="2"/><circle cx="492.3" cy="146" r="5" fill="#8C3B2E"/><rect x="660.9" y="141" width="10" height="10" fill="#8C3B2E"/>
+<text x="492.3" y="165.0" text-anchor="middle" font-size="11">70 µs</text>
+<text x="665.9" y="165.0" text-anchor="middle" font-size="11">&gt; 600 s</text>
+<text x="396.0" y="190.0" fill="#5B7F3A">neutral atoms, 2023 and 2024</text>
+<path d="M429.5 214H623.9" stroke="#5B7F3A" stroke-width="2"/><circle cx="429.5" cy="214" r="5" fill="#5B7F3A"/><rect x="618.9" y="209" width="10" height="10" fill="#5B7F3A"/>
+<text x="429.5" y="233.0" text-anchor="middle" font-size="11">≈ 0.2 µs</text>
+<text x="623.9" y="233.0" text-anchor="middle" font-size="11">12.6 s</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 320" width="680" height="320" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<g fill="none" stroke="#2b2724">
+<path d="M16 95V245M34 95V245M52 95V245M70 95V245M88 95V245M106 95V245M124 95V245" stroke="#2F5D7C" stroke-width="1.6"/>
+<path d="M20 268h70m-8 -4l8 4l-8 4" stroke="#2F5D7C" stroke-width="1.6"/>
+<path d="M164.8 199.5A30 30 0 1 0 164.8 140.5M161.7 217.3A48 48 0 1 0 161.7 122.7M158.5 235.0A66 66 0 1 0 158.5 105.0M155.4 252.7A84 84 0 1 0 155.4 87.3M152.3 270.5A102 102 0 1 0 152.3 69.5M149.2 288.2A120 120 0 1 0 149.2 51.8" stroke="#8C3B2E" stroke-width="1.4" stroke-dasharray="6 3"/>
+<path d="M170 170H338m-7 -4l7 4l-7 4"/>
+<path d="M170.0 170.0L266.4 55.1"/>
+<path d="M170 170L279.3 64.4M170 170L255.0 44.0" stroke-dasharray="2 3"/>
+<path d="M281.9 65.7A153 153 0 0 0 253.3 41.7" stroke="#5B7F3A" stroke-width="7"/>
+<path d="M227.0 170.0A57 57 0 0 0 206.6 126.3" stroke-width="1.6"/>
+</g>
+<circle cx="170" cy="170" r="11" fill="#2b2724"/>
+<rect x="225" y="133" width="17" height="17" fill="#fff"/><text x="229" y="146">θ</text>
+<rect x="148" y="186" width="44" height="17" fill="#fff"/><text x="170" y="199" text-anchor="middle">target</text>
+<text x="16" y="86" fill="#2F5D7C">incident wave</text>
+<text x="16" y="288" fill="#2F5D7C">wave number k</text>
+<text x="196" y="308" fill="#8C3B2E">scattered wave (dashed)</text>
+<text x="342" y="174">z</text>
+<text x="240" y="28" fill="#5B7F3A">detector, solid angle dΩ</text>
+<g fill="none" stroke="#2b2724"><path d="M420 40V262H660M420.0 262v4M480.0 262v4M540.0 262v4M600.0 262v4M660.0 262v4M420 262.0h-4M420 217.6h-4M420 173.2h-4M420 128.8h-4M420 84.4h-4M420 40.0h-4"/>
+<path d="M420.0 44.4L425.3 44.9L430.7 46.3L436.0 48.5L441.3 51.6L446.7 55.5L452.0 60.3L457.3 65.7L462.7 71.9L468.0 78.6L473.3 85.9L478.7 93.6L484.0 101.8L489.3 110.2L494.7 118.9L500.0 127.7L505.3 136.6L510.7 145.4L516.0 154.2L521.3 162.8L526.7 171.3L532.0 179.4L537.3 187.2L542.7 194.6L548.0 201.7L553.3 208.3L558.7 214.4L564.0 220.1L569.3 225.3L574.7 230.0L580.0 234.2L585.3 238.1L590.7 241.4L596.0 244.4L601.3 246.9L606.7 249.1L612.0 251.0L617.3 252.6L622.7 253.9L628.0 255.0L633.3 255.8L638.7 256.5L644.0 257.0L649.3 257.3L654.7 257.5L660.0 257.6" stroke="#8C3B2E" stroke-width="2.2"/>
+<path d="M420.0 151.0L425.3 151.2L430.7 151.8L436.0 152.7L441.3 154.0L446.7 155.7L452.0 157.6L457.3 159.8L462.7 162.2L468.0 164.8L473.3 167.5L478.7 170.3L484.0 173.1L489.3 175.8L494.7 178.5L500.0 181.0L505.3 183.3L510.7 185.4L516.0 187.1L521.3 188.6L526.7 189.8L532.0 190.5L537.3 190.9L542.7 190.9L548.0 190.5L553.3 189.8L558.7 188.6L564.0 187.1L569.3 185.4L574.7 183.3L580.0 181.0L585.3 178.5L590.7 175.8L596.0 173.1L601.3 170.3L606.7 167.5L612.0 164.8L617.3 162.2L622.7 159.8L628.0 157.6L633.3 155.7L638.7 154.0L644.0 152.7L649.3 151.8L654.7 151.2L660.0 151.0" stroke="#2F5D7C" stroke-width="1.8" stroke-dasharray="6 4"/>
+</g>
+<text x="420.0" y="279" text-anchor="middle">0°</text>
+<text x="480.0" y="279" text-anchor="middle">45°</text>
+<text x="540.0" y="279" text-anchor="middle">90°</text>
+<text x="600.0" y="279" text-anchor="middle">135°</text>
+<text x="660.0" y="279" text-anchor="middle">180°</text>
+<text x="412" y="266.0" text-anchor="end">0</text>
+<text x="412" y="221.6" text-anchor="end">10</text>
+<text x="412" y="177.2" text-anchor="end">20</text>
+<text x="412" y="132.8" text-anchor="end">30</text>
+<text x="412" y="88.4" text-anchor="end">40</text>
+<text x="412" y="44.0" text-anchor="end">50</text>
+<text x="540.0" y="299" text-anchor="middle">scattering angle θ</text>
+<text transform="translate(384 151.0) rotate(-90)" text-anchor="middle">dσ/dΩ (fm²/sr)</text>
+<text x="492" y="72" fill="#8C3B2E">|4 + 3 cos θ|²</text>
+<text x="534" y="148" fill="#2F5D7C">4² + (3 cos θ)²</text>
+</svg>

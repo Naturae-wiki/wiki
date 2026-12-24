@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" width="680" height="330" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<path d="M56 34V270M56 270.0h-4M56 196.2h-4M56 122.5h-4M56 48.8h-4M290 34V270H660M290.0 270v4M349.2 270v4M408.4 270v4M467.6 270v4M526.8 270v4M586.0 270v4M645.2 270v4M290 270.0h-4M290 167.5h-4M290 65.0h-4" fill="none" stroke="#2b2724"/>
+<path d="M80 270.0h90M80 255.2h90M80 225.8h90M80 181.5h90M80 122.5h90M80 48.8h90" stroke="#2b2724" stroke-width="2"/>
+<path d="M95 270.0V257.2l-3 5m3 -5l3 5M110 255.2V227.8l-3 5m3 -5l3 5M125 225.8V183.5l-3 5m3 -5l3 5M140 181.5V124.5l-3 5m3 -5l3 5M155 122.5V50.8l-3 5m3 -5l3 5" fill="none" stroke="#2F5D7C" stroke-width="1.4"/>
+<text x="176" y="276.0">J = 0</text>
+<text x="176" y="259.2">J = 1</text>
+<text x="176" y="229.8">J = 2</text>
+<text x="176" y="185.5">J = 3</text>
+<text x="176" y="126.5">J = 4</text>
+<text x="176" y="52.8">J = 5</text>
+<text x="101" y="268.6" fill="#2F5D7C">2B</text>
+<text x="116" y="246.5" fill="#2F5D7C">4B</text>
+<text x="131" y="209.6" fill="#2F5D7C">6B</text>
+<text x="146" y="158.0" fill="#2F5D7C">8B</text>
+<text x="161" y="91.6" fill="#2F5D7C">10B</text>
+<path d="M301.4 270V269.6M312.8 270V266.6M324.1 270V259.0M335.5 270V245.5M346.9 270V226.0M358.3 270V201.4M369.6 270V173.3M381.0 270V144.3M392.4 270V117.0M403.7 270V93.8M415.1 270V76.8M426.5 270V67.0M437.8 270V65.0M449.1 270V70.3M460.5 270V82.0M471.8 270V98.4M483.1 270V118.1M494.4 270V139.3M505.7 270V160.7M517.0 270V180.9M528.3 270V199.3M539.6 270V215.2M550.9 270V228.6M562.2 270V239.5M573.4 270V248.0M584.6 270V254.5M595.9 270V259.3M607.1 270V262.8M618.3 270V265.3M629.5 270V266.9M640.7 270V268.1M651.8 270V268.8" stroke="#2F5D7C" stroke-width="2"/>
+<path d="M299.4 270V213.4" stroke="#8C3B2E" stroke-width="1.5" stroke-dasharray="4 2"/><circle cx="299.4" cy="213.4" r="3.5" fill="#8C3B2E"/>
+<path d="M310.8 270V65.0" stroke="#8C3B2E" stroke-width="1.5" stroke-dasharray="4 2"/><circle cx="310.8" cy="65.0" r="3.5" fill="#8C3B2E"/>
+<path d="M322.1 270V85.4" stroke="#8C3B2E" stroke-width="1.5" stroke-dasharray="4 2"/><circle cx="322.1" cy="85.4" r="3.5" fill="#8C3B2E"/>
+<path d="M333.5 270V201.4" stroke="#8C3B2E" stroke-width="1.5" stroke-dasharray="4 2"/><circle cx="333.5" cy="201.4" r="3.5" fill="#8C3B2E"/>
+<path d="M344.9 270V257.7" stroke="#8C3B2E" stroke-width="1.5" stroke-dasharray="4 2"/><circle cx="344.9" cy="257.7" r="3.5" fill="#8C3B2E"/>
+<text x="319.6" y="52" fill="#8C3B2E">10 K (dashed, dots)</text><text x="503.1" y="70" fill="#2F5D7C">300 K (solid)</text>
+<g text-anchor="middle">
+<text x="290.0" y="288">0</text>
+<text x="349.2" y="288">20</text>
+<text x="408.4" y="288">40</text>
+<text x="467.6" y="288">60</text>
+<text x="526.8" y="288">80</text>
+<text x="586.0" y="288">100</text>
+<text x="645.2" y="288">120</text>
+<text x="473.5" y="312">wavenumber of the line (cm⁻¹)</text><text transform="translate(16 152) rotate(-90)">energy / B</text><text transform="translate(248 152) rotate(-90)">absorption / strongest line</text></g>
+<g text-anchor="end">
+<text x="48" y="274.0">0</text>
+<text x="48" y="200.2">10</text>
+<text x="48" y="126.5">20</text>
+<text x="48" y="52.8">30</text>
+<text x="282" y="274.0">0</text>
+<text x="282" y="171.5">0.5</text>
+<text x="282" y="69.0">1</text>
+</g></svg>
