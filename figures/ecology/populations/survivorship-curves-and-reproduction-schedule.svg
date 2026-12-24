@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="340" viewBox="0 0 660 340" font-family="Helvetica, Arial, sans-serif">
+<text x="187" y="24" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">Three idealised survivorship curves</text>
+<text x="22" y="48" font-size="13" fill="#2b2724" text-anchor="start">fraction surviving (log scale)</text>
+<line x1="62" y1="280" x2="312" y2="280" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="62" y1="280" x2="62" y2="60" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="58" y1="60" x2="62" y2="60" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="54" y="65" font-size="13" fill="#2b2724" text-anchor="end">1</text>
+<line x1="58" y1="133.3" x2="62" y2="133.3" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="54" y="138.3" font-size="13" fill="#2b2724" text-anchor="end">0.1</text>
+<line x1="58" y1="206.7" x2="62" y2="206.7" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="54" y="211.7" font-size="13" fill="#2b2724" text-anchor="end">0.01</text>
+<line x1="58" y1="280" x2="62" y2="280" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="54" y="285" font-size="13" fill="#2b2724" text-anchor="end">0.001</text>
+<line x1="62" y1="280" x2="62" y2="284" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="62" y="299" font-size="13" fill="#2b2724" text-anchor="middle">0</text>
+<line x1="187" y1="280" x2="187" y2="284" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="187" y="299" font-size="13" fill="#2b2724" text-anchor="middle">0.5</text>
+<line x1="312" y1="280" x2="312" y2="284" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="312" y="299" font-size="13" fill="#2b2724" text-anchor="middle">1</text>
+<text x="187" y="322" font-size="13" fill="#2b2724" text-anchor="middle">age / age reached by 1 in 1000</text>
+<path d="M62,60L65.6,60L69.1,60L72.7,60L76.3,60L79.9,60L83.4,60L87,60L90.6,60L94.1,60L97.7,60L101.3,60L104.9,60L108.4,60L112,60.1L115.6,60.1L119.1,60.1L122.7,60.2L126.3,60.2L129.9,60.3L133.4,60.4L137,60.5L140.6,60.7L144.1,60.8L147.7,61L151.3,61.3L154.9,61.6L158.4,61.9L162,62.3L165.6,62.7L169.1,63.2L172.7,63.7L176.3,64.4L179.9,65.1L183.4,65.9L187,66.9L190.6,67.9L194.1,69.1L197.7,70.4L201.3,71.8L204.9,73.4L208.4,75.2L212,77.1L215.6,79.2L219.1,81.6L222.7,84.2L226.3,87L229.9,90L233.4,93.4L237,97L240.6,100.9L244.1,105.2L247.7,109.8L251.3,114.7L254.9,120.1L258.4,125.9L262,132.1L265.6,138.8L269.1,145.9L272.7,153.6L276.3,161.8L279.9,170.6L283.4,179.9L287,189.9L290.6,200.6L294.1,211.9L297.7,223.9L301.3,236.7L304.9,250.3L308.4,264.7L312,280" fill="none" stroke="#2F5D7C" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M62,60L65.6,63.1L69.1,66.3L72.7,69.4L76.3,72.6L79.9,75.7L83.4,78.9L87,82L90.6,85.1L94.1,88.3L97.7,91.4L101.3,94.6L104.9,97.7L108.4,100.9L112,104L115.6,107.1L119.1,110.3L122.7,113.4L126.3,116.6L129.9,119.7L133.4,122.9L137,126L140.6,129.1L144.1,132.3L147.7,135.4L151.3,138.6L154.9,141.7L158.4,144.9L162,148L165.6,151.1L169.1,154.3L172.7,157.4L176.3,160.6L179.9,163.7L183.4,166.9L187,170L190.6,173.1L194.1,176.3L197.7,179.4L201.3,182.6L204.9,185.7L208.4,188.9L212,192L215.6,195.1L219.1,198.3L222.7,201.4L226.3,204.6L229.9,207.7L233.4,210.9L237,214L240.6,217.1L244.1,220.3L247.7,223.4L251.3,226.6L254.9,229.7L258.4,232.9L262,236L265.6,239.1L269.1,242.3L272.7,245.4L276.3,248.6L279.9,251.7L283.4,254.9L287,258L290.6,261.1L294.1,264.3L297.7,267.4L301.3,270.6L304.9,273.7L308.4,276.9L312,280" fill="none" stroke="#2b2724" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="8 4"/>
+<path d="M62,60L62,64.8L62,69L62,72.9L62,76.7L62.1,80.5L62.2,84.1L62.2,87.7L62.4,91.2L62.5,94.7L62.7,98.2L63,101.6L63.3,105L63.6,108.3L64,111.7L64.5,115L65,118.3L65.6,121.6L66.3,124.8L67,128L67.8,131.2L68.8,134.4L69.8,137.6L70.9,140.8L72.1,144L73.4,147.1L74.8,150.2L76.3,153.3L78,156.4L79.8,159.5L81.7,162.6L83.7,165.7L85.9,168.8L88.2,171.8L90.6,174.9L93.2,177.9L96,180.9L98.9,183.9L102,187L105.2,190L108.6,193L112.2,195.9L116,198.9L119.9,201.9L124.1,204.9L128.4,207.8L132.9,210.8L137.7,213.7L142.6,216.7L147.8,219.6L153.1,222.5L158.7,225.4L164.5,228.4L170.5,231.3L176.8,234.2L183.3,237.1L190,240L197,242.9L204.2,245.7L211.7,248.6L219.4,251.5L227.4,254.4L235.7,257.2L244.3,260.1L253.1,263L262.2,265.8L271.5,268.7L281.2,271.5L291.2,274.3L301.4,277.2L312,280" fill="none" stroke="#8C3B2E" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="2 4"/>
+<text x="252" y="75.4" font-size="14" fill="#2F5D7C" text-anchor="middle">type I</text>
+<text x="207" y="156.8" font-size="14" fill="#2b2724" text-anchor="middle">type II</text>
+<text x="124.5" y="242.6" font-size="14" fill="#8C3B2E" text-anchor="middle">type III</text>
+<text x="520" y="24" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">Daughters per newborn female</text>
+<text x="360" y="48" font-size="14" fill="#2b2724" text-anchor="start" font-style="italic">l<tspan font-size="10.1" dy="3.9">x</tspan><tspan font-size="0.1" dy="-3.9">​</tspan> m<tspan font-size="10.1" dy="3.9">x</tspan><tspan font-size="0.1" dy="-3.9">​</tspan></text>
+<line x1="400" y1="280" x2="640" y2="280" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="400" y1="280" x2="400" y2="60" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="396" y1="280" x2="400" y2="280" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="392" y="285" font-size="13" fill="#2b2724" text-anchor="end">0</text>
+<line x1="396" y1="206.7" x2="400" y2="206.7" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="392" y="211.7" font-size="13" fill="#2b2724" text-anchor="end">0.2</text>
+<line x1="396" y1="133.3" x2="400" y2="133.3" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="392" y="138.3" font-size="13" fill="#2b2724" text-anchor="end">0.4</text>
+<line x1="396" y1="60" x2="400" y2="60" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="392" y="65" font-size="13" fill="#2b2724" text-anchor="end">0.6</text>
+<text x="420" y="299" font-size="13" fill="#2b2724" text-anchor="middle">0</text>
+<rect x="447" y="115" width="26" height="165" rx="0" fill="#d9c08f" stroke="#B07A2A" stroke-width="1.5"/>
+<text x="460" y="109" font-size="13" fill="#2b2724" text-anchor="middle">0.45</text>
+<text x="460" y="299" font-size="13" fill="#2b2724" text-anchor="middle">1</text>
+<rect x="487" y="82" width="26" height="198" rx="0" fill="#d9c08f" stroke="#B07A2A" stroke-width="1.5"/>
+<text x="486" y="76" font-size="13" fill="#2b2724" text-anchor="middle">0.54</text>
+<text x="500" y="299" font-size="13" fill="#2b2724" text-anchor="middle">2</text>
+<rect x="527" y="143.9" width="26" height="136.1" rx="0" fill="#d9c08f" stroke="#B07A2A" stroke-width="1.5"/>
+<text x="540" y="137.9" font-size="13" fill="#2b2724" text-anchor="middle">0.37</text>
+<text x="540" y="299" font-size="13" fill="#2b2724" text-anchor="middle">3</text>
+<rect x="567" y="230.5" width="26" height="49.5" rx="0" fill="#d9c08f" stroke="#B07A2A" stroke-width="1.5"/>
+<text x="580" y="224.5" font-size="13" fill="#2b2724" text-anchor="middle">0.14</text>
+<text x="580" y="299" font-size="13" fill="#2b2724" text-anchor="middle">4</text>
+<rect x="607" y="275.1" width="26" height="5" rx="0" fill="#d9c08f" stroke="#B07A2A" stroke-width="1.5"/>
+<text x="620" y="269.1" font-size="13" fill="#2b2724" text-anchor="middle">0.0135</text>
+<text x="620" y="299" font-size="13" fill="#2b2724" text-anchor="middle">5</text>
+<text x="520" y="322" font-size="13" fill="#2b2724" text-anchor="middle">age x (years)</text>
+<line x1="506.1" y1="280" x2="506.1" y2="70" stroke="#5B7F3A" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 4"/>
+<text x="524.1" y="80" font-size="14" fill="#5B7F3A" text-anchor="start">T = 2.15 years</text>
+<text x="524.1" y="106" font-size="14" fill="#2b2724" text-anchor="start">sum = R<tspan font-size="10.1" dy="3.9">0</tspan><tspan font-size="0.1" dy="-3.9">​</tspan> = 1.51</text>
+</svg>

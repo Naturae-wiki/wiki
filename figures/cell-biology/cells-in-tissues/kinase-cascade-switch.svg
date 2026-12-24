@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="400" viewBox="0 0 660 400" font-family="Helvetica, Arial, sans-serif">
+<text x="135" y="22" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">Three cycles in a chain</text>
+<text x="135" y="54" font-size="13" fill="#2F5D7C" text-anchor="middle">Ras-GTP (signal)</text>
+<line x1="135" y1="60" x2="135" y2="78" stroke="#2F5D7C" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="135,84 138.6,76 131.4,76" fill="#2F5D7C"/>
+<rect x="11" y="95" width="68" height="30" rx="8" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="45" y="115" font-size="13" fill="#2b2724" text-anchor="middle">Raf</text>
+<rect x="191" y="95" width="68" height="30" rx="8" fill="#dfe8ee" stroke="#2b2724" stroke-width="1.5"/>
+<text x="225" y="115" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">Raf*</text>
+<path d="M82,102Q135,78 183.4,99.9" fill="none" stroke="#2b2724" stroke-width="1.8"/>
+<polygon points="188,102 182.2,95.4 179.2,102" fill="#2b2724"/>
+<path d="M188,118Q135,142 86.6,120.1" fill="none" stroke="#8C3B2E" stroke-width="1.8"/>
+<polygon points="82,118 87.8,124.6 90.8,118" fill="#8C3B2E"/>
+<text x="135" y="148" font-size="13" fill="#8C3B2E" text-anchor="middle">switched off</text>
+<rect x="11" y="200" width="68" height="30" rx="8" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="45" y="220" font-size="13" fill="#2b2724" text-anchor="middle">MEK</text>
+<rect x="191" y="200" width="68" height="30" rx="8" fill="#dfe8ee" stroke="#2b2724" stroke-width="1.5"/>
+<text x="225" y="220" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">MEK-PP</text>
+<path d="M82,207Q135,183 183.4,204.9" fill="none" stroke="#2b2724" stroke-width="1.8"/>
+<polygon points="188,207 182.2,200.4 179.2,207" fill="#2b2724"/>
+<path d="M188,223Q135,247 86.6,225.1" fill="none" stroke="#8C3B2E" stroke-width="1.8"/>
+<polygon points="82,223 87.8,229.6 90.8,223" fill="#8C3B2E"/>
+<text x="135" y="253" font-size="13" fill="#8C3B2E" text-anchor="middle">phosphatase</text>
+<text x="135" y="214" font-size="13" fill="#2b2724" text-anchor="middle">2 ATP</text>
+<rect x="11" y="305" width="68" height="30" rx="8" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="45" y="325" font-size="13" fill="#2b2724" text-anchor="middle">ERK</text>
+<rect x="191" y="305" width="68" height="30" rx="8" fill="#dfe8ee" stroke="#2b2724" stroke-width="1.5"/>
+<text x="225" y="325" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">ERK-PP</text>
+<path d="M82,312Q135,288 183.4,309.9" fill="none" stroke="#2b2724" stroke-width="1.8"/>
+<polygon points="188,312 182.2,305.4 179.2,312" fill="#2b2724"/>
+<path d="M188,328Q135,352 86.6,330.1" fill="none" stroke="#8C3B2E" stroke-width="1.8"/>
+<polygon points="82,328 87.8,334.6 90.8,328" fill="#8C3B2E"/>
+<text x="135" y="358" font-size="13" fill="#8C3B2E" text-anchor="middle">phosphatase</text>
+<text x="135" y="319" font-size="13" fill="#2b2724" text-anchor="middle">2 ATP</text>
+<path d="M225,125L225,176L135,176" fill="none" stroke="#2F5D7C" stroke-width="1.6" stroke-linejoin="round"/>
+<line x1="135" y1="176" x2="135" y2="185" stroke="#2F5D7C" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="135,191 138.6,183 131.4,183" fill="#2F5D7C"/>
+<path d="M225,230L225,281L135,281" fill="none" stroke="#2F5D7C" stroke-width="1.6" stroke-linejoin="round"/>
+<line x1="135" y1="281" x2="135" y2="290" stroke="#2F5D7C" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="135,296 138.6,288 131.4,288" fill="#2F5D7C"/>
+<line x1="225" y1="335" x2="225" y2="360" stroke="#2F5D7C" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="225,366 228.6,358 221.4,358" fill="#2F5D7C"/>
+<text x="160" y="383" font-size="13" fill="#2F5D7C" text-anchor="middle">substrates, gene activity</text>
+<text x="490" y="22" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">Response at steady state</text>
+<line x1="335" y1="330" x2="645" y2="330" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="335" y1="330" x2="335" y2="50" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="335" y1="302" x2="645" y2="302" stroke="#cfc8bc" stroke-width="1" stroke-linecap="round"/>
+<line x1="335" y1="190" x2="645" y2="190" stroke="#cfc8bc" stroke-width="1" stroke-linecap="round"/>
+<line x1="335" y1="78" x2="645" y2="78" stroke="#cfc8bc" stroke-width="1" stroke-linecap="round"/>
+<line x1="331" y1="330" x2="335" y2="330" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="327" y="334.5" font-size="13" fill="#2b2724" text-anchor="end">0</text>
+<line x1="331" y1="302" x2="335" y2="302" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="327" y="306.5" font-size="13" fill="#2b2724" text-anchor="end">0.1</text>
+<line x1="331" y1="190" x2="335" y2="190" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="327" y="194.5" font-size="13" fill="#2b2724" text-anchor="end">0.5</text>
+<line x1="331" y1="78" x2="335" y2="78" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="327" y="82.5" font-size="13" fill="#2b2724" text-anchor="end">0.9</text>
+<line x1="331" y1="50" x2="335" y2="50" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="327" y="54.5" font-size="13" fill="#2b2724" text-anchor="end">1</text>
+<line x1="335" y1="330" x2="335" y2="334" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="335" y="350" font-size="13" fill="#2b2724" text-anchor="middle">0.1</text>
+<line x1="381.7" y1="330" x2="381.7" y2="334" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="381.7" y="350" font-size="13" fill="#2b2724" text-anchor="middle">0.2</text>
+<line x1="443.3" y1="330" x2="443.3" y2="334" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="443.3" y="350" font-size="13" fill="#2b2724" text-anchor="middle">0.5</text>
+<line x1="490" y1="330" x2="490" y2="334" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="490" y="350" font-size="13" fill="#2b2724" text-anchor="middle">1</text>
+<line x1="536.7" y1="330" x2="536.7" y2="334" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="536.7" y="350" font-size="13" fill="#2b2724" text-anchor="middle">2</text>
+<line x1="598.3" y1="330" x2="598.3" y2="334" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="598.3" y="350" font-size="13" fill="#2b2724" text-anchor="middle">5</text>
+<line x1="645" y1="330" x2="645" y2="334" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="645" y="350" font-size="13" fill="#2b2724" text-anchor="middle">10</text>
+<text x="490" y="372" font-size="13" fill="#2b2724" text-anchor="middle">signal / half-maximal signal (log scale)</text>
+<path d="M335,304.5L339.4,303L343.9,301.3L348.3,299.6L352.7,297.8L357.1,295.8L361.6,293.8L366,291.7L370.4,289.5L374.9,287.1L379.3,284.7L383.7,282.1L388.1,279.5L392.6,276.7L397,273.8L401.4,270.8L405.9,267.6L410.3,264.4L414.7,261L419.1,257.6L423.6,254L428,250.3L432.4,246.5L436.9,242.6L441.3,238.6L445.7,234.5L450.1,230.3L454.6,226L459,221.7L463.4,217.3L467.9,212.8L472.3,208.3L476.7,203.8L481.1,199.2L485.6,194.6L490,190L494.4,185.4L498.9,180.8L503.3,176.2L507.7,171.7L512.1,167.2L516.6,162.7L521,158.3L525.4,154L529.9,149.7L534.3,145.5L538.7,141.4L543.1,137.4L547.6,133.5L552,129.7L556.4,126L560.9,122.4L565.3,119L569.7,115.6L574.1,112.4L578.6,109.2L583,106.2L587.4,103.3L591.9,100.5L596.3,97.9L600.7,95.3L605.1,92.9L609.6,90.5L614,88.3L618.4,86.2L622.9,84.2L627.3,82.2L631.7,80.4L636.1,78.7L640.6,77L645,75.5" fill="none" stroke="#B07A2A" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="2 5"/>
+<line x1="502" y1="220" x2="536" y2="220" stroke="#B07A2A" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="2 5"/>
+<text x="542" y="224" font-size="13" fill="#B07A2A" text-anchor="start">one step: 81</text>
+<path d="M335,323.8L339.4,323L343.9,322.2L348.3,321.2L352.7,320.1L357.1,318.9L361.6,317.6L366,316.1L370.4,314.4L374.9,312.6L379.3,310.6L383.7,308.4L388.1,306L392.6,303.4L397,300.6L401.4,297.5L405.9,294.1L410.3,290.6L414.7,286.7L419.1,282.6L423.6,278.2L428,273.6L432.4,268.7L436.9,263.5L441.3,258.2L445.7,252.6L450.1,246.8L454.6,240.8L459,234.7L463.4,228.5L467.9,222.2L472.3,215.7L476.7,209.3L481.1,202.8L485.6,196.4L490,190L494.4,183.7L498.9,177.4L503.3,171.3L507.7,165.4L512.1,159.5L516.6,153.9L521,148.4L525.4,143.1L529.9,138.1L534.3,133.2L538.7,128.5L543.1,124L547.6,119.8L552,115.7L556.4,111.8L560.9,108.2L565.3,104.7L569.7,101.4L574.1,98.3L578.6,95.4L583,92.6L587.4,90L591.9,87.5L596.3,85.2L600.7,83L605.1,80.9L609.6,79L614,77.2L618.4,75.5L622.9,73.9L627.3,72.4L631.7,71L636.1,69.6L640.6,68.4L645,67.2" fill="none" stroke="#5B7F3A" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="9 5"/>
+<line x1="502" y1="242" x2="536" y2="242" stroke="#5B7F3A" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="9 5"/>
+<text x="542" y="246" font-size="13" fill="#5B7F3A" text-anchor="start">two steps: 25</text>
+<path d="M335,329.9L339.4,329.8L343.9,329.8L348.3,329.7L352.7,329.6L357.1,329.5L361.6,329.4L366,329.2L370.4,329L374.9,328.7L379.3,328.4L383.7,327.9L388.1,327.4L392.6,326.7L397,325.8L401.4,324.7L405.9,323.3L410.3,321.7L414.7,319.6L419.1,317.1L423.6,314.1L428,310.5L432.4,306.3L436.9,301.4L441.3,295.6L445.7,289.1L450.1,281.7L454.6,273.6L459,264.6L463.4,255L467.9,244.8L472.3,234.1L476.7,223.2L481.1,212L485.6,200.9L490,190L494.4,179.3L498.9,169.1L503.3,159.3L507.7,150.1L512.1,141.4L516.6,133.4L521,125.9L525.4,119L529.9,112.8L534.3,107L538.7,101.8L543.1,97L547.6,92.7L552,88.8L556.4,85.3L560.9,82.1L565.3,79.2L569.7,76.6L574.1,74.2L578.6,72.1L583,70.2L587.4,68.4L591.9,66.8L596.3,65.4L600.7,64.1L605.1,62.9L609.6,61.9L614,60.9L618.4,60L622.9,59.2L627.3,58.5L631.7,57.8L636.1,57.2L640.6,56.6L645,56.1" fill="none" stroke="#2F5D7C" stroke-width="2.4" stroke-linejoin="round"/>
+<line x1="502" y1="264" x2="536" y2="264" stroke="#2F5D7C" stroke-width="2.4" stroke-linecap="round"/>
+<text x="542" y="268" font-size="13" fill="#2F5D7C" text-anchor="start">cascade: 7.0</text>
+<path d="M335,328.5L339.4,328.4L343.9,328.3L348.3,328.2L352.7,328L357.1,327.9L361.6,327.7L366,327.5L370.4,327.3L374.9,327.1L379.3,326.8L383.7,326.6L388.1,326.3L392.6,326L397,325.6L401.4,325.2L405.9,324.8L410.3,324.3L414.7,323.7L419.1,323L423.6,322.3L428,321.5L432.4,320.5L436.9,319.4L441.3,318L445.7,316.4L450.1,314.5L454.6,312.1L459,309.1L463.4,305.2L467.9,300L472.3,292.8L476.7,282L481.1,264.9L485.6,235.7L490,190L494.4,144.3L498.9,115.1L503.3,98L507.7,87.2L512.1,80L516.6,74.8L521,70.9L525.4,67.9L529.9,65.5L534.3,63.6L538.7,62L543.1,60.6L547.6,59.5L552,58.5L556.4,57.7L560.9,57L565.3,56.3L569.7,55.7L574.1,55.2L578.6,54.8L583,54.4L587.4,54L591.9,53.7L596.3,53.4L600.7,53.2L605.1,52.9L609.6,52.7L614,52.5L618.4,52.3L622.9,52.1L627.3,52L631.7,51.8L636.1,51.7L640.6,51.6L645,51.5" fill="none" stroke="#8C3B2E" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="11 4 2 4"/>
+<line x1="502" y1="286" x2="536" y2="286" stroke="#8C3B2E" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="11 4 2 4"/>
+<text x="542" y="290" font-size="13" fill="#8C3B2E" text-anchor="start">zero order: 2.0</text>
+<text x="502" y="204" font-size="13" fill="#2b2724" text-anchor="start">EC<tspan font-size="9.4" dy="3.6">90</tspan><tspan font-size="0.1" dy="-3.6">​</tspan>/EC<tspan font-size="9.4" dy="3.6">10</tspan><tspan font-size="0.1" dy="-3.6">​</tspan></text>
+</svg>

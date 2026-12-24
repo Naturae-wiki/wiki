@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="410" viewBox="0 0 660 410" font-family="Helvetica, Arial, sans-serif">
+<rect x="80" y="40" width="279" height="310" rx="0" fill="#efe6d3" stroke="none" stroke-width="1.5"/>
+<line x1="80" y1="40" x2="80" y2="350" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="80" y1="169.2" x2="500" y2="169.2" stroke="#2b2724" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="80" y1="350" x2="500" y2="350" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="75" y1="40" x2="80" y2="40" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="71" y="44.5" font-size="13" fill="#2b2724" text-anchor="end">1.0</text>
+<line x1="75" y1="104.6" x2="80" y2="104.6" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="71" y="109.1" font-size="13" fill="#2b2724" text-anchor="end">0.5</text>
+<line x1="75" y1="169.2" x2="80" y2="169.2" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="71" y="173.7" font-size="13" fill="#2b2724" text-anchor="end">0.0</text>
+<line x1="75" y1="233.8" x2="80" y2="233.8" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="71" y="238.2" font-size="13" fill="#2b2724" text-anchor="end">−0.5</text>
+<line x1="75" y1="298.3" x2="80" y2="298.3" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="71" y="302.8" font-size="13" fill="#2b2724" text-anchor="end">−1.0</text>
+<line x1="80" y1="350" x2="80" y2="355" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="80" y="370" font-size="13" fill="#2b2724" text-anchor="middle">0.75</text>
+<line x1="164" y1="350" x2="164" y2="355" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="164" y="370" font-size="13" fill="#2b2724" text-anchor="middle">0.80</text>
+<line x1="248" y1="350" x2="248" y2="355" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="248" y="370" font-size="13" fill="#2b2724" text-anchor="middle">0.85</text>
+<line x1="332" y1="350" x2="332" y2="355" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="332" y="370" font-size="13" fill="#2b2724" text-anchor="middle">0.90</text>
+<line x1="416" y1="350" x2="416" y2="355" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="416" y="370" font-size="13" fill="#2b2724" text-anchor="middle">0.95</text>
+<line x1="500" y1="350" x2="500" y2="355" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="500" y="370" font-size="13" fill="#2b2724" text-anchor="middle">1.00</text>
+<text x="290" y="392" font-size="13" fill="#2b2724" text-anchor="middle">cell volume / volume at full turgor</text>
+<text x="20" y="24" font-size="13" fill="#2b2724" text-anchor="start">potential (MPa)</text>
+<path d="M80,326.9L86,326.2L92,325.4L98,324.7L104,324L110,323.3L116,322.6L122,321.8L128,321.1L134,320.5L140,319.8L146,319.1L152,318.4L158,317.7L164,317.1L170,316.4L176,315.8L182,315.1L188,314.5L194,313.8L200,313.2L206,312.6L212,312L218,311.4L224,310.8L230,310.2L236,309.6L242,309L248,308.4L254,307.8L260,307.2L266,306.6L272,306.1L278,305.5L284,305L290,304.4L296,303.8L302,303.3L308,302.8L314,302.2L320,301.7L326,301.2L332,300.6L338,300.1L344,299.6L350,299.1L356,298.6L362,298.1L368,297.6L374,297.1L380,296.6L386,296.1L392,295.6L398,295.1L404,294.7L410,294.2L416,293.7L422,293.3L428,292.8L434,292.3L440,291.9L446,291.4L452,291L458,290.5L464,290.1L470,289.6L476,289.2L482,288.8L488,288.3L494,287.9L500,287.5" fill="none" stroke="#2F5D7C" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="8 4"/>
+<path d="M80,169.2L359,169.2L500,50.8" fill="none" stroke="#8C3B2E" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="2 4"/>
+<path d="M359,298.3L361.4,296.2L363.7,294L366.1,291.8L368.4,289.7L370.8,287.5L373.1,285.3L375.5,283.2L377.8,281L380.2,278.8L382.5,276.7L384.9,274.5L387.2,272.3L389.6,270.2L391.9,268L394.3,265.9L396.6,263.7L399,261.5L401.3,259.4L403.7,257.2L406,255.1L408.4,252.9L410.7,250.7L413.1,248.6L415.4,246.4L417.8,244.3L420.1,242.1L422.5,240L424.8,237.8L427.2,235.7L429.5,233.5L431.9,231.4L434.2,229.2L436.6,227.1L438.9,224.9L441.3,222.8L443.6,220.6L446,218.5L448.3,216.3L450.7,214.2L453,212L455.4,209.9L457.7,207.7L460.1,205.6L462.4,203.4L464.8,201.3L467.1,199.1L469.5,197L471.8,194.9L474.2,192.7L476.5,190.6L478.9,188.4L481.2,186.3L483.6,184.1L485.9,182L488.3,179.9L490.6,177.7L493,175.6L495.3,173.4L497.7,171.3L500,169.2" fill="none" stroke="#2b2724" stroke-width="3" stroke-linejoin="round"/>
+<text x="508" y="55.8" font-size="13" fill="#8C3B2E" text-anchor="start">pressure, Ψ<tspan font-size="9.4" dy="3.6">p</tspan><tspan font-size="0.1" dy="-3.6">​</tspan></text>
+<text x="508" y="174.2" font-size="13" fill="#2b2724" text-anchor="start" font-weight="bold">total, Ψ</text>
+<text x="508" y="292.5" font-size="13" fill="#2F5D7C" text-anchor="start">solute, Ψ<tspan font-size="9.4" dy="3.6">s</tspan><tspan font-size="0.1" dy="-3.6">​</tspan></text>
+<text x="217.8" y="89.1" font-size="13" fill="#2b2724" text-anchor="middle">no turgor</text>
+<text x="217.8" y="107.1" font-size="13" fill="#2b2724" text-anchor="middle">Ψ = Ψ<tspan font-size="9.4" dy="3.6">s</tspan><tspan font-size="0.1" dy="-3.6">​</tspan></text>
+<text x="407.6" y="58.1" font-size="13" fill="#2b2724" text-anchor="middle">turgid</text>
+<circle cx="395" cy="265.2" r="5" fill="#B07A2A" stroke="#2b2724" stroke-width="1.5"/>
+<line x1="401" y1="265.2" x2="436.2" y2="265.2" stroke="#2b2724" stroke-width="1" stroke-linecap="round"/>
+<text x="439.5" y="270.2" font-size="13" fill="#2b2724" text-anchor="start">cell in 0.3 mol/L sucrose</text>
+</svg>

@@ -1,0 +1,33 @@
+import sys
+from pathlib import Path
+sys.path.insert(0, str(next(p for p in Path(__file__).resolve().parents if p.name == "figures")))
+from naturae import plt, np, INK, RED, BLUE, GREEN, OCHRE, arrow, bare, save
+
+fig, (l, r) = plt.subplots(1, 2, figsize=(7.2, 3.9))
+x = np.linspace(-2.5, 2.5, 80)
+l.plot(x, x**2, color=BLUE)
+l.plot(x + 2, x**2 - 3, color=RED)
+arrow(l, (0, 0), (2, -3), color=INK, lw=1.3)
+l.text(-2.35, 6.0, "$x^2$", color=BLUE, ha="left", va="bottom")
+l.text(5.0, 3.6, "$(x-2)^2-3$", color=RED, ha="right", va="bottom")
+l.set_xlim(-3, 5)
+l.set_ylim(-3.6, 7)
+u = np.linspace(0, 3.1, 80)
+r.plot(2 + u, u**2 - 3, color=RED)
+r.plot(u**2 - 3, 2 + u, color=BLUE)
+r.plot([-3.5, 6.5], [-3.5, 6.5], "--", color=INK, lw=1)
+r.plot([4, 1], [1, 4], "o", color=INK, ms=4)
+r.text(4.3, 0.6, "(4, 1)", ha="left", va="center")
+r.text(0.8, 4.4, "(1, 4)", ha="right", va="bottom")
+r.text(3.2, -2.3, "$f$", color=RED)
+r.text(-2.9, 3.0, "$f^{-1}$", color=BLUE, ha="right", va="bottom")
+r.set_xlim(-4, 7)
+r.set_ylim(-4, 7)
+r.set_aspect("equal")
+for ax in (l, r):
+    ax.axhline(0, color=INK, lw=0.6)
+    ax.axvline(0, color=INK, lw=0.6)
+    ax.set_xlabel("$x$")
+    ax.set_ylabel("$y$")
+fig.tight_layout()
+save(fig)
