@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 290" width="660" height="290" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724" stroke-linejoin="round">
+<path d="M50 215H314l-6 -3m6 3l-6 3M50 239V45" fill="none" stroke="#2b2724" stroke-width="1"/>
+<path d="M50.0 65.0L54.2 65.7L58.4 68.0L62.6 71.6L66.8 76.7L71.0 83.0L75.2 90.4L79.4 98.9L83.6 108.1L87.8 118.1L92.0 128.5L96.2 139.2L100.4 150.0L104.6 160.7L108.8 171.1L113.0 181.1L117.2 190.5L121.4 199.2L125.6 207.0L129.8 214.0L134.0 220.0L138.2 224.9L142.4 228.8L146.6 231.7L150.8 233.7L155.0 234.7L159.2 234.8L163.4 234.2L167.6 232.9L171.8 231.1L176.0 228.8L180.2 226.3L184.4 223.5L188.6 220.7L192.8 217.9L197.0 215.2L201.2 212.7L205.4 210.6L209.6 208.7L213.8 207.3L218.0 206.2L222.2 205.6L226.4 205.3L230.6 205.5L234.8 206.0L239.0 206.8L243.2 207.9L247.4 209.2L251.6 210.6L255.8 212.2L260.0 213.7L264.2 215.2L268.4 216.6L272.6 217.9L276.8 218.9L281.0 219.8L285.2 220.5L289.4 220.9L293.6 221.0L297.8 220.9L302.0 220.6" fill="none" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="130.5" cy="215" r="4.5" fill="#8C3B2E"/>
+<path d="M130.5 209V163" fill="none" stroke="#8C3B2E" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="134.5" y="157.0" text-anchor="start" fill="#8C3B2E">first zero, <tspan font-style="italic">kR</tspan> = 3.83</text>
+<path d="M50 213v4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="58.0" y="247.0" text-anchor="middle" fill="#2b2724">0</text>
+<path d="M92 213v4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="92.0" y="247.0" text-anchor="middle" fill="#2b2724">2</text>
+<path d="M134 213v4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="134.0" y="247.0" text-anchor="middle" fill="#2b2724">4</text>
+<path d="M176 213v4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="176.0" y="247.0" text-anchor="middle" fill="#2b2724">6</text>
+<path d="M218 213v4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="218.0" y="247.0" text-anchor="middle" fill="#2b2724">8</text>
+<path d="M260 213v4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="260.0" y="247.0" text-anchor="middle" fill="#2b2724">10</text>
+<path d="M302 213v4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="302.0" y="247.0" text-anchor="middle" fill="#2b2724">12</text>
+<path d="M50 140.0h-4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="42.0" y="144.0" text-anchor="end" fill="#2b2724">0.5</text>
+<path d="M50 65h-4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="42.0" y="69.0" text-anchor="end" fill="#2b2724">1</text>
+<text x="176.0" y="271.0" text-anchor="middle" fill="#2b2724"><tspan font-style="italic">kR</tspan></text>
+<text x="170.0" y="20.0" text-anchor="middle" fill="#2b2724">Hankel transform of a uniform disk</text>
+<text x="92.0" y="92.0" text-anchor="start" fill="#2F5D7C"><tspan font-style="italic">F</tspan>₀(<tspan font-style="italic">k</tspan>) / <tspan font-style="italic">F</tspan>₀(0)</text>
+<path d="M370 215H640.0l-6 -3m6 3l-6 3M370 215V70" fill="none" stroke="#2b2724" stroke-width="1"/>
+<path d="M375.0 85.9L379.3 86.0L383.6 86.2L388.0 86.4L392.3 86.7L396.6 86.9L400.9 87.3L405.2 87.7L409.6 88.1L413.9 88.6L418.2 89.3L422.5 90.0L426.8 90.8L431.2 91.8L435.5 93.0L439.8 94.3L444.1 95.9L448.4 97.6L452.8 99.7L457.1 102.1L461.4 104.8L465.7 107.9L470.0 111.5L474.4 115.5L478.7 120.0L483.0 125.0L487.3 130.6L491.6 136.7L496.0 143.3L500.3 150.3L504.6 157.7L508.9 165.3L513.2 172.9L517.6 180.4L521.9 187.5L526.2 194.0L530.5 199.7L534.8 204.4L539.2 208.2L543.5 210.9L547.8 212.7L552.1 213.9L556.4 214.5L560.8 214.8L565.1 214.9L569.4 215.0L573.7 215.0L578.0 215.0L582.4 215.0L586.7 215.0L591.0 215.0" fill="none" stroke="#2F5D7C" stroke-width="2"/>
+<path d="M375.0 88.5L379.3 89.0L383.6 89.7L388.0 90.5L392.3 91.5L396.6 92.6L400.9 93.8L405.2 95.3L409.6 97.0L413.9 99.0L418.2 101.2L422.5 103.9L426.8 106.8L431.2 110.2L435.5 114.1L439.8 118.4L444.1 123.3L448.4 128.7L452.8 134.6L457.1 141.0L461.4 147.9L465.7 155.2L470.0 162.7L474.4 170.3L478.7 177.9L483.0 185.2L487.3 191.9L491.6 197.9L496.0 202.9L500.3 207.0L504.6 210.1L508.9 212.2L513.2 213.6L517.6 214.3L521.9 214.7L526.2 214.9L530.5 215.0L534.8 215.0L539.2 215.0L543.5 215.0L547.8 215.0L552.1 215.0L556.4 215.0L560.8 215.0L565.1 215.0L569.4 215.0L573.7 215.0L578.0 215.0L582.4 215.0L586.7 215.0L591.0 215.0" fill="none" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="6 4"/>
+<path d="M500.1 150.0H462.7l6 -3.5m-6 3.5l6 3.5" fill="none" stroke="#2b2724" stroke-width="1.4"/>
+<text x="510.1" y="144.0" text-anchor="start" fill="#2b2724">shift by ln 4</text>
+<path d="M402 215v4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="402.0" y="232.0" text-anchor="middle" fill="#2b2724">−4</text>
+<path d="M456 215v4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="456.0" y="232.0" text-anchor="middle" fill="#2b2724">−2</text>
+<path d="M510 215v4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="510.0" y="232.0" text-anchor="middle" fill="#2b2724">0</text>
+<path d="M564 215v4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="564.0" y="232.0" text-anchor="middle" fill="#2b2724">2</text>
+<path d="M618 215v4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="618.0" y="232.0" text-anchor="middle" fill="#2b2724">4</text>
+<path d="M370 215h-4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="362.0" y="219.0" text-anchor="end" fill="#2b2724">0</text>
+<path d="M370 85h-4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="362.0" y="89.0" text-anchor="end" fill="#2b2724">1</text>
+<text x="510.0" y="255.0" text-anchor="middle" fill="#2b2724">ln x</text>
+<text x="510.0" y="20.0" text-anchor="middle" fill="#2b2724">Dilation becomes translation</text>
+<path d="M405 44h26" fill="none" stroke="#2F5D7C" stroke-width="2"/>
+<text x="437.0" y="48.0" text-anchor="start" fill="#2b2724"><tspan font-style="italic">f</tspan>(<tspan font-style="italic">x</tspan>) = e<tspan dy="-4" font-size="11">−x</tspan></text>
+<path d="M525 44h26" fill="none" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="557.0" y="48.0" text-anchor="start" fill="#2b2724"><tspan font-style="italic">f</tspan>(4<tspan font-style="italic">x</tspan>)</text>
+</svg>
