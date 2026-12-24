@@ -15,7 +15,7 @@ references:
     url: "https://en.wikipedia.org/wiki/Second_law_of_thermodynamics"
     license: "CC-BY-SA-4.0"
     note: "The Clausius statement, its date and the clause on no other change."
-aliases: [enunciato di Clausius]
+aliases: [enunciato di Clausius, second law of thermodynamics, secondo principio della termodinamica]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []
