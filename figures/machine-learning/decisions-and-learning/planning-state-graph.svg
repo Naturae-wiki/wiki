@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 300" width="700" height="300" font-family="sans-serif">
+<path d="M96 106 L96 204" fill="none" stroke="#8C3B2E" stroke-width="3"/>
+<path d="M124 204 L124 106" fill="none" stroke="#8a837c" stroke-width="1.5"/>
+<path d="M172 220 L288 220" fill="none" stroke="#8C3B2E" stroke-width="3"/>
+<path d="M364 204 L364 106" fill="none" stroke="#8C3B2E" stroke-width="3"/>
+<path d="M288 240 L172 240" fill="none" stroke="#8a837c" stroke-width="1.5"/>
+<path d="M336 106 L336 204" fill="none" stroke="#8a837c" stroke-width="1.5"/>
+<path d="M412 70 L528 70" fill="none" stroke="#8C3B2E" stroke-width="3"/>
+<path d="M576 106 L576 204" fill="none" stroke="#8a837c" stroke-width="1.5"/>
+<path d="M528 90 L412 90" fill="none" stroke="#8a837c" stroke-width="1.5"/>
+<path d="M604 204 L604 106" fill="none" stroke="#8a837c" stroke-width="1.5"/>
+<rect x="48" y="54" width="124" height="52" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M96 204 L99.5 195.7 L92.5 195.7 Z" fill="#8C3B2E"/>
+<rect x="48" y="204" width="124" height="52" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M124 106 L120.5 114.3 L127.5 114.3 Z" fill="#8a837c"/>
+<path d="M288 220 L279.7 216.5 L279.7 223.5 Z" fill="#8C3B2E"/>
+<rect x="288" y="204" width="124" height="52" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M364 106 L360.5 114.3 L367.5 114.3 Z" fill="#8C3B2E"/>
+<path d="M172 240 L180.3 243.5 L180.3 236.5 Z" fill="#8a837c"/>
+<rect x="288" y="54" width="124" height="52" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M336 204 L339.5 195.7 L332.5 195.7 Z" fill="#8a837c"/>
+<path d="M528 70 L519.7 66.5 L519.7 73.5 Z" fill="#8C3B2E"/>
+<rect x="528" y="54" width="124" height="52" fill="#dfe8d5" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M576 204 L579.5 195.7 L572.5 195.7 Z" fill="#8a837c"/>
+<path d="M412 90 L420.3 93.5 L420.3 86.5 Z" fill="#8a837c"/>
+<rect x="528" y="204" width="124" height="52" fill="#dfe8d5" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M604 106 L600.5 114.3 L607.5 114.3 Z" fill="#8a837c"/>
+<text x="110" y="76.4" font-size="13" fill="#2b2724" text-anchor="middle">van at A</text>
+<text x="110" y="92.7" font-size="13" fill="#2b2724" text-anchor="middle">parcel at B</text>
+<text x="90" y="147.2" font-size="12" fill="#8C3B2E" text-anchor="end">drive(A,B)</text>
+<text x="110" y="226.4" font-size="13" fill="#2b2724" text-anchor="middle">van at B</text>
+<text x="110" y="242.7" font-size="13" fill="#2b2724" text-anchor="middle">parcel at B</text>
+<text x="130" y="171.2" font-size="12" fill="#8a837c">drive(B,A)</text>
+<text x="230" y="213.2" font-size="12" fill="#8C3B2E" text-anchor="middle">load(B)</text>
+<text x="350" y="226.4" font-size="13" fill="#2b2724" text-anchor="middle">van at B</text>
+<text x="350" y="242.7" font-size="13" fill="#2b2724" text-anchor="middle">parcel in van</text>
+<text x="370" y="171.2" font-size="12" fill="#8C3B2E">drive(B,A)</text>
+<text x="230" y="255.2" font-size="12" fill="#8a837c" text-anchor="middle">unload(B)</text>
+<text x="350" y="76.4" font-size="13" fill="#2b2724" text-anchor="middle">van at A</text>
+<text x="350" y="92.7" font-size="13" fill="#2b2724" text-anchor="middle">parcel in van</text>
+<text x="330" y="147.2" font-size="12" fill="#8a837c" text-anchor="end">drive(A,B)</text>
+<text x="470" y="63.2" font-size="12" fill="#8C3B2E" text-anchor="middle">unload(A)</text>
+<text x="590" y="76.4" font-size="13" fill="#2b2724" text-anchor="middle">van at A</text>
+<text x="590" y="92.7" font-size="13" fill="#2b2724" text-anchor="middle">parcel at A</text>
+<text x="570" y="147.2" font-size="12" fill="#8a837c" text-anchor="end">drive(A,B)</text>
+<text x="470" y="105.2" font-size="12" fill="#8a837c" text-anchor="middle">load(A)</text>
+<text x="590" y="226.4" font-size="13" fill="#2b2724" text-anchor="middle">van at B</text>
+<text x="590" y="242.7" font-size="13" fill="#2b2724" text-anchor="middle">parcel at A</text>
+<text x="610" y="171.2" font-size="12" fill="#8a837c">drive(B,A)</text>
+<text x="110" y="34.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">start</text>
+<text x="590" y="34.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">goal states</text>
+</svg>

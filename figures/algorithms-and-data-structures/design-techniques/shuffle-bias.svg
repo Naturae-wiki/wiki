@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" width="720" height="330" font-family="sans-serif">
+<path d="M55 265 L335 265" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M405 265 L685 265" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="65" y="105" width="34" height="160" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="110" y="65" width="34" height="200" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="155" y="65" width="34" height="200" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="200" y="65" width="34" height="200" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="245" y="105" width="34" height="160" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="290" y="105" width="34" height="160" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M55 85.0 H335" stroke="#2b2724" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="415" y="85" width="34" height="180" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="460" y="85" width="34" height="180" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="505" y="85" width="34" height="180" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="550" y="85" width="34" height="180" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="595" y="85" width="34" height="180" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="640" y="85" width="34" height="180" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M405 85.0 H685" stroke="#2b2724" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="195" y="23.2" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">any position: 27 sequences</text>
+<text x="82" y="284.9" font-size="14" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">abc</text>
+<text x="82" y="255.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">4</text>
+<text x="127" y="284.9" font-size="14" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">acb</text>
+<text x="127" y="255.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">5</text>
+<text x="172" y="284.9" font-size="14" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">bac</text>
+<text x="172" y="255.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">5</text>
+<text x="217" y="284.9" font-size="14" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">bca</text>
+<text x="217" y="255.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">5</text>
+<text x="262" y="284.9" font-size="14" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">cab</text>
+<text x="262" y="255.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">4</text>
+<text x="307" y="284.9" font-size="14" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">cba</text>
+<text x="307" y="255.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">4</text>
+<text x="195" y="49.2" font-size="12" fill="#2b2724" text-anchor="middle">dashed line: probability 1/6</text>
+<text x="545" y="23.2" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">Fisher-Yates: 6 sequences</text>
+<text x="432" y="284.9" font-size="14" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">abc</text>
+<text x="432" y="255.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">1</text>
+<text x="477" y="284.9" font-size="14" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">acb</text>
+<text x="477" y="255.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">1</text>
+<text x="522" y="284.9" font-size="14" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">bac</text>
+<text x="522" y="255.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">1</text>
+<text x="567" y="284.9" font-size="14" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">bca</text>
+<text x="567" y="255.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">1</text>
+<text x="612" y="284.9" font-size="14" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">cab</text>
+<text x="612" y="255.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">1</text>
+<text x="657" y="284.9" font-size="14" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">cba</text>
+<text x="657" y="255.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">1</text>
+<text x="545" y="49.2" font-size="12" fill="#2b2724" text-anchor="middle">dashed line: probability 1/6</text>
+<text x="360" y="316.6" font-size="13" fill="#2b2724" text-anchor="middle">Height of a bar: probability of the order. Number in the bar: sequences that lead to it.</text>
+</svg>

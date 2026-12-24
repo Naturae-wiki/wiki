@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 320" width="700" height="320" font-family="sans-serif">
+<rect x="113" y="165" width="64" height="32" fill="#ffffff" stroke="#2b2724" stroke-width="1.2"/>
+<rect x="113" y="121" width="134" height="32" fill="#ffffff" stroke="#2b2724" stroke-width="1.2"/>
+<rect x="253" y="165" width="64" height="32" fill="#ffffff" stroke="#2b2724" stroke-width="1.2"/>
+<rect x="113" y="77" width="274" height="32" fill="#f0e3cc" stroke="#2b2724" stroke-width="2.5"/>
+<rect x="393" y="165" width="64" height="32" fill="#ffffff" stroke="#2b2724" stroke-width="1.2"/>
+<rect x="393" y="121" width="134" height="32" fill="#f0e3cc" stroke="#2b2724" stroke-width="2.5"/>
+<rect x="533" y="165" width="64" height="32" fill="#f0e3cc" stroke="#2b2724" stroke-width="2.5"/>
+<rect x="113" y="33" width="554" height="32" fill="#ffffff" stroke="#2b2724" stroke-width="1.2"/>
+<rect x="110" y="222" width="70" height="32" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="180" y="222" width="70" height="32" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="250" y="222" width="70" height="32" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="320" y="222" width="70" height="32" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="390" y="222" width="70" height="32" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="460" y="222" width="70" height="32" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="530" y="222" width="70" height="32" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="600" y="222" width="70" height="32" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<text x="145" y="185.6" font-size="13" fill="#2b2724" text-anchor="middle">T1 = 3</text>
+<text x="180" y="141.6" font-size="13" fill="#2b2724" text-anchor="middle">T2 = 4</text>
+<text x="285" y="185.6" font-size="13" fill="#2b2724" text-anchor="middle">T3 = 4</text>
+<text x="250" y="97.5" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">T4 = 9</text>
+<text x="425" y="185.6" font-size="13" fill="#2b2724" text-anchor="middle">T5 = 5</text>
+<text x="460" y="141.6" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">T6 = 14</text>
+<text x="565" y="185.6" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">T7 = 2</text>
+<text x="390" y="53.5" font-size="13" fill="#2b2724" text-anchor="middle">T8 = 31</text>
+<text x="96" y="185.6" font-size="13" fill="#2b2724" text-anchor="end">length 1</text>
+<text x="96" y="141.6" font-size="13" fill="#2b2724" text-anchor="end">length 2</text>
+<text x="96" y="97.5" font-size="13" fill="#2b2724" text-anchor="end">length 4</text>
+<text x="96" y="53.5" font-size="13" fill="#2b2724" text-anchor="end">length 8</text>
+<text x="96" y="242.6" font-size="13" fill="#2b2724" text-anchor="end">array a</text>
+<text x="145" y="242.9" font-size="14" fill="#2b2724" text-anchor="middle">3</text>
+<text x="215" y="242.9" font-size="14" fill="#2b2724" text-anchor="middle">1</text>
+<text x="285" y="242.9" font-size="14" fill="#2b2724" text-anchor="middle">4</text>
+<text x="355" y="242.9" font-size="14" fill="#2b2724" text-anchor="middle">1</text>
+<text x="425" y="242.9" font-size="14" fill="#2b2724" text-anchor="middle">5</text>
+<text x="495" y="242.9" font-size="14" fill="#2b2724" text-anchor="middle">9</text>
+<text x="565" y="242.9" font-size="14" fill="#2b2724" text-anchor="middle">2</text>
+<text x="635" y="242.9" font-size="14" fill="#2b2724" text-anchor="middle">6</text>
+<text x="96" y="276.6" font-size="13" fill="#2b2724" text-anchor="end">position</text>
+<text x="96" y="298.6" font-size="13" fill="#2b2724" text-anchor="end">in binary</text>
+<text x="145" y="276.6" font-size="13" fill="#2b2724" text-anchor="middle">1</text>
+<text x="145" y="298.6" font-size="13" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">0001</text>
+<text x="215" y="276.6" font-size="13" fill="#2b2724" text-anchor="middle">2</text>
+<text x="215" y="298.6" font-size="13" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">0010</text>
+<text x="285" y="276.6" font-size="13" fill="#2b2724" text-anchor="middle">3</text>
+<text x="285" y="298.6" font-size="13" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">0011</text>
+<text x="355" y="276.6" font-size="13" fill="#2b2724" text-anchor="middle">4</text>
+<text x="355" y="298.6" font-size="13" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">0100</text>
+<text x="425" y="276.6" font-size="13" fill="#2b2724" text-anchor="middle">5</text>
+<text x="425" y="298.6" font-size="13" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">0101</text>
+<text x="495" y="276.6" font-size="13" fill="#2b2724" text-anchor="middle">6</text>
+<text x="495" y="298.6" font-size="13" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">0110</text>
+<text x="565" y="276.6" font-size="13" fill="#2b2724" text-anchor="middle">7</text>
+<text x="565" y="298.6" font-size="13" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">0111</text>
+<text x="635" y="276.6" font-size="13" fill="#2b2724" text-anchor="middle">8</text>
+<text x="635" y="298.6" font-size="13" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">1000</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" font-family="sans-serif">
+<path d="M349.5 114.1 Q380 114.1 410.5 114.1" fill="none" stroke="#2b2724" stroke-width="2.5"/>
+<path d="M443.5 133.1 Q458.8 159.5 474 185.9" fill="none" stroke="#2b2724" stroke-width="2.5"/>
+<path d="M474 224.1 Q458.8 250.5 443.5 276.9" fill="none" stroke="#2b2724" stroke-width="2.5"/>
+<path d="M410.5 295.9 Q380 295.9 349.5 295.9" fill="none" stroke="#8a837c" stroke-width="1.5"/>
+<path d="M316.5 276.9 Q301.2 250.5 286 224.1" fill="none" stroke="#8a837c" stroke-width="1.5"/>
+<path d="M286 185.9 Q301.2 159.5 316.5 133.1" fill="none" stroke="#8a837c" stroke-width="1.5"/>
+<path d="M380 64 L380 108.1" fill="none" stroke="#5B7F3A" stroke-width="1.5" stroke-dasharray="3 4"/>
+<path d="M463.8 156.5 L510.8 143.5" fill="none" stroke="#8C3B2E" stroke-width="1.5" stroke-dasharray="3 4"/>
+<path d="M463.8 250.5 L510.8 250.5" fill="none" stroke="#2F5D7C" stroke-width="1.5" stroke-dasharray="3 4"/>
+<circle cx="327.5" cy="114.1" r="22" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="432.5" cy="114.1" r="22" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="485" cy="205" r="22" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="432.5" cy="295.9" r="22" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="327.5" cy="295.9" r="22" fill="#ffffff" stroke="#8a837c" stroke-width="1.5"/>
+<circle cx="275" cy="205" r="22" fill="#ffffff" stroke="#8a837c" stroke-width="1.5"/>
+<text x="327.5" y="119" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">C</text>
+<text x="432.5" y="119" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">L1</text>
+<text x="485" y="209.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">L2</text>
+<text x="432.5" y="300.8" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">C'</text>
+<text x="327.5" y="300.8" font-size="14" fill="#8a837c" text-anchor="middle">L1'</text>
+<text x="275" y="209.9" font-size="14" fill="#8a837c" text-anchor="middle">L2'</text>
+<text x="295.5" y="118.6" font-size="13" fill="#2b2724" text-anchor="end">order 1</text>
+<text x="464.5" y="306.5" font-size="13" fill="#2b2724">order 0</text>
+<text x="380" y="38.9" font-size="14" fill="#5B7F3A" text-anchor="middle">1. as if L2 were the traitor:</text>
+<text x="380" y="57.9" font-size="14" fill="#5B7F3A" text-anchor="middle" font-weight="bold">L1 decides 1</text>
+<text x="516.8" y="138.4" font-size="14" fill="#8C3B2E">3. as if C were the traitor:</text>
+<text x="516.8" y="157.4" font-size="14" fill="#8C3B2E" font-weight="bold">L1 and L2 agree</text>
+<text x="516.8" y="245.4" font-size="14" fill="#2F5D7C">2. as if L1 were the traitor:</text>
+<text x="516.8" y="264.4" font-size="14" fill="#2F5D7C" font-weight="bold">L2 decides 0</text>
+<text x="380" y="354.6" font-size="13" fill="#2b2724" text-anchor="middle">The three claims concern one and the same run, and they contradict each other.</text>
+<text x="380" y="374.6" font-size="13" fill="#2b2724" text-anchor="middle">Grey programs only complete the ring.</text>
+</svg>
