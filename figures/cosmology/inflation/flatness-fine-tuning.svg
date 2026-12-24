@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" width="640" height="380" font-family="sans-serif">
+<path d="M 80 25 L 80 310 L 600 310" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<line x1="80.0" y1="310" x2="80.0" y2="315" stroke="#2b2724"/>
+<text x="80.0" y="331" fill="#2b2724" font-size="12" text-anchor="middle">1</text>
+<line x1="206.1" y1="310" x2="206.1" y2="315" stroke="#2b2724"/>
+<text x="206.1" y="331" fill="#2b2724" font-size="12" text-anchor="middle">10<tspan dy="-6" font-size="9">8</tspan></text>
+<line x1="332.1" y1="310" x2="332.1" y2="315" stroke="#2b2724"/>
+<text x="332.1" y="331" fill="#2b2724" font-size="12" text-anchor="middle">10<tspan dy="-6" font-size="9">16</tspan></text>
+<line x1="458.2" y1="310" x2="458.2" y2="315" stroke="#2b2724"/>
+<text x="458.2" y="331" fill="#2b2724" font-size="12" text-anchor="middle">10<tspan dy="-6" font-size="9">24</tspan></text>
+<line x1="584.2" y1="310" x2="584.2" y2="315" stroke="#2b2724"/>
+<text x="584.2" y="331" fill="#2b2724" font-size="12" text-anchor="middle">10<tspan dy="-6" font-size="9">32</tspan></text>
+<line x1="75" y1="310.0" x2="80" y2="310.0" stroke="#2b2724"/>
+<text x="64" y="314.0" fill="#2b2724" font-size="12" text-anchor="end">10<tspan dy="-6" font-size="9">−64</tspan></text>
+<line x1="75" y1="238.8" x2="80" y2="238.8" stroke="#2b2724"/>
+<text x="64" y="242.8" fill="#2b2724" font-size="12" text-anchor="end">10<tspan dy="-6" font-size="9">−48</tspan></text>
+<line x1="75" y1="167.5" x2="80" y2="167.5" stroke="#2b2724"/>
+<text x="64" y="171.5" fill="#2b2724" font-size="12" text-anchor="end">10<tspan dy="-6" font-size="9">−32</tspan></text>
+<line x1="75" y1="96.2" x2="80" y2="96.2" stroke="#2b2724"/>
+<text x="64" y="100.2" fill="#2b2724" font-size="12" text-anchor="end">10<tspan dy="-6" font-size="9">−16</tspan></text>
+<line x1="75" y1="25.0" x2="80" y2="25.0" stroke="#2b2724"/>
+<text x="64" y="29.0" fill="#2b2724" font-size="12" text-anchor="end">1</text>
+<text x="340.0" y="356.0" fill="#2b2724" font-size="13" text-anchor="middle">temperature of the universe (K), increasing towards the past</text>
+<text x="22.0" y="167.5" fill="#2b2724" font-size="13" text-anchor="middle" transform="rotate(-90 22 167.5)">largest allowed |Ω − 1|</text>
+<path d="M 86.9 33.9 L 142.5 49.6 L 600.0 308.2" fill="none" stroke="#2F5D7C" stroke-width="2.4"/>
+<path d="M 86.9 33.9 L 142.5 49.6 L 600.0 308.2 L 600.0 310 L 86.9 310 Z" fill="#2F5D7C" fill-opacity="0.12"/>
+<text x="395.2" y="238.8" fill="#2F5D7C" font-size="12" text-anchor="middle">allowed</text>
+<circle cx="86.9" cy="33.9" r="4" fill="#8C3B2E"/>
+<text x="94.9" y="23.9" fill="#8C3B2E" font-size="12" text-anchor="start">today</text>
+<circle cx="134.8" cy="47.5" r="4" fill="#8C3B2E"/>
+<text x="126.8" y="65.5" fill="#8C3B2E" font-size="12" text-anchor="end">last scattering</text>
+<circle cx="142.5" cy="49.6" r="4" fill="#8C3B2E"/>
+<text x="150.5" y="39.6" fill="#8C3B2E" font-size="12" text-anchor="start">equality</text>
+<circle cx="237.6" cy="103.4" r="4" fill="#8C3B2E"/>
+<text x="245.6" y="93.4" fill="#8C3B2E" font-size="12" text-anchor="start">nucleosynthesis</text>
+<circle cx="586.5" cy="300.6" r="4" fill="#8C3B2E"/>
+<text x="578.5" y="290.6" fill="#8C3B2E" font-size="12" text-anchor="end">Planck</text>
+</svg>
