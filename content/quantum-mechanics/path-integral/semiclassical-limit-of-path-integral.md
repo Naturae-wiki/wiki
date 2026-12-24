@@ -74,7 +74,7 @@ $$
 |K_\text{sc}|^2\,\dd x = \frac{1}{2\pi\hbar}\Big|\frac{\partial p'}{\partial x}\Big|\,\dd x = \frac{|\dd p'|}{2\pi\hbar}
 $$
 
-This is the density of classical particles that leave $x'$ with momenta uniformly distributed, one per interval $2\pi\hbar$ of $p'$. The quantum state $|x'\rangle$ has just such a uniform spread of momenta.
+This is the density of classical particles that leave $x'$ with momenta uniformly distributed, with the constant density $1/2\pi\hbar$ in $p'$. The quantum state $|x'\rangle$ has just this spread of momenta, since $|\langle p'|x'\rangle|^2=1/2\pi\hbar$.
 
 ## Worked example: two paths near a wall
 

@@ -89,7 +89,7 @@ The factor $\lambda D/d$ is the distance between fringes. For an electron, $q=-e
 
 ## Worked examples
 
-**Electron beam.** Electrons of kinetic energy $50\unit{keV}$ have, with the relativistic formula, $\lambda=5.36\unit{pm}$. With $d=10\unit{\mu m}$ and $D=1\unit m$ the fringes are $0.536\unit{\mu m}$ apart. A flux $h/4e=1.03\times10^{-15}\unit{Wb}$ shifts them by $0.134\unit{\mu m}$. A thin iron wire magnetized to $2.1\unit T$ carries a whole quantum $h/e$ when its diameter is only $50\unit{nm}$. A wire of diameter $1\unit{\mu m}$ carries about $400$ quanta. The effect is large on the atomic scale; the difficulty is to keep the field away from the beam.
+**Electron beam.** Electrons of kinetic energy $50\unit{keV}$ have, with the relativistic formula, $\lambda=5.36\unit{pm}$. With $d=10\unit{\mu m}$ and $D=1\unit m$ the fringes are $0.536\unit{\mu m}$ apart. A flux $h/4e=1.03\times10^{-15}\unit{Wb}$ shifts them by $0.134\unit{\mu m}$. A thin iron wire magnetized to $2.1\unit T$ carries a whole quantum $h/e$ when its diameter is only $50\unit{nm}$. A wire of diameter $1\unit{\mu m}$ carries about $400$ quanta. Very little flux is needed; the difficulty is to keep the field away from the beam.
 
 **A particle on a ring.** Interference between slits is not essential. Let a particle of mass $m$ be confined to a circle of radius $R$ around the solenoid. The component of the kinetic momentum along the circle is $-\mathrm i(\hbar/R)\,\partial/\partial\phi-q\Phi/2\pi R$. The wave function $e^{\mathrm in\phi}$ must be single-valued, so $n$ is an integer, and
 

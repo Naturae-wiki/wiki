@@ -85,7 +85,7 @@ $$
 
 A solution $m\ne0$ exists for $T<T_\text c$. The left panel of the figure shows it. The curve depends on $S$ but not on $J$, which only sets the temperature scale.
 
-![Left: mean-field order parameter against temperature for spin 1/2 (solid) and 7/2 (dashed), the magnetization of a ferromagnet or of one sublattice of an antiferromagnet. Right: inverse susceptibility; straight lines cut the temperature axis at zero for a paramagnet (dotted), at +1 for a ferromagnet (solid) and at -1 for an antiferromagnet (dashed), which below its Néel temperature splits into a perpendicular (dashed) and a parallel (dash-dotted) branch](../../../figures/condensed-matter-physics/magnetism/ordering-and-inverse-susceptibility.svg)
+![Left: mean-field order parameter against temperature for spin 1/2 (solid) and 7/2 (dashed), the magnetization of a ferromagnet or of one sublattice of an antiferromagnet. Right: inverse susceptibility; straight lines cut the temperature axis at zero for a paramagnet (dotted), at +1 for a ferromagnet (solid) and at -1 for an antiferromagnet (dashed), which below its Néel temperature splits into a perpendicular (dashed) and a parallel (dash-dotted, drawn for spin 5/2) branch](../../../figures/condensed-matter-physics/magnetism/ordering-and-inverse-susceptibility.svg)
 
 ## Deriving the antiferromagnet
 
@@ -154,7 +154,7 @@ The paramagnetic state is unstable when $\frac12Ig(E_F)>1$, the **Stoner criteri
 
 - **Expecting every piece of iron to be a magnet.** Below $T_\text c$ it is magnetized locally, but *magnetic domains* pointing in different directions can cancel.
 - **Taking $B_\text{ex}$ for a magnetic field.** It acts only on spins and stands for an electrostatic energy.
-- **Reading $\theta$ as the transition temperature.** For antiferromagnets it is negative, and even for ferromagnets it usually lies slightly above $T_\text c$.
+- **Reading $\theta$ as the transition temperature.** For antiferromagnets it is usually negative, and it can even be positive if a ferromagnetic $J_2$ outweighs $J_1$. Even for ferromagnets it usually lies slightly above $T_\text c$.
 - **Thinking that an antiferromagnet has no order.** Its order parameter is the difference between the sublattice magnetizations.
 
 ## Connections

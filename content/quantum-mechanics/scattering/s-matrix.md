@@ -108,7 +108,7 @@ For real $k$ the numerator and the denominator are complex conjugates, so $|S_0|
 
 The formula for $S_0$ makes sense also for complex $k$. It becomes infinite when $K\cot KR=\mathrm ik$. A pole means an outgoing wave $e^{\mathrm ikr}$ without an incoming one. Set $k=\mathrm i\kappa$ with $\kappa>0$: the outgoing wave becomes $e^{-\kappa r}$, which is normalizable. This is a bound state with energy $-\hbar^2\kappa^2/2\mu$. The well has such a pole at $\kappa=0.2316\unit{fm^{-1}}$, and $41.47\times0.2316^2=2.22\unit{MeV}$ is the binding energy of the deuteron.
 
-The upper half plane can contain no other poles. A pole there is a normalizable eigenstate of a Hermitian operator, so $k^2$ must be real, and $k$ imaginary. In the lower half plane poles lie on the imaginary axis or come in pairs $\pm k_1-\mathrm ik_2$, with $k_1,k_2>0$. When $k_2$ is small they produce resonances (page *Scattering resonances*). The first pair of the well, at $\pm1.89-0.81\,\mathrm i\unit{fm^{-1}}$, is too far from the real axis to give a visible peak.
+For a potential of finite range, such as this well, the upper half plane can contain no other poles. A pole there is a normalizable eigenstate of a Hermitian operator, so $k^2$ must be real, and $k$ imaginary. In the lower half plane poles lie on the imaginary axis or come in pairs $\pm k_1-\mathrm ik_2$, with $k_1,k_2>0$. When $k_2$ is small they produce resonances (page *Scattering resonances*). The first pair of the well, at $\pm1.89-0.81\,\mathrm i\unit{fm^{-1}}$, is too far from the real axis to give a visible peak.
 
 ## Checks
 
@@ -123,7 +123,7 @@ The upper half plane can contain no other poles. A pole there is a normalizable 
 - **Reading $S_\ell=0$ as no scattering.** No scattering is $S_\ell=1$. The value $0$ means that the whole outgoing wave has been removed, and a missing wave is itself a scattered wave.
 - **Taking $|S_\ell|=1$ as a general law.** It holds when only elastic scattering is possible. In general unitarity applies to the complete matrix.
 - **Confusing $S$ with the time evolution operator.** $S$ compares the interacting evolution with the free one, from $-\infty$ to $+\infty$. It says nothing about intermediate times.
-- **Treating every pole as a state.** For potentials with exponential tails, some poles on the imaginary axis do not correspond to bound states.
+- **Treating every pole as a state.** For potentials with exponential tails, some poles on the positive imaginary axis do not correspond to bound states.
 
 ## Limits and connections
 

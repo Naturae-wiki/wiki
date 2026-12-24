@@ -34,7 +34,7 @@ A pair of qubits in the state $0.99\,|00\rangle+0.14\,|11\rangle$ is entangled, 
 
 Entanglement is what two distant laboratories cannot make for themselves. Each can manipulate and measure its own system, and they can exchange ordinary messages, for instance to agree on what to do next. These allowed actions are called **local operations and classical communication**, abbreviated LOCC. With them the laboratories can create any classical correlation, but never entanglement.
 
-This suggests a rule for a sensible measure: it must not increase, on average, under LOCC. Such a quantity is called an **entanglement monotone**. It behaves like the fuel in a tank. The laboratories can use it, waste it or keep it, but refilling needs quantum interaction between the two systems.
+This suggests a rule for a sensible measure: it must not increase, on average, under LOCC. Such a quantity is called an **entanglement monotone**. It behaves like the fuel in a tank. The laboratories can use it, waste it or keep it, but refilling needs an interaction between the two systems, or the exchange of quantum particles.
 
 ## Precise statement
 
@@ -88,7 +88,7 @@ $$
 C_k = \frac{2|\det(K_kM)|}{p_k} = \frac{|\det K_k|}{p_k}\,C
 $$
 
-The average is $\sum_kp_kC_k = C\sum_k|\det K_k|$. The matrix $K_k^\dagger K_k$ has eigenvalues $x,y\ge0$ with $|\det K_k| = \sqrt{xy}\le(x+y)/2 = \tfrac12\mathrm{tr}(K_k^\dagger K_k)$. Adding over $k$ gives $\sum_k|\det K_k|\le\tfrac12\mathrm{tr}\,\mathbb 1 = 1$. So the average concurrence cannot grow. The same argument applies to $B$, and to every further round.
+The average is $\sum_kp_kC_k = C\sum_k|\det K_k|$. The matrix $K_k^\dagger K_k$ has eigenvalues $x,y\ge0$ with $|\det K_k| = \sqrt{xy}\le(x+y)/2 = \tfrac12\mathrm{tr}(K_k^\dagger K_k)$. Adding over $k$ gives $\sum_k|\det K_k|\le\tfrac12\mathrm{tr}\,\mathbb 1 = 1$. So the average concurrence cannot grow. The same argument applies to $B$, and to every further round. It covers pure states with every result recorded. If a result is forgotten the state becomes mixed, and its concurrence is at most the average over the forgotten alternatives, because for mixed states too $C(\rho)$ is the smallest average concurrence among all decompositions into pure states.
 
 ## Worked example 1: a pure state
 
@@ -106,7 +106,7 @@ A single copy can also be improved by luck. Let $A$ apply $K_1 = \mathrm{diag}(0
 
 ## Worked example 2: a noisy Bell pair
 
-The **Werner state** mixes the Bell state $|\Phi^+\rangle = (|00\rangle+|11\rangle)/\sqrt2$ with white noise:
+The **Werner state** mixes a Bell state with white noise. It was first written with the singlet; here we use $|\Phi^+\rangle = (|00\rangle+|11\rangle)/\sqrt2$, which differs only by a local unitary:
 
 $$
 \rho_w = w\,|\Phi^+\rangle\langle\Phi^+|+(1-w)\,\frac{\mathbb 1}{4},\qquad 0\le w\le1

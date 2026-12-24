@@ -124,7 +124,7 @@ Take $J/h = 100\unit{Hz}$ and $U/h = 200\unit{Hz}$, where $h$ is Planck's consta
 
 ## Common mistakes
 
-- **Reading $a^\dagger a$ as the creation of matter.** In non-relativistic physics every term of $H$ has as many $a^\dagger$ as $a$, so $H$ commutes with the total number. The operators are bookkeeping for transitions.
+- **Reading $a^\dagger a$ as the creation of matter.** In the Hamiltonians of this page every term has as many $a^\dagger$ as $a$, so $H$ commutes with the total number. The operators are bookkeeping for transitions.
 - **Forgetting the order for fermions.** $a_1^\dagger a_2^\dagger|0\rangle = -a_2^\dagger a_1^\dagger|0\rangle$. The overall sign is a convention, but once an order is chosen it must be kept.
 - **Counting only half the pair terms.** The $\tfrac12$ in $V$ is needed because the sum contains each pair twice.
 - **Treating $\psi(x)$ as a wave function.** It is an operator that removes a particle at $x$. The wave function of a one-particle state $|\chi\rangle$ is the number $\langle0|\psi(x)|\chi\rangle$.
@@ -133,4 +133,4 @@ Take $J/h = 100\unit{Hz}$ and $U/h = 200\unit{Hz}$, where $h$ is Planck's consta
 
 The formalism is exactly equivalent to labelled, symmetrized wave functions when the number of particles is fixed. It does not make the many-body problem easy: the number of occupation states still grows very quickly with particles and sites. Its gain is a compact language in which approximations can be formulated. It is also more general, because Fock space allows superpositions of different particle numbers.
 
-*Slater determinants* are the occupation-number states of fermions in the position representation. The two-site Hamiltonian is the smallest version of the *Hubbard model* of condensed matter physics. In relativistic theories, where particles really are created and destroyed, the same operators arise from the modes of a field: see [free scalar field](../../quantum-field-theory/canonical-quantization/free-scalar-field.md) and [Fock space](../../quantum-field-theory/canonical-quantization/fock-space.md).
+*Slater determinants* are the occupation-number states of fermions in the position representation. The two-site Hamiltonian for bosons is the smallest version of the Bose-Hubbard model, the counterpart of the *Hubbard model* for electrons in condensed matter physics. In relativistic theories, where particles really are created and destroyed, the same operators arise from the modes of a field: see [free scalar field](../../quantum-field-theory/canonical-quantization/free-scalar-field.md) and [Fock space](../../quantum-field-theory/canonical-quantization/fock-space.md).

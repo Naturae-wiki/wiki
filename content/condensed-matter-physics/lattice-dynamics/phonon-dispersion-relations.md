@@ -99,21 +99,21 @@ $$
 D_{\alpha i,\beta j}(\vec k) = \frac1{\sqrt{m_\alpha m_\beta}}\sum_{\vec R}\Phi_{\alpha i,\beta j}(\vec R)\,e^{\mathrm i\vec k\cdot\vec R} .
 $$
 
-Here $e_{\alpha i}$ is $\sqrt{m_\alpha}$ times the amplitude of atom $\alpha$ along $i$. The **dynamical matrix** $D$ is Hermitian and has $3r$ rows, hence $3r$ real eigenvalues $\omega^2$: this is why there are $3r$ branches. Replacing $\vec k$ by $\vec k+\vec G$ does not change $e^{\mathrm i\vec k\cdot\vec R}$, which proves the periodicity.
+Here $e_{\alpha i}$ is $\sqrt{m_\alpha}$ times the amplitude of atom $\alpha$ along $i$. The **dynamical matrix** $D$ is Hermitian and has $3r$ rows, hence $3r$ real eigenvalues $\omega^2$: this is why there are $3r$ branches. Replacing $\vec k$ by $\vec k+\vec G$ does not change $e^{\mathrm i\vec k\cdot\vec R}$, which proves the periodicity. The constants $\Phi$ are real, so replacing $\vec k$ by $-\vec k$ turns $D$ into its complex conjugate. A Hermitian matrix and its conjugate have the same real eigenvalues, hence $\omega_s(-\vec k) = \omega_s(\vec k)$.
 
 Three eigenvalues vanish at $\vec k = 0$, because moving the whole crystal along $x$, $y$ or $z$ costs no energy. They start the acoustic branches. Along directions of high symmetry the motion is either parallel to $\vec k$ (**longitudinal**, LA and LO) or perpendicular to it (**transverse**, TA and TO). In a general direction it is a mixture.
 
 ## Worked example: sodium chloride
 
-Along the $[111]$ direction, the body diagonal of the cube, a crystal of NaCl is a stack of equally spaced sheets, alternately all sodium and all chlorine. For transverse waves in this direction we treat it as a diatomic chain with springs between neighbouring sheets only. The cube edge is $0.563\unit{nm}$, and the stack repeats after $a = 0.563/\sqrt3 = 0.325\unit{nm}$. The masses are $m_1 = 22.99$ and $m_2 = 35.45$ atomic mass units.
+Along the $[111]$ direction, the body diagonal of the cube, a crystal of NaCl is a stack of equally spaced sheets, alternately all sodium and all chlorine. For transverse waves in this direction we treat it as a diatomic chain with springs between neighbouring sheets only. The cube edge is $0.564\unit{nm}$, and the stack repeats after $a = 0.564/\sqrt3 = 0.326\unit{nm}$. The masses are $m_1 = 22.99$ and $m_2 = 35.45$ atomic mass units.
 
 **Fixing the spring.** The transverse optical mode at $k = 0$ has a frequency of about $4.92\unit{THz}$, that is $\omega_+ = 3.09\times10^{13}\unit{rad/s}$. The reduced mass is $\mu = m_1m_2/(m_1+m_2) = 2.316\times10^{-26}\unit{kg}$. From $\omega_+^2 = 2K/\mu$ we get $K = 11.05\unit{N/m}$ per atom.
 
 **Zone boundary.** The acoustic branch ends at $\sqrt{2K/m_2}/2\pi = 3.08\unit{THz}$ and the optical branch at $\sqrt{2K/m_1}/2\pi = 3.83\unit{THz}$. The phonon energies $\hbar\omega$ are $12.8$ and $15.8\unit{meV}$.
 
-**A test.** The model predicts a transverse speed of sound $v_\text{s} = 2.45\times10^3\unit{m/s}$. The measured elastic constants give about $2.7\times10^3\unit{m/s}$. An infrared frequency has predicted the speed of sound to $10\%$, though forces between distant ions were neglected.
+**A test.** The model predicts a transverse speed of sound $v_\text{s} = 2.46\times10^3\unit{m/s}$. The measured elastic constants give about $2.7\times10^3\unit{m/s}$. An infrared frequency has predicted the speed of sound to about $10\%$, though forces between distant ions were neglected.
 
-**Light.** Infrared light of $4.92\unit{THz}$ has wavelength $61\unit{\mu m}$ and wave number $1.0\times10^5\unit{m^{-1}}$, a hundred thousand times smaller than $\pi/a = 9.7\times10^9\unit{m^{-1}}$. Light therefore meets the optical branch practically at $k = 0$, where the ions of opposite charge move in opposition, and NaCl absorbs and reflects strongly near this frequency.
+**Light.** Infrared light of $4.92\unit{THz}$ has wavelength $61\unit{\mu m}$ and wave number $1.0\times10^5\unit{m^{-1}}$, a hundred thousand times smaller than $\pi/a = 9.6\times10^9\unit{m^{-1}}$. Light therefore meets the optical branch practically at $k = 0$, where the ions of opposite charge move in opposition, and NaCl absorbs and reflects strongly near this frequency.
 
 ## Checks
 

@@ -97,7 +97,7 @@ $$
 \rho=\frac{1}{mc^2}\left[E_1a^2+E_2b^2+(E_1+E_2)\,ab\cos\theta\right]=\left(7.162+8.325\cos\theta\right)b^2 .
 $$
 
-It oscillates between $15.49\,b^2$ and $-1.16\,b^2$. The pattern repeats every $2\pi\hbar/p=2.96\unit{fm}$, and $\rho$ is negative over $17\%$ of each period. Meanwhile $|\psi|^2=(5+4\cos\theta)\,b^2$ stays positive, but it is not conserved: for a packet built from several energies $\int|\psi|^2\,\dd^3r$ changes with time in general. At $\cos\theta=-1$ the bracket factorizes as $(a-b)(E_1a-E_2b)$, so negative values appear whenever $a/b$ lies between $1$ and $E_2/E_1$. If the two energies are nearly equal, as for slow particles, this window closes.
+It oscillates between $15.49\,b^2$ and $-1.16\,b^2$. The pattern repeats every $2\pi\hbar/p=2.96\unit{fm}$, and $\rho$ is negative over $17\%$ of each period. Meanwhile $|\psi|^2=(5+4\cos\theta)\,b^2$ stays positive, but it is not the density of a conserved quantity: when a packet contains both signs of the energy, $\int|\psi|^2\,\dd^3r$ changes with time in general. At $\cos\theta=-1$ the bracket factorizes as $(a-b)(E_1a-E_2b)$, so negative values appear whenever $a/b$ lies between $1$ and $E_2/E_1$. If the two energies are nearly equal, as for slow particles, this window closes.
 
 ## What the density means
 
@@ -119,7 +119,7 @@ If $\phi$ has kinetic energies of order $K\ll mc^2$, the second term is smaller 
 
 ## Common mistakes and limits
 
-- **Using $|\psi|^2$ as the probability density.** Its integral is not constant in time for this equation.
+- **Using $|\psi|^2$ as the probability density.** Its integral is not constant in time as soon as both branches are present.
 - **Blaming only the negative energies for $\rho<0$.** The example has none. The cause is the time derivative inside $\rho$.
 - **Giving only $\psi$ at the start.** The equation is of second order in time, so both $\psi$ and $\partial_t\psi$ are needed. The extra freedom is that of choosing the share of each branch.
 - **Applying it to the electron.** With a static potential energy $V$ the equation becomes $(\mathrm i\hbar\partial_t-V)^2\psi=(-\hbar^2c^2\nabla^2+m^2c^4)\psi$. For hydrogen it predicts a spread of the $n=2$ levels of $1.21\times10^{-4}\unit{eV}$, which is $8/3$ of the value $4.53\times10^{-5}\unit{eV}$ given by the theory with spin.
@@ -127,6 +127,6 @@ If $\phi$ has kinetic energies of order $K\ll mc^2$, the second term is smaller 
 
 ## History and connections
 
-Schrödinger found this equation at the end of 1925, before his famous one, and left it aside because its hydrogen fine structure disagreed with experiment. Oskar Klein was the first to print it, in April 1926. Walter Gordon, Vladimir Fock and others published it in the same year. After Dirac's equation of 1928 it was largely neglected, until Wolfgang Pauli and Victor Weisskopf reinterpreted it in 1934 as the equation of a quantum field of spin zero.
+Schrödinger found this equation at the end of 1925, before his famous one, and left it aside because its hydrogen fine structure disagreed with experiment. Oskar Klein, Walter Gordon, Vladimir Fock and others published it independently in 1926. After Dirac's equation of 1928 it was largely neglected, until Wolfgang Pauli and Victor Weisskopf reinterpreted it in 1934 as the equation of a quantum field of spin zero.
 
 The *Dirac equation* takes the "square root" that we avoided here, with the help of matrices, and gains both spin and a positive density. The *Klein paradox* shows what the lower branch does in a strong potential.

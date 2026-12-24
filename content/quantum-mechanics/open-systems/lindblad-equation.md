@@ -102,7 +102,7 @@ Since $\gamma_\varphi\ge0$, a Lindblad evolution of this kind always has $T_2\le
 
 **Numbers.** Take values typical in scale for a superconducting circuit: $\omega/2\pi = 5.0\unit{GHz}$, $T = 50\unit{mK}$, $T_1 = 50\unit{\mu s}$ and $1/\gamma_\varphi = 100\unit{\mu s}$. Then $\hbar\omega/k_\text{B}T = 4.80$ and $\bar n = 0.0083$, so in equilibrium the excited state has population $0.0082$. The coherence time follows from $1/T_2 = (0.010+0.010)\unit{\mu s^{-1}}$, so $T_2 = 50\unit{\mu s}$. Starting from $(|0\rangle+|1\rangle)/\sqrt2$, after $25\unit{\mu s}$ the excited population is $0.306$ and $|\rho_{01}| = 0.303$. The purity $\mathrm{tr}\,\rho^2$ is then $0.759$.
 
-![Left: excited population at zero temperature; three single runs, drawn as thin dashed steps, drop from 1 to 0 at random times, and the average of 200 runs, shown by dots, follows the exponential solution of the Lindblad equation. Right: paths in the x-z plane of the Bloch ball, in the rotating frame, from the state + ; without phase noise the path is the solid curve, with it the dashed curve, and both end at the ground state; dots mark the times 0.5, 1 and 2 in units of T₁](../../../figures/quantum-mechanics/open-systems/lindblad-relaxation.svg)
+![Left: excited population at zero temperature; three single runs, drawn as thin dashed steps, drop from 1 to 0 at random times, and the average of 200 runs, shown by dots, follows the exponential solution of the Lindblad equation. Right: paths in the x-z plane of the Bloch ball at zero temperature, in the rotating frame, from the state + ; without phase noise the path is the solid curve, with strong phase noise of rate 2/T₁ the dashed curve, and both end at the ground state; dots mark the times 0.5, 1 and 2 in units of T₁](../../../figures/quantum-mechanics/open-systems/lindblad-relaxation.svg)
 
 ## Checks
 
@@ -116,7 +116,7 @@ Since $\gamma_\varphi\ge0$, a Lindblad evolution of this kind always has $T_2\le
 
 ## Common mistakes
 
-- **Adding damping by hand.** Making the coherences decay more slowly than $T_2 = 2T_1$, or using a negative constant rate, produces density matrices with negative eigenvalues for some initial states.
+- **Adding damping by hand.** Making the coherences decay more slowly than $T_2 = 2T_1$, or using a negative constant rate, gives maps that are not completely positive. Negative eigenvalues then appear for some initial states, at zero temperature already for the system alone, in other cases perhaps only when it is entangled with a second system.
 - **Treating the jump operators as unique.** Replacing $L$ by $L+a\mathbb 1$, with $a$ a complex number, and $H$ by $H+\tfrac{\hbar\gamma}{2\mathrm i}(a^*L-aL^\dagger)$ leaves the equation unchanged. The single-run pictures differ, but the average is the same.
 - **Assuming that purity can only fall.** In the example the purity first drops and then rises again, because the system ends close to its ground state.
 - **Reading the exponential as valid at all times.** At times shorter than the memory of the environment the decay starts more slowly than the equation predicts.

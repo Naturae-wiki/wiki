@@ -51,7 +51,7 @@ Finished sibling pages are already in `content/`: read the ones you build on and
 ## Finish
 For each page write /home/user/work/notes/<last part of the id>.txt (under 700 characters): the submission note for reviewers.
 Run `python3 /home/user/work/precheck.py <id> ...` and `python3 scripts/validate.py` (ignore errors in files that are not
-yours) until your pages are clean. WebFetch and WebSearch are shared by about a dozen agents: at most 2 fetches per page;
+yours) until your pages are clean. WebFetch and WebSearch are shared by about a dozen agents: at most 1 fetch per page;
 if a Wikipedia URL is refused, WebSearch for it first.
 Your final message, at most 15 lines: for each page one line for the submission notes (figure, what was verified and how,
 sources, anything uncertain or simplified). Nothing else.

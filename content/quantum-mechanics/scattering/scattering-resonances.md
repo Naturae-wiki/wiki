@@ -30,7 +30,7 @@ Imagine a region surrounded by a barrier that is nearly impenetrable. If the bar
 
 Now send a particle from outside. At most energies the barrier reflects it, and the wave inside is tiny. If the energy is close to one of the levels, the little that leaks in is reflected back and forth in step with itself and adds up. The wave inside grows large. This is the same mechanism by which a weak periodic push builds up a large [oscillation at resonance](../../mechanics/oscillations/resonance.md). In both cases weak losses mean a high and narrow peak.
 
-The barrier may be a repulsive part of the potential. More often it is the centrifugal term $\hbar^2\ell(\ell+1)/2\mu r^2$, which exists for every $\ell\ge1$ and can enclose an attractive well.
+The barrier may be a repulsive part of the potential. Often it is the centrifugal term $\hbar^2\ell(\ell+1)/2\mu r^2$, which exists for every $\ell\ge1$ and can enclose an attractive well.
 
 ## Precise statement
 
@@ -98,13 +98,13 @@ $$
 
 that is $E_r=7.438\unit{MeV}$ and $\Gamma=0.204\unit{MeV}$. The lifetime is $\tau=\hbar/\Gamma=3.23\times10^{-21}\unit{s}$. A free neutron with this energy crosses the diameter of the shell in $2R/v=2.7\times10^{-22}\unit{s}$, twelve times less.
 
-**The curve.** The figure shows the exact result. The peak is at $7.41\unit{MeV}$, where $\delta_0=-90°$ and $\sigma_0=4\pi/k^2=0.351\unit{b}$. It lies slightly below $E_r$ and is not symmetric, because the background is not zero. At $E_r$ the background is $15.7°$ modulo $180°$: about $8.4°$ come from the hard-sphere value $-kR$, and the rest from the other, more distant resonances. Above the peak, background and resonance cancel, and the cross section almost vanishes at $8\unit{MeV}$.
+**The curve.** The figure shows the exact result. The peak is at $7.41\unit{MeV}$, where $\delta_0=-90°$ and $\sigma_0=4\pi/k^2=0.351\unit{b}$. It lies slightly below $E_r$ and is not symmetric, because the background is not zero. At $E_r$ the background is $15.7°$ modulo $180°$: about $8.4°$ come from the hard-sphere value $-kR$, and the rest from the other, more distant resonances. Above the peak, background and resonance cancel, and the cross section falls to zero at $8.18\unit{MeV}$. This is the box level $kR=\pi$, where the wave has a node on the shell and does not feel it.
 
 ![Left: phase shift of the leaking shell; it falls like that of a hard sphere, then rises steeply near 7.4 MeV and less steeply near 29.5 MeV. Right: the exact cross section near the first resonance touches the limit 4π/k²; the Breit-Wigner form with a constant background phase follows it closely near the peak](../../../figures/quantum-mechanics/scattering/shell-resonances.svg)
 
 ## Checks
 
-**Counting attempts.** Treat the trapped neutron as a ball that hits the shell once every $2R/v$. For a delta barrier the transmission probability is $1/(1+(g/2kR)^2)=0.082$. The expected lifetime is $2.66\times10^{-22}\unit{s}/0.082=3.2\times10^{-21}\unit{s}$, in agreement with $\hbar/\Gamma$.
+**Counting attempts.** Treat the trapped neutron as a ball that hits the shell once every $2R/v$. For a delta barrier the transmission probability is $1/(1+(g/2kR)^2)=0.082$. The expected lifetime is $2.65\times10^{-22}\unit{s}/0.082=3.2\times10^{-21}\unit{s}$, in agreement with $\hbar/\Gamma$.
 
 **Higher levels.** The second resonance has $E_r=29.9\unit{MeV}$ and $\Gamma=1.48\unit{MeV}$. A faster neutron leaks out more easily, so the width grows and the peak is less distinct.
 

@@ -119,7 +119,7 @@ For comparison, an experiment reported in 2015 by Bas Hensen and coworkers, with
 
 **Small angle.** As $\varphi\to0$ all axes coincide and $|S|\to2$: perfect correlation alone reaches the local limit but does not exceed it.
 
-**Product states.** In a state $|\alpha\rangle|\beta\rangle$ the correlations factorize, $E(a,b) = \langle A\rangle\langle B\rangle$. The local derivation applies with a single value of $\lambda$, so $|S|\le2$. A violation is a certificate of entanglement.
+**Product states.** In a state $|\alpha\rangle|\beta\rangle$ the correlations factorize, $E(a,b) = \langle A\rangle\langle B\rangle$. The local derivation applies with a single value of $\lambda$, so $|S|\le2$. A statistical mixture of product states gives an average of such values and obeys the same bound. Within quantum mechanics, a violation is therefore a certificate of entanglement.
 
 **Is $2\sqrt2$ forced by the absence of signals?** No. Suppose each side alone always gives $\pm1$ with probability $1/2$, and the results are equal for three setting pairs and opposite for the fourth. Nobody could send a signal with such devices, yet $|S| = 4$. Quantum correlations lie strictly between the local ones and all the non-signalling ones.
 

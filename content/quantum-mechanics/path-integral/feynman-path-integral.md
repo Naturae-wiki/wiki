@@ -17,7 +17,7 @@ generated_by: claude-opus-5-6
 reviews: []
 ---
 
-In classical mechanics a particle that goes from one point to another in a given time follows one path, the one that makes the action stationary. In quantum mechanics the amplitude for the same journey, the [propagator](propagator.md), receives a contribution from every path that joins the two points. The path integral makes this statement precise. It contains the same physics as the Schrödinger equation, but it uses the classical action in place of operators, and it shows directly how the classical path emerges.
+In classical mechanics a particle that goes from one point to another in a given time follows a definite path, one that makes the action stationary. In quantum mechanics the amplitude for the same journey, the [propagator](propagator.md), receives a contribution from every path that joins the two points. The path integral makes this statement precise. It contains the same physics as the Schrödinger equation, but it uses the classical action in place of operators, and it shows directly how the classical path emerges.
 
 ## The idea in words
 

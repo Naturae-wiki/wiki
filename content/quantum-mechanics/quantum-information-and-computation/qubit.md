@@ -100,7 +100,7 @@ $$
 \frac1N\big[p(1\,|\,m_1)+p(2\,|\,m_2)\big]\le\frac2N
 $$
 
-where $p(j|m)$ is the probability of the result $j$ in the state $\rho_m$. The same bound holds for a classical bit. The advantage of qubits must come from elsewhere: from interference between amplitudes, and from the fact that a register of $n$ qubits needs $2^n$ amplitudes to describe its state. For $n = 50$ at 16 bytes each, that is $1.8\times10^{16}$ bytes.
+where $p(j|m)$ is the probability of the result $j$ in the state $\rho_m$. Generalized measurements, which can have more than two results, do not raise this bound, and it is the same for a classical bit. The advantage of qubits must come from elsewhere: from interference between amplitudes, and from the fact that a register of $n$ qubits needs $2^n$ amplitudes to describe its state. For $n = 50$ at 16 bytes each, that is $1.8\times10^{16}$ bytes.
 
 ## Checks
 
@@ -121,4 +121,4 @@ where $p(j|m)$ is the probability of the result $j$ in the state $\rho_m$. The s
 
 The picture of the sphere holds for one qubit. Two qubits need more than two arrows, because their joint state can have *entanglement*, and for a larger register there is no similarly simple picture.
 
-Benjamin Schumacher introduced the word qubit in a paper of 1995, crediting a conversation with William Wootters. The mathematics is that of the spin one-half. Qubits are realized with trapped ions, neutral atoms, photons, electron and nuclear spins and superconducting circuits, the subject of *quantum computing platforms*. Sequences of gates form *quantum circuits*. The disturbance caused by measurement protects the key in *quantum cryptography*, and interaction with the surroundings shrinks the Bloch vector, as described by *decoherence* and the *Lindblad equation*.
+Benjamin Schumacher introduced the word qubit in a paper of 1995, crediting a conversation with William Wootters. The mathematics is that of the spin one-half. Qubits are realized with trapped ions, neutral atoms, photons, electron and nuclear spins and superconducting circuits, the subject of *quantum computing platforms*. Sequences of gates form *quantum circuits*. The disturbance caused by measurement protects the key in *quantum cryptography*, and interaction with the surroundings changes the length of the Bloch vector and usually shrinks it, as described by *decoherence* and the *Lindblad equation*.

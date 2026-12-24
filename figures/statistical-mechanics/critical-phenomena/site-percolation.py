@@ -3,11 +3,13 @@
 Top: one 40 x 40 lattice of random numbers, a site being occupied when its number is below p, for
 three values of p; the largest cluster is drawn dark, all others light.
 Bottom left: probability that a cluster joins the top row to the bottom row of an L x L lattice.
-Bottom right: mean number of sites in the largest cluster at p_c = 0.592746 against L, on
-logarithmic axes, with a line of slope 91/48.
+Bottom right: mean number of sites in the largest cluster at p_c against L, on logarithmic axes,
+with a line of slope 91/48.
+Two inputs come from the literature, not from the simulation: p_c = 0.592746 (dotted line, and the
+occupation used bottom right) and the exact fractal dimension 91/48 (slope of the solid line).
 Used by content/statistical-mechanics/critical-phenomena/percolation.md.
 
-Writes a small hand-built SVG next to this script (about one minute, fixed seed).
+Writes a small hand-built SVG next to this script (under a minute, fixed seed).
 Run: python figures/statistical-mechanics/critical-phenomena/site-percolation.py
 """
 from math import log
@@ -17,8 +19,9 @@ import numpy as np
 from scipy.ndimage import label
 
 INK, RED, BLUE, GREEN = "#2b2724", "#8C3B2E", "#2F5D7C", "#5B7F3A"  # as in figures/naturae.py
-PC = 0.592746
-SPAN_RUNS = ((16, 6000, GREEN, "2 4"), (64, 1500, BLUE, "7 4"), (256, 300, RED, ""))
+PC = 0.592746        # literature value of the site threshold
+D_EXACT = 91 / 48    # literature value (exact) of the fractal dimension
+SPAN_RUNS = ((16, 6000, GREEN, "2 4"), (64, 1500, BLUE, "7 4"), (256, 1000, RED, ""))
 MASS_RUNS = ((32, 40000), (64, 20000), (128, 8000), (256, 3000), (512, 1500))
 P_LO, P_HI = 0.5, 0.7
 SIDE, CELL = 40, 4.6
@@ -99,7 +102,7 @@ out.append(f'<path d="{path}" fill="none" stroke="{INK}"/>')
 out.append(f'<path d="M{xl(PC):.1f} {Y1}V{Y0}" stroke="{INK}" stroke-dasharray="1 3"/>')
 
 # --- Bottom left: spanning probability ---
-ps = np.linspace(P_LO, P_HI, 41)
+ps = np.linspace(P_LO, P_HI, 401)     # fine steps for the width; every tenth point is drawn
 for i, (side, trials, color, dash) in enumerate(SPAN_RUNS):
     count = np.zeros(len(ps))
     for _ in range(trials):
@@ -116,7 +119,7 @@ for i, (side, trials, color, dash) in enumerate(SPAN_RUNS):
     width = np.interp(.75, prob, ps) - np.interp(.25, prob, ps)
     print(f"L = {side}: width of the rise {width:.4f}, probability at p_c {np.interp(PC, ps, prob):.3f}")
     d = f' stroke-dasharray="{dash}"' if dash else ""
-    pts = " ".join(f"{xl(a):.1f},{yl(b):.1f}" for a, b in zip(ps, prob))
+    pts = " ".join(f"{xl(a):.1f},{yl(b):.1f}" for a, b in zip(ps[::10], prob[::10]))
     out.append(f'<polyline points="{pts}" fill="none" stroke="{color}" stroke-width="2"{d}/>')
     out.append(f'<path d="M{L + 10} {Y1 + 20 + 18 * i}h26" stroke="{color}" stroke-width="2"{d}/>')
     out.append(text(L + 42, Y1 + 24 + 18 * i, f"L = {side}", color))
@@ -128,9 +131,9 @@ for side, trials in MASS_RUNS:
     masses.append(np.mean(m))
     print(f"L = {side}: largest cluster {np.mean(m):.1f} +- {np.std(m) / trials ** .5:.1f}")
 sides = [s for s, _ in MASS_RUNS]
-print(f"slope {np.polyfit(np.log(sides), np.log(masses), 1)[0]:.4f}, 91/48 = {91 / 48:.4f}; largest two: "
+print(f"slope {np.polyfit(np.log(sides), np.log(masses), 1)[0]:.4f}, 91/48 = {D_EXACT:.4f}; largest two: "
       f"{log(masses[-1] / masses[-2]) / log(2):.4f}")
-ends = [(s, masses[-1] * (s / sides[-1]) ** (91 / 48)) for s in (26, 640)]
+ends = [(s, masses[-1] * (s / sides[-1]) ** D_EXACT) for s in (26, 640)]
 full = [(s, PC * s * s) for s in (26, 640)]
 for pts, color, dash in ((ends, RED, ""), (full, INK, ' stroke-dasharray="7 4"')):
     (a, b), (c, d) = pts

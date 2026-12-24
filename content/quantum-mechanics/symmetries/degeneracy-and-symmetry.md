@@ -27,7 +27,7 @@ The symmetry operations sort the states into families. The members of a family a
 
 ## Precise statement
 
-Let $G$ be a [group](../../algebra/group-theory/groups-and-subgroups.md) of operations $g$, such as the rotations and reflections that leave a system unchanged. Each acts on states through a unitary operator $U(g)$, with $U(g)U(h)=U(gh)$ (for half-integer angular momentum an extra sign can appear, which does not affect the argument). $G$ is a **symmetry group** of the Hamiltonian $H$ if
+Let $G$ be a [group](../../algebra/group-theory/groups-and-subgroups.md) of operations $g$, such as the rotations and reflections that leave a system unchanged. Each acts on states through a unitary operator $U(g)$, with $U(g)U(h)=U(gh)$ (for half-integer angular momentum an extra sign can appear; it matters only for the remark on commuting operations below). $G$ is a **symmetry group** of the Hamiltonian $H$ if
 
 $$
 U(g)\,H=H\,U(g)\qquad\text{for every }g\text{ in }G .
@@ -38,7 +38,7 @@ The **degree of degeneracy** of a level $E$ is the number $d$ of linearly indepe
 A [representation](../../algebra/group-theory/group-representations.md) of $G$ is a set of matrices $D(g)$ that multiply like the operations: $D(g)D(h)=D(gh)$. It is **irreducible** if no smaller subspace, other than the zero vector, is mapped into itself by all the matrices. Then:
 
 1. Every $\mathcal V_E$ carries a representation of $G$.
-2. All states belonging to one irreducible representation have the same energy, and the symmetry forces a degeneracy equal to its dimension.
+2. If one state of an irreducible family is stationary, all its members have the same energy, and the symmetry forces a degeneracy at least equal to the dimension of the representation.
 3. Two levels that belong to different irreducible representations have no reason to coincide. If they do, the degeneracy is called **accidental** with respect to $G$.
 
 ## Derivation
@@ -57,7 +57,7 @@ If the space $\mathcal V_E$ is reducible, it splits into irreducible parts. Noth
 
 **Rotations.** For a rotation invariant $H$, the $2j+1$ states of a multiplet with total angular momentum $j$ form an irreducible representation. The ladder operators, which are combinations of the generators of rotations, lead from any $m$ to any other, so no smaller set is closed. This recovers the result on the page on [rotations](rotations.md): a level of a central potential has at least $2\ell+1$ states.
 
-**Commuting operations.** If all operations commute with one another, all the $U(g)$ acting on $\mathcal V_E$ have a common eigenvector. That eigenvector spans an invariant line, so every irreducible representation has dimension one. Such a symmetry labels states but forces no degeneracy. Degeneracy needs symmetry operations that do not commute.
+**Commuting operations.** If all the operators $U(g)$ commute with one another, those acting on $\mathcal V_E$ have a common eigenvector. That eigenvector spans an invariant line, so every irreducible representation has dimension one. Such a symmetry labels states but forces no degeneracy. Degeneracy needs symmetry operators that do not commute. The operators matter here, not only the operations: half turns about the $x$ and $y$ axes commute, but on a spin one-half they are represented by $-\mathrm i\sigma_x$ and $-\mathrm i\sigma_y$ (with the *Pauli matrices*), which do not, and they force a double level.
 
 ## Worked example: a square box
 
@@ -83,13 +83,13 @@ The eigenvectors of the second are the two basis vectors, and the first exchange
 
 ![Three columns of energy levels. Square box: levels at 1.88, 3.76 and 4.89 eV are double. With a square bump at the centre only the dashed pair at 3.76 eV splits. When the box is also stretched, all pairs split](../../../figures/quantum-mechanics/symmetries/square-box-symmetry-breaking.svg)
 
-The degeneracy at $3.76\unit{eV}$ has a cause after all. In the empty box the energy of the motion along $x$ and that along $y$ are conserved separately. The operator $H_x-H_y$ commutes with $H$ and turns the sum into a multiple of the difference. The bump destroys this extra conservation law. A larger, less visible symmetry of this kind is called **hidden** or dynamical. Other coincidences are matters of arithmetic: $5^2+5^2=7^2+1^2=1^2+7^2=50$ makes a level of three states.
+The degeneracy at $3.76\unit{eV}$ has a cause after all. In the empty box the energy of the motion along $x$ and that along $y$ are conserved separately. The operator $H_x-H_y$ commutes with $H$ and turns the sum into a multiple of the difference, so the two must have the same energy. The bump destroys this extra conservation law. A larger, less visible symmetry of this kind is called **hidden** or dynamical. Other coincidences are matters of arithmetic: $5^2+5^2=7^2+1^2=1^2+7^2=50$ makes a level of three states.
 
 ## Reducing the symmetry
 
 The example shows a general procedure. When a perturbation keeps only a subgroup of $G$, take the matrices $D(g)$ of the level for the operations that remain and split them into irreducible representations of the subgroup. Each part may acquire its own energy.
 
-- An atom in a uniform magnetic field, with its spin left aside, keeps only the rotations about the field. These commute, so a level with angular momentum $\ell$ can split completely into $2\ell+1$ levels, as in the [Zeeman effect](../../atomic-molecular-optical-physics/one-electron-atoms/zeeman-effect.md).
+- An atom in a uniform magnetic field, with its spin left aside, keeps, among the rotations, only those about the field. These commute, so a level with angular momentum $\ell$ can split completely into $2\ell+1$ levels, as in the [Zeeman effect](../../atomic-molecular-optical-physics/one-electron-atoms/zeeman-effect.md).
 - The five states of a d level ($\ell=2$) of an ion at a site of cubic symmetry split into a group of two and a group of three. The dimensions of the irreducible representations of the cube's rotation group are $1,1,2,3,3$. A quintuple level therefore cannot survive.
 
 The theory gives the number of groups and their sizes. The amount and the order of the splitting require a calculation, usually by *degenerate perturbation theory*.

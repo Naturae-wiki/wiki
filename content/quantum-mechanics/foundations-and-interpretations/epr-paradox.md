@@ -34,7 +34,7 @@ The argument rests on the following statements. The wording is ours.
 3. **Locality.** When two systems no longer interact, nothing done to the first makes a real change in the second.
 4. **Quantum predictions.** The perfect correlations given by the quantum state are correct.
 
-Two observables that do not commute, such as position $x$ and momentum $p$ along one axis, with $xp - px = \mathrm i\hbar$, have no common eigenstate. No quantum state assigns sharp values to both.
+Position $x$ and momentum $p$ along one axis satisfy $xp - px = \mathrm i\hbar$, so they have no common eigenstate: no quantum state assigns sharp values to both. The same holds for two different components of a spin one-half.
 
 ## The original argument: position and momentum
 
@@ -112,7 +112,7 @@ Bohr replied in October 1935. He agreed that there is no mechanical disturbance 
 
 Einstein later preferred a version without the reality criterion. Different measurements on $A$ lead to different quantum states for $B$. If the real situation of $B$ does not depend on what is done at $A$, then one real situation corresponds to several quantum states, and the state is not a complete description of it.
 
-Each interpretation gives up or reinterprets something. Bohmian mechanics accepts that the quantum state is incomplete and adds particle positions, but drops locality. Views that take collapse as a physical process also drop premise 3. In the many-worlds view a measurement does not have one single result, which changes what "predict with certainty" means. Copenhagen-type and QBist views question the reality criterion. EPR hoped for a fourth way, a local completion of the theory. *Bell's theorem* shows that it cannot reproduce all quantum predictions.
+Each interpretation gives up or reinterprets something. Bohmian mechanics accepts that the quantum state is incomplete and adds particle positions, but drops locality. Views that take collapse as a physical process also drop premise 3. In the many-worlds view a measurement does not have one single result, which changes what "predict with certainty" means. Copenhagen-type and QBist views question the reality criterion. EPR hoped for another way, a local completion of the theory. *Bell's theorem* shows, under assumptions stated there, that such a completion cannot reproduce all quantum predictions.
 
 ## Common mistakes
 

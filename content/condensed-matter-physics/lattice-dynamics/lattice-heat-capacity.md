@@ -111,7 +111,7 @@ $$
 \frac CT = \gamma+AT^2 .
 $$
 
-Plotted against $T^2$, the measured $C/T$ is a straight line. The intercept gives the electrons and the slope the lattice. For copper $\theta_\text{D} = 343\unit K$ corresponds to $A = 0.0482\unit{mJ/(mol\,K^4)}$, and $\gamma\approx0.69\unit{mJ/(mol\,K^2)}$. The two terms are equal at $T = \sqrt{\gamma/A} = 3.8\unit K$. At $10\unit K$ the lattice already contributes seven times more.
+Plotted against $T^2$, the measured $C/T$ is a straight line. The intercept gives the electrons and the slope the lattice. For copper $\theta_\text{D} = 343\unit K$ corresponds to $A = 0.0482\unit{mJ/(mol\,K^4)}$, and $\gamma\approx0.69\unit{mJ/(mol\,K^2)}$. The two terms are equal at $T = \sqrt{\gamma/A} = 3.8\unit K$. At $10\unit K$ the lattice already contributes seven times as much as the electrons.
 
 ## Checks
 
@@ -127,7 +127,7 @@ Plotted against $T^2$, the measured $C/T$ is a straight line. The intercept give
 - **Comparing tabulated Debye temperatures without asking how they were fitted.** Values from sound, from low-temperature data and from room-temperature data differ.
 - **Mixing moles of atoms and moles of formula units.** One mole of NaCl has two moles of atoms, and its classical limit is $6R$, with $R$ the gas constant.
 - **Identifying $C_V$ with the measured $C_p$.** They differ by thermal expansion; for copper at $300\unit K$ by about $0.7\unit{J/(mol\,K)}$. This and other effects of *Anharmonicity* are absent here.
-- **Expecting the law in glasses.** The derivation needs sound waves to be the only slow excitations, which holds for ordered crystals.
+- **Expecting the law in glasses.** The derivation needs sound waves to be the only slow excitations. This holds for ordered, non-magnetic insulators, but glasses have other slow motions besides sound.
 
 ## Connections
 

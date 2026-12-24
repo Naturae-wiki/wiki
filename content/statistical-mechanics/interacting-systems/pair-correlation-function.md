@@ -17,7 +17,7 @@ generated_by: claude-opus-5-6
 reviews: []
 ---
 
-A crystal can be described by listing the positions of its atoms, and a dilute gas by saying that the atoms are almost independent. A liquid allows neither. Its atoms are packed as closely as in a solid, yet no lattice exists and every atom wanders. What remains well defined is statistical: given one atom, how likely is it to find another at a given distance? The pair correlation function answers that question. It can be measured by scattering, and for pairwise forces it determines the energy, the pressure and the compressibility.
+A crystal can be described by listing the positions of its atoms, and a dilute gas by saying that the atoms are almost independent. A liquid allows neither. Its atoms are packed almost as closely as in a solid, yet no lattice exists and every atom wanders. What remains well defined is statistical: given one atom, how likely is it to find another at a given distance? The pair correlation function answers that question. It can be measured by scattering, and for pairwise forces it determines the energy, the pressure and the compressibility.
 
 ## The idea in words
 
@@ -97,7 +97,7 @@ The figure script contains a small molecular dynamics simulation: 500 particles 
 
 ![Left: pair correlation function against distance for the simulated liquid (solid), with peaks near 0.37, 0.70 and 1.0 nm that fade towards 1, and for a dilute gas at the same temperature (dashed), with a single peak. Right: structure factor of the liquid, very small at small wavevector, with a main peak of 2.7 near 20 per nm; an ideal gas would give 1 everywhere](../../../figures/statistical-mechanics/interacting-systems/liquid-structure.svg)
 
-- **First shell.** The peak is $g=3.0$ at $r=0.370\unit{nm}$. The first minimum lies near $0.52\unit{nm}$.
+- **First shell.** The peak is $g=3.0$ at $r=0.370\unit{nm}$. The first minimum lies near $0.53\unit{nm}$.
 - **Coordination number.** Integrating to $0.524\unit{nm}$ gives $12.6$ neighbours. The value shifts by a few tenths with the exact position of the minimum. A close-packed crystal has $12$ nearest neighbours.
 - **Energy.** The energy integral gives $-6.05\,\varepsilon=-1.00\times10^{-20}\unit J$ per atom, or $-6.0\unit{kJ/mol}$. This is about half of $12.6$ bonds of depth $\varepsilon$ each; distant neighbours partly make up for those that are not at the ideal distance.
 - **Pressure.** The simulation gives $p/(nk_\text{B}T)\simeq0.5$. The interaction term is about $-0.5$, itself the difference of large repulsive and attractive parts. Small changes in $g$ near the first peak change the pressure a lot.

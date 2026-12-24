@@ -110,7 +110,7 @@ The changes are not the same for the three. Momentum and labels survive a collis
 
 ## Worked example: argon
 
-Take argon at $T = 298\unit K$ and $p = 101325\unit{Pa}$: $m = 6.63\times10^{-26}\unit{kg}$, $n = 2.46\times10^{25}\unit{m^{-3}}$, $\bar v = 398\unit{m/s}$ and $c = \tfrac32k_\text{B}$. The measured viscosity is $22.6\unit{\mu Pa\,s}$.
+Take argon at $T = 298\unit K$ and $p = 101325\unit{Pa}$: $m = 6.63\times10^{-26}\unit{kg}$, $n = 2.46\times10^{25}\unit{m^{-3}}$, $\bar v = 397\unit{m/s}$ and $c = \tfrac32k_\text{B}$. The measured viscosity is $22.6\unit{\mu Pa\,s}$.
 
 **A diameter from viscosity.** Written out, the accurate formula is $\eta = 1.016\cdot\tfrac{5}{16d^2}\sqrt{mk_\text{B}T/\pi}$. Solving for $d$ gives $d = 0.362\unit{nm}$, hence $\lambda = 69.8\unit{nm}$. A flow measurement has given the size of an atom.
 
@@ -120,17 +120,17 @@ Take argon at $T = 298\unit K$ and $p = 101325\unit{Pa}$: $m = 6.63\times10^{-26
 |---|---|---|---|
 | $\eta$ ($\mathrm{\mu Pa\,s}$) | $15.1$ | $22.6$ (input) | $22.6$ |
 | $\kappa$ ($\mathrm{mW/(m\,K)}$) | $4.7$ | $17.8$ | $17.7$ to $17.9$ |
-| $D$ ($10^{-5}\,\mathrm{m^2/s}$) | $0.93$ | $1.67$ | |
+| $D$ ($10^{-5}\,\mathrm{m^2/s}$) | $0.92$ | $1.66$ | |
 
 The elementary estimates have the right order of magnitude, but the one for $\kappa$ is too small by nearly a factor of four. The accurate theory predicts $\kappa$ within about $1\%$. The measured ratio $\kappa m/(\eta c)$ is between $2.45$ and $2.58$ for all the noble gases from helium to xenon.
 
-**Slow spreading.** In one second a labelled atom diffuses about $\sqrt{2Dt} = 5.8\unit{mm}$ along one axis, although it travels a path of $398\unit m$.
+**Slow spreading.** In one second a labelled atom diffuses about $\sqrt{2Dt} = 5.8\unit{mm}$ along one axis, although it travels a path of $397\unit m$.
 
 ## Checks
 
 **Dimensions.** $\lambda\bar v$ is $\mathrm{m^2/s}$, the unit of $D$. Multiplying by the mass density gives $\mathrm{kg/(m\,s)} = \mathrm{Pa\,s}$, and multiplying by $nc$ gives $\mathrm{J/(m\,s\,K)} = \mathrm{W/(m\,K)}$.
 
-**Simulation.** A Monte Carlo calculation with $400{,}000$ colliding hard spheres, made for this page, gave $D/\bar v\lambda = 0.59$ and $\eta/(nm\bar v\lambda) = 0.49$, within about $1.5\%$ of the values above.
+**Simulation.** A Monte Carlo calculation with $400{,}000$ colliding hard spheres, made for this page, gave $D/\bar v\lambda = 0.59$ and $\eta/(nm\bar v\lambda) = 0.49$, within about $2\%$ of the values above.
 
 **Temperature.** The right panel of the figure tests $\sqrt T$ with helium. The measured viscosity rises faster, roughly as $T^{0.68}$. Real atoms are not hard: at higher temperature they collide more violently, approach more closely, and so appear smaller.
 

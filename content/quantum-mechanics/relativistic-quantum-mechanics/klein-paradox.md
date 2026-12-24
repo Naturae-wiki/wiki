@@ -119,7 +119,7 @@ $$
 
 which is the work done by the potential minus the cost of two rest energies.
 
-So the step emits pairs even when nothing is sent against it. The sea picture also shows what happens to an incident electron. The states behind the step at its energy are occupied, and the *Pauli exclusion principle* allows only one electron in each outgoing state. In the outgoing state on the left, the incident electron contributes $R$ and the sea contributes $T$, in total $R+T=1$. One electron always comes back, and the presence of the incident electron merely blocks the emission of a pair in that state. The large $T$ of the one-particle calculation is really the rate at which pairs are created. Quantum field theory reaches this conclusion without a sea.
+So the step emits pairs even when nothing is sent against it. The sea picture also shows what happens to an incident electron. The states behind the step at its energy are occupied, and the *Pauli exclusion principle* allows only one electron in each outgoing state. In the outgoing state on the left, the incident electron contributes $R$ and the sea contributes $T$, in total $R+T=1$. One electron always comes back, and the presence of the incident electron merely blocks the emission of a pair in that state. The large $T$ of the one-particle calculation is really the probability, for each incoming state of the sea, that a pair is created. Quantum field theory reaches this conclusion without a sea.
 
 ## Checks
 

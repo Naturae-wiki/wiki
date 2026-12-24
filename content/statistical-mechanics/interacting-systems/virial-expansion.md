@@ -121,7 +121,7 @@ A common model for noble gases is the Lennard-Jones potential $u(r)=4\varepsilon
 - **Scale:** $\tfrac{2\pi}{3}N_\text{A}\sigma^3=49.8\unit{cm^3/mol}$.
 - **At $300\unit K$:** the region $r<\sigma$ contributes $+42.9$ and the region $r>\sigma$ contributes $-58.4$, so $N_\text{A}B_2=-15.5\unit{cm^3/mol}$, or $B_2=-2.57\times10^{-29}\unit{m^3}$ per molecule. The core counts for less than $49.8$ because fast molecules penetrate it slightly.
 - **At $p=10^5\unit{Pa}$:** $n\simeq p/k_\text{B}T=2.41\times10^{25}\unit{m^{-3}}$, and $B_2n=-6.2\times10^{-4}$. The ideal law is wrong by only $0.06\%$.
-- **At $p=10^7\unit{Pa}$:** the next coefficient matters. For the same model a numerical integration gives $N_\text{A}^2B_3=944\unit{cm^6/mol^2}$. Solving the series for $n$ gives $n=2.54\times10^{27}\unit{m^{-3}}$. The two corrections are $B_2n=-0.065$ and $B_3n^2=+0.017$, so $p/(nk_\text{B}T)=0.952$. Stopping at $B_2$ would give $0.934$.
+- **At $p=10^7\unit{Pa}$:** the next coefficient matters. For the same model a numerical integration gives $N_\text{A}^2B_3=944\unit{cm^6/mol^2}$. Solving the series for $n$ gives $n=2.54\times10^{27}\unit{m^{-3}}$. The two corrections are $B_2n=-0.065$ and $B_3n^2=+0.017$, so $p/(nk_\text{B}T)=0.952$. Stopping at $B_2$ and solving again for $n$ would give $0.934$.
 
 The model's Boyle temperature is $3.418\,\varepsilon/k_\text{B}=409\unit K$. The parameters were chosen to fit argon data, so agreement with experiment tests the shape of $u(r)$, not its scale.
 

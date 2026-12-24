@@ -107,10 +107,10 @@ where $\nu$ is the kinematic viscosity. The relaxation time $\tau_k$ grows as th
 
 ## Worked example: argon at room conditions
 
-Argon at $298\unit K$ and $p = 101325\unit{Pa}$ has $\eta = 22.6\unit{\mu Pa\,s}$ and mass density $nm = 1.63\unit{kg/m^3}$.
+Argon at $298\unit K$ and $p = 101325\unit{Pa}$ has $\eta = 22.6\unit{\mu Pa\,s}$ and mass density $nm = 1.634\unit{kg/m^3}$.
 
 - **Local equilibrium:** $\tau_\text{R} = 2.26\times10^{-5}/101325\unit s = 2.2\times10^{-10}\unit s$. The mean free time deduced from the same data is $1.8\times10^{-10}\unit s$.
-- **A flow of wavelength** $1\unit{cm}$: $\nu = 1.39\times10^{-5}\unit{m^2/s}$ and $k = 628\unit{m^{-1}}$, so $\tau_k = 1/(\nu k^2) = 0.18\unit s$.
+- **A flow of wavelength** $1\unit{cm}$: $\nu = 1.38\times10^{-5}\unit{m^2/s}$ and $k = 628\unit{m^{-1}}$, so $\tau_k = 1/(\nu k^2) = 0.18\unit s$.
 
 The ratio is almost $10^9$. This separation is why fluid mechanics works: on the scale of the flow, every small region is always practically in equilibrium. At $1\unit{Pa}$ and the same temperature $\eta$ is unchanged, and $\tau_\text{R}$ grows to $23\unit{\mu s}$.
 

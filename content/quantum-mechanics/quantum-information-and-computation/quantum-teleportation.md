@@ -100,7 +100,7 @@ Compare this with a strategy without entanglement: Alice measures $C$ in the bas
 - **Thinking that the state arrives instantly.** Without the two bits Bob has a random qubit.
 - **Thinking that Alice learns the state.** Her four results are equally likely for every input. If the probabilities depended on $\alpha$, the measurement would extract information and disturb the state.
 - **Thinking that two bits contain the state.** The amplitudes are continuous, and two bits cannot specify them. The bits only select a correction.
-- **Reusing the pair.** After the protocol $A$ is entangled with $C$ and no longer with $B$. Each teleported qubit consumes one Bell pair.
+- **Reusing the pair.** After the Bell measurement $A$ is no longer entangled with $B$. Each teleported qubit consumes one Bell pair.
 
 ## Limits and connections
 

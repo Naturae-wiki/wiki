@@ -23,7 +23,7 @@ A density matrix may describe a state known completely or one about which very l
 
 Start from ordinary probability. Suppose an experiment has outcomes with probabilities $p_1, p_2, \dots$ The Shannon entropy $\sum_j p_j\log_2(1/p_j)$ is the average surprise of an outcome, where an outcome of probability $p$ counts for $\log_2(1/p)$. A fair coin has an entropy of one bit. A coin that always lands heads has none.
 
-In quantum mechanics a state gives many probability distributions, one for each measurement. Even a pure state gives random results for most of them. To measure how mixed the state is, we need the randomness that no choice of measurement can remove. The best choice turns out to be a measurement in the eigenbasis of the [density matrix](../open-systems/density-matrix.md). The Shannon entropy of the eigenvalues is the von Neumann entropy.
+In quantum mechanics a state gives many probability distributions, one for each measurement. Even a pure state gives random results for most of them. To measure how mixed the state is, we need the randomness that remains whichever basis we choose to measure in. The best choice turns out to be a measurement in the eigenbasis of the [density matrix](../open-systems/density-matrix.md). The Shannon entropy of the eigenvalues is the von Neumann entropy.
 
 ## Precise statement
 

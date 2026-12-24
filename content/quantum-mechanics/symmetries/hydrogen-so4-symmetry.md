@@ -114,7 +114,7 @@ $$
 E_n=-\frac{\mu k^2}{2\hbar^2n^2}
 $$
 
-which is the hydrogen spectrum, without a differential equation.
+which is the hydrogen spectrum, without a differential equation. The algebra gives the allowed values; that every $n$ occurs, and with a single family of states, is confirmed by the wave functions.
 
 **Degeneracy.** The states of a level are labelled by the eigenvalues $\hbar m_M$ of $M_z$ and $\hbar m_N$ of $N_z$, each with $2j+1=n$ values. There are $n^2$ states, and they form one irreducible family: the operators $\vec M$ and $\vec N$ connect them all. Since $\vec L=\vec M+\vec N$, the rule for adding two angular momenta gives $\ell=0,1,\dots,2j$, that is $\ell=0,\dots,n-1$, each once.
 

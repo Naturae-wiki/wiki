@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 320" width="700" height="320" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<rect x="56" y="40" width="50.1" height="222" fill="#e9e4da"/>
+<path d="M106.1 262L106.1 62.4L108.5 66.9L113.3 75.8L118.0 84.2L122.8 92.3L127.6 99.9L132.3 107.3L137.1 114.3L141.9 121.0L146.7 127.3L151.4 133.4L156.2 139.3L161.0 144.8L165.7 150.1L170.5 155.2L175.3 160.0L180.1 164.6L184.8 169.0L189.6 173.3L194.4 177.3L199.1 181.1L203.9 184.8L208.7 188.3L213.5 191.6L218.2 194.8L223.0 197.8L227.8 200.7L232.5 203.5L237.3 206.2L242.1 208.7L246.9 211.1L251.6 213.4L256.4 215.6L261.2 217.7L265.9 219.7L270.7 221.6L275.5 223.4L280.3 225.2L285.0 226.9L289.8 228.4L294.6 230.0L299.3 231.4L304.1 232.8L308.9 234.1L313.7 235.4L318.4 236.6L323.2 237.7L328.0 238.8L332.7 239.9L337.5 240.9L342.3 241.8L347.1 242.8L351.8 243.6L356.6 244.5L361.4 245.3L366.1 246.0L370.9 246.7L375.7 247.4L380.5 248.1L385.2 248.7L390.0 249.3V262Z" fill="#2F5D7C" fill-opacity=".15"/>
+<g fill="none" stroke="#2b2724"><path d="M56 40V262H390M56.0 262v4M103.7 262v4M151.4 262v4M199.1 262v4M246.9 262v4M294.6 262v4M342.3 262v4M390.0 262v4M56 262.0h-4M56 188.0h-4M56 114.0h-4M56 40.0h-4"/><path d="M106.1 40V262" stroke-dasharray="4 3"/><path d="M56.0 262.0L60.8 226.2L65.5 191.4L70.3 158.8L75.1 129.4L79.9 103.9L84.6 83.2L89.4 68.0L94.2 58.6L98.9 55.4L103.7 58.5L108.5 66.9L113.3 75.8L118.0 84.2L122.8 92.3L127.6 99.9L132.3 107.3L137.1 114.3L141.9 121.0L146.7 127.3L151.4 133.4L156.2 139.3L161.0 144.8L165.7 150.1L170.5 155.2L175.3 160.0L180.1 164.6L184.8 169.0L189.6 173.3L194.4 177.3L199.1 181.1L203.9 184.8L208.7 188.3L213.5 191.6L218.2 194.8L223.0 197.8L227.8 200.7L232.5 203.5L237.3 206.2L242.1 208.7L246.9 211.1L251.6 213.4L256.4 215.6L261.2 217.7L265.9 219.7L270.7 221.6L275.5 223.4L280.3 225.2L285.0 226.9L289.8 228.4L294.6 230.0L299.3 231.4L304.1 232.8L308.9 234.1L313.7 235.4L318.4 236.6L323.2 237.7L328.0 238.8L332.7 239.9L337.5 240.9L342.3 241.8L347.1 242.8L351.8 243.6L356.6 244.5L361.4 245.3L366.1 246.0L370.9 246.7L375.7 247.4L380.5 248.1L385.2 248.7L390.0 249.3" stroke="#2F5D7C" stroke-width="2.2"/></g>
+<text x="56.0" y="279" text-anchor="middle">0</text>
+<text x="103.7" y="279" text-anchor="middle">2</text>
+<text x="151.4" y="279" text-anchor="middle">4</text>
+<text x="199.1" y="279" text-anchor="middle">6</text>
+<text x="246.9" y="279" text-anchor="middle">8</text>
+<text x="294.6" y="279" text-anchor="middle">10</text>
+<text x="342.3" y="279" text-anchor="middle">12</text>
+<text x="390.0" y="279" text-anchor="middle">14</text>
+<text x="48" y="266.0" text-anchor="end">0</text>
+<text x="48" y="192.0" text-anchor="end">0.2</text>
+<text x="48" y="118.0" text-anchor="end">0.4</text>
+<text x="48" y="44.0" text-anchor="end">0.6</text>
+<text x="223.0" y="302" text-anchor="middle">proton-neutron distance r (fm)</text>
+<text transform="translate(16 151.0) rotate(-90)" text-anchor="middle">radial function u (1/√fm)</text>
+<text x="81.0" y="236" text-anchor="middle" font-size="11">well</text><text x="81.0" y="250" text-anchor="middle" font-size="11">r &lt; R</text>
+<text x="189.6" y="136.2" fill="#2F5D7C">decays as exp(−γr),</text><text x="189.6" y="152.2" fill="#2F5D7C">1/γ = 4.32 fm</text>
+<text x="115.6" y="248">63% of the probability</text>
+<text x="60" y="22" font-weight="bold">Bound state in the square well</text>
+<text x="432" y="22" font-weight="bold">Tensor force, parallel spins</text>
+<path d="M480 140V78" stroke="#2b2724" stroke-width="2"/><path d="M475 80L480 68L485 80Z"/><circle cx="480" cy="106" r="16" fill="#2F5D7C"/><text x="480" y="111" text-anchor="middle" fill="#fff" font-weight="bold">n</text><path d="M480 228V166" stroke="#2b2724" stroke-width="2"/><path d="M475 168L480 156L485 168Z"/><circle cx="480" cy="194" r="16" fill="#8C3B2E"/><text x="480" y="199" text-anchor="middle" fill="#fff" font-weight="bold">p</text>
+<path d="M588 184V122" stroke="#2b2724" stroke-width="2"/><path d="M583 124L588 112L593 124Z"/><circle cx="588" cy="150" r="16" fill="#2F5D7C"/><text x="588" y="155" text-anchor="middle" fill="#fff" font-weight="bold">n</text><path d="M656 184V122" stroke="#2b2724" stroke-width="2"/><path d="M651 124L656 112L661 124Z"/><circle cx="656" cy="150" r="16" fill="#8C3B2E"/><text x="656" y="155" text-anchor="middle" fill="#fff" font-weight="bold">p</text>
+<g text-anchor="middle"><text x="480" y="256">S₁₂ = +2</text><text x="480" y="274" fill="#5B7F3A">attraction</text><text x="622" y="256">S₁₂ = −1</text><text x="622" y="274" fill="#8C3B2E">repulsion</text><text x="480" y="302">end to end</text><text x="622" y="302">side by side</text></g>
+</svg>

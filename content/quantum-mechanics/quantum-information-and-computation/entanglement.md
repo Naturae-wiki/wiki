@@ -102,7 +102,7 @@ For the pair, $Z\otimes Z$ gives $+1$ on both terms, so its mean is $1$. The ope
 
 **Product limit.** For $\cos\theta\,|00\rangle+\sin\theta\,|11\rangle$ the witness is $1+\sin2\theta$. At $\theta = 0$ it equals $1$, the largest value a product state can reach. At $\theta = 45^\circ$ it equals $2$, the largest possible value, since each average is at most $1$.
 
-**Local operations.** Applying unitaries $U_A\otimes U_B$ only changes the bases $|u_k\rangle$ and $|v_k\rangle$. The $s_k$ stay the same, so entanglement cannot be created or removed by acting reversibly on each part alone. An interaction is needed. The controlled-NOT gate, which flips $B$ when $A$ is $|1\rangle$, turns the product $|+\rangle|0\rangle$ into $|\Phi^+\rangle$. In the laboratory a common source is parametric down-conversion, in which a crystal turns one photon into two with entangled polarizations.
+**Local operations.** Applying unitaries $U_A\otimes U_B$ only changes the bases $|u_k\rangle$ and $|v_k\rangle$. The $s_k$ stay the same, so entanglement cannot be created or removed by acting reversibly on each part alone. A joint operation on the two parts is needed, such as an interaction. The controlled-NOT gate, which flips $B$ when $A$ is $|1\rangle$, turns the product $|+\rangle|0\rangle$ into $|\Phi^+\rangle$. In the laboratory a common source is parametric down-conversion, in which a crystal turns one photon into two with entangled polarizations.
 
 ## Common mistakes
 

@@ -23,7 +23,7 @@ generated_by: claude-opus-5-6
 reviews: []
 ---
 
-The Dirac equation describes electrons, and every other elementary particle of spin one-half, at any speed. Paul Dirac published it in 1928 while looking for a relativistic equation with a positive probability density. He obtained more than he had asked for: the electron's spin, its magnetic moment and, after some years of puzzlement, the existence of antimatter.
+The Dirac equation describes electrons, and the other charged elementary particles of spin one-half, at any speed. Paul Dirac published it in 1928 while looking for a relativistic equation with a positive probability density. He obtained more than he had asked for: the electron's spin, its magnetic moment and, after some years of puzzlement, the existence of antimatter.
 
 ## The idea in words
 

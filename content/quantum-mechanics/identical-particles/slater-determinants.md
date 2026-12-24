@@ -117,7 +117,7 @@ The integrals of the Coulomb repulsion between these orbitals are $J=17Z/81$ and
 
 **Opposite spins.** There are two determinants, $1s{\uparrow}\,2s{\downarrow}$ and $1s{\downarrow}\,2s{\uparrow}$. Each has the mean energy $E_0+J$, but neither is an eigenstate of the total spin. The repulsion connects them with a matrix element of modulus $K$, and their two combinations have energies $E_0+J\mp K$. The lower one belongs to the same spin triplet as the parallel state. The upper one, at $-55.4\unit{eV}$, is the singlet.
 
-**Comparison.** Spectroscopic data give $-59.18\unit{eV}$ for the triplet and $-58.39\unit{eV}$ for the singlet. The order is correct: the exchange hole keeps electrons with parallel spins apart and lowers their repulsion. The predicted splitting $2K=2.39\unit{eV}$ is three times the measured $0.80\unit{eV}$, because the $2s$ electron actually sees a nucleus screened by the inner one and moves farther out.
+**Comparison.** Spectroscopic data give $-59.19\unit{eV}$ for the triplet and $-58.39\unit{eV}$ for the singlet. The order is correct. With these fixed orbitals the reason is simple: the exchange hole keeps electrons with parallel spins apart and lowers their repulsion. In accurate wave functions the orbitals adjust to the spin state. The $2s$ electron of the triplet is then bound closer to the nucleus, and the triplet lies lower because of this stronger attraction, although its repulsion is slightly larger. The predicted splitting $2K=2.39\unit{eV}$ is three times the measured $0.80\unit{eV}$, because the $2s$ electron actually sees a nucleus screened by the inner one and moves farther out.
 
 ## Checks
 

@@ -92,7 +92,7 @@ The last one contains $d$ explicitly and is called a **hyperscaling** relation. 
 
 ## Data collapse
 
-The square-lattice [Ising model](ising-model.md) has $\beta=\tfrac18$ and $\delta=15$, so $\Delta=\tfrac{15}8$. The figure tests the hypothesis with a Monte Carlo simulation in a field. The raw curves at six temperatures are all different. Plotted as $m/|t|^{1/8}$ against $h/(J|t|^{15/8})$, the points form two branches. On the lower one the scaled magnetization starts proportional to the scaled field, which is the ordinary linear response above $T_\text{c}$. The upper one tends to the constant spontaneous value below $T_\text{c}$. For large argument the branches approach each other, because $|t|$ is then negligible and both must become $m\propto h^{1/15}$.
+The square-lattice [Ising model](ising-model.md) has $\beta=\tfrac18$ and $\delta=15$, so $\Delta=\tfrac{15}8$. The figure tests the hypothesis with a Monte Carlo simulation in a field. The raw curves at six temperatures are all different. Plotted as $m/|t|^{1/8}$ against $h/(J|t|^{15/8})$, the points form two branches. On the lower one the scaled magnetization starts proportional to the scaled field, which is the ordinary linear response above $T_\text{c}$. The upper one tends to the constant spontaneous value below $T_\text{c}$. For large argument the branches approach each other, because $|t|$ is then negligible and both must become $m\propto h^{1/15}$. The two dashed limits do not come from the simulation. The constant follows from the exact magnetization formula. The straight line, $m=0.4242\,(h/J)\,t^{-7/4}$, uses the literature value $0.96258$ for the amplitude of $k_\text{B}T\chi$, multiplied by $J/k_\text{B}T_\text{c}=0.4407$.
 
 ![Left: simulated magnetization of the square-lattice Ising model against field at six temperatures, three below Tc (filled markers) and three above (open markers), giving separate curves. Right: the same points in scaled variables fall on two branches; dashed lines are the exact limits, a constant 1.22 below Tc and a straight line of slope one above](../../../figures/statistical-mechanics/critical-phenomena/scaling-data-collapse.svg)
 
@@ -109,7 +109,7 @@ The match is not perfect. The points at $|t|=0.1$ or at large field deviate by a
 
 These agree with the values in the table of the critical-exponents page.
 
-**Two simulated points.** At $t=0.1$ and $h=0.012J$ the simulation gives $m=0.265\pm0.005$. At $t=0.05$ and $h=0.003J$ it gives $m=0.217\pm0.017$. In scaled variables the points are $(0.90,\,0.353)$ and $(0.83,\,0.315)$. The ratios of ordinate to abscissa are $0.39$ and $0.38$, equal within the errors, although the fields differ by a factor of four.
+**Two simulated points.** At $t=0.1$ and $h=0.012J$ the simulation gives $m=0.279\pm0.002$. At $t=0.05$ and $h=0.003J$ it gives $m=0.230\pm0.006$. In scaled variables the points are $(0.90,\,0.373)$ and $(0.83,\,0.335)$. The ratios of ordinate to abscissa are both $0.41$, equal within the errors, although the fields differ by a factor of four.
 
 **Using the law.** Suppose the magnetization of a uniaxial magnet is known at $t=-0.01$ in some field $h$. At $t=-0.001$, the same point of the scaling curve is reached with a field smaller by $10^{\Delta}=10^{1.563}=37$, and the magnetization there is smaller by $10^{0.326}=2.1$. No new measurement is needed.
 

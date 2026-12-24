@@ -143,7 +143,7 @@ The same ring with Ising coupling has two ground states, the two Néel patterns,
 
 - **Comparing values of $J$ from different conventions.** Factors of $2$ (pair counting), of $4$ (spins $\pm\frac12$ or $\pm1$) and the overall sign all vary.
 - **Treating the antiferromagnet as a ferromagnet with a sign change.** Classically, on two sublattices, reversing one of them maps one onto the other. The quantum ground states are different.
-- **Saying that no two-dimensional magnet can order.** The theorem needs a continuous symmetry. A small anisotropy, always present in crystals, is enough to allow order.
+- **Saying that no two-dimensional magnet can order.** The theorem needs a continuous symmetry. A small anisotropy that favours one axis, common in real crystals, is enough to allow order.
 - **Taking the Ising model as an approximation to exchange.** Exchange alone is isotropic. The Ising form needs strong anisotropy.
 - **Forgetting frustration.** On a triangle, three antiferromagnetic bonds cannot all be satisfied, and there is no Néel state.
 

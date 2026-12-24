@@ -121,7 +121,7 @@ If the quantum predictions are correct, at least one assumption fails. The theor
 - **Local causality fails** in Bohmian mechanics, where the distant setting can influence a result, and in theories with physical collapse, where the distant result does. Neither permits controllable signals.
 - **Single outcomes fail** in the many-worlds interpretation, where all results occur in different branches.
 - **Measurement independence fails** in superdeterministic models, where settings and particles share a common cause, and in retrocausal ones, where the settings influence the earlier $\lambda$.
-- **Copenhagen-type and QBist views** decline to describe the results by an underlying $\lambda$ at all, and do not see the violation as an action at a distance.
+- **Copenhagen-type and QBist views** decline to describe the results by an underlying $\lambda$ at all, and do not see the violation as an action at a distance. Critics reply that $\lambda$ may be the quantum state itself, so these views too must say which assumption they reject.
 
 Physicists disagree about the best summary. Some say that nature is nonlocal, taking assumption 2 as the meaning of locality. Others say that "local realism" fails, and keep the word *locality* for the absence of signals.
 

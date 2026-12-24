@@ -11,7 +11,7 @@ For each page, read every sentence and:
 2. Recompute every number with your own script and CODATA constants, not the author's script. Include numbers in captions,
    alt text, tables and figure labels.
 3. Challenge every general claim, historical date, attribution and experimental value. Check those that are risky in a
-   source (WebSearch/WebFetch; budget about 3 fetches per page). If it cannot be confirmed and is not standard textbook
+   source (WebSearch/WebFetch; budget about 1 fetch per page, spend it on the riskiest claim). If it cannot be confirmed and is not standard textbook
    knowledge, correct, soften or delete it. Wrong reference notes count too: a note must only claim what the source shows.
 4. Look for statements that are true but misleading, overgeneral, or contradict another page in the wiki.
 5. Render the figure with cairosvg to png and look at it: is it right, readable, consistent with the text and caption?
