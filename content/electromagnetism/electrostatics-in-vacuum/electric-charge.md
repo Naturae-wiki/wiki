@@ -25,7 +25,7 @@ Three facts make charge special, and the rest of this page unpacks them. Charge 
 
 ## Two kinds of charge and the sign convention
 
-Experiment shows that charged bodies fall into two classes. Two bodies of the same class repel each other; two bodies of different classes attract. Nothing has ever been found that is attracted by both classes, or repelled by both, so two kinds are enough.
+Experiment shows that charged bodies fall into two classes. Two bodies of the same class repel each other; two bodies of different classes attract. No third kind of charge, attracted by both classes or repelled by both, has ever been found, so two kinds are enough.
 
 Labelling the classes with signs is a choice, made by Benjamin Franklin in the eighteenth century: the charge a glass rod takes on when rubbed with silk is called positive, and the charge on the silk is negative. With that convention the proton is positive and the electron negative. Nothing in nature would change if every sign were flipped; what matters is that the two kinds add algebraically, so a body holding equal amounts of each has a **net charge** of zero and behaves, from outside, as if it had no charge at all.
 

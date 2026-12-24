@@ -28,7 +28,7 @@ $$
 \vec r' = \vec r - \vec u\,t, \qquad t' = t
 $$
 
-where $\vec r$ and $\vec r'$ are the positions of the same particle in $S$ and $S'$. Differentiating once gives $\vec v' = \vec v - \vec u$, and again $\vec a' = \vec a$: **accelerations are the same in all frames related by a Galilean transformation**. Because forces in Newtonian mechanics depend only on positions and relative velocities, the equation $\vec F = m\vec a$ has the same form in every inertial frame. This is the Galilean principle of relativity: no mechanical experiment can tell uniform motion from rest.
+where $\vec r$ and $\vec r'$ are the positions of the same particle in $S$ and $S'$. Differentiating once gives $\vec v' = \vec v - \vec u$, and again $\vec a' = \vec a$: **accelerations are the same in all frames related by a Galilean transformation**. Because forces in Newtonian mechanics depend only on relative positions and relative velocities, the equation $\vec F = m\vec a$ has the same form in every inertial frame. This is the Galilean principle of relativity: no mechanical experiment can tell uniform motion from rest.
 
 **Example.** A train moves at $u = 20\unit{m/s}$ along $x$ relative to the ground ($S$). A passenger walks forward at $v' = 1.5\unit{m/s}$ relative to the train ($S'$). Then $v = v' + u = 21.5\unit{m/s}$ relative to the ground. After $t = 10\unit{s}$ the passenger has moved $15\unit{m}$ in the train and $215\unit{m}$ on the ground; consistently $x' = x - ut = 215 - 200 = 15\unit{m}$. The acceleration is zero in both frames.
 

@@ -24,7 +24,7 @@ ROWS = [
     ("K" + SUB.format("cd"), "683 lm/W", "cd", "candela"),
 ]
 # Other constants (row indices) each unit depends on.
-ALSO = {1: [0], 2: [0, 1], 3: [0], 4: [0, 1, 2], 6: [0, 1, 2]}
+ALSO = {1: [0], 2: [0, 1], 3: [0], 4: [0, 2], 6: [0, 2]}  # c cancels in the joule and the watt
 CX0, CX1 = 10, 290      # constant boxes, left and right edges
 UX0, UX1 = 470, 650     # unit boxes
 TOP, STEP, BOX = 52, 41, 30
