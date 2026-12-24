@@ -43,6 +43,10 @@ often remembered as "BAC minus CAB". The result lies in the plane of $\vec B$ an
 
 **Proof.** In index notation, $[\vec A\times(\vec B\times\vec C)]_i = \varepsilon_{ijk}A_j\varepsilon_{klm}B_lC_m$. With the identity $\varepsilon_{ijk}\varepsilon_{klm} = \delta_{il}\delta_{jm} - \delta_{im}\delta_{jl}$ of the [Levi-Civita symbol](../vector-and-tensor-calculus/levi-civita-symbol.md) this becomes $B_iA_jC_j - C_iA_jB_j$, which is the identity.
 
+The figure draws both products for $\vec A=(0.6,0.5,1.4)$, $\vec B=(2,0,0)$ and $\vec C=(0.8,1.6,0)$. Here $\vec B\times\vec C=(0,0,3.2)$, so the base has area $3.2$, the height is $1.4$ and the volume is $\vec A\cdot(\vec B\times\vec C)=4.48$. The vector triple product is $\vec B\,(1.28)-\vec C\,(1.2)=(1.6,-1.92,0)$, which indeed lies in the plane $z=0$ of $\vec B$ and $\vec C$.
+
+![(a) The parallelepiped with edges A, B and C: the base spanned by B and C has area equal to the length of B × C, the height along the unit normal is A · n, and the volume is A · (B × C). (b) B × C is normal to the plane of B and C, and A × (B × C) lies back in that plane](../../../figures/geometry/vector-algebra/triple-products-geometry.svg)
+
 ## Uses
 
 - The volume of a crystal unit cell with edges $\vec a_1$, $\vec a_2$, $\vec a_3$ is $|\vec a_1\cdot(\vec a_2\times\vec a_3)|$.
