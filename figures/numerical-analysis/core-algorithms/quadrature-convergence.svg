@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" width="600" height="380" font-family="DejaVu Sans, Verdana, sans-serif" font-size="13" fill="#2b2724">
+<path d="M80 297H570M80 252H570M80 206H570M80 161H570M80 115H570M80 70H570M80 24H570" stroke="#e2ddd4"/>
+<path d="M80 24V320H570M80 320v5M154 320v5M251 320v5M325 320v5M399 320v5M496 320v5M570 320v5M80 297h-5M80 252h-5M80 206h-5M80 161h-5M80 115h-5M80 70h-5M80 24h-5" stroke="#2b2724" fill="none"/>
+<text x="76" y="340">1</text>
+<text x="150" y="340">2</text>
+<text x="247" y="340">5</text>
+<text x="317" y="340">10</text>
+<text x="391" y="340">20</text>
+<text x="488" y="340">50</text>
+<text x="558" y="340">100</text>
+<text x="36" y="301">10<tspan dy='-6' font-size='10'>−12</tspan></text>
+<text x="36" y="256">10<tspan dy='-6' font-size='10'>−10</tspan></text>
+<text x="36" y="210">10<tspan dy='-6' font-size='10'>−8</tspan></text>
+<text x="36" y="165">10<tspan dy='-6' font-size='10'>−6</tspan></text>
+<text x="36" y="119">10<tspan dy='-6' font-size='10'>−4</tspan></text>
+<text x="36" y="74">10<tspan dy='-6' font-size='10'>−2</tspan></text>
+<text x="36" y="28">1</text>
+<text x="215" y="366">number of function evaluations</text>
+<text transform="translate(22 222) rotate(-90)">absolute error</text>
+<polyline points="197,57 251,71 314,84 381,98 452,112 524,125" fill="none" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="7 4"/>
+<circle cx="197" cy="57" r="4.5" fill="#8C3B2E"/>
+<circle cx="251" cy="71" r="4.5" fill="#8C3B2E"/>
+<circle cx="314" cy="84" r="4.5" fill="#8C3B2E"/>
+<circle cx="381" cy="98" r="4.5" fill="#8C3B2E"/>
+<circle cx="452" cy="112" r="4.5" fill="#8C3B2E"/>
+<circle cx="524" cy="125" r="4.5" fill="#8C3B2E"/>
+<polyline points="197,98 251,125 314,152 381,180 452,207 524,234" fill="none" stroke="#2F5D7C" stroke-width="2" stroke-dasharray="2 3"/>
+<rect x="193" y="94" width="8" height="8" fill="#2F5D7C"/>
+<rect x="247" y="121" width="8" height="8" fill="#2F5D7C"/>
+<rect x="310" y="148" width="8" height="8" fill="#2F5D7C"/>
+<rect x="377" y="176" width="8" height="8" fill="#2F5D7C"/>
+<rect x="448" y="203" width="8" height="8" fill="#2F5D7C"/>
+<rect x="520" y="230" width="8" height="8" fill="#2F5D7C"/>
+<polyline points="80,50 154,102 197,163 228,230 251,301" fill="none" stroke="#5B7F3A" stroke-width="2"/>
+<polygon points="80,44 75,54 85,54" fill="#5B7F3A"/>
+<polygon points="154,96 149,106 159,106" fill="#5B7F3A"/>
+<polygon points="197,157 192,167 202,167" fill="#5B7F3A"/>
+<polygon points="228,224 223,234 233,234" fill="#5B7F3A"/>
+<polygon points="251,295 246,305 256,305" fill="#5B7F3A"/>
+<text x="364" y="153" fill="#8C3B2E">trapezoid, slope −2</text>
+<text x="388" y="256" fill="#2F5D7C">Simpson, slope −4</text>
+<text x="261" y="305" fill="#5B7F3A">Gauss–Legendre</text>
+<text x="350" y="40">∫₀¹ eˣ d<tspan font-style="italic">x</tspan> = e − 1</text>
+</svg>
