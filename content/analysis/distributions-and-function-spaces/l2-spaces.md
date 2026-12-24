@@ -108,7 +108,7 @@ The probability of being within $a$ of the centre is $1-e^{-2}=0.865$. The momen
 
 ## Common mistakes
 
-- **"Square integrable means it goes to zero at infinity."** Put a bump of height $1$ and width $1/n^2$ at each integer $n\ge1$. The integral of the square is $\sum1/n^2=\pi^2/6$, yet the function keeps returning to $1$. Wave functions in practice also have finite kinetic energy, and that does force decay on the line.
+- **"Square integrable means it goes to zero at infinity."** Put a rectangular bump of height $1$ and width $1/n^2$ at each integer $n\ge1$. The integral of the square is $\sum1/n^2=\pi^2/6$, yet the function keeps returning to $1$. Wave functions in practice also have finite kinetic energy, and that does force decay on the line.
 - **Reading norm convergence as pointwise convergence**, as the ramps show.
 - **Forgetting the conjugate.** For complex $f$, $\int f^2\,\dd x$ can vanish without $f$ vanishing; the norm uses $|f|^2$.
 - **Assuming every operation is allowed.** The derivative of an $L^2$ function, or its product with $x$, may leave the space. That is the subject of [bounded and unbounded operators](bounded-and-unbounded-operators.md).

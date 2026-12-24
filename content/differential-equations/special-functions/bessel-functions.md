@@ -78,7 +78,7 @@ For $\nu=\tfrac12$ the term $\nu^2-\tfrac14$ vanishes and the solution is exact,
 
 ## Zeros, orthogonality and recurrences
 
-Each $J_\nu$ has infinitely many positive zeros $j_{\nu,1}<j_{\nu,2}<\dots$, whose spacing tends to $\pi$. For $J_0$ they are $2.405$, $5.520$, $8.654$, …; for $J_1$, $3.832$, $7.016$, $10.173$, …. They play the part that multiples of $\pi$ play for the sine. If $u$ must vanish at $\rho=a$, the allowed radial functions are $J_\nu(j_{\nu,s}\,\rho/a)$ for $s=1,2,\dots$ Dividing the radial equation by $\rho$ puts it in [Sturm–Liouville](../ordinary-differential-equations/sturm-liouville-problems.md) form with weight $\rho$, which gives orthogonality. With the norm, quoted here,
+Each $J_\nu$ has infinitely many positive zeros $j_{\nu,1}<j_{\nu,2}<\dots$, whose spacing tends to $\pi$. For $J_0$ they are $2.405$, $5.520$, $8.654$, …; for $J_1$, $3.832$, $7.016$, $10.173$, …. They play the part that multiples of $\pi$ play for the sine. If $u$ must vanish at $\rho=a$, the allowed radial functions are $J_\nu(j_{\nu,s}\,\rho/a)$ for $s=1,2,\dots$ Multiplying the radial equation by $\rho$ puts it in [Sturm–Liouville](../ordinary-differential-equations/sturm-liouville-problems.md) form with weight $\rho$, which gives orthogonality. With the norm, quoted here,
 
 $$
 \int_0^aJ_\nu\!\left(\frac{j_{\nu,s}\,\rho}a\right)J_\nu\!\left(\frac{j_{\nu,s'}\,\rho}a\right)\rho\,\dd\rho=\frac{a^2}2\left[J_{\nu+1}(j_{\nu,s})\right]^2\delta_{ss'} .

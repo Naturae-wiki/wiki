@@ -121,7 +121,7 @@ and the other two components follow by the cyclic change $1\to2\to3\to1$.
 - **A uniform field.** The constant field $\uK$ has spherical components $A_r=\cos\theta$, $A_\theta=-\sin\theta$, $A_\varphi=0$. The radial term of the divergence is $\frac{1}{r^2}\partial_r(r^2\cos\theta)=\frac{2\cos\theta}{r}$ and the polar term is $\frac{1}{r\sin\theta}\partial_\theta(-\sin^2\theta)=-\frac{2\cos\theta}{r}$. They cancel, as they must for a field that is the same everywhere.
 - **A known Laplacian.** For $f=r^2$, $\nabla^2f=\frac{1}{r^2}\partial_r(2r^3)=6$, the same as for $x^2+y^2+z^2$.
 - **A known volume.** Integrating $r^2\sin\theta$ over a ball of radius $R$ gives $\frac{R^3}{3}\cdot2\cdot2\pi=\frac43\pi R^3$.
-- **Dimensions.** In every term of $\nabla^2f$ the scale factors supply exactly the two inverse lengths that the angles cannot.
+- **Dimensions.** Every term of $\nabla^2f$ carries two inverse lengths. A derivative with respect to a length brings its own; where the derivatives are with respect to an angle, the scale factors supply them, as in $1/r^2$.
 
 ## Common mistakes
 

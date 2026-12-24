@@ -33,7 +33,7 @@ $$
 
 With $V = 0$ this is $\partial_t\psi = D\,\nabla^2\psi$ with $D = i\hbar/(2m)$. **Dimensional check:** $\hbar/m$ has units $\mathrm{J\,s/kg = m^2/s}$, as a diffusivity must.
 
-The equation is linear, so solutions can be added. It is first order in time, so the initial $\psi(\vec x,0)$ alone determines the future. Counting highest derivatives as in the [classification of PDEs](classification-of-pdes.md) would put it with the parabolic equations, but that scheme is meant for real coefficients, and the behaviour here is not parabolic: nothing is smoothed. It is called a **dispersive** equation, for the reason that follows.
+The equation is linear, so solutions can be added. It is first order in time, so the initial $\psi(\vec x,0)$ alone determines the future. Counting highest derivatives as in the [classification of PDEs](classification-of-pdes.md) would put it with the parabolic equations, but that scheme is meant for real coefficients, and the behaviour here is not parabolic: no wavelength is damped. It is called a **dispersive** equation, for the reason that follows.
 
 ## Waves instead of decay
 

@@ -15,7 +15,7 @@ status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []
 ---
-Rest a brick on the piston of a cylinder of gas and the piston drops, bounces and finally settles. In between, the gas is a mess of sound waves and eddies: it has no single pressure, and no point on a $p$–$V$ diagram represents it. Now put the same load on as sand, one grain at a time. Each grain moves the piston by a hair, the gas settles at once, and at every moment it has a definite pressure and temperature. The second way is a **quasi-static process**: a change so gradual that the system passes through a sequence of equilibrium states. The idea matters because almost every formula in thermodynamics, beginning with work as the area under a curve, silently assumes it.
+Rest a brick on the piston of a cylinder of gas and the piston drops, bounces and finally settles. In between, the gas is a mess of sound waves and eddies: it has no single pressure, and no point on a $p$–$V$ diagram represents it. Now put the same load on as sand, one grain at a time. Each grain moves the piston by a hair, the gas settles at once, and at every moment it has a definite pressure and temperature. The second way is a **quasi-static process**: a change so gradual that the system passes through a sequence of equilibrium states. The idea matters because many formulas in thermodynamics, beginning with work as the area under a curve, silently assume it.
 
 ## Definition
 

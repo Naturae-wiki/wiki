@@ -128,7 +128,7 @@ Each Hermite function is its own Fourier transform up to a constant. This is why
 - **Mixing two conventions.** Probability theory uses $He_n(x)=2^{-n/2}H_n(x/\sqrt2)$, with leading coefficient one and weight $e^{-x^2/2}$, that of the [Gaussian distribution](../../probability-and-statistics/probability/gaussian-distribution.md). So $He_2=x^2-1$, not $4x^2-2$.
 - **Confusing the weight with the Gaussian in $\psi_n$.** The state contains $e^{-\xi^2/2}$; the weight $e^{-\xi^2}$ appears in the product of two states.
 - **Forgetting $\ell$.** $H_n$ takes $x/\ell$. A polynomial of a length in metres has no meaning.
-- **Taking the oscillator literally for real bonds.** The spacing is exactly uniform only for a parabola. The observed first absorption of hydrogen chloride is at $2886\unit{cm^{-1}}$, below $2991$, because the true potential flattens as the bond stretches.
+- **Taking the oscillator literally for real bonds.** The spacing is exactly uniform for a parabola, but not for a real bond. The observed first absorption band of hydrogen chloride is centred at $2886\unit{cm^{-1}}$, below $2991$, because the true potential flattens as the bond stretches.
 
 ## Connections
 

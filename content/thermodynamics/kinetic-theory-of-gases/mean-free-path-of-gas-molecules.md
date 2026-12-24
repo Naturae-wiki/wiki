@@ -68,7 +68,7 @@ This is about $180$ molecular diameters and $19$ times the average spacing of $3
 | Pressure (Pa) | Situation | $\lambda$ at $293\unit{K}$ |
 |---|---|---|
 | $10^5$ | atmosphere | $67\unit{nm}$ |
-| $1$ | rough vacuum | $6.7\unit{mm}$ |
+| $1$ | medium vacuum | $6.7\unit{mm}$ |
 | $10^{-4}$ | high vacuum | $67\unit{m}$ |
 
 In a chamber $0.10\unit{m}$ wide, $\lambda$ equals the width at $p = 0.067\unit{Pa}$. Well below that pressure molecules fly from wall to wall without meeting: this is *molecular flow*, used to deposit thin films by evaporation. The ratio of $\lambda$ to the size of the vessel is the *Knudsen number*, and a gas behaves as a continuous fluid only when it is small.

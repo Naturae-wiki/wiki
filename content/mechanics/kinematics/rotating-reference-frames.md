@@ -105,8 +105,8 @@ An aircraft flies level at $250\unit{m/s}$ relative to the ground, along the equ
 
 | Direction | $v_\text{rot}^2/R$ | $2\omega v_\text{rot}$ | $\omega^2R$ | Total |
 |---|---|---|---|---|
-| east | $9.80$ | $+36.46$ | $33.92$ | $80.2$ |
-| west | $9.80$ | $-36.46$ | $33.92$ | $7.3$ |
+| east | $9.80$ | $+36.46$ | $33.91$ | $80.2$ |
+| west | $9.80$ | $-36.46$ | $33.91$ | $7.3$ |
 
 The larger the inward acceleration, the smaller the lift that has to hold the aircraft up. Between the two directions the difference is $0.073\unit{m/s^2}$, or $0.7\,\%$ of $g$. Gravity surveys made from ships and aircraft must correct for this *Eötvös effect*.
 

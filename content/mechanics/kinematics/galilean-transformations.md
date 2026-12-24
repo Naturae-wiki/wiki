@@ -51,7 +51,7 @@ $$
 
 in metres with $t$ in seconds: the car pulls ahead by up to $10\unit{m}$, at $t = 2\unit{s}$, and is level again at $t = 4\unit{s}$. Its velocity is $30 - 5t$ in one frame and $10 - 5t$ in the other; its acceleration is $-5\unit{m/s^2}$ in both.
 
-![Three motions along a line, with time running upwards. Going from the station frame to the train frame slides each horizontal line of constant time by $20t$ metres to the left. Slopes change, but the distances at a given instant, 40 m and 10 m at $t = 2\unit{s}$, and the curvature of the car's line are the same.](../../../figures/mechanics/kinematics/galilean-worldlines.svg)
+![Three motions along a line, with time running upwards. Going from the station frame to the train frame slides each horizontal line of constant time by $20t$ metres to the left. Slopes change, but the distances at a given instant, 40 m and 10 m at $t = 2\unit{s}$, and the acceleration of the car are the same.](../../../figures/mechanics/kinematics/galilean-worldlines.svg)
 
 ## Newton's laws keep their form
 
@@ -63,7 +63,7 @@ $$
 
 So $\vec F' = \vec F$. Taking the mass to be the same for all observers, and using $\vec a' = \vec a$, if $\vec F = m\vec a$ holds in $S$ then $\vec F' = m\vec a'$ holds in $S'$. If $S$ is inertial, so is every frame that moves at constant velocity relative to it. This is the **principle of Galilean relativity**: no mechanical experiment done entirely inside a frame can reveal its uniform motion. There is no preferred state of rest, and the question "is the train really moving?" has no answer beyond "relative to what".
 
-The word *entirely* matters. A hand held out of the window feels the wind, because the air belongs to the surroundings. To compare fairly, everything that takes part must be given the velocity $-\vec V$, the air included.
+The word *entirely* matters. A hand held out of the window feels the wind, because the air belongs to the surroundings. To compare fairly, everything that takes part must share the velocity $\vec V$ of the frame, the air included.
 
 ## Worked example: kinetic energy in two frames
 

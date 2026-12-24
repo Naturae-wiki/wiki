@@ -29,7 +29,7 @@ Consider a body that rotates about an axis, and let $\theta$ be the angle turned
 - its magnitude is the rate of rotation $|\dd\theta/\dd t|$, in $\mathrm{rad/s}$;
 - its direction is along the axis, with the sense given by the **right-hand rule**: curl the fingers of the right hand in the sense of rotation, and the thumb points along $\vec\omega$.
 
-Why along the axis? Every point of the body has a different velocity, and each velocity keeps changing direction as the body turns. The axis is the one direction that the rotation itself leaves alone, so it is the natural one to use. Nothing moves *along* $\vec\omega$; the arrow is a code for a rotation in the plane perpendicular to it.
+Why along the axis? Points at different places on the body have different velocities, and each velocity keeps changing direction as the body turns. The axis is the one direction that the rotation itself leaves alone, so it is the natural one to use. Nothing moves *along* $\vec\omega$; the arrow is a code for a rotation in the plane perpendicular to it.
 
 ## The velocity of a point
 

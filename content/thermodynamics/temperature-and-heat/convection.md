@@ -92,7 +92,7 @@ At $t = 0$ this gives $T_0$; for $t \gg \tau$ it approaches $T_\infty$. Large bo
 
 ![Newton's law of cooling for a drink at 80 °C in a room at 20 °C: the temperature difference from the surroundings decays exponentially with time constant $\tau = C/(hA)$.](../../../figures/thermodynamics/temperature-and-heat/newton-cooling.svg)
 
-**Example.** Coffee cools from $80$ to $60^\circ\mathrm{C}$ in $10\unit{min}$ in a room at $20^\circ\mathrm{C}$. The difference falls from $60$ to $40\unit{K}$, so $e^{-10/\tau} = 2/3$ and $\tau = 10/\ln1.5 = 24.7\unit{min}$. The difference reaches $20\unit{K}$, at $40^\circ\mathrm{C}$, after $24.7\,\ln3 = 27.1\unit{min}$ from the start. For $250\unit{mL}$ of coffee, $C \approx 1050\unit{J/K}$, and this $\tau$ means $hA = 0.71\unit{W/K}$, or an initial loss of $42\unit{W}$. An area of $0.03\unit{m^2}$ would then need $h = 24$, too much for still air and radiation. The rest is evaporation, which is why a lid helps.
+**Example.** Coffee cools from $80$ to $60^\circ\mathrm{C}$ in $10\unit{min}$ in a room at $20^\circ\mathrm{C}$. The difference falls from $60$ to $40\unit{K}$, so $e^{-10/\tau} = 2/3$ and $\tau = 10/\ln1.5 = 24.7\unit{min}$. The difference reaches $20\unit{K}$, at $40^\circ\mathrm{C}$, after $24.7\,\ln3 = 27.1\unit{min}$ from the start. For $250\unit{mL}$ of coffee, $C \approx 1050\unit{J/K}$, and this $\tau$ means $hA = 0.71\unit{W/K}$, or an initial loss of $43\unit{W}$. An area of $0.03\unit{m^2}$ would then need $h = 24$, too much for still air and radiation. The rest is evaporation, which is why a lid helps.
 
 ## When does a layer start to convect?
 

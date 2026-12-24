@@ -52,7 +52,7 @@ This is **Kirchhoff's law**. Imagining a filter that passes only one wavelength 
 
 ## Net exchange
 
-Let a body at $T$ be entirely surrounded by walls at $T_\text{env}$, much larger than itself. It emits $e\sigma AT^4$ and absorbs $e\sigma AT_\text{env}^4$. The net loss is
+Let a body at $T$ be entirely surrounded by walls at $T_\text{env}$, much larger than itself. It emits $e\sigma AT^4$ and absorbs $e\sigma AT_\text{env}^4$, if its absorptivity for the radiation of the walls equals its own $e$. That is a good approximation when the two temperatures are not very different. The net loss is
 
 $$
 P_\text{net} = e\sigma A\left(T^4 - T_\text{env}^4\right).

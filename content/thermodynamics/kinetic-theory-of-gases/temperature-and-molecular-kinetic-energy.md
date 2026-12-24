@@ -97,7 +97,7 @@ One mole at $300\unit{K}$ holds $1.5\times8.314\times300 = 3.74\unit{kJ}$, the k
 
 **Warming a room.** Going from $20$ to $40\,^\circ\mathrm{C}$ does not double anything. The ratio of absolute temperatures is $313.15/293.15 = 1.068$, so the mean energy rises by $6.8\,\%$ and the rms speed by only $3.4\,\%$.
 
-**Separating isotopes.** In uranium hexafluoride the molecules containing $^{235}$U and $^{238}$U have molar masses $349.0$ and $352.0\unit{g/mol}$. Their speeds are in the ratio $\sqrt{352.0/349.0} = 1.0043$. Gaseous diffusion exploits this difference of $0.4\,\%$, and so needs many hundreds of stages.
+**Separating isotopes.** In uranium hexafluoride the molecules containing $^{235}$U and $^{238}$U have molar masses $349.0$ and $352.0\unit{g/mol}$. Their speeds are in the ratio $\sqrt{352.0/349.0} = 1.0043$. Gaseous diffusion exploits this difference of $0.4\,\%$, and so needs over a thousand stages even for reactor-grade uranium.
 
 **A dust grain.** The relation holds for anything in thermal equilibrium with the gas. A water-like grain of diameter $1\unit{\mu m}$ has mass $5.2\times10^{-16}\unit{kg}$, so at $300\unit{K}$ its rms speed is $4.9\unit{mm/s}$: this is the origin of *Brownian motion*.
 
