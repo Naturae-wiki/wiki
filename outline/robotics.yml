@@ -1,0 +1,82 @@
+area: robotics
+title: "Robotics"
+sections:
+  - id: robotics/robot-mechanics
+    title: "Robot mechanics and control"
+    pages:
+      - id: robotics/robot-mechanics/robot-arms-and-degrees-of-freedom
+        title: "Robot arms and degrees of freedom"
+        summary: "Links, joints and mobility, serial and parallel robots, workspace, repeatability and accuracy."
+        prerequisites: [mechanics/rigid-body/rigid-body-kinematics]
+      - id: robotics/robot-mechanics/rigid-transformations
+        title: "Rotation matrices and homogeneous transformations"
+        summary: "Describing position and orientation with one 4 by 4 matrix and chaining frames by multiplication."
+        prerequisites: [robotics/robot-mechanics/robot-arms-and-degrees-of-freedom, algebra/linear-algebra/hermitian-unitary-orthogonal-matrices]
+      - id: robotics/robot-mechanics/quaternions-for-rotations
+        title: "Unit quaternions for rotations"
+        summary: "Rotations without the singularities of Euler angles: composition, conversion and smooth interpolation."
+        prerequisites: [robotics/robot-mechanics/rigid-transformations, mechanics/rigid-body/euler-angles]
+      - id: robotics/robot-mechanics/forward-kinematics
+        title: "Forward kinematics"
+        summary: "The pose of a robot hand from its joint angles, by chaining link transformations with Denavit-Hartenberg parameters."
+        prerequisites: [robotics/robot-mechanics/rigid-transformations]
+      - id: robotics/robot-mechanics/inverse-kinematics
+        title: "Inverse kinematics"
+        summary: "The joint angles that reach a given pose: closed forms, multiple solutions, and numerical iteration."
+        prerequisites: [robotics/robot-mechanics/forward-kinematics, robotics/robot-mechanics/manipulator-jacobian]
+      - id: robotics/robot-mechanics/manipulator-jacobian
+        title: "Manipulator Jacobian and singularities"
+        summary: "The matrix that maps joint speeds to hand velocity and hand forces to joint torques, and the postures where it loses rank."
+        prerequisites: [robotics/robot-mechanics/forward-kinematics, mechanics/lagrangian-mechanics/virtual-work-principle]
+      - id: robotics/robot-mechanics/manipulator-dynamics
+        title: "Dynamics of robot arms"
+        summary: "The equations of motion of an arm from the Lagrangian: inertia matrix, Coriolis and gravity terms."
+        prerequisites: [robotics/robot-mechanics/manipulator-jacobian, mechanics/lagrangian-mechanics/lagranges-equations]
+      - id: robotics/robot-mechanics/trajectory-generation
+        title: "Trajectory generation"
+        summary: "Polynomial, trapezoidal and minimum-jerk motions between points, within limits of speed and acceleration."
+        prerequisites: [robotics/robot-mechanics/robot-arms-and-degrees-of-freedom, mechanics/kinematics/uniformly-accelerated-motion]
+      - id: robotics/robot-mechanics/robot-motion-and-force-control
+        title: "Motion and force control of robots"
+        summary: "Independent joint control, computed torque, and impedance control for a robot that touches its environment."
+        prerequisites: [robotics/robot-mechanics/manipulator-dynamics, control-engineering/classical-control/pid-control]
+      - id: robotics/robot-mechanics/wheeled-mobile-robots
+        title: "Wheeled mobile robots"
+        summary: "Rolling constraints, the differential-drive and bicycle models, odometry and how its error grows."
+        prerequisites: [robotics/robot-mechanics/rigid-transformations, mechanics/lagrangian-mechanics/constraints]
+      - id: robotics/robot-mechanics/legged-locomotion
+        title: "Legged locomotion"
+        summary: "Static and dynamic balance, the zero moment point, and the inverted pendulum model of walking."
+        prerequisites: [robotics/robot-mechanics/manipulator-dynamics, mechanics/angular-momentum/static-equilibrium]
+      - id: robotics/robot-mechanics/multirotor-drones
+        title: "Multirotor drones"
+        summary: "Thrust and torque of four propellers, why a quadrotor must tilt to move, and its nested control loops."
+        prerequisites: [robotics/robot-mechanics/quaternions-for-rotations, control-engineering/classical-control/pid-control, aerospace-engineering/flight-mechanics/propellers]
+
+  - id: robotics/perception-and-navigation
+    title: "Perception and navigation"
+    pages:
+      - id: robotics/perception-and-navigation/encoders-and-inertial-sensors
+        title: "Encoders and inertial sensors"
+        summary: "How rotary encoders, accelerometers and gyroscopes measure motion, and how bias and noise grow when they are integrated."
+        prerequisites: [experimental-methods/instrumentation/sensors-and-transducers, mechanics/kinematics/fictitious-forces]
+      - id: robotics/perception-and-navigation/pinhole-camera-model
+        title: "Camera model and calibration"
+        summary: "The projection of points onto an image, intrinsic and extrinsic parameters, lens distortion and calibration."
+        prerequisites: [robotics/robot-mechanics/rigid-transformations, optics/geometrical-optics/mirrors-and-lenses]
+      - id: robotics/perception-and-navigation/stereo-vision-and-lidar
+        title: "Stereo vision and lidar"
+        summary: "Depth from the disparity of two images and from the flight time of light, and how the errors grow with distance."
+        prerequisites: [robotics/perception-and-navigation/pinhole-camera-model]
+      - id: robotics/perception-and-navigation/particle-filter
+        title: "Particle filter and localisation"
+        summary: "Following a robot's position with many weighted guesses, moved, compared with the measurements and resampled."
+        prerequisites: [control-engineering/state-space-control/kalman-filter, robotics/robot-mechanics/wheeled-mobile-robots]
+      - id: robotics/perception-and-navigation/simultaneous-localisation-and-mapping
+        title: "Simultaneous localisation and mapping"
+        summary: "Building a map while finding one's place in it: why errors are correlated, loop closure and pose graphs."
+        prerequisites: [robotics/perception-and-navigation/particle-filter, robotics/perception-and-navigation/stereo-vision-and-lidar]
+      - id: robotics/perception-and-navigation/sampling-based-motion-planning
+        title: "Sampling-based motion planning"
+        summary: "Configuration space, probabilistic roadmaps and rapidly exploring random trees for finding a path without collisions."
+        prerequisites: [robotics/robot-mechanics/robot-arms-and-degrees-of-freedom, robotics/robot-mechanics/inverse-kinematics]

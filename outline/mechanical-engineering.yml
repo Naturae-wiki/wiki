@@ -1,0 +1,106 @@
+area: mechanical-engineering
+title: "Mechanical engineering"
+sections:
+  - id: mechanical-engineering/machine-elements
+    title: "Machine elements"
+    pages:
+      - id: mechanical-engineering/machine-elements/gears-and-gear-trains
+        title: "Gears and gear trains"
+        summary: "The law of gearing, involute teeth, module, speed and torque ratios, and planetary gear sets."
+        prerequisites: [mechanics/work-and-energy/simple-machines, mechanics/rigid-body/rigid-body-kinematics]
+      - id: mechanical-engineering/machine-elements/belts-clutches-and-brakes
+        title: "Belts, clutches and brakes"
+        summary: "Machine elements that work by friction: the capstan equation, disc clutches, and the heat a brake must absorb."
+        prerequisites: [mechanics/newtonian-dynamics/static-friction, mechanics/newtonian-dynamics/kinetic-friction]
+      - id: mechanical-engineering/machine-elements/rolling-bearings
+        title: "Rolling bearings"
+        summary: "Ball and roller bearings, Hertz contact, load rating and the statistical life of a bearing."
+        prerequisites: [materials-engineering/mechanical-behaviour/fatigue-of-materials]
+      - id: mechanical-engineering/machine-elements/hydrodynamic-lubrication
+        title: "Hydrodynamic lubrication"
+        summary: "How a moving oil film carries load: the Reynolds equation, journal bearings and the Stribeck curve."
+        prerequisites: [fluid-dynamics/viscous-fluids/navier-stokes-equations, fluid-dynamics/viscous-fluids/poiseuille-and-couette-flow]
+      - id: mechanical-engineering/machine-elements/bolted-and-welded-joints
+        title: "Bolted and welded joints"
+        summary: "Preload and tightening torque, how a joint shares the external load, and the strength of fillet welds."
+        prerequisites: [structural-engineering/strength-of-materials/axial-loading, structural-engineering/strength-of-materials/stress-concentrations]
+      - id: mechanical-engineering/machine-elements/helical-springs
+        title: "Springs in machines"
+        summary: "Stiffness and stress of coil springs, leaf and disc springs, and springs in series and parallel."
+        prerequisites: [structural-engineering/strength-of-materials/torsion-of-shafts, mechanics/newtonian-dynamics/spring-force]
+      - id: mechanical-engineering/machine-elements/shaft-design
+        title: "Shaft design"
+        summary: "Combined bending and torsion, fatigue at shoulders and keyways, and critical speeds of rotating shafts."
+        prerequisites: [structural-engineering/strength-of-materials/torsion-of-shafts, structural-engineering/strength-of-materials/yield-criteria, materials-engineering/mechanical-behaviour/fatigue-of-materials]
+      - id: mechanical-engineering/machine-elements/tolerances-and-fits
+        title: "Tolerances and fits"
+        summary: "Dimensional limits, clearance and interference fits, tolerance grades, and how tolerances add up in an assembly."
+        prerequisites: [experimental-methods/measurement-and-uncertainty/random-and-systematic-errors]
+
+  - id: mechanical-engineering/mechanisms-and-vibrations
+    title: "Mechanisms and vibrations"
+    pages:
+      - id: mechanical-engineering/mechanisms-and-vibrations/planar-linkages
+        title: "Planar linkages"
+        summary: "Counting degrees of freedom, four-bar linkages, Grashof's condition and velocity analysis."
+        prerequisites: [mechanics/rigid-body/rigid-body-kinematics]
+      - id: mechanical-engineering/mechanisms-and-vibrations/slider-crank-mechanism
+        title: "Slider-crank mechanism"
+        summary: "Position, velocity and acceleration of a piston, and the inertia forces it produces."
+        prerequisites: [mechanical-engineering/mechanisms-and-vibrations/planar-linkages]
+      - id: mechanical-engineering/mechanisms-and-vibrations/cams-and-followers
+        title: "Cams and followers"
+        summary: "Turning rotation into a chosen motion: displacement laws, jerk, pressure angle and valve trains."
+        prerequisites: [mechanical-engineering/mechanisms-and-vibrations/planar-linkages]
+      - id: mechanical-engineering/mechanisms-and-vibrations/balancing-of-machines
+        title: "Balancing of rotating and reciprocating machines"
+        summary: "Static and dynamic unbalance of rotors, balancing in two planes, and the shaking forces of piston engines."
+        prerequisites: [mechanical-engineering/mechanisms-and-vibrations/slider-crank-mechanism, mechanics/rigid-body/inertia-tensor]
+      - id: mechanical-engineering/mechanisms-and-vibrations/flywheels
+        title: "Flywheels"
+        summary: "Smoothing speed by storing kinetic energy: sizing a flywheel and the stress that limits its speed."
+        prerequisites: [mechanics/rigid-body/rotational-kinetic-energy, structural-engineering/strength-of-materials/axial-loading]
+      - id: mechanical-engineering/mechanisms-and-vibrations/vibration-isolation
+        title: "Vibration isolation"
+        summary: "Transmissibility of a mass on a spring and damper, and why soft mounts protect only above a certain frequency."
+        prerequisites: [mechanics/oscillations/driven-oscillator, mechanics/oscillations/damped-oscillator]
+      - id: mechanical-engineering/mechanisms-and-vibrations/tuned-mass-damper
+        title: "Tuned mass damper"
+        summary: "A small oscillator attached to a large one to absorb its vibration, optimal tuning, and use in towers and machines."
+        prerequisites: [mechanical-engineering/mechanisms-and-vibrations/vibration-isolation, mechanics/oscillations/coupled-oscillators]
+      - id: mechanical-engineering/mechanisms-and-vibrations/experimental-modal-analysis
+        title: "Experimental modal analysis"
+        summary: "Natural frequencies, damping and mode shapes of a structure from measured frequency responses."
+        prerequisites: [mechanics/oscillations/normal-modes, signals-and-systems/digital-signal-processing/spectral-leakage-and-windows]
+
+  - id: mechanical-engineering/manufacturing-and-reliability
+    title: "Manufacturing and reliability"
+    pages:
+      - id: mechanical-engineering/manufacturing-and-reliability/metal-casting
+        title: "Metal casting"
+        summary: "Filling and freezing a mould: solidification time and Chvorinov's rule, shrinkage, risers and typical defects."
+        prerequisites: [thermodynamics/temperature-and-heat/latent-heat, materials-engineering/microstructure-and-metals/phase-transformation-kinetics]
+      - id: mechanical-engineering/manufacturing-and-reliability/metal-forming
+        title: "Metal forming"
+        summary: "Rolling, forging, extrusion and sheet bending: forces from the flow stress, friction, and springback."
+        prerequisites: [materials-engineering/mechanical-behaviour/tensile-test, structural-engineering/strength-of-materials/yield-criteria]
+      - id: mechanical-engineering/manufacturing-and-reliability/machining
+        title: "Machining"
+        summary: "Chip formation, cutting forces and power, tool wear with Taylor's equation, and the most economical speed."
+        prerequisites: [mechanical-engineering/manufacturing-and-reliability/metal-forming]
+      - id: mechanical-engineering/manufacturing-and-reliability/welding
+        title: "Welding"
+        summary: "Heat input and the heat-affected zone, the main fusion processes, residual stresses, distortion and defects."
+        prerequisites: [materials-engineering/microstructure-and-metals/heat-treatment-of-steel]
+      - id: mechanical-engineering/manufacturing-and-reliability/additive-manufacturing
+        title: "Additive manufacturing"
+        summary: "Building parts layer by layer from polymer or metal: processes, energy input, anisotropy and design rules."
+        prerequisites: [mechanical-engineering/manufacturing-and-reliability/welding, materials-engineering/ceramics-polymers-composites/engineering-polymers]
+      - id: mechanical-engineering/manufacturing-and-reliability/statistical-process-control
+        title: "Statistical process control"
+        summary: "Control charts that tell chance variation from a real change, and capability indices."
+        prerequisites: [mechanical-engineering/machine-elements/tolerances-and-fits, probability-and-statistics/probability/central-limit-theorem]
+      - id: mechanical-engineering/manufacturing-and-reliability/reliability-engineering
+        title: "Reliability engineering"
+        summary: "Failure rate and the bathtub curve, exponential and Weibull lifetimes, redundancy, and mean time between failures."
+        prerequisites: [probability-and-statistics/probability/random-variables]

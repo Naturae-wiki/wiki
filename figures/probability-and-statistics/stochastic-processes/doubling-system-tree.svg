@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 360" width="700" height="360" font-family="sans-serif">
+<path d="M87 216 Q155 160 223 104" fill="none" stroke="#5B7F3A" stroke-width="1.5"/>
+<path d="M92 230 Q155 230 218 230" fill="none" stroke="#8C3B2E" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M257 216 Q325 160 393 104" fill="none" stroke="#5B7F3A" stroke-width="1.5"/>
+<path d="M262 230 Q325 230 388 230" fill="none" stroke="#8C3B2E" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M427 216 Q495 160 563 104" fill="none" stroke="#5B7F3A" stroke-width="1.5"/>
+<path d="M432 230 Q495 230 558 230" fill="none" stroke="#8C3B2E" stroke-width="1.5" stroke-dasharray="6 4"/>
+<circle cx="70" cy="230" r="22" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M223 104 L214.4 106.5 L218.8 112 Z" fill="#5B7F3A"/>
+<path d="M218 230 L209.7 226.5 L209.7 233.5 Z" fill="#8C3B2E"/>
+<circle cx="240" cy="90" r="22" fill="#dfe8d5" stroke="#5B7F3A" stroke-width="1.5"/>
+<circle cx="240" cy="230" r="22" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M393 104 L384.4 106.5 L388.8 112 Z" fill="#5B7F3A"/>
+<path d="M388 230 L379.7 226.5 L379.7 233.5 Z" fill="#8C3B2E"/>
+<circle cx="410" cy="90" r="22" fill="#dfe8d5" stroke="#5B7F3A" stroke-width="1.5"/>
+<circle cx="410" cy="230" r="22" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M563 104 L554.4 106.5 L558.8 112 Z" fill="#5B7F3A"/>
+<path d="M558 230 L549.7 226.5 L549.7 233.5 Z" fill="#8C3B2E"/>
+<circle cx="580" cy="90" r="22" fill="#dfe8d5" stroke="#5B7F3A" stroke-width="1.5"/>
+<circle cx="580" cy="230" r="22" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<text x="70" y="234.9" font-size="14" fill="#2b2724" text-anchor="middle">0</text>
+<text x="155" y="250.6" font-size="13" fill="#8C3B2E" text-anchor="middle">lose</text>
+<text x="121" y="156.6" font-size="13" fill="#5B7F3A" text-anchor="middle">win</text>
+<text x="70" y="274.6" font-size="13" fill="#2b2724" text-anchor="middle">stake 1</text>
+<text x="240" y="94.9" font-size="14" fill="#2b2724" text-anchor="middle">+1</text>
+<text x="240" y="58.5" font-size="13" fill="#2b2724" text-anchor="middle">stop, prob. 1/2</text>
+<text x="240" y="234.9" font-size="14" fill="#2b2724" text-anchor="middle">−1</text>
+<text x="325" y="250.6" font-size="13" fill="#8C3B2E" text-anchor="middle">lose</text>
+<text x="291" y="156.6" font-size="13" fill="#5B7F3A" text-anchor="middle">win</text>
+<text x="240" y="274.6" font-size="13" fill="#2b2724" text-anchor="middle">stake 2</text>
+<text x="410" y="94.9" font-size="14" fill="#2b2724" text-anchor="middle">+1</text>
+<text x="410" y="58.5" font-size="13" fill="#2b2724" text-anchor="middle">stop, prob. 1/4</text>
+<text x="410" y="234.9" font-size="14" fill="#2b2724" text-anchor="middle">−3</text>
+<text x="495" y="250.6" font-size="13" fill="#8C3B2E" text-anchor="middle">lose</text>
+<text x="461" y="156.6" font-size="13" fill="#5B7F3A" text-anchor="middle">win</text>
+<text x="410" y="274.6" font-size="13" fill="#2b2724" text-anchor="middle">stake 4</text>
+<text x="580" y="94.9" font-size="14" fill="#2b2724" text-anchor="middle">+1</text>
+<text x="580" y="58.5" font-size="13" fill="#2b2724" text-anchor="middle">stop, prob. 1/8</text>
+<text x="580" y="234.9" font-size="14" fill="#2b2724" text-anchor="middle">−7</text>
+<text x="580" y="274.6" font-size="13" fill="#2b2724" text-anchor="middle">stop, prob. 1/8</text>
+<text x="20" y="314.6" font-size="13" fill="#2b2724">mean net gain after the round</text>
+<text x="240" y="339.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">0</text>
+<text x="410" y="339.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">0</text>
+<text x="580" y="339.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">0</text>
+<text x="70" y="339.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">0</text>
+</svg>

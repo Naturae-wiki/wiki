@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" width="720" height="300" font-family="sans-serif">
+<path d="M502 64 L560 64" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M502 122 L560 122" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M502 180 L560 180" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M502 238 L560 238" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="90" y="44" width="90" height="40" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="195" y="44" width="90" height="40" fill="#ffffff" stroke="#8C3B2E" stroke-width="1.5" stroke-dasharray="5 3"/>
+<rect x="300" y="44" width="90" height="40" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="405" y="44" width="90" height="40" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M560 64 L551.7 60.5 L551.7 67.5 Z" fill="#2b2724"/>
+<rect x="565" y="44" width="110" height="40" fill="#dfe8d5" stroke="#5B7F3A" stroke-width="1.5"/>
+<rect x="90" y="102" width="90" height="40" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="195" y="102" width="90" height="40" fill="#ffffff" stroke="#8C3B2E" stroke-width="1.5" stroke-dasharray="5 3"/>
+<rect x="300" y="102" width="90" height="40" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="405" y="102" width="90" height="40" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M560 122 L551.7 118.5 L551.7 125.5 Z" fill="#2b2724"/>
+<rect x="565" y="102" width="110" height="40" fill="#dfe8d5" stroke="#5B7F3A" stroke-width="1.5"/>
+<rect x="90" y="160" width="90" height="40" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="195" y="160" width="90" height="40" fill="#ffffff" stroke="#8C3B2E" stroke-width="1.5" stroke-dasharray="5 3"/>
+<rect x="300" y="160" width="90" height="40" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="405" y="160" width="90" height="40" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M560 180 L551.7 176.5 L551.7 183.5 Z" fill="#2b2724"/>
+<rect x="565" y="160" width="110" height="40" fill="#dfe8d5" stroke="#5B7F3A" stroke-width="1.5"/>
+<rect x="90" y="218" width="90" height="40" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="195" y="218" width="90" height="40" fill="#ffffff" stroke="#8C3B2E" stroke-width="1.5" stroke-dasharray="5 3"/>
+<rect x="300" y="218" width="90" height="40" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="405" y="218" width="90" height="40" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M560 238 L551.7 234.5 L551.7 241.5 Z" fill="#2b2724"/>
+<rect x="565" y="218" width="110" height="40" fill="#dfe8d5" stroke="#5B7F3A" stroke-width="1.5"/>
+<text x="135" y="28.6" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">drive 0</text>
+<text x="240" y="28.6" font-size="13" fill="#8C3B2E" text-anchor="middle" font-weight="bold">drive 1 (failed)</text>
+<text x="345" y="28.6" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">drive 2</text>
+<text x="450" y="28.6" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">drive 3</text>
+<text x="620" y="28.6" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">drive 1 recomputed</text>
+<text x="76" y="68.5" font-size="13" fill="#2b2724" text-anchor="end">stripe 0</text>
+<text x="135" y="68.9" font-size="14" fill="#2b2724" text-anchor="middle">1011</text>
+<text x="240" y="68.9" font-size="14" fill="#8a837c" text-anchor="middle">0110</text>
+<text x="345" y="68.9" font-size="14" fill="#2b2724" text-anchor="middle">1100</text>
+<text x="450" y="68.9" font-size="14" fill="#2b2724" text-anchor="middle">P 0001</text>
+<text x="620" y="68.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">0110</text>
+<text x="76" y="126.5" font-size="13" fill="#2b2724" text-anchor="end">stripe 1</text>
+<text x="135" y="126.9" font-size="14" fill="#2b2724" text-anchor="middle">0101</text>
+<text x="240" y="126.9" font-size="14" fill="#8a837c" text-anchor="middle">1110</text>
+<text x="345" y="126.9" font-size="14" fill="#2b2724" text-anchor="middle">P 1000</text>
+<text x="450" y="126.9" font-size="14" fill="#2b2724" text-anchor="middle">0011</text>
+<text x="620" y="126.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">1110</text>
+<text x="76" y="184.6" font-size="13" fill="#2b2724" text-anchor="end">stripe 2</text>
+<text x="135" y="184.9" font-size="14" fill="#2b2724" text-anchor="middle">1000</text>
+<text x="240" y="184.9" font-size="14" fill="#8a837c" text-anchor="middle">P 0110</text>
+<text x="345" y="184.9" font-size="14" fill="#2b2724" text-anchor="middle">0001</text>
+<text x="450" y="184.9" font-size="14" fill="#2b2724" text-anchor="middle">1111</text>
+<text x="620" y="184.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">P 0110</text>
+<text x="76" y="242.6" font-size="13" fill="#2b2724" text-anchor="end">stripe 3</text>
+<text x="135" y="242.9" font-size="14" fill="#2b2724" text-anchor="middle">P 1011</text>
+<text x="240" y="242.9" font-size="14" fill="#8a837c" text-anchor="middle">0010</text>
+<text x="345" y="242.9" font-size="14" fill="#2b2724" text-anchor="middle">1101</text>
+<text x="450" y="242.9" font-size="14" fill="#2b2724" text-anchor="middle">0100</text>
+<text x="620" y="242.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">0010</text>
+<text x="360" y="290.6" font-size="13" fill="#2b2724" text-anchor="middle">P marks the parity block: the exclusive or of the three data blocks in its stripe</text>
+</svg>

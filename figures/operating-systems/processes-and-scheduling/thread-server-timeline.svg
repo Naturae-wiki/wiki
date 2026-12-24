@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 398" width="740" height="398" font-family="sans-serif">
+<path d="M100 326 L680 326" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M100 326 L100 331" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M216 326 L216 331" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M332 326 L332 331" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M448 326 L448 331" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M564 326 L564 331" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M680 326 L680 331" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="100" y="40" width="23.2" height="20" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="123.2" y="40" width="92.8" height="20" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="216" y="40" width="23.2" height="20" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="239.2" y="40" width="92.8" height="20" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="332" y="40" width="23.2" height="20" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="355.2" y="40" width="92.8" height="20" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="448" y="40" width="23.2" height="20" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="471.2" y="40" width="92.8" height="20" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="564" y="40" width="23.2" height="20" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="587.2" y="40" width="92.8" height="20" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="100" y="104" width="23.2" height="20" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="123.2" y="104" width="92.8" height="20" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="123.2" y="128" width="23.2" height="20" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="146.4" y="128" width="92.8" height="20" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="216" y="104" width="23.2" height="20" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="239.2" y="104" width="92.8" height="20" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="239.2" y="128" width="23.2" height="20" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="262.4" y="128" width="92.8" height="20" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="332" y="104" width="23.2" height="20" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="355.2" y="104" width="92.8" height="20" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="100" y="192" width="23.2" height="20" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="123.2" y="192" width="92.8" height="20" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="123.2" y="216" width="23.2" height="20" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="146.4" y="216" width="92.8" height="20" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="146.4" y="240" width="23.2" height="20" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="169.6" y="240" width="92.8" height="20" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="169.6" y="264" width="23.2" height="20" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="192.8" y="264" width="92.8" height="20" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="192.8" y="288" width="23.2" height="20" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="216" y="288" width="92.8" height="20" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<text x="100" y="28.9" font-size="14" fill="#2b2724" font-weight="bold">1 thread: finished after 50 ms</text>
+<text x="90" y="54.2" font-size="12" fill="#2b2724" text-anchor="end">thread 1</text>
+<text x="111.6" y="54.2" font-size="12" fill="#2b2724" text-anchor="middle" font-weight="bold">1</text>
+<text x="169.6" y="54.2" font-size="12" fill="#2b2724" text-anchor="middle">disc</text>
+<text x="227.6" y="54.2" font-size="12" fill="#2b2724" text-anchor="middle" font-weight="bold">2</text>
+<text x="285.6" y="54.2" font-size="12" fill="#2b2724" text-anchor="middle">disc</text>
+<text x="343.6" y="54.2" font-size="12" fill="#2b2724" text-anchor="middle" font-weight="bold">3</text>
+<text x="401.6" y="54.2" font-size="12" fill="#2b2724" text-anchor="middle">disc</text>
+<text x="459.6" y="54.2" font-size="12" fill="#2b2724" text-anchor="middle" font-weight="bold">4</text>
+<text x="517.6" y="54.2" font-size="12" fill="#2b2724" text-anchor="middle">disc</text>
+<text x="575.6" y="54.2" font-size="12" fill="#2b2724" text-anchor="middle" font-weight="bold">5</text>
+<text x="633.6" y="54.2" font-size="12" fill="#2b2724" text-anchor="middle">disc</text>
+<text x="100" y="92.9" font-size="14" fill="#2b2724" font-weight="bold">2 threads: finished after 30 ms</text>
+<text x="90" y="118.2" font-size="12" fill="#2b2724" text-anchor="end">thread 1</text>
+<text x="90" y="142.2" font-size="12" fill="#2b2724" text-anchor="end">thread 2</text>
+<text x="111.6" y="118.2" font-size="12" fill="#2b2724" text-anchor="middle" font-weight="bold">1</text>
+<text x="169.6" y="118.2" font-size="12" fill="#2b2724" text-anchor="middle">disc</text>
+<text x="134.8" y="142.2" font-size="12" fill="#2b2724" text-anchor="middle" font-weight="bold">2</text>
+<text x="192.8" y="142.2" font-size="12" fill="#2b2724" text-anchor="middle">disc</text>
+<text x="227.6" y="118.2" font-size="12" fill="#2b2724" text-anchor="middle" font-weight="bold">3</text>
+<text x="285.6" y="118.2" font-size="12" fill="#2b2724" text-anchor="middle">disc</text>
+<text x="250.8" y="142.2" font-size="12" fill="#2b2724" text-anchor="middle" font-weight="bold">4</text>
+<text x="308.8" y="142.2" font-size="12" fill="#2b2724" text-anchor="middle">disc</text>
+<text x="343.6" y="118.2" font-size="12" fill="#2b2724" text-anchor="middle" font-weight="bold">5</text>
+<text x="401.6" y="118.2" font-size="12" fill="#2b2724" text-anchor="middle">disc</text>
+<text x="100" y="180.9" font-size="14" fill="#2b2724" font-weight="bold">5 threads: finished after 18 ms</text>
+<text x="90" y="206.2" font-size="12" fill="#2b2724" text-anchor="end">thread 1</text>
+<text x="90" y="230.2" font-size="12" fill="#2b2724" text-anchor="end">thread 2</text>
+<text x="90" y="254.2" font-size="12" fill="#2b2724" text-anchor="end">thread 3</text>
+<text x="90" y="278.2" font-size="12" fill="#2b2724" text-anchor="end">thread 4</text>
+<text x="90" y="302.2" font-size="12" fill="#2b2724" text-anchor="end">thread 5</text>
+<text x="111.6" y="206.2" font-size="12" fill="#2b2724" text-anchor="middle" font-weight="bold">1</text>
+<text x="169.6" y="206.2" font-size="12" fill="#2b2724" text-anchor="middle">disc</text>
+<text x="134.8" y="230.2" font-size="12" fill="#2b2724" text-anchor="middle" font-weight="bold">2</text>
+<text x="192.8" y="230.2" font-size="12" fill="#2b2724" text-anchor="middle">disc</text>
+<text x="158" y="254.2" font-size="12" fill="#2b2724" text-anchor="middle" font-weight="bold">3</text>
+<text x="216" y="254.2" font-size="12" fill="#2b2724" text-anchor="middle">disc</text>
+<text x="181.2" y="278.2" font-size="12" fill="#2b2724" text-anchor="middle" font-weight="bold">4</text>
+<text x="239.2" y="278.2" font-size="12" fill="#2b2724" text-anchor="middle">disc</text>
+<text x="204.4" y="302.2" font-size="12" fill="#2b2724" text-anchor="middle" font-weight="bold">5</text>
+<text x="262.4" y="302.2" font-size="12" fill="#2b2724" text-anchor="middle">disc</text>
+<text x="100" y="346.2" font-size="12" fill="#2b2724" text-anchor="middle">0</text>
+<text x="216" y="346.2" font-size="12" fill="#2b2724" text-anchor="middle">10</text>
+<text x="332" y="346.2" font-size="12" fill="#2b2724" text-anchor="middle">20</text>
+<text x="448" y="346.2" font-size="12" fill="#2b2724" text-anchor="middle">30</text>
+<text x="564" y="346.2" font-size="12" fill="#2b2724" text-anchor="middle">40</text>
+<text x="680" y="346.2" font-size="12" fill="#2b2724" text-anchor="middle">50</text>
+<text x="390" y="366.2" font-size="12" fill="#2b2724" text-anchor="middle">time in ms; a number marks the request being computed on the core</text>
+</svg>

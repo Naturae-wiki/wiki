@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 400" width="700" height="400" font-family="sans-serif">
+<path d="M355 64 L670 64" fill="none" stroke="#e9e5df" stroke-width="1" stroke-dasharray="3 4"/>
+<path d="M355 96 L670 96" fill="none" stroke="#e9e5df" stroke-width="1" stroke-dasharray="3 4"/>
+<path d="M355 128 L670 128" fill="none" stroke="#e9e5df" stroke-width="1" stroke-dasharray="3 4"/>
+<path d="M355 160 L670 160" fill="none" stroke="#e9e5df" stroke-width="1" stroke-dasharray="3 4"/>
+<path d="M355 259 L670 259" fill="none" stroke="#e9e5df" stroke-width="1" stroke-dasharray="3 4"/>
+<path d="M355 291 L670 291" fill="none" stroke="#e9e5df" stroke-width="1" stroke-dasharray="3 4"/>
+<path d="M355 323 L670 323" fill="none" stroke="#e9e5df" stroke-width="1" stroke-dasharray="3 4"/>
+<path d="M355 355 L670 355" fill="none" stroke="#e9e5df" stroke-width="1" stroke-dasharray="3 4"/>
+<rect x="20" y="50" width="330" height="28" fill="#ffffff" stroke="#e9e5df" stroke-width="1.5"/>
+<rect x="20" y="82" width="330" height="28" fill="#ffffff" stroke="#e9e5df" stroke-width="1.5"/>
+<rect x="20" y="114" width="330" height="28" fill="#ecd9d4" stroke="#e9e5df" stroke-width="1.5"/>
+<rect x="20" y="146" width="330" height="28" fill="#ffffff" stroke="#e9e5df" stroke-width="1.5"/>
+<rect x="418" y="84" width="24" height="88" fill="#d5e1ea" stroke="#2F5D7C" stroke-width="1.5" rx="5"/>
+<path d="M590 118 L600 128 L590 138 L580 128 Z" fill="#8C3B2E"/>
+<rect x="20" y="245" width="330" height="28" fill="#ffffff" stroke="#e9e5df" stroke-width="1.5"/>
+<rect x="20" y="277" width="330" height="28" fill="#ffffff" stroke="#e9e5df" stroke-width="1.5"/>
+<rect x="20" y="309" width="330" height="28" fill="#ffffff" stroke="#e9e5df" stroke-width="1.5"/>
+<rect x="20" y="341" width="330" height="28" fill="#ffffff" stroke="#e9e5df" stroke-width="1.5"/>
+<rect x="418" y="279" width="24" height="56" fill="#d5e1ea" stroke="#2F5D7C" stroke-width="1.5" rx="5"/>
+<path d="M590 345 L600 355 L590 365 L580 355 Z" fill="#8C3B2E"/>
+<text x="20" y="32.9" font-size="14" fill="#8C3B2E" font-weight="bold">Rejected: push inside the loan</text>
+<text x="430" y="32.5" font-size="13" fill="#2F5D7C" text-anchor="middle">loan held by first</text>
+<text x="590" y="32.5" font-size="13" fill="#8C3B2E" text-anchor="middle">exclusive access</text>
+<text x="32" y="68.9" font-size="14" fill="#2b2724" font-family="monospace" xml:space="preserve">1  let mut v = vec![10, 20, 30];</text>
+<text x="32" y="100.9" font-size="14" fill="#2b2724" font-family="monospace" xml:space="preserve">2  let first = &amp;v[0];</text>
+<text x="32" y="132.9" font-size="14" fill="#2b2724" font-family="monospace" xml:space="preserve">3  v.push(40);</text>
+<text x="32" y="164.9" font-size="14" fill="#2b2724" font-family="monospace" xml:space="preserve">4  println!("{}", first);</text>
+<text x="20" y="227.9" font-size="14" fill="#5B7F3A" font-weight="bold">Accepted: push after the loan</text>
+<text x="430" y="227.6" font-size="13" fill="#2F5D7C" text-anchor="middle">loan held by first</text>
+<text x="590" y="227.6" font-size="13" fill="#8C3B2E" text-anchor="middle">exclusive access</text>
+<text x="32" y="263.9" font-size="14" fill="#2b2724" font-family="monospace" xml:space="preserve">1  let mut v = vec![10, 20, 30];</text>
+<text x="32" y="295.9" font-size="14" fill="#2b2724" font-family="monospace" xml:space="preserve">2  let first = &amp;v[0];</text>
+<text x="32" y="327.9" font-size="14" fill="#2b2724" font-family="monospace" xml:space="preserve">3  println!("{}", first);</text>
+<text x="32" y="359.9" font-size="14" fill="#2b2724" font-family="monospace" xml:space="preserve">4  v.push(40);</text>
+</svg>

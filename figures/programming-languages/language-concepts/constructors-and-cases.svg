@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" width="800" height="330" font-family="sans-serif">
+<path d="M195 86 L140 144" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M125 176 L70 234" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M155 176 L210 234" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M225 86 L280 144" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M140 144 L148.2 140.4 L143.2 135.6 Z" fill="#2b2724"/>
+<path d="M70 234 L78.2 230.4 L73.2 225.6 Z" fill="#2b2724"/>
+<rect x="34" y="234" width="72" height="32" fill="#ffffff" stroke="#2b2724" stroke-width="1.5" rx="6"/>
+<path d="M210 234 L206.8 225.6 L201.8 230.4 Z" fill="#2b2724"/>
+<rect x="174" y="234" width="72" height="32" fill="#ffffff" stroke="#2b2724" stroke-width="1.5" rx="6"/>
+<rect x="104" y="144" width="72" height="32" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5" rx="6"/>
+<path d="M280 144 L276.8 135.6 L271.8 140.4 Z" fill="#2b2724"/>
+<rect x="244" y="144" width="72" height="32" fill="#ffffff" stroke="#2b2724" stroke-width="1.5" rx="6"/>
+<rect x="174" y="54" width="72" height="32" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5" rx="6"/>
+<rect x="450" y="88" width="160" height="80" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="610" y="88" width="160" height="80" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="450" y="168" width="160" height="80" fill="#dfe8d5" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="610" y="168" width="160" height="80" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<text x="190" y="25.2" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">A value of type Expr</text>
+<text x="70" y="254.9" font-size="14" fill="#2b2724" text-anchor="middle">Num 2</text>
+<text x="70" y="284.6" font-size="13" fill="#5B7F3A" text-anchor="middle">gives 2</text>
+<text x="210" y="254.9" font-size="14" fill="#2b2724" text-anchor="middle">Num 3</text>
+<text x="210" y="284.6" font-size="13" fill="#5B7F3A" text-anchor="middle">gives 3</text>
+<text x="140" y="164.9" font-size="14" fill="#2b2724" text-anchor="middle">Add</text>
+<text x="184" y="164.6" font-size="13" fill="#5B7F3A">gives 5</text>
+<text x="280" y="164.9" font-size="14" fill="#2b2724" text-anchor="middle">Num 4</text>
+<text x="280" y="194.6" font-size="13" fill="#5B7F3A" text-anchor="middle">gives 4</text>
+<text x="210" y="74.9" font-size="14" fill="#2b2724" text-anchor="middle">Mul</text>
+<text x="254" y="74.5" font-size="13" fill="#5B7F3A">gives 20</text>
+<text x="600" y="25.2" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">Which case handles the pair?</text>
+<text x="610" y="54.5" font-size="13" fill="#2b2724" text-anchor="middle" font-style="italic">second list</text>
+<text x="405" y="78.5" font-size="13" fill="#2b2724" text-anchor="middle" font-style="italic">first list</text>
+<text x="530" y="78.9" font-size="14" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">Nil</text>
+<text x="440" y="132.9" font-size="14" fill="#2b2724" text-anchor="end" font-family="monospace" xml:space="preserve">Nil</text>
+<text x="530" y="124.2" font-size="14" fill="#2b2724" text-anchor="middle">case 1</text>
+<text x="530" y="141.7" font-size="14" fill="#2b2724" text-anchor="middle">(case 2 fits too)</text>
+<text x="690" y="132.9" font-size="14" fill="#2b2724" text-anchor="middle">case 1</text>
+<text x="690" y="78.9" font-size="14" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">Cons</text>
+<text x="440" y="212.9" font-size="14" fill="#2b2724" text-anchor="end" font-family="monospace" xml:space="preserve">Cons</text>
+<text x="530" y="212.9" font-size="14" fill="#2b2724" text-anchor="middle">case 2</text>
+<text x="690" y="212.9" font-size="14" fill="#2b2724" text-anchor="middle">case 3</text>
+<text x="450" y="272.6" font-size="13" fill="#2b2724" font-family="monospace" xml:space="preserve">case 1:  (Nil, ys)</text>
+<text x="450" y="292.6" font-size="13" fill="#2b2724" font-family="monospace" xml:space="preserve">case 2:  (xs, Nil)</text>
+<text x="450" y="312.6" font-size="13" fill="#2b2724" font-family="monospace" xml:space="preserve">case 3:  (Cons(x, r), Cons(y, s))</text>
+</svg>

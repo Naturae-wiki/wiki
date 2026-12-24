@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" width="800" height="340" font-family="sans-serif">
+<path d="M150 66 L172 66 L172 282 L153 282" fill="none" stroke="#8C3B2E" stroke-width="2"/>
+<path d="M485 89 L485 115" fill="none" stroke="#2F5D7C" stroke-width="1.5"/>
+<path d="M485 161 L485 187" fill="none" stroke="#2F5D7C" stroke-width="1.5"/>
+<path d="M485 233 L485 259" fill="none" stroke="#2F5D7C" stroke-width="1.5"/>
+<rect x="20" y="45" width="130" height="42" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="20" y="117" width="130" height="42" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="20" y="189" width="130" height="42" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="20" y="261" width="130" height="42" fill="#dfe8d5" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M153 282 L161.3 285.5 L161.3 278.5 Z" fill="#8C3B2E"/>
+<rect x="420" y="45" width="130" height="42" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M485 115 L488.5 106.7 L481.5 106.7 Z" fill="#2F5D7C"/>
+<rect x="420" y="117" width="130" height="42" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M485 187 L488.5 178.7 L481.5 178.7 Z" fill="#2F5D7C"/>
+<rect x="420" y="189" width="130" height="42" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M485 259 L488.5 250.7 L481.5 250.7 Z" fill="#2F5D7C"/>
+<rect x="420" y="261" width="130" height="42" fill="#dfe8d5" stroke="#2b2724" stroke-width="1.5"/>
+<text x="200" y="25.6" font-size="16" fill="#2b2724" text-anchor="middle" font-weight="bold">Exception</text>
+<text x="85" y="70.9" font-size="14" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">int(text)</text>
+<text x="192" y="70.5" font-size="13" fill="#2b2724">raises ValueError</text>
+<text x="85" y="142.9" font-size="14" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">parse_port</text>
+<text x="192" y="142.6" font-size="13" fill="#2b2724">no handler: frame dropped</text>
+<text x="85" y="214.9" font-size="14" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">load</text>
+<text x="192" y="214.6" font-size="13" fill="#2b2724">finally runs: “close”</text>
+<text x="85" y="286.9" font-size="14" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">start</text>
+<text x="192" y="286.6" font-size="13" fill="#2b2724">handler runs: port = 8080</text>
+<text x="600" y="25.6" font-size="16" fill="#2b2724" text-anchor="middle" font-weight="bold">Result value</text>
+<text x="485" y="70.9" font-size="14" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">int(text)</text>
+<text x="592" y="70.5" font-size="13" fill="#2b2724">reports not a number</text>
+<text x="496" y="106.2" font-size="12" fill="#2F5D7C">return</text>
+<text x="485" y="142.9" font-size="14" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">parse_port</text>
+<text x="592" y="142.6" font-size="13" fill="#2b2724">returns Err to its caller</text>
+<text x="496" y="178.2" font-size="12" fill="#2F5D7C">return</text>
+<text x="485" y="214.9" font-size="14" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">load</text>
+<text x="592" y="214.6" font-size="13" fill="#2b2724">closes, tests, returns Err</text>
+<text x="496" y="250.2" font-size="12" fill="#2F5D7C">return</text>
+<text x="485" y="286.9" font-size="14" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">start</text>
+<text x="592" y="286.6" font-size="13" fill="#2b2724">tests: Err, so port = 8080</text>
+<text x="400" y="329.6" font-size="13" fill="#8a837c" text-anchor="middle">callers are drawn below the functions they called; dashed frames are abandoned without returning</text>
+</svg>
