@@ -58,7 +58,7 @@ $$
 K_\text{sc} = \sqrt{\frac{m}{2\pi\mathrm i\hbar D(t)}}\;e^{\mathrm iS/\hbar},\qquad m\ddot D+V''(x_\text{cl})\,D = 0,\quad D(0) = 0,\ \dot D(0) = 1
 $$
 
-**Step 4: recognize the classical meaning of $D$.** Two trajectories that leave $x'$ with velocities differing by a small $\delta v$ separate by $\delta x(\tau)$. Subtracting Newton's equations of the two gives $m\,\delta\ddot x = -V''(x_\text{cl})\,\delta x$, with $\delta x(0) = 0$ and $\delta\dot x(0) = \delta v$. So $\delta x = D\,\delta v$, or $D = m\,\partial x/\partial p'$, where $p'$ is the initial momentum. The action satisfies $p' = -\partial S/\partial x'$, as shown in the [Hamilton-Jacobi](../../mechanics/hamiltonian-mechanics/hamilton-jacobi-equation.md) theory. Hence
+**Step 4: recognize the classical meaning of $D$.** Two trajectories that leave $x'$ with velocities differing by a small $\delta v$ separate by $\delta x(\tau)$. Subtracting Newton's equations of the two gives $m\,\delta\ddot x = -V''(x_\text{cl})\,\delta x$, with $\delta x(0) = 0$ and $\delta\dot x(0) = \delta v$. So $\delta x = D\,\delta v$, or $D = m\,\partial x/\partial p'$, where $p'$ is the initial momentum. The action of [Hamilton-Jacobi](../../mechanics/hamiltonian-mechanics/hamilton-jacobi-equation.md) theory is a [generating function](../../mechanics/hamiltonian-mechanics/generating-functions.md) of the two end points $x$ and $x'$, so it satisfies $p' = -\partial S/\partial x'$. Hence
 
 $$
 \frac mD = \frac{\partial p'}{\partial x} = -\frac{\partial^2S}{\partial x\,\partial x'}

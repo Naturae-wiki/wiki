@@ -44,10 +44,10 @@ The unit of force is the newton, $1\unit{N} = 1\unit{kg\,m/s^2}$, with dimension
 
 ## Third law: action and reaction
 
-Forces are interactions, and an interaction has two ends. If body $A$ exerts a force $\vec F_{AB}$ on body $B$, then $B$ exerts on $A$ a force
+Forces are interactions, and an interaction has two ends. If body $A$ exerts a force $\vec F_{BA}$ on body $B$, then $B$ exerts on $A$ a force
 
 $$
-\vec F_{BA} = -\vec F_{AB} .
+\vec F_{AB} = -\vec F_{BA} .
 $$
 
 The two forces have the same magnitude and opposite directions, act at the same time, and are of the same kind: both gravitational, both contact forces, and so on. They act on **different bodies**, so they never cancel in the equation of motion of either one. A useful test is to swap the names: the partner of "the Earth pulls the book down" is "the book pulls the Earth up".

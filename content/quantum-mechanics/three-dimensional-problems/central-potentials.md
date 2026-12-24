@@ -115,7 +115,7 @@ The barrier has a visible effect on the position. The probability of finding the
 - **Treating $u$ as the wave function.** The density per unit volume is $|u|^2|Y_\ell^m|^2/r^2$. In the lowest state of the box $|u|^2$ is largest at $R/2$, while $|\psi|^2$ is largest at the centre.
 - **Forgetting $u(0)=0$.** Without it the $\ell=0$ equation would accept cosines, and the box would get the false energy $\hbar^2\pi^2/8\mu R^2$.
 - **Expecting a barrier for $\ell=0$.** With $\ell=0$ there is no barrier. The particle does not fall to the centre because localizing it costs kinetic energy.
-- **Assuming that a shallow well always binds.** On a line, any attractive well has a bound state. In three dimensions, a well of depth $V_0$ and radius $R$ binds only if $V_0>\pi^2\hbar^2/8\mu R^2$. With $u(0)=0$, the sine inside must reach its maximum before $R$ to join a decaying exponential outside.
+- **Assuming that a shallow well always binds.** On a line, any attractive well with the same potential energy on both sides has a bound state. In three dimensions, a well of depth $V_0$ and radius $R$ binds only if $V_0>\pi^2\hbar^2/8\mu R^2$. With $u(0)=0$, the sine inside must reach its maximum before $R$ to join a decaying exponential outside.
 
 ## Limits and connections
 

@@ -82,7 +82,7 @@ $$
 
 Test at $\omega = \omega_0$: $\chi'(\omega_0) = 0$. The first relation gives $\frac1\pi\mathrm P\!\int\frac{\gamma}{x^2+\gamma^2}\frac{1}{x}\,\dd x$ with $x = \omega' - \omega_0$, which vanishes by oddness of the integrand, as required. The second relation gives $\chi''(\omega_0) = \frac1\pi\int\frac{\dd x}{x^2+\gamma^2} = \frac1\pi\cdot\frac\pi\gamma = \frac1\gamma$, equal to $\chi''(\omega_0)$ computed directly. This model is not real in time, so only the full-line forms apply to it.
 
-**The driven oscillator.** A mass on a spring with natural frequency $\omega_0$ and damping rate $\gamma$ (the [driven oscillator](../../mechanics/oscillations/driven-oscillator.md)), driven by $F(t)$, obeys $\ddot x+\gamma\dot x+\omega_0^2x=F/m$. With $e^{-i\omega t}$ time dependence, the response per unit force per unit mass is
+**The driven oscillator.** A mass on a spring with natural frequency $\omega_0$ and damping constant $\gamma$ (the [driven oscillator](../../mechanics/oscillations/driven-oscillator.md), where the damping rate is $\beta=\gamma/2$), driven by $F(t)$, obeys $\ddot x+\gamma\dot x+\omega_0^2x=F/m$. With $e^{-i\omega t}$ time dependence, the response per unit force per unit mass is
 
 $$
 \chi(\omega)=\frac{1}{\omega_0^2-\omega^2-i\gamma\omega},
@@ -90,7 +90,7 @@ $$
 
 measured in $\mathrm{s^2}$. Its poles are at $\omega=-i\gamma/2\pm\sqrt{\omega_0^2-\gamma^2/4}$, both in the lower half plane, and it falls as $1/\omega^2$, so the relations hold, and it is real in time. Take $\omega_0=10\unit{s^{-1}}$ and $\gamma=2\unit{s^{-1}}$. Directly, $\chi'(0)=1/\omega_0^2=0.0100\unit{s^2}$; numerical integration of the sum rule gives $0.0100\unit{s^2}$ as well. At $\omega=9\unit{s^{-1}}$, the direct values are $\chi'=0.02774\unit{s^2}$ and $\chi''=0.02628\unit{s^2}$, and evaluating the folded principal-value integrals numerically reproduces both to better than one part in $10^{9}$. At $\omega_0$ the imaginary part is $\chi''(\omega_0)=1/(\gamma\omega_0)=0.05\unit{s^2}$, just past its maximum of $0.0501\unit{s^2}$ at $\omega\approx9.95\unit{s^{-1}}$ (the absorbed power, proportional to $\omega\chi''$, peaks exactly at $\omega_0$), while $\chi'$ passes through zero there, with a maximum $1/36\unit{s^2}$ at $\omega=\sqrt{\omega_0^2-\gamma\omega_0}\approx8.94\unit{s^{-1}}$ and a minimum $-1/44\unit{s^2}$ at $\sqrt{\omega_0^2+\gamma\omega_0}\approx10.95\unit{s^{-1}}$.
 
-![Real part (blue, solid) and imaginary part (red, dashed) of the driven-oscillator response with natural frequency 10 per second and damping rate 2 per second. Open circles show the real part rebuilt from the imaginary part alone with the Kramers-Kronig integral; they fall on the solid curve.](../../../figures/analysis/complex-analysis/kramers-kronig-oscillator.svg)
+![Real part (blue, solid) and imaginary part (red, dashed) of the driven-oscillator response with natural frequency 10 per second and damping constant 2 per second. Open circles show the real part rebuilt from the imaginary part alone with the Kramers-Kronig integral; they fall on the solid curve.](../../../figures/analysis/complex-analysis/kramers-kronig-oscillator.svg)
 
 The figure shows the two parts and, as markers, the real part reconstructed from $\chi''$ alone. The absorption peak is accompanied by a dispersive, sign-changing feature in the real part: that is the generic shape forced by the relations.
 

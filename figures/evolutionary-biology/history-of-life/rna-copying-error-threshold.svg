@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="390" viewBox="0 0 660 390" font-family="Helvetica, Arial, sans-serif">
+<line x1="70" y1="60" x2="70" y2="320" stroke="#d5cdbf" stroke-width="1" stroke-linecap="round"/>
+<text x="70" y="340" font-size="13" fill="#2b2724" text-anchor="middle">1</text>
+<line x1="210" y1="60" x2="210" y2="320" stroke="#d5cdbf" stroke-width="1" stroke-linecap="round"/>
+<text x="210" y="340" font-size="13" fill="#2b2724" text-anchor="middle">10</text>
+<line x1="350" y1="60" x2="350" y2="320" stroke="#d5cdbf" stroke-width="1" stroke-linecap="round"/>
+<text x="350" y="340" font-size="13" fill="#2b2724" text-anchor="middle">100</text>
+<line x1="490" y1="60" x2="490" y2="320" stroke="#d5cdbf" stroke-width="1" stroke-linecap="round"/>
+<text x="490" y="340" font-size="13" fill="#2b2724" text-anchor="middle">1 000</text>
+<line x1="630" y1="60" x2="630" y2="320" stroke="#d5cdbf" stroke-width="1" stroke-linecap="round"/>
+<text x="630" y="340" font-size="13" fill="#2b2724" text-anchor="middle">10 000</text>
+<line x1="70" y1="320" x2="630" y2="320" stroke="#2b2724" stroke-width="1" stroke-linecap="round"/>
+<text x="62" y="325" font-size="13" fill="#2b2724" text-anchor="end">0</text>
+<line x1="70" y1="255" x2="630" y2="255" stroke="#d5cdbf" stroke-width="1" stroke-linecap="round"/>
+<text x="62" y="260" font-size="13" fill="#2b2724" text-anchor="end">0.25</text>
+<line x1="70" y1="190" x2="630" y2="190" stroke="#d5cdbf" stroke-width="1" stroke-linecap="round"/>
+<text x="62" y="195" font-size="13" fill="#2b2724" text-anchor="end">0.5</text>
+<line x1="70" y1="125" x2="630" y2="125" stroke="#d5cdbf" stroke-width="1" stroke-linecap="round"/>
+<text x="62" y="130" font-size="13" fill="#2b2724" text-anchor="end">0.75</text>
+<line x1="70" y1="60" x2="630" y2="60" stroke="#d5cdbf" stroke-width="1" stroke-linecap="round"/>
+<text x="62" y="65" font-size="13" fill="#2b2724" text-anchor="end">1</text>
+<line x1="70" y1="255" x2="630" y2="255" stroke="#2b2724" stroke-width="2" stroke-linecap="round" stroke-dasharray="2 5"/>
+<text x="78" y="247" font-size="13" fill="#2b2724" text-anchor="start">threshold for s = 4</text>
+<text x="20" y="30" font-size="13" fill="#2b2724" text-anchor="start">share of copies without errors</text>
+<text x="350" y="370" font-size="13" fill="#2b2724" text-anchor="middle">length of the RNA (nucleotides)</text>
+<path d="M70,73L77,74.5L84,76.3L91,78.2L98,80.3L105,82.7L112,85.3L119,88.2L126,91.4L133,95L140,98.9L147,103.3L154,108L161,113.2L168,118.9L175,125.1L182,131.9L189,139.2L196,147L203,155.4L210,164.3L217,173.8L224,183.7L231,194L238,204.7L245,215.6L252,226.6L259,237.5L266,248.3L273,258.7L280,268.7L287,277.9L294,286.3L301,293.7L308,300.1L315,305.5L322,309.8L329,313.1L336,315.6L343,317.3L350,318.5L357,319.2L364,319.6L371,319.8L378,319.9L385,320L392,320L399,320L406,320L413,320L420,320L427,320L434,320L441,320L448,320L455,320L462,320L469,320L476,320L483,320L490,320L497,320L504,320L511,320L518,320L525,320L532,320L539,320L546,320L553,320L560,320L567,320L574,320L581,320L588,320L595,320L602,320L609,320L616,320L623,320L630,320" fill="none" stroke="#8C3B2E" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="3 4"/>
+<circle cx="270.5" cy="255" r="5" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<text x="279.5" y="241" font-size="13" fill="#8C3B2E" text-anchor="start">27</text>
+<rect x="215.7" y="146.9" width="72.6" height="14.9" rx="0" fill="#fbf8f2" stroke="none" stroke-width="1.5"/>
+<text x="217.7" y="158" font-size="13" fill="#8C3B2E" text-anchor="start">q = 0.95</text>
+<path d="M70,62.6L77,62.9L84,63.3L91,63.7L98,64.1L105,64.6L112,65.2L119,65.8L126,66.5L133,67.3L140,68.1L147,69.1L154,70.2L161,71.4L168,72.8L175,74.3L182,76L189,77.9L196,79.9L203,82.3L210,84.9L217,87.7L224,90.9L231,94.4L238,98.3L245,102.6L252,107.2L259,112.4L266,118L273,124.1L280,130.8L287,138L294,145.7L301,154L308,162.9L315,172.3L322,182.1L329,192.4L336,203L343,213.8L350,224.8L357,235.8L364,246.6L371,257.1L378,267.1L385,276.5L392,285L399,292.6L406,299.2L413,304.7L420,309.2L427,312.7L434,315.2L441,317.1L448,318.3L455,319.1L462,319.5L469,319.8L476,319.9L483,320L490,320L497,320L504,320L511,320L518,320L525,320L532,320L539,320L546,320L553,320L560,320L567,320L574,320L581,320L588,320L595,320L602,320L609,320L616,320L623,320L630,320" fill="none" stroke="#2F5D7C" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="9 4"/>
+<circle cx="369.6" cy="255" r="5" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="378.6" y="241" font-size="13" fill="#2F5D7C" text-anchor="start">138</text>
+<rect x="314.9" y="146.9" width="72.6" height="14.9" rx="0" fill="#fbf8f2" stroke="none" stroke-width="1.5"/>
+<text x="316.9" y="158" font-size="13" fill="#2F5D7C" text-anchor="start">q = 0.99</text>
+<path d="M70,60.3L77,60.3L84,60.3L91,60.4L98,60.4L105,60.5L112,60.5L119,60.6L126,60.7L133,60.7L140,60.8L147,60.9L154,61L161,61.2L168,61.3L175,61.5L182,61.6L189,61.8L196,62.1L203,62.3L210,62.6L217,62.9L224,63.3L231,63.6L238,64.1L245,64.6L252,65.1L259,65.8L266,66.5L273,67.2L280,68.1L287,69.1L294,70.2L301,71.4L308,72.7L315,74.2L322,75.9L329,77.8L336,79.9L343,82.2L350,84.8L357,87.6L364,90.8L371,94.3L378,98.1L385,102.4L392,107.1L399,112.2L406,117.8L413,123.9L420,130.5L427,137.7L434,145.4L441,153.7L448,162.5L455,171.9L462,181.7L469,192L476,202.6L483,213.4L490,224.4L497,235.4L504,246.2L511,256.7L518,266.8L525,276.1L532,284.7L539,292.3L546,298.9L553,304.5L560,309L567,312.5L574,315.2L581,317L588,318.3L595,319.1L602,319.5L609,319.8L616,319.9L623,320L630,320" fill="none" stroke="#2b2724" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="509.8" cy="255" r="5" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<text x="518.8" y="241" font-size="13" fill="#2b2724" text-anchor="start">1386</text>
+<rect x="455.1" y="146.9" width="81.2" height="14.9" rx="0" fill="#fbf8f2" stroke="none" stroke-width="1.5"/>
+<text x="457.1" y="158" font-size="13" fill="#2b2724" text-anchor="start">q = 0.999</text>
+</svg>

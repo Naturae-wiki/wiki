@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="330" viewBox="0 0 660 330" font-family="Helvetica, Arial, sans-serif">
+<line x1="55" y1="270" x2="295" y2="270" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="55" y1="270" x2="55" y2="60" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="55" y1="270" x2="55" y2="275" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="55" y="290" font-size="13" fill="#2b2724" text-anchor="middle">0</text>
+<line x1="115" y1="270" x2="115" y2="275" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="115" y="290" font-size="13" fill="#2b2724" text-anchor="middle">2</text>
+<line x1="175" y1="270" x2="175" y2="275" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="175" y="290" font-size="13" fill="#2b2724" text-anchor="middle">4</text>
+<line x1="235" y1="270" x2="235" y2="275" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="235" y="290" font-size="13" fill="#2b2724" text-anchor="middle">6</text>
+<line x1="295" y1="270" x2="295" y2="275" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="295" y="290" font-size="13" fill="#2b2724" text-anchor="middle">8</text>
+<line x1="50" y1="270" x2="55" y2="270" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="46" y="274" font-size="13" fill="#2b2724" text-anchor="end">0</text>
+<line x1="50" y1="218.8" x2="55" y2="218.8" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="46" y="222.8" font-size="13" fill="#2b2724" text-anchor="end">0.2</text>
+<line x1="50" y1="167.5" x2="55" y2="167.5" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="46" y="171.5" font-size="13" fill="#2b2724" text-anchor="end">0.4</text>
+<line x1="50" y1="116.2" x2="55" y2="116.2" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="46" y="120.2" font-size="13" fill="#2b2724" text-anchor="end">0.6</text>
+<line x1="50" y1="65" x2="55" y2="65" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="46" y="69" font-size="13" fill="#2b2724" text-anchor="end">0.8</text>
+<text x="175" y="314" font-size="13" fill="#2b2724" text-anchor="middle">pore width (µm)</text>
+<text x="25" y="46" font-size="13" fill="#2b2724" text-anchor="start">conductance (mol m<tspan font-size="9.4" dy="-4.9">−2</tspan><tspan font-size="0.1" dy="4.9">​</tspan> s<tspan font-size="9.4" dy="-4.9">−1</tspan><tspan font-size="0.1" dy="4.9">​</tspan>)</text>
+<text x="175" y="22" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">A. Pore width</text>
+<path d="M55,270L58.4,265.5L61.9,261.4L65.3,257.4L68.7,253.6L72.1,249.8L75.6,246.2L79,242.7L82.4,239.2L85.9,235.8L89.3,232.5L92.7,229.2L96.1,226L99.6,222.8L103,219.7L106.4,216.6L109.9,213.6L113.3,210.6L116.7,207.6L120.1,204.7L123.6,201.7L127,198.9L130.4,196L133.9,193.2L137.3,190.4L140.7,187.7L144.1,184.9L147.6,182.2L151,179.5L154.4,176.9L157.9,174.2L161.3,171.6L164.7,169L168.1,166.4L171.6,163.9L175,161.4L178.4,158.8L181.9,156.3L185.3,153.8L188.7,151.4L192.1,148.9L195.6,146.5L199,144.1L202.4,141.7L205.9,139.3L209.3,136.9L212.7,134.5L216.1,132.2L219.6,129.9L223,127.6L226.4,125.2L229.9,123L233.3,120.7L236.7,118.4L240.1,116.2L243.6,113.9L247,111.7L250.4,109.5L253.9,107.3L257.3,105.1L260.7,102.9L264.1,100.7L267.6,98.5L271,96.4L274.4,94.2L277.9,92.1L281.3,90L284.7,87.9L288.1,85.8L291.6,83.7L295,81.6" fill="none" stroke="#2F5D7C" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M55,270L58.4,265.6L61.9,261.5L65.3,257.7L68.7,254.1L72.1,250.6L75.6,247.3L79,244.1L82.4,241L85.9,238L89.3,235.1L92.7,232.2L96.1,229.5L99.6,226.8L103,224.2L106.4,221.6L109.9,219.2L113.3,216.7L116.7,214.4L120.1,212L123.6,209.8L127,207.5L130.4,205.4L133.9,203.2L137.3,201.1L140.7,199.1L144.1,197L147.6,195.1L151,193.1L154.4,191.2L157.9,189.3L161.3,187.5L164.7,185.6L168.1,183.9L171.6,182.1L175,180.4L178.4,178.6L181.9,177L185.3,175.3L188.7,173.7L192.1,172.1L195.6,170.5L199,168.9L202.4,167.4L205.9,165.8L209.3,164.3L212.7,162.9L216.1,161.4L219.6,160L223,158.5L226.4,157.1L229.9,155.7L233.3,154.4L236.7,153L240.1,151.7L243.6,150.4L247,149L250.4,147.8L253.9,146.5L257.3,145.2L260.7,144L264.1,142.7L267.6,141.5L271,140.3L274.4,139.1L277.9,137.9L281.3,136.8L284.7,135.6L288.1,134.5L291.6,133.4L295,132.2" fill="none" stroke="#2b2724" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<text x="178" y="126.5" font-size="13" fill="#2F5D7C" text-anchor="end">stomata alone</text>
+<text x="202" y="200.8" font-size="13" fill="#2b2724" text-anchor="start">with boundary layer</text>
+<line x1="385" y1="270" x2="625" y2="270" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="385" y1="270" x2="385" y2="60" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="385" y1="270" x2="385" y2="275" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="385" y="290" font-size="13" fill="#2b2724" text-anchor="middle">0</text>
+<line x1="445" y1="270" x2="445" y2="275" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="445" y="290" font-size="13" fill="#2b2724" text-anchor="middle">0.15</text>
+<line x1="505" y1="270" x2="505" y2="275" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="505" y="290" font-size="13" fill="#2b2724" text-anchor="middle">0.3</text>
+<line x1="565" y1="270" x2="565" y2="275" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="565" y="290" font-size="13" fill="#2b2724" text-anchor="middle">0.45</text>
+<line x1="625" y1="270" x2="625" y2="275" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="625" y="290" font-size="13" fill="#2b2724" text-anchor="middle">0.6</text>
+<line x1="380" y1="270" x2="385" y2="270" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="376" y="274" font-size="13" fill="#2b2724" text-anchor="end">0</text>
+<line x1="380" y1="218.8" x2="385" y2="218.8" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="376" y="222.8" font-size="13" fill="#2b2724" text-anchor="end">25</text>
+<line x1="380" y1="167.5" x2="385" y2="167.5" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="376" y="171.5" font-size="13" fill="#2b2724" text-anchor="end">50</text>
+<line x1="380" y1="116.2" x2="385" y2="116.2" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="376" y="120.2" font-size="13" fill="#2b2724" text-anchor="end">75</text>
+<line x1="380" y1="65" x2="385" y2="65" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="376" y="69" font-size="13" fill="#2b2724" text-anchor="end">100</text>
+<text x="505" y="314" font-size="13" fill="#2b2724" text-anchor="middle">stomatal conductance (mol m<tspan font-size="9.4" dy="-4.9">−2</tspan><tspan font-size="0.1" dy="4.9">​</tspan> s<tspan font-size="9.4" dy="-4.9">−1</tspan><tspan font-size="0.1" dy="4.9">​</tspan>)</text>
+<text x="355" y="46" font-size="13" fill="#2b2724" text-anchor="start">percentage of the value at 0.6</text>
+<text x="505" y="22" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">B. Water and carbon</text>
+<path d="M385,270L388.4,267.1L391.9,264.1L395.3,261.2L398.7,258.3L402.1,255.4L405.6,252.4L409,249.5L412.4,246.6L415.9,243.6L419.3,240.7L422.7,237.8L426.1,234.9L429.6,231.9L433,229L436.4,226.1L439.9,223.1L443.3,220.2L446.7,217.3L450.1,214.4L453.6,211.4L457,208.5L460.4,205.6L463.9,202.6L467.3,199.7L470.7,196.8L474.1,193.9L477.6,190.9L481,188L484.4,185.1L487.9,182.1L491.3,179.2L494.7,176.3L498.1,173.4L501.6,170.4L505,167.5L508.4,164.6L511.9,161.6L515.3,158.7L518.7,155.8L522.1,152.9L525.6,149.9L529,147L532.4,144.1L535.9,141.1L539.3,138.2L542.7,135.3L546.1,132.4L549.6,129.4L553,126.5L556.4,123.6L559.9,120.6L563.3,117.7L566.7,114.8L570.1,111.9L573.6,108.9L577,106L580.4,103.1L583.9,100.1L587.3,97.2L590.7,94.3L594.1,91.4L597.6,88.4L601,85.5L604.4,82.6L607.9,79.6L611.3,76.7L614.7,73.8L618.1,70.9L621.6,67.9L625,65" fill="none" stroke="#8C3B2E" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<path d="M385,270L388.4,256.1L391.9,243.7L395.3,232.5L398.7,222.3L402.1,213.1L405.6,204.6L409,196.8L412.4,189.6L415.9,183L419.3,176.8L422.7,171.1L426.1,165.8L429.6,160.8L433,156.1L436.4,151.7L439.9,147.6L443.3,143.7L446.7,140.1L450.1,136.6L453.6,133.3L457,130.2L460.4,127.3L463.9,124.5L467.3,121.8L470.7,119.3L474.1,116.8L477.6,114.5L481,112.3L484.4,110.2L487.9,108.2L491.3,106.2L494.7,104.3L498.1,102.5L501.6,100.8L505,99.2L508.4,97.6L511.9,96L515.3,94.5L518.7,93.1L522.1,91.7L525.6,90.4L529,89.1L532.4,87.9L535.9,86.7L539.3,85.5L542.7,84.4L546.1,83.3L549.6,82.2L553,81.2L556.4,80.2L559.9,79.2L563.3,78.3L566.7,77.4L570.1,76.5L573.6,75.6L577,74.8L580.4,73.9L583.9,73.1L587.3,72.4L590.7,71.6L594.1,70.9L597.6,70.2L601,69.5L604.4,68.8L607.9,68.1L611.3,67.5L614.7,66.8L618.1,66.2L621.6,65.6L625,65" fill="none" stroke="#5B7F3A" stroke-width="2.4" stroke-linejoin="round"/>
+<text x="453" y="101.9" font-size="13" fill="#5B7F3A" text-anchor="middle">CO<tspan font-size="9.4" dy="3.6">2</tspan><tspan font-size="0.1" dy="-3.6">​</tspan> uptake</text>
+<text x="537" y="192.1" font-size="13" fill="#8C3B2E" text-anchor="start">transpiration</text>
+</svg>

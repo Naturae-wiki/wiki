@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 270" width="690" height="270" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<marker id="i" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L8 4L0 8z" fill="#2b2724"/></marker>
+<marker id="r" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L8 4L0 8z" fill="#8C3B2E"/></marker>
+<marker id="b" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L8 4L0 8z" fill="#2F5D7C"/></marker>
+<text x="120" y="20" fill="#2b2724" text-anchor="middle" font-weight="bold">Before</text>
+<circle cx="52" cy="120" r="41" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5" fill-opacity=".25"/>
+<circle cx="166" cy="120" r="60" fill="#B07A2A" stroke="#B07A2A" stroke-width="1.5" fill-opacity=".35"/>
+<text x="52" y="216" fill="#2b2724" text-anchor="middle">macrophage</text>
+<text x="52" y="232" fill="#2b2724" text-anchor="middle">13.8 µm</text>
+<text x="166" y="216" fill="#2b2724" text-anchor="middle">bead with IgG</text>
+<text x="166" y="232" fill="#2b2724" text-anchor="middle">20 µm</text>
+<path d="M236 120H268" fill="none" stroke="#2b2724" stroke-width="2" marker-end="url(#i)"/>
+<text x="342" y="20" fill="#2b2724" text-anchor="middle" font-weight="bold">After</text>
+<circle cx="342" cy="120" r="66" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5" fill-opacity=".25"/>
+<circle cx="342" cy="120" r="60" fill="white" stroke="#B07A2A" stroke-width="1.5" />
+<circle cx="342" cy="120" r="60" fill="#B07A2A" stroke="#B07A2A" stroke-width="1.5" fill-opacity=".35"/>
+<text x="342" y="216" fill="#2b2724" text-anchor="middle">same total volume</text>
+<text x="342" y="232" fill="#2b2724" text-anchor="middle">22 µm</text>
+<text x="430" y="20" fill="#2b2724"  font-weight="bold">Area of smooth spheres (µm²)</text>
+<text x="430" y="48" fill="#2b2724" >cell before</text>
+<rect x="430" y="55" width="53" height="22" fill="#2F5D7C" stroke="#2F5D7C" fill-opacity=".4"/>
+<text x="456" y="71" fill="#2b2724" text-anchor="middle">598</text>
+<text x="430" y="112" fill="#2b2724" >around the bead</text>
+<rect x="430" y="119" width="111" height="22" fill="#B07A2A" stroke="#B07A2A" fill-opacity=".4"/>
+<text x="485" y="135" fill="#2b2724" text-anchor="middle">1257</text>
+<text x="430" y="176" fill="#2b2724" >around the bead + cell surface after</text>
+<rect x="430" y="183" width="111" height="22" fill="#B07A2A" stroke="#B07A2A" fill-opacity=".4"/>
+<text x="485" y="199" fill="#2b2724" text-anchor="middle">1257</text>
+<rect x="541" y="183" width="134" height="22" fill="#2F5D7C" stroke="#2F5D7C" fill-opacity=".4"/>
+<text x="608" y="199" fill="#2b2724" text-anchor="middle">1519</text>
+<text x="430" y="226" fill="#2b2724" >total about 2780, 4.6 times</text>
+<text x="430" y="242" fill="#2b2724" >the cell before: folds and inner</text>
+<text x="430" y="258" fill="#2b2724" >stores must supply the rest</text>
+</svg>

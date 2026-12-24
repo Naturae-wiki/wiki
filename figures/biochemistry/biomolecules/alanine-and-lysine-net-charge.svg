@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="350" viewBox="0 0 660 350" font-family="Helvetica, Arial, sans-serif">
+<rect x="80" y="46" width="532" height="238" rx="0" fill="none" stroke="#2b2724" stroke-width="1.2"/>
+<line x1="75" y1="270" x2="80" y2="270" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<text x="70" y="275" font-size="14" fill="#2b2724" text-anchor="end">−1</text>
+<line x1="75" y1="200" x2="80" y2="200" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<text x="70" y="205" font-size="14" fill="#2b2724" text-anchor="end">0</text>
+<line x1="75" y1="130" x2="80" y2="130" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<text x="70" y="135" font-size="14" fill="#2b2724" text-anchor="end">+1</text>
+<line x1="75" y1="60" x2="80" y2="60" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<text x="70" y="65" font-size="14" fill="#2b2724" text-anchor="end">+2</text>
+<line x1="80" y1="200" x2="612" y2="200" stroke="#2b2724" stroke-width="1" stroke-linecap="round" stroke-dasharray="2 4"/>
+<line x1="80" y1="284" x2="80" y2="289" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<text x="80" y="304" font-size="14" fill="#2b2724" text-anchor="middle">0</text>
+<line x1="156" y1="284" x2="156" y2="289" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<text x="156" y="304" font-size="14" fill="#2b2724" text-anchor="middle">2</text>
+<line x1="232" y1="284" x2="232" y2="289" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<text x="232" y="304" font-size="14" fill="#2b2724" text-anchor="middle">4</text>
+<line x1="308" y1="284" x2="308" y2="289" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<text x="308" y="304" font-size="14" fill="#2b2724" text-anchor="middle">6</text>
+<line x1="384" y1="284" x2="384" y2="289" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<text x="384" y="304" font-size="14" fill="#2b2724" text-anchor="middle">8</text>
+<line x1="460" y1="284" x2="460" y2="289" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<text x="460" y="304" font-size="14" fill="#2b2724" text-anchor="middle">10</text>
+<line x1="536" y1="284" x2="536" y2="289" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<text x="536" y="304" font-size="14" fill="#2b2724" text-anchor="middle">12</text>
+<line x1="612" y1="284" x2="612" y2="289" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<text x="612" y="304" font-size="14" fill="#2b2724" text-anchor="middle">14</text>
+<text x="346" y="330" font-size="14" fill="#2b2724" text-anchor="middle">pH</text>
+<text x="80" y="32" font-size="14" fill="#2b2724" text-anchor="start">mean net charge / e</text>
+<path d="M80,130.3L86.7,130.5L93.3,130.7L99.9,131.1L106.6,131.6L113.2,132.3L119.9,133.4L126.5,135L133.2,137.2L139.8,140.3L146.5,144.3L153.1,149.4L159.8,155.6L166.4,162.4L173.1,169.4L179.8,176.1L186.4,182L193,186.8L199.7,190.6L206.3,193.4L213,195.5L219.7,196.9L226.3,197.9L232.9,198.6L239.6,199L246.2,199.4L252.9,199.6L259.5,199.7L266.2,199.8L272.8,199.9L279.5,199.9L286.1,199.9L292.8,200L299.4,200L306.1,200L312.8,200L319.4,200L326,200L332.7,200.1L339.3,200.1L346,200.1L352.6,200.2L359.3,200.3L365.9,200.5L372.6,200.7L379.2,201.1L385.9,201.6L392.6,202.3L399.2,203.4L405.8,205L412.5,207.2L419.1,210.3L425.8,214.3L432.4,219.4L439.1,225.6L445.8,232.4L452.4,239.4L459.1,246.1L465.7,252L472.3,256.8L479,260.6L485.6,263.4L492.3,265.5L498.9,266.9L505.6,267.9L512.2,268.6L518.9,269L525.5,269.4L532.2,269.6L538.8,269.7L545.5,269.8L552.1,269.9L558.8,269.9L565.4,269.9L572.1,270L578.8,270L585.4,270L592,270L598.7,270L605.4,270L612,270" fill="none" stroke="#2F5D7C" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="308.6" cy="200" r="5" fill="#2F5D7C" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M80,60.5L86.7,60.7L93.3,61L99.9,61.5L106.6,62.2L113.2,63.3L119.9,64.8L126.5,67L133.2,70L139.8,73.9L146.5,79L153.1,85L159.8,91.8L166.4,98.8L173.1,105.5L179.8,111.5L186.4,116.5L193,120.3L199.7,123.2L206.3,125.3L213,126.8L219.7,127.8L226.3,128.5L232.9,129L239.6,129.3L246.2,129.6L252.9,129.7L259.5,129.8L266.2,129.9L272.8,129.9L279.5,130L286.1,130L292.8,130L299.4,130L306.1,130.1L312.8,130.1L319.4,130.2L326,130.2L332.7,130.4L339.3,130.5L346,130.8L352.6,131.2L359.3,131.8L365.9,132.6L372.6,133.8L379.2,135.6L385.9,138.1L392.6,141.4L399.2,145.9L405.8,151.5L412.5,158.2L419.1,165.7L425.8,173.5L432.4,181.2L439.1,188.6L445.8,195.5L452.4,202.3L459.1,209.2L465.7,216.4L472.3,224.1L479,231.9L485.6,239.5L492.3,246.5L498.9,252.5L505.6,257.3L512.2,261L518.9,263.7L525.5,265.7L532.2,267.1L538.8,268L545.5,268.7L552.1,269.1L558.8,269.4L565.4,269.6L572.1,269.7L578.8,269.8L585.4,269.9L592,269.9L598.7,269.9L605.4,270L612,270" fill="none" stroke="#8C3B2E" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="8 4"/>
+<circle cx="450.1" cy="200" r="5" fill="#8C3B2E" stroke="#2b2724" stroke-width="1.5"/>
+<text x="270" y="120" font-size="14" fill="#8C3B2E" text-anchor="middle" font-weight="bold">lysine</text>
+<text x="239.6" y="190" font-size="14" fill="#2F5D7C" text-anchor="middle" font-weight="bold">alanine</text>
+<text x="308" y="224" font-size="14" fill="#2F5D7C" text-anchor="middle">pI = 6.01</text>
+<text x="463.8" y="186" font-size="14" fill="#8C3B2E" text-anchor="start">pI = 9.74</text>
+</svg>

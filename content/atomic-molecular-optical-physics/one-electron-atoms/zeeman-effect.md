@@ -95,7 +95,7 @@ In energy, $1.400\unit{GHz}$ is $5.79\times10^{-6}\unit{eV}$, about a part in $6
 
 The figure tests this against an exact calculation, diagonalizing spin–orbit coupling and $H_Z$ together within the six $2p$ states. At $0.1\unit{T}$ the stretched states $m_j = \pm\tfrac32$ agree exactly, and the $m_j = \pm\tfrac12$ states differ by about $0.04\unit{GHz}$, 4 to 9 percent of their shifts. That size is what second-order perturbation theory predicts: $H_Z$ couples $2p_{3/2}$ and $2p_{1/2}$ with the same $m_j = \pm\tfrac12$ through a matrix element $(\sqrt2/3)\,\mu_B B$, giving $(0.471\times1.400\unit{GHz})^2/10.95\unit{GHz} = 0.040\unit{GHz}$.
 
-**Sodium.** The D lines are $588.995\unit{nm}$ and $589.592\unit{nm}$, a fine-structure interval of $515\unit{GHz}$, so a field of $1\unit{T}$, typical of Zeeman's electromagnet, is still weak. The D1 line ($3p_{1/2}\to3s_{1/2}$) splits into components at $\pm\tfrac23\times14.0 = \pm9.33\unit{GHz}$ and $\pm18.7\unit{GHz}$, that is $\pm0.011\unit{nm}$ and $\pm0.022\unit{nm}$ at $589.6\unit{nm}$: small enough that Zeeman's first observation showed only a broadening.
+**Sodium.** The D lines are at $588.995\unit{nm}$ and $589.592\unit{nm}$ in air, a fine-structure interval of $515\unit{GHz}$, so a field of $1\unit{T}$, typical of Zeeman's electromagnet, is still weak. The D1 line ($3p_{1/2}\to3s_{1/2}$) splits into components at $\pm\tfrac23\times14.0 = \pm9.33\unit{GHz}$ and $\pm18.7\unit{GHz}$, that is $\pm0.011\unit{nm}$ and $\pm0.022\unit{nm}$ at $589.6\unit{nm}$: small enough that Zeeman's first observation showed only a broadening.
 
 ## Checks
 

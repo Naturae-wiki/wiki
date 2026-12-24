@@ -51,7 +51,7 @@ $$
 \omega(A)\approx\omega_0 + \frac{3\beta A^2}{8\omega_0},
 $$
 
-as found for [anharmonic oscillations](../oscillations/anharmonic-oscillations.md). This line is the backbone of the resonance curve. The curve is built around it, so it leans to higher frequencies when $\beta > 0$ and to lower ones when $\beta < 0$.
+as found for [anharmonic oscillations](../oscillations/anharmonic-oscillations.md), where the cubic coefficient is called $\alpha$. This line is the backbone of the resonance curve. The curve is built around it, so it leans to higher frequencies when $\beta > 0$ and to lower ones when $\beta < 0$.
 
 ## The fold, jumps and hysteresis
 

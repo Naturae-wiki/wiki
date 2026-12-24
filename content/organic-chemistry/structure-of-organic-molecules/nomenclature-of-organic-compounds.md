@@ -127,4 +127,4 @@ The names on this page describe connectivity only. Carbon 4 in the worked exampl
 
 ## Connections
 
-The page uses the groups and skeletal formulas of [organic molecules and functional groups](organic-molecules-and-functional-groups.md). Names are the tool for *structural isomerism*, where two drawings with the same systematic name are the same compound, and for every later page on reactions, where a change of suffix (from -ol to -one, from -al to -oic acid) records which group was transformed.
+The page uses the groups and skeletal formulas of [organic molecules and functional groups](organic-molecules-and-functional-groups.md). Names are the tool for *structural isomerism*, where two drawings with the same systematic name, stereochemistry aside, have the same connectivity, and for every later page on reactions, where a change of suffix (from -ol to -one, from -al to -oic acid) records which group was transformed.

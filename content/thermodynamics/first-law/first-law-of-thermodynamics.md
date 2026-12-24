@@ -51,7 +51,7 @@ $$
 \dd U = \delta Q - p\,\dd V .
 $$
 
-**The other sign convention.** Many texts, chemistry ones above all, count the work done *on* the system as positive and write $\Delta U = Q + W$. The physics is the same, because the symbol $W$ has changed sign too. This wiki uses the first form, which goes back to Clausius.
+**The other sign convention.** Many texts, chemistry ones above all, count the work done *on* the system as positive and write $\Delta U = Q + W$. The physics is the same, because the symbol $W$ has changed sign too. The thermodynamics pages of this wiki use the first form, which goes back to Clausius; a page that counts the work done on the system says so.
 
 **When the system also moves.** If its kinetic energy $K$ or its potential energy $E_p$ as a whole changes, the left side becomes $\Delta U + \Delta K + \Delta E_p$. In most problems the container stays at rest and these terms vanish.
 

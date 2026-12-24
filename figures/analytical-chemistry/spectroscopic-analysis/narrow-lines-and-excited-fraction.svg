@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="345" viewBox="0 0 660 345" font-family="Helvetica, Arial, sans-serif">
+<text x="160" y="22" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">A lamp line inside the absorption line</text>
+<rect x="40" y="55" width="240" height="225" rx="0" fill="#f4ecd9" stroke="none" stroke-width="1.5"/>
+<text x="46" y="72" font-size="13" fill="#2b2724" text-anchor="start">passed by the monochromator</text>
+<line x1="40" y1="280" x2="280" y2="280" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M40,279.9L43,279.9L46,279.8L49,279.7L52,279.6L55,279.5L58,279.3L61,279L64,278.6L67,278.1L70,277.4L73,276.6L76,275.5L79,274.1L82,272.4L85,270.3L88,267.8L91,264.7L94,261L97,256.6L100,251.5L103,245.6L106,238.9L109,231.3L112,222.9L115,213.8L118,203.8L121,193.3L124,182.2L127,170.7L130,159.1L133,147.5L136,136.2L139,125.5L142,115.5L145,106.5L148,98.9L151,92.6L154,88.1L157,85.3L160,84.3L163,85.3L166,88.1L169,92.6L172,98.9L175,106.5L178,115.5L181,125.5L184,136.2L187,147.5L190,159.1L193,170.7L196,182.2L199,193.3L202,203.8L205,213.8L208,222.9L211,231.3L214,238.9L217,245.6L220,251.5L223,256.6L226,261L229,264.7L232,267.8L235,270.3L238,272.4L241,274.1L244,275.5L247,276.6L250,277.4L253,278.1L256,278.6L259,279L262,279.3L265,279.5L268,279.6L271,279.7L274,279.8L277,279.9L280,279.9" fill="none" stroke="#2F5D7C" stroke-width="2.6" stroke-linejoin="round" stroke-dasharray="8 4"/>
+<path d="M40,280L43,280L46,280L49,280L52,280L55,280L58,280L61,280L64,280L67,280L70,280L73,280L76,280L79,280L82,280L85,280L88,280L91,280L94,280L97,280L100,280L103,280L106,280L109,280L112,280L115,280L118,280L121,279.9L124,279.6L127,279L130,277.4L133,274.1L136,267.8L139,256.6L142,238.9L145,213.8L148,182.2L151,147.5L154,115.5L157,92.6L160,84.3L163,92.6L166,115.5L169,147.5L172,182.2L175,213.8L178,238.9L181,256.6L184,267.8L187,274.1L190,277.4L193,279L196,279.6L199,279.9L202,280L205,280L208,280L211,280L214,280L217,280L220,280L223,280L226,280L229,280L232,280L235,280L238,280L241,280L244,280L247,280L250,280L253,280L256,280L259,280L262,280L265,280L268,280L271,280L274,280L277,280L280,280" fill="none" stroke="#8C3B2E" stroke-width="2.4" stroke-linejoin="round"/>
+<line x1="64" y1="280" x2="64" y2="285" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="64" y="300" font-size="13" fill="#2b2724" text-anchor="middle">−4</text>
+<line x1="112" y1="280" x2="112" y2="285" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="112" y="300" font-size="13" fill="#2b2724" text-anchor="middle">−2</text>
+<line x1="160" y1="280" x2="160" y2="285" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="160" y="300" font-size="13" fill="#2b2724" text-anchor="middle">0</text>
+<line x1="208" y1="280" x2="208" y2="285" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="208" y="300" font-size="13" fill="#2b2724" text-anchor="middle">2</text>
+<line x1="256" y1="280" x2="256" y2="285" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="256" y="300" font-size="13" fill="#2b2724" text-anchor="middle">4</text>
+<text x="160" y="320" font-size="13" fill="#2b2724" text-anchor="middle">distance from line centre / pm</text>
+<text transform="translate(28 167.5) rotate(-90)" font-size="13" text-anchor="middle" fill="#2b2724">relative intensity or absorption</text>
+<text x="202" y="158.7" font-size="13" fill="#2F5D7C" text-anchor="start">atoms in</text>
+<text x="206.8" y="174.3" font-size="13" fill="#2F5D7C" text-anchor="start">the flame</text>
+<text x="128.8" y="139.1" font-size="13" fill="#8C3B2E" text-anchor="end">lamp</text>
+<text x="495" y="22" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">Fraction of atoms excited</text>
+<rect x="396.8" y="55" width="27.4" height="225" rx="0" fill="#efe6d2" stroke="none" stroke-width="1.5"/>
+<text x="410.5" y="49" font-size="13" fill="#2b2724" text-anchor="middle">flame</text>
+<rect x="541.7" y="55" width="78.3" height="225" rx="0" fill="#e6e4dc" stroke="none" stroke-width="1.5"/>
+<text x="580.8" y="49" font-size="13" fill="#2b2724" text-anchor="middle">plasma</text>
+<line x1="385" y1="280" x2="620" y2="280" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="385" y1="280" x2="385" y2="55" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="385" y1="280" x2="385" y2="285" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="385" y="300" font-size="13" fill="#2b2724" text-anchor="middle">2000</text>
+<line x1="463.3" y1="280" x2="463.3" y2="285" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="463.3" y="300" font-size="13" fill="#2b2724" text-anchor="middle">4000</text>
+<line x1="541.7" y1="280" x2="541.7" y2="285" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="541.7" y="300" font-size="13" fill="#2b2724" text-anchor="middle">6000</text>
+<line x1="620" y1="280" x2="620" y2="285" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="620" y="300" font-size="13" fill="#2b2724" text-anchor="middle">8000</text>
+<line x1="380" y1="280" x2="385" y2="280" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="377" y="285" font-size="13" fill="#2b2724" text-anchor="end">10<tspan font-size="9.4" dy="-4.9">−12</tspan><tspan font-size="0.1" dy="4.9">​</tspan></text>
+<line x1="380" y1="223.8" x2="385" y2="223.8" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="377" y="228.8" font-size="13" fill="#2b2724" text-anchor="end">10<tspan font-size="9.4" dy="-4.9">−9</tspan><tspan font-size="0.1" dy="4.9">​</tspan></text>
+<line x1="380" y1="167.5" x2="385" y2="167.5" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="377" y="172.5" font-size="13" fill="#2b2724" text-anchor="end">10<tspan font-size="9.4" dy="-4.9">−6</tspan><tspan font-size="0.1" dy="4.9">​</tspan></text>
+<line x1="380" y1="111.2" x2="385" y2="111.2" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="377" y="116.2" font-size="13" fill="#2b2724" text-anchor="end">10<tspan font-size="9.4" dy="-4.9">−3</tspan><tspan font-size="0.1" dy="4.9">​</tspan></text>
+<line x1="380" y1="55" x2="385" y2="55" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="377" y="60" font-size="13" fill="#2b2724" text-anchor="end">1</text>
+<text transform="translate(338 167.5) rotate(-90)" font-size="13" text-anchor="middle" fill="#2b2724">N* / N (ground state)</text>
+<text x="502.5" y="320" font-size="13" fill="#2b2724" text-anchor="middle">temperature / K</text>
+<path d="M385,118.1L388.9,114.8L392.8,111.9L396.8,109.1L400.7,106.6L404.6,104.4L408.5,102.2L412.4,100.3L416.3,98.5L420.2,96.8L424.2,95.2L428.1,93.7L432,92.3L435.9,91L439.8,89.8L443.8,88.6L447.7,87.5L451.6,86.5L455.5,85.5L459.4,84.6L463.3,83.7L467.2,82.9L471.2,82.1L475.1,81.3L479,80.6L482.9,79.9L486.8,79.2L490.8,78.6L494.7,78L498.6,77.4L502.5,76.9L506.4,76.3L510.3,75.8L514.2,75.3L518.2,74.8L522.1,74.4L526,73.9L529.9,73.5L533.8,73.1L537.8,72.7L541.7,72.3L545.6,71.9L549.5,71.5L553.4,71.2L557.3,70.8L561.2,70.5L565.2,70.2L569.1,69.9L573,69.6L576.9,69.3L580.8,69L584.8,68.7L588.7,68.5L592.6,68.2L596.5,67.9L600.4,67.7L604.3,67.4L608.2,67.2L612.2,67L616.1,66.8L620,66.5" fill="none" stroke="#5B7F3A" stroke-width="2.3" stroke-linejoin="round" stroke-dasharray="2 4"/>
+<path d="M385,148.8L388.9,144.1L392.8,139.8L396.8,135.8L400.7,132.2L404.6,128.9L408.5,125.9L412.4,123L416.3,120.4L420.2,117.9L424.2,115.7L428.1,113.5L432,111.5L435.9,109.6L439.8,107.9L443.8,106.2L447.7,104.6L451.6,103.1L455.5,101.7L459.4,100.4L463.3,99.1L467.2,97.9L471.2,96.7L475.1,95.6L479,94.6L482.9,93.6L486.8,92.6L490.8,91.7L494.7,90.8L498.6,90L502.5,89.1L506.4,88.4L510.3,87.6L514.2,86.9L518.2,86.2L522.1,85.5L526,84.9L529.9,84.3L533.8,83.7L537.8,83.1L541.7,82.5L545.6,82L549.5,81.4L553.4,80.9L557.3,80.4L561.2,80L565.2,79.5L569.1,79L573,78.6L576.9,78.2L580.8,77.8L584.8,77.4L588.7,77L592.6,76.6L596.5,76.2L600.4,75.9L604.3,75.5L608.2,75.2L612.2,74.9L616.1,74.5L620,74.2" fill="none" stroke="#B07A2A" stroke-width="2.3" stroke-linejoin="round"/>
+<path d="M385,184.6L388.9,178L392.8,172L396.8,166.6L400.7,161.5L404.6,156.9L408.5,152.7L412.4,148.7L416.3,145L420.2,141.6L424.2,138.4L428.1,135.5L432,132.7L435.9,130L439.8,127.6L443.8,125.2L447.7,123L451.6,121L455.5,119L459.4,117.1L463.3,115.3L467.2,113.7L471.2,112L475.1,110.5L479,109L482.9,107.6L486.8,106.3L490.8,105L494.7,103.8L498.6,102.6L502.5,101.5L506.4,100.4L510.3,99.4L514.2,98.4L518.2,97.4L522.1,96.4L526,95.5L529.9,94.7L533.8,93.8L537.8,93L541.7,92.2L545.6,91.5L549.5,90.8L553.4,90L557.3,89.4L561.2,88.7L565.2,88L569.1,87.4L573,86.8L576.9,86.2L580.8,85.6L584.8,85.1L588.7,84.5L592.6,84L596.5,83.5L600.4,83L604.3,82.5L608.2,82.1L612.2,81.6L616.1,81.1L620,80.7" fill="none" stroke="#2F5D7C" stroke-width="2.3" stroke-linejoin="round" stroke-dasharray="8 4"/>
+<path d="M400.7,274.3L404.6,265.1L408.5,256.7L412.4,248.9L416.3,241.7L420.2,234.9L424.2,228.6L428.1,222.7L432,217.2L435.9,212L439.8,207.2L443.8,202.5L447.7,198.2L451.6,194.1L455.5,190.2L459.4,186.5L463.3,183L467.2,179.6L471.2,176.5L475.1,173.4L479,170.5L482.9,167.8L486.8,165.1L490.8,162.6L494.7,160.2L498.6,157.8L502.5,155.6L506.4,153.5L510.3,151.4L514.2,149.4L518.2,147.5L522.1,145.6L526,143.9L529.9,142.1L533.8,140.5L537.8,138.9L541.7,137.3L545.6,135.8L549.5,134.4L553.4,133L557.3,131.6L561.2,130.3L565.2,129L569.1,127.8L573,126.6L576.9,125.4L580.8,124.3L584.8,123.2L588.7,122.1L592.6,121.1L596.5,120.1L600.4,119.1L604.3,118.1L608.2,117.2L612.2,116.3L616.1,115.4L620,114.5" fill="none" stroke="#8C3B2E" stroke-width="2.3" stroke-linejoin="round" stroke-dasharray="10 3 2 3"/>
+<rect x="503" y="68.4" width="22.5" height="16.1" rx="0" fill="#fbf8f2" stroke="none" stroke-width="1.5"/>
+<text x="514.2" y="80.3" font-size="14" fill="#5B7F3A" text-anchor="middle" font-weight="bold">Cs</text>
+<rect x="426.6" y="101.8" width="22.5" height="16.1" rx="0" fill="#fbf8f2" stroke="none" stroke-width="1.5"/>
+<text x="437.9" y="113.7" font-size="14" fill="#B07A2A" text-anchor="middle" font-weight="bold">Na</text>
+<rect x="487.3" y="95.7" width="22.5" height="16.1" rx="0" fill="#fbf8f2" stroke="none" stroke-width="1.5"/>
+<text x="498.6" y="107.6" font-size="14" fill="#2F5D7C" text-anchor="middle" font-weight="bold">Ca</text>
+<rect x="475.6" y="158.2" width="22.5" height="16.1" rx="0" fill="#fbf8f2" stroke="none" stroke-width="1.5"/>
+<text x="486.8" y="170.1" font-size="14" fill="#8C3B2E" text-anchor="middle" font-weight="bold">Zn</text>
+</svg>
