@@ -87,7 +87,7 @@ The reading errors give an uncertainty of $0.13\times10^{-34}\unit{J\,s}$, or $2
 
 **A check from two points.** The first and the last line alone give a slope of $(1.81-0.56)/(3.018\times10^{14})\unit{V\,s} = 4.14\times10^{-15}\unit{V\,s}$, consistent with the fit.
 
-**Electron speed.** Electrons stopped by $1.81\unit{V}$ after leaving the surface with that energy have $v = \sqrt{2eV_0/m} = 8.0\times10^5\unit{m/s}$, well below the speed of light.
+**Electron speed.** Leaving the contact potential aside, electrons stopped by $1.81\unit{V}$ have $v = \sqrt{2eV_0/m} = 8.0\times10^5\unit{m/s}$, well below the speed of light.
 
 ## What a classical wave would do
 

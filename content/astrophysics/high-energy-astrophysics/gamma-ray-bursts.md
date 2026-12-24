@@ -61,7 +61,7 @@ Numerical factors have been dropped, but the high power makes the answer robust:
 
 ## From jet to gamma rays to afterglow
 
-![Left: a jet leaving a newborn black hole, with distances on a logarithmic scale. Gamma rays come from about 10¹² m, where parts of the jet collide; the afterglow starts near 10¹⁵ m, where the jet has swept up enough gas to slow down. Right: Lorentz factor of the blast wave against the observer's time. It coasts, then falls as the −3/8 power of time. When it drops to 1/θ, here for a jet of half-angle 10 degrees, the light curve steepens](../../../figures/astrophysics/high-energy-astrophysics/gamma-ray-burst-jet-and-slowing.svg)
+![Left: a jet leaving a newborn black hole, with distances on a logarithmic scale. Gamma rays come from a little below 10¹² m, where parts of the jet collide; the afterglow starts a little below 10¹⁵ m, where the jet has swept up enough gas to slow down. Right: Lorentz factor of the blast wave against the observer's time. It coasts, then falls as the −3/8 power of time. When it drops to 1/θ, here for a jet of half-angle 10 degrees, the light curve steepens](../../../figures/astrophysics/high-energy-astrophysics/gamma-ray-burst-jet-and-slowing.svg)
 
 **Prompt emission.** With $\Gamma = 300$ and $\delta t = 10\unit{ms}$, $R\sim2\Gamma^2c\,\delta t = 5\times10^{11}\unit m$, a few times the distance from the Earth to the Sun. A leading explanation is that the engine is unsteady, so faster parts of the jet catch slower ones and collide (*internal shocks*); how the gamma rays are actually made is still debated.
 
@@ -103,7 +103,7 @@ Over $10^{10}$ years the Sun emits $1.2\times10^{44}\unit J$. A tenth of a solar
 - **Reading $c\,\delta t$ as the size of the emitting region.** That holds only for a source at rest; here it is wrong by $2\Gamma^2\sim10^5$.
 - **Thinking the light comes from the black hole.** It is made in the jet, tens of millions of black-hole radii away.
 - **Treating 2 seconds as a law.** The two groups overlap, and duration alone does not prove the origin of a given burst.
-- **Expecting precision from the model.** It assumes uniform gas, a sharp-edged jet and no energy lost by radiation. GRB 170817A, seen about 30 degrees off its axis, was faint, and its X-ray and radio afterglow appeared only after 9 and 16 days, as the slowing jet widened its beam.
+- **Expecting precision from the model.** It assumes uniform gas, a sharp-edged jet and no energy lost by radiation. GRB 170817A, seen some 20 to 30 degrees off its axis, was faint, and its X-ray and radio afterglow appeared only after 9 and 16 days, as the slowing jet widened its beam.
 
 ## Connections
 

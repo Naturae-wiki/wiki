@@ -16,9 +16,9 @@ generated_by: claude-opus-5-6
 reviews: []
 ---
 
-Atoms emit light of sharp colours, which suggests that their energy can take only certain values. But light might have been a special case. Is an atom equally choosy when it is struck by a particle? In 1914 James Franck and Gustav Hertz answered the question by firing slow electrons through mercury vapour and asking how much energy each electron had left. Below a certain energy the electrons bounced off the atoms and lost practically nothing. When they reached $4.9\unit{eV}$, they could suddenly lose all of it at one blow. The atoms accept that amount, and nothing smaller.
+Atoms emit light of sharp colours, which suggests that their energy can take only certain values. But light might have been a special case. Is an atom equally choosy when it is struck by a particle? In 1914 James Franck and Gustav Hertz answered the question by firing slow electrons through mercury vapour and asking how much energy each electron had left. Below a certain energy the electrons bounced off the atoms and lost practically nothing. When they reached $4.9\unit{eV}$, they could suddenly lose all of it at one blow. Smaller amounts were, as far as the experiment could tell, refused.
 
-The picture to keep in mind is a staircase whose first step is $4.9\unit{eV}$ high. An electron that brings less cannot lift the atom onto the step, so it keeps what it has.
+The picture to keep in mind is a staircase whose first step is $4.9\unit{eV}$ high. An electron that brings less cannot lift the atom onto the step, so it keeps what it has. (Mercury in fact has a group of close levels here, the lowest at $4.67\unit{eV}$ and the next at $4.89\unit{eV}$. We treat them as one step until the section on the spacing.)
 
 ## The tube and the measurement
 
@@ -86,7 +86,7 @@ A student finds maxima at $7.0$, $11.9$, $16.9$, $21.7$ and $26.7\unit{V}$ (illu
 
 **Spacing.** A straight line $V_n = A+n\,\Delta V$ fitted by *least squares* gives $\Delta V = 4.92\pm0.03\unit{V}$ and $A = 2.1\pm0.1\unit{V}$. So $E_1 = 4.92\pm0.03\unit{eV}$, corresponding to $\lambda = 252\pm2\unit{nm}$, in agreement with the ultraviolet line.
 
-**The offset.** The first maximum is at $7.0\unit{V}$ and not at $4.9\unit{V}$. The two electrodes are made of different metals, and electrons pass from one to the other through a **contact potential difference**, which adds to or subtracts from the voltmeter reading. It shifts all the maxima by the same amount, here about $2\unit{V}$, and drops out of the spacing. Quoting the position of the first maximum as the excitation energy would be wrong by $40\,\%$.
+**The offset.** The first maximum is at $7.0\unit{V}$ and not at $4.9\unit{V}$. Cathode and grid are made of different metals, and this creates a **contact potential difference** between their surfaces, which adds to or subtracts from the voltmeter reading. It shifts all the maxima by the same amount, here about $2\unit{V}$, and drops out of the spacing. Quoting the position of the first maximum as the excitation energy would be wrong by $40\,\%$.
 
 **Electron speed.** At $4.9\unit{eV}$, $v = \sqrt{2E_1/m} = 1.3\times10^6\unit{m/s}$, far below the speed of light, so the classical formulas are safe.
 
@@ -104,7 +104,9 @@ $$
 e(V_n-V_{n-1})\approx E_1\left[1+(2n-1)\frac{\ell}{L}\right].
 $$
 
-With $\ell/L = 0.01$ it grows from $4.95$ to $5.34\unit{V}$ over the first five. Careful measurements do show a spacing that increases with voltage and depends on temperature. The simple average then overestimates $E_1$ a little, and one should extrapolate the spacing to $n = \tfrac12$, where the correction vanishes.
+With $\ell/L = 0.01$ it grows from $4.95$ to $5.34\unit{V}$ over the first five. Careful measurements do show a spacing that increases with voltage and depends on temperature. The simple average then overestimates $E_1$, and one should extrapolate the spacing to $n = \tfrac12$, where the correction vanishes.
+
+The difference matters. Rapior, Sengstock and Baev did this in 2006 and found $4.65\pm0.03\unit{eV}$, although the average of their spacings was $4.89\unit{eV}$. They concluded that the electrons mainly excite the *lowest* level, at $4.67\unit{eV}$. The ultraviolet line comes from the neighbouring level at $4.89\unit{eV}$, since an isolated atom hardly radiates from the lowest one. So the close match between the average spacing and the photon energy is partly a coincidence. The evidence for discrete levels does not depend on it.
 
 ## Checks
 
@@ -118,7 +120,7 @@ With $\ell/L = 0.01$ it grows from $4.95$ to $5.34\unit{V}$ over the first five.
 - **"The electrons ionize the atoms."** At $4.9\unit{eV}$ the atom is excited and stays neutral. Ionizing mercury takes roughly twice that energy.
 - **"The $9.8\unit{V}$ dip is a second level."** It is the same level excited twice by the same electron at two places. A tube of this kind mostly sees the lowest easily excited level, because few electrons survive to higher energies.
 - **"Dips occur because electrons are absorbed."** They remain in the tube, too slow to reach the collector, and return through the grid circuit.
-- **Overheating or raising $V$ too far.** At low vapour density and high voltage the gas ionizes and a discharge starts, which hides the structure and can damage the tube.
+- **Heating too little, or raising $V$ too far.** At low vapour density and high voltage the gas ionizes and a discharge starts, which hides the structure and can damage the tube.
 
 Many teaching laboratories use neon at room temperature. The dips are spaced by about $18.7\unit{V}$, and orange glowing layers show where the atoms are being excited; as the voltage rises, new layers appear at the grid and move towards the cathode. Several closely spaced neon levels contribute, so the interpretation is less clean than for mercury.
 

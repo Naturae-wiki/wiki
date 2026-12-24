@@ -48,7 +48,7 @@ $$
 
 with $I$ the intensity and $S$ the source function. Define three averages over direction: $J = \frac12\int_{-1}^1I\,\dd\mu$, $\mathcal H = \frac12\int_{-1}^1\mu I\,\dd\mu$ and $K = \frac12\int_{-1}^1\mu^2I\,\dd\mu$. The first is the mean intensity; the second is the flux divided by $4\pi$.
 
-Averaging the equation gives $\dd\mathcal H/\dd\tau = J - S$. No energy is created in the atmosphere, so the flux is constant and $S = J$. Multiplying by $\mu$ first and then averaging gives $\dd K/\dd\tau = \mathcal H$, hence $K = \mathcal H\tau + \text{constant}$.
+Averaging the equation gives $\dd\mathcal H/\dd\tau = J - S$. No energy is created in the atmosphere, and we assume that radiation alone carries it (**radiative equilibrium**), so the flux is constant and $S = J$. Multiplying by $\mu$ first and then averaging gives $\dd K/\dd\tau = \mathcal H$, hence $K = \mathcal H\tau + \text{constant}$.
 
 One relation is missing. The **Eddington approximation** takes $K = J/3$, exact when $I$ is the same in all directions, as it nearly is deep down. Then $J = 3\mathcal H\tau + J(0)$. At the surface nothing comes in from above; if the outgoing intensity $I_0$ is taken as uniform over the outward half, $J(0) = I_0/2$ and $\mathcal H = I_0/4$, so $J(0) = 2\mathcal H$. Therefore
 
@@ -96,7 +96,7 @@ $$
 \frac{n_\text{ion}}{n_\text{atom}} = \frac{1}{n_e}\left(\frac{2\pi m_ek_BT}{h^2}\right)^{3/2}e^{-13.6\unit{eV}/k_BT},
 $$
 
-with $n_e$ the electron density and $m_e$ the electron mass. For an electron pressure $n_ek_BT = 20\unit{Pa}$ it is $0.006$ at $7500\unit K$, $2.3$ at $10\,000\unit K$ and $51$ at $12\,000\unit K$. The product of the two effects, in the figure, peaks near $9900\unit K$. So a star with weak hydrogen lines may be cool or very hot, but it is not poor in hydrogen. Spectral types order stars by temperature mainly because of this mechanism, at work in every element.
+with $n_e$ the electron density and $m_e$ the electron mass. For an electron pressure $n_ek_BT = 20\unit{Pa}$ it is $0.006$ at $7500\unit K$, $2.3$ at $10\,000\unit K$ and $51$ at $12\,000\unit K$. The product of the two effects, in the figure, peaks near $9900\unit K$. So a star with weak hydrogen lines may be cool or very hot; it need not be poor in hydrogen. Spectral types order stars by temperature mainly because of this mechanism, at work in every element.
 
 ## Checks, mistakes and limits
 

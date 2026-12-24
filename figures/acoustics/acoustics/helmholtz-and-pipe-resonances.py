@@ -35,13 +35,13 @@ out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W
 
 # --- (a) bottle: neck from y = 62 to 122, cavity below ---
 out.append(text(10, 20, "(a) Helmholtz resonator", "start"))
-out.append(f'<rect x="78" y="62" width="34" height="60" fill="{RED}" fill-opacity="0.25"/>')
+out.append(f'<rect x="78" y="56" width="34" height="74" fill="{RED}" fill-opacity="0.25"/>')
 out.append(f'<path d="M78 62V122H30V262H160V122H112V62" fill="none" stroke="{INK}" stroke-width="3"/>')
 out.append(f'<path d="M95 72V112M91 79L95 72L99 79M91 105L95 112L99 105" fill="none" '
            f'stroke="{RED}" stroke-width="2"/>')
-out.append(f'<path d="M60 62V122M56 62h8M56 122h8" fill="none" stroke="{INK}"/>')
+out.append(f'<path d="M60 56V130M56 56h8M56 130h8" fill="none" stroke="{INK}"/>')
 out.append(text(51, 97, "L′", "end", extra=IT))
-out.append(text(95, 52, "area S"))
+out.append(text(95, 48, "area S"))
 out.append(text(95, 190, "volume V"))
 out.append(text(95, 210, "(spring)"))
 # equivalent oscillator: the mass sits at the height of the neck, the spring stands on the floor

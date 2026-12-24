@@ -60,7 +60,7 @@ The factor is $z_* = 1.00$ for $68.3\,\%$, $1.645$ for $90\,\%$, $1.960$ for $95
 
 **Unknown error.** Usually $\sigma$ must be estimated from the same data by the sample standard deviation $s$, computed with $n-1$ in the denominator. The quantity $(\bar x-\mu)/(s/\sqrt n)$ is again a pivot, but it follows [Student's t distribution](../../probability-and-statistics/statistics/chi-squared-and-student-t-distributions.md) with $n-1$ degrees of freedom, which has wider tails because $s$ itself fluctuates. The interval is $\bar x\pm t_*s/\sqrt n$, with $t_*>z_*$.
 
-![Forty simulated experiments, each with five Gaussian measurements, and the 95 % Student interval computed from each. The horizontal line is the true value. Solid intervals cover it; dashed intervals with open markers miss it. Both the centres and the lengths change from one experiment to the next, while the true value stays put](../../../figures/experimental-methods/statistics-for-physics/confidence-interval-coverage.svg)
+![Forty simulated experiments, each with five Gaussian measurements, and the 95 % Student interval computed from each. The horizontal line is the true value. Solid intervals cover it; the dashed one with an open marker misses it. On average two in forty would miss. Both the centres and the lengths change from one experiment to the next, while the true value stays put](../../../figures/experimental-methods/statistics-for-physics/confidence-interval-coverage.svg)
 
 **Example.** Five measurements of $g$ (illustrative) give $9.78$, $9.83$, $9.81$, $9.86$ and $9.79\unit{m/s^2}$. Then $\bar x = 9.814\unit{m/s^2}$, $s = 0.032\unit{m/s^2}$ and $s/\sqrt5 = 0.0144\unit{m/s^2}$. For $95\,\%$ and four degrees of freedom $t_* = 2.776$, so
 
@@ -96,13 +96,13 @@ $$
 e^{-\mu_\text{up}} = 0.05\quad\Rightarrow\quad\mu_\text{up} = -\ln0.05 = 3.00 .
 $$
 
-Seeing nothing excludes, at $95\,\%$ confidence, any signal with a mean above three events. The error estimate $\sqrt n = 0$ would have been nonsense. For $n$ observed events the central interval solves
+Seeing nothing excludes, at $95\,\%$ confidence, any signal with a mean above three events. The error estimate $\sqrt n = 0$ would have been nonsense. For $n\ge1$ observed events the limits $\mu_1$ and $\mu_2$ of the central interval solve
 
 $$
 \sum_{k=n}^{\infty}\frac{\mu_1^k e^{-\mu_1}}{k!} = \frac\alpha2,\qquad \sum_{k=0}^{n}\frac{\mu_2^k e^{-\mu_2}}{k!} = \frac\alpha2 .
 $$
 
-For $n=3$ at $95\,\%$ this gives $0.62\le\mu\le8.77$. Counts are integers, so exact coverage cannot be reached for every $\mu$. This choice covers *at least* $95\,\%$ of the time; for $\mu = 3$ the coverage is $98.8\,\%$.
+(For $n=0$ the lower limit is zero.) For $n=3$ at $95\,\%$ this gives $0.62\le\mu\le8.77$. Counts are integers, so exact coverage cannot be reached for every $\mu$. This choice covers *at least* $95\,\%$ of the time; for $\mu = 3$ the coverage is $98.8\,\%$.
 
 ## Checks
 

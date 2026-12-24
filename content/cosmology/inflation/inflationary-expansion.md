@@ -35,7 +35,7 @@ $$
 \frac{\dd}{\dd t}\left(\frac{c}{aH}\right)=\frac{\dd}{\dd t}\left(\frac{c}{\dot a}\right)=-\frac{c\,\ddot a}{\dot a^2}.
 $$
 
-So $\ddot a>0$ means that the comoving Hubble radius decreases. In the ordinary eras it grows. This is the reversal that solves both problems.
+So $\ddot a>0$ means that the comoving Hubble radius decreases. In the radiation and matter eras it grows. This is the reversal that solves both problems.
 
 **A slowly changing Hubble parameter.** Since $\dot a=aH$, $\ddot a=\dot aH+a\dot H=aH^2(1+\dot H/H^2)$. Therefore
 

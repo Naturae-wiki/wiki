@@ -144,4 +144,4 @@ A classroom measures $10\times7\times3\unit{m}$. Its volume is $V=210\unit{m^3}$
 
 ## Connections
 
-The page applies the boundary conditions of [acoustic impedance](acoustic-impedance.md) to walls, and the exponential decay is the same as that of a [damped oscillator](../../mechanics/oscillations/damped-oscillator.md), with $\gamma=6\ln10/T_{60}$. *Acoustic resonators* supply the tuned absorbers used at low frequencies. The balance of energy density between a source and absorbing walls returns in the theory of radiation in a cavity, where $cw/4$ is again the power falling on unit area of wall.
+The page applies the boundary conditions of [acoustic impedance](acoustic-impedance.md) to walls, and the exponential decay is the same as that of a [damped oscillator](../../mechanics/oscillations/damped-oscillator.md), whose energy falls as $e^{-2\beta t}$, here with $2\beta=6\ln10/T_{60}$. *Acoustic resonators* supply the tuned absorbers used at low frequencies. The balance of energy density between a source and absorbing walls returns in the theory of radiation in a cavity, where $cw/4$ is again the power falling on unit area of wall.

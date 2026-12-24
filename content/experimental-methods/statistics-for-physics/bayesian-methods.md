@@ -118,7 +118,7 @@ $$
 
 The maximum likelihood estimate from today's data alone is $18/6 = 3.0$ per hour. The $95\,\%$ equal-tailed credible interval, computed numerically, is $1.72$ to $4.01$ per hour, and the probability that the rate exceeds $3$ per hour is $0.31$. Such direct statements are the practical attraction of the method.
 
-**How much does the prior matter?** With a flat prior in $r$ the posterior is a gamma density with $\alpha = 19$ and $\beta = 6\unit{h}$: $3.17\pm0.73$ per hour. The shift is smaller than the error but visible. With ten times as much data it would hardly be noticed.
+**How much does the prior matter?** With a flat prior in $r$ the posterior is a gamma density with $\alpha = 19$ and $\beta = 6\unit{h}$: $3.17\pm0.73$ per hour. The two priors give means that differ by $0.42$, a little less than the error. With ten times as much data at the same observed rate, $180$ counts in $60\unit{h}$, they would differ by $0.05$, against an error of $0.22$.
 
 ## A signal on top of a known background
 

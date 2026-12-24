@@ -8,7 +8,7 @@ aliases: [neutrini astrofisici, neutrini cosmici, astronomia neutrinica]
 references:
   - title: Neutrino
     author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Neutrinos
+    url: https://en.wikipedia.org/wiki/Neutrino
     license: CC-BY-SA-4.0
     note: Checked the solar flux of 6.5e10 per cm2 per s, the Homestake deficit, the SNO result, KATRIN's 0.45 eV limit, IceCube's 1 km3, TXS 0506+056 (2017) and the Galactic plane (2023).
   - title: SN 1987A
@@ -29,7 +29,7 @@ How far a particle travels before interacting is its mean free path $\lambda = 1
 
 Being neutral, neutrinos are not deflected by magnetic fields either, so they point back to their source, unlike the charged cosmic rays. And because light absorption does not affect them, they show places that no telescope can see.
 
-Neutrinos come in three **flavours**, electron, muon and tau ($\nu_e$, $\nu_\mu$, $\nu_\tau$), named after the charged particle they produce when they interact. Since they have small, different masses, the flavours mix in flight: this is *neutrino oscillation*, and it affects every astrophysical signal.
+Neutrinos come in three **flavours**, electron, muon and tau ($\nu_e$, $\nu_\mu$, $\nu_\tau$), named after the charged particle they produce when they interact. Each flavour is a mixture of three states with small, different masses. In flight these states fall out of step, so a neutrino born with one flavour can be detected as another: this is *neutrino oscillation*, and it affects every astrophysical signal.
 
 ## The Sun: counting neutrinos from the light
 
@@ -45,7 +45,7 @@ $$
 \Phi = \frac{2L}{4\pi d^2Q} = 6.5\times10^{14}\unit{m^{-2}\,s^{-1}},
 $$
 
-or 65 billion through every square centimetre each second, by night too, since the Earth is transparent. No solar model was needed, only the energy balance.
+or 65 billion through every square centimetre each second, by night too, since the Earth is transparent. Hardly any solar model was needed (only for the small energy the neutrinos carry off), just the energy balance.
 
 The first experiment to look, at Homestake, found between a third and a half of the electron neutrinos that models predicted. For decades either the Sun or the neutrino was at fault. The Sudbury Neutrino Observatory, which could count all flavours as well as electron neutrinos alone, settled it: the total is right, but most of the energetic neutrinos arrive as $\nu_\mu$ or $\nu_\tau$. The Sun was understood correctly, and neutrinos have mass.
 
@@ -97,7 +97,7 @@ $$
 \pi^+\to\mu^++\nu_\mu,\qquad \mu^+\to e^++\nu_e+\bar\nu_\mu ,
 $$
 
-giving three neutrinos with about a quarter of the pion's energy each. The pion takes roughly a fifth of the proton's energy, so each neutrino has about $E_p/20$. A neutrino of $10^{15}\unit{eV}$ reveals a proton of $2\times10^{16}\unit{eV}$. Neutral pions decay to gamma rays, but electrons also make gamma rays without protons. Only neutrinos prove that protons were accelerated.
+giving three neutrinos with about a quarter of the pion's energy each. The pion takes roughly a fifth of the proton's energy, so each neutrino has about $E_p/20$. A neutrino of $10^{15}\unit{eV}$ reveals a proton of $2\times10^{16}\unit{eV}$. Neutral pions decay to gamma rays, but electrons also make gamma rays without protons, so gamma rays alone are often ambiguous. High-energy neutrinos are the clearest sign that protons or heavier nuclei were accelerated.
 
 **Flavours at the Earth.** The source emits $\nu_e:\nu_\mu:\nu_\tau = 1:2:0$, counting antineutrinos too. Over cosmic distances oscillations average out, leaving fixed probabilities $P_{\alpha\beta} = P_{\beta\alpha}$. Measured mixing treats $\nu_\mu$ and $\nu_\tau$ almost alike, so $P_{e\mu}\approx P_{e\tau}$, and since probabilities add to 1, $P_{e\mu} = (1-P_{ee})/2$. The electron flux is then $P_{ee}+2P_{\mu e} = 1$. The other two share the remaining $2$ equally by the same symmetry. The arriving mixture is close to $1:1:1$.
 

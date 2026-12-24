@@ -66,7 +66,7 @@ $$
 
 The open pipe has all the multiples of its lowest frequency. The closed pipe sounds an octave lower for the same length and has only the odd multiples. The figure shows why: a closed end is a place of maximum pressure and an open end a place of zero pressure, so the closed pipe holds an odd number of quarter wavelengths.
 
-![(a) A Helmholtz resonator: the plug of air in the neck, of area $S$ and effective length $L'$, moves like a mass on the spring formed by the air in the cavity of volume $V$. (b) Pressure amplitude along a pipe of length $L$ for the first three resonances, with the pipe open at both ends (left) and closed at the right-hand end (right). The solid and dashed curves are half a period apart.](../../../figures/acoustics/acoustics/helmholtz-and-pipe-resonances.svg)
+![(a) A Helmholtz resonator: the plug of air in the neck, of area $S$, moves together with a little air beyond each end (effective length $L'$), like a mass on the spring formed by the air in the cavity of volume $V$. (b) Pressure amplitude along a pipe of length $L$ for the first three resonances, with the pipe open at both ends (left) and closed at the right-hand end (right). The solid and dashed curves are half a period apart.](../../../figures/acoustics/acoustics/helmholtz-and-pipe-resonances.svg)
 
 ## The Helmholtz resonator as mass and spring
 

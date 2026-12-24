@@ -104,7 +104,7 @@ $$
 
 ## Thomson's crossed fields
 
-Thomson's arrangement needs no accelerating voltage. The beam passes between plates of length $L$ with an electric field $E$. The acceleration $eE/m$ across the beam acts for a time $L/v$, so the beam leaves at an angle $\theta$ with
+Thomson's arrangement does not require the accelerating voltage to be known, because the fields themselves measure the speed. The beam passes between plates of length $L$ with an electric field $E$. The acceleration $eE/m$ across the beam acts for a time $L/v$, so the beam leaves at an angle $\theta$ with
 
 $$
 \tan\theta = \frac{v_\perp}{v} = \frac{eE}{m}\,\frac Lv\,\frac1v = \frac{eEL}{mv^2}.
@@ -126,7 +126,7 @@ For example, $E = 1.5\times10^4\unit{V/m}$ and $B = 6.0\times10^{-4}\unit{T}$ me
 
 ## Sources of error and common mistakes
 
-- **The Earth's field.** At about $0.05\unit{mT}$ it can be $5\,\%$ of the applied field, hence up to $9\,\%$ of $e/m$. Repeat the measurement with the coil current reversed, so that the beam circles on the other side, and average $1/r$, which is proportional to the total field: the component of the Earth's field along the axis cancels.
+- **The Earth's field.** At about $0.05\unit{mT}$ it can be $5\,\%$ of the applied field, hence up to $9\,\%$ of $e/m$. Repeat the measurement with the coil current reversed, turning the tube by half a turn so that the ring again fits inside the bulb. Then average $1/r$, which is proportional to the total field: the component of the Earth's field along the coil axis adds in one case, subtracts in the other, and cancels in the average.
 - **Parallax.** The ring floats inside a bulb, away from any ruler. A mirror behind the tube lets you align the beam with its image.
 - **Energy lost in the gas.** Electrons that have collided move more slowly and on tighter circles. They blur the inner edge, so the outer edge of the ring is the better one to measure.
 - **A beam that is not perpendicular to the field.** It traces a helix. Rotate the tube until the ring closes on itself.

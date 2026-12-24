@@ -44,7 +44,7 @@ $$
 N\approx\frac{a^2}{\lambda}.
 $$
 
-Beyond the **near-field length** $N$ the oscillations stop. For $z\gg a$, $s_a-z\approx a^2/2z$ and $|p|\approx\rho_0cv_0\,\pi a^2/(\lambda z)$, a spherical decrease. In this **far field** the beam is a cone. The edge is the first zero of the diffraction pattern of a circular aperture, as in *Fraunhofer diffraction* of light:
+Beyond the **near-field length** $N$ the oscillations stop. For $z\gg a$, $s_a-z\approx a^2/2z$. Once also $z\gg N$, the sine is nearly equal to its argument and $|p|\approx\rho_0cv_0\,\pi a^2/(\lambda z)$, a spherical decrease. In this **far field** the beam is a cone. The edge is the first zero of the diffraction pattern of a circular aperture, as in *Fraunhofer diffraction* of light:
 
 $$
 \sin\theta=0.61\,\frac{\lambda}{a}.
@@ -102,22 +102,22 @@ At low power ultrasound reports on a material; at high power it changes it. In a
 - $v=0.37\unit{m/s}$, and the displacement is only $v/\omega=1.5\unit{\mu m}$.
 - The acceleration is $\omega v=9.2\times10^4\unit{m/s^2}$, over nine thousand times that of gravity.
 
-During half of each cycle the total pressure is negative: the liquid is under tension. It can rupture at tiny gas pockets, forming bubbles that collapse violently when the pressure returns. This is **cavitation**. In a plane wave the total pressure first touches zero when $P=1.01\times10^5\unit{Pa}$, at only $0.35\unit{W/cm^2}$, though a clean liquid can withstand some tension. The collapsing bubbles scrub surfaces in cleaning baths, which run at $20$ to $40\unit{kHz}$. In plastic welding, at $15$ to $40\unit{kHz}$, vibration heats and melts the joint.
+During more than two fifths of each cycle the total pressure is negative: the liquid is under tension. It can rupture at tiny gas pockets, forming bubbles that collapse violently when the pressure returns. This is **cavitation**. In a plane wave the total pressure first touches zero when $P=1.01\times10^5\unit{Pa}$, at only $0.35\unit{W/cm^2}$, though a clean liquid can withstand some tension. The collapsing bubbles scrub surfaces in cleaning baths, which run at $20$ to $40\unit{kHz}$. In plastic welding, at $15$ to $40\unit{kHz}$, vibration heats and melts the joint.
 
 ## Checks
 
 - **Dimensions.** $\eta\omega^2/(\rho_0c^3)$ has units $\mathrm{(kg\,m^{-1}s^{-1})(s^{-2})/(kg\,m^{-3}\,m^3s^{-3})=m^{-1}}$. The near-field length $a^2/\lambda$ is a length.
 - **Small source.** The far-field law can be written $|p|=\rho_0ck\,(\pi a^2v_0)/(2\pi z)$. It depends on the disc only through its volume velocity $\pi a^2v_0$, as it must for a source seen from far away.
-- **Air.** Stokes's formula with $\eta=1.81\times10^{-5}\unit{Pa\,s}$ gives $0.14\unit{dB/m}$ at $40\unit{kHz}$ but over $2000\unit{dB/m}$ at $5\unit{MHz}$. Parking sensors in air use tens of kilohertz; megahertz sound in air dies within millimetres.
+- **Air.** Stokes's formula with $\eta=1.81\times10^{-5}\unit{Pa\,s}$ gives $0.14\unit{dB/m}$ at $40\unit{kHz}$ but over $2000\unit{dB/m}$ at $5\unit{MHz}$. Parking sensors in air use tens of kilohertz; sound of several megahertz fades in air within about a centimetre.
 
 ## Common mistakes
 
 - **Confusing ultrasonic with supersonic.** Ultrasonic refers to frequency. Supersonic refers to a speed above that of sound. Ultrasound travels at the ordinary speed of sound.
-- **Assuming that a beam is narrowest at the transducer and only spreads.** Within the near field an unfocused beam stays about as wide as the disc. It spreads beyond $N$.
+- **Assuming that a beam is narrowest at the transducer and only spreads.** Within the near field an unfocused beam stays roughly within the width of the disc, and it is narrowest near $N$. It spreads beyond that.
 - **Expecting a higher frequency to be better.** It sharpens the picture and shortens the reach.
 - **Forgetting the coupling.** A film of air between transducer and object stops almost all the sound, so a gel, oil or water is used.
 - **Using the linear formulas for intense waves.** At high amplitude the waveform distorts as it travels and harmonics appear, the subject of *nonlinear acoustics*.
 
 ## Connections
 
-The echoes are the reflections of [acoustic impedance](acoustic-impedance.md), and the beam is the [Huygens-Fresnel principle](../../optics/wave-optics/huygens-fresnel-principle.md) applied to a vibrating disc: the on-axis formula is the one for light behind a circular hole. [Ultrasound imaging](../../medical-physics/medical-physics/ultrasound-imaging.md) develops the medical use, including the Doppler measurement of blood flow. Nature came first: in 1794 Lazzaro Spallanzani showed that bats find their way by sounds that people cannot hear.
+The echoes are the reflections of [acoustic impedance](acoustic-impedance.md), and the beam is the [Huygens-Fresnel principle](../../optics/wave-optics/huygens-fresnel-principle.md) applied to a vibrating disc: the on-axis formula is the one for light behind a circular hole. [Ultrasound imaging](../../medical-physics/medical-physics/ultrasound-imaging.md) develops the medical use, including the Doppler measurement of blood flow. Nature came first. In the 1790s Lazzaro Spallanzani found that blinded bats still avoid obstacles, and concluded that they use their ears. That their calls are ultrasonic was shown only in 1938, when Donald Griffin brought bats to an ultrasonic detector built by George Pierce.

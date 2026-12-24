@@ -99,19 +99,19 @@ A blown or bowed instrument is not merely a resonator ringing down. The reed, je
 
 ## Drums: an inharmonic resonator
 
-For a circular membrane of radius $a$, with tension $F_\ell$ per unit length and mass $m$ per unit area, the modes are Bessel functions. The edge must stay still, which requires $J_m(ka)=0$, so
+For a circular membrane of radius $a$, with tension $F_\ell$ per unit length and mass $\sigma$ per unit area, the modes are Bessel functions. The edge must stay still, which requires $J_m(ka)=0$, so
 
 $$
-f_{mn}=\frac{j_{mn}}{2\pi a}\sqrt{\frac{F_\ell}{m}},
+f_{mn}=\frac{j_{mn}}{2\pi a}\sqrt{\frac{F_\ell}{\sigma}},
 $$
 
-where $j_{mn}$ is the $n$-th zero of the Bessel function of order $m$ (this index $m$ counts nodal diameters). The lowest values are $2.405$, $3.832$, $5.136$, $5.520$ and $6.380$, in the ratios
+where $j_{mn}$ is the $n$-th zero of the Bessel function of order $m$, and $m$ counts the nodal diameters. The lowest values are $2.405$, $3.832$, $5.136$, $5.520$ and $6.380$, in the ratios
 
 $$
 1:1.593:2.136:2.295:2.653 .
 $$
 
-They are not multiples of a common frequency, so an ideal drum has only a vague pitch. Makers of some drums shift the partials towards a harmonic series, by adding mass at the centre as in the tabla, or with the help of the air enclosed under the skin as in the kettledrum.
+They are not multiples of a common frequency, so an ideal drum has only a vague pitch. Makers of some drums shift the partials towards a harmonic series, by adding mass at the centre as in the tabla, or with the help of the air as in the kettledrum, where the skin has to move the air around it and this lowers the lowest partials most.
 
 ## Worked examples
 
@@ -131,7 +131,7 @@ They are not multiples of a common frequency, so an ideal drum has only a vague 
 
 - **Counting harmonics and overtones alike.** The second harmonic is the first overtone. For a clarinet the first overtone is the third harmonic.
 - **Saying that the body of a violin or guitar amplifies.** It adds no energy. It has a large surface, which transfers the energy of the string to the air much faster.
-- **Identifying pitch with the lowest frequency present.** The ear follows the common spacing: a sound with harmonics at $400$, $600$ and $800\unit{Hz}$ is heard with the pitch of $200\unit{Hz}$.
+- **Identifying pitch with the lowest frequency present.** The ear follows the rate at which the whole pattern repeats: a sound with harmonics at $400$, $600$ and $800\unit{Hz}$ repeats $200$ times a second, and is heard with the pitch of $200\unit{Hz}$.
 - **Explaining timbre by the steady spectrum alone.** Attack and decay matter greatly, as a piano recording played backwards shows.
 - **Forgetting temperature.** Pipe frequencies follow the speed of sound, which grows as the square root of the absolute temperature. A warming of $1\unit{K}$ near room temperature raises them by about $3$ cents.
 

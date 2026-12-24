@@ -10,7 +10,7 @@ references:
     author: "Wikipedia contributors"
     url: "https://en.wikipedia.org/wiki/Climate_model"
     license: "CC-BY-SA-4.0"
-    note: "Hierarchy from energy-balance to general circulation models, Arrhenius 1896, Phillips 1956, Manabe and Bryan, Manabe and Wetherald 1975 (about 2 C for doubled CO2)."
+    note: "Hierarchy from energy-balance to general circulation models, Arrhenius 1896, Phillips 1956, Manabe and Bryan, Manabe and Wetherald 1975 (the article gives 2 C; Manabe and Stouffer 1980 cite 3 C)."
   - title: "General circulation model"
     author: "Wikipedia contributors"
     url: "https://en.wikipedia.org/wiki/General_circulation_model"
@@ -93,9 +93,9 @@ At the top of the ladder, a **general circulation model** divides the atmosphere
 - energy, with radiation, condensation and exchange with the surface;
 - an equation of state linking pressure, density and temperature.
 
-Models of sea ice, soil and vegetation are coupled at the boundaries by exchanging heat, water and momentum. Norman Phillips built the first successful model of the atmospheric circulation in 1956, and Syukuro Manabe and Kirk Bryan later coupled an atmosphere to an ocean. In 1975 Manabe and Wetherald found a warming of about $2\unit{K}$ for doubled carbon dioxide in a three-dimensional model.
+Models of sea ice, soil and vegetation are coupled at the boundaries by exchanging heat, water and momentum. Norman Phillips built the first successful model of the atmospheric circulation in 1956, and Syukuro Manabe and Kirk Bryan later coupled an atmosphere to an ocean. In 1975 Manabe and Wetherald found a warming of about $3\unit{K}$ for doubled carbon dioxide in a three-dimensional model.
 
-**From equations to numbers.** Derivatives become differences between cells. The simplest case is a quantity $q$ carried by a constant wind $u$, $\partial q/\partial t=-u\,\partial q/\partial x$. With cells of width $\Delta x$ and steps $\Delta t$, let $q_j^n$ be the value in cell $j$ at step $n$, and use the difference on the upwind side:
+**From equations to numbers.** Derivatives become differences between cells. The simplest case is a quantity $q$ carried by a constant wind $u>0$, $\partial q/\partial t=-u\,\partial q/\partial x$. With cells of width $\Delta x$ and steps $\Delta t$, let $q_j^n$ be the value in cell $j$ at step $n$, and use the difference on the upwind side:
 
 $$
 q_j^{n+1}=q_j^n-\sigma\left(q_j^n-q_{j-1}^n\right),\qquad\sigma=\frac{u\,\Delta t}{\Delta x}.
@@ -107,7 +107,7 @@ $$
 |G|^2=1-2\sigma(1-\sigma)(1-\cos k\Delta x).
 $$
 
-If $0\le\sigma\le1$, no wave grows. If $\sigma>1$, the shortest waves grow at every step until they swamp the solution. Hence the **stability condition** $\Delta t\le\Delta x/u$: nothing may cross more than one cell in a step.
+If $0\le\sigma\le1$, no wave grows. If $\sigma>1$, every wave grows at every step, the shortest ones fastest, until they swamp the solution. Hence the **stability condition** $\Delta t\le\Delta x/u$: nothing may cross more than one cell in a step.
 
 **What resolution costs.** Climate runs commonly use cells of $100$ to $200\unit{km}$. The Earth's surface, $5.1\times10^{14}\unit{m^2}$, holds $51\,000$ columns of $100\times100\unit{km}$, or $2.6$ million cells with $50$ levels. If the fastest signals travel at $300\unit{m/s}$, the simple condition limits the step to $10^5/300\approx330\unit{s}$. Halving $\Delta x$ gives four times as many columns and twice as many steps, eight times the work even with the same levels.
 

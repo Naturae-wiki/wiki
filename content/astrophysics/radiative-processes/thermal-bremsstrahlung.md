@@ -105,7 +105,7 @@ That is longer than the age of the Universe, so the gas stays hot. In a dense ce
 
 ## Checks
 
-- **No density, no light.** The emissivity is a product $n_en_i$: every photon needs a pair of particles, so halving the density of both quarters the output. A cloud expanding freely fades much faster than it thins.
+- **No density, no light.** The emissivity is a product $n_en_i$: every photon needs a pair of particles, so halving the density of both quarters the output. The light of a whole cloud also depends on its volume: at fixed mass and temperature the total is proportional to $n^2V\propto n$, so a cloud fades as it expands.
 - **Mass of the radiator.** The prefactor contains $m_e^{-3/2}$. Repeating the calculation with protons as the radiating particles, at the same temperature, would reduce the power by the factor $(m_p/m_e)^{3/2}\approx8\times10^4$, which confirms that the ions can be treated as fixed.
 - **Thick limit.** For $\tau_\nu\gg1$ the density, the charge $Z$ and the Gaunt factor all cancel, and $I_\nu\to B_\nu(T)$, as equilibrium demands.
 
@@ -119,4 +119,4 @@ That is longer than the age of the Universe, so the gas stays hot. In a dense ce
 
 ## Connections
 
-This page supplies the coefficients $j_\nu$ and $\alpha_\nu$ used in the cloud example of [radiative transfer](radiative-transfer.md). The averaging over speeds uses the [distribution of molecular speeds](../../thermodynamics/kinetic-theory-of-gases/distribution-of-molecular-speeds.md), applied to the electrons of a [plasma](../../plasma-physics/basic-concepts/plasma-state.md). The thick limit is described in *Blackbody radiation in astrophysics*. When the electrons are relativistic and a magnetic field bends their paths instead of ions, the result is *synchrotron emission*, whose spectrum has no thermal cut-off. The warm and hot ionized *phases of the interstellar medium* are both seen by free–free emission.
+This page supplies the coefficients $j_\nu$ and $\alpha_\nu$ used in the cloud example of [radiative transfer](radiative-transfer.md). The averaging over speeds uses the [distribution of molecular speeds](../../thermodynamics/kinetic-theory-of-gases/distribution-of-molecular-speeds.md), applied to the electrons of a [plasma](../../plasma-physics/basic-concepts/plasma-state.md). The thick limit is described in *Blackbody radiation in astrophysics*. When the electrons are relativistic and a magnetic field bends their paths instead of ions, the result is *synchrotron emission*, whose spectrum has no thermal cut-off. Among the [phases of the interstellar medium](../interstellar-medium-and-star-formation/interstellar-medium-phases.md), the warm ionized gas is seen in the radio by free–free emission; the hot phase, near $10^6\unit K$, is cool enough for spectral lines to dominate its X-rays.
