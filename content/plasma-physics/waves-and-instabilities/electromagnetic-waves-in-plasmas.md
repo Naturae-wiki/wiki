@@ -98,7 +98,7 @@ $$
 \theta \approx \frac{\omega_{pe}^2\,\omega_c}{2c\,\omega^2}\,\ell .
 $$
 
-The rotation is proportional to density times field, which makes it a way to measure the field from outside.
+The rotation is proportional to density times field along the beam. If the density is known, it is a way to measure the field from outside.
 
 ## Across a magnetic field: the O and X waves
 

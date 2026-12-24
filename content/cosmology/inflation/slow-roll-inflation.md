@@ -131,7 +131,7 @@ evaluated about 50 to 60 e-folds before the end. The derivation belongs to *prim
 - **Quadratic potential**, $N = 60$: $n_s = 0.967$ and $r = 0.13$.
 - **Plateau potential**, $V = V_0\left(1 - e^{-b\phi/M}\right)^2$ with $b = \sqrt{2/3}$. For large $\phi$, $V'/V \approx 2b\,e^{-b\phi/M}/M$ and $N \approx e^{b\phi/M}/2b^2$. Eliminating the exponential, $\epsilon_V \approx 1/(2b^2N^2) = 3/4N^2$ and $\eta_V \approx -1/N$. For $N = 60$, $n_s \approx 0.966$ and $r \approx 0.003$.
 
-Planck data give $n_s = 0.968 \pm 0.006$, which fits both. The gravitational waves have not been seen, and by 2018 the limit was about $r \le 0.06$. The quadratic model, the simplest of all, is therefore excluded in this basic form, while plateau models survive. The data thus test particular potentials. They do not single out one.
+Planck data give $n_s = 0.968 \pm 0.006$, which fits both. The gravitational waves have not been seen, and by 2018 the limit was about $r \le 0.06$. Later data have tightened it. The quadratic model, the simplest of all, is therefore excluded in this basic form, while plateau models survive. The data thus test particular potentials. They do not single out one.
 
 ## The end of inflation
 

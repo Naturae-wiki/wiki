@@ -111,7 +111,7 @@ Connect a signal through a resistor to the output, and a diode from the output t
 ## Checks
 
 - **Zero voltage.** $V = 0$ gives $I = 0$: a diode is not a source.
-- **Large reverse voltage.** $I\to-I_S$, until breakdown, which the equation doesn't contain.
+- **Large reverse voltage.** $I\to-I_S$. In a real silicon diode the leakage is usually well above $I_S$ and grows slowly with the voltage, because carriers are created inside the junction. The equation contains neither this effect nor breakdown.
 - **Power.** $VI \ge 0$ for either sign of $V$: the diode always absorbs energy. At $0.7\unit V$ and $1\unit A$ it must get rid of $0.7\unit W$ of heat.
 - **Dimensions.** $k_BT/e$ is in $\mathrm{J/C = V}$.
 

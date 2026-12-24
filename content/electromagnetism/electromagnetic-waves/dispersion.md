@@ -58,7 +58,7 @@ $$
 \varepsilon_r = 1 - \frac{\omega_p^2}{\omega^2},\qquad \omega_p = \sqrt{\frac{Ne^2}{\varepsilon_0m}}
 $$
 
-The electrons move opposite to the force, as any free body shaken harmonically does; hence the minus sign. The constant $\omega_p$, in $\mathrm{rad/s}$, is the **plasma frequency**. Inserting $\varepsilon_r$ in $c^2k^2 = \varepsilon_r\omega^2$,
+The displacement is at every instant opposite to the force, as for any free body shaken harmonically; hence the minus sign. The constant $\omega_p$, in $\mathrm{rad/s}$, is the **plasma frequency**. Inserting $\varepsilon_r$ in $c^2k^2 = \varepsilon_r\omega^2$,
 
 $$
 \omega^2 = \omega_p^2 + c^2k^2
@@ -136,7 +136,7 @@ $$
 
 The integral, the number of electrons per unit area along the line of sight, is the **dispersion measure**. Astronomers quote it in $\mathrm{pc/cm^3}$, with $1\unit{pc/cm^3} = 3.086\times10^{22}\unit{m^{-2}}$. For a value of 50 the delay is $1.30\unit{s}$ at $400\unit{MHz}$ and $0.11\unit{s}$ at $1.4\unit{GHz}$. The low frequency arrives $1.19\unit{s}$ after the high one. Measuring this lag counts the electrons and, given an estimate of their density, gives a distance.
 
-**A pulse in a fibre.** For silica fibre at $1.55\unit{\mu m}$ a representative value is $|k''| = 28\unit{ps^2/km}$. After $1\unit{km}$ a pulse with $\tau_0 = 10\unit{ps}$ grows only to $10.4\unit{ps}$. One with $\tau_0 = 1\unit{ps}$ grows to $28\unit{ps}$.
+**A pulse in glass.** For fused silica at $1.55\unit{\mu m}$, $|k''| = 28\unit{ps^2/km}$. (In a fibre the shape of the core changes this value.) After $1\unit{km}$ a pulse with $\tau_0 = 10\unit{ps}$ grows only to $10.4\unit{ps}$. One with $\tau_0 = 1\unit{ps}$ grows to $28\unit{ps}$.
 
 ## Checks
 

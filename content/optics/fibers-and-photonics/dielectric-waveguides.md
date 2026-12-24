@@ -102,7 +102,7 @@ $$
 P(L) = P(0)\,10^{-\alpha L/10} \qquad (\alpha\text{ in }\mathrm{dB/km},\ L\text{ in }\mathrm{km}) .
 $$
 
-At $20\unit{dB/km}$ one part in 100 is left after a kilometre. Charles Kao and George Hockham argued in 1965 that glass could do better than this if it were purified, and that fibers would then be practical. A group at Corning reached $17\unit{dB/km}$ in 1970. Today's best commercial fibers have about $0.15\unit{dB/km}$ near $1550\unit{nm}$.
+At $20\unit{dB/km}$ one part in 100 is left after a kilometre. Charles Kao and George Hockham argued in the mid-1960s that glass could do better than this if it were purified, and that fibers would then be practical. A group at Corning reached $17\unit{dB/km}$ in 1970. Today's best commercial fibers have about $0.15\unit{dB/km}$ near $1550\unit{nm}$.
 
 What remains is mostly **Rayleigh scattering** by the disorder frozen into the glass, which decreases as $\lambda^{-4}$. It is 11 times weaker at $1550\unit{nm}$ than at $850\unit{nm}$. Beyond about $1600\unit{nm}$ the vibrations of the glass begin to absorb. The minimum lies in between, and this is why telecommunications use infrared light.
 
@@ -110,7 +110,7 @@ What remains is mostly **Rayleigh scattering** by the disorder frozen into the g
 
 A short pulse becomes longer as it travels, and pulses that overlap cannot be told apart.
 
-**Between modes.** With many modes, think of rays. The straightest travels the length $L$ at speed $c/n_1$. The steepest guided ray travels $L/\sin\theta_c = Ln_1/n_2$. The difference in arrival time is
+**Between modes.** With many modes and a uniform core, think of rays. The straightest travels the length $L$ at speed $c/n_1$. The steepest guided ray travels $L/\sin\theta_c = Ln_1/n_2$. The difference in arrival time is
 
 $$
 \Delta t = \frac{n_1L}{c}\left(\frac{n_1}{n_2}-1\right) = \frac{n_1L}c\,\frac{n_1-n_2}{n_2} .

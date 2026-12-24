@@ -3,7 +3,7 @@
 Left: for two protons at 15 million K, the Boltzmann factor exp(-E/kT), the tunnelling factor
 exp(-b/sqrt(E)) and their product, the Gamow peak; each curve is scaled to its own maximum in the plot.
 Right: power per unit mass and density from the pp chain and from the CNO cycle, for a gas with 70 per
-cent of hydrogen and 1.4 per cent of nitrogen-14 by mass (all the C, N and O of the cycle), from
+cent of hydrogen and 1 per cent of nitrogen-14 by mass (all the C, N and O of the cycle), from
 numerical integrals of the reaction rates with S(0) = 4.01e-22 keV b (p + p) and 1.66 keV b (p + N-14),
 26.2 and 25.0 MeV per helium nucleus, no electron screening.
 Used by content/astrophysics/stars/stellar-nucleosynthesis.md.
@@ -37,7 +37,7 @@ def pp(t, x=0.70):
     return n * n / 2 * rate(1, 1.0073, 4.01e-22, t) * 13.1 * 1e3 * KEV
 
 
-def cno(t, x=0.70, z=0.014):
+def cno(t, x=0.70, z=0.010):
     return x / (1.00783 * atomic_mass) * z / (14.003 * atomic_mass) * rate(7, 14.003, 1.66, t) * 25.0 * 1e3 * KEV
 
 

@@ -119,7 +119,7 @@ $$
 M = 2.2\times9.27\times10^{-24}\times8.49\times10^{28}\unit{A/m} = 1.7\times10^6\unit{A/m}
 $$
 
-and $\mu_0M = 2.2\unit T$. This limit is the *saturation magnetization*. No arrangement of iron alone can contribute more than this to the field.
+and $\mu_0M = 2.2\unit T$. This limit is the *saturation magnetization*. Inside a long bar magnetized along its axis, this is the most that the iron can contribute to the field.
 
 **A bar magnet.** Take a cylinder of length $L = 5.0\unit{cm}$ and radius $R = 1.0\unit{cm}$ with uniform $M = 1.0\times10^6\unit{A/m}$, of the order found in strong permanent magnets. The bound current round its side is $ML = 5.0\times10^4\unit A$: a coil of a thousand turns would need $50\unit A$. Adding the fields of the rings of current, the field on the axis at distance $z$ from the centre is
 
@@ -140,7 +140,7 @@ This gives $1.17\unit T$ at the centre, close to $\mu_0M = 1.26\unit T$, and $0.
 - **Assuming that uniform $\vec M$ means no field.** The volume current vanishes, but the surface current does not.
 - **Taking $\vec B = \mu_0\vec M$ for any magnet.** That is the limit of a long bar.
 - **Assuming $\vec M$ is proportional to the field.** Many materials behave so in weak fields. A permanent magnet does not.
-- **Taking the loops literally.** Much of the moment of iron comes from electron spin, which is not a circulating charge. The averaged field outside and inside is still the one given by the bound currents.
+- **Taking the loops literally.** Most of the moment of iron comes from electron spin, which is not a circulating charge. The averaged field outside and inside is still the one given by the bound currents.
 
 The description is an average over many atoms. Between one atom and the next the true field varies strongly, and $\vec B$ here means its smooth part. The bar and the sphere were given a perfectly uniform $\vec M$; in real magnets it varies, especially near the edges.
 

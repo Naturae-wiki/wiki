@@ -118,7 +118,7 @@ Hence the name. The complications go into $\vec A$. Where there are no charges a
 
 **Does $\phi$ travel faster than light?** Move a charge here, and in the Coulomb gauge $\phi$ changes at once on the Moon. But $\phi$ is not observable. The term $-\partial\vec A/\partial t$ changes at once as well, and cancels the effect in $\vec E$ until a light signal could have arrived. The figure shows this for a dipole that is switched on.
 
-![A dipole is switched on at time zero and observed on its axis at distance r. Top: the scalar potential reacts at once in the Coulomb gauge (dashed), and after the delay r/c in the Lorenz gauge (solid). Bottom: in the Coulomb gauge the two parts of the electric field (dashed and dotted) also start at once, but they cancel, and their sum (solid) stays zero until r/c. Fields and potentials are in units of their static values for the final dipole, except that the static field is 2 units](../../../figures/electromagnetism/maxwells-equations/potentials-of-switched-dipole.svg)
+![A dipole is switched on at time zero and observed on its axis at distance r. Top: the scalar potential reacts at once in the Coulomb gauge (dashed), and after the delay r/c in the Lorenz gauge (solid). Bottom: in the Coulomb gauge the two parts of the electric field (dashed and dotted) also start at once, but they cancel, and their sum (solid) stays zero until r/c. The potential is in units of its final static value, and the field in units of that value divided by r, so the final static field is 2](../../../figures/electromagnetism/maxwells-equations/potentials-of-switched-dipole.svg)
 
 ## Worked example: one uniform field, many potentials
 
@@ -145,7 +145,7 @@ For green light of $500\unit{nm}$, $\omega = 3.77\times10^{15}\unit{rad/s}$. Wit
 ## Checks
 
 - **Dimensions.** $\partial A/\partial t$ has units $\mathrm{T\,m/s} = \mathrm{V/m}$. In the Lorenz condition $\nabla\cdot\vec A$ is in $\mathrm T$, and $\phi/(c^2t)$ in $\mathrm{V\,s/m^2} = \mathrm T$.
-- **Static limit.** Without time dependence the two gauges coincide, and the equations become the two Poisson equations of electrostatics and magnetostatics.
+- **Static limit.** If neither the sources nor the potentials depend on time, the two gauges coincide, and the equations become the two Poisson equations of electrostatics and magnetostatics.
 - **Slow changes.** In the Lorenz gauge $\ddot\phi/c^2$ is smaller than $\nabla^2\phi$ by about $(L/cT)^2$, with $L$ the size of the system and $T$ the time scale. At $50\unit{Hz}$ over a few metres it is utterly negligible, which is why circuits can use $\phi$ as in statics.
 
 ## Common mistakes and limits

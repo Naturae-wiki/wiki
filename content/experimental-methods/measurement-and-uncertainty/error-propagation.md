@@ -44,7 +44,7 @@ $$
 u_q^2 = f_x^2u_x^2 + f_y^2u_y^2 + 2f_xf_y\,u_{xy} .
 $$
 
-If the errors are independent, $\delta x$ is as often positive as negative whatever the value of $\delta y$, so $u_{xy}=0$ and the formula of the previous section follows. More inputs add more squares and one covariance term for every pair.
+If the errors are independent, $\delta x$ averages to zero whatever the value of $\delta y$, so $u_{xy}=0$ and the formula of the previous section follows. More inputs add more squares and one covariance term for every pair.
 
 The derivation used only the averages of squares and products. It does not need Gaussian errors, only a function that is close to its tangent over the range of the errors.
 

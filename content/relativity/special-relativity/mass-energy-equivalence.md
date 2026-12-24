@@ -10,7 +10,7 @@ references:
     author: Wikipedia contributors
     url: https://en.wikipedia.org/wiki/Tests_of_relativistic_energy_and_momentum
     license: CC-BY-SA-4.0
-    note: Checked Oliphant et al. (1933, protons on lithium-7, agreement within 0.5 per cent), the 2005 test with sulfur and silicon nuclei (4 parts in 10 million) and Einstein's suggestion of radium.
+    note: Checked Oliphant et al. (1933 and 1935, protons on lithium-7, within 0.5 per cent), the 2005 test with sulfur and silicon nuclei (4 parts in 10 million) and Einstein's suggestion of radium.
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -38,7 +38,7 @@ $$
 E^2 = (mc^2)^2 + (pc)^2 .
 $$
 
-So $m$ is the invariant norm of the four-momentum, $m^2c^2 = P\cdot P$ (signature $+,-,-,-$), and the same number in every frame.
+So $m$ is fixed by the invariant squared norm of the four-momentum, $m^2c^2 = P\cdot P$ (signature $+,-,-,-$), and the same number in every frame.
 
 ## Why mass must include energy: Einstein's argument
 
@@ -98,7 +98,7 @@ $$
 \Delta m = (1.007825 + 7.016003 - 2\times4.002603)\unit{u} = 0.018622\unit{u}.
 $$
 
-The helium nuclei should share $0.018622\times931.494\unit{MeV} = 17.3\unit{MeV}$ of extra kinetic energy, $0.23\,\%$ of the initial mass. Oliphant and collaborators measured this reaction in 1933 and found agreement within $0.5\,\%$.
+The helium nuclei should share $0.018622\times931.494\unit{MeV} = 17.3\unit{MeV}$ of extra kinetic energy, $0.23\,\%$ of the initial mass. Measurements by Oliphant and collaborators, published in 1933 and 1935, agreed with the mass difference within $0.5\,\%$.
 
 **The Sun.** It radiates $3.83\times10^{26}\unit{W}$, so its mass falls by $3.83\times10^{26}/c^2 = 4.3\times10^9\unit{kg}$ every second. Over its $4.6$ billion years, at a constant rate, that makes about $0.03\,\%$ of its mass.
 

@@ -48,7 +48,7 @@ $$
 (1-x)\,\sigma\frac{S}{4\pi r^2} = x^2n\,\alpha_B .
 $$
 
-Take $Q = 10^{49}\unit{s^{-1}}$ and $n = 100\unit{cm^{-3}} = 10^8\unit{m^{-3}}$, for which $R_\text S = 3.15\unit{pc}$. Halfway out, about seven eighths of the photons are left. With $\sigma = 2.5\times10^{-22}\unit{m^2}$, appropriate to photons of $18.6\unit{eV}$, the neutral fraction is $1-x\approx3.6\times10^{-4}$. The assumption is safe.
+Take $Q = 10^{49}\unit{s^{-1}}$ and $n = 100\unit{cm^{-3}} = 10^8\unit{m^{-3}}$, for which $R_\text S = 3.15\unit{pc}$. Halfway out, about seven eighths of the photons are left. With $\sigma = 2.5\times10^{-22}\unit{m^2}$, appropriate to photons of $18.6\unit{eV}$, the neutral fraction is $1-x\approx3.5\times10^{-4}$. The assumption is safe.
 
 **Is the edge really sharp?** In neutral gas a photon travels a mean free path $1/n\sigma = 1.3\times10^{-3}\unit{pc}$, some 2400 times less than $R_\text S$. The transition cannot be much thicker than a few times this. The figure shows the full numerical solution: the neutral fraction stays tiny and then jumps to 1 within about 1 percent of the radius.
 

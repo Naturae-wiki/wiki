@@ -128,4 +128,4 @@ For a *circular* wave the mean square of the field along any rod is half the tot
 
 ## Connections
 
-The page develops the free choice of $\vec E_0$ left open by [plane waves](plane-waves.md). Filters, Malus's law and glare are treated in [polarization of light](../../optics/wave-optics/polarization-of-light.md). At the surface of a medium the components parallel and perpendicular to the plane of incidence are reflected differently, the subject of the *Fresnel equations*, so reflection changes the state. In quantum theory the two circular states correspond to the two spin states of the photon.
+The page develops the free choice of $\vec E_0$ left open by [plane waves](plane-waves.md). Filters, Malus's law and glare are treated in [polarization of light](../../optics/wave-optics/polarization-of-light.md). At the surface of a medium the components parallel and perpendicular to the plane of incidence are reflected differently, the subject of the *Fresnel equations*, so reflection changes the state. In quantum theory the two circular states correspond to the two helicity states of the photon, with its spin along or against the direction of travel.

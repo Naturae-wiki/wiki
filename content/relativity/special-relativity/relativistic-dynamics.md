@@ -74,7 +74,7 @@ $$
 
 If $\sum p'_x$ and $\sum p_x$ both keep their values through the collision, so must $\sum E$, with $E = \gamma_umc^2$. Conservation of momentum in all frames is impossible without conservation of the fourth component. We still have to show that this component deserves the name of energy.
 
-**Power.** The norm of the four-velocity is $c^2$, so $P\cdot P = m^2c^2$, that is
+**Power.** The squared norm of the four-velocity is $c^2$, so $P\cdot P = m^2c^2$, that is
 
 $$
 E^2 = (pc)^2 + (mc^2)^2 .

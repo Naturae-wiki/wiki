@@ -54,7 +54,7 @@ $$
 
 The transverse components do not change, and rotations preserve $A^0$, $B^0$ and $\vec A\cdot\vec B$. A boost in any direction can be built from rotations and a boost along $x$, so the result is general.
 
-The **squared norm** $A\cdot A$, also written $A^2$, may have either sign. $A$ is **timelike** if it is positive, **spacelike** if negative, **lightlike** (or null) if zero without $A$ being zero. For the displacement, $\Delta X\cdot\Delta X = c^2\Delta t^2 - |\Delta\vec r|^2 = s^2$, the interval.
+The **squared norm** $A\cdot A$ may have either sign. $A$ is **timelike** if it is positive, **spacelike** if negative, **lightlike** (or null) if zero without $A$ being zero. For the displacement, $\Delta X\cdot\Delta X = c^2\Delta t^2 - |\Delta\vec r|^2 = s^2$, the interval.
 
 ## Four-velocity
 
@@ -70,7 +70,7 @@ $$
 U = \frac{\dd X}{\dd\tau} = \gamma_u\,\frac{\dd}{\dd t}(ct, \vec r) = \gamma_u\,(c, \vec u),
 $$
 
-in metres per second. Its norm is always the same:
+in metres per second. Its squared norm is always the same:
 
 $$
 U\cdot U = \gamma_u^2\,(c^2 - u^2) = c^2 .

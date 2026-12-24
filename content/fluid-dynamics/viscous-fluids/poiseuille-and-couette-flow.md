@@ -16,7 +16,7 @@ generated_by: claude-opus-5-6
 reviews: []
 ---
 
-Water in a straight horizontal pipe moves at constant speed, and yet a pump must keep pushing it. The push does not accelerate the water. It is spent, entirely, against the friction of the water on itself and on the wall. A second simple case has no pump: a layer of oil between two flat surfaces, one of which slides over the other and drags the oil along. These two flows, named after Poiseuille and Couette, are among the few for which the equations of a viscous fluid can be solved exactly with elementary mathematics. They explain why thin tubes are so hard to push fluid through, how viscosity is measured, and how a film of oil carries a load of sliding metal.
+Water in a straight horizontal pipe moves at constant speed, and yet a pump must keep pushing it. The push does not accelerate the water. It is spent, entirely, against the friction of the water on itself and on the wall. A second simple case has no pump: a layer of oil between two flat surfaces, one of which slides over the other and drags the oil along. These two flows, named after Poiseuille and Couette, are among the few for which the equations of a viscous fluid can be solved exactly with elementary mathematics. They explain why thin tubes are so hard to push fluid through, how viscosity is measured, and how much heat a film of oil produces between sliding surfaces.
 
 ## The idea in words
 
@@ -107,7 +107,7 @@ $$
 
 The mean speed is $0.20\unit{m/s}$, and $0.39\unit{m/s}$ on the axis. An error of 1 per cent in the radius becomes one of 4 per cent in $\eta$. For this reason such instruments are usually calibrated with a liquid of known viscosity.
 
-**An oiled bearing.** A shaft of radius $25\unit{mm}$ turns at 50 revolutions per second in a sleeve $40\unit{mm}$ long, separated from it by $50\unit{\mu m}$ of oil with $\eta = 0.030\unit{Pa\,s}$. The gap is so thin compared with the radius that we may treat it as flat, and we take the shaft as centred. The surface moves at $U = 2\pi\times50\times0.025 = 7.85\unit{m/s}$. The stress is $\eta U/h = 4.7\unit{kPa}$, and acts on the area $2\pi\times0.025\times0.040 = 6.28\times10^{-3}\unit{m^2}$. The friction force is $30\unit{N}$, and the power turned into heat is $FU = 233\unit{W}$. Real bearings need cooling, and the oil becomes thinner as it warms.
+**An oiled bearing.** A shaft of radius $25\unit{mm}$ turns at 50 revolutions per second in a sleeve $40\unit{mm}$ long, separated from it by $50\unit{\mu m}$ of oil with $\eta = 0.030\unit{Pa\,s}$. The gap is so thin compared with the radius that we may treat it as flat, and we take the shaft as centred, which is a fair picture only if its load is small. The surface moves at $U = 2\pi\times50\times0.025 = 7.85\unit{m/s}$. The stress is $\eta U/h = 4.7\unit{kPa}$, and acts on the area $2\pi\times0.025\times0.040 = 6.28\times10^{-3}\unit{m^2}$. The friction force is $30\unit{N}$, and the power turned into heat is $FU = 233\unit{W}$. Real bearings need cooling, and the oil becomes thinner as it warms.
 
 ## Checks
 
@@ -119,7 +119,7 @@ The mean speed is $0.20\unit{m/s}$, and $0.39\unit{m/s}$ on the axis. An error o
 ## Common mistakes and limits
 
 - **Applying Bernoulli's equation along a long thin pipe.** The section is constant and so is the speed, but the pressure falls. Mechanical energy is not conserved here.
-- **Forgetting that the flow must be laminar.** The solution exists at any speed, but it is not always stable. In ordinary pipes, when $2\rho v_\text{m}R/\eta$ (the *Reynolds number*) exceeds roughly 2000, the flow usually becomes turbulent. The pressure drop is then larger than the law says. In the capillary above the number is 98.
+- **Forgetting that the flow must be laminar.** The solution exists at any speed, but it is not always stable. In ordinary pipes, when $2\rho v_\text{m}R/\eta$ (the *Reynolds number*) exceeds roughly 2000, the flow usually becomes turbulent. The pressure drop is then larger than the law says. In the capillary above the number is about 97.
 - **Using the law near the entrance or in short tubes.** Fluid enters with a nearly flat profile and needs some length to reach the parabola. Part of the pressure also goes into kinetic energy. The law requires $L/R$ to be much larger than $\mathrm{Re}/48$. In the capillary $L/R = 800$, against $2$.
 - **Taking the axial speed for the mean.** The ratio is 2 in a pipe and $\tfrac32$ between fixed plates.
 - **Using it for any fluid.** It assumes a constant viscosity, and a density that does not change along the pipe. For a gas with a large pressure drop it must be applied piece by piece. Fluids such as paint, whose viscosity depends on the rate of shear, have other profiles.

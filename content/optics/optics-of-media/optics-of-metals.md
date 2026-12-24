@@ -96,7 +96,7 @@ $$
 1 - R \approx \frac{4n}{1+\kappa^2} = \frac{2\varepsilon''}{\kappa}\,\frac{\omega^2}{\omega_p^2} = \frac{2\Gamma}{\kappa\omega} = \frac{2\Gamma}{\sqrt{\omega_p^2-\omega^2}} .
 $$
 
-Well below $\omega_p$, the absorption is $2\Gamma/\omega_p$.
+Well below $\omega_p$, but still above $\Gamma$, the absorption is $2\Gamma/\omega_p$.
 
 **3. High frequency, $\omega > \omega_p$.** The permittivity is positive, $n = \sqrt{1-\omega_p^2/\omega^2} < 1$, and light propagates. At $1.3\,\omega_p$, $n = 0.64$ and $R = 4.9\%$, about that of a glass surface.
 
@@ -111,13 +111,13 @@ Copper has $N = 8.47\times10^{28}\unit{m^{-3}}$, one electron per atom, and $\si
 
 **Far infrared.** At $\lambda = 1\unit{mm}$ the Hagen-Rubens relation gives $1 - R = 0.15\%$, as does the full formula.
 
-**A carbon dioxide laser, $\lambda = 10.6\unit{\mu m}$.** Here $\omega = 4.4\,\Gamma$. The full formula gives $\varepsilon = -8120 + 1830i$, $\tilde n = 10.1 + 90.7i$ and $1 - R = 0.48\%$. The estimate $2\Gamma/\omega_p = 0.49\%$ is good, while Hagen-Rubens, used outside its range, would say $1.5\%$. The field penetrates $19\unit{nm}$, a five-hundredth of a wavelength.
+**A carbon dioxide laser, $\lambda = 10.6\unit{\mu m}$.** Here $\omega = 4.4\,\Gamma$. The full formula gives $\varepsilon = -8120 + 1830i$, $\tilde n = 10.1 + 90.7i$ and $1 - R = 0.48\%$. The estimate $2\Gamma/\omega_p = 0.49\%$ is good, while Hagen-Rubens, used outside its range, would say $1.5\%$. The field penetrates $19\unit{nm}$, less than a five-hundredth of a wavelength.
 
 ## Colour: the bound electrons return
 
 The free-electron model predicts that copper reflects all visible light equally, like silver. It is red. What is missing are the electrons of the filled inner bands. Photons above a threshold energy can lift them into empty states: these are **interband transitions**, and they contribute to $\varepsilon$ like the resonances of the Lorentz model. In copper and gold the threshold is in the visible, near $2\unit{eV}$ and $2.5\unit{eV}$; in silver in the ultraviolet, near $4\unit{eV}$.
 
-They have two effects. *Above* the threshold they absorb. Gold has roughly $\tilde n = 0.17 + 3.1i$ at $650\unit{nm}$ and $1.0 + 1.9i$ at $500\unit{nm}$. The formula for $R$ gives $94\%$ and $47\%$: red and yellow come back, blue is half absorbed. *Below* it they add a nearly constant positive background $\varepsilon_b$:
+They have two effects. *Above* the threshold they absorb. Gold has roughly $\tilde n = 0.17 + 3.1i$ at $650\unit{nm}$ and $1.0 + 1.9i$ at $500\unit{nm}$. The formula for $R$ gives roughly $95\%$ and $50\%$: red and yellow come back, while about half of the blue-green is absorbed. *Below* it they add a nearly constant positive background $\varepsilon_b$:
 
 $$
 \varepsilon(\omega) \approx \varepsilon_b - \frac{\omega_p^2}{\omega^2+i\Gamma\omega} ,

@@ -82,7 +82,7 @@ $$
 D' = \frac{D}{|\mathcal M|} ,
 $$
 
-by similar triangles with their common vertex at the focus. All bundles, from every direction, cross in the image of the objective made by the eyepiece, the **exit pupil**. By the lens equation with $s = f_\text{ob}+f_\text{e}$, it lies $f_\text{e}(1 + f_\text{e}/f_\text{ob})$ behind the eyepiece. The pupil of the eye must be there to see the whole field.
+by similar triangles with their common vertex at the focus. All bundles, from every direction, cross in the image of the objective made by the eyepiece, the **exit pupil**. By the lens equation with $s = f_\text{ob}+f_\text{e}$, it lies $f_\text{e}(1 + f_\text{e}/f_\text{ob})$ behind the eyepiece. The pupil of the eye must be there to see the whole field. With a diverging eyepiece the exit pupil is virtual and lies inside the tube, where the eye cannot go, so the field of a Galilean telescope is narrow.
 
 **Brightness.** If $D'$ is larger than the pupil of the eye (about $7\unit{mm}$ at most in the dark), light is wasted. If it is equal or smaller, the light collected from an extended object grows as $D^2$ and is spread over a retinal image larger in area by $\mathcal M^2$. So the brightness of the image is reduced by $(D'/d_\text{eye})^2 \le 1$ compared with the bare eye, where $d_\text{eye}$ is the diameter of its pupil. No telescope makes the Moon's *surface* look brighter. Stars are different: their image remains a point, so they gain by the whole ratio of areas $(D/d_\text{eye})^2$ if $D' \le d_\text{eye}$.
 
@@ -90,7 +90,7 @@ by similar triangles with their common vertex at the focus. All bundles, from ev
 
 A distant object of angular size $\theta_0$ has an image of size $f\theta_0$. A long focal length gives a large image, and a small part of the scene on a given sensor.
 
-**Exposure.** Let a small patch of the scene, of area $a$, at distance $s \gg f$, emit towards the lens the radiance $L$, in $\mathrm{W/(m^2\,sr)}$. The lens, of diameter $D$, subtends the solid angle $\pi D^2/(4s^2)$ and collects the power $La\,\pi D^2/(4s^2)$. The image has area $a(f/s)^2$. Neglecting losses, the power per unit area on the sensor is
+**Exposure.** Let a small patch of the scene, of area $a$, at distance $s \gg f$, lie near the axis, face the lens and emit towards it the radiance $L$, in $\mathrm{W/(m^2\,sr)}$. The lens, of diameter $D$, subtends the solid angle $\pi D^2/(4s^2)$ and collects the power $La\,\pi D^2/(4s^2)$. The image has area $a(f/s)^2$. Neglecting losses, the power per unit area on the sensor is
 
 $$
 E = \frac{\pi L}{4}\left(\frac Df\right)^2 = \frac{\pi L}{4N^2}, \qquad N = \frac fD .

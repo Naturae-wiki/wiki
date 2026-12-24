@@ -99,7 +99,7 @@ $$
 m - M = 5\log_{10}\frac{d_L}{10\unit{pc}} .
 $$
 
-![(a) Luminosity, comoving, light-travel and angular diameter distance against redshift, for a flat universe with 31% matter and 69% vacuum energy. All start with the same slope and separate as z grows. The angular diameter distance reaches a maximum and then falls. (b) Angle covered by a galaxy 30 kiloparsecs across. In a space that does not expand (dashed) it would keep shrinking with distance. In the expanding universe (solid) it is smallest at z = 1.6, and more distant galaxies look larger.](../../../figures/cosmology/homogeneous-universe/distances-against-redshift.svg)
+![(a) Luminosity, comoving, light-travel and angular diameter distance against redshift, for a flat universe with 31% matter and 69% vacuum energy. All start with the same slope and separate as z grows. The angular diameter distance reaches a maximum and then falls. (b) Angle covered by a galaxy 30 kiloparsecs across. At the same comoving distance in a space that does not expand (dashed) it would keep shrinking. In the expanding universe (solid) it is smallest at z = 1.6, and more distant galaxies look larger.](../../../figures/cosmology/homogeneous-universe/distances-against-redshift.svg)
 
 ## Why distant objects can look larger
 

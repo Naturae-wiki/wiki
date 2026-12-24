@@ -98,7 +98,7 @@ $$
 \vec v_p = -\frac{m}{qB^2}\left(\frac{\dot{\vec E}\times\vec B}{B^2}\right)\times\vec B = \frac{m}{qB^2}\,\frac{\dd\vec E_\perp}{\dd t} ,
 $$
 
-the **polarization drift**. It points along the change of the electric field and is much larger for ions, because it is proportional to the mass. It carries most of the current in low-frequency waves across the field.
+the **polarization drift**. It points along the change of the electric field and is much larger for ions, because it is proportional to the mass. Because ions and electrons move by different amounts, it is a current, important in low-frequency waves.
 
 ## Worked example: why a simple torus leaks
 

@@ -65,7 +65,7 @@ $$
 f_c = \frac{D}{2\lambda s'} ,
 $$
 
-and zero beyond. A coherent system passes everything perfectly, then nothing. The reason is geometrical. A grating of frequency $f$ sends light at an angle $\sin\theta = \lambda f$, and this light either enters the pupil or misses it.
+and zero beyond. A coherent system passes everything perfectly, then nothing. The reason is geometrical. Stripes of frequency $f$ in the image are made by light that crosses the pupil at the height $\lambda s'f$ from the axis. If the pupil does not reach that far, the light is stopped and the stripes are missing.
 
 ## Incoherent light: the intensity adds
 
@@ -127,7 +127,7 @@ For $w > \tfrac12$ this becomes negative at some frequencies. A negative OTF is 
 
 **A camera lens at $f/8$.** For a distant scene $s'/D \approx 8$. At $\lambda = 550\unit{nm}$, $f_\text{max} = 1/(550\times10^{-6}\times8) = 227$ cycles per millimetre. The perfect lens transmits $72\%$ of the contrast at $50$ cycles/mm, $46\%$ at $100$ and $23\%$ at $150$.
 
-**Adding the sensor.** A square pixel of width $p$ averages the intensity over its width: another convolution, with transfer function $\sin(\pi pf)/(\pi pf)$. For $p = 4.0\unit{\mu m}$ it is $0.76$ at $100$ cycles/mm. The two processes follow one another, both linear in intensity, so the functions *multiply*: $0.46\times0.76 = 0.35$. The pixels sample 250 times per millimetre and can represent at most $125$ cycles/mm without error, where the combined contrast is $0.21$.
+**Adding the sensor.** A square pixel of width $p$ averages the intensity over its width: another convolution, with transfer function $\sin(\pi pf)/(\pi pf)$. For $p = 4.0\unit{\mu m}$ it is $0.76$ at $100$ cycles/mm. The two processes follow one another, both linear in intensity, so the functions *multiply*: $0.46\times0.76 = 0.35$. If the pixels touch one another, they sample 250 times per millimetre and can represent at most $125$ cycles/mm without error, where the combined contrast is $0.21$.
 
 **A small focusing error.** Moving the sensor by $\delta z$ from the focus gives at the edge of the pupil the error $\delta z\,D^2/(8s'^2)$. At $f/8$ one wavelength corresponds to $\delta z = 8\times64\times0.55\unit{\mu m} = 0.28\unit{mm}$. The curve in the figure shows the damage: at $0.3f_\text{max}$, $68$ cycles/mm, the contrast goes from $0.62$ to $-0.07$.
 

@@ -10,7 +10,7 @@ references:
     author: "Wikipedia contributors"
     url: "https://en.wikipedia.org/wiki/Speed_of_sound"
     license: "CC-BY-SA-4.0"
-    note: "Checked the speeds in air (0 and 20 C) and water, Newton's 1687 value and its 15 per cent error, Laplace's heat capacity ratio, and the independence of pressure at fixed temperature."
+    note: "Checked the speeds in air (0 and 20 C) and water, Newton's value and that it is too low, Laplace's heat capacity ratio, and the independence of pressure at fixed temperature."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -72,7 +72,7 @@ where $R = 8.314\unit{J/(mol\,K)}$, $T$ is the absolute temperature and $M$ the 
 
 For a liquid one uses the measured adiabatic **bulk modulus** $K_s = \rho_0(\partial p/\partial\rho)_s$, and $c = \sqrt{K_s/\rho_0}$. In water at $20\,^\circ\mathrm{C}$ the speed is about $1481\unit{m/s}$. Water is some 800 times denser than air, but its stiffness is about fifteen thousand times greater.
 
-**Newton's value and Laplace's correction.** In the *Principia* of 1687 Newton in effect took the compression to be at constant temperature. Then $p \propto \rho$, the factor $\gamma$ is missing, and the speed is smaller by $1/\sqrt{1.40} = 0.845$. He found $298\unit{m/s}$, about 15 per cent too low. Laplace explained the difference: air that is compressed quickly warms up, and is therefore stiffer.
+**Newton's value and Laplace's correction.** In the *Principia* Newton in effect took the compression to be at constant temperature. Then $p \propto \rho$, the factor $\gamma$ is missing, and the speed is smaller by $1/\sqrt{1.40} = 0.845$. He found about $298\unit{m/s}$, well below the measured speed. Laplace explained the difference: air that is compressed quickly warms up, and is therefore stiffer.
 
 **Is there really no time for heat to flow?** Heat spreads over a distance of about $\sqrt{D/f}$ in one period, where $f$ is the frequency and $D \approx 2\times10^{-5}\unit{m^2/s}$ is the thermal diffusivity of air. It would have to cross half a wavelength, of order $c/f$. At $1\unit{kHz}$ the two lengths are $0.14\unit{mm}$ and $0.34\unit{m}$. The process is adiabatic if $\sqrt{D/f} \ll c/f$, that is
 
@@ -102,7 +102,7 @@ $$
 \frac{\partial}{\partial t}\left(\frac{\rho_0v^2}{2} + \frac{p'^2}{2\rho_0c^2}\right) + \nabla\cdot(p'\vec v) = 0,
 $$
 
-because $p'\,\nabla\cdot\vec v + \vec v\cdot\nabla p' = \nabla\cdot(p'\vec v)$. This has the form of a conservation law. The bracket is the energy per unit volume, kinetic plus elastic, and $p'\vec v$ is the energy crossing a unit area per second. In a plane wave its time average, the **intensity**, is
+because $p'\,\nabla\cdot\vec v + \vec v\cdot\nabla p' = \nabla\cdot(p'\vec v)$. This has the form of a conservation law. The bracket is the energy per unit volume, kinetic plus elastic, and $p'\vec v$ is the energy crossing a unit area per second. In a travelling plane wave its time average, the **intensity**, is
 
 $$
 I = \frac{\langle p'^2\rangle}{\rho_0c} ,
@@ -130,7 +130,7 @@ The ratio $v/c$ is the **Mach number**. At $0.3$ the density changes by about $4
 
 ## Common mistakes and limits
 
-- **Confusing the speed of sound with that of the air.** Sound is not a wind. On average the air stays where it is.
+- **Confusing the speed of sound with that of the air.** Sound is not a wind. In a periodic sound each bit of air swings about a fixed place.
 - **Saying that sound is faster in water because water is denser.** Density alone would make it slower.
 - **Thinking that sound speeds up at high pressure.** In an ideal gas only temperature, $\gamma$ and $M$ count. In the atmosphere sound is slower at the height where airliners fly because the air there is colder.
 - **Using the linear theory for strong waves.** Where the gas is compressed it is warmer, and it also moves forwards. For an ideal gas the crests travel at $c + \tfrac12(\gamma + 1)v$, faster than the troughs. They catch up, the front steepens, and a *shock wave* can form. In weak sounds, friction and heat conduction usually win first.

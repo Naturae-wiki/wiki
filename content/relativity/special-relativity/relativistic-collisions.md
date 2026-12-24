@@ -37,7 +37,7 @@ $$
 
 ## Invariant mass and the centre-of-momentum frame
 
-Let $P = (E/c, \vec p)$ be the *total* four-momentum. Its norm defines the **invariant mass** $M$ of the system:
+Let $P = (E/c, \vec p)$ be the *total* four-momentum. Its squared norm defines the **invariant mass** $M$ of the system:
 
 $$
 M^2c^4 = E^2 - (pc)^2 .

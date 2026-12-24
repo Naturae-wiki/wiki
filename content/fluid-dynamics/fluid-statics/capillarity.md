@@ -76,7 +76,7 @@ $$
 E(x) = \tfrac12\pi r^2\rho g\,x^2 - 2\pi r\gamma\cos\theta\,x .
 $$
 
-Its minimum, $\pi r^2\rho g\,x = 2\pi r\gamma\cos\theta$, is Jurin's height once more. At $x = h$ the first term is exactly *half* the second. So only half of the energy released by wetting is stored as height. The other half is turned into heat by viscous friction as the liquid rises, whatever the viscosity is.
+Its minimum, $\pi r^2\rho g\,x = 2\pi r\gamma\cos\theta$, is Jurin's height once more. At $x = h$ the first term is exactly *half* the second. So only half of the energy released by wetting is stored as height. The other half is turned into heat by viscous friction, whatever the viscosity is. If the viscosity is low, the column can overshoot and swing about $h$ before it settles.
 
 ## Worked examples
 

@@ -49,7 +49,7 @@ For a fixed radius this is a straight line of slope 4 in $\log T_\text{eff}$, wh
 
 ## What lives where
 
-**Main sequence.** The diagonal band from hot and bright to cool and faint. These stars fuse hydrogen to helium in their cores. The band crosses only about two of the radius lines: from red dwarfs of $0.1\,R_\odot$ to stars of about $10\,R_\odot$.
+**Main sequence.** The diagonal band from hot and bright to cool and faint. These stars fuse hydrogen to helium in their cores. Along the whole band the radius changes only by a factor of about 100, from red dwarfs of $0.1\,R_\odot$ to stars of about $10\,R_\odot$, while the luminosity changes by a factor of about $10^9$.
 
 **Giants and supergiants.** Above and to the right: large, luminous, mostly cool. Their hydrogen core is used up and they burn hydrogen in a shell around it, or heavier fuels further in.
 

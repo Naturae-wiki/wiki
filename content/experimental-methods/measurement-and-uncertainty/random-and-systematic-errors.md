@@ -110,7 +110,7 @@ $$
 
 **Reaction time.** Delays at the start and at the stop mostly cancel, but one may be habitually longer. Suppose tests with a second observer limit the difference to about $0.03\unit{s}$. This is a bias of unknown sign: it gives an uncertainty, not a correction.
 
-**Result.** The systematic part is $u_\text{sys} = \sqrt{0.006^2 + 0.03^2}\unit{s} = 0.031\unit{s}$, and in total
+**Result.** The systematic part is $u_\text{sys} = \sqrt{0.006^2 + 0.03^2}\unit{s} = 0.031\unit{s}$, and in total (computed with unrounded values)
 
 $$
 u = \sqrt{0.025^2 + 0.031^2}\unit{s} = 0.039\unit{s} .

@@ -1,6 +1,6 @@
 """Cosmological distances against redshift in a flat universe with matter and vacuum energy.
 
-H0 = 70 km/s/Mpc, matter 0.31, radiation 9.1e-5, the rest vacuum energy. (a) Luminosity, comoving,
+H0 = 70 km/s/Mpc, matter 0.31, radiation 8.5e-5, the rest vacuum energy. (a) Luminosity, comoving,
 light-travel and angular diameter distance. (b) Angle covered by a galaxy 30 kpc across, against
 the angle it would cover at the same comoving distance in a space that does not expand.
 Used by content/cosmology/homogeneous-universe/cosmological-distances.md.
@@ -14,7 +14,7 @@ from pathlib import Path
 INK, RED, BLUE, GREEN = "#2b2724", "#8C3B2E", "#2F5D7C", "#5B7F3A"  # as in figures/naturae.py
 W, H = 680, 340
 Y0, Y1 = 278, 44
-OR, OM = 9.1e-5, 0.31
+OR, OM = 8.5e-5, 0.31
 OL = 1 - OR - OM
 DH = 299792.458 / 70        # c/H0 in Mpc
 

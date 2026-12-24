@@ -61,7 +61,7 @@ $$
 
 At the peak $b/\sqrt{E_0} = 2E_0/k_BT$, so the exponent is $-\tau$ with $\tau = 3E_0/k_BT\propto T^{-1/3}$.
 
-![Left: for two protons at 15 million K, the number of fast pairs falls with energy (dashed) while tunnelling becomes easier (dotted). Their product (solid) has a peak at 5.9 keV, far above the thermal energy of 1.3 keV. Right: computed power, per unit mass and density, of the pp chain (solid) and the CNO cycle (dashed) for a gas with 70 percent hydrogen and 1.4 percent of catalysts. They cross at 18 million K](../../../figures/astrophysics/stars/gamow-peak-and-hydrogen-burning.svg)
+![Left: for two protons at 15 million K, the number of fast pairs falls with energy (dashed) while tunnelling becomes easier (dotted). Their product (solid) has a peak at 5.9 keV, far above the thermal energy of 1.3 keV. Right: computed power, per unit mass and density, of the pp chain (solid) and the CNO cycle (dashed) for a gas with 70 percent hydrogen and 1 percent of catalysts. They cross at 19 million K](../../../figures/astrophysics/stars/gamow-peak-and-hydrogen-burning.svg)
 
 **How steep is the rate?** If the nuclear part of the cross-section varies slowly with energy, integrating over the peak gives a rate per pair $\propto T^{-2/3}e^{-\tau}$. Write it locally as $T^\nu$:
 
@@ -95,7 +95,7 @@ $$
 
 Proton capture by nitrogen-14 is the slowest step, so the cycle converts most of its carbon and oxygen into nitrogen. This is the main origin of that element. About $25.0\unit{MeV}$ per helium nucleus stays in the gas.
 
-With $\nu\approx4$ against $\nu\approx20$, the chain wins in cool cores and the cycle in hot ones. The changeover is near $17$ to $18$ million kelvins, reached in main-sequence stars a little heavier than the Sun, from about $1.3\,M_\odot$. In the Sun the cycle supplies about 1 percent of the energy.
+With $\nu\approx4$ against $\nu\approx20$, the chain wins in cool cores and the cycle in hot ones. The changeover is near $17$ to $19$ million kelvins, depending on the composition and on the approximations made. It is reached in main-sequence stars a little heavier than the Sun, from about $1.3\,M_\odot$. In the Sun the cycle supplies about 1 percent of the energy.
 
 **Example: the Sun's budget.** With $L = 3.83\times10^{26}\unit W$ and $26.2\unit{MeV} = 4.20\times10^{-12}\unit J$ per helium nucleus, $9.1\times10^{37}$ nuclei form each second. They use $4\times9.1\times10^{37}\times1.67\times10^{-27}\unit{kg} = 6.1\times10^{11}\unit{kg}$ of hydrogen per second, of which $L/c^2 = 4.3\times10^9\unit{kg}$ becomes radiated energy. If a tenth of the Sun's mass is available as fuel, it lasts $2.0\times10^{29}\unit{kg}/6.1\times10^{11}\unit{kg/s} = 3.3\times10^{17}\unit s$, ten billion years. Each helium nucleus comes with two neutrinos. Spread over a sphere of radius $1.496\times10^{11}\unit m$ they give $6.5\times10^{14}$ neutrinos per square metre per second at the Earth.
 
@@ -107,7 +107,7 @@ $$
 {}^4\mathrm{He}+{}^4\mathrm{He}\rightleftharpoons{}^8\mathrm{Be},\qquad {}^8\mathrm{Be}+{}^4\mathrm{He}\to{}^{12}\mathrm C+\gamma,\qquad Q = 7.27\unit{MeV}.
 $$
 
-Even this would be too slow if carbon-12 did not have an excited level at $7.65\unit{MeV}$, only $E_\text r = 0.38\unit{MeV}$ above three separate helium nuclei. Fred Hoyle inferred that it must exist from the abundance of carbon, before it was confirmed in the laboratory. The rate through this level goes as $T^{-3}e^{-E_\text r/k_BT}$, so its exponent is $\nu = E_\text r/k_BT-3\approx41$ at $10^8\unit K$: the steepest dependence of all. Some of the carbon captures another helium nucleus and becomes oxygen-16, releasing $7.16\unit{MeV}$. The ashes of helium burning are therefore carbon and oxygen. Per kilogram this stage yields only about a tenth as much as hydrogen burning.
+Even this would be too slow if carbon-12 did not have an excited level at $7.65\unit{MeV}$, only $E_\text r = 0.38\unit{MeV}$ above three separate helium nuclei. Fred Hoyle inferred that it must exist from the abundance of carbon, before it was confirmed in the laboratory. The rate through this level goes as $T^{-3}e^{-E_\text r/k_BT}$, so its exponent is $\nu = E_\text r/k_BT-3\approx41$ at $10^8\unit K$, twice that of the CNO cycle. Some of the carbon captures another helium nucleus and becomes oxygen-16, releasing $7.16\unit{MeV}$. The ashes of helium burning are therefore carbon and oxygen. Per kilogram this stage yields only about a tenth as much as hydrogen burning.
 
 ## From carbon to iron, and beyond
 

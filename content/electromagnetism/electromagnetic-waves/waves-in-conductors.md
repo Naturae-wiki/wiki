@@ -10,7 +10,7 @@ generated_by: claude-opus-5-6
 reviews: []
 ---
 
-A sheet of kitchen foil stops a radio signal almost completely, while a window pane that weighs hundreds of times more lets it through. A submarine cannot use ordinary radio, although the sea is full of water and water is transparent. The difference is made by charges that are free to move. The electric field of the wave drives a current; the current heats the material, and the energy is taken from the wave.
+A sheet of kitchen foil stops a radio signal almost completely, while a window pane that weighs hundreds of times more lets it through. A submarine cannot use ordinary radio, although the sea is full of water and water is transparent. The difference is made by charges that are free to move. The electric field of the wave drives a current. The current radiates in its turn, which sends most of the wave back from a good conductor, and it heats the material, which takes energy from the part that enters.
 
 So in a conductor the wave does not go on for ever. Its amplitude falls exponentially, and the distance over which it falls to $1/e \approx 37\%$ is the **skin depth**. In metals it is remarkably short: less than a tenth of a millimetre for copper at $1\unit{MHz}$.
 
@@ -62,7 +62,7 @@ $$
 k \approx \frac1\delta,\qquad \delta \approx \sqrt{\frac{2}{\mu\sigma\omega}}
 $$
 
-The wave decays by $1/e$ within $\lambda/2\pi$ of its own wavelength, so hardly one oscillation can be seen. The depth falls as $1/\sqrt\omega$.
+The wave decays to $1/e$ within $\lambda/2\pi$ of its own wavelength, so hardly one oscillation can be seen. The depth falls as $1/\sqrt\omega$.
 
 **Poor conductor, $\sigma \ll \varepsilon\omega$.** With $\sqrt{1 + x^2} \approx 1 + x^2/2$,
 
@@ -110,7 +110,7 @@ With $\sigma = 1/(1.68\times10^{-8}\unit{\Omega\,m}) = 5.95\times10^7\unit{S/m}$
 
 Even at $10\unit{GHz}$, taking $\varepsilon = \varepsilon_0$, $\sigma/\varepsilon\omega$ is $1.1\times10^8$: a good conductor indeed. The wavelength inside is $2\pi\delta = 4.1\unit{\mu m}$ instead of $3.0\unit{cm}$.
 
-**A wire at high frequency.** The same happens to the current of a wire that carries alternating current: it crowds into the skin. A copper wire of radius $a = 1.0\unit{mm}$ has a resistance of $5.3\unit{m\Omega}$ per metre for steady current. At $1\unit{MHz}$, where $\delta \ll a$, the current uses only a ring of area about $2\pi a\delta$, and the resistance is about $\rho/(2\pi a\delta) = 41\unit{m\Omega}$ per metre, nearly eight times more. (The exact solution for a round wire gives 42.) Making the wire solid or hollow makes no difference.
+**A wire at high frequency.** The same happens to the current of a wire that carries alternating current: it crowds into the skin. A copper wire of radius $a = 1.0\unit{mm}$ has a resistance of $5.3\unit{m\Omega}$ per metre for steady current. At $1\unit{MHz}$, where $\delta \ll a$, the current uses only a ring of area about $2\pi a\delta$, and the resistance is about $\rho/(2\pi a\delta) = 41\unit{m\Omega}$ per metre, nearly eight times more. (The exact solution for a round wire gives 42.) At this frequency a hollow wire does as well as a solid one, provided its wall is several skin depths thick.
 
 ## Worked example: radio under the sea
 
@@ -130,7 +130,7 @@ This is why radio messages to submerged submarines need very low frequencies, an
 
 ## Common mistakes and limits
 
-- **Confusing amplitude and power.** The field falls by $1/e$ in $\delta$, the power by $1/e^2 = 0.14$.
+- **Confusing amplitude and power.** Over a depth $\delta$ the field falls to $1/e = 0.37$ of its value, the power to $1/e^2 = 0.14$.
 - **Thinking that a metal absorbs all it stops.** A good conductor *reflects* nearly everything; only the small part that enters is absorbed within the skin.
 - **Forgetting $\mu$.** In iron $\mu$ can be hundreds of times $\mu_0$, and the skin depth is correspondingly smaller. It also depends on the field, so the formula is only a guide.
 - **Using the static $\sigma$ at any frequency.** It holds while the period is long compared with the time between collisions, for copper below roughly $10^{12}\unit{Hz}$. In the visible the electrons respond quite differently.

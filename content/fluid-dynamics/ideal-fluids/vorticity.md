@@ -11,6 +11,11 @@ references:
     url: "https://en.wikipedia.org/wiki/Potential_flow"
     license: "CC-BY-SA-4.0"
     note: "Checked that irrotational flow has zero circulation round contours in a simply connected region, that it need not vanish otherwise, and that vorticity matters in wakes and boundary layers."
+  - title: "Vorticity"
+    author: "Wikipedia contributors"
+    url: "https://en.wikipedia.org/wiki/Vorticity"
+    license: "CC-BY-SA-4.0"
+    note: "Checked the definition, the factor 2 to the angular velocity, vorticity in shear and free-vortex flow, constant strength along a vortex tube, and diffusion by viscosity."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -20,7 +25,7 @@ Drop a small float with four arms, like a plus sign, into a river. It is carried
 
 ## The idea in words
 
-A small piece of fluid can do three things as it moves: travel, change shape, and turn. The Moon always shows the Earth the same face, so it turns once on itself in each orbit. A cabin on a Ferris wheel also goes round in a circle, but it stays upright: it travels without turning. Fluid parcels moving in circles can behave like the Moon, like the cabin, or in any way in between. Vorticity tells the cases apart.
+A small piece of fluid can do three things as it moves: travel, change shape, and turn. The Moon always shows the Earth the same face, so it turns once on itself in each orbit. A cabin on a Ferris wheel also goes round in a circle, but it stays upright: it travels without turning. Fluid parcels moving in circles can behave like the Moon, like the cabin, or turn at some other rate. Vorticity tells the cases apart.
 
 ## Definition
 
@@ -82,13 +87,13 @@ $$
 \Gamma = \oint_C\vec v\cdot\dd\vec\ell,
 $$
 
-in $\mathrm{m^2/s}$. By [Stokes' theorem](../../geometry/vector-and-tensor-calculus/stokes-theorem.md), if $S$ is a surface with edge $C$ lying entirely in the fluid, where the velocity is smooth,
+in $\mathrm{m^2/s}$. By [Stokes' theorem](../../geometry/vector-and-tensor-calculus/stokes-theorem.md), if $S$ is a surface with edge $C$ lying entirely in the fluid, where the velocity is smooth, and its normal $\vers n$ is related to the sense of $C$ by the right-hand rule,
 
 $$
 \Gamma = \int_S\vec\omega\cdot\vers n\,\dd A .
 $$
 
-Circulation is the flux of vorticity. For the free vortex, a circle of radius $r$ gives $\oint v_\theta\,\dd\ell = 2\pi r\,\Gamma/2\pi r = \Gamma$ for every $r$, even though the vorticity vanishes at every point off the axis. All of it is concentrated on the axis, where the formula breaks down. A loop that does not enclose the axis has zero circulation.
+Circulation is the flux of vorticity. For the free vortex, a circle of radius $r$ gives $\oint v_\theta\,\dd\ell = 2\pi r\,\Gamma/2\pi r = \Gamma$ for every $r$, even though the vorticity vanishes at every point off the axis. All of it is concentrated on the axis, where the formula breaks down. A loop that does not go round the axis has zero circulation.
 
 A **vortex line** is a line everywhere tangent to $\vec\omega$, and a **vortex tube** is the surface formed by all the vortex lines through a closed curve. The divergence of a curl is always zero, $\nabla\cdot\vec\omega = 0$. Apply the divergence theorem to a piece of tube between two sections. No flux crosses the sides, so the flux through both sections is the same. At any one instant, the circulation around a tube does not vary along it: where the tube is narrow, the vorticity is strong. It follows that a vortex tube cannot simply end inside the fluid.
 

@@ -67,7 +67,7 @@ The quantities $\rho$, $\eta$, $U$ and $L$ have disappeared, except in the one c
 
 Consider two flows with boundaries of the same shape, the same boundary and initial conditions in dimensionless form, and the same $\mathrm{Re}$. They obey the same dimensionless problem, so $\vec v^{\,*}(\vec r^{\,*}, t^*)$ is the same in both. (If the flow is turbulent, this applies to its averages, because the details are sensitive to minute disturbances.) The statement assumes that nothing else matters: no free surface, no compressibility, no surface tension.
 
-**The drag on a body.** Forces come from stresses times areas. In units of $\rho U^2$ the stresses depend only on the dimensionless solution, so the steady or mean force on a body of given shape and orientation is
+**The drag on a body.** Forces come from stresses times areas. In units of $\rho U^2$ the stresses depend only on the dimensionless solution, so the steady or mean force of the flow on a body of given shape and orientation (apart from buoyancy, which was absorbed in $P$) is
 
 $$
 F = \rho U^2L^2\,f(\mathrm{Re}),
@@ -125,7 +125,7 @@ This holds while the layer is laminar. For a plate $1\unit{m}$ long in a water s
 ## Common mistakes and limits
 
 - **Quoting a value without saying what $L$ and $U$ are.** Radius or diameter changes the number by a factor of 2.
-- **Taking Re as the exact ratio of the forces.** It is an estimate of order of magnitude. In steady flow in a straight pipe every parcel moves at constant velocity, and the inertial term is *exactly zero* at any $\mathrm{Re}$. There the number tells us about the stability of the flow, not about the forces in it.
+- **Taking Re as the exact ratio of the forces.** It is an estimate of order of magnitude. In steady laminar flow in a long straight pipe every parcel moves at constant velocity, and the inertial term is *exactly zero* whatever the value of $\mathrm{Re}$. There the number tells us about the stability of the flow, not about the forces in it.
 - **Treating it as a property of the fluid.** Water is at $\mathrm{Re} \sim 10^{-5}$ around a bacterium and above $10^9$ around a large ship.
 - **Forgetting the other numbers.** With a free surface, gravity cannot be hidden in the pressure, and the *Froude number* $U/\sqrt{gL}$ must also match. At high speed the *Mach number* counts, and an imposed oscillation adds a ratio of times.
 

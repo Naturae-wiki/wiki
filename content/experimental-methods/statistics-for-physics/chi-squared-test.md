@@ -77,7 +77,7 @@ A quick guide is the **reduced chi-squared**, $\chi^2_\text{min}/k$. It should b
 
 - **Much above 1.** The model is wrong, or the $\sigma_i$ are too small, or an unnoticed effect moves the points. The test cannot tell which.
 - **About 1.** The data give no reason to reject the model. That does not prove it.
-- **Much below 1.** The agreement is too good. Usually the $\sigma_i$ are overestimated or the errors are correlated; sometimes the model has enough freedom to follow the noise. Here one looks at the other tail, $1-p$.
+- **Much below 1.** The agreement is too good. Usually the $\sigma_i$ are overestimated or the errors are correlated; sometimes the form of the model was chosen after seeing the data, so that it follows their noise more closely than $k$ allows for. Here one looks at the other tail, $1-p$.
 
 ## Worked example: does the spring obey a straight line?
 

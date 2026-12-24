@@ -60,7 +60,7 @@ It is again exactly a Planck law, with a lower temperature. The argument works b
 
 The photons we see last scattered at slightly different redshifts, but this does not blur the spectrum. In a homogeneous universe, light released earlier was hotter by exactly the factor by which it was redshifted more.
 
-![(a) Planck spectrum of the background at last scattering (dashed), when most of its energy was in the near infrared, and today (solid), in microwaves. Both axes are logarithmic and the arrow joins the two peaks. (b) Temperature around the sky against the angle from the direction in which the Sun moves. The motion makes one side 3.4 mK warmer and the other 3.4 mK colder. The thickness of the band shows the size of all remaining fluctuations.](../../../figures/cosmology/thermal-history/cmb-spectrum-and-dipole.svg)
+![(a) Planck spectrum of the background at last scattering (dashed), when most of its energy was in the near infrared, and today (solid), in microwaves. Both axes are logarithmic and the arrow joins the two peaks. (b) Temperature around the sky against the angle from the direction in which the Sun moves. The motion makes one side 3.4 mK warmer and the other 3.4 mK colder. The thickness of the band, 0.1 mK above and below, shows the rms size of the remaining fluctuations.](../../../figures/cosmology/thermal-history/cmb-spectrum-and-dipole.svg)
 
 ## Worked example: how much radiation is there?
 
@@ -98,7 +98,7 @@ $$
 
 The measured amplitude is $3.362\unit{mK}$, so $v = c\times3.362\times10^{-3}/2.7255 = 370\unit{km/s}$. The CMB defines a local standard of rest, the frame in which its dipole vanishes. This does not contradict relativity: the laws of physics are the same in all frames, but the contents of the universe pick one out, just as the air in a room does. The calculation assumes that the whole dipole comes from our motion.
 
-**The rest.** With the dipole removed, variations of about $100\unit{\mu K}$ remain, a few parts in $10^5$. They are the imprint of slightly denser and thinner regions at last scattering, which later grew into galaxies. Their pattern is the subject of *CMB anisotropies*. The radiation is also weakly polarised, at a level of a few microkelvin.
+**The rest.** With the dipole removed, small variations $\Delta T$ from place to place remain. Their size depends on how finely one looks. The root-mean-square value over the sky, with all angular scales included, is about $100\unit{\mu K} = 10^{-4}\unit K$, or $\Delta T/T_0\approx4\times10^{-5}$. A map blurred to about $10^\circ$, like those of COBE, keeps only the broadest patches, and its rms is about $30\unit{\mu K}$. This is the origin of the often quoted "one part in $10^5$". They are the imprint of slightly denser and thinner regions at last scattering, which later grew into galaxies. Their pattern is the subject of *CMB anisotropies*. The radiation is also weakly polarised, at a level of a few microkelvin.
 
 Such uniformity is itself a puzzle. Regions far apart on the sky had not been in contact by the time of release, according to the standard expansion history. This is the [horizon problem](../inflation/horizon-and-flatness-problems.md).
 
@@ -119,7 +119,7 @@ Ralph Alpher and Robert Herman estimated in 1948 that a hot Big Bang should have
 - **Saying that the radiation was emitted by recombining atoms.** It is much older thermal radiation, merely set free. Recombination added a few photons per atom, against more than a billion.
 - **Taking 2.7 K as the temperature of space or of the gas in it.** Intergalactic gas is mostly much hotter. The value describes the radiation.
 - **Assuming any redshifted radiation is a Planck spectrum.** Only one that was thermal to begin with remains so.
-- **Confusing the dipole with structure in the early universe.** It is thirty times larger than the other fluctuations, and is due mainly to our own motion.
+- **Confusing the dipole with structure in the early universe.** Its amplitude is some thirty times the rms of the other fluctuations, and is due mainly to our own motion.
 
 ## Connections
 

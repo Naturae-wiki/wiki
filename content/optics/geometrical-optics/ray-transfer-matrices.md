@@ -67,7 +67,7 @@ $$
 
 and the lensmaker's equation has come out by itself.
 
-**Spherical mirror.** Light turns back, and it is convenient to *unfold* the path: after the reflection we continue to draw the ray towards the right. A concave mirror of radius $R$ (taken as positive) then acts as a thin lens with $f = R/2$.
+**Spherical mirror.** Light turns back, and it is convenient to *unfold* the path: after the reflection we continue to draw the ray towards the right. A concave mirror of radius $R$ (taken as positive) then acts as a thin lens with $f = R/2$; for a convex mirror $R$ and $f$ are negative.
 
 ## What the four numbers mean
 
@@ -84,7 +84,7 @@ $$
 AD - BC = \frac{n_\text{in}}{n_\text{out}} ,
 $$
 
-which is 1 if both ends are in air. This is a free check of any calculation. It also has physical content: between object and image in air, $AD = 1$, so an image $m$ times larger is formed by rays with slopes $m$ times smaller.
+which is 1 if both ends are in air. This is a free check of any calculation. It also has physical content: between object and image in air, $AD = 1$, so an image $m$ times larger is formed by cones of rays $m$ times narrower.
 
 **Cardinal points.** Let both ends be in air. A ray with $u_1 = 0$ leaves with height $Ah_1$ and slope $Ch_1$. By definition of the effective focal length that slope is $-h_1/f$, so
 

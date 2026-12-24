@@ -111,7 +111,7 @@ The current has a peak of $8.73\unit A$ and lags the voltage by $57.5^\circ$, th
 
 ## Products need care
 
-Taking the real part does not commute with multiplication: $\mathrm{Re}(z_1)\,\mathrm{Re}(z_2) \neq \mathrm{Re}(z_1z_2)$. So power is *not* the real part of $\tilde V\tilde I$. Its average over a period can still be found from the phasors. With $V = V_0\cos(\omega t + \varphi_V)$ and $I = I_0\cos(\omega t + \varphi_I)$,
+Taking the real part does not commute with multiplication: in general $\mathrm{Re}(z_1)\,\mathrm{Re}(z_2) \neq \mathrm{Re}(z_1z_2)$. So power is *not* the real part of $\tilde V\tilde I$. Its average over a period can still be found from the phasors. With $V = V_0\cos(\omega t + \varphi_V)$ and $I = I_0\cos(\omega t + \varphi_I)$,
 
 $$
 VI = \tfrac12V_0I_0\left[\cos(\varphi_V - \varphi_I) + \cos(2\omega t + \varphi_V + \varphi_I)\right]

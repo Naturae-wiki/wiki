@@ -44,7 +44,7 @@ and this page counts it inside $\rho$ and $p$.
 
 **From general relativity.** Einstein's equations set a measure of spacetime curvature equal to $8\pi G/c^4$ times the energy and momentum content. For the FLRW metric the time-time component of that curvature is $3(\dot a^2 + kc^2)/a^2$, and it must equal $8\pi G\rho$. This is the first equation. The calculation needs the machinery of [curvature](../../geometry/differential-geometry/curvature.md). The following argument gives the same equation with Newtonian tools and shows what each term means.
 
-**A Newtonian derivation.** This argument for pressureless matter goes back to McCrea and Milne (1934). Take a ball of comoving radius $\chi$ in a uniform medium, small enough for Newtonian gravity to apply. Its radius is $r = a\chi$, and for matter without pressure its mass $M = \frac43\pi r^3\rho$ is constant. By the [shell theorem](../../mechanics/gravitation-and-central-forces/shell-theorem.md) a galaxy at the edge feels only this mass, so its energy per unit mass is conserved:
+**A Newtonian derivation.** This argument for pressureless matter goes back to McCrea and Milne (1934). Take a ball of comoving radius $\chi$ in a uniform medium, small enough for Newtonian gravity to apply, and ignore the uniform matter outside it (a step that only general relativity really justifies). Its radius is $r = a\chi$, and for matter without pressure its mass $M = \frac43\pi r^3\rho$ is constant. By the [shell theorem](../../mechanics/gravitation-and-central-forces/shell-theorem.md) a galaxy at the edge feels only this mass, so its energy per unit mass is conserved:
 
 $$
 \frac12\dot r^2 - \frac{GM}{r} = \varepsilon .
@@ -120,7 +120,7 @@ $$
 
 where the sum rule is the same equation evaluated today. A density above critical means $k > 0$, a density below it $k < 0$.
 
-The examples below use the rounded values $H_0 = 70\unit{km\,s^{-1}\,Mpc^{-1}}$, $\Omega_m = 0.31$, $\Omega_r = 9.1\times10^{-5}$, $\Omega_K = 0$ and $\Omega_\Lambda = 0.69$, close to those measured. How they are measured, and how uncertain $H_0$ is, belongs to *cosmological parameters*.
+The examples below use the rounded values $H_0 = 70\unit{km\,s^{-1}\,Mpc^{-1}}$, $\Omega_m = 0.31$, $\Omega_r = 8.5\times10^{-5}$, $\Omega_K = 0$ and $\Omega_\Lambda = 0.69$, close to those measured. The radiation is the microwave background plus relic neutrinos, counted as massless. Its density is fixed by the temperature $2.7255\unit K$, so $\Omega_r$ depends on the assumed $H_0$ as $1/H_0^2$: for $H_0 = 67.7\unit{km\,s^{-1}\,Mpc^{-1}}$ it is $9.1\times10^{-5}$. How the parameters are measured, and how uncertain $H_0$ is, belongs to *cosmological parameters*.
 
 ## Worked examples
 
@@ -132,7 +132,7 @@ $$
 
 the mass of about $5.5$ protons per cubic metre. Matter of all kinds accounts for $2.9\times10^{-27}\unit{kg/m^3}$ of it.
 
-**The changes of regime.** Matter and radiation were equal at $a = \Omega_r/\Omega_m = 2.9\times10^{-4}$, a redshift of about $3400$. Vacuum and matter were equal at $a = (\Omega_m/\Omega_\Lambda)^{1/3} = 0.766$. The acceleration began earlier than that. With $p = -\rho_\Lambda c^2$, $\rho + 3p/c^2 = \rho_m - 2\rho_\Lambda$, which changes sign at $a = (\Omega_m/2\Omega_\Lambda)^{1/3} = 0.608$, a redshift of $0.645$, about $6$ billion years ago.
+**The changes of regime.** Matter and radiation were equal at $a = \Omega_r/\Omega_m = 2.7\times10^{-4}$, a redshift of about $3600$. With $H_0 = 67.7\unit{km\,s^{-1}\,Mpc^{-1}}$, and so $\Omega_r = 9.1\times10^{-5}$, it would be the often quoted $3400$. Vacuum and matter were equal at $a = (\Omega_m/\Omega_\Lambda)^{1/3} = 0.766$. The acceleration began earlier than that. With $p = -\rho_\Lambda c^2$, $\rho + 3p/c^2 = \rho_m - 2\rho_\Lambda$, which changes sign at $a = (\Omega_m/2\Omega_\Lambda)^{1/3} = 0.608$, a redshift of $0.645$, about $6$ billion years ago.
 
 **The age of the universe.** Neglect radiation and set $y = a^{3/2}$. Then $\dot y = \frac32a^{1/2}\dot a = \frac32H_0\sqrt{\Omega_m + \Omega_\Lambda y^2}$, and integrating from $y = 0$ to $y = 1$,
 

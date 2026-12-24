@@ -85,7 +85,7 @@ The rest is hydrogen. Detailed calculations and measurements in gas little alter
 - **There are no stable nuclei with 5 or 8 nucleons.** Helium-4 plus a nucleon, or two helium-4 nuclei, fall apart at once. Stars bridge the gap by fusing three helium nuclei, which needs density and time that the early universe did not have.
 - **Electric repulsion.** As the temperature falls, charged nuclei can no longer approach each other. After about twenty minutes it is over.
 
-A few nuclei were left stranded. For every hydrogen nucleus there are roughly $10^{-5}$ of deuterium and of helium-3, and of order $10^{-10}$ to $10^{-9}$ of lithium-7.
+A few nuclei were left stranded. For every hydrogen nucleus there are a few times $10^{-5}$ of deuterium, about $10^{-5}$ of helium-3, and of order $10^{-10}$ to $10^{-9}$ of lithium-7.
 
 **What the abundances measure.** The helium fraction hardly depends on $\eta$: in this model, doubling $\eta$ opens the bottleneck slightly earlier and raises $Y_p$ by only $0.003$. The leftover deuterium depends on it strongly, because denser matter burns deuterium more completely. Deuterium is therefore the baryon meter. The value of $\eta$ it gives agrees with the one from the cosmic microwave background, a quite independent measurement.
 

@@ -86,7 +86,7 @@ $$
 Q_{ij} \to Q_{ij} - 3(a_ip_j + a_jp_i) + 2\,\vec a\cdot\vec p\,\delta_{ij} + Q\,(3a_ia_j - a^2\delta_{ij})
 $$
 
-as one sees by expanding the products in the definition. So if $Q = 0$ the dipole moment is the same for every origin, and if $Q = 0$ and $\vec p = 0$ the quadrupole is too. The rule is general: *the first non-vanishing moment does not depend on the origin; the later ones do.* This makes sense, because the leading term is what survives at large distance, where a small shift of the origin cannot matter.
+as one sees by expanding the products in the definition. So if $Q = 0$ the dipole moment is the same for every origin, and if $Q = 0$ and $\vec p = 0$ the quadrupole is too. The rule is general: *the first non-vanishing moment does not depend on the origin; the later ones in general do.* This makes sense, because the leading term is what survives at large distance, where a small shift of the origin cannot matter.
 
 If $Q \ne 0$, choosing $\vec a = \vec p/Q$ makes the dipole moment vanish. That point is the **centre of charge**. The potential has not changed, of course, only the way it is shared among the terms. Even a single point charge has moments of all orders if the origin is not placed on it.
 
@@ -134,7 +134,7 @@ The centre of charge is at $z = p_z/Q = 2.0\unit{cm}$, *outside* the segment bet
 
 - **Using the expansion inside the charge.** For $r < R$ the series in $1/r$ in general fails. Charges farther out than $r$ need the opposite expansion, in powers of $r/r'$.
 - **Quoting a dipole moment of a charged body without its origin.** It means nothing until the origin is given.
-- **Adding fields as if directions did not matter.** The terms vary differently with angle: on the equatorial plane the dipole potential vanishes, so in a neutral body with a quadrupole moment that term leads there at any distance.
+- **Adding fields as if directions did not matter.** The terms vary differently with angle: on the equatorial plane the dipole potential vanishes, so there the quadrupole term of a neutral body, if it has one, can lead even at large distance.
 - **Assuming that neutral means no field.** Neutral only removes $Q/r$.
 - **Forgetting that charges must be at rest.** For sources that vary in time the expansion holds, at best, at distances much smaller than the wavelength. Farther out, radiation takes over and its field falls only as $1/r$.
 

@@ -107,7 +107,7 @@ $$
 
 ## When the light becomes strong
 
-The gain cannot persist while a strong beam removes excited atoms. In the ideal four-level scheme with weak pumping, $N_0 \approx N$ and $\Delta N = N_2$. Adding stimulated emission,
+The gain cannot persist while a strong beam removes excited atoms. In the ideal four-level scheme with weak pumping, $N_0 \approx N$. If level 1 empties so fast that it stays empty even in the strong beam, $\Delta N = N_2$. Adding stimulated emission,
 
 $$
 WN - \frac{N_2}\tau - \frac{\sigma I}{h\nu}N_2 = 0 \quad\Rightarrow\quad \gamma = \sigma N_2 = \frac{\gamma_0}{1 + I/I_\text{sat}}, \qquad I_\text{sat} = \frac{h\nu}{\sigma\tau} ,
@@ -117,7 +117,7 @@ where $\gamma_0 = \sigma W\tau N$ is the gain for weak light. The **saturation i
 
 ## Worked examples
 
-**The price of the ground level.** Ruby, the material of Maiman's laser of 1960, is a three-level system with $\lambda = 694\unit{nm}$. Take typical values: $N = 1.58\times10^{25}\unit{m^{-3}}$ chromium ions, $\tau = 3.0\unit{ms}$, $\sigma = 2.5\times10^{-24}\unit{m^2}$, pumped with green light of $550\unit{nm}$. We want a gain $\gamma = 1\unit{m^{-1}}$, which is $10\%$ in a rod of $10\unit{cm}$. We need $\Delta N = \gamma/\sigma = 4.0\times10^{23}\unit{m^{-3}}$, $2.5\%$ of $N$, so $51.3\%$ of the ions must be excited. To keep them there, the pump must replace those that decay, absorbing
+**The price of the ground level.** Ruby, the material of Maiman's laser of 1960, is a three-level system with $\lambda = 694\unit{nm}$. Take round values of the usual size: $N = 1.58\times10^{25}\unit{m^{-3}}$ chromium ions, $\tau = 3.0\unit{ms}$, $\sigma = 2.5\times10^{-24}\unit{m^2}$, pumped with green light of $550\unit{nm}$. We want a gain $\gamma = 1\unit{m^{-1}}$, which is $10\%$ in a rod of $10\unit{cm}$. We need $\Delta N = \gamma/\sigma = 4.0\times10^{23}\unit{m^{-3}}$, $2.5\%$ of $N$, so $51.3\%$ of the ions must be excited. To keep them there, the pump must replace those that decay, absorbing
 
 $$
 \frac{N_2}{\tau}\,h\nu_\text{p} = \frac{0.513\times1.58\times10^{25}\times3.61\times10^{-19}}{3.0\times10^{-3}}\unit{W/m^3} \approx 0.98\unit{kW/cm^3} .
@@ -127,11 +127,11 @@ Of this, $0.95\unit{kW/cm^3}$ is needed only to reach transparency.
 
 **The same gain with four levels.** Neodymium in the crystal YAG has $N = 1.38\times10^{26}\unit{m^{-3}}$ at $1\%$ doping, $\tau = 230\unit{\mu s}$, and at $1064\unit{nm}$ a cross-section of about $2.8\times10^{-23}\unit{m^2}$. Now $\Delta N = 3.6\times10^{22}\unit{m^{-3}}$: only $0.026\%$ of the ions. With pump light of $808\unit{nm}$ the absorbed power is $38\unit{W/cm^3}$. This is 26 times less than for ruby, although the ions stay excited for a time 13 times shorter. The saturation intensity is $h\nu/(\sigma\tau) = 2.9\unit{kW/cm^2}$.
 
-**Flash pumping.** A flash lamp gives the ruby $W\tau = 3$. Then $t_\text{tr} = (3.0\unit{ms}/4)\ln3 = 0.82\unit{ms}$. The flash must last at least this long, and it is shorter than $\tau$, so little of the energy is lost while it accumulates.
+**Flash pumping.** A flash lamp gives the ruby $W\tau = 3$. Then $t_\text{tr} = (3.0\unit{ms}/4)\ln3 = 0.82\unit{ms}$. The flash must last at least this long to give any gain. The time is shorter than $\tau$, so only about $14\%$ of the ions excited until then have already decayed.
 
 ## Ways of pumping
 
-- **Light**, from lamps or other lasers, for crystals, glasses and dyes. Broad pump bands help lamps, narrow lines suit laser diodes.
+- **Light**, from lamps or other lasers, for crystals, glasses and dyes. The broad spectrum of a lamp is used well only by materials with broad absorption bands. A laser diode emits a narrow line, which can be matched to a narrow absorption.
 - **Electric discharge** in gases. In the helium-neon laser, electrons excite helium atoms to metastable levels, and collisions pass the energy to neon levels that lie almost exactly as high.
 - **Current** through a semiconductor junction. The levels are bands, and inversion means that states near the bottom of the upper band are more likely to be occupied than states near the top of the lower one.
 - **Chemical reactions** whose products are born excited.

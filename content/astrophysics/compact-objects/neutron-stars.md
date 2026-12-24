@@ -82,7 +82,7 @@ Take $M = 1.4\,M_\odot = 2.78\times10^{30}\unit{kg}$ and $R = 12\unit{km}$.
 - **Compactness.** The Schwarzschild radius is $R_\text S = 2GM/c^2 = 4.1\unit{km}$ and $R_\text S/R = 0.34$. For the Sun this ratio is $4\times10^{-6}$. The escape velocity is $c\sqrt{0.34} = 0.59\,c$.
 - **Time and light.** A clock on the surface runs slow, for a distant observer, by the factor $\sqrt{1-R_\text S/R} = 0.81$. Light leaving the surface is redshifted by $z = 1/0.81-1 = 0.24$.
 - **Surface gravity.** $g = GM/(R^2\sqrt{1-R_\text S/R}) = 1.6\times10^{12}\unit{m/s^2}$, against Newton's $1.3\times10^{12}$.
-- **Energy of formation.** As a rough Newtonian estimate for uniform density, $\tfrac35GM^2/R = 2.6\times10^{46}\unit J$, about 10 percent of $Mc^2$. The Sun would need two thousand billion years to radiate as much. Nearly all of it leaves as neutrinos within seconds, which is why supernovae are neutrino sources.
+- **Energy of formation.** As a rough Newtonian estimate for uniform density, $\tfrac35GM^2/R = 2.6\times10^{46}\unit J$, about 10 percent of $Mc^2$. The Sun would need two thousand billion years to radiate as much. Nearly all of it leaves as neutrinos within some tens of seconds, which is why supernovae are neutrino sources.
 
 ## Inside, outside and spinning
 

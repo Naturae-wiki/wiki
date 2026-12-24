@@ -5,6 +5,12 @@ summary: A relativistic kinematic rotation of a spinning body in accelerated mot
 prerequisites: [relativity/special-relativity/relativistic-velocity-addition]
 tags: [relativity, special-relativity, precession, spin, boost, wigner-rotation]
 aliases: [precessione di Thomas]
+references:
+  - title: Thomas precession
+    author: Wikipedia contributors
+    url: https://en.wikipedia.org/wiki/Thomas_precession
+    license: CC-BY-SA-4.0
+    note: Checked the history (Silberstein 1914, Thomas 1925), the missing factor one half in the doublet separation, the retrograde sense and the link with the Wigner rotation.
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -95,21 +101,21 @@ $$
 \vec\omega_T \approx \frac12\,\frac{\vec a\times\vec v}{c^2} = -\frac12\,\frac{\vec v\times\vec a}{c^2} .
 $$
 
-The sum is $\frac{g-1}{2}\,\vec v\times\vec a/c^2$. With $g = 2$ it is half of $\vec\omega_L$. This *Thomas factor* of one half is what Llewellyn Thomas found in 1926. It removed a discrepancy of a factor two between the calculated and the observed splitting of spectral lines by *spin-orbit coupling*.
+The sum is $\frac{g-1}{2}\,\vec v\times\vec a/c^2$. With $g = 2$ it is half of $\vec\omega_L$. This *Thomas factor* of one half is what Llewellyn Thomas found in 1925 and published the year after; the kinematic effect itself had been noticed earlier, by Ludwik Silberstein in 1914. The factor removed a discrepancy of a factor two between the calculated and the observed splitting of spectral lines by *spin-orbit coupling*.
 
 ## Worked examples
 
 **An orbit at 0.6 c.** With $\gamma = 1.25$, a torque-free gyroscope falls back by $360^\circ\times0.25 = 90^\circ$ per turn. After four turns it points as at the start.
 
-**The hydrogen atom.** In Bohr's picture of the lowest state $v = c/137.04$, so $\gamma - 1 = 2.66\times10^{-5}$. The orbital angular velocity is $v/r = 2.19\times10^6/5.29\times10^{-11} = 4.13\times10^{16}\unit{rad/s}$, and $\omega_T = 1.10\times10^{12}\unit{rad/s}$. The angle per turn is only $35$ seconds of arc, but there are more than $10^{15}$ turns in a second. (The orbit is a model: the estimate gives orders of magnitude.)
+**The hydrogen atom.** In Bohr's picture of the lowest state $v = c/137.04$, so $\gamma - 1 = 2.66\times10^{-5}$. The orbital angular velocity is $v/r = 2.188\times10^6/5.292\times10^{-11} = 4.13\times10^{16}\unit{rad/s}$, and $\omega_T = 1.10\times10^{12}\unit{rad/s}$. The angle per turn is only $35$ seconds of arc, but there are more than $10^{15}$ turns in a second. (The orbit is a model: the estimate gives orders of magnitude.)
 
-**Muons in a storage ring.** A particle of charge $q$ circles in a magnetic field $B$ perpendicular to its velocity. All rates are along $-\vec B$, in laboratory time. The momentum turns at $\omega_c = qB/\gamma m$. The field in the rest frame is $\gamma B$ and the clock there is slow by $\gamma$, so the torque turns the spin at $\omega_L = gqB/2m$. Thomas precession contributes $-(\gamma-1)\,\omega_c$. The spin therefore turns *relative to the momentum* at
+**Muons in a storage ring.** A particle of charge $q$ circles in a magnetic field $B$ perpendicular to its velocity, with no electric field. All rates are along $-\vec B$, in laboratory time. The momentum turns at $\omega_c = qB/\gamma m$. The field in the rest frame is $\gamma B$ and the clock there is slow by $\gamma$, so the torque turns the spin at $\omega_L = gqB/2m$. Thomas precession contributes $-(\gamma-1)\,\omega_c$. The spin therefore turns *relative to the momentum* at
 
 $$
 \omega_a = \omega_L - (\gamma-1)\,\omega_c - \omega_c = \frac{gqB}{2m} - \gamma\,\frac{qB}{\gamma m} = \frac{g-2}{2}\,\frac{qB}{m} .
 $$
 
-The factors $\gamma$ have cancelled. For muons, with $(g-2)/2 = 0.001166$ and $B = 1.45\unit{T}$, this is $1.44\times10^6\unit{rad/s}$, one turn in $4.4\unit{\mu s}$. Measuring this slow drift gives $g - 2$ directly, and without Thomas precession the result would make no sense.
+The factors $\gamma$ have cancelled. For muons, with $(g-2)/2 = 0.001166$ and $B = 1.45\unit{T}$, this is $1.44\times10^6\unit{rad/s}$, one turn in $4.4\unit{\mu s}$. Measuring this slow drift gives $g - 2$ directly, and leaving out Thomas precession would give a wrong rate, one that depends on $\gamma$.
 
 ## Checks and limiting cases
 

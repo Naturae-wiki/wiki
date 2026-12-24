@@ -32,7 +32,7 @@ If $\Delta\lambda$ is the smallest wavelength difference that can be separated, 
 
 ## Three kinds of spectrum
 
-Early in the nineteenth century Joseph von Fraunhofer catalogued 574 dark lines in the spectrum of the Sun. In the 1850s Gustav Kirchhoff and Robert Bunsen explained them with laboratory flames. Their rules are:
+Early in the nineteenth century Joseph von Fraunhofer catalogued 574 dark lines in the spectrum of the Sun. Around 1860 Gustav Kirchhoff and Robert Bunsen explained them with laboratory flames. Their rules are:
 
 - a hot, dense, opaque body emits a **continuous spectrum**;
 - a hot, thin gas emits **bright lines** at the wavelengths of its atoms;
@@ -107,7 +107,7 @@ with a prefactor set by atomic data. A measured ratio of $340$ gives $T = 33\,00
 
 - **Dimensions.** $e^2/(\varepsilon_0m_ec^2)$ is a length, $N\lambda^2$ is a pure number, so $W$ is a length.
 - **Limit $T_\text{g} = T_\text{s}$.** The bracket in the transfer formula vanishes and no lines appear, whatever $\tau$. A line needs a temperature contrast.
-- **Strong line, abundant element?** Not necessarily. Hydrogen lines are weak in the Sun although hydrogen dominates it, because very few atoms are in the level that absorbs visible light.
+- **Strong line, abundant element?** Not necessarily. In the Sun two lines of ionized calcium are stronger than any visible line of hydrogen, although hydrogen atoms are several hundred thousand times more numerous. Very few of them are in the excited level that absorbs visible light.
 - **Forgetting the observer's motion.** The Earth's orbital velocity shifts lines by up to $\pm30\unit{km/s}$ through the year and must be subtracted.
 - **Mixing air and vacuum wavelengths.** They differ by about $0.028$ percent, equivalent to $83\unit{km/s}$.
 - **Assuming equilibrium.** The formula for $I_\lambda$ takes a uniform gas in local thermal equilibrium. Nebular gas is far from it, and needs the rates of each process.

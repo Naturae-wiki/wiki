@@ -91,7 +91,7 @@ $$
 Z = R + i\left(\omega L - \frac{1}{\omega C}\right),\qquad |Z| = \sqrt{R^2 + \left(\omega L - \frac{1}{\omega C}\right)^2}
 $$
 
-At low frequency the capacitor dominates and the circuit behaves like a capacitor. At high frequency it behaves like a coil. In between, at $\omega_0 = 1/\sqrt{LC}$, the two reactances cancel, $Z = R$, and the impedance is smallest. At that frequency the voltages of coil and capacitor are equal and opposite at every moment.
+At low frequency the capacitor dominates and the circuit behaves like a capacitor. At high frequency it behaves like a coil. In between, at $\omega_0 = 1/\sqrt{LC}$, the two reactances cancel, $Z = R$, and $|Z|$ is smallest. At that frequency the voltages of coil and capacitor are equal and opposite at every moment.
 
 ![Left: modulus of the impedance of a 20 ohm resistor, a 10 mH coil, a 1 microfarad capacitor and the three in series, on logarithmic scales. The series curve follows the capacitor at low frequency and the coil at high frequency, and dips to 20 ohm where they cancel. Right: the series impedance in the complex plane at 8000 and 12500 rad/s; as the frequency grows its tip climbs the dashed vertical line](../../../figures/electromagnetism/circuits/impedance-frequency-and-plane.svg)
 

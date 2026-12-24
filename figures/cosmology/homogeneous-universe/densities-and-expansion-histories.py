@@ -1,7 +1,7 @@
 """Friedmann equations: how densities dilute, and the scale factors that result.
 
 (a) Density of radiation, matter and vacuum energy in units of today's critical density, against
-the scale factor, both logarithmic; the present-day fractions are 9.1e-5, 0.31 and 0.69.
+the scale factor, both logarithmic; the present-day fractions are 8.5e-5, 0.31 and 0.69.
 (b) Scale factor against time from today for a flat matter-only universe, an empty one and the
 flat universe of (a), all with H0 = 70 km/s/Mpc, so that all have the same slope today.
 Used by content/cosmology/homogeneous-universe/friedmann-equations.md.
@@ -15,7 +15,7 @@ from pathlib import Path
 INK, RED, BLUE, GREEN = "#2b2724", "#8C3B2E", "#2F5D7C", "#5B7F3A"  # as in figures/naturae.py
 W, H = 680, 340
 Y0, Y1 = 278, 44
-OR, OM = 9.1e-5, 0.31
+OR, OM = 8.5e-5, 0.31
 OL = 1 - OR - OM
 TH = 13.968                 # 1/H0 in billions of years for H0 = 70 km/s/Mpc
 SUP = str.maketrans("-0123456789", "⁻⁰¹²³⁴⁵⁶⁷⁸⁹")

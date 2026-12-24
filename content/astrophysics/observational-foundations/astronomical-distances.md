@@ -82,7 +82,7 @@ $$
 M_V \approx -4.05 - 2.43\left(\log_{10}\frac{P}{1\unit{day}} - 1\right).
 $$
 
-A Cepheid with $P = 30\unit{days}$ then has $M_V = -5.21$, about $10^4$ times the visual luminosity of the Sun. Stars this bright can be picked out in other galaxies, out to about $29\unit{Mpc}$ ($1\unit{Mpc} = 10^6\unit{pc}$) with the Hubble Space Telescope. In 1923 Edwin Hubble used them to show that the Andromeda Nebula lies far outside the Milky Way.
+A Cepheid with $P = 30\unit{days}$ then has $M_V = -5.21$, about $10^4$ times the visual luminosity of the Sun. Stars this bright can be picked out in other galaxies, out to a few tens of megaparsecs ($1\unit{Mpc} = 10^6\unit{pc}$) with the Hubble Space Telescope. In 1923 Edwin Hubble used them to show that the Andromeda Nebula lies far outside the Milky Way.
 
 **Type Ia supernovae.** These are thermonuclear explosions of [white dwarfs](../compact-objects/white-dwarfs.md). They reach similar peak luminosities, near $M\approx-19.3$ in blue and visual light. They are not identical: those that fade more slowly are intrinsically brighter. After correcting for this, the remaining scatter is only about $0.1$ magnitudes. Being some $10^{5.6}$ times brighter than a Cepheid of $30$ days, they can be seen across a large part of the observable universe. But none has exploded close enough for a parallax, so their absolute magnitude must be taken from galaxies that also contain Cepheids, or another calibrated candle.
 
@@ -100,7 +100,7 @@ with $c$ the speed of light and $H_0$ the **Hubble constant**, in kilometres per
 
 The magnitudes below are invented but realistic.
 
-**Step 1.** In a galaxy X, a Cepheid pulsates with a period of $30\unit{days}$ and has mean $m_V = 24.5$, dimmed by $A = 0.2$. Its absolute magnitude is $-5.21$, so $\mu = 24.5+5.21-0.2 = 29.51$ and $d = 10^{1+29.51/5}\unit{pc} = 8.0\unit{Mpc}$.
+**Step 1.** In a galaxy X, a Cepheid (one of many, in practice) pulsates with a period of $30\unit{days}$ and has mean $m_V = 24.5$, dimmed by $A = 0.2$. Its absolute magnitude is $-5.21$, so $\mu = 24.5+5.21-0.2 = 29.51$ and $d = 10^{1+29.51/5}\unit{pc} = 8.0\unit{Mpc}$.
 
 **Step 2.** A Type Ia supernova in X peaked at $m = 10.2$ after correction for dust and fading rate. Its absolute magnitude is $M = 10.2-29.51 = -19.31$. The supernova is now a calibrated candle.
 
@@ -125,7 +125,7 @@ This lies inside the range of 60 to 80 found by actual studies.
 ## Common mistakes
 
 - **Using the full swing as the parallax.** $p$ corresponds to a baseline of $1\unit{au}$, not the $2\unit{au}$ between January and July.
-- **Inverting a poor parallax.** With a 20 percent error, $p = 1.0\pm0.2$ milliarcseconds means $830$ to $1250\unit{pc}$: the interval is not symmetric, and the mean of $1/p$ overestimates the distance. A noisy parallax can even be negative, which only says that the star is far.
+- **Inverting a poor parallax.** With a 20 percent error, $p = 1.0\pm0.2$ milliarcseconds means $830$ to $1250\unit{pc}$: the interval is not symmetric, and the mean of $1/p$ overestimates the distance. A noisy parallax can even be negative, which only says that the true parallax is smaller than, or comparable to, the error.
 - **Ignoring dust.** Omitting $A = 0.2$ in step 1 would put galaxy X about 10 percent too far.
 - **Adding random and systematic errors alike.** Scatter averages out over many objects; a wrong calibration does not.
 - **Forgetting selection.** In a survey limited by apparent brightness, the most distant objects detected are the unusually luminous ones. Assigning them the average $M$ makes them seem too close.

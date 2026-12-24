@@ -23,7 +23,7 @@ reviews: []
 
 Imagine an electron held in a crystal by three pairs of springs at right angles, each pair with its own stiffness. A field along a soft pair displaces it easily; a field along a stiff pair does so with difficulty. A field in an oblique direction displaces it more towards the soft side, so the electron does not move along the field. Everything unusual that crystals do to light comes from this: the response depends on direction, and it is not parallel to its cause.
 
-If two of the three stiffnesses are equal the crystal has one special direction. This is the uniaxial case, treated in [birefringence](../wave-optics/birefringence.md). Here all three may differ. The algebra becomes heavy, but a single geometrical object contains the answer. It is an egg-shaped surface, the **index ellipsoid**. Cut it through the centre with a plane perpendicular to the direction of the wave: the cut is an ellipse, whose two half-axes are the two refractive indices and point along the two allowed polarizations.
+If two of the three stiffnesses are equal the crystal has one special direction. This is the uniaxial case, treated in [birefringence](../wave-optics/birefringence.md). Here all three may differ. The algebra becomes heavy, but a single geometrical object contains the answer. It is a sphere stretched by different amounts along three perpendicular axes, the **index ellipsoid**. Cut it through the centre with a plane perpendicular to the direction of the wave: the cut is an ellipse, whose two half-axes are the two refractive indices and point along the two allowed polarizations.
 
 ## The permittivity tensor
 
@@ -137,8 +137,8 @@ The third decimals matter: if $n_3$ were $1.602$, $V$ would be $67^\circ$ and th
 - **Reading the index at the point where $\vec s$ meets the ellipsoid.** The index is found in the plane *perpendicular* to $\vec s$. An index belongs to the direction of $\vec D$, not to that of travel.
 - **Confusing optic axes and principal axes.** The principal axes are three and perpendicular. The optic axes are one or two, and in a biaxial crystal they do not coincide with principal axes.
 - **Speaking of ordinary and extraordinary waves in biaxial crystals.** In general both waves depend on direction and both have $\vec E$ not parallel to $\vec D$.
-- **Taking the axes as fixed.** All the $n_i$ depend on wavelength, and so does $V$. In monoclinic and triclinic crystals even the principal axes turn with it.
-- **Forgetting the assumptions.** Absorption makes the tensor complex. A magnetic field, or a structure without mirror symmetry, can add a rotation of the polarization, which the ellipsoid does not describe.
+- **Taking the axes as fixed.** All the $n_i$ depend on wavelength, and so does $V$. In triclinic crystals the principal axes turn with it too. In monoclinic ones two of them do, while the third is fixed by the symmetry.
+- **Forgetting the assumptions.** Absorption makes the tensor complex. A magnetic field, or a structure without a centre of symmetry, can add a rotation of the polarization, which the ellipsoid does not describe.
 
 ## Connections
 
