@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 320" width="660" height="320" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<rect x="60" y="40" width="140" height="240" fill="#B07A2A" fill-opacity="0.18" stroke="none"/>
+<path d="M60 30V280H200V30" fill="none" stroke="#2b2724" stroke-width="3"/>
+<rect x="60" y="140" width="140" height="24" fill="#B07A2A" fill-opacity="0.45" stroke="#2b2724" stroke-dasharray="4 3"/>
+<path d="M110 112V138M105 130L110 138L115 130" stroke="#2F5D7C" fill="none" stroke-width="2"/>
+<path d="M150 192V166M145 174L150 166L155 174" stroke="#2F5D7C" fill="none" stroke-width="2"/>
+<path d="M96 150V186M91 178L96 186L101 178" stroke="#2b2724" fill="none" stroke-width="2"/>
+<text x="96" y="202" text-anchor="middle">weight</text>
+<path d="M44 140H52V164H44" fill="none" stroke="#2b2724"/>
+<path d="M66 168V136M62 144L66 136L70 144" stroke="#8C3B2E" fill="none" stroke-width="2"/>
+<path d="M194 168V136M190 144L194 136L198 144" stroke="#8C3B2E" fill="none" stroke-width="2"/>
+<text x="112" y="106" fill="#2F5D7C" text-anchor="middle">p(z)</text>
+<text x="150" y="207" fill="#2F5D7C" text-anchor="middle">p + dp</text>
+<text x="210" y="148" fill="#8C3B2E">wall</text>
+<text x="210" y="162" fill="#8C3B2E">friction</text>
+<text x="210" y="176" fill="#8C3B2E">μK p</text>
+<text x="20" y="157">dz</text>
+<path d="M60 296H200M60 290V302M200 290V302" stroke="#2b2724" fill="none"/>
+<text x="130" y="314" text-anchor="middle">diameter D</text>
+<text x="130" y="22" text-anchor="middle">grain in a silo</text>
+<path d="M330 40H630M330 40V280" fill="none" stroke="#2b2724"/>
+<path d="M330 40v-4M405 40v-4M480 40v-4M555 40v-4M630 40v-4M330 40h-4M330 100h-4M330 160h-4M330 220h-4M330 280h-4" stroke="#2b2724"/>
+<text x="330" y="32" text-anchor="middle">0</text>
+<text x="405" y="32" text-anchor="middle">20</text>
+<text x="480" y="32" text-anchor="middle">40</text>
+<text x="555" y="32" text-anchor="middle">60</text>
+<text x="630" y="32" text-anchor="middle">80</text>
+<text x="323" y="44" text-anchor="end">0</text>
+<text x="323" y="104" text-anchor="end">5</text>
+<text x="323" y="164" text-anchor="end">10</text>
+<text x="323" y="224" text-anchor="end">15</text>
+<text x="323" y="284" text-anchor="end">20</text>
+<text x="480" y="18" text-anchor="middle">vertical pressure p (kPa)</text>
+<text transform="translate(298 160) rotate(-90)" text-anchor="middle">depth z (m)</text>
+<path d="M330 40L630 162" stroke="#2F5D7C" stroke-width="2" stroke-dasharray="7 4"/>
+<polyline points="330,40 344,46 357,52 368,58 379,64 388,70 396,76 404,82 411,88 417,94 423,100 428,106 433,112 437,118 441,124 444,130 447,136 450,142 453,148 455,154 457,160 459,166 461,172 462,178 464,184 465,190 466,196 467,202 468,208 469,214 470,220 471,226 471,232 472,238 472,244 473,250 473,256 474,262 474,268 474,274 474,280" fill="none" stroke="#8C3B2E" stroke-width="2.5"/>
+<path d="M477 40V280" stroke="#2b2724" stroke-dasharray="2 3"/>
+<text x="471" y="268" text-anchor="end" fill="#8C3B2E">Janssen</text>
+<text x="483" y="78">saturation</text>
+<text x="483" y="93">39 kPa</text>
+<text x="540" y="154" fill="#2F5D7C">liquid, ρgz</text>
+</svg>

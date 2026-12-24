@@ -36,6 +36,10 @@ Not every set of "arrows" qualifies. The set of unit vectors in $\mathbb{R}^3$ i
 
 A subset $W \subseteq V$ is a subspace if it is itself a vector space under the same operations. It is enough to check that $\vec 0 \in W$ and that $a\vec u + b\vec v \in W$ whenever $\vec u, \vec v \in W$. A plane through the origin in $\mathbb{R}^3$ is a subspace; the same plane shifted off the origin is not, because it does not contain $\vec 0$.
 
+The same test is easiest to see one dimension lower, in the plane $\mathbb{R}^2$. The figure compares a line through the origin, where the sum of two vectors on the line stays on it, with a parallel line shifted off the origin, where the sum of $\vec u = (-2, 0.5)$ and $\vec v = (1, 2)$ is $(-1, 2.5)$ and lands off the line. The third panel shows why the unit vectors fail as well: $\vec v + \vec v$ has length $2$.
+
+![Three panels in the plane. A line through the origin contains u, v and u + v, so it is closed under addition. A parallel line shifted off the origin contains u and v but not u + v, nor the origin. A unit vector v added to itself gives a vector of length 2, outside the unit circle](../../../figures/algebra/linear-algebra/subspace-closure.svg)
+
 **Example.** In $\mathbb{R}^3$ let $W = \{(x,y,z) : x + y + z = 0\}$. Take $\vec u = (1,-1,0)$ and $\vec v = (0,2,-2)$, both in $W$. Then $2\vec u + 3\vec v = (2,-2,0) + (0,6,-6) = (2,4,-6)$, and $2+4-6 = 0$, so the combination stays in $W$, as closure demands.
 
 ## Use in physics
