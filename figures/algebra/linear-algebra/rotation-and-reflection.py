@@ -3,7 +3,7 @@
 Left: the rotation by 30 degrees, det = +1. Right: the reflection in the line at 30 degrees,
 matrix [[cos 60, sin 60], [sin 60, -cos 60]], det = -1. In both panels the original shape is
 dashed grey and its image solid; every corner stays at the same distance from the origin (the thin
-circle passes through the top corner before and after), but only the reflection turns the shape
+circle passes through the outermost corner before and after), but only the reflection turns the shape
 over, so the flag points the other way.
 Used by content/algebra/linear-algebra/hermitian-unitary-orthogonal-matrices.md.
 
