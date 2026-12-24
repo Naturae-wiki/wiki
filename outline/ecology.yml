@@ -1,0 +1,146 @@
+area: ecology
+title: "Ecology"
+sections:
+  - id: ecology/populations
+    title: "Populations"
+    pages:
+      - id: ecology/populations/scope-of-ecology
+        title: "Scope of ecology"
+        summary: "Organisms, populations, communities and ecosystems: the questions at each level and the ways ecologists answer them."
+        prerequisites: [anatomy/body-organization/levels-of-organization]
+      - id: ecology/populations/population-density-and-dispersion
+        title: "Population density and dispersion"
+        summary: "Counting organisms with plots and with marked animals, and telling clumped, uniform and random patterns apart."
+        prerequisites: [ecology/populations/scope-of-ecology, probability-and-statistics/probability/binomial-and-poisson-distributions]
+      - id: ecology/populations/exponential-population-growth
+        title: "Exponential population growth"
+        summary: "Growth at a constant rate per individual, in continuous and discrete time, doubling times, and when it occurs."
+        prerequisites: [ecology/populations/scope-of-ecology, differential-equations/ordinary-differential-equations/first-order-odes]
+      - id: ecology/populations/logistic-population-growth
+        title: "Logistic population growth"
+        summary: "Growth that slows as a population nears its carrying capacity: solution of the equation, maximum yield, and the Allee effect."
+        prerequisites: [ecology/populations/exponential-population-growth, differential-equations/ordinary-differential-equations/stability-of-ode-solutions]
+      - id: ecology/populations/survivorship-and-life-tables
+        title: "Survivorship and life tables"
+        summary: "Following a cohort from birth to death: survival curves, net reproductive rate and generation time."
+        prerequisites: [ecology/populations/exponential-population-growth]
+      - id: ecology/populations/age-structured-populations
+        title: "Age-structured populations"
+        summary: "The Leslie matrix, whose leading eigenvalue is the growth rate and whose eigenvector is the stable age distribution."
+        prerequisites: [ecology/populations/survivorship-and-life-tables, algebra/linear-algebra/eigenvalues-and-eigenvectors]
+      - id: ecology/populations/life-history-strategies
+        title: "Life-history strategies"
+        summary: "Trade-offs between growth, survival and reproduction: many small offspring or a few large ones, once or repeatedly."
+        prerequisites: [ecology/populations/survivorship-and-life-tables, evolutionary-biology/mechanisms-of-evolution/natural-selection]
+      - id: ecology/populations/metapopulations
+        title: "Metapopulations"
+        summary: "Populations of populations: the Levins model of colonisation and extinction, and the habitat a species needs to persist."
+        prerequisites: [ecology/populations/logistic-population-growth]
+      - id: ecology/populations/human-population-growth
+        title: "Human population growth"
+        summary: "The growth of the human population, the demographic transition, and what projections assume."
+        prerequisites: [ecology/populations/exponential-population-growth, ecology/populations/survivorship-and-life-tables]
+
+  - id: ecology/species-interactions
+    title: "Species interactions"
+    pages:
+      - id: ecology/species-interactions/ecological-niche
+        title: "Ecological niche"
+        summary: "The conditions and resources a species needs, the fundamental and realised niche, and how similar species share resources."
+        prerequisites: [ecology/populations/scope-of-ecology]
+      - id: ecology/species-interactions/interspecific-competition
+        title: "Interspecific competition"
+        summary: "The Lotka–Volterra competition model, the condition for coexistence, and competitive exclusion in experiments."
+        prerequisites: [ecology/species-interactions/ecological-niche, ecology/populations/logistic-population-growth, differential-equations/ordinary-differential-equations/linear-systems-of-odes]
+      - id: ecology/species-interactions/predator-prey-dynamics
+        title: "Predator–prey dynamics"
+        summary: "The Lotka–Volterra predator–prey equations, why they cycle, and what a functional response and prey limits change."
+        prerequisites: [ecology/populations/logistic-population-growth, differential-equations/ordinary-differential-equations/linear-systems-of-odes]
+      - id: ecology/species-interactions/herbivory-and-plant-defences
+        title: "Herbivory and plant defences"
+        summary: "How plants defend themselves with structures and chemistry, how herbivores answer, and the cost of defence."
+        prerequisites: [evolutionary-biology/mechanisms-of-evolution/natural-selection, ecology/populations/scope-of-ecology]
+      - id: ecology/species-interactions/parasitism-in-ecology
+        title: "Parasitism in ecology"
+        summary: "How parasites live on their hosts, regulate host populations, and complete life cycles through several species."
+        prerequisites: [ecology/populations/scope-of-ecology, ecology/populations/exponential-population-growth]
+      - id: ecology/species-interactions/mutualism
+        title: "Mutualism"
+        summary: "Partnerships that benefit both sides, such as mycorrhizas, pollination and cleaning, and what keeps them from collapsing."
+        prerequisites: [ecology/populations/scope-of-ecology, evolutionary-biology/mechanisms-of-evolution/natural-selection]
+
+  - id: ecology/communities
+    title: "Communities"
+    pages:
+      - id: ecology/communities/species-diversity
+        title: "Species diversity"
+        summary: "Richness and evenness, the Shannon and Simpson indices, effective numbers of species, and comparing samples of different size."
+        prerequisites: [ecology/populations/scope-of-ecology]
+      - id: ecology/communities/food-webs-and-trophic-cascades
+        title: "Food webs and trophic cascades"
+        summary: "Who eats whom, keystone species, and effects that pass down a food chain."
+        prerequisites: [ecology/species-interactions/predator-prey-dynamics]
+      - id: ecology/communities/ecological-succession
+        title: "Ecological succession"
+        summary: "How a community changes after new land forms or a disturbance clears it, and what drives the change."
+        prerequisites: [ecology/communities/species-diversity]
+      - id: ecology/communities/island-biogeography
+        title: "Island biogeography"
+        summary: "The number of species on an island as a balance of immigration and extinction, and the species–area relation."
+        prerequisites: [ecology/communities/species-diversity]
+      - id: ecology/communities/latitudinal-diversity-gradient
+        title: "Latitudinal diversity gradient"
+        summary: "Why there are more species near the equator: the pattern, the main explanations and the evidence."
+        prerequisites: [ecology/communities/species-diversity, evolutionary-biology/speciation-and-phylogeny/speciation]
+
+  - id: ecology/ecosystems-and-biosphere
+    title: "Ecosystems and biosphere"
+    pages:
+      - id: ecology/ecosystems-and-biosphere/primary-production
+        title: "Primary production"
+        summary: "How much carbon plants and algae fix, how it is measured, and what limits it on land and in the sea."
+        prerequisites: [ecology/populations/scope-of-ecology]
+      - id: ecology/ecosystems-and-biosphere/energy-flow-in-ecosystems
+        title: "Energy flow in ecosystems"
+        summary: "Trophic levels, efficiencies of transfer, and why pyramids of energy never turn upside down."
+        prerequisites: [ecology/ecosystems-and-biosphere/primary-production, geophysics/climate-and-energy/physics-of-energy]
+      - id: ecology/ecosystems-and-biosphere/decomposition-and-nutrient-cycling
+        title: "Decomposition and nutrient cycling"
+        summary: "How dead matter returns its nutrients: decomposers, the rate of decay, and leaks from ecosystems."
+        prerequisites: [ecology/ecosystems-and-biosphere/primary-production]
+      - id: ecology/ecosystems-and-biosphere/eutrophication
+        title: "Eutrophication"
+        summary: "What excess nutrients do to lakes and coastal seas, from algal blooms to water without oxygen."
+        prerequisites: [ecology/ecosystems-and-biosphere/decomposition-and-nutrient-cycling]
+      - id: ecology/ecosystems-and-biosphere/terrestrial-biomes
+        title: "Terrestrial biomes"
+        summary: "How temperature and rainfall sort vegetation into tundra, forest, grassland and desert."
+        prerequisites: [ecology/ecosystems-and-biosphere/primary-production, geophysics/climate-and-energy/earths-radiative-balance]
+      - id: ecology/ecosystems-and-biosphere/aquatic-ecosystems
+        title: "Aquatic ecosystems"
+        summary: "Lakes, rivers, estuaries, reefs and the open ocean, sorted by light, depth, salt and nutrients."
+        prerequisites: [ecology/ecosystems-and-biosphere/primary-production]
+
+  - id: ecology/conservation
+    title: "Conservation"
+    pages:
+      - id: ecology/conservation/biodiversity-loss
+        title: "Biodiversity loss"
+        summary: "How fast species are disappearing compared with the fossil background, and the main causes."
+        prerequisites: [ecology/communities/species-diversity, evolutionary-biology/history-of-life/mass-extinctions]
+      - id: ecology/conservation/habitat-fragmentation
+        title: "Habitat fragmentation"
+        summary: "What happens when habitat is cut into pieces: smaller areas, edges, isolation and corridors."
+        prerequisites: [ecology/communities/island-biogeography, ecology/populations/metapopulations]
+      - id: ecology/conservation/invasive-species
+        title: "Invasive species"
+        summary: "Why some introduced species spread and harm native communities, the speed of the spread, and what can be done."
+        prerequisites: [ecology/species-interactions/ecological-niche, ecology/populations/exponential-population-growth]
+      - id: ecology/conservation/small-population-extinction
+        title: "Extinction of small populations"
+        summary: "Chance in births and deaths, bad years and loss of genetic variation, and how population viability is estimated."
+        prerequisites: [evolutionary-biology/population-genetics/genetic-drift, evolutionary-biology/population-genetics/inbreeding, ecology/populations/logistic-population-growth]
+      - id: ecology/conservation/climate-change-and-species
+        title: "Climate change and species"
+        summary: "Shifts in range and in the timing of life events, mismatches between species, and coral bleaching."
+        prerequisites: [ecology/species-interactions/ecological-niche, geophysics/climate-and-energy/earths-radiative-balance]
