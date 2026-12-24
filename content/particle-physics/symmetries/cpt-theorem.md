@@ -16,7 +16,7 @@ generated_by: claude-opus-5-6
 reviews: []
 ---
 
-Three operations turn a physical process into a different one. [Charge conjugation](charge-conjugation.md) $C$ replaces particles by antiparticles, [parity](intrinsic-parity.md) $P$ reverses positions, and [time reversal](../../quantum-mechanics/symmetries/time-reversal.md) $T$ reverses motion. The weak interaction respects none of them: it violates $C$ and $P$ as strongly as possible, and $T$ slightly. Yet nobody has ever seen a violation of the three applied together. The **CPT theorem** explains why. In any quantum field theory that is local and obeys special relativity, the combined operation is a symmetry, whether or not the separate ones are. It follows that a particle and its antiparticle have exactly the same mass and the same lifetime.
+Three operations turn a physical process into a different one. [Charge conjugation](charge-conjugation.md) $C$ replaces particles by antiparticles, [parity](intrinsic-parity.md) $P$ reverses positions, and [time reversal](../../quantum-mechanics/symmetries/time-reversal.md) $T$ reverses motion. The weak interaction respects none of them: it violates $C$ and $P$ as strongly as possible, and $T$ slightly. Yet no experiment has established a violation of the three applied together. The **CPT theorem** explains why. In any quantum field theory that is local and obeys special relativity, the combined operation is a symmetry, whether or not the separate ones are. It follows that a particle and its antiparticle have exactly the same mass and the same lifetime.
 
 ## The idea in words
 
@@ -111,7 +111,7 @@ $$
 ## Checks: what happens without the assumptions
 
 - **Dimensions.** The operation only changes signs of coordinates and conjugates constants, so $m_a$ and $m_{\bar a}$ are compared in the same units.
-- **Breaking Lorentz invariance.** Suppose empty space contained a fixed vector $b^\mu$ coupled to the axial current. The term has one field index instead of an even number, because $b^\mu$ is a constant and does not transform. It is odd under $CPT$. Searches for violation are often expressed as limits on such constants.
+- **Breaking Lorentz invariance.** Suppose empty space contained a fixed vector $b^\mu$ coupled to the axial current. The term has one field index instead of an even number, because $b^\mu$ is a constant and does not transform. It is odd under $CPT$. (Other terms that break Lorentz invariance, with a constant tensor of two indices, are even: Lorentz violation permits $CPT$ violation but does not always bring it.) Searches for violation are often expressed as limits on such constants.
 - **Non-relativistic limit.** Ordinary quantum mechanics with a fixed number of electrons needs no antiparticles, and the theorem says nothing about it. The exchange of matter and antimatter is forced only by relativity.
 
 ## Common mistakes and limits

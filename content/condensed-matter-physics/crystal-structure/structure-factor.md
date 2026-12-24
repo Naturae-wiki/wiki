@@ -6,7 +6,12 @@ prerequisites:
   - condensed-matter-physics/crystal-structure/bragg-and-laue-diffraction
 tags: [condensed-matter, crystallography, structure-factor, x-ray-diffraction, form-factor]
 aliases: [fattore di struttura, fattore di struttura geometrico]
-references: []
+references:
+  - title: Structure factor
+    author: Wikipedia contributors
+    url: https://en.wikipedia.org/wiki/Structure_factor
+    license: CC-BY-SA-4.0
+    note: Checked the absences of face-centred cubic and diamond crystals, the unit of one electron for amplitudes, the thermal reduction of peaks, and the other meaning of the term for liquids.
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -111,7 +116,7 @@ For equal numbers of equivalent planes, the 200 peak would be $(85.7/18.5)^2\app
 
 Potassium chloride has the same structure, with $a = 0.629\unit{nm}$. But $\mathrm{K^+}$ and $\mathrm{Cl^-}$ both have $18$ electrons, and their form factors are close. The odd peaks almost vanish: 111 falls to $0.5\%$ of 200. What remains, with all indices even, is the pattern of a simple cubic lattice with edge $a/2$. To X-rays, the two ions are nearly the same atom.
 
-![Left: calculated form factors of three ions against q. They start from the number of electrons, 10 or 18, and fall. Right: calculated powder patterns. In NaCl the peaks with odd indices, thick and lighter, are weak but visible; in KCl they almost disappear because the form factors of the two ions nearly cancel](../../../figures/condensed-matter-physics/crystal-structure/form-factors-and-powder-patterns.svg)
+![Left: calculated form factors of three ions against q. They start from the number of electrons, 10 or 18, and fall. Right: calculated powder patterns. In NaCl the peaks with odd indices, thick and red, are weak but visible; in KCl they almost disappear because the form factors of the two ions nearly cancel](../../../figures/condensed-matter-physics/crystal-structure/form-factors-and-powder-patterns.svg)
 
 ## Checks
 

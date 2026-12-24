@@ -5,7 +5,12 @@ summary: Inelastic scattering of light by molecules, shifting its frequency by v
 prerequisites: [atomic-molecular-optical-physics/molecules/vibrational-spectra]
 tags: [molecules, spectroscopy, raman-effect, polarizability, inelastic-scattering]
 aliases: [diffusione Raman, effetto Raman]
-references: []
+references:
+  - title: Raman scattering
+    author: Wikipedia contributors
+    url: https://en.wikipedia.org/wiki/Raman_scattering
+    license: CC-BY-SA-4.0
+    note: "Checked the 1928 discoveries in India and Moscow, Stokes and anti-Stokes lines, the polarizability rule, the fourth power of the frequency, thermometry, and mutual exclusion."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -19,7 +24,7 @@ An electric field displaces the electrons of a molecule and induces in it a smal
 
 In terms of photons, a photon of the beam is replaced by another with less energy, the difference being left in the molecule. This is **Stokes** scattering. If the molecule already had vibrational energy, it may give it to the photon, which leaves with more. This is **anti-Stokes** scattering.
 
-![Left: Rayleigh, Stokes and anti-Stokes scattering between two vibrational levels; the dashed horizontal lines are not energy levels. Right: calculated rotational Raman spectrum of nitrogen at 300 K, with Stokes lines solid and anti-Stokes lines dashed; the strengths alternate between even and odd J](../../../figures/atomic-molecular-optical-physics/molecules/n2-raman-spectrum.svg)
+![Left: Rayleigh, Stokes and anti-Stokes scattering between two vibrational levels; the dashed horizontal lines are not energy levels. Right: calculated rotational Raman spectrum of nitrogen at 300 K, with Stokes lines solid, at a negative change of wavenumber and so a positive Raman shift, and anti-Stokes lines dashed; the strengths alternate between even and odd J](../../../figures/atomic-molecular-optical-physics/molecules/n2-raman-spectrum.svg)
 
 ## Precise statement
 
@@ -56,7 +61,7 @@ $$
 
 A detector that counts photons measures the third power instead of the fourth.
 
-**Rotational rule.** Let $\alpha_\parallel$ and $\alpha_\perp$ be the polarizabilities along and across the axis, and $\theta$ the angle between the axis and the field. The dipole component along the field is $(\alpha_\perp+(\alpha_\parallel-\alpha_\perp)\cos^2\theta)E$. The rotational wave functions are the spherical harmonics $Y_{JM}$, and multiplication by $\cos\theta$ changes $J$ by $\pm1$. Multiplication by $\cos^2\theta$ does so twice and changes $J$ by $0$ or $\pm2$. Classically, a molecule that has turned by half a revolution presents the same polarizability again, so the modulation has twice the rotation frequency.
+**Rotational rule.** Let $\alpha_\parallel$ and $\alpha_\perp$ be the polarizabilities along and across the axis, and $\theta$ the angle between the axis and the field. The dipole component along the field is $(\alpha_\perp+(\alpha_\parallel-\alpha_\perp)\cos^2\theta)E$. The rotational wave functions are the spherical harmonics $Y_{JM}$, where $J$ is the rotational quantum number and $M$ gives the component of the angular momentum along the field, and multiplication by $\cos\theta$ changes $J$ by $\pm1$. Multiplication by $\cos^2\theta$ does so twice and changes $J$ by $0$ or $\pm2$. Classically, a molecule that has turned by half a revolution presents the same polarizability again, so the modulation has twice the rotation frequency.
 
 **Rotational lines.** With levels $BJ(J+1)$, where $B$ is the rotational constant as an energy, the Stokes transition $J\to J+2$ has the shift
 

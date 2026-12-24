@@ -71,7 +71,7 @@ $$
 S_0 + \int J\phi = \int\dd^4x\left[-\tfrac12\,\phi\,(\partial_\mu\partial^\mu + m^2 - i\epsilon)\,\phi + J\phi\right].
 $$
 
-The small term $+\tfrac i2\epsilon\phi^2$ gives the integrand a factor $e^{-\epsilon\int\phi^2/2}$, which makes the integral converge. The exponent is stationary at the solution $\phi_J$ of $(\partial_\mu\partial^\mu + m^2)\phi_J = J$. Since $(\partial_\mu\partial^\mu + m^2)D_F(x - y) = -i\delta^4(x - y)$, this solution is
+The small term $+\tfrac i2\epsilon\phi^2$ gives the integrand a factor $e^{-\epsilon\int\phi^2/2}$, which makes the integral converge. The exponent is stationary at the solution $\phi_J$ of $(\partial_\mu\partial^\mu + m^2)\phi_J = J$. Since $(\partial_\mu\partial^\mu + m^2)D_F(x - y) = -i\delta^4(x - y)$, and the $-i\epsilon$ selects $D_F$ among the Green's functions of this operator, the solution is
 
 $$
 \phi_J(x) = i\int\dd^4y\,D_F(x - y)\,J(y) .
@@ -127,13 +127,13 @@ The self-energy terms, with $g_1^2$ and $g_2^2$, are infinite but do not depend 
 
 ## Worked example 2: one variable
 
-Replace the field by a single real variable $q$ and the oscillating weight by a real one. All the structure survives, and everything can be computed:
+Replace the field by a single real variable $q$ and the oscillating weight by a real one. The structure of sources, vertices and connected parts survives, and everything can be computed:
 
 $$
 Z(J) = \frac{1}{\mathcal N}\int_{-\infty}^\infty\dd q\;e^{-\frac12q^2 - \frac{g}{4!}q^4 + Jq} = \frac{1}{\mathcal N}\,\exp\left(-\frac{g}{4!}\frac{\dd^4}{\dd J^4}\right)e^{J^2/2} .
 $$
 
-The propagator is 1 and each vertex is $-g$, so a diagram equals $(-g)^V/S$. The second moment, from two derivatives at $J = 0$, is
+The second form is understood as a power series in $g$. The propagator is 1 and each vertex is $-g$, so a diagram equals $(-g)^V/S$. The second moment, from two derivatives at $J = 0$, is
 
 $$
 \langle q^2\rangle = 1 - \frac g2 + \left(\frac14 + \frac14 + \frac16\right)g^2 - \cdots = 1 - \frac g2 + \frac{2g^2}{3} - \cdots

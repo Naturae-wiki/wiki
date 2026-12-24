@@ -21,13 +21,13 @@ references:
     author: Arnaud Amblard, Aurélien Drezet
     url: https://arxiv.org/abs/2604.17507
     license: CC-BY-4.0
-    note: Checked the role of a preferred foliation in relativistic versions, the spinor form and the open question of arrival times.
+    note: Checked the role of a preferred foliation in relativistic versions, and the spinor form of the velocity with its possible extra spin term.
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
 ---
 
-In an interference experiment with single electrons, each electron makes one small spot on the screen, and the spots add up to a pattern of fringes. The simplest reading is that there are both particles and a wave: the wave passes through both slits, each particle passes through one, and the wave steers the particles. Bohmian mechanics, also called the de Broglie-Bohm or pilot-wave theory, turns this reading into precise equations. It has no collapse and no special role for measurement, and for non-relativistic particles it gives the same statistics as ordinary quantum mechanics.
+In an interference experiment with single electrons, each electron makes one small spot on the screen, and the spots add up to a pattern of fringes. The simplest reading is that there are both particles and a wave: the wave passes through both slits, each particle passes through one, and the wave steers the particles. Bohmian mechanics, also called the de Broglie-Bohm or pilot-wave theory, turns this reading into precise equations. It has no collapse and no special role for measurement, and for non-relativistic particles, given one assumption about initial positions, it gives the same statistics of measurement results as ordinary quantum mechanics.
 
 ## The idea in words
 
@@ -87,7 +87,7 @@ Let $x$ be the coordinate of the system and $y$ that of a pointer. The interacti
 
 For this $Y$ all other terms vanish, and the guiding equation for the system uses $\phi_b$ alone. The empty branches still exist, but [decoherence](../open-systems/decoherence.md) makes it practically impossible for them to overlap with the occupied one again. The system then behaves as if the state had collapsed.
 
-Not every measurement reveals a value that was there before. For a particle with spin the wave function is a spinor $\psi$, and the velocity is $(\hbar/m)\,\mathrm{Im}(\psi^\dagger\nabla\psi)/\psi^\dagger\psi$. In an idealized Stern-Gerlach magnet and for a symmetric packet in an equal superposition, a particle that starts above the midplane leaves in the upper beam. If the magnet is turned so that spin up is deflected downwards, the same initial position gives the opposite spin. The result belongs to the particle *and* the apparatus. This is how the theory complies with the *Kochen-Specker theorem*.
+Not every measurement reveals a value that was there before. For a particle with spin the wave function is a spinor $\psi$, and the simplest choice of velocity is $(\hbar/m)\,\mathrm{Im}(\psi^\dagger\nabla\psi)/\psi^\dagger\psi$. (Some authors add a spin term, which leaves the statistics $|\psi|^2$ unchanged.) In an idealized Stern-Gerlach magnet and for a symmetric packet in an equal superposition, a particle that starts above the midplane leaves in the upper beam. If the field gradient is reversed, so that spin up is deflected downwards, the same initial position gives the opposite spin. The result belongs to the particle *and* the apparatus. This is how the theory complies with the *Kochen-Specker theorem*.
 
 ## Checks
 
@@ -118,4 +118,4 @@ Supporters give three main reasons. Measurement is an ordinary process, describe
 
 ## History and connections
 
-Louis de Broglie proposed the theory in 1927. David Bohm rediscovered it in 1952 and added the analysis of measurement. It is one of three ways to escape the [measurement problem](measurement-problem.md): add variables, as here, change the dynamics, as *objective collapse theories* do, or accept all the results, as *many-worlds* does. The wider debate is surveyed in the [philosophy of quantum mechanics](../../history-and-philosophy-of-physics/philosophy-of-physics/philosophy-of-quantum-mechanics.md).
+Louis de Broglie proposed the theory in 1927. David Bohm rediscovered it in 1952 and added the analysis of measurement. It is one of several responses to the [measurement problem](measurement-problem.md): add variables, as here, change the dynamics, as *objective collapse theories* do, accept all the results, as *many-worlds* does, or change what the state is taken to mean, as *Copenhagen* views and *QBism* do. The wider debate is surveyed in the [philosophy of quantum mechanics](../../history-and-philosophy-of-physics/philosophy-of-physics/philosophy-of-quantum-mechanics.md).

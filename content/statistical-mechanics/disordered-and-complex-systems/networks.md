@@ -24,7 +24,7 @@ In a crystal every atom has the same number of neighbours, and two atoms far apa
 
 First, they are **small**: a few steps lead from almost any point to any other, even among millions. Second, they are **clustered**: two friends of the same person are often friends of each other. Third, many are very **unequal**: most points have few links while a few, the *hubs*, have a great many.
 
-No single simple model shows all three. The strategy is to build one model for each feature and see what it implies. Random links make a network small. A mixture of order and a little randomness makes it both small and clustered. Growth in which the rich get richer makes hubs.
+None of the simplest models shows all three. The strategy is to build one model for each feature and see what it implies. Random links make a network small. A mixture of order and a little randomness makes it both small and clustered. Growth in which the rich get richer makes hubs.
 
 ## Precise statement
 
@@ -38,7 +38,7 @@ A **network** or graph is a set of $N$ **nodes** and a set of **links**, each jo
 
 ## Random graphs
 
-Join each pair of nodes independently with probability $c/N$, where $c$ is fixed. This is the random graph studied by Paul Erdős and Alfréd Rényi around 1960.
+Join each pair of nodes independently with probability $c/N$, where $c$ is fixed. This random graph is named after Paul Erdős and Alfréd Rényi, who studied a nearly identical one, with a fixed total number of links, around 1960.
 
 **Degrees.** A node has about $N$ independent chances of a link, each with probability $c/N$. The number of successes follows the [Poisson distribution](../../probability-and-statistics/probability/binomial-and-poisson-distributions.md) for large $N$:
 
@@ -119,7 +119,7 @@ The argument assumes that the degrees of linked nodes are independent and that s
 - **Random graph.** For the Poisson distribution $\langle k^2\rangle=c^2+c$, so $\kappa=c+1$ and $f_\text{c}=1-1/c$. For $c=6$ it is $0.83$. In the figure the cluster holds $6\%$ of the nodes at $f=0.80$ and practically none at $0.85$.
 - **Grown network.** Hubs make $\langle k^2\rangle$ large. The simulated network has $\kappa=23.7$ and $f_\text{c}=0.96$. For $\gamma\le3$ the second moment diverges as $N\to\infty$ and $f_\text{c}\to1$: random failures never break an infinite network of this kind.
 
-The same hubs are a weakness if they are chosen on purpose. Removing nodes in order of their original degree breaks the grown network at $f$ just below $0.30$, against about $0.55$ for the random graph.
+The same hubs are a weakness if they are chosen on purpose. Removing nodes in order of their original degree breaks the grown network at $f$ between $0.25$ and $0.30$, against about $0.55$ for the random graph.
 
 ## Checks
 
@@ -138,4 +138,4 @@ The same hubs are a weakness if they are chosen on purpose. Removing nodes in or
 
 ## Connections
 
-The page extends [percolation](../critical-phenomena/percolation.md) from lattices to graphs without geometry, where mean-field reasoning becomes accurate because loops are rare. Replacing "node removed" by "person immune" gives a theory of epidemics, in which $f_\text{c}$ is the fraction to be immunized at random. Networks are also the substrate on which other models of this branch are placed, from Ising spins to the random couplings of *spin glasses*.
+The page extends [percolation](../critical-phenomena/percolation.md) from lattices to graphs without geometry, where mean-field reasoning becomes accurate because loops are rare. Replacing "node removed" by "person immune" gives a theory of epidemics, in which $f_\text{c}$ is the fraction to be immunized at random if every contact transmits the disease. Networks are also the substrate on which other models of this branch are placed, from Ising spins to the random couplings of *spin glasses*.

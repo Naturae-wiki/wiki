@@ -94,7 +94,7 @@ $$
 
 The second formula holds for distinct products and an amplitude that does not depend on direction. For identical products it is halved.
 
-![Left: a two-body collision in the centre-of-mass frame, with incoming momenta solid and outgoing momenta dashed. Right: cross sections for a constant amplitude of modulus 1 and incoming particles of mass 135 MeV; solid, elastic scattering; dashed, production of two particles of mass 200 MeV, which starts from zero at 400 MeV](../../../figures/quantum-field-theory/interactions/two-body-cross-section.svg)
+![Left: a two-body collision in the centre-of-mass frame, with incoming momenta solid and outgoing momenta dashed. Right: cross sections for a constant amplitude of modulus 1 and incoming particles of mass 135 MeV; solid, elastic scattering; dashed, production of two identical particles of mass 200 MeV, which starts from zero at 400 MeV](../../../figures/quantum-field-theory/interactions/two-body-cross-section.svg)
 
 ## Worked examples
 
@@ -112,18 +112,18 @@ $$
 
 with $1\unit{fm^2} = 10\unit{mb}$. The number illustrates the method. Real pions interact strongly and are not described by this model.
 
-**An amplitude from a lifetime.** The formulas also work backwards. The short-lived neutral kaon, of mass $497.6\unit{MeV}$, lives on average $8.954\times10^{-11}\unit{s}$ and decays to $\pi^0\pi^0$ in $30.6\%$ of cases. Its total width is $\hbar/\tau = 6.582\times10^{-22}\unit{MeV\,s}/8.954\times10^{-11}\unit{s} = 7.35\times10^{-12}\unit{MeV}$, and the partial width is $\Gamma = 2.25\times10^{-12}\unit{MeV}$. Each pion of mass $134.98\unit{MeV}$ has $|\vec p_f| = \sqrt{M^2/4 - m_\pi^2} = 209.0\unit{MeV}$. The pions are identical, so $\Gamma = |\vec p_f||\mathcal M|^2/(16\pi M^2)$ and
+**An amplitude from a lifetime.** The formulas also work backwards. The short-lived neutral kaon, of mass $497.6\unit{MeV}$, lives on average $8.954\times10^{-11}\unit{s}$ and decays to $\pi^0\pi^0$ in $30.7\%$ of cases. Its total width is $\hbar/\tau = 6.582\times10^{-22}\unit{MeV\,s}/8.954\times10^{-11}\unit{s} = 7.35\times10^{-12}\unit{MeV}$, and the partial width is $\Gamma = 2.26\times10^{-12}\unit{MeV}$. Each pion of mass $134.98\unit{MeV}$ has $|\vec p_f| = \sqrt{M^2/4 - m_\pi^2} = 209.0\unit{MeV}$. The pions are identical, so $\Gamma = |\vec p_f||\mathcal M|^2/(16\pi M^2)$ and
 
 $$
-|\mathcal M| = \sqrt{\frac{16\pi M^2\,\Gamma}{|\vec p_f|}} = 3.66\times10^{-4}\unit{MeV} .
+|\mathcal M| = \sqrt{\frac{16\pi M^2\,\Gamma}{|\vec p_f|}} = 3.67\times10^{-4}\unit{MeV} .
 $$
 
 It has the dimension of mass, as $4 - 3 = 1$ requires. Compared with $M$ the ratio is $7.4\times10^{-7}$: this is a weak-interaction decay.
 
 ## Checks
 
-- **Dimensions.** $\dd\Pi_2$ and the $2\to2$ amplitude are dimensionless, so $\sigma$ scales as $1/s$, a mass to the power $-2$, which is an area. $\Gamma$ is a mass, which is an inverse time.
-- **Threshold.** If the products are heavier than the initial particles, $|\vec p_f| \to 0$ at the minimum energy, and the cross section starts from zero as in the figure. In the opposite case, an exothermic reaction, $\sigma$ grows as $1/|\vec p_i|$ for slow particles.
+- **Dimensions.** $\dd\Pi_2$ and the $2\to2$ amplitude are dimensionless, so $\sigma$ has the dimension of $1/s$, a mass to the power $-2$, which is an area. $\Gamma$ is a mass, which is an inverse time.
+- **Threshold.** If the products are heavier than the initial particles, $|\vec p_f| \to 0$ at the minimum energy, and the cross section starts from zero as in the figure. In the opposite case, an exothermic reaction, $\sigma$ grows as $1/|\vec p_i|$ for slow particles, as long as $\mathcal M$ tends to a constant.
 - **Unitarity.** Write $S = 1 + i\mathsf T$. Then $S^\dagger S = 1$ becomes $-i(\mathsf T - \mathsf T^\dagger) = \mathsf T^\dagger\mathsf T$. Between equal initial and final states this gives the **optical theorem**, $\operatorname{Im}\mathcal M(\text{forward}) = 2|\vec p_i|\sqrt s\,\sigma_\text{tot}$ in the centre-of-mass frame. In $\phi^4$ theory the right side is $\lambda^2|\vec p_i|/(16\pi\sqrt s)$ at lowest order, or $0.00592$ in the example. The left side comes from the one-loop diagram, whose imaginary part, computed separately, has the same value.
 
 ## Common mistakes and limits

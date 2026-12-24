@@ -110,7 +110,7 @@ Full relativistic calculations give $4.7\times10^{-3}$. Agreement this good is l
 
 ![Left: calculated electron spectrum of caesium-137 per 100 decays. The continuous spectrum of the main beta branch ends at 514 keV; beyond it stand the conversion lines, K at 624 keV and the smaller group L, M near 656 keV, drawn with a width of 12 keV. Right: K coefficient divided by the cube of Z against energy. Lines are the formula for E1, E2 and E3; circles and squares are tabulated E2 values for light and heavy atoms](../../../figures/nuclear-physics/decays/conversion-lines-and-coefficients.svg)
 
-**Erbium-166.** The first excited state, at $80.6\unit{keV}$, decays by $E2$. From its measured transition strength, photon emission alone would give a mean lifetime of $20.9\unit{ns}$. The measured value is $2.69\unit{ns}$, shorter by a factor of $7.8$. The tabulated $\alpha=6.78$ predicts the same factor, $1+\alpha=7.78$. Seven decays out of eight produce an electron.
+**Erbium-166.** The first excited state, at $80.6\unit{keV}$, decays by $E2$. Its transition strength can be measured without waiting for the decay, by exciting the nucleus with the electric field of passing alpha particles. From that strength, photon emission alone would give a mean lifetime of $20.6\unit{ns}$. The lifetime measured directly is $2.67\unit{ns}$, shorter by a factor of $7.7$. The tabulated $\alpha=6.78$ predicts almost the same factor, $1+\alpha=7.78$. Seven decays out of eight produce an electron.
 
 ## After the electron has left
 
@@ -122,7 +122,7 @@ If the initial and final nuclear states both have $I^\pi=0^+$, the transition is
 
 - **Dimensions.** In $\lambda_{e,\mathrm K}$, $|q|^2k^{2L-3}/a^3$ has units $\mathrm{m^{2L}\,m^{3-2L}\,m^{-3}}=1$. What remains, $m_ec^2/\hbar$, is $\mathrm{s^{-1}}$.
 - **No electrons.** A fully ionized atom has $\alpha=0$ and lives longer. For bare barium-137 the half-life of $153\unit{s}$ would become $153\times1.112=170\unit{s}$.
-- **Extreme case.** The isomer of thorium-229 lies only $8.36\unit{eV}$ above the ground state, which is enough to remove the outermost electron of the neutral atom. There $\alpha\approx10^9$, and the lifetime is about $10\unit{\mu s}$. In a thorium ion, whose electrons are bound more tightly, conversion is impossible and the isomer lives about $10^9$ times longer.
+- **Extreme case.** The isomer of thorium-229 lies only $8.36\unit{eV}$ above the ground state, which is enough to remove the outermost electron of the neutral atom. There the calculated $\alpha$ is near $10^9$, and the lifetime is about $10\unit{\mu s}$. In a transparent crystal, where every electron is bound more tightly than that, conversion is impossible and the isomer emits a photon, with a half-life measured in magnesium fluoride of about eleven minutes. That is some $10^8$ times longer.
 
 ## Common mistakes and limits
 

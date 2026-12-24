@@ -81,7 +81,7 @@ At large $U$ the difference is $8\ln2\;t^2/U$. At small $U$ the estimate fails: 
 
 At $\Delta\gg k_\text{B}T$ the charges are frozen, but each site has a spin. Virtual hops couple neighbours with the antiferromagnetic exchange $4t^2/U$. Most Mott insulators therefore order antiferromagnetically at low temperature.
 
-This raises a question. An antiferromagnet has a magnetic cell twice as large, which contains two electrons. Could one not say that its bands are filled, as in an ordinary insulator? John Slater proposed this in 1951. The test is temperature. If the order creates the gap, the gap must disappear when the order melts. If repulsion creates it, the insulator survives. At strong coupling the gap is set by $U$ and has nothing to do with order.
+This raises a question. An antiferromagnet has a magnetic cell twice as large, which contains two electrons. Could one not say that its bands are filled, as in an ordinary insulator? John Slater proposed this in 1951. The test is temperature. If the order creates the gap, the gap must disappear when the order melts. If repulsion creates it, the insulator survives. At strong coupling the gap is set mainly by $U$ and does not need the order.
 
 ## Worked example
 

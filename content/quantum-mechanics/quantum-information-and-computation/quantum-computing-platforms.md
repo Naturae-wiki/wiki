@@ -82,11 +82,11 @@ $$
 
 For barium at $\omega/2\pi = 1\unit{MHz}$ this is $3.7\unit{\mu m}$, far too much for the internal states to feel each other. The ions do share their motion. Laser beams push each ion with a force that depends on its qubit state; the pair moves around a loop in position and momentum and returns to rest, with a phase that depends on *both* qubits. This is a controlled-phase gate in a different form. It takes many periods of the motion, hence microseconds rather than nanoseconds.
 
-**The consequences.** Isolation is superb: a single $^{171}\mathrm{Yb}^+$ ion kept its phase for more than 10 minutes in an experiment of January 2017. Long chains have crowded modes of motion, so large machines keep small groups and carry ions between zones. Any pair can then be brought together. A 98-qubit machine reported in November 2025 had an average two-qubit error of $7.9\times10^{-4}$. Its gate took about $70\unit{\mu s}$, but a complete layer of gates between random pairs took $55\unit{ms}$, mostly for transport and cooling.
+**The consequences.** Isolation is superb: a single $^{171}\mathrm{Yb}^+$ ion kept its phase for more than 10 minutes in an experiment of January 2017, with the help of refocusing pulses. Long chains have crowded modes of motion, so some large machines keep small groups and carry ions between zones. Any pair can then be brought together. A 98-qubit machine reported in November 2025 had an average two-qubit error of $7.9\times10^{-4}$. Its gate took about $70\unit{\mu s}$, but a complete layer of gates between random pairs took $55\unit{ms}$, mostly for transport and cooling.
 
 ## Neutral atoms
 
-**The states.** Focused laser beams, called optical tweezers, each hold one atom, often rubidium, with the qubit again in hyperfine levels. Neutral atoms do not repel, so thousands fit in one vacuum chamber. In March 2024 an array held 6100 atoms, with a coherence time of $12.6\unit s$.
+**The states.** Focused laser beams, called optical tweezers, each hold one atom, often rubidium, with the qubit usually again in hyperfine levels. Neutral atoms do not repel, so thousands fit in one vacuum chamber. In March 2024 an array held 6100 caesium atoms, with a coherence time of $12.6\unit s$ under refocusing pulses and $14\unit{ms}$ without them.
 
 **The interaction.** In the ground state two atoms a few micrometres apart ignore each other. A laser can excite them to a **Rydberg state**, in which one electron is very far from the nucleus and is easily displaced by the field of the other atom. The energy of two such atoms at distance $R$ is shifted by $V = C_6/R^6$, where the constant $C_6$ grows roughly as the eleventh power of the principal quantum number. If $V$ is much larger than $\hbar\Omega$, with $\Omega$ the rate at which the laser drives the atom and $\hbar = h/2\pi$, only one of the two can be excited. This is the **Rydberg blockade**. It gives the pair a phase that depends on both states.
 
@@ -98,9 +98,9 @@ $$
 
 Because of the sixth root, the radius hardly depends on the laser.
 
-**The consequences.** The time scale of a gate is $2\pi/\Omega\approx0.2\unit{\mu s}$. Errors come from the short life of the Rydberg state and from scattered laser light. The 2023 experiment reached a two-qubit fidelity of $99.5\%$, and one of March 2026 reached $99.86\%$. Atoms can be moved during a computation, which gives flexible connections but costs time. Atoms are also lost and must be replaced.
+**The consequences.** The time scale of a gate is $2\pi/\Omega\approx0.2\unit{\mu s}$. Errors come from the short life of the Rydberg state and from scattered laser light. The 2023 experiment reached a two-qubit fidelity of $99.5\%$ on rubidium. One of March 2026, on strontium, quotes $99.86\%$, but only after discarding the runs in which a check found an atom outside the two qubit states; without this selection it is $98.74\%$. Atoms can be moved during a computation, which gives flexible connections but costs time. Atoms are also lost and must be replaced.
 
-![Left: the first levels of a transmon with a Josephson energy of 12 GHz and a charging energy of 0.2 GHz, in its cosine well; the spacing falls from 4.17 to 3.94 and 3.69 GHz, unlike the equal spacing of an LC circuit, shown dashed. Right: two-qubit gate time, dot, and coherence time, square, of three platforms on a logarithmic scale, with the years of the measurements](../../../figures/quantum-mechanics/quantum-information-and-computation/platforms-levels-and-times.svg)
+![Left: the first levels of a transmon with a Josephson energy of 12 GHz and a charging energy of 0.2 GHz, in its cosine well; the spacing falls from 4.17 to 3.94 and 3.69 GHz, unlike the equal spacing of an LC circuit, shown dashed. Right: two-qubit gate time, dot, and coherence time with refocusing pulses, square, of three platforms on a logarithmic scale, with the years of the measurements](../../../figures/quantum-mechanics/quantum-information-and-computation/platforms-levels-and-times.svg)
 
 ## Photons
 

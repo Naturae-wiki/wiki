@@ -105,7 +105,7 @@ The negative $\lambda$ would be a negative temperature. It is possible here beca
 
 ## Landauer's principle
 
-A memory that holds an unknown bit has two possible states. After a reset to 0 it has one. Its entropy has fallen by $k_\text{B}\ln2$, so the entropy of something else must rise. Rolf Landauer argued in 1961 that the difference appears as heat: erasing one unknown bit in contact with surroundings at temperature $T$ releases on average at least
+Take a memory whose states 0 and 1 are alike, with the same internal entropy. If it holds an unknown bit it has two possible states. After a reset to 0 it has one. Its entropy has fallen by $k_\text{B}\ln2$, so the entropy of something else must rise. Rolf Landauer argued in 1961 that the difference appears as heat: erasing one unknown bit in contact with surroundings at temperature $T$ releases on average at least
 
 $$
 \langle\mathcal Q\rangle\ge k_\text{B}T\ln2

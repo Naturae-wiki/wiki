@@ -33,7 +33,7 @@ Erwin Schrödinger made the difficulty vivid in 1935. An atom that may or may no
 
 ## Precise statement
 
-The problem can be put as three claims, a form due to the philosopher Tim Maudlin.
+The problem can be put as three claims, in a form adapted from the philosopher Tim Maudlin.
 
 1. **Completeness.** The quantum state specifies all the physical properties of a system.
 2. **Linearity.** The state always evolves by a linear, unitary operator.

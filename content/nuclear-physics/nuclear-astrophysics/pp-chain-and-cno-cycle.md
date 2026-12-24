@@ -119,7 +119,7 @@ The fusion page shows that near a temperature $T$ the reactivity varies as $T^\n
 - For $p+p$ the Gamow energy is $E_G=493\unit{keV}$, so $E_0=6.0\unit{keV}$ and $\nu=3.9$.
 - For $p+{}^{14}\mathrm N$ it is $E_G=45.1\unit{MeV}$, so $E_0=27\unit{keV}$ and $\nu=20$.
 
-Raise the temperature by $10\%$ and the pp rate grows by a factor $1.45$, the CNO rate by a factor of more than $6$. The two curves must cross. For the composition of the figure this happens at $18.7\times10^6\unit{K}$. The value depends only weakly on the assumptions, because the curves cross at a steep angle: with ten times less nitrogen it is $22\times10^6\unit{K}$.
+Raise the temperature by $10\%$ and the pp rate grows by a factor $1.44$, the CNO rate by a factor of more than $6$. The two curves must cross. For the composition of the figure this happens at $18.7\times10^6\unit{K}$. The value depends only weakly on the assumptions, because the curves cross at a steep angle: with ten times less nitrogen it is $22\times10^6\unit{K}$.
 
 The centre of the Sun lies below the crossing. Stars somewhat heavier than the Sun are hotter and lie above it. Their energy is then released in a very small central region, and the flow of heat becomes so intense that the core is stirred by convection.
 

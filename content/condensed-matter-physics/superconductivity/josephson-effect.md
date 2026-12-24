@@ -6,7 +6,12 @@ prerequisites:
   - condensed-matter-physics/superconductivity/bcs-theory
 tags: [condensed-matter, superconductivity, josephson-junction, tunneling, squid]
 aliases: [effetto Josephson, giunzione Josephson]
-@@REF@@
+references:
+  - title: Josephson effect
+    author: Wikipedia contributors
+    url: https://en.wikipedia.org/wiki/Josephson_effect
+    license: CC-BY-SA-4.0
+    note: "Checked the 1962 prediction and Josephson's position at the time, the first observation reported in 1963, the sine relation, and the use in voltage standards and SQUIDs."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -95,7 +100,7 @@ over a whole range of current. These intervals of constant voltage, vertical in 
 
 ## Interference in a magnetic field
 
-Connect two equal junctions $a$ and $b$ in parallel, so that they form a loop enclosing the magnetic flux $\Phi$. Inside a thick superconductor, away from the surface, the phase follows the vector potential, $\hbar\nabla\theta=-2e\vec A$. Going once around the loop, the phase must return to its value up to a multiple of $2\pi$. The two phase differences therefore cannot be equal: they satisfy $\varphi_a-\varphi_b=2\pi\Phi/\Phi_0$, up to such a multiple. Adding the currents,
+Connect two equal junctions $a$ and $b$ in parallel, so that they form a loop enclosing the magnetic flux $\Phi$. Inside a thick superconductor, away from the surface, the phase follows the vector potential, $\hbar\nabla\theta=-2e\vec A$. Going once around the loop, the phase must return to its value up to a multiple of $2\pi$. The two phase differences therefore cannot be equal: they satisfy $\varphi_a-\varphi_b=2\pi\Phi/\Phi_0$, up to such a multiple. Here $\Phi$ is the total flux; if the loop is small, the flux made by its own current can be neglected. Adding the currents,
 
 $$
 I=I_c(\sin\varphi_a+\sin\varphi_b)=2I_c\cos\!\left(\frac{\pi\Phi}{\Phi_0}\right)\sin\frac{\varphi_a+\varphi_b}2,\qquad I_\text{max}=2I_c\left|\cos\frac{\pi\Phi}{\Phi_0}\right| .

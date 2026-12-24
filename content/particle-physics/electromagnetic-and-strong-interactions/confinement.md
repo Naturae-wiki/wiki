@@ -118,7 +118,7 @@ This agrees with the tension obtained from heavy quarks, an entirely different s
 
 - **"The force grows with distance."** The *energy* grows. The force tends to a constant.
 - **"The potential rises for ever."** Only without light quarks. In nature the string breaks, and confinement then shows itself in the neutrality of all fragments, not in an infinite potential.
-- **"The coupling is strong, so quarks are confined."** A large coupling at long distance is not sufficient by itself. The tube forms because gluons carry color.
+- **"The coupling is strong, so quarks are confined."** A large coupling at long distance is not a sufficient explanation by itself. What has to be explained is why the field gathers into a tube, and the color charge of the gluons is regarded as an essential ingredient.
 - **"Confined" means "bound".** A bound electron can be freed with a finite energy. A quark cannot be freed at any energy.
 - **"Quarks are therefore only a mathematical device."** They are seen as point-like scatterers in deep inelastic scattering, and as the origin of jets.
 

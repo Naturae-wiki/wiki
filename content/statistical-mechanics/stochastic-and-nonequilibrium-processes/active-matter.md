@@ -16,7 +16,7 @@ generated_by: claude-opus-5-6
 reviews: []
 ---
 
-A flock of starlings, a swarm of bacteria and a suspension of colloidal beads that burn a fuel on one side have something in common. Each of their units takes energy from its surroundings and turns it into motion. Such systems are called active matter. They look at first like a gas or a liquid of unusually lively particles, but they do things that no system in thermal equilibrium can do, such as flowing without being pushed or condensing without any attraction.
+A flock of starlings, a swarm of bacteria and a suspension of colloidal beads that burn a fuel on one side have something in common. Each of their units takes energy from its surroundings and turns it into motion. Such systems are called active matter. They look at first like a gas or a liquid of unusually lively particles, but they do things that no system in thermal equilibrium can do, such as flowing steadily without being pushed, or separating like a liquid and its vapour without any attraction.
 
 ## The idea in words
 
@@ -113,7 +113,7 @@ $$
 \vec j=-\frac{v\tau}{2}\left(v+\rho\frac{\dd v}{\dd\rho}\right)\nabla\rho=-\frac{v_0^2\tau}{2}\left(1-\frac{\rho}{\rho_*}\right)\left(1-\frac{2\rho}{\rho_*}\right)\nabla\rho
 $$
 
-For $\rho>\rho_*/2$ the coefficient of $\nabla\rho$ becomes positive, so particles flow towards the denser regions. A small excess grows: slow particles gather, and gathering makes them slower. The uniform state splits into a dense and a dilute phase. This is **motility-induced phase separation**. In equilibrium it would require an attraction, and here there is none. The neglected thermal diffusion opposes the instability, so it occurs only when swimming dominates strongly.
+For $\rho>\rho_*/2$ the coefficient of $\nabla\rho$ becomes positive, so particles flow towards the denser regions. A small excess grows: slow particles gather, and gathering makes them slower. The uniform state splits into a dense and a dilute phase. This is **motility-induced phase separation**. In equilibrium the separation of a fluid into a dense and a dilute fluid requires an attraction, and here there is none. The neglected thermal diffusion opposes the instability, so it occurs only when swimming dominates strongly.
 
 ## Flocking
 
@@ -134,7 +134,7 @@ With $800$ particles the simulation gives $\varphi=0.97$ at $\eta=0.1$ and $0.03
 ## Common mistakes
 
 - **Calling anything that moves active.** Grains carried by a flowing river are driven from outside. Activity means that each unit has its own energy supply and direction.
-- **Treating activity as a higher temperature.** This works for the spreading of a free particle. It fails for $\rho\propto1/v$, which no Boltzmann distribution reproduces.
+- **Treating activity as a higher temperature.** This works for the spreading of a free particle. It fails for $\rho\propto1/v$: a passive bead does not gather where it moves slowly, whatever the temperature.
 - **Mixing dimensions.** In three dimensions $\tau=1/2D_\text{r}$ and $D_\text{eff}=D+v^2\tau/3$.
 - **Reading a smooth curve as a continuous transition.** In a small Vicsek system the order changes gradually. Large simulations show dense moving bands near the onset and a discontinuous change.
 - **Forgetting the fluid.** A real swimmer sets the water in motion and acts on its neighbours through it. The models here ignore this.

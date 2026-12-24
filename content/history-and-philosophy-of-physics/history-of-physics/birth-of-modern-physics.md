@@ -21,6 +21,11 @@ references:
     url: "https://openstax.org/details/books/physics"
     license: "CC-BY-4.0"
     note: "Checked Thomson's electron (1897) and model of the atom (1904), and Bohr's hydrogen theory (1913)."
+  - title: "Timeline of quantum mechanics"
+    author: "Wikipedia contributors"
+    url: "https://en.wikipedia.org/wiki/Timeline_of_quantum_mechanics"
+    license: "CC-BY-SA-4.0"
+    note: "Checked the years given for radioactivity, the electron, the nucleus, Bohr's atom, matrix mechanics, wave mechanics and the uncertainty principle."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -40,9 +45,9 @@ Three lines of work ran in parallel.
 
 ## The main steps
 
-**Atoms.** In 1896 Henri Becquerel found that uranium emits penetrating rays. In 1897 J. J. Thomson concluded that cathode rays are streams of negative particles much lighter than any atom, the electrons. Marie and Pierre Curie announced two new radioactive elements, polonium and radium, in 1898. In 1902 Ernest Rutherford and Frederick Soddy proposed that radioactive atoms change into atoms of other elements. In May 1911 Rutherford argued from the large deflections of alpha particles that the charge and mass of an atom are concentrated in a tiny nucleus. Such an atom should collapse, because orbiting electrons radiate. In July 1913 Niels Bohr answered by postulating *stationary states* that do not radiate, and light emitted only in jumps between them. His theory reproduced the spectrum of hydrogen.
+**Atoms.** In 1896 Henri Becquerel found that uranium emits penetrating rays. In 1897 J. J. Thomson concluded that cathode rays are streams of negative particles much lighter than any atom, the electrons. Marie and Pierre Curie announced two new radioactive elements, polonium and radium, in 1898. In 1902 Ernest Rutherford and Frederick Soddy proposed that radioactive atoms change into atoms of other elements. In May 1911 Rutherford argued from the large deflections of alpha particles that the charge and mass of an atom are concentrated in a tiny nucleus. Such an atom should collapse, because orbiting electrons radiate. In 1913 Niels Bohr answered by postulating *stationary states* that do not radiate, and light emitted only in jumps between them. His theory reproduced the spectrum of hydrogen.
 
-**Quanta.** Max Planck presented a new formula for thermal radiation on 19 October 1900 and a derivation using energy elements $h\nu$ on 14 December. In 1905 Albert Einstein proposed that light itself behaves as if made of quanta, and in 1907 he applied the idea to the vibrations of solids, which began to dispel Kelvin's second cloud. Arthur Compton's scattering experiments of 1923 won more support for the light quantum. In 1924 Louis de Broglie associated a wave with every moving particle. A complete mechanics followed quickly: the matrix form of Werner Heisenberg, Max Born and Pascual Jordan in 1925, the wave form of Erwin Schrödinger in 1926, and Heisenberg's analysis of uncertainty in 1927.
+**Quanta.** Max Planck presented a new formula for thermal radiation on 19 October 1900 and a derivation using energy elements $h\nu$ on 14 December. In 1905 Albert Einstein proposed that light itself behaves as if made of quanta, and in 1907 he applied the idea to the vibrations of solids, which began to dispel Kelvin's second cloud. Arthur Compton's scattering experiments of 1923 won more support for the light quantum. Louis de Broglie associated a wave with every moving particle, in notes of 1923 and a thesis of 1924. A complete mechanics followed quickly: the matrix form of Werner Heisenberg, Max Born and Pascual Jordan in 1925, the wave form of Erwin Schrödinger in 1926, and Heisenberg's analysis of uncertainty in 1927.
 
 **Relativity.** In 1905 Einstein rebuilt mechanics on the principle of relativity and the constancy of the speed of light, the content of the page on the [postulates of special relativity](../../relativity/special-relativity/postulates-of-special-relativity.md). Hendrik Lorentz and Henri Poincaré had reached much of the mathematics. In November 1915 he completed the general theory, in which gravitation is a property of spacetime, starting from the [equivalence principle](../../relativity/foundations-of-general-relativity/equivalence-principle.md). On 18 November 1915 he showed that it accounts for an unexplained 43 seconds of arc per century in the motion of Mercury. British expeditions observed the eclipse of 29 May 1919 and reported the predicted bending of starlight.
 

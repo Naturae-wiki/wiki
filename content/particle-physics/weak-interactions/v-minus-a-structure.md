@@ -10,19 +10,19 @@ references:
     author: Wikipedia contributors
     url: https://en.wikipedia.org/wiki/Weak_interaction
     license: CC-BY-SA-4.0
-    note: PLACEHOLDER
+    note: Checked the V-A proposals of 1957-58, the restriction to left-handed particles and right-handed antiparticles, parity violation, and the coupling of the Z to both chiralities.
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
 ---
 
-A positive pion almost always decays into a muon and a neutrino, and only about once in 8000 cases into an electron and a neutrino. This looks absurd, because the electron is much lighter and the decay releases far more energy. The explanation is that the weak interaction distinguishes left from right. The current that takes part in it is the difference between a **vector** current, V, and an **axial-vector** current, A. This combination, called **V minus A**, contains only the left-handed part of each particle. The short formula accounts for the violation of [parity](../symmetries/intrinsic-parity.md), for the strange preference of the pion, and for the fact that every neutrino observed so far spins in the same sense.
+A positive pion almost always decays into a muon and a neutrino, and only about once in 8000 cases into an electron and a neutrino. This looks absurd, because the electron is much lighter and the decay releases far more energy. The explanation is that the weak interaction distinguishes left from right. The current that takes part in it is the difference between a **vector** current, V, and an **axial-vector** current, A. This combination, called **V minus A**, contains only the left-handed part of each particle. The short formula accounts for the violation of [parity](../symmetries/intrinsic-parity.md), for the strange preference of the pion, and for the fact that neutrinos are observed with one sense of spin only, and antineutrinos with the opposite one. It was proposed by Robert Marshak and George Sudarshan in 1957, and soon afterwards by Richard Feynman and Murray Gell-Mann.
 
 ## The idea in words
 
 A particle with spin $\tfrac12$ moving along a line can have its spin along the motion, like a right-handed screw, or against it, like a left-handed one. The sign is called **helicity**, $h=+1$ or $h=-1$. A mirror exchanges the two, because it reverses the motion and not the spin. An interaction that treats left and right equally is symmetric under parity.
 
-The interaction that emits electrons and neutrinos in beta decay does not. In 1956 and 1957 Chien-Shiung Wu and collaborators found that the electrons from polarized cobalt-60 nuclei come out mostly opposite to the nuclear spin. The effect was not small. It is as large as it can be: only left-handed particles and right-handed antiparticles take part.
+The interaction responsible for beta decay is not. In 1956 and 1957 Chien-Shiung Wu and collaborators found that the electrons from polarized cobalt-60 nuclei come out mostly opposite to the nuclear spin. The effect was not small. It is as large as it can be: only left-handed particles and right-handed antiparticles take part.
 
 For a particle with mass, helicity cannot be the exact criterion. An observer who overtakes the particle sees its motion reversed, and hence the opposite helicity. The property that all observers agree on is a closely related one, **chirality**. The two coincide at the speed of light.
 
@@ -66,7 +66,7 @@ $$
 
 $V$ behaves like a velocity and $A$ like an angular momentum. The product of the currents contains $V\cdot V$ and $A\cdot A$, which do not change, and the mixed terms $V\cdot A$, which change sign. A pure V theory, or a pure A theory, would conserve parity. Violation needs both, and it is greatest when they have equal strength.
 
-[Charge conjugation](../symmetries/charge-conjugation.md) reverses $V$ and leaves $A$ alone. The mixed term is therefore odd under $C$ as well, and even under the product $CP$. The left part of the figure shows this for pion decay.
+[Charge conjugation](../symmetries/charge-conjugation.md) reverses $V$ and leaves $A$ alone, apart from exchanging each current with its adjoint. The mixed term is therefore odd under $C$ as well, and even under the product $CP$. The left part of the figure shows this for pion decay.
 
 ![Left: the decay of a positive pion and its images under P, C and CP, with thin arrows for momenta and thick arrows for spins; only the original and the CP image occur. Right: intensity of electrons from fully polarized cobalt-60 against the cosine of the angle with the nuclear spin, for the highest electron energy; the dashed line is the parity image and the dotted line an unpolarized source](../../../figures/particle-physics/weak-interactions/pion-decay-images-and-beta-asymmetry.svg)
 
@@ -109,11 +109,11 @@ With $m_\pi=139.570$, $m_\mu=105.658$ and $m_e=0.51100\unit{MeV}$:
 | $\mu^+$ | $29.79$ | $0.271$ | $0.364$ |
 | $e^+$ | $69.78$ | $0.99997$ | $1.34\times10^{-5}$ |
 
-The ratio is $1.283\times10^{-4}$. The PIENU experiment measured $(1.2344\pm0.0030)\times10^{-4}$. The difference of 4 % is accounted for by electromagnetic corrections, and theory and experiment agree at the level of one part in a thousand. Without the helicity factor the electron would be favoured by its larger phase space.
+The ratio is $1.283\times10^{-4}$. The PIENU experiment measured $(1.2344\pm0.0030)\times10^{-4}$. The difference of 4 % is accounted for by electromagnetic corrections, which lower the prediction to $1.235\times10^{-4}$, within the experimental uncertainty. Without the helicity factor the electron would be favoured by its larger phase space.
 
 ## Worked example 2: electrons from polarized cobalt
 
-The cobalt-60 nucleus has spin 5 and the nickel-60 state it decays to has spin 4. If the cobalt spin points along $+z$, one unit of angular momentum must be taken away. The electron and the antineutrino therefore both have spin $+\tfrac12$ along $z$.
+The cobalt-60 nucleus has spin 5 and the nickel-60 state it decays to has spin 4. If the cobalt spin points along $+z$, one unit of angular momentum must be taken away. In this decay the two light particles carry no orbital angular momentum to a good approximation, so the electron and the antineutrino both have spin $+\tfrac12$ along $z$.
 
 An electron emitted at angle $\theta$ to the $z$ axis with helicity $-1$ has its spin along the direction opposite to its motion. The probability that this spin is found "up" along $z$ is $(1-\cos\theta)/2$. For helicity $+1$ it is $(1+\cos\theta)/2$. With the weights found above,
 

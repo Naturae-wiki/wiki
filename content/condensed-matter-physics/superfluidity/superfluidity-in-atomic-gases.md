@@ -6,7 +6,12 @@ prerequisites:
   - condensed-matter-physics/superfluidity/superfluid-helium-4
 tags: [superfluidity, ultracold-atoms, bogoliubov-spectrum, feshbach-resonance, bcs-bec-crossover]
 aliases: [superfluidità nei gas atomici, superfluidità dei gas ultrafreddi]
-@@REF@@
+references:
+  - title: Feshbach resonance
+    author: Wikipedia contributors
+    url: https://en.wikipedia.org/wiki/Feshbach_resonance
+    license: CC-BY-SA-4.0
+    note: "Checked the open and closed channels, tuning by the Zeeman shift in a magnetic field, the quantities in the scattering-length formula, and the link to the BCS-BEC crossover."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -44,7 +49,7 @@ $$
 
 At small $p$ this is sound, $\varepsilon\approx cp$, with $c=\sqrt{gn/m}$. The passage from sound to free atoms occurs at a wavelength set by the **healing length** $\xi=\hbar/\sqrt{2mgn}=1/\sqrt{8\pi na}$. This is also the distance over which the density recovers near a wall or a vortex core.
 
-![Left: energy of an excitation of a weakly interacting Bose gas, solid. It starts along the sound line, dashed, and runs parallel to the free-atom curve, dotted, at large momentum. The straight line of slope c touches it only at zero. Right: scattering length of lithium-6 near its broad resonance; it is positive below 83.2 mT and negative above](../../../figures/condensed-matter-physics/superfluidity/bogoliubov-spectrum-and-feshbach-resonance.svg)
+![Left: energy of an excitation of a weakly interacting Bose gas, solid. It starts along the sound line, dashed, and runs parallel to the free-atom curve, dotted, at large momentum. The straight line of slope c touches it only at zero. Right: scattering length of lithium-6 near its broad resonance, from a fit that is accurate close to the resonance; it is positive below 83.2 mT and negative above](../../../figures/condensed-matter-physics/superfluidity/bogoliubov-spectrum-and-feshbach-resonance.svg)
 
 ## Derivation of the spectrum
 

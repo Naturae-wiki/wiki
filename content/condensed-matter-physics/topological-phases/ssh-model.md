@@ -104,7 +104,7 @@ For $N = 20$ this is $4.38\unit{meV}$, and numerical diagonalization also gives 
 
 **The invariant.** The product of overlaps over the zone gives a Zak phase of $\pi$ for these values and $0$ for the exchanged ones, already with five points in the zone.
 
-**Disorder.** We changed every hopping at random by up to $10\%$ in 200 chains of 30 cells. The edge energies stayed below $0.8\unit{meV}$, the size expected from the overlap of the two ends. Random on-site energies up to $\pm0.2\unit{eV}$, which break the sublattice symmetry, moved them by $0.06\unit{eV}$ (root mean square). The protection is only as good as the symmetry.
+**Disorder.** We changed every hopping at random by up to $10\%$ in 200 chains of 30 cells. The edge energies stayed at or below about $1\unit{meV}$, of the order of the $0.26\unit{meV}$ that the overlap of the two ends gives without disorder. Random on-site energies up to $\pm0.2\unit{eV}$, which break the sublattice symmetry, moved them by $0.06\unit{eV}$ (root mean square). The protection is only as good as the symmetry.
 
 ## Checks
 

@@ -5,7 +5,12 @@ summary: Electronic transitions occur at fixed nuclear positions, so intensities
 prerequisites: [atomic-molecular-optical-physics/molecules/electronic-spectra]
 tags: [molecules, spectroscopy, franck-condon-factor, vibronic-transitions, harmonic-oscillator]
 aliases: [principio di Franck-Condon, fattori di Franck-Condon]
-references: []
+references:
+  - title: Franck–Condon principle
+    author: Wikipedia contributors
+    url: https://en.wikipedia.org/wiki/Franck%E2%80%93Condon_principle
+    license: CC-BY-SA-4.0
+    note: "Checked the 1926 papers of Franck and Condon, the factorized dipole integral, the Condon approximation, the mirror symmetry of absorption and fluorescence, and the use for impurities in solids."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -77,7 +82,7 @@ $$
 S=\frac{1.1385\times10^{-26}\times3.473\times10^{14}\times(1.070\times10^{-11})^2}{2\times1.0546\times10^{-34}}=2.15 .
 $$
 
-**Better calculation.** Morse curves with the measured constants of each state can be solved numerically. The table compares the two results. It also gives the band origins from the measured vibrational constants.
+**Better calculation.** Morse curves with the measured constants of each state can be solved numerically. The table compares the two results. It also gives the band origins from the measured vibrational constants; they agree with the observed bands within about $0.1\unit{nm}$.
 
 | $v'$ | origin (nm) | $q$, equal parabolas | $q$, Morse curves |
 |---|---|---|---|

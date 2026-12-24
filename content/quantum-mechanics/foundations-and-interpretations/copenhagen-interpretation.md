@@ -34,7 +34,7 @@ Different authors stress different points. These are widely shared.
 3. **Complementarity.** Quantities such as position and momentum are defined by mutually exclusive arrangements.
 4. **Update on measurement.** After the result $a$ the state is replaced by $P_a|\psi\rangle/\sqrt{p(a)}$. Many supporters read this as a change in our information, not as a physical process spreading through space.
 
-In terms of the [measurement problem](measurement-problem.md), this position denies that the state is a complete picture of reality of the kind assumed there. The linear law and the update do not compete, because the first governs predictions between experiments and the second takes a result into account.
+In terms of the [measurement problem](measurement-problem.md), this position denies that the state is a complete picture of reality of the kind assumed there. On this view the linear law and the update do not compete, because the first governs predictions between experiments and the second takes a result into account.
 
 **Bohr and Heisenberg differed.** Heisenberg held that the cut can be moved, within limits, towards the observer. Bohr preferred to think that the experiment itself fixes it. The phrase "Copenhagen interpretation" and the idea of a unified doctrine spread only in the 1950s, partly through Heisenberg's own writings. The picture of a single creed is therefore a simplification.
 
@@ -44,7 +44,7 @@ A movable cut would be useless if predictions changed with it. We show that they
 
 Let the system be in $\sum_ac_a|a\rangle$. We then measure on it an observable with orthonormal eigenstates $|b\rangle$.
 
-*Cut A, after the system.* The rules apply directly to the system. The result $a$ has probability $|c_a|^2$ and leaves $|a\rangle$. The probability of $a$ and then $b$ is $|c_a|^2\,|\langle b|a\rangle|^2$.
+*Cut A, after the system.* (In the figure, the system is the object together with its marker.) The rules apply directly to the system. The result $a$ has probability $|c_a|^2$ and leaves $|a\rangle$. The probability of $a$ and then $b$ is $|c_a|^2\,|\langle b|a\rangle|^2$.
 
 *Cut B, after the apparatus.* Treat the apparatus with a quantum state too. The interaction gives $\sum_ac_a|a\rangle|A_a\rangle$, with orthonormal pointer states $|A_a\rangle$. Now look at the pointer. The projector $\mathbb 1\otimes|A_a\rangle\langle A_a|$ selects $c_a|a\rangle|A_a\rangle$, whose squared norm is $|c_a|^2$. The updated state is $|a\rangle|A_a\rangle$, and the second measurement gives $|\langle b|a\rangle|^2$. The product is the same as before. $\blacksquare$
 
@@ -86,7 +86,7 @@ For $s = 0.6$ we find $V = 0.6$ and $D = 0.8$. The path can be guessed correctly
 
 ![Left: chain from the object to the record; a cut before the marker gives wrong predictions if s is not zero, while cuts A and B agree. Right: visibility V rises and distinguishability D falls with the overlap s; at s = 0.6 they are 0.6 and 0.8](../../../figures/quantum-mechanics/foundations-and-interpretations/copenhagen-cut-and-complementarity.svg)
 
-**Checks.** For $s = 1$ the marker learns nothing, and $V = 1$, $D = 0$. For $s = 0$ the path is known with certainty and the fringes vanish. All these quantities are pure numbers between 0 and 1.
+**Checks.** For $s = 1$ the marker learns nothing, and $V = 1$, $D = 0$. For $s = 0$ the marker allows the path to be known with certainty, and the fringes vanish. All these quantities are pure numbers between 0 and 1.
 
 ## Objections and replies
 

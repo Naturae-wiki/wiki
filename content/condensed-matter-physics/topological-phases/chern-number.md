@@ -16,7 +16,7 @@ references:
     author: X. Wu, Z. Yang and F. Li
     url: https://arxiv.org/abs/2406.09797
     license: CC-BY-4.0
-    note: Checked the lattice coefficients of the two-band Qi-Wu-Zhang model used as the worked example.
+    note: Checked the lattice coefficients of the two-band Qi-Wu-Zhang model used as the worked example. That text has the opposite sign of the z component.
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -118,9 +118,9 @@ The first column is an integer on any grid, as the proof requires. On a grid tha
 
 ## Consequences and limits
 
-**Edge channels.** A vacuum has $C = 0$. At the border of a crystal with $C\neq0$ the integer must change, so the gap must close there. Conducting states run along the edge in one direction only, and their net number is $|C|$. For a strip $30$ cells wide with $m = -1$ the computed spectrum has states at zero energy; with $m = -3$ nothing lies within $1.0\,\varepsilon$ of zero.
+**Edge channels.** A vacuum has $C = 0$. At the border of a crystal with $C\neq0$ the integer must change, so the gap must close there. Conducting states run along the edge, and the numbers going the two ways differ by $|C|$. For a strip $30$ cells wide with $m = -1$ the computed spectrum has states at zero energy; with $m = -3$ nothing lies within $1.0\,\varepsilon$ of zero.
 
-**Time reversal.** With time-reversal symmetry $F_n(-\vec k) = -F_n(\vec k)$ and the integral is zero. A nonzero $C$ requires a magnetic field or a magnetic material. Duncan Haldane showed in 1988, with a honeycomb model, that no net magnetic field is needed. The quantized value without an applied field has been observed in thin films of $\mathrm{(Bi,Sb)_2Te_3}$ doped with chromium, where the Hall resistance reaches $h/e^2 = 25.8\unit{k\Omega}$.
+**Time reversal.** With time-reversal symmetry $F_n(-\vec k) = -F_n(\vec k)$ and the integral is zero. A nonzero $C$ requires that this symmetry be broken, usually by a magnetic field or by magnetic order. Duncan Haldane showed in 1988, with a honeycomb model, that no net magnetic field is needed. The quantized value without an applied field has been observed in thin films of $\mathrm{(Bi,Sb)_2Te_3}$ doped with chromium, where the Hall resistance reaches $h/e^2 = 25.8\unit{k\Omega}$.
 
 **Temperature.** The conductance is quantized only if the bands are full. At a temperature where $k_\text{B}T$ is comparable with the gap, partly filled bands spoil it.
 

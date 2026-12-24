@@ -13,7 +13,7 @@ references:
     author: Wikipedia contributors
     url: https://en.wikipedia.org/wiki/BCS_theory
     license: CC-BY-SA-4.0
-    note: TODO
+    note: Checked the authors and the 1957 date, the isotope effect with the inverse square root of the mass, and the specific-heat ratio of about 2.5 at the critical temperature.
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

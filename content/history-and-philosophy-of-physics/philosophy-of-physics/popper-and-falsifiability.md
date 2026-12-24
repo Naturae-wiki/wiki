@@ -16,6 +16,16 @@ references:
     url: "https://arxiv.org/abs/2201.00807"
     license: "CC-BY-4.0"
     note: "Checked the date and the value, 43 seconds of arc per century, of Einstein's 1915 result for Mercury."
+  - title: "Falsifiability"
+    author: "Wikipedia contributors"
+    url: "https://en.wikipedia.org/wiki/Falsifiability"
+    license: "CC-BY-SA-4.0"
+    note: "Checked Popper's view of demarcation, meaning, Marx and Freud, the Duhem-Quine problem, the place he gave to dogmatism, and the 1934 and 1959 editions."
+  - title: "Eddington experiment"
+    author: "Wikipedia contributors"
+    url: "https://en.wikipedia.org/wiki/Eddington_experiment"
+    license: "CC-BY-SA-4.0"
+    note: "Checked the date and sites of the 1919 eclipse expeditions, the three telescopes, the rejected astrographic plates, and the dates of the earlier predictions."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -28,7 +38,7 @@ What separates a physical theory from a story that merely sounds scientific? Kar
 Popper presented the view in *Logik der Forschung* (1934), published in English in 1959 as *The Logic of Scientific Discovery*. He was working near the philosophers of the Vienna Circle, the logical positivists, who looked for a logic by which observations could verify statements. Popper rejected that aim. Two problems led him to do so.
 
 - **The problem of induction.** We observe a thousand black crows and conclude that all crows are black. No logical rule guarantees the step, because the conclusion says more than the evidence. David Hume had already made the point.
-- **The problem of demarcation.** We want a criterion that separates empirical science from other kinds of statement. Popper contrasted the theories of Newton and Einstein with Freud's psychology and Marx's theory of history. In his judgement the last two could absorb whatever happened.
+- **The problem of demarcation.** We want a criterion that separates empirical science from other kinds of statement. Popper contrasted the theories of Newton and Einstein with Freud's psychology, which in his judgement could absorb whatever a patient did. Marx's theory of history had made testable claims, he thought, but its followers reinterpreted it when they failed.
 
 His single answer to both was **falsifiability**: a theory belongs to empirical science if some possible observation would contradict it. We do not climb from observations to theories. We guess a theory, deduce what it forbids, and look for exactly that.
 
@@ -69,7 +79,7 @@ $$
 \theta_\text{N} = \frac{v_\perp}{c} = \frac{2GM}{bc^2}
 $$
 
-Johann von Soldner had published this kind of calculation in the first years of the nineteenth century, and Einstein found the same value in 1911 from an incomplete version of his theory.
+Johann von Soldner had published this kind of calculation in the first years of the nineteenth century, and Einstein reached the same formula in 1911 from an incomplete version of his theory.
 
 **Einstein's answer of 1915.** In the finished general theory space itself is curved near the Sun, which contributes an equal amount again: $\theta_\text{E} = 4GM/(bc^2)$. We quote this result without deriving it.
 
@@ -109,7 +119,7 @@ $$
 
 At least one of the two is wrong, and the experiment does not say which. Pierre Duhem made this point in 1906, and it is known as the **Duhem-Quine problem**. In this case an independent check was possible. When the plates were measured again with modern equipment in 1979, the astrographic set gave $1.55''\pm0.34''$, in agreement with Einstein's value. The original reduction of those plates, not the theory, seems to have been at fault.
 
-Popper knew the difficulty. He agreed that hypotheses are tested in groups, and asked for a rule of conduct: a change made to save a theory is acceptable if it can itself be tested, and unacceptable if it only removes the conflict. Astronomy supplies both endings. The planet Uranus did not follow its computed path. Le Verrier and Adams kept Newton's law and assumed an unseen planet, and Neptune was found in 1846. Mercury's orbit turned by 43 seconds of arc per century more than it should. A hidden planet was proposed again and never found, and in 1915 Einstein's new theory of gravitation accounted for the number.
+Popper knew the difficulty. He agreed that hypotheses are tested in groups, and asked for a rule of conduct: a change made to save a theory is acceptable if it can itself be tested, and unacceptable if it only removes the conflict. Astronomy supplies both endings. The planet Uranus did not follow its computed path. Urbain Le Verrier kept Newton's law and assumed an unseen planet, and Neptune was found in 1846. Mercury's orbit turned by 43 seconds of arc per century more than it should. A hidden planet was proposed again and never found, and in 1915 Einstein's new theory of gravitation accounted for the number.
 
 ## Checks and limits
 

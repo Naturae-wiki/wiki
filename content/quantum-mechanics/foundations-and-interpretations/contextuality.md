@@ -93,7 +93,7 @@ The value 6 would need $R_i = C_1 = C_2 = 1$ and $C_3 = -1$, whose product is $-
 
 ## Worked example: how good must the experiment be?
 
-**Loss.** Suppose that a detector responds with probability $\eta$ whenever $P_k$ should give 1, and that failures are counted as 0. Then $\Sigma = \eta\sqrt5$. A violation needs $\eta>2/\sqrt5 = 0.894$, so at most $10.6\%$ of the events may be lost.
+**Loss.** Suppose that a detector responds with probability $\eta$ whenever $P_k$ should give 1, and that failures are counted as 0. Then $\Sigma = \eta\sqrt5$. A violation needs $\eta>2/\sqrt5 = 0.894$, so less than $10.6\%$ of the events may be lost.
 
 **A wrong state.** The operator $\sum_kP_k$ has the eigenvalue $\sqrt5$ along the axis. Its trace is 5, and by symmetry the two other eigenvalues are equal, so each is $(5-\sqrt5)/2 = 1.382$. A state tilted by an angle $\alpha$ from the axis gives
 

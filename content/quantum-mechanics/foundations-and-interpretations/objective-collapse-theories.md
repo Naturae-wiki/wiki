@@ -12,6 +12,11 @@ references:
     url: https://arxiv.org/abs/2506.05507
     license: CC-BY-4.0
     note: Checked the GRW parameter values, the CSL and Diósi-Penrose limits at 90 % and 95 % confidence, the parameter plot and the restriction to white noise.
+  - title: Search for Spontaneous Radiation from Wavefunction Collapse in the Majorana Demonstrator
+    author: Majorana Collaboration
+    url: https://arxiv.org/abs/2202.01343
+    license: CC-BY-4.0
+    note: Checked the germanium X-ray limit in the figure, for mass-proportional CSL with coherent emission from nuclei, at 95 % confidence.
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -27,7 +32,7 @@ A pointer contains an enormous number of nucleons, so some clock ticks every fra
 
 ## Precise statement: the GRW model
 
-The first complete model was published by Ghirardi, Rimini and Weber (GRW) in 1986. In one dimension, for $N$ particles with positions $x_1,\dots,x_N$:
+The standard example was published by Ghirardi, Rimini and Weber (GRW) in 1986. In one dimension, for $N$ particles with positions $x_1,\dots,x_N$:
 
 1. Each particle undergoes spontaneous localizations at random times, independently, with a mean rate $\lambda$ ($\mathrm{s^{-1}}$).
 2. If particle $k$ is localized around the point $a$, the state changes as
@@ -89,10 +94,10 @@ where $G$ is the gravitational constant (conventions for the numerical factor di
 
 No deviation from standard quantum mechanics attributable to collapse has been established. The right panel of the figure collects limits on $\lambda$ for CSL at $r_\text{C} = 10^{-7}\unit m$.
 
-![Left: probability density of a superposition with weights 0.4 and 0.6, before and after one localization centred on the right-hand packet; the dashed bell is the factor that multiplies the wave function. Right: collapse rate per nucleon at a localization length of 100 nm on a logarithmic scale, with experimental upper limits as bars with arrows and the proposals of GRW and Adler as circles](../../../figures/quantum-mechanics/foundations-and-interpretations/spontaneous-localization.svg)
+![Left: probability density of a superposition with weights 0.4 and 0.6, before and after one localization centred close to the right-hand packet; the dashed bell is the factor that multiplies the wave function. Right: collapse rate per nucleon at a localization length of 100 nm on a logarithmic scale, with experimental upper limits as bars with arrows and the proposals of GRW and Adler as circles](../../../figures/quantum-mechanics/foundations-and-interpretations/spontaneous-localization.svg)
 
 - **Mechanical noise and heating.** Cold cantilevers, the test masses of LISA Pathfinder and the residual heat of cryogenic detectors give $\lambda\lesssim2\times10^{-10}$ to $3\times10^{-11}\unit{s^{-1}}$. This excludes the much larger rate that Stephen Adler proposed in 2007, $4\times10^{-8\pm2}\unit{s^{-1}}$.
-- **X-rays.** The strongest limit comes from the xenon detector XENONnT, in a paper of 2025: $\lambda/r_\text{C}^2<3.7\times10^{-3}\unit{s^{-1}\,m^{-2}}$ at 95% confidence. At $r_\text{C} = 10^{-7}\unit m$ this means $\lambda<3.7\times10^{-17}\unit{s^{-1}}$, below the original GRW value by a factor of $2.7$.
+- **X-rays.** For the usual form, proportional to mass squared, the strongest limit at this $r_\text{C}$ comes from the xenon detector XENONnT, in a paper of 2025: $\lambda/r_\text{C}^2<3.7\times10^{-3}\unit{s^{-1}\,m^{-2}}$ at 95% confidence. At $r_\text{C} = 10^{-7}\unit m$ this means $\lambda<3.7\times10^{-17}\unit{s^{-1}}$, below the original GRW value by a factor of $2.7$.
 - **Gravity.** The same data require $R_0>4.5\times10^{-10}\unit m$. The version in which $R_0$ is the spread of the nuclei in a crystal, about $5\times10^{-12}\unit m$, had already been excluded in 2021.
 
 These limits have a scope. The X-ray results assume *white* noise, with equal strength at all frequencies. If the noise is weak at X-ray frequencies, about $10^{17}$ to $10^{19}\unit{Hz}$, they do not apply, and the weaker mechanical limits take over. Larger values of $r_\text{C}$ also remain open. The rate cannot be made arbitrarily small, however, because then visible objects would no longer collapse quickly enough. So the white-noise model has a bounded window that experiments are closing.

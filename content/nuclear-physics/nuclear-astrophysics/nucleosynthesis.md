@@ -50,7 +50,7 @@ $$
 
 where $k_\text{B}$ is the Boltzmann constant. Neutrons are heavier, so they become rarer as the universe cools.
 
-**Freeze-out.** The weak rates fall roughly as $T^5$, while the expansion rate of the universe falls only as $T^2$. Below $k_\text{B}T\approx0.7\unit{MeV}$, about $1.5\unit{s}$ after the start, a neutron no longer reacts within the age of the universe, and the ratio stops following equilibrium. The change is gradual. Integrating the rates numerically gives $n/p\approx1/5$ after ten seconds, when equilibrium would already require $1/100$.
+**Freeze-out.** The weak rates fall roughly as $T^5$, while the expansion rate of the universe falls only as $T^2$. Below $k_\text{B}T\approx0.7\unit{MeV}$, about $1.5\unit{s}$ after the start, a neutron no longer reacts within the age of the universe, and the ratio stops following equilibrium. The change is gradual. Integrating the rates numerically gives $n/p\approx1/5$ after ten seconds, when equilibrium would already require $1/90$.
 
 **The deuterium bottleneck.** Helium is built from deuterium, whose binding energy is $2.22\unit{MeV}$. One might expect deuterium to survive as soon as $k_\text{B}T$ drops below that value. But there were more than a billion photons for each nucleon, and the rare energetic ones were enough to break it up. It survives only below about $0.075\unit{MeV}$, or $9\times10^8\unit{K}$, reached after nearly four minutes. In the meantime free neutrons decay, with a mean life of $880\unit{s}$. The integration gives $n/p\approx1/7$ at this moment.
 
@@ -64,7 +64,7 @@ Helium measured in gas that stars have hardly polluted gives $Y\approx0.245$. Th
 
 **Why it stopped.** No nucleus with mass number $5$ or $8$ is stable. A helium nucleus that captures a proton or a neutron, or meets another helium nucleus, forms something that falls apart at once. By the time helium was plentiful the gas was too thin and too cold to jump over the gaps.
 
-![Left: neutron-to-proton ratio in the early universe against time; the actual ratio leaves the falling equilibrium curve after about one second and reaches 1/7 when helium forms at about 230 s. Right: energy released per nucleon in building nuclei from hydrogen; helium accounts for 6.68 MeV and all later stages up to iron-56 for 1.69 MeV](../../../figures/nuclear-physics/nuclear-astrophysics/neutron-freeze-out-and-burning-energy.svg)
+![Left: neutron-to-proton ratio in the early universe against time; the actual ratio leaves the falling equilibrium curve within the first second and reaches 1/7 when helium forms at about 230 s. Right: energy released per nucleon in building nuclei from hydrogen; helium accounts for 6.68 MeV and all later stages up to iron-56 for 1.69 MeV](../../../figures/nuclear-physics/nuclear-astrophysics/neutron-freeze-out-and-burning-energy.svg)
 
 ## Stars: from helium to iron
 
@@ -80,7 +80,7 @@ This *triple-alpha* process would be far too slow without a resonance. Fred Hoyl
 
 **Later stages** need higher temperatures, because the charges are larger, and occur only in stars born with more than about eight solar masses. Carbon burns near $10^9\unit{K}$, then neon and oxygen, and finally silicon near $3\times10^9\unit{K}$. Silicon nuclei do not fuse directly. Energetic photons knock helium nuclei, protons and neutrons out of some of them, and the others capture these fragments. The result approaches a statistical equilibrium that favours the most tightly bound nuclei, those around iron.
 
-**The end of the line.** With an iron core the star has no more nuclear fuel. The core collapses, and in many cases the outer layers are expelled in a supernova. The shock wave heats silicon and oxygen again and makes nickel-56, with equal numbers of protons and neutrons, which then decays:
+**The end of the line.** An iron core contains no more nuclear fuel. It collapses, and in many cases the outer layers are expelled in a supernova. The shock wave heats silicon and oxygen again and makes nickel-56, with equal numbers of protons and neutrons, which then decays:
 
 $$
 {}^{56}\mathrm{Ni}\xrightarrow{6.1\,\mathrm d}{}^{56}\mathrm{Co}\xrightarrow{77\,\mathrm d}{}^{56}\mathrm{Fe}.

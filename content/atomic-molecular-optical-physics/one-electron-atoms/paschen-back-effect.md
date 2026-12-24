@@ -5,7 +5,12 @@ summary: Behavior of atomic levels in a magnetic field strong enough to decouple
 prerequisites: [atomic-molecular-optical-physics/one-electron-atoms/zeeman-effect]
 tags: [hydrogen-atom, paschen-back-effect, spin-orbit-coupling, magnetic-field, perturbation-theory]
 aliases: [effetto Paschen-Back]
-references: []
+references:
+  - title: Zeeman effect
+    author: Wikipedia contributors
+    url: https://en.wikipedia.org/wiki/Zeeman_effect
+    license: CC-BY-SA-4.0
+    note: "Checked the naming, the strong-field condition, m_l and m_s as good quantum numbers, and the three groups of lines, each a cluster when fine structure is included."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -17,7 +22,7 @@ In a weak magnetic field each fine-structure level of an atom splits into a smal
 
 Two influences compete for the electron's angular momenta. The spin-orbit interaction ties the orbital angular momentum $\vec L$ to the spin $\vec S$. The external field $\vec B$ acts on the magnetic moment of each of them separately.
 
-In a weak field the spin-orbit interaction wins. $\vec L$ and $\vec S$ precess quickly about their sum $\vec J$, and only $\vec J$ turns slowly about the field. This is the regime of the [Zeeman effect](zeeman-effect.md). In a strong field the order is reversed: $\vec L$ and $\vec S$ each precess about $\vec B$, the spin twice as fast, and the coupling between them is only a small correction. The total angular momentum no longer has a definite magnitude, while the components of $\vec L$ and $\vec S$ along the field do.
+In a weak field the spin-orbit interaction wins. $\vec L$ and $\vec S$ precess quickly about their sum $\vec J$, and only $\vec J$ turns slowly about the field. This is the regime of the [Zeeman effect](zeeman-effect.md). In a strong field the order is reversed: $\vec L$ and $\vec S$ each precess about $\vec B$, the spin twice as fast, and the coupling between them is only a small correction. In general the total angular momentum no longer has a definite magnitude, while the components of $\vec L$ and $\vec S$ along the field do.
 
 "Strong" has a precise meaning: the magnetic energy must be much larger than the fine-structure interval. The field needed therefore depends on the level, and not only on the atom.
 
@@ -99,11 +104,11 @@ In the weak-field pattern Lyman alpha has ten components. Four of them need a ch
 ## Common mistakes and limits
 
 - **Judging the field by its size in tesla.** For the $3p$ level of sodium the interval is $515\unit{GHz}$, and the two energies become equal only at $37\unit T$. A field of $3\unit T$ is strong for the hydrogen $2p$ level and weak for this one.
-- **Using $j$ as a label in a strong field.** $\vec J^{\,2}$ does not commute with $L_z+2S_z$. Only $m_j$ is a good quantum number throughout.
+- **Using $j$ as a label in a strong field.** $\vec J^{\,2}$ does not commute with $L_z+2S_z$. The label that stays valid for every state at every field is $m_j$.
 - **Believing that the spin has no energy in the field.** The spin splits both levels. It is the *line* that does not show it, because both levels shift equally.
 - **Expecting to see the inner structure easily.** In hydrogen gas at $300\unit K$ the thermal motion of the atoms broadens Lyman alpha to about $30\unit{GHz}$. This hides the $7.3\unit{GHz}$ doublets, although the triplet at $\pm42\unit{GHz}$ can be recognized.
-- **Extending the formula to any field.** A term proportional to $B^2r^2$, the diamagnetic energy, has been left out. For $2p$ at $3\unit T$ it is only about $0.003\unit{GHz}$, but it grows as $B^2$ and roughly as $n^4$, and it dominates for highly excited atoms or in the enormous fields of some white dwarfs.
+- **Extending the formula to any field.** A term proportional to $B^2r^2$, the diamagnetic energy, has been left out. For $2p$ at $3\unit T$ it is at most about $0.003\unit{GHz}$, but it grows as $B^2$ and roughly as $n^4$, and it dominates for highly excited atoms or in the enormous fields of some white dwarfs.
 
 ## Connections
 
-The page completes the [Zeeman effect](zeeman-effect.md), which treats the limit of weak fields, and takes the interval of the $2p$ level from the [fine structure](fine-structure.md). The change from the coupled states $|j,m_j\rangle$ to the uncoupled $|m_\ell,m_s\rangle$ is made with the [Clebsch-Gordan coefficients](../../algebra/lie-groups-and-lie-algebras/clebsch-gordan-coefficients.md). The same competition takes place between the electron and the nuclear spin in [hyperfine structure](hyperfine-structure.md). Its intervals are much smaller, so the decoupling comes sooner: for the ground state of hydrogen, with an interval of $1.42\unit{GHz}$, the two energies are equal near $0.05\unit T$. In atoms with several electrons, *LS coupling* is broken by a strong field in the same way, with total $\vec L$ and $\vec S$ in place of those of one electron.
+The page completes the [Zeeman effect](zeeman-effect.md), which treats the limit of weak fields, and takes the interval of the $2p$ level from the [fine structure](fine-structure.md). The change from the coupled states $|j,m_j\rangle$ to the uncoupled $|m_\ell,m_s\rangle$ is made with the [Clebsch-Gordan coefficients](../../algebra/lie-groups-and-lie-algebras/clebsch-gordan-coefficients.md). The same competition takes place between the electron and the nuclear spin in [hyperfine structure](hyperfine-structure.md). Its intervals are much smaller, so the decoupling comes sooner: for the ground state of hydrogen, with an interval of $1.42\unit{GHz}$, the splitting $2\mu_BB$ of the electron spin equals the interval near $0.05\unit T$. In atoms with several electrons, *LS coupling* is broken by a strong field in the same way, with total $\vec L$ and $\vec S$ in place of those of one electron.

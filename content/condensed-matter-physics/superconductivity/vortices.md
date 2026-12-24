@@ -6,7 +6,12 @@ prerequisites:
   - condensed-matter-physics/superconductivity/ginzburg-landau-theory
 tags: [condensed-matter, superconductivity, vortices, flux-quantization, topological-defects]
 aliases: [vortici di Abrikosov, vortici superconduttivi, flussoni]
-@@REF@@
+references:
+  - title: Abrikosov vortex
+    author: Wikipedia contributors
+    url: https://en.wikipedia.org/wiki/Abrikosov_vortex
+    license: CC-BY-SA-4.0
+    note: "Checked the 1957 prediction, one flux quantum per vortex, the roles of the two lengths, the Bessel-function field and its finite value in the core."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -20,7 +25,7 @@ The superconducting state has a phase $\theta(\vec r)$. Follow it around a close
 
 The turn of the phase also drives a current around the axis, and the current creates a magnetic field along it. Far away the current is screened to zero, and there [flux quantization](ginzburg-landau-theory.md) fixes the total flux in the tube to be one quantum. The vortex has two sizes. The order parameter recovers over the coherence length $\xi$, which gives the radius of the **core**. Field and current extend to the penetration depth $\lambda$.
 
-A vortex cannot fade away gradually, because the number of turns is an integer. It can disappear only by moving out through the surface or by meeting a vortex that turns the other way.
+A vortex cannot fade away gradually, because the number of turns is an integer. As long as the material around it stays superconducting, it can disappear only by moving out through the surface or by meeting a vortex that turns the other way.
 
 ![Left: a vortex computed from the Ginzburg-Landau equations for a ratio of lengths equal to 5. The order parameter, solid, rises from zero over about two coherence lengths; the field, dashed, is largest on the axis; the current density, dotted, is zero on the axis and peaks at the edge of the core. Right: view along the field; the phase arrow makes one full turn around the core](../../../figures/condensed-matter-physics/superconductivity/isolated-vortex.svg)
 
@@ -89,7 +94,7 @@ $$
 F=-\frac{\Phi_0}{\mu_0}\frac{\dd B}{\dd r_{12}}=\Phi_0\,J_\phi(r_{12}).
 $$
 
-Vortices with parallel fields repel each other; those with opposite fields attract. The formula also holds more generally: a supercurrent of density $\vec J$ from any source pushes a vortex sideways with a force $\vec J\times\Phi_0\vers{z}$ per unit length, $\vers{z}$ being the direction of the field in the vortex.
+Vortices with parallel fields repel each other; those with opposite fields attract. (The derivation assumes $\kappa$ well above $1/\sqrt2$.) The formula also holds more generally: a supercurrent of density $\vec J$ from any source pushes a vortex sideways with a force $\vec J\times\Phi_0\vers{z}$ per unit length, $\vers{z}$ being the direction of the field in the vortex.
 
 ## Worked example
 

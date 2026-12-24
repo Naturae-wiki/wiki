@@ -5,19 +5,24 @@ summary: Spectra from transitions between electronic states of a molecule, with 
 prerequisites: [atomic-molecular-optical-physics/molecules/vibrational-spectra, atomic-molecular-optical-physics/molecules/rotational-spectra]
 tags: [molecules, spectroscopy, band-spectra, band-head, selection-rules]
 aliases: [spettri elettronici, spettri a bande]
-references: []
+references:
+  - title: Vibronic spectroscopy
+    author: Wikipedia contributors
+    url: https://en.wikipedia.org/wiki/Vibronic_spectroscopy
+    license: CC-BY-SA-4.0
+    note: "Checked the absence of a rule on v, the P, Q and R branches, the parabola of line positions, the band head, progressions from v = 0, and the shrinking spacing towards dissociation."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
 ---
 
-An atom emits a few sharp, isolated lines. A molecule, seen through a modest spectroscope in the visible or ultraviolet, shows *bands*: strips of light with one sharp edge that fade gradually on the other side. At high resolution each strip dissolves into hundreds of fine lines. These spectra arise when an electron passes from one state of the molecule to another. The nuclei cannot stay indifferent to such a change, so the vibration and the rotation change too, and each electronic jump becomes a whole system of bands. From it one can read the bond length and the stiffness of the bond in both states.
+An atom emits sharp, separate lines. A molecule, seen through a modest spectroscope in the visible or ultraviolet, shows *bands*: strips of light with one sharp edge that fade gradually on the other side. At high resolution each strip dissolves into hundreds of fine lines. These spectra arise when an electron passes from one state of the molecule to another. The nuclei cannot stay indifferent to such a change, so the vibration and the rotation change too, and each electronic jump becomes a whole system of bands. From it one can read the bond length and the stiffness of the bond in both states.
 
 ## The idea in words
 
 In the Born-Oppenheimer picture each electronic state of a diatomic molecule has its own potential curve, with its own depth, width and equilibrium distance. Each curve carries a ladder of vibrational levels, and each vibrational level a finer ladder of rotational levels. An electronic transition connects a rung of one double ladder with a rung of another.
 
-The three energies have very different sizes. The electronic jump, a few electronvolts, decides the region of the spectrum. The vibrational quanta, some tenths of an electronvolt, decide which band we look at. The rotational energies, thousandths of an electronvolt or less, place the lines within the band.
+The three energies have very different sizes. The electronic jump, a few electronvolts, decides the region of the spectrum. The vibrational quanta, from some hundredths to some tenths of an electronvolt, decide which band we look at. The spacings of the rotational levels, usually thousandths of an electronvolt or less, place the lines within the band.
 
 The sharp edge has a simple cause. The bond length usually changes in the transition, so the rotational levels have different spacings above and below. The lines of one branch then draw closer and closer, stop, and turn back. Where they turn, many lines pile up.
 
@@ -42,6 +47,8 @@ A line has the wavenumber $\tilde\nu=\tilde T'-\tilde T''$. All the lines with t
 - $\Delta\Lambda=0,\pm1$, and $\Delta S=0$ in light molecules.
 - $\Delta J=0,\pm1$, except that $J=0\to0$ never occurs and that $\Delta J=0$ is absent between two $\Sigma$ states.
 - No restriction on $v'-v''$.
+
+The reflection symmetry of the electronic functions, and for two equal nuclei their behaviour under inversion, add further rules that are not needed here.
 
 ## Derivation
 
@@ -72,8 +79,8 @@ The molecule CN emits violet light in flames, electric arcs and comets, in trans
 
 | State | $\tilde T_e$ | $\tilde\omega$ | $\tilde\omega x_e$ | $\tilde B_e$ | $\alpha_e$ |
 |---|---|---|---|---|---|
-| X | $0$ | $2068.6$ | $13.09$ | $1.900$ | $0.0174$ |
-| B | $25\,752.0$ | $2163.9$ | $20.2$ | $1.973$ | $0.023$ |
+| X | $0$ | $2068.6$ | $13.09$ | $1.8997$ | $0.0174$ |
+| B | $25\,752.0$ | $2163.9$ | $20.2$ | $1.9730$ | $0.023$ |
 
 **Origin of the 0–0 band.** The zero-point terms are $1081.95-5.05=1076.90$ for B and $1034.30-3.27=1031.02$ for X. Therefore $\tilde\nu_0=25\,752.0+1076.9-1031.0=25\,797.9\unit{cm^{-1}}$, or $387.63\unit{nm}$.
 
@@ -87,7 +94,7 @@ The molecule CN emits violet light in flames, electric arcs and comets, in trans
 
 In absorption a cold gas starts almost only from $v''=0$. One then sees a *progression*, the bands $v'=0,1,2,\dots$, whose spacing gives the vibrational constants of the *upper* state. In emission from a given $v'$ the spacing gives those of the *lower* state.
 
-The spacings within a progression shrink with $v'$ because of the anharmonicity. They tend to zero at the energy at which the upper state dissociates. Beyond it the atoms fly apart with any kinetic energy, and the absorption is continuous. The place where bands give way to a continuum is one of the direct ways to measure a dissociation energy.
+The spacings within a progression shrink with $v'$ because of the anharmonicity. They tend to zero at the energy at which the upper state dissociates. Beyond it the atoms fly apart with any kinetic energy, and the absorption is continuous. The place where bands give way to a continuum is one of the direct ways to measure a dissociation energy, provided one knows in which states the separated atoms are left.
 
 After absorption, an excited molecule may return with $\Delta S=0$ by **fluorescence**, often within nanoseconds. If it first passes to a state with a different spin, the emission is forbidden by the rule on $S$ and slow. This is **phosphorescence**, which can last from microseconds to many seconds.
 
@@ -99,7 +106,7 @@ After absorption, an excited molecule may return with $\Delta S=0$ by **fluoresc
 
 ## Common mistakes
 
-- **Taking the head for the origin.** The bright edge is where lines pile up. The origin lies elsewhere, here $53\unit{cm^{-1}}$ away, at a place where there is no line.
+- **Taking the head for the origin.** The bright edge is where lines pile up. The origin lies elsewhere, here $53\unit{cm^{-1}}$ away, in the gap between the first line of the P branch and the first of the R branch.
 - **Requiring a permanent dipole.** An electronic transition needs a dipole *integral between two different states*. $\mathrm{N_2}$ and $\mathrm{O_2}$, which have no ordinary infrared or microwave dipole spectrum, have rich electronic spectra.
 - **Expecting a missing line in every band.** The central gap exists between $\Sigma$ states. When $\Lambda$ changes there is also a **Q branch**, with $\Delta J=0$.
 - **Trusting the simple formula at all $J$.** Centrifugal stretching has been left out, and so has the electron spin, which splits each line of CN into close components. In this case $J$ stands for the angular momentum without the spin.

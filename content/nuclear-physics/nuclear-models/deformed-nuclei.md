@@ -105,7 +105,7 @@ $$
 
 Solving $Q_0=\tfrac25Z(c^2-a^2)$ exactly, at fixed volume, gives $c=7.97\unit{fm}$ and $a=6.20\unit{fm}$, a ratio of $1.29$.
 
-**Independent check.** The neighbours hafnium-176 and hafnium-178 have $B(E2;0^+\to2^+)=5.42$ and $4.74\unit{e^2b^2}$. The formula gives $Q_0=7.38$ and $6.90\unit{b}$, with mean $7.14\unit{b}$. One number comes from a static moment and the other from transition rates. They differ by $1\%$.
+**Independent check.** The neighbours hafnium-176 and hafnium-178 have $B(E2;0^+\to2^+)=5.42$ and $4.74\unit{e^2b^2}$. The formula gives $Q_0=7.38$ and $6.90\unit{b}$, with mean $7.14\unit{b}$. One number comes from a static moment and the other from transition strengths. They differ by $1\%$.
 
 **The band.** The spacing between $I=\tfrac72$ and $\tfrac92$ is $113.0\unit{keV}$ and must equal $9\hbar^2/2\mathcal I$, so $\hbar^2/2\mathcal I=12.55\unit{keV}$. The next levels are then predicted:
 
@@ -116,7 +116,7 @@ Solving $Q_0=\tfrac25Z(c^2-a^2)$ exactly, at fixed volume, gives $c=7.97\unit{fm
 
 The error grows from $0.5\%$ to $2.7\%$. A second band, with $K=\tfrac92$ and positive parity, starts at $321\unit{keV}$. It has another odd neutron orbit in the same rotating shape.
 
-**Moment of inertia.** $\mathcal I=39.8\,\hbar^2/\mathrm{MeV}$, against $86.3$ for a rigid spheroid of these dimensions. As in even nuclei, pairing keeps the value near half of the rigid one.
+**Moment of inertia.** $\mathcal I=39.8\,\hbar^2/\mathrm{MeV}$, against $86.2$ for a rigid spheroid of these dimensions. As in even nuclei, pairing keeps the value near half of the rigid one.
 
 ![Left: two rotational bands of hafnium-177, with K = 7/2 and K = 9/2; solid lines are measured levels, dashed lines the rotor formula fixed by the first spacing. Right: deformation parameter from measured transition strengths. In samarium (circles) and erbium (squares) it rises steeply around 90 neutrons; tungsten (triangles) falls slowly beyond 102; lead (diamonds), near the closed shell of 126, stays below 0.06](../../../figures/nuclear-physics/nuclear-models/hafnium-bands-and-deformation.svg)
 

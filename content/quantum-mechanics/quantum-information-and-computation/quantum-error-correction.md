@@ -23,7 +23,7 @@ generated_by: claude-opus-5-6
 reviews: []
 ---
 
-The best quantum gates of today fail about once in a thousand to ten thousand operations, and useful algorithms need many millions of them. Quantum error correction closes this gap. It stores one **logical qubit** in the joint state of many physical ones, so that the usual errors leave a visible trace and can be undone, while the stored information itself is never looked at.
+The best two-qubit gates of today fail about once in a thousand to ten thousand operations, and useful algorithms need many millions of them. Quantum error correction closes this gap. It stores one **logical qubit** in the joint state of many physical ones, so that the usual errors leave a visible trace and can be undone, while the stored information itself is never looked at.
 
 ## The idea in words
 
@@ -78,7 +78,7 @@ $$
 
 where the numbers $\alpha_{ab}$ do not depend on the encoded state. In words, the environment can learn which error happened but nothing about the data.
 
-To see that the condition is sufficient, note that the matrix $\alpha_{ab}$ is Hermitian and positive, so a unitary change of the set of errors makes it diagonal, $PF_a^\dagger F_bP = \beta_a\delta_{ab}P$. For $a\ne b$ the spaces $F_aP$ and $F_bP$ are orthogonal, so a measurement can tell which error occurred. For $a = b$, lengths and angles are preserved up to the factor $\sqrt{\beta_a}$. Hence $F_a$ acts on the code as a unitary operation, and it can be undone.
+To see that the condition is sufficient, note that the matrix $\alpha_{ab}$ is Hermitian and positive, so a unitary change of the set of errors makes it diagonal, $PF_a^\dagger F_bP = \beta_a\delta_{ab}P$. For $a\ne b$ the spaces $F_aP$ and $F_bP$ are orthogonal, so a measurement can tell which error occurred. For $a = b$, all inner products between encoded states are multiplied by the same number $\beta_a$. (If $\beta_a = 0$, that error never occurs.) Hence $F_a/\sqrt{\beta_a}$ acts on the code as a unitary operation, and it can be undone.
 
 **How many qubits are needed?** If one logical qubit is stored in $n$, there are $3n$ single-qubit Pauli errors and the case of no error. If each needs its own two-dimensional space, then $2(3n+1)\le2^n$. For $n = 4$ this reads $26\le16$, which is false, and for $n = 5$ it reads $32\le32$. A five-qubit code exists and is the smallest possible.
 
@@ -120,11 +120,11 @@ The next odd number is $27$, with $2\cdot27^2-1 = 1457$ physical qubits. The mea
 
 **Where repetition stops helping.** The equation $3p^2-2p^3 = p$ has the solutions $0$, $\tfrac12$ and $1$. Below $\tfrac12$ the code helps. The threshold of a real computer is far lower, because the checks fail too.
 
-**Small errors.** The rotated state has error probability $\sin^2\epsilon\approx\epsilon^2$ on one qubit. After correction only events with two or more flips survive, of order $\epsilon^4$.
+**Small errors.** Let all three qubits be rotated by $\epsilon$. Each one alone has error probability $\sin^2\epsilon\approx\epsilon^2$. After correction only events with two or more flips survive, of order $\epsilon^4$.
 
 ## Common mistakes
 
-- **Calling the code a set of copies.** In $|\psi_L\rangle$ with $|\alpha| = |\beta|$ each single qubit is in the state $\mathbb 1/2$ and holds no information.
+- **Calling the code a set of copies.** In $|\psi_L\rangle$ with $|\alpha| = |\beta|$ each single qubit is in the state $\mathbb 1/2$ and says nothing about the relative phase of $\alpha$ and $\beta$.
 - **Measuring $Z_1$, $Z_2$ and $Z_3$ and comparing.** This also gives the parities, but it reveals the bits and destroys the superposition. Only the products may be measured.
 - **Believing that a correction removes every error.** Two flips in the three-qubit code give the syndrome of the third flip, and the "correction" completes a logical error.
 - **Counting logical and physical qubits together.** A hundred physical qubits may make a single logical one.

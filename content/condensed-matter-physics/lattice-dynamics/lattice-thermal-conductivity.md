@@ -7,13 +7,18 @@ prerequisites:
   - condensed-matter-physics/lattice-dynamics/lattice-heat-capacity
 tags: [condensed-matter, thermal-conductivity, phonons, umklapp, transport]
 aliases: [conducibilità termica reticolare, conducibilità termica dei fononi]
-references: []
+references:
+  - title: Thermal conductivity and resistivity
+    author: Wikipedia contributors
+    url: https://en.wikipedia.org/wiki/Thermal_conductivity_and_resistivity
+    license: CC-BY-SA-4.0
+    note: Checked the T-cubed law and the role of the surface in the cold, the 1/T law when warm, the need for umklapp, the fourth-power law for defects, and the values for copper and diamond.
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
 ---
 
-Heat one end of a rod of silicon and the other end soon warms up. Silicon has very few free electrons, so the heat must be carried by the vibrations of the lattice. A sound pulse would cross a rod of ten centimetres in some twenty microseconds, yet the warming takes seconds. The phonons that carry the heat move at the speed of sound, but not in straight lines: something keeps changing their direction. How well a crystal conducts heat depends on how far a phonon travels before this happens. In a pure crystal the distance runs from below a micrometre at room temperature to the full width of the sample near absolute zero.
+Heat one end of a rod of silicon and the other end warms up too. Silicon has very few free electrons, so the heat must be carried by the vibrations of the lattice. A sound pulse would cross a rod of ten centimetres in some twenty microseconds, yet the far end takes about a minute to warm up. The phonons that carry the heat move at the speed of sound, but not in straight lines: something keeps changing their direction. How well a crystal conducts heat depends on how far a phonon travels before this happens. In a pure crystal the distance runs from below a micrometre at room temperature to the full width of the sample near absolute zero.
 
 ## The idea in words
 
@@ -87,7 +92,7 @@ Measured conductivities often fall somewhat faster.
 
 **Intermediate temperature.** For an umklapp merger, $\vec k_1+\vec k_2$ must leave the first Brillouin zone, so at least one of the two vectors must reach half-way to its boundary. Such a phonon has an energy of the order of half the maximum, $\tfrac12k_\text{B}\theta_\text{D}$, where $\theta_\text{D}$ is the Debye temperature of the [heat capacity](lattice-heat-capacity.md). Their number falls as $e^{-\theta_\text{D}/bT}$, with $b$ about $2$ to $3$. On cooling, the umklapp rate collapses and $\kappa$ rises steeply. The rise ends when defects or the surface take over. A defect much smaller than the wavelength scatters lattice waves at a rate proportional to $\omega^4$, as small particles scatter light, so it stops fast phonons and lets slow ones pass.
 
-**Low temperature.** Only long waves remain. Neither defects nor umklapp affect them, and $\ell$ is limited by the width $D$ of the sample if its surface scatters phonons in all directions. Then
+**Low temperature.** Only long waves remain. Defects and umklapp hardly affect them, and $\ell$ is limited by the width $D$ of the sample if its surface scatters phonons in all directions. Then
 
 $$
 \kappa\approx\tfrac13\,C\,v\,D\propto T^3 .

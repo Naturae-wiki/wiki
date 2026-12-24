@@ -6,7 +6,12 @@ prerequisites:
   - condensed-matter-physics/lattice-dynamics/phonons
 tags: [condensed-matter, lattice-vibrations, thermal-expansion, gruneisen-parameter, umklapp]
 aliases: [anarmonicità, effetti anarmonici]
-references: []
+references:
+  - title: Grüneisen parameter
+    author: Wikipedia contributors
+    url: https://en.wikipedia.org/wiki/Gr%C3%BCneisen_parameter
+    license: CC-BY-SA-4.0
+    note: Checked the mode definition, its vanishing for linear forces, the average weighted by heat capacity, and the value 10.5 for a Lennard-Jones chain.
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -124,7 +129,7 @@ Compressing copper by $1\%$ in volume raises its vibration frequencies by about 
 
 **The two routes agree.** In the chain the stiffness at length $a+x$ is $U'' = K-2cx$, and $\omega\propto\sqrt{U''}$. So the one-dimensional parameter is $-\partial\ln\omega/\partial\ln a = ca/K$. The first formula, with $\bar\varepsilon = k_\text{B}T$, gives the expansion coefficient $ck_\text{B}/(K^2a) = (ca/K)\,k_\text{B}/(Ka^2)$. This is the second formula in one dimension, with $Ka^2$ in the place of $B_TV$.
 
-**A numerical test.** For a Lennard-Jones bond of depth $\varepsilon$, $Ka^2 = 72\varepsilon$ and $ca^3 = 756\varepsilon$. The first-order formula gives $\langle x\rangle/a = 0.146\,k_\text{B}T/\varepsilon$. At $k_\text{B}T = 0.03\,\varepsilon$ this is $0.00438$, and the full thermal average over the bond gives $0.00464$. At $0.1\,\varepsilon$ the values are $0.0146$ and $0.0191$: higher terms have become important.
+**A numerical test.** For a Lennard-Jones bond of depth $\varepsilon$, $Ka^2 = 72\varepsilon$ and $ca^3 = 756\varepsilon$, so the one-dimensional parameter is $ca/K = 10.5$. The first-order formula gives $\langle x\rangle/a = 0.146\,k_\text{B}T/\varepsilon$. At $k_\text{B}T = 0.03\,\varepsilon$ this is $0.00438$, and the full thermal average over the bond gives $0.00464$. At $0.1\,\varepsilon$ the values are $0.0146$ and $0.0191$: higher terms have become important.
 
 ## Common mistakes and limits
 
@@ -137,4 +142,4 @@ Compressing copper by $1\%$ in volume raises its vibration frequencies by about 
 
 ## Connections
 
-The page corrects the harmonic picture of [phonons](phonons.md). The classical motion in a lopsided well is described in [anharmonic oscillations](../../mechanics/oscillations/anharmonic-oscillations.md), and the measured effect in [thermal expansion](../../thermodynamics/temperature-and-heat/thermal-expansion.md). The next page, *Lattice thermal conductivity*, shows why umklapp collisions limit the flow of heat. Anharmonicity also gives a finite width to the lines seen in neutron scattering, and it is what allows a crystal to reach thermal equilibrium at all.
+The page corrects the harmonic picture of [phonons](phonons.md). The classical motion in a lopsided well is described in [anharmonic oscillations](../../mechanics/oscillations/anharmonic-oscillations.md), and the measured effect in [thermal expansion](../../thermodynamics/temperature-and-heat/thermal-expansion.md). The next page, *Lattice thermal conductivity*, shows why umklapp collisions limit the flow of heat. Anharmonicity also gives a finite width to the lines seen in neutron scattering, and in a perfect insulating crystal it is what lets the vibrations exchange energy and reach thermal equilibrium.

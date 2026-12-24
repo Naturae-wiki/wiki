@@ -53,7 +53,7 @@ $$
 \vec r\,' = \Big(1-q-\frac q3\Big)\vec r = \Big(1-\frac{4q}3\Big)\vec r
 $$
 
-The same map can be written as $(1-\lambda)\rho+\lambda\mathbb 1/2$ with $\lambda = 4q/3$: with probability $\lambda$ the state is replaced by complete noise. Both conventions are in use, so a quoted "depolarizing probability" is meaningless until its definition is given.
+The same map can be written as $(1-\lambda)\rho+\lambda\mathbb 1/2$ with $\lambda = 4q/3$: for $q\le\tfrac34$, the state is replaced by complete noise with probability $\lambda$. Both conventions are in use, so a quoted "depolarizing probability" is meaningless until its definition is given.
 
 **Relaxation times.** In a real qubit, damping and dephasing act together during a time $t$. Let the excited population decay as $1-\gamma = e^{-t/T_1}$, and let dephasing alone multiply the coherences by $1-2p = e^{-t/T_\varphi}$. Damping multiplies them by $\sqrt{1-\gamma}$, so together they decay as $e^{-t/T_2}$ with
 
@@ -112,7 +112,7 @@ $$
 
 ## Worked example: damping and a long fibre
 
-**A damped qubit.** Take $\gamma = 0.36$, as in the example of the CPTP page. Numerical maximization gives $C = 0.586$ bits at $s = 0.414$ and $Q = 0.227$ qubits at $s = 0.438$. A thousand uses can carry almost 586 reliable bits, or 227 reliable qubits, but not both. The best $s$ is below one half because $|1\rangle$ is the state that suffers. For $\gamma = 0.1$ the values rise to $0.840$ and $0.709$.
+**A damped qubit.** Take $\gamma = 0.36$, as in the example of the CPTP page. Numerical maximization gives $C = 0.586$ bits at $s = 0.414$ and $Q = 0.227$ qubits at $s = 0.438$. In a long code, each thousand uses can carry almost 586 reliable bits, or 227 reliable qubits, but not both. The best $s$ is below one half because $|1\rangle$ is the state that suffers. For $\gamma = 0.1$ the values rise to $0.840$ and $0.709$.
 
 **A fibre.** Encode a qubit in the polarization of a photon, and suppose that detectors reveal whether a photon has arrived. Loss is then an erasure. With a typical attenuation of $0.2\unit{dB/km}$ the probability of arrival after a length $L$ is $1-p = 10^{-0.02L}$, with $L$ in kilometres. After $10\unit{km}$ it is $0.631$, and $Q = 2(0.631)-1 = 0.262$ qubits per photon. The capacity becomes zero when $10^{-0.02L} = \tfrac12$, at $L = 15.1\unit{km}$. Beyond that distance no code sent in one direction can protect a qubit, although classical bits still pass at the rate $0.5$ and below.
 
@@ -137,4 +137,4 @@ This does not make long-distance quantum communication impossible. If the receiv
 
 These models assume that successive uses are independent. Noise that drifts slowly, or that hits several qubits at once, needs a larger map. The capacities also assume encoding and decoding without errors.
 
-The page extends the [CPTP maps](../open-systems/cptp-maps.md) from single processes to communication. The entropies are those of the *von Neumann entropy* page. *Quantum error correction* constructs codes that approach these rates, and the times $T_1$ and $T_2$ return in *quantum computing platforms*.
+The page extends the [CPTP maps](../open-systems/cptp-maps.md) from single processes to communication. The entropies are those of the *von Neumann entropy* page. *Quantum error correction* constructs codes for such noise, whose rates cannot exceed the quantum capacity, and the times $T_1$ and $T_2$ return in *quantum computing platforms*.

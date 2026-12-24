@@ -95,11 +95,11 @@ $$
 F_{\pm,z}(\vec k) = \mp\,\tau\,\frac{\hbar^2v^2M}{2\,(M^2+\hbar^2v^2k^2)^{3/2}} .
 $$
 
-**Numbers.** Band-structure calculations for $\mathrm{MoS_2}$ give a gap $2M = 1.66\unit{eV}$ and $\hbar v = 0.351\unit{eV\,nm}$. At the corner $|F_z| = \hbar^2v^2/2M^2 = 0.0895\unit{nm^2}$. At $k = 1\unit{nm^{-1}}$ it is $0.0699\unit{nm^2}$. Spin-orbit coupling, left out here, changes the gap and hence these values by about ten per cent.
+**Numbers.** Band-structure calculations for $\mathrm{MoS_2}$ give a gap $2M = 1.66\unit{eV}$ and $\hbar v = 0.351\unit{eV\,nm}$. At the corner $|F_z| = \hbar^2v^2/2M^2 = 0.0894\unit{nm^2}$. At $k = 1\unit{nm^{-1}}$ it is $0.0699\unit{nm^2}$. Spin-orbit coupling, left out here, changes the gap and hence these values by about ten per cent.
 
 In a field of $10^6\unit{V/m}$ an electron at the bottom of the conduction band, where the group velocity is zero, moves sideways at $eEF_z/\hbar = 136\unit{m/s}$. Electrons of the two valleys go to opposite sides. This *valley Hall effect* was reported in 2014, in transistors where circularly polarized light puts more electrons in one valley than in the other.
 
-**Berry phase of a circle.** Integrating over a disc of radius $k$ gives $\gamma_\pm = \mp\tau\pi(1-M/\varepsilon)$. For $k = 1\unit{nm^{-1}}$, $\varepsilon = 0.901\unit{eV}$ and $\gamma_+ = -0.248\unit{rad}$ in the valley $\tau = 1$.
+**Berry phase of a circle.** Integrating over a disc of radius $k$ gives $\gamma_\pm = \mp\tau\pi(1-M/\varepsilon)$. For $k = 1\unit{nm^{-1}}$, $\varepsilon = 0.901\unit{eV}$ and $\gamma_+ = -0.2481\unit{rad}$ in the valley $\tau = 1$.
 
 ![Left: Brillouin zone of a honeycomb lattice with a gap; circles whose area is proportional to the Berry curvature of the conduction band, filled where it is positive and open where negative, cluster at the corners with alternating signs. Right: curvature along the line through K′, Γ and K; the conduction band, solid, and the valence band, dashed, have opposite values, with peaks of 0.09 square nanometres](../../../figures/condensed-matter-physics/topological-phases/valley-berry-curvature.svg)
 
@@ -113,7 +113,7 @@ $$
 \gamma_n = -\arg\big(\langle u_1|u_2\rangle\langle u_2|u_3\rangle\cdots\langle u_N|u_1\rangle\big) .
 $$
 
-For neighbouring points $\langle u_j|u_{j+1}\rangle\approx1-\mathrm i\vec A_n\cdot\Delta\vec k$, which explains the minus sign. For the circle above with 2,000 points the formula gives $-0.2484$, in agreement with the integral.
+For neighbouring points $\langle u_j|u_{j+1}\rangle\approx1-\mathrm i\vec A_n\cdot\Delta\vec k$, which explains the minus sign. For the circle above with 2,000 points the formula gives $-0.2481$, in agreement with the integral.
 
 A loop can also cross the whole zone, from $\vec k$ to $\vec k+\vec G$ with $\vec G$ a vector of the [reciprocal lattice](../crystal-structure/reciprocal-lattice.md). The end states must then be related by $u_{\vec k+\vec G} = e^{-\mathrm i\vec G\cdot\vec r}u_{\vec k}$. The result is the **Zak phase**, which exists even in one dimension, where there is no curvature. It depends on where the origin of the cell is placed; differences between two crystals described with the same origin do not.
 

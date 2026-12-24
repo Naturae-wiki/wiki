@@ -31,7 +31,7 @@ The second are **vortices**. Walk around a closed loop and watch the arrows. The
 
 A lone vortex disturbs the arrows out to the edge of the sample, and so it costs much energy. A vortex next to an **antivortex**, whose arrows turn the opposite way, costs little, because at a distance the two disturbances cancel. At low temperature we therefore find only close pairs. A free vortex, however, can sit in many places, and this gives it entropy. When the temperature is high enough, entropy wins and the pairs dissociate.
 
-![Left: arrows around a vortex (plus) and an antivortex (minus); far from the pair they are nearly parallel. Right: stiffness of the XY model against temperature from simulations of square lattices with side 8 (dashed), 16 (dash-dotted) and 32 (solid), in units of the coupling J with k the Boltzmann constant; the dotted line is 2kT/π, and the vertical line marks the transition of the infinite lattice](../../../figures/statistical-mechanics/critical-phenomena/xy-vortices-and-stiffness.svg)
+![Left: arrows around a vortex (plus) and an antivortex (minus); the farther from the pair, the closer they are to parallel. Right: stiffness of the XY model against temperature from simulations of square lattices with side 8 (dashed), 16 (dash-dotted) and 32 (solid), in units of the coupling J with k the Boltzmann constant; the dotted line is 2kT/π, and the vertical line marks the transition of the infinite lattice](../../../figures/statistical-mechanics/critical-phenomena/xy-vortices-and-stiffness.svg)
 
 ## Precise statement
 

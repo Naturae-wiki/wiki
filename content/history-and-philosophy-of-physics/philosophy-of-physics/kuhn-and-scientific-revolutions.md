@@ -16,6 +16,16 @@ references:
     url: "https://arxiv.org/abs/2201.00807"
     license: "CC-BY-4.0"
     note: "Checked the date of Einstein's paper on the perihelion of Mercury, 18 November 1915, and its result of 43 seconds of arc per century."
+  - title: "Vulcan (hypothetical planet)"
+    author: "Wikipedia contributors"
+    url: "https://en.wikipedia.org/wiki/Vulcan_(hypothetical_planet)"
+    license: "CC-BY-SA-4.0"
+    note: "Checked Le Verrier's work on Neptune (1846) and Mercury (1859), the proposal of Vulcan and the failure of the searches for it."
+  - title: "Paradigm shift"
+    author: "Wikipedia contributors"
+    url: "https://en.wikipedia.org/wiki/Paradigm_shift"
+    license: "CC-BY-SA-4.0"
+    note: "Checked Kuhn's sequence of normal science, anomalies, crisis and revolution, the two senses of paradigm, and his reply on relativism."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -43,18 +53,18 @@ Kuhn divided the life of a science into phases that repeat.
 **Incommensurability.** Kuhn, and at the same time Paul Feyerabend, argued that rival paradigms lack a common measure. Three claims are usually distinguished.
 
 - *Standards* differ: the two sides disagree about what counts as a problem and as a solution.
-- *Observation* depends on theory: a famous example has Tycho Brahe and Johannes Kepler watching the same dawn, one seeing the Sun rise, the other the horizon turn.
+- *Observation* depends on theory: an example due to Norwood Russell Hanson has Tycho Brahe and Johannes Kepler watching the same dawn, one seeing the Sun rise, the other the horizon turn.
 - *Meanings* shift: the same word, such as *mass*, plays a different role in the two theories.
 
 ## The argument at work: one anomaly, three responses
 
-In 1846 a new planet, Neptune, was found close to where Urbain Le Verrier and John Couch Adams had computed it must be to explain irregularities in the motion of Uranus. This is normal science at its best. A few astronomers had wondered whether gravitation behaves differently at such distances, but the puzzle was solved inside the paradigm.
+In 1846 a new planet, Neptune, was found after Urbain Le Verrier had computed where a body must be to explain irregularities in the motion of Uranus. This is normal science at its best: the puzzle was solved inside the paradigm, with Newton's law untouched.
 
-In 1859 Le Verrier reported a second irregularity. The point of Mercury's orbit closest to the Sun, the *perihelion*, moves forward slightly faster than the pull of the other planets explains. The unexplained part is 43 seconds of arc per century. Three responses followed.
+In 1859 Le Verrier reported a second irregularity. The point of Mercury's orbit closest to the Sun, the *perihelion*, moves forward slightly faster than the pull of the other planets explains. The unexplained part, as Simon Newcomb refined it in 1882, is 43 seconds of arc per century. Three responses followed.
 
 **Response 1: add a body.** Le Verrier repeated the winning move and supposed a planet inside Mercury's orbit, which was called Vulcan. It was never found.
 
-**Response 2: adjust the law.** In 1894 Asaph Hall proposed changing the exponent of Newton's law a little, from $2$ to $2+\delta$. We can compute what this needs.
+**Response 2: adjust the law.** Later in the century the astronomer Hall proposed changing the exponent of Newton's law a little, from $2$ to $2+\delta$. We can compute what this needs.
 
 Use the angle $\phi$ around the Sun as the variable and $u = 1/r$, the inverse of the distance. For a body of unit mass with angular momentum $\ell$, attracted by a force $f(u)$, the orbit obeys
 
@@ -138,7 +148,7 @@ Imre Lakatos proposed a middle way. A *research programme* has a hard core that 
 
 - **"A paradigm shift is any new idea."** Kuhn meant a change in the shared framework of a whole community, with its standards and exemplars.
 - **"Normal science is dull or bad science."** It includes the discovery of Neptune and most of the physics ever done.
-- **"Kuhn said that science is irrational."** He compared a change of paradigm to a conversion, and critics read him so. In later work he listed values that all scientists share: accuracy, consistency, scope, simplicity and fruitfulness. They guide the choice, but they can be weighed differently.
+- **"Kuhn said that science is irrational."** He likened a change of paradigm to a sudden switch in how a picture is seen, and critics read him so. He denied it, and in later work he listed values that all scientists share: accuracy, consistency, scope, simplicity and fruitfulness. They guide the choice, but they can be weighed differently.
 - **"Incommensurable means impossible to compare."** It means without a common measure. The two orbit theories above can be compared in detail, although not in a neutral vocabulary that settles every question.
 - **"Popper and Kuhn contradict each other on every point."** Popper mainly prescribes and Kuhn mainly describes. They clash on whether loyalty to a theory under pressure is a vice or a condition of progress.
 

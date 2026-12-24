@@ -87,7 +87,7 @@ $$
 \chi_\text{SG}=\sum_{l=0}^\infty(\beta J)^{2l}=\frac{1}{1-(J/k_\text{B}T)^2}
 $$
 
-It diverges at $T_\text{c}=J/k_\text{B}$: a true phase transition, invisible to first order in $h$.
+It diverges at $T_\text{c}=J/k_\text{B}$: a true phase transition, of which the ordinary susceptibility shows only the cusp.
 
 ## Worked example: counting metastable states
 
@@ -119,7 +119,7 @@ With so many valleys, the state depends on the history. The next figure shows a 
 
 ![Magnetization divided by field against temperature in a simulated three-dimensional spin glass; at high temperature the field-cooled (squares) and zero-field-cooled (circles) curves coincide near the Curie law (dashed), and at low temperature the field-cooled curve is flat while the zero-field-cooled one falls](../../../figures/statistical-mechanics/disordered-and-complex-systems/spin-glass-field-cooling.svg)
 
-At high temperature the two procedures agree. At $T=0.6\,J/k_\text{B}$ the values are $0.57/J$ and $0.20/J$, a ratio of almost three. If the formula for $\overline\chi$ is applied to the second value, $q_\text{EA}\simeq1-0.196\times0.6=0.88$: within one valley the spins are nearly immobile.
+At high temperature the two procedures agree. At $T=0.6\,J/k_\text{B}$ the values are $0.57/J$ and $0.20/J$, a ratio of almost three. If the formula for $\overline\chi$ is applied to the second value, $q_\text{EA}\simeq1-0.196\times0.6=0.88$: on the time scale of this run the spins are nearly immobile. In equilibrium $q_\text{EA}$ would be smaller.
 
 The curves separate above the critical temperature, about $0.95\,J/k_\text{B}$ according to large simulations, because this run was short and the spins fell out of equilibrium earlier. The same happens in the laboratory. Relaxation also depends on how long the sample has waited below the transition, an effect called **ageing**.
 

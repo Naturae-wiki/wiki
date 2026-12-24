@@ -22,7 +22,7 @@ generated_by: claude-opus-5-6
 reviews: []
 ---
 
-A nuclear reactor is a machine in which fission proceeds at a constant, chosen rate. Each fission of uranium-235 releases about $200\unit{MeV}$ and two or three neutrons. If on average exactly one of those neutrons causes another fission, the process sustains itself without growing or dying out. In a power station the heat makes steam and the steam drives a turbine. This page explains the physics of that balance: how neutrons are slowed down, how they are counted, why the balance can be controlled at human speed, and why a reactor still needs cooling after it has been switched off.
+A nuclear reactor is a machine in which fission proceeds at a constant, chosen rate. Each fission of uranium-235 releases about $200\unit{MeV}$ and usually two or three neutrons. If on average exactly one of those neutrons causes another fission, the process sustains itself without growing or dying out. In a power station the heat makes steam and the steam drives a turbine. This page explains the physics of that balance: how neutrons are slowed down, how they are counted, why the balance can be controlled at human speed, and why a reactor still needs cooling after it has been switched off.
 
 ## The idea in words
 

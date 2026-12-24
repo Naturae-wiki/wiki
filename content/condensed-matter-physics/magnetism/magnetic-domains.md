@@ -11,7 +11,12 @@ references:
     author: Wikipedia contributors
     url: https://en.wikipedia.org/wiki/Magnetic_domain
     license: CC-BY-SA-4.0
-    note: TODO
+    note: Checked why domains form, the balance of wall and field energy, wall motion in an applied field and the pinning of walls at lattice defects.
+  - title: Domain wall (magnetism)
+    author: Wikipedia contributors
+    url: https://en.wikipedia.org/wiki/Domain_wall_(magnetism)
+    license: CC-BY-SA-4.0
+    note: Checked Bloch and Néel walls, the exchange-anisotropy balance, a typical width of 100 to 150 atoms, and pinning with Barkhausen noise.
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -113,7 +118,7 @@ Then it jumps to the next obstacle, and the energy released becomes heat. The ju
 - the reverse field that brings the magnetization to zero is the **coercive field** $H_\text c$;
 - the area of the loop, $\mu_0\oint H\,\dd M$, is the energy per unit volume turned into heat in each cycle.
 
-Transformer cores need movable walls and narrow loops. Permanent magnets need the opposite: high anisotropy and either strong obstacles or grains in which reversed domains hardly form. Without walls all moments would have to turn together, which for a field along the easy axis requires $\mu_0H = 2K/M_\text s$, or $0.63\unit T$ for cobalt. Real coercive fields are usually well below this bound, because reversal begins at some defect and spreads.
+Transformer cores need movable walls and narrow loops. Permanent magnets need the opposite: high anisotropy and either strong obstacles or grains in which reversed domains hardly form. Without walls all moments would have to turn together, which for a field along the easy axis requires $\mu_0H = 2K/M_\text s$, or $0.625\unit T$ for cobalt. Real coercive fields are usually well below this bound, because reversal begins at some defect and spreads.
 
 ## Checks
 
@@ -127,7 +132,7 @@ Transformer cores need movable walls and narrow loops. Permanent magnets need th
 
 ## Common mistakes
 
-- **Thinking that an unmagnetized piece of iron has disordered moments.** Each domain is magnetized to saturation. Disorder sets in only above $T_\text c$.
+- **Thinking that an unmagnetized piece of iron has disordered moments.** Each domain carries the full spontaneous magnetization of that temperature. This order within a domain is lost at $T_\text c$.
 - **Confusing domains with crystal grains.** One grain can hold many domains.
 - **Attributing domains to exchange.** Exchange opposes them. The magnetic field energy, negligible between two atoms, wins because it has long range.
 - **Speaking of the loop of a material as a constant.** Remanence and coercive field depend on shape, grain size and treatment. $T_\text c$ and $M_\text s$ do not, or hardly.

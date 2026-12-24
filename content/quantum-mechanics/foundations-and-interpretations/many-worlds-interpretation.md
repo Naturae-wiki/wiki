@@ -11,7 +11,7 @@ references:
     author: Simon Saunders
     url: https://arxiv.org/abs/2103.03966
     license: CC-BY-4.0
-    note: Checked Everett's 1957 paper, branch weights and statistics, decoherence and the preferred basis, branch counting, the Deutsch and Wallace argument, and the objections to it.
+    note: Checked the date and title of Everett's 1957 paper, branch weights and statistics, decoherence and the preferred basis, branch counting, the Deutsch and Wallace argument, and the objections to it.
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -46,13 +46,13 @@ Several arguments aim to show that a rational observer should use $|c_i|^2$ as a
 
 **Equal amplitudes.** Suppose that a measurement has given $(|0\rangle|E_0\rangle+|1\rangle|E_1\rangle)/\sqrt2$, with the apparatus included in $|0\rangle$ and $|1\rangle$. Exchange the two environment states, by an operation on the environment only. The state becomes $(|0\rangle|E_1\rangle+|1\rangle|E_0\rangle)/\sqrt2$. By the assumption, the probability of result 0 is unchanged. By the same assumption applied to operations on the *system*, the probabilities of $E_0$ and $E_1$ are the same in the two states, because an exchange of $|0\rangle$ and $|1\rangle$ also connects them. In the first state, 0 goes with $E_0$, so $p(0) = p(E_0)$. In the second, 1 goes with $E_0$, so $p(1) = p(E_0)$. Therefore $p(0) = p(1) = \frac12$. The same reasoning gives $1/n$ for $n$ terms of equal amplitude.
 
-**Unequal amplitudes.** Take $\sqrt{4/5}\,|{\uparrow}\rangle|E_\uparrow\rangle+\sqrt{1/5}\,|{\downarrow}\rangle|E_\downarrow\rangle$. An operation on the environment alone can turn $|E_\uparrow\rangle$ into $\frac12(|e_1\rangle+|e_2\rangle+|e_3\rangle+|e_4\rangle)$ and $|E_\downarrow\rangle$ into $|e_5\rangle$, with orthonormal $|e_k\rangle$. Since $\sqrt{4/5}\cdot\frac12 = \sqrt{1/5}$, the state is now
+**Unequal amplitudes.** Take $\sqrt{4/5}\,|{\uparrow}\rangle|E_\uparrow\rangle+\sqrt{1/5}\,|{\downarrow}\rangle|E_\downarrow\rangle$. Split the environment into two parts, with orthonormal states $|e_k\rangle$ and $|f_k\rangle$. An operation on the environment alone can turn $|E_\uparrow\rangle$ into $\frac12\sum_{k=1}^4|e_k\rangle|f_k\rangle$ and $|E_\downarrow\rangle$ into $|e_5\rangle|f_5\rangle$. Since $\sqrt{4/5}\cdot\frac12 = \sqrt{1/5}$, the state is now
 
 $$
-\tfrac1{\sqrt5}\big(|{\uparrow}\rangle|e_1\rangle+|{\uparrow}\rangle|e_2\rangle+|{\uparrow}\rangle|e_3\rangle+|{\uparrow}\rangle|e_4\rangle+|{\downarrow}\rangle|e_5\rangle\big)
+\tfrac1{\sqrt5}\big(|{\uparrow}\rangle|e_1\rangle|f_1\rangle+|{\uparrow}\rangle|e_2\rangle|f_2\rangle+|{\uparrow}\rangle|e_3\rangle|f_3\rangle+|{\uparrow}\rangle|e_4\rangle|f_4\rangle+|{\downarrow}\rangle|e_5\rangle|f_5\rangle\big)
 $$
 
-Five terms of equal amplitude have probability $\frac15$ each, and four of them contain $\uparrow$. Hence $p(\uparrow) = \frac45 = |c_\uparrow|^2$. The method works for all rational weights, and continuity extends it to the others.
+Now regard the spin and the first part together as the system, and the second part as its environment. On each side the five states are orthonormal, so the equal-amplitude argument applies. The five terms have probability $\frac15$ each, and four of them contain $\uparrow$. Hence $p(\uparrow) = \frac45 = |c_\uparrow|^2$. The method works for all rational weights, and continuity extends it to the others.
 
 ## Worked example: a hundred measurements
 
@@ -95,7 +95,7 @@ For $c_1 = 0$ there is one branch of weight 1, and no branching occurs. If a bra
 
 - **"Universes are created at each measurement."** Nothing is added. One state develops separate components.
 - **"Our decisions split the world."** Branching occurs wherever decoherence does, with or without people.
-- **"The branches can communicate."** Linearity forbids any influence of one term on another.
+- **"The branches can communicate."** Linearity makes each term evolve as if the others were absent. Only interference could reveal them, and decoherence puts that out of reach.
 - **"A collapse travels faster than light here."** There is no collapse. *Bell's theorem* assumes single results, and this interpretation rejects that assumption.
 
 ## Connections

@@ -56,9 +56,9 @@ $$
 
 where $q_j$ runs over the four external momenta and the limit takes each $q_j^2 \to m_\text{ph}^2$. Outgoing particles come with $e^{+ip\cdot x}$, incoming ones with $e^{-ik\cdot y}$. The same formula holds for any number of particles, with one factor for each.
 
-**In diagrams.** Near its pole, each external leg with all its corrections is $G(q) \approx iZ/(q^2 - m_\text{ph}^2)$. Multiplying by $(q^2 - m_\text{ph}^2)/(i\sqrt Z)$ leaves $\sqrt Z$. So the amplitude is the sum of connected **amputated** diagrams, in which external legs and all corrections to them are removed, times $\sqrt Z$ for each external particle. One writes it as $i\mathcal M\,(2\pi)^4\delta^4(p_1 + p_2 - k_1 - k_2)$, where $\mathcal M$ is the **invariant amplitude**.
+**In diagrams.** Near its pole, each external leg with all its corrections is $G(q) \approx iZ/(q^2 - m_\text{ph}^2)$. Multiplying by $(q^2 - m_\text{ph}^2)/(i\sqrt Z)$ leaves $\sqrt Z$. Disconnected diagrams do not contribute when the momenta differ, as the first check below shows for the free field. So the amplitude is the sum of connected **amputated** diagrams, in which external legs and all corrections to them are removed, times $\sqrt Z$ for each external particle. One writes it as $i\mathcal M\,(2\pi)^4\delta^4(p_1 + p_2 - k_1 - k_2)$, where $\mathcal M$ is the **invariant amplitude**.
 
-![Left: the two-point function of a solvable model near its pole, solid; multiplied by p² minus the exact squared mass, dashed, it passes smoothly through the value Z; multiplied by p² minus the squared Lagrangian mass, dotted, it still diverges. Right: a four-point function in which the full external propagators are cut away and the amputated part remains](../../../figures/quantum-field-theory/interactions/lsz-pole-and-amputation.svg)
+![Left: the two-point function of a solvable model, divided by i, near its pole, solid; multiplied by p² minus the exact squared mass, dashed, it passes smoothly through the value Z; multiplied by p² minus the squared Lagrangian mass, dotted, it still diverges. Right: a four-point function in which the full external propagators are cut away and the amputated part remains](../../../figures/quantum-field-theory/interactions/lsz-pole-and-amputation.svg)
 
 ## Derivation
 
@@ -84,7 +84,7 @@ $$
 
 and the adjoint relation is $A_{\vec k}^\dagger(-\infty) - A_{\vec k}^\dagger(+\infty) = i\int\dd^4y\,e^{-ik\cdot y}\,(\partial_\mu\partial^\mu + m_\text{ph}^2)\,\phi(y)$. A free field makes both sides zero.
 
-**What it does at large times.** Apply $A_{\vec k}^\dagger(t)$ to the vacuum. The one-particle state appears with the constant coefficient $\sqrt Z$. A state of several particles with total momentum $\vec k$ has energy $E > \omega_{\vec k}$ and appears with the phase $e^{i(E - \omega_{\vec k})t}$. When the momentum is smeared into a normalizable wave packet, one integrates over a continuous range of $E$, and these oscillations average to zero as $t \to \pm\infty$. So $A_{\vec k}^\dagger(\pm\infty)/\sqrt Z$ creates exactly one particle. By the same argument $A_{\vec p}(\pm\infty)|\Omega\rangle = 0$. Packets with different momenta are far apart in the distant past, which allows several particles to be created one after another.
+**What it does at large times.** Apply $A_{\vec k}^\dagger(t)$ to the vacuum. The one-particle state appears with the constant coefficient $\sqrt Z$. A state of several particles with total momentum $\vec k$ has energy $E > \omega_{\vec k}$ and appears with the phase $e^{i(E - \omega_{\vec k})t}$. When the momentum is smeared into a normalizable wave packet, one integrates over a continuous range of $E$, and these oscillations average to zero as $t \to \pm\infty$. So $A_{\vec k}^\dagger(\pm\infty)/\sqrt Z$ creates exactly one particle. By the same argument $A_{\vec p}(\pm\infty)|\Omega\rangle = 0$. Packets with different velocities are far apart in the distant past, which allows several particles to be created one after another.
 
 **Reduction.** The overlap is therefore
 
@@ -115,15 +115,15 @@ $$
 ## Checks
 
 - **Free field.** $\tilde G$ is then a sum of products of two propagators. Each product has two poles, too few to compensate four vanishing factors $q_j^2 - m^2$, so the result is zero: free particles do not scatter.
-- **Sum of weights.** The commutator $[q, \pi_q] = i$ forces $\sum_nr_n = 1$, hence $0 \le Z \le 1$. In the example $0.9947 + 0.0053 = 1.0000$.
-- **Dimensions.** $\tilde G$ has mass dimension $4 - 16 = -12$ and the four factors bring $+8$. The total of $-4$ is that of four states $|\vec p\rangle$, each of dimension $-1$, and of $\delta^4$ times a dimensionless $\mathcal M$.
+- **Sum of weights.** The commutator $[q, \pi_q] = i$ forces $\sum_nr_n = 1$, and no $r_n$ is negative, hence $0 \le Z \le 1$. In the example $0.9947 + 0.0053 = 1.0000$.
+- **Dimensions.** $\tilde G$ has mass dimension $4 - 16 = -12$ and the four factors bring $+8$. The total is $-4$. The overlap of four states $|\vec p\rangle$, each of dimension $-1$, has the same dimension, and so has $\delta^4$ times a dimensionless $\mathcal M$.
 
 ## Common mistakes and limits
 
 - **Setting $q^2 = m_\text{ph}^2$ too early.** The correlation function is infinite there and the factor in front is zero. Only the product has a limit.
 - **Keeping corrections on external legs.** They are already counted in $m_\text{ph}$ and $\sqrt Z$.
 - **Using $Z$ instead of $\sqrt Z$** for each particle. One factor $\sqrt Z$ of the pole belongs to the collision, the other to the removed leg.
-- **Taking $\phi$ to be special.** Any local operator with $\langle\Omega|\phi|\vec p\rangle \neq 0$ gives the same S-matrix, with its own $Z$. This is why composite particles can be treated too.
+- **Taking $\phi$ to be special.** Any local operator built from the fields with $\langle\Omega|\phi|\vec p\rangle \neq 0$ gives the same S-matrix, with its own $Z$. This is why composite particles can be treated too.
 - **Applying it to massless particles without care.** If photons or other massless quanta are present, states of several particles start at the same mass as one particle, and the pole is no longer isolated. Unstable particles have no asymptotic states at all.
 
 The argument about wave packets is given here in outline. In perturbation theory $Z$ also contains divergent integrals, which *renormalization* handles.

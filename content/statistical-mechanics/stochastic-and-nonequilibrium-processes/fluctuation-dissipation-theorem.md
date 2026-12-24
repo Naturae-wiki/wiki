@@ -125,7 +125,7 @@ $$
 G_V = 4k_\text{B}TR
 $$
 
-This is **Johnson-Nyquist noise**, measured by Johnson and explained by Nyquist in 1928. For $R = 1.0\unit{M\Omega}$ at $298\unit K$ in a bandwidth of $10\unit{kHz}$, the rms voltage is $\sqrt{4k_\text{B}TR\,\Delta f} = 12.8\unit{\mu V}$. Cooling the resistor to $77\unit K$ reduces it to $6.5\unit{\mu V}$. The material does not matter, which makes such noise a thermometer. Callen and Welton gave the general quantum theorem in 1951.
+This is **Johnson-Nyquist noise**, measured by Johnson and explained by Nyquist in 1928. For $R = 1.0\unit{M\Omega}$ at $298\unit K$ in a bandwidth of $10\unit{kHz}$, the rms voltage is $\sqrt{4k_\text{B}TR\,\Delta f} = 12.8\unit{\mu V}$. Cooling the resistor to $77\unit K$ reduces it to $6.5\unit{\mu V}$, if $R$ does not change. The material does not matter, which makes such noise a thermometer. Callen and Welton gave the general quantum theorem in 1951.
 
 ## Checks
 
@@ -148,4 +148,4 @@ This is **Johnson-Nyquist noise**, measured by Johnson and explained by Nyquist 
 
 ## Connections
 
-This page rewrites the time-domain result of [linear response](linear-response.md) in terms of frequency and extends it to quantum systems. The [Kramers-Kronig relations](../../analysis/complex-analysis/kramers-kronig-relations.md) then give $\chi'$ as well, so the noise spectrum alone determines the whole linear response. The limit $\omega\to0$ leads to the *Green-Kubo relations* for transport coefficients. For strong driving the theorem is replaced by the *fluctuation theorems*.
+This page rewrites the time-domain result of [linear response](linear-response.md) in terms of frequency and extends it to quantum systems. The [Kramers-Kronig relations](../../analysis/complex-analysis/kramers-kronig-relations.md) then give $\chi'$ as well, so the noise spectrum and the temperature determine the whole linear response, up to a constant if part of the response is instantaneous. The limit $\omega\to0$ leads to the *Green-Kubo relations* for transport coefficients. For strong driving the theorem is replaced by the *fluctuation theorems*.

@@ -6,7 +6,12 @@ prerequisites:
   - condensed-matter-physics/superconductivity/vortices
 tags: [condensed-matter, superconductivity, critical-field, vortex-lattice, flux-pinning]
 aliases: [superconduttori di tipo II, superconduttori del secondo tipo]
-@@REF@@
+references:
+  - title: Type-II superconductor
+    author: Wikipedia contributors
+    url: https://en.wikipedia.org/wiki/Type-II_superconductor
+    license: CC-BY-SA-4.0
+    note: "Checked the two critical fields, the mixed state and its vortex lattice, flux pinning, and the use of niobium-titanium wire in MRI and accelerator magnets."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

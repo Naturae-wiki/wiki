@@ -6,7 +6,12 @@ prerequisites:
   - condensed-matter-physics/electrons-in-solids/fermi-surfaces
 tags: [condensed-matter, energy-bands, band-gap, semiconductors, electrical-conductivity]
 aliases: [metalli, isolanti e semiconduttori]
-references: []
+references:
+  - title: Band gap
+    author: Wikipedia contributors
+    url: https://en.wikipedia.org/wiki/Band_gap
+    license: CC-BY-SA-4.0
+    note: Checked the gaps of silicon, germanium, gallium arsenide and diamond, the conventional border near 4 eV, the shrinking of gaps on heating, and the absorption threshold.
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

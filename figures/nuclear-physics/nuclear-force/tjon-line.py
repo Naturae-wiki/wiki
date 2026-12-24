@@ -57,7 +57,7 @@ text(px(7.628) + 9, py(24.25) + 13, "AV18", colour=BLUE)
 text(px(7.741) + 10, py(24.98) + 12, "Nijm I", colour=BLUE)
 text(px(8.013) + 10, py(26.26) + 12, "CD-Bonn", colour=BLUE)
 text(px(8.484) + 12, py(28.50) + 0, "AV18+UIX", colour=RED)
-text(px(8.478) + 12, py(29.15) + 2, "CD-Bonn+TM", colour=RED)
+text(px(8.478) - 11, py(29.15) + 4, "CD-Bonn+TM", "end", colour=RED)
 text(px(8.482) + 13, py(28.30) + 15, "experiment")
 ly = Y1 + 14
 out.append(f'<circle cx="{X0 + 22}" cy="{ly}" r="5" fill="white" stroke="{BLUE}" stroke-width="2"/>')

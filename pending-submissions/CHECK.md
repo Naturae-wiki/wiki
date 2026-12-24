@@ -32,3 +32,15 @@ PyPI works (`pip install --target /home/user/work/scratch/pk ...`): scipy.consta
 `mendeleev` masses and moments, `particle` the PDG particle table. Prefer these over memory for measured values. arXiv papers go in
 `references` only if their abstract page shows a CC BY, CC BY-SA or CC0 licence; otherwise name them in the submission note.
 A measured value you cannot confirm anywhere must be marked in the note as "from memory".
+
+## Most frequent errors in this wiki's drafts (reread for these before finishing)
+1. Absolute words: "only", "nothing", "all", "the same", "never", "not X but Y". Look for one counterexample.
+2. Prose that contradicts the page's own numbers ("twenty times" when the figures give fifteen). Recompute every comparison.
+3. Loose size words for measured facts written from memory. Look up or compute the number, then write it.
+4. The wrong cause given for a right number.
+5. A condition left out (discrete spectrum, time-independent H, g = 1, semidefinite cases, collisions).
+6. Signs, conventions and powers not consistent with the convention the page itself states.
+7. Everyday applications added as decoration: check or drop.
+8. History: who was first, "reply to", dates. Check each.
+9. Rounding: last digit, and values repeated in caption, alt text and figure label.
+10. Field values quoted at the wrong place or for the wrong conditions.

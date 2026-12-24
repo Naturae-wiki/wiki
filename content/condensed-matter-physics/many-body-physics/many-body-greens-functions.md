@@ -126,7 +126,7 @@ $$
 \chi_{XB}(t) = \frac{\mathrm i}\hbar\,\theta(t)\,\langle[X(t),B(0)]\rangle
 $$
 
-This is the **Kubo formula**. A commutator appears because $X$ and $B$ conserve the number of particles and behave like bosonic operators. For $X = a_k^\dagger a_l$ and $B = a_l^\dagger a_k$, with $k\ne l$ and no interaction, the same steps as before give
+This is the **Kubo formula**. The commutator comes from first-order perturbation theory in $\phi$, in which $B$ acts once from the left and once from the right, whatever the statistics of the particles. For $X = a_k^\dagger a_l$ and $B = a_l^\dagger a_k$, with $k\ne l$ and no interaction, the same steps as before give
 
 $$
 \chi(E) = \frac{\langle\hat n_k\rangle-\langle\hat n_l\rangle}{\xi_l-\xi_k-E-\mathrm i0^+}
@@ -153,4 +153,4 @@ The poles are now differences of two one-particle energies: the field moves a pa
 
 ## Limits and connections
 
-The one-particle function does not contain everything. Correlations between pairs of particles require functions with four operators, and the exact equation of motion of $G$ involves them. Except in small or special systems this chain must be cut by an approximation. *Feynman diagrams in many-body theory* organize such approximations. To a good approximation, photoemission measures the part of $A_k$ below $\mu$ and inverse photoemission the part above it. For independent particles $G$ reduces to the *propagator* of quantum mechanics.
+The one-particle function does not contain everything. Correlations between pairs of particles require functions with four operators, and the exact equation of motion of $G$ involves them. Except in small or special systems this chain must be cut by an approximation. *Feynman diagrams in many-body theory* organize such approximations. To a good approximation, and apart from a factor that depends on how light couples to the electrons, photoemission measures the part of $A_k$ below $\mu$ and inverse photoemission the part above it. For independent particles $G$ reduces to the *propagator* of quantum mechanics.

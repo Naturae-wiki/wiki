@@ -11,7 +11,7 @@ references:
     author: Wikipedia contributors
     url: https://en.wikipedia.org/wiki/Spin_wave
     license: CC-BY-SA-4.0
-    note: TODO
+    note: Checked the ferromagnetic ground state for J > 0, the first excited state as a superposition of one reduced spin, and the parabolic dispersion of magnons.
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -23,7 +23,7 @@ At absolute zero all the spins of a ferromagnet are parallel. Warm it slightly, 
 
 Tilt every spin of a ferromagnet slightly away from the common direction, and let the direction of the tilt rotate gradually from site to site, as in the top row of the figure. Neighbours are then almost parallel, and the exchange energy rises only a little. The torque that each spin feels from its neighbours makes it precess about the common direction. The whole pattern moves through the crystal as a **spin wave**.
 
-The longer the wavelength, the smaller the angle between neighbours and the lower the energy. In the limit of infinite wavelength all spins turn together, which costs nothing, because exchange has no preferred direction. There is therefore no minimum energy to pay, and some spin waves are excited at any temperature.
+The longer the wavelength, the smaller the angle between neighbours and the lower the energy. In the limit of infinite wavelength all spins turn together, which costs nothing, because exchange has no preferred direction. There is therefore no minimum energy to pay, and without a field some spin waves are excited at any temperature above zero.
 
 Quantum mechanics adds that a wave of given wavelength cannot have an arbitrary amplitude. Its excitation comes in units, **magnons**, each of which lowers the total spin component along the magnetization by exactly one. They are the magnetic counterpart of *phonons*.
 
@@ -76,7 +76,7 @@ So the reversed unit does not stay where it was created. The equation has the sa
 
 ## Bloch's law
 
-With several magnons present, the energies no longer add exactly, because two magnons cannot freely share a site. When they are few, this correction is small and each wave vector behaves as an independent mode with energies $n\varepsilon$, $n = 0,1,2,\dots$ In equilibrium the mean of $n$ follows from the Boltzmann weights $q^n$, with $q = e^{-\varepsilon/k_\text{B}T}$:
+With several magnons present, the energies no longer add exactly, because magnons on the same or neighbouring sites affect each other. When they are few, this correction is small and each wave vector behaves as an independent mode with energies $n\varepsilon$, $n = 0,1,2,\dots$ In equilibrium the mean of $n$ follows from the Boltzmann weights $q^n$, with $q = e^{-\varepsilon/k_\text{B}T}$:
 
 $$
 \langle n\rangle = \frac{\sum_nnq^n}{\sum_nq^n} = \frac q{1-q} = \frac1{e^{\varepsilon/k_\text{B}T}-1}
@@ -94,7 +94,7 @@ $$
 c = \tfrac{15}4\,\zeta(\tfrac52)\,k_\text{B}\left(\frac{k_\text{B}T}{4\pi D}\right)^{3/2}
 $$
 
-with $\zeta(\frac52) = 1.341$. Since lattice vibrations contribute as $T^3$, magnons win in an insulator at low enough temperature.
+with $\zeta(\frac52) = 1.341$. Since lattice vibrations contribute as $T^3$, magnons win in an insulator at low temperature, as long as $k_\text{B}T$ stays above any small gap in $\varepsilon$.
 
 ## Antiferromagnets
 
@@ -110,7 +110,7 @@ $$
 \varepsilon = z|J|S\sqrt{1-\gamma^2}
 $$
 
-For a chain this is $2|J|S|\sin ka|$. It is linear in $k$ at long wavelength, like sound. The sublattice magnetization therefore falls as $T^2$, not $T^{3/2}$, in three dimensions.
+For a chain this is $2|J|S|\sin ka|$, the dashed curve of the figure. (The shape is instructive, but a real chain has no long-range order, and for $S = \frac12$ the exact lowest excitations lie higher by a factor $\pi/2$.) The energy is linear in $k$ at long wavelength, like sound. The sublattice magnetization therefore falls as $T^2$, not $T^{3/2}$, in three dimensions.
 
 ## Worked example: europium oxide
 

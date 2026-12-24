@@ -116,7 +116,7 @@ Two groups reported this sequence in 2005 as the signature of massless electrons
 - **Placing the Dirac points at the centre of the zone.** They are at the corners, and $\vec q$ is not the full wave vector.
 - **Saying that the electrons are relativistic.** They are slow compared with light. Only the form of the equation is the same.
 - **Confusing pseudospin with spin.** The real spin only doubles the number of states here.
-- **Regarding the contact as accidental.** Time reversal and inversion together protect it. If $A$ and $B$ become inequivalent, as in boron nitride, a gap opens and the curvature becomes nonzero.
+- **Regarding the contact as accidental.** Leaving aside the very weak spin-orbit coupling, time reversal and inversion together protect it. If $A$ and $B$ become inequivalent, as in boron nitride, a gap opens and the curvature becomes nonzero.
 - **Expecting a good transistor switch.** Without a gap the current cannot be turned off completely.
 - **Trusting the model at the Dirac point.** Charged impurities in the support create puddles of electrons and holes, and the interaction between electrons changes the velocity.
 

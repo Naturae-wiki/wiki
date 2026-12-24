@@ -1,10 +1,10 @@
 """Spontaneous localization in the GRW model and the present limits on the collapse rate.
 
 Left: |psi|^2 of a particle in a superposition of two packets of unequal weight, before and after one
-localization centred in the right-hand packet, computed with the Gaussian factor of the model.
+localization centred close to the right-hand packet, computed with the Gaussian factor of the model.
 Right: proposed values and experimental upper limits for the rate per nucleon at r_C = 100 nm.
-Limits: cantilever 2.0e-10, bulk heating (CUORE) 3.3e-11 and germanium X-rays 5.2e-13 as quoted in
-arXiv:2203.04231; LISA Pathfinder 8.3e-11 from arXiv:2411.17588; XENONnT 3.7e-17 (95 % C.L.) from
+Limits: cantilever 2.0e-10 and bulk heating (CUORE) 3.3e-11 as quoted in arXiv:2203.04231; germanium
+X-rays 4.9e-15 (Majorana Demonstrator, 95 % C.L.) from arXiv:2202.01343; LISA Pathfinder 8.3e-11 from arXiv:2411.17588; XENONnT 3.7e-17 (95 % C.L.) from
 arXiv:2506.05507. Proposals: GRW 1e-16; Adler 4e-8 with an uncertainty of two powers of ten.
 Used by content/quantum-mechanics/foundations-and-interpretations/objective-collapse-theories.md.
 
@@ -72,7 +72,7 @@ out.append(f'<path d="M{XL} {YT2}V{YB2}" stroke="{INK}"/>')
 out.append('<path d="' + "".join(f"M{XL} {ly(10.0 ** e):.1f}h-5" for e in range(LO, HI + 1)) + f'" stroke="{INK}"/>')
 out.append("</g>")
 LIMITS = [(2.0e-10, "cantilever", -5), (8.3e-11, "LISA Pathfinder", 2), (3.3e-11, "bulk heating, CUORE", 11),
-          (5.2e-13, "X-rays, germanium", 4), (3.7e-17, "X-rays, XENONnT", 12)]
+          (4.9e-15, "X-rays, germanium", 4), (3.7e-17, "X-rays, XENONnT", 12)]
 for v, name, dy in LIMITS:
     y = ly(v)
     out.append(f'<path d="M{XL} {y:.1f}h22m-6 0v9m-3 -4l3 4l3 -4" stroke="{BLUE}" fill="none" stroke-width="1.6"/>')

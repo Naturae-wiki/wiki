@@ -16,6 +16,16 @@ references:
     url: "https://arxiv.org/abs/2603.16902"
     license: "CC0-1.0"
     note: "Checked the date and content of Kelvin's 1900 lecture, the misattributed quotation, and the heat capacities of solids and diatomic gases."
+  - title: "Michelson–Morley experiment"
+    author: "Wikipedia contributors"
+    url: "https://en.wikipedia.org/wiki/Michelson%E2%80%93Morley_experiment"
+    license: "CC-BY-SA-4.0"
+    note: "Checked the year, the 11 m path, the light sources, the expected shift, the limits reported on the displacement and on the speed, and the contraction hypothesis."
+  - title: "History of electromagnetic theory"
+    author: "Wikipedia contributors"
+    url: "https://en.wikipedia.org/wiki/History_of_electromagnetic_theory"
+    license: "CC-BY-SA-4.0"
+    note: "Checked the dates of Volta's pile, Oersted's and Faraday's discoveries, Maxwell's papers of the 1860s and Hertz's waves."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -35,7 +45,7 @@ The [scientific revolution](scientific-revolution.md) had shown how to treat mot
 
 **Heat.** In 1824 Sadi Carnot argued that no engine working between two given temperatures can beat a [reversible one](../../thermodynamics/second-law/carnot-theorem.md), although he still thought of heat as a conserved fluid. In 1848 William Thomson, later Lord Kelvin, built an [absolute temperature scale](../../thermodynamics/second-law/thermodynamic-temperature-scale.md) on Carnot's reasoning. The experiments of James Joule convinced him that heat and work are convertible, and he revised the scale in 1851. Rudolf Clausius developed the second law over the following decade and in 1865 gave [entropy](../../thermodynamics/second-law/entropy.md) its name. In 1877 Ludwig Boltzmann connected entropy with the number of microscopic arrangements compatible with what we observe.
 
-**Electricity and magnetism.** Alessandro Volta announced the electric pile in a letter of March 1800, which made steady currents available. In 1820 Hans Christian Oersted reported that a current deflects a compass needle. In 1831 Michael Faraday showed the converse, that a changing magnetic environment drives a current. James Clerk Maxwell put these results into a single field theory in papers of the 1860s and in his *Treatise* of 1873.
+**Electricity and magnetism.** Alessandro Volta announced the electric pile in a letter of March 1800, which made steady currents available. In 1820 Hans Christian Oersted reported that a current deflects a compass needle. In 1831 Michael Faraday showed the converse, that a changing magnetic environment drives a current. James Clerk Maxwell put these results into a single field theory in papers of the 1860s and later in his *Treatise*.
 
 **Light.** Thomas Young explained interference by waves in the first years of the century. Augustin-Jean Fresnel then gave a quantitative wave theory of diffraction. Siméon Denis Poisson pointed out that it implied a bright spot at the centre of the shadow of a disc, which seemed absurd, and François Arago looked and found the spot. The modern form of the theory is on the page on the [Huygens-Fresnel principle](../../optics/wave-optics/huygens-fresnel-principle.md). A wave seemed to need a medium, and the medium was called the *ether*.
 
@@ -91,7 +101,7 @@ $$
 v_0 = \sqrt{8.988\times10^{16}\unit{m^2/s^2}} = 2.998\times10^8\unit{m/s}
 $$
 
-which is the speed of light $c$. Weber and Kohlrausch were 3.7% too high and Fizeau 5.1% too high, so the closeness of the first comparison was partly luck. The conclusion was right all the same. Heinrich Hertz later produced electromagnetic waves in the laboratory and showed that they reflect and refract like light.
+which is the speed of light $c$. Weber and Kohlrausch were 3.7% too high and Fizeau 5.1% too high, so the closeness of the first comparison was partly luck. The conclusion was right all the same. In 1887 Heinrich Hertz produced electromagnetic waves in the laboratory, and found that they behave like light.
 
 ## Worked example 2: the first cloud
 
@@ -113,13 +123,13 @@ $$
 \Delta n = \frac{2L}{\lambda_0}\,\frac{v^2}{c^2}
 $$
 
-In 1887 Albert Michelson and Edward Morley folded the path to $L\approx11\unit{m}$. With the Earth's orbital speed $v = 30\unit{km/s}$ and yellow sodium light, $\lambda_0 = 589\unit{nm}$,
+In 1887 Albert Michelson and Edward Morley folded the path to $L\approx11\unit{m}$. With the Earth's orbital speed $v = 30\unit{km/s}$ and the wavelength of yellow light, $\lambda_0 = 589\unit{nm}$,
 
 $$
 \Delta n = \frac{22}{5.89\times10^{-7}}\times(1.0\times10^{-4})^2 \approx 0.37
 $$
 
-They reported that the actual displacement was certainly less than a twentieth of the expected one, and probably less than a fortieth. Since $\Delta n\propto v^2$, a twentieth means an ether wind below $30/\sqrt{20} = 6.7\unit{km/s}$, far less than the Earth's own speed.
+They reported a displacement that could be as small as a fortieth of the expected one. Since $\Delta n\propto v^2$, a fortieth means an ether wind of $30/\sqrt{40} = 4.7\unit{km/s}$, about a sixth of the Earth's orbital speed. Their own conclusion was a wind probably below one sixth of that speed and certainly below one fourth.
 
 ## The second cloud, and what Kelvin really said
 

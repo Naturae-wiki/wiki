@@ -109,7 +109,7 @@ $$
 
 where $r_\text{s}$ is the radius of the sphere that contains one electron on average, divided by the Bohr radius.
 
-Sodium has $2.54\times10^{28}$ conduction electrons per cubic metre, so $k_\text{F} = 9.10\unit{nm^{-1}}$ and $r_\text{s} = 3.99$. The kinetic term is $1.89\unit{eV}$ and the exchange term $-3.13\unit{eV}$, in total $-1.24\unit{eV}$. The minimum of the formula, $-1.29\unit{eV}$, lies at $r_\text{s} = 4.82$. Exchange alone is thus enough to bind electrons to a uniform background, at a density typical of alkali metals.
+Sodium has $2.54\times10^{28}$ conduction electrons per cubic metre, so $k_\text{F} = 9.09\unit{nm^{-1}}$ and $r_\text{s} = 3.99$. The kinetic term is $1.89\unit{eV}$ and the exchange term $-3.13\unit{eV}$, in total $-1.24\unit{eV}$. The minimum of the formula, $-1.29\unit{eV}$, lies at $r_\text{s} = 4.82$. Exchange alone is thus enough to bind electrons to a uniform background, at a density typical of alkali metals.
 
 ![Left: energy of one electron against wave number at the density of sodium, for free electrons (dashed) and in the Hartree-Fock approximation (solid), which is steeper at the Fermi wave number. Right: kinetic (dashed), exchange (dotted) and total (solid) energy per electron against the spacing parameter; the dot marks sodium, close to the minimum](../../../figures/condensed-matter-physics/many-body-physics/hartree-fock-electron-gas.svg)
 

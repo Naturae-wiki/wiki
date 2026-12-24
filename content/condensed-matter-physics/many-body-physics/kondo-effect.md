@@ -12,13 +12,13 @@ references:
     author: Wikipedia contributors
     url: https://en.wikipedia.org/wiki/Kondo_effect
     license: CC-BY-SA-4.0
-    note: TODO
+    note: Checked the gold resistance minimum near 10 K reported in 1930, the role of magnetic impurities, Kondo's 1964 logarithm and the quantum-dot version.
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
 ---
 
-Cool a pure metal and its resistance falls, then levels off at a value set by impurities. In the 1930s some samples of gold were found to behave differently: below a few kelvin their resistance rose again. The cause turned out to be traces of magnetic atoms such as iron. In 1964 Jun Kondo showed that the spin of such an atom makes its scattering of electrons stronger and stronger as the temperature falls. His calculation explained the minimum, but it also predicted an infinite resistance at zero temperature. Finding out what really happens there took another decade.
+Cool a pure metal and its resistance falls, then levels off at a value set by impurities. From 1930 some samples of gold were found to behave differently: below about ten kelvin their resistance rose again. The cause turned out to be traces of magnetic atoms such as iron. In 1964 Jun Kondo showed that the spin of such an atom makes its scattering of electrons stronger and stronger as the temperature falls. His calculation explained the minimum, but it also predicted an infinite resistance at zero temperature. Finding out what really happens there took another decade.
 
 ## The idea in words
 
@@ -95,7 +95,7 @@ $$
 5AT^4-\frac{2gc\rho_1}T = 0\quad\Rightarrow\quad T_\text{min} = \left(\frac{2g\rho_1c}{5A}\right)^{1/5}
 $$
 
-The minimum moves only as the fifth root of the concentration. A tenfold increase of $c$ raises $T_\text{min}$ by a factor $1.6$. This weak dependence was observed, and it shows that each impurity acts on its own.
+The minimum moves only as the fifth root of the concentration. A tenfold increase of $c$ raises $T_\text{min}$ by a factor $1.6$. The formula assumes that each impurity acts on its own, so that their contributions add in proportion to $c$.
 
 ## Below the Kondo temperature
 
@@ -115,7 +115,7 @@ For $S = \frac12$ the limit of very strong coupling is simple. One electron at t
 
 ## Worked example: iron in gold and silver
 
-For iron in gold, fits to resistance measurements give $T_\text K\approx1\unit K$; for iron in silver, about $5\unit K$. (The best description of these alloys uses a larger spin and several electron channels, so we use the simple formula only for orders of magnitude.) Take $D\approx E_F$. Both metals have $E_F\approx5.5\unit{eV}$, or $D/k_\text{B} = 6.4\times10^4\unit K$. Then
+For iron in gold, fits to resistance measurements give $T_\text K\approx1\unit K$; for iron in silver, about $5\unit K$. (The best fits use spin $\frac32$ and three electron channels, and other choices of the spin change $T_\text K$ by up to a factor of two, so we use the simple formula only for orders of magnitude.) Take $D\approx E_F$. Both metals have $E_F\approx5.5\unit{eV}$, or $D/k_\text{B} = 6.4\times10^4\unit K$. Then
 
 $$
 g_\text{Au} = \frac1{\ln(6.4\times10^4)} = 0.090,\qquad g_\text{Ag} = \frac1{\ln(1.28\times10^4)} = 0.106

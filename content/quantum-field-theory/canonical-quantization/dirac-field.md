@@ -16,7 +16,7 @@ generated_by: claude-opus-5-6
 reviews: []
 ---
 
-The [free scalar field](free-scalar-field.md) describes particles without spin that can pile up in one mode without limit. Electrons do neither: they have spin one-half, and no two of them share a state. The **Dirac field** is the quantum field whose quanta behave in this way. It is built like the scalar field, by expanding in plane waves and turning the coefficients into operators, with two differences. The field has four components instead of one, and the operators obey *anti*commutation relations. The picture to keep in mind is a set of switches. Every momentum has four of them, two spin states of the particle and two of its antiparticle, and each is either off or on. This page shows that the anticommutators are not a choice: with commutators the theory would have no state of lowest energy.
+The [free scalar field](free-scalar-field.md) describes particles without spin that can pile up in one mode without limit. Electrons do neither: they have spin one-half, and no two of them share a state. The **Dirac field** is the quantum field whose quanta behave in this way. It is built like the scalar field, by expanding in plane waves and turning the coefficients into operators, with two differences. The field has four components instead of one, and the operators obey *anti*commutation relations. The picture to keep in mind is a set of switches. Every momentum has four of them, two spin states of the particle and two of its antiparticle, and each is either off or on. This page shows that the anticommutators are not a choice: with commutators the theory would have either no state of lowest energy or states of negative norm.
 
 Natural units $\hbar = c = 1$ and the metric $\operatorname{diag}(1,-1,-1,-1)$ are used, and $\omega_{\vec p} = \sqrt{|\vec p|^2 + m^2}$.
 
@@ -98,7 +98,7 @@ H = \int\frac{\dd^3p}{(2\pi)^3}\,\omega_{\vec p}\sum_s\left(b_{\vec p}^{s\dagger
 $$
 - **With commutators**, $[\psi, \psi^\dagger] = \delta$ would require $[d, d^\dagger] = -(2\pi)^3\delta^3$, because $d^\dagger$ and not $d$ stands in $\psi$. Then $d^\dagger$ is a lowering operator in the ordinary sense, and $dd^\dagger$ counts quanta without limit. Each of them contributes $-\omega_{\vec p}$, so the energy has no lower bound. Declaring $d|0\rangle = 0$ instead makes the energies positive but gives $d^\dagger|0\rangle$ a negative norm, which cannot be a probability.
 
-This is one case of the **spin-statistics theorem**: fields of half-integer spin must be quantized with anticommutators.
+This is one case of the **spin-statistics theorem**: relativistic fields of half-integer spin must be quantized with anticommutators.
 
 **Charge.** The Lagrangian does not change under $\psi \to e^{-i\theta}\psi$, and [Noether's theorem](../../mechanics/classical-field-theory/noethers-theorem-for-fields.md) gives the conserved current $j^\mu = \bar\psi\gamma^\mu\psi$. Its charge, after the same reordering, is
 
@@ -118,7 +118,7 @@ $$
 
 **States of one momentum.** The four modes $b^1, b^2, d^1, d^2$ of this momentum are each empty or full, so they form $2^4 = 16$ states, with total energies from $0$ to $4\omega = 4.492\unit{MeV}$. At energy $2\omega = 2.246\unit{MeV}$ there are six: two electrons ($Q = 2$), two positrons ($Q = -2$), and four states with one of each ($Q = 0$). The figure shows them all.
 
-**A pair.** The state $b_{\vec p}^{s\dagger}d_{-\vec p}^{r\dagger}|0\rangle$ contains an electron and a positron with opposite momenta. It has charge zero and total momentum zero, so conservation laws allow an interaction to produce it from energy alone. The least energy needed is $2m = 1.022\unit{MeV}$.
+**A pair.** The state $b_{\vec p}^{s\dagger}d_{-\vec p}^{r\dagger}|0\rangle$ contains an electron and a positron with opposite momenta. It has charge zero and total momentum zero, so conservation of charge and momentum does not forbid an interaction from creating it out of energy. The energy needed is $2\omega_{\vec p}$, which is least for particles at rest: $2m = 1.022\unit{MeV}$.
 
 ## Propagator and causality
 
@@ -128,13 +128,13 @@ $$
 T\,\psi_a(x)\bar\psi_b(y) = \theta(x^0 - y^0)\,\psi_a(x)\bar\psi_b(y) - \theta(y^0 - x^0)\,\bar\psi_b(y)\psi_a(x) .
 $$
 
-Its vacuum expectation value is the propagator of the Dirac field. By the spin sums, the first term contains $\gamma^\mu p_\mu + m$ under the integral and the second $-(\gamma^\mu p_\mu - m)$. Both come from the operator $i\gamma^\mu\partial_\mu + m$ acting on the exponentials of the scalar *Feynman propagator*, so
+Its vacuum expectation value is the propagator of the Dirac field. By the spin sums, the first term contains $\gamma^\mu p_\mu + m$ under the integral and the second $-(\gamma^\mu p_\mu - m)$. Both come from the operator $i\gamma^\mu\partial_\mu + m$ acting on the exponentials $e^{\mp ip\cdot(x-y)}$ of the scalar *Feynman propagator* $D_F$. The time derivative also acts on the step functions, but this adds only $i\gamma^0\delta(z^0)\,[D(z) - D(-z)]$ with $z = x - y$, which is zero because the two functions are equal at equal times. So $S_F(x - y) = \langle0|T\,\psi(x)\bar\psi(y)|0\rangle = (i\gamma^\mu\partial_\mu + m)D_F(x - y)$, that is
 
 $$
 S_F(x - y) = \int\frac{\dd^4p}{(2\pi)^4}\,\frac{i\,(\gamma^\mu p_\mu + m)}{p^2 - m^2 + i\epsilon}\,e^{-ip\cdot(x-y)} .
 $$
 
-In the same way, $\{\psi(x), \bar\psi(y)\} = (i\gamma^\mu\partial_\mu + m)\,[D(x - y) - D(y - x)]$, where $D$ is the scalar function of the page on [microcausality](causality-and-microcausality.md). The bracket vanishes at spacelike separation. Fields there anticommute, and observables such as $j^\mu$, which contain an even number of fields, commute.
+In the same way, $\{\psi(x), \bar\psi(y)\} = (i\gamma^\mu\partial_\mu + m)\,[D(x - y) - D(y - x)]$, where $D(z)$ is the scalar function of the page on [microcausality](causality-and-microcausality.md). The bracket vanishes at spacelike separation. Fields there anticommute, and observables such as $j^\mu$, which contain an even number of fields, commute.
 
 ## Checks
 
@@ -147,10 +147,10 @@ In the same way, $\{\psi(x), \bar\psi(y)\} = (i\gamma^\mu\partial_\mu + m)\,[D(x
 - **Saying that antiparticles have negative energy.** The solution $v$ has a negative eigenvalue, but it multiplies an operator that *creates* a quantum of energy $+\omega_{\vec p}$. No filled sea of negative-energy electrons is needed.
 - **Reading $\psi$ as the wave function of an electron.** It is an operator that removes a particle or adds an antiparticle. It lowers $Q$ by one in both cases.
 - **Losing signs.** $b_1^\dagger b_2^\dagger = -b_2^\dagger b_1^\dagger$, and the order of the operators is part of the definition of a state.
-- **Mixing normalizations.** Many books use $u^\dagger u = \omega/m$ or $1$. Their expansions have different factors in front.
+- **Mixing normalizations.** Some books use $u^\dagger u = \omega/m$ or $1$. Their expansions have different factors in front.
 - **Applying the free field to a proton.** The proton has spin one-half, but it is made of quarks, and the free Dirac field ignores this structure.
 
-The field here is free: the numbers of particles and of antiparticles are separately constant. Once it is coupled to the electromagnetic field, only $Q$ is conserved, and pairs can be created.
+The field here is free: the numbers of particles and of antiparticles are separately constant. Once it is coupled to the electromagnetic field, only their difference $Q$ is conserved, and pairs can be created.
 
 ## Connections
 

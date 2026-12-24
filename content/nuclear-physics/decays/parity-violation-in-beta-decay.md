@@ -16,7 +16,7 @@ generated_by: claude-opus-5-6
 reviews: []
 ---
 
-Look at any process of mechanics or electromagnetism in a mirror. What you see could also happen in the real world: a planet circling the other way, a coil wound in the opposite sense. For a long time physicists assumed that this was true of every law of nature. In the winter of 1956-1957 an experiment on the [beta decay](beta-decay.md) of cobalt-60 showed that it is not. The mirror image of that decay does not occur. The weak interaction distinguishes left from right, and it does so as strongly as possible.
+Look at any process of mechanics or electromagnetism in a mirror. What you see could also happen in the real world: a planet circling the other way, a coil wound in the opposite sense. For a long time physicists assumed that this was true of every law of nature. In the winter of 1956-1957 an experiment on the [beta decay](beta-decay.md) of cobalt-60 showed that it is not. The mirror image of that decay, with most electrons leaving on the other side, does not occur. The weak interaction distinguishes left from right, and it does so as strongly as possible.
 
 ## The idea in words
 
@@ -42,7 +42,7 @@ Here $\theta$ is the angle between the nuclear polarization and the electron mom
 
 ## Why nobody had noticed
 
-In the early 1950s two mesons, then called $\theta$ and $\tau$, seemed identical in mass and lifetime, but one decayed into a state of positive parity and the other into one of negative parity. In 1956 Tsung-Dao Lee and Chen Ning Yang considered the possibility that they were one particle and that the weak decay did not respect parity. They looked for evidence and found that parity had been well tested in strong and electromagnetic processes, but never in weak ones. Decades of work on beta decay had measured energies and rates, which are the same for a process and its mirror image. No one had measured a pseudoscalar. Among the experiments they proposed was the decay of polarized cobalt-60, which came from discussions with Chien-Shiung Wu.
+In the early 1950s two mesons, then called $\theta$ and $\tau$, seemed identical in mass and lifetime, but one decayed into a state of positive parity and the other into one of negative parity. In 1956 Tsung-Dao Lee and Chen Ning Yang considered the possibility that they were one particle and that the weak decay did not respect parity. They looked for evidence and found that parity had been well tested in strong and electromagnetic processes, but never in weak ones. Decades of work on beta decay had measured energies and rates, which are the same for a process and its mirror image. No one had set out to measure a pseudoscalar. Among the experiments they proposed was the decay of polarized cobalt-60, which came from discussions with Chien-Shiung Wu.
 
 ## The Wu experiment
 
@@ -56,7 +56,7 @@ Wu, an expert in beta decay, worked with Ernest Ambler and other low-temperature
 
 **Result.** More electrons came out opposite to the spin. The results were submitted in January 1957 and published on 15 February, together with those of Richard Garwin, Leon Lederman and Marcel Weinrich, who had found the same violation in the decay of muons.
 
-![Left: a cobalt-60 nucleus with spin up emits electrons mostly downwards. In the mirror the rotation and the spin are reversed but the electrons still go down, a decay that is never observed. Right: number of electrons against angle from the spin, for full polarization at the maximum energy (solid), polarization 0.6 at 0.10 MeV (dashed) and an unpolarized source (dotted)](../../../figures/nuclear-physics/decays/wu-experiment-mirror-and-asymmetry.svg)
+![Left: a cobalt-60 nucleus with spin up emits electrons mostly downwards. In the mirror the rotation and the spin are reversed but the electrons still go mostly down, a distribution that is never observed. Right: number of electrons against angle from the spin, for full polarization at the maximum energy (solid), polarization 0.6 at 0.10 MeV (dashed) and an unpolarized source (dotted)](../../../figures/nuclear-physics/decays/wu-experiment-mirror-and-asymmetry.svg)
 
 ## Derivation of the asymmetry
 
@@ -70,7 +70,7 @@ $$
 P_\text{left}=\frac{E+pc}{2E}=\tfrac12\left(1+\frac vc\right),\qquad P_\text{right}=\tfrac12\left(1-\frac vc\right).
 $$
 
-The antineutrino is always right-handed.
+The antineutrino, whose mass is negligible, is always right-handed.
 
 **Step 3: combine.** Let the electron travel at the angle $\theta$ to $z$. A spin one half that points along the momentum is found along $+z$ with probability $\cos^2(\theta/2)$; one that points against it, with probability $\sin^2(\theta/2)$. Since the spin must be along $+z$,
 
