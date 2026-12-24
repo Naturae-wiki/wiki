@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 300" width="660" height="300" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724" stroke-linejoin="round">
+<g fill="none" stroke="#2b2724">
+<path d="M60 28V252M290 28V252" stroke-width="3"/>
+<path d="M60 30l-8 8M290 30l8 8M60 42l-8 8M290 42l8 8M60 54l-8 8M290 54l8 8M60 66l-8 8M290 66l8 8M60 78l-8 8M290 78l8 8M60 90l-8 8M290 90l8 8M60 102l-8 8M290 102l8 8M60 114l-8 8M290 114l8 8M60 126l-8 8M290 126l8 8M60 138l-8 8M290 138l8 8M60 150l-8 8M290 150l8 8M60 162l-8 8M290 162l8 8M60 174l-8 8M290 174l8 8M60 186l-8 8M290 186l8 8M60 198l-8 8M290 198l8 8M60 210l-8 8M290 210l8 8M60 222l-8 8M290 222l8 8M60 234l-8 8M290 234l8 8M60 246l-8 8M290 246l8 8"/>
+<path d="M60 70H290" stroke-width="0.6"/>
+<polyline points="60,70 65,68 70,66 75,65 80,63 85,61 90,60 95,58 100,56 105,55 110,54 115,52 120,51 125,50 130,49 135,48 140,47 145,46 150,46 155,45 160,45 165,44 170,44 175,44 180,44 185,44 190,45 195,45 200,46 205,46 210,47 215,48 220,49 225,50 230,51 235,52 240,54 245,55 250,56 255,58 260,60 265,61 270,63 275,65 280,66 285,68 290,70" stroke="#8C3B2E" stroke-width="2"/>
+<path d="M60 140H290" stroke-width="0.6"/>
+<polyline points="60,140 65,136 70,133 75,130 80,126 85,124 90,121 95,119 100,117 105,116 110,115 115,114 120,114 125,115 130,116 135,117 140,119 145,121 150,124 155,126 160,130 165,133 170,136 175,140 180,144 185,147 190,150 195,154 200,156 205,159 210,161 215,163 220,164 225,165 230,166 235,166 240,165 245,164 250,163 255,161 260,159 265,156 270,154 275,150 280,147 285,144 290,140" stroke="#2F5D7C" stroke-width="2" stroke-dasharray="7 4"/>
+<path d="M60 210H290" stroke-width="0.6"/>
+<polyline points="60,210 65,205 70,200 75,195 80,191 85,188 90,186 95,184 100,184 105,185 110,187 115,190 120,194 125,198 130,203 135,208 140,214 145,219 150,224 155,228 160,231 165,234 170,235 175,236 180,235 185,234 190,231 195,228 200,224 205,219 210,214 215,208 220,203 225,198 230,194 235,190 240,187 245,185 250,184 255,184 260,186 265,188 270,191 275,195 280,200 285,205 290,210" stroke="#5B7F3A" stroke-width="2" stroke-dasharray="2 4"/>
+<polyline points="384,26 388,40 392,55 396,68 400,81 404,94 408,106 412,118 416,129 420,140 424,150 428,160 432,169 436,178 440,186 444,194 448,201 452,208 456,214 461,220 465,225 469,230 473,234 477,238 481,241 485,244 489,246 493,248 497,249 501,250 505,250 509,250 513,249 517,248 521,246 525,244 529,241 533,238 537,234 541,230 545,225 549,220 554,214 558,208 562,201 566,194 570,186 574,178 578,169 582,160 586,150 590,140 594,129 598,118 602,106 606,94 610,81 614,68 618,55 622,40 626,26" stroke-width="1.5"/>
+<path d="M376 250H634" stroke-width="0.6"/>
+<path d="M467 228H543" stroke="#2F5D7C" stroke-width="2"/>
+<path d="M439 184H571" stroke="#2F5D7C" stroke-width="2"/>
+<path d="M420 140H590" stroke="#2F5D7C" stroke-width="2"/>
+<path d="M404 96H606" stroke="#2F5D7C" stroke-width="2"/>
+<path d="M391 52H619" stroke="#2F5D7C" stroke-width="2"/>
+<path d="M505 98V138M502 104L505 98l3 6M502 132L505 138l3 -6" stroke="#8C3B2E"/>
+<path d="M505 230V250" stroke="#B07A2A" stroke-dasharray="3 2"/>
+</g>
+<g text-anchor="middle">
+<text x="175" y="18">electric field of the first three modes</text>
+<text x="60" y="270">z = 0</text>
+<text x="290" y="270">z = L</text>
+<text x="175" y="270">position between the mirrors</text>
+<text x="505" y="18">one mode: energy levels (n + ½) ħω</text>
+<text x="505" y="290">mode amplitude q in units of √(ħ/ω)</text>
+<text x="391" y="265" font-size="10">−3</text>
+<text x="429" y="265" font-size="10">−2</text>
+<text x="467" y="265" font-size="10">−1</text>
+<text x="505" y="265" font-size="10">0</text>
+<text x="543" y="265" font-size="10">1</text>
+<text x="581" y="265" font-size="10">2</text>
+<text x="619" y="265" font-size="10">3</text>
+</g>
+<text x="304" y="74" fill="#8C3B2E"><tspan font-style="italic">j</tspan> = 1</text>
+<text x="304" y="144" fill="#2F5D7C"><tspan font-style="italic">j</tspan> = 2</text>
+<text x="304" y="214" fill="#5B7F3A"><tspan font-style="italic">j</tspan> = 3</text>
+<text x="549" y="232" fill="#2F5D7C"><tspan font-style="italic">n</tspan> = 0</text>
+<text x="577" y="188" fill="#2F5D7C"><tspan font-style="italic">n</tspan> = 1</text>
+<text x="596" y="144" fill="#2F5D7C"><tspan font-style="italic">n</tspan> = 2</text>
+<text x="612" y="100" fill="#2F5D7C"><tspan font-style="italic">n</tspan> = 3</text>
+<text x="625" y="56" fill="#2F5D7C"><tspan font-style="italic">n</tspan> = 4</text>
+<text x="511" y="122" fill="#8C3B2E"><tspan font-style="italic">ħω</tspan></text>
+<text x="511" y="244" fill="#B07A2A" font-size="10">½ <tspan font-style="italic">ħω</tspan></text>
+<text x="372" y="188" font-size="11">½ <tspan font-style="italic">ω²q²</tspan></text>
+</svg>

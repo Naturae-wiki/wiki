@@ -50,4 +50,8 @@ $$
 
 the second because $f' = e^z$ too. If instead $C$ is the circle $|z| = 1/2$, the point $z_0 = 1$ lies outside and the integral is $0$.
 
+The figure shows why the size and shape of the contour do not matter. Between the circle $|z| = 2$ and a small circle around $z_0 = 1$ the integrand $e^z/(z-1)$ is holomorphic; joining the two circles by a cut and applying the theorem to the shaded ring shows that both integrals are equal, and letting the small circle shrink gives $2\pi i\,f(z_0)$, which is the integral formula. The values printed in the figure are computed numerically and agree with $2\pi i\,e \approx 17.08\,i$; the circle $|z| = 1/2$, which does not enclose $z_0$, gives $0$.
+
+![Contour deformation for the integral of eᶻ/(z − 1): the circles |z| = 2 and |z − 1| = 0.4 both give 2πi·e ≈ 17.08i because the integrand is holomorphic in the shaded ring between them, while |z| = 1/2, not enclosing z₀ = 1, gives 0](../../../figures/analysis/complex-analysis/contour-shrinking.svg)
+
 **Use in physics.** The formula underlies the evaluation of integrals through [Laurent series](laurent-series.md) and [residues](residue-theorem.md), and gives the analytic-continuation theorems used for response functions.
