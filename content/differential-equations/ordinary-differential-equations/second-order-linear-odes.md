@@ -47,4 +47,8 @@ With $x(0)=1\unit{m}$ and $\dot x(0)=0$: $c_1=1$ and $-c_1+\sqrt{24}c_2=0$, so $
 
 **Limiting cases.** Without damping ($b=0$) the roots are $\pm i\sqrt c$ and the solution oscillates at angular frequency $\omega=\sqrt c$, here $5\unit{rad/s}$. For $b^2>4c$ the motion is overdamped and decays without oscillating.
 
+The figure follows the example as the damping $b$ changes, with $c=25\unit{s^{-2}}$, $x(0)=1\unit{m}$ and $\dot x(0)=0$. For $b=0$ the motion is $\cos 5t$; for $b=2\unit{s^{-1}}$ it oscillates with an amplitude that decays as $e^{-t}$; at $b=10\unit{s^{-1}}$, where $b^2=4c$, the double root $r=-5$ gives $x=(1+5t)e^{-5t}$, the fastest return without overshoot; for $b=26\unit{s^{-1}}$ the roots are $-1$ and $-25$, and $x=(25e^{-t}-e^{-25t})/24$ creeps back slowly. Panel (b) shows where the roots move as $b$ grows.
+
+![(a) Solutions of x″ + b x′ + 25 x = 0 with x(0) = 1 and x′(0) = 0 for b = 0, 2, 10 and 26 per second: undamped, underdamped, critically damped and overdamped. (b) The roots of the characteristic equation in the complex plane: complex roots move along the circle of radius 5 from ±5i to the double root −5 at b = 10, then split along the real axis towards −1 and −25](../../../figures/differential-equations/ordinary-differential-equations/damping-regimes-and-roots.svg)
+
 **Dimensional check.** In $\ddot x+2\dot x+25x=0$ the coefficients carry units $\mathrm{s^{-1}}$ and $\mathrm{s^{-2}}$, matching $\ddot x$ and $\dot x$ relative to $x$.
