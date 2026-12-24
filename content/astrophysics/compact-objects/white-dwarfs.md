@@ -114,7 +114,7 @@ For a typical $0.6\,M_\odot$ white dwarf the same model gives $R = 8840\unit{km}
 
 ## Common mistakes
 
-- **"It is held up by heat."** The pressure is almost independent of temperature. A white dwarf at $5000\unit{K}$ has practically the same radius as it had at $50\,000\unit{K}$.
+- **"It is held up by heat."** The pressure is almost independent of temperature. Cooling a $0.6\,M_\odot$ white dwarf from $16\,000\unit{K}$ to $8000\unit{K}$ halves its temperature but shrinks it by only about $5$ per cent.
 - **"More mass, bigger star."** The opposite holds for degenerate objects: $R \propto M^{-1/3}$ at low mass, and steeper near the limit.
 - **Trusting the scaling estimates for numbers.** Dropping the numerical factors gives $R \sim 4500\unit{km}$ instead of $10\,500\unit{km}$ for $0.6\,M_\odot$ with slow electrons, and $M \sim 0.3\,M_\odot$ instead of $1.46\,M_\odot$ for the limit. The scalings are right; the factors come only from solving the equilibrium equations.
 - **Treating the limit as exact for real stars.** $M_\text{Ch}$ depends on composition through $\mu_e^{-2}$, and the model ignores temperature, rotation and the electric interaction between electrons and nuclei.

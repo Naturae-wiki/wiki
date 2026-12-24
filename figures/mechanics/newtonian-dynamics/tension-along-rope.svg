@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 304" width="660" height="304" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" stroke-linejoin="round">
+<path d="M40 74H640" fill="none" stroke="#2b2724" stroke-width="1.6"/>
+<path d="M90 30h80v44h-80z" fill="#e8e0d5" stroke="#2b2724" stroke-width="1.2"/>
+<text x="130.0" y="56.0" text-anchor="middle" fill="#2b2724">10 kg</text>
+<path d="M170 52H580" fill="none" stroke="#B07A2A" stroke-width="4"/>
+<path d="M580.0 52.0L625.0 52.0" fill="none" stroke="#8C3B2E" stroke-width="2.4"/>
+<polygon points="634.0,52.0 625.0,56.0 625.0,48.0" fill="#8C3B2E"/>
+<text x="608.0" y="42.0" text-anchor="middle" fill="#8C3B2E">pull</text>
+<path d="M94.0 18.0L141.0 18.0" fill="none" stroke="#5B7F3A" stroke-width="2" stroke-dasharray="4 3"/>
+<polygon points="150.0,18.0 141.0,22.0 141.0,14.0" fill="#5B7F3A"/>
+<text x="158.0" y="22.0" text-anchor="start" fill="#5B7F3A"><tspan font-style="italic">a</tspan> = 1.5 m/s²</text>
+<path d="M426.2 38v28" fill="none" stroke="#2b2724" stroke-width="1.4"/>
+<text x="418.2" y="42.0" text-anchor="end" fill="#2b2724"><tspan font-style="italic">T</tspan> here pulls this part and the block</text>
+<path d="M426.2 70V258" fill="none" stroke="#2b2724" stroke-width="1" stroke-dasharray="2 4"/>
+<path d="M170 112V258H580M170.0 258v4M272.5 258v4M375.0 258v4M477.5 258v4M580.0 258v4M170 258.0h-4M170 228.8h-4M170 199.6h-4M170 170.4h-4M170 141.2h-4M170 112.0h-4" fill="none" stroke="#2b2724" stroke-width="1.0"/>
+<text x="170.0" y="275.0" text-anchor="middle" fill="#2b2724">0</text>
+<text x="272.5" y="275.0" text-anchor="middle" fill="#2b2724">1</text>
+<text x="375.0" y="275.0" text-anchor="middle" fill="#2b2724">2</text>
+<text x="477.5" y="275.0" text-anchor="middle" fill="#2b2724">3</text>
+<text x="580.0" y="275.0" text-anchor="middle" fill="#2b2724">4</text>
+<text x="162.0" y="262.0" text-anchor="end" fill="#2b2724">14</text>
+<text x="162.0" y="232.8" text-anchor="end" fill="#2b2724">15</text>
+<text x="162.0" y="203.6" text-anchor="end" fill="#2b2724">16</text>
+<text x="162.0" y="174.4" text-anchor="end" fill="#2b2724">17</text>
+<text x="162.0" y="145.2" text-anchor="end" fill="#2b2724">18</text>
+<text x="162.0" y="116.0" text-anchor="end" fill="#2b2724">19</text>
+<text x="375.0" y="294.0" text-anchor="middle" fill="#2b2724">distance <tspan font-style="italic">s</tspan> from the block (m)</text>
+<text x="0.0" y="0.0" text-anchor="middle" fill="#2b2724" transform="translate(128 185) rotate(-90)">tension <tspan font-style="italic">T</tspan> (N)</text>
+<path d="M170 228.8H580" fill="none" stroke="#2F5D7C" stroke-width="2.4" stroke-dasharray="8 4"/>
+<path d="M170 228.8L580 141.2" fill="none" stroke="#8C3B2E" stroke-width="2.4"/>
+<text x="282.8" y="177.7" text-anchor="middle" fill="#8C3B2E">rope of 2 kg</text>
+<text x="498.0" y="245.8" text-anchor="middle" fill="#2F5D7C">massless rope</text>
+<text x="588.0" y="145.2" text-anchor="start" fill="#8C3B2E">18 N</text>
+<text x="588.0" y="232.8" text-anchor="start" fill="#2F5D7C">15 N</text>
+<circle cx="426.2" cy="174.1" r="4" fill="#2b2724"/>
+</svg>

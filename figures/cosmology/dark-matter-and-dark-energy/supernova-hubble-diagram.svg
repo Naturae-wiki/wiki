@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" width="680" height="300" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724" stroke-linejoin="round">
+<g fill="none" stroke="#2b2724">
+<path d="M62 28V250H330M62 250v4M151 250v4M241 250v4M330 250v4M62 250h-4M62 176h-4M62 102h-4M62 28h-4"/>
+<path d="M62 102H330" stroke-width="0.8"/>
+<path d="M420 28V250H664M420 250v4M481 250v4M542 250v4M603 250v4M664 250v4M420 250h-4M420 194h-4M420 139h-4M420 84h-4M420 28h-4"/>
+<path d="M420 139H664" stroke-width="0.8"/>
+<polyline points="66,100 72,97 79,94 85,91 92,89 99,87 105,85 112,84 118,83 125,82 132,82 138,81 145,81 152,81 158,82 165,82 171,82 178,83 185,84 191,85 198,86 204,87 211,88 218,89 224,91 231,92 237,94 244,95 251,97 257,98 264,100 271,102 277,103 284,105 290,107 297,109 304,111 310,113 317,115 323,117 330,119" stroke="#8C3B2E" stroke-width="2"/>
+<polyline points="66,103 72,104 79,105 85,106 92,107 99,109 105,110 112,111 118,112 125,114 132,115 138,116 145,118 152,119 158,121 165,122 171,123 178,125 185,126 191,127 198,129 204,130 211,132 218,133 224,135 231,136 237,137 244,139 251,140 257,142 264,143 271,145 277,146 284,147 290,149 297,150 304,152 310,153 317,154 323,156 330,157" stroke="#2F5D7C" stroke-width="2" stroke-dasharray="7 4"/>
+<polyline points="66,104 72,108 79,112 85,115 92,119 99,123 105,127 112,131 118,134 125,138 132,142 138,146 145,149 152,153 158,157 165,160 171,164 178,168 185,171 191,175 198,179 204,182 211,186 218,189 224,193 231,196 237,200 244,203 251,206 257,210 264,213 271,216 277,220 284,223 290,226 297,229 304,233 310,236 317,239 323,242 330,245" stroke="#5B7F3A" stroke-width="2" stroke-dasharray="2 4"/>
+<polyline points="420,237 426,228 432,219 438,210 444,201 450,193 457,184 463,177 469,169 475,162 481,155 487,149 493,143 499,137 505,132 512,127 518,122 524,117 530,113 536,109 542,106 548,102 554,99 560,96 566,94 572,91 579,89 585,86 591,84 597,82 603,80 609,79 615,77 621,75 627,74 634,73 640,71 646,70 652,69 658,68 664,67" stroke="#8C3B2E" stroke-width="2"/>
+<path d="M497 139V250" stroke="#2b2724" stroke-dasharray="3 3"/>
+<path d="M420 46H664" stroke="#5B7F3A" stroke-dasharray="2 4" stroke-width="2"/>
+</g>
+<circle cx="420" cy="237" r="4" fill="#8C3B2E"/>
+<circle cx="497" cy="139" r="4" fill="#2b2724"/>
+<g text-anchor="middle">
+<text x="62" y="267">0</text>
+<text x="151" y="267">0.5</text>
+<text x="241" y="267">1</text>
+<text x="330" y="267">1.5</text>
+<text x="420" y="267">0</text>
+<text x="481" y="267">0.5</text>
+<text x="542" y="267">1</text>
+<text x="603" y="267">1.5</text>
+<text x="664" y="267">2</text>
+<text x="196" y="288">redshift z</text>
+<text x="542" y="288">redshift z</text>
+<text transform="translate(14 139) rotate(-90)">magnitude difference (positive: fainter)</text>
+<text transform="translate(378 139) rotate(-90)">deceleration parameter q</text>
+</g>
+<g text-anchor="end">
+<text x="55" y="254">−0.8</text>
+<text x="55" y="180">−0.4</text>
+<text x="55" y="106">0</text>
+<text x="55" y="32">0.4</text>
+<text x="413" y="254">−0.6</text>
+<text x="413" y="198">−0.3</text>
+<text x="413" y="143">0</text>
+<text x="413" y="88">0.3</text>
+<text x="413" y="32">0.6</text>
+</g>
+<text x="142" y="52" fill="#8C3B2E">with Λ: Ωm = 0.32, ΩΛ = 0.68</text>
+<text x="241" y="174" fill="#2F5D7C">Ωm = 0.3, no Λ</text>
+<text x="125" y="206" fill="#5B7F3A">Ωm = 1, no Λ</text>
+<text x="244" y="85">empty universe</text>
+<text x="429" y="242" fill="#8C3B2E">q₀ = −0.53</text>
+<text x="504" y="161">z = 0.63</text>
+<text x="548" y="38" fill="#5B7F3A">matter only: q = ½</text>
+<text x="524" y="194">q below 0: accelerating</text>
+<text x="426" y="78">q above 0: decelerating</text>
+</svg>

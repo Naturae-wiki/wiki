@@ -81,6 +81,16 @@ Medicine pages explain how the body, disease and drugs work. They are not medica
 - **Images:** anatomy is hard to draw from code. A Medicine page may embed an openly licensed image (a Gray's plate, a BodyParts3D render, …) with its credit in the caption; see [figures/README.md](figures/README.md#images-from-open-sources-medicine).
 - **People:** describe conditions, not people defined by them ("a person with epilepsy").
 
+## Chemistry
+
+- **Formulas** are set upright in math: `$\mathrm{H_2O}$`, `$\mathrm{SO_4^{2-}}$`, `$\mathrm{[Fe(CN)_6]^{4-}}$`, `$\mathrm{^{13}C}$`. The `\ce` command is not available. In titles, summaries and figure text use names or Unicode (H₂O).
+- **Equations:** `\rightarrow` for a reaction, `\rightleftharpoons` for an equilibrium; states of matter as `\mathrm{(s)}`, `\mathrm{(l)}`, `\mathrm{(g)}`, `\mathrm{(aq)}` where they matter.
+- **Names** follow IUPAC, with the common name when textbooks use it (`ethanoic acid (acetic acid)`), and the spellings `sulfur`, `aluminium` and `caesium`.
+- **Units:** concentrations in $\mathrm{mol/L}$, molar energies in $\mathrm{kJ/mol}$, pressures of gases in $\mathrm{bar}$ or $\mathrm{Pa}$.
+- **Standard states:** $p^\circ = 1\ \mathrm{bar}$ and $c^\circ = 1\ \mathrm{mol/L}$, marked with `^\circ`, with the temperature given. Equilibrium constants are dimensionless: concentrations and pressures in them are divided by the standard value.
+- **Electrochemistry:** electrode potentials are reduction potentials against the standard hydrogen electrode, and $E_\text{cell} = E_\text{cathode} - E_\text{anode}$.
+- **Safety:** explain principles, structures and mechanisms. No preparation procedures for toxic, explosive or controlled substances.
+
 ## Figures
 
 - Generated from code in `figures/` (see `figures/README.md`), never hand-drawn or downloaded from the web. One exception: Medicine pages may use an image from an open source, under the rules in [figures/README.md](figures/README.md#images-from-open-sources-medicine).

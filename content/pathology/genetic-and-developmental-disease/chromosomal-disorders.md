@@ -41,6 +41,11 @@ references:
     url: "https://en.wikipedia.org/wiki/Cri_du_chat_syndrome"
     license: "CC-BY-SA-4.0"
     note: "Partial deletion of 5p; about 90% de novo, the rest from a parental balanced translocation; about 1 in 22,000 live births; cat-like cry; main features."
+  - title: "Triploid syndrome"
+    author: "Wikipedia contributors"
+    url: "https://en.wikipedia.org/wiki/Triploid_syndrome"
+    license: "CC-BY-SA-4.0"
+    note: "Most embryos with triploidy miscarry early; those that survive to birth usually die within days."
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []
@@ -56,7 +61,7 @@ A chromosomal abnormality is either **numerical**, an atypical number of chromos
 - **trisomy**, one extra copy ($2n + 1 = 47$ chromosomes), such as trisomy 21;
 - **monosomy**, one copy missing ($2n - 1 = 45$), such as monosomy X.
 
-**Polyploidy** is the presence of whole extra sets: triploidy ($3n = 69$) or tetraploidy ($4n = 92$). It is incompatible with survival to term in humans and is found mainly among miscarriages.
+**Polyploidy** is the presence of whole extra sets: triploidy ($3n = 69$) or tetraploidy ($4n = 92$). It is found mainly among miscarriages in humans; the rare liveborn infants with triploidy usually die within hours or days.
 
 **Structural abnormalities** arise when chromosomes break and the broken ends rejoin wrongly. The main types are:
 

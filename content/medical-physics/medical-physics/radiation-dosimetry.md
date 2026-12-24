@@ -4,6 +4,7 @@ title: "Dosimetry"
 summary: "Quantities and methods for measuring the energy that ionizing radiation deposits in matter and tissue."
 prerequisites: []
 tags: [medical-physics, dosimetry, ionizing-radiation, absorbed-dose, radiation-protection]
+aliases: [dosimetria]
 references:
   - title: "Absorbed dose"
     author: "Wikipedia contributors"
@@ -92,7 +93,7 @@ An older quantity, **exposure**, measures the charge made in air directly, witho
 
 ## Measuring dose as heat
 
-The most direct measurement is **calorimetry**, as described in [calorimetry](../../thermodynamics/temperature-and-heat/calorimetry.md): if all deposited energy ends up as heat, the dose is $D = c\,\Delta T$. The difficulty is the size of the signal. A typical therapy dose of $2\unit{Gy}$ warms water by only about $0.5\unit{mK}$, so water and graphite calorimeters need thermistors reading to micro-kelvins and careful corrections for heat flow and for energy that goes into chemistry rather than heat. National standards laboratories use them as primary standards, against which the ionization chambers used in hospitals are calibrated. Other dosimeters, such as photographic and radiochromic film, thermoluminescent crystals, semiconductor diodes and chemical systems, are all calibrated in the end against such standards.
+The most direct measurement is **calorimetry**, as described in [calorimetry](../../thermodynamics/temperature-and-heat/calorimetry.md): if all deposited energy ends up as heat, the dose is $D = c\,\Delta T$. The difficulty is the size of the signal. A typical therapy dose of $2\unit{Gy}$ warms water by only about $0.5\unit{mK}$, so water and graphite calorimeters need thermistors reading to micro-kelvins and careful corrections for heat flow and for energy that goes into chemistry rather than heat. National standards laboratories use them as primary standards, against which the ionization chambers used in hospitals are calibrated. Other dosimeters, such as photographic and radiochromic film, thermoluminescent crystals, semiconductor diodes and chemical systems, are normally calibrated in the end against such standards.
 
 ## Checks
 
@@ -112,4 +113,4 @@ This page explains physics and is not medical advice: decisions about medical ex
 
 ## Connections
 
-This page needs no prerequisites; it uses the specific heat from thermodynamics and the idea of collected *electric charge*. Later pages build on it: *radiation protection* turns effective dose into limits and shielding, *photon radiotherapy* plans absorbed dose to tumours, and *X-ray imaging and CT* weighs image quality against the dose to the patient.
+This page needs no prerequisites; it uses the specific heat from thermodynamics and the idea of collected [electric charge](../../electromagnetism/electrostatics-in-vacuum/electric-charge.md). Later pages build on it: [radiation protection](radiation-protection.md) turns effective dose into limits and shielding, *photon radiotherapy* plans absorbed dose to tumours, and *X-ray imaging and CT* weighs image quality against the dose to the patient.

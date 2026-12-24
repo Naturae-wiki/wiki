@@ -20,6 +20,11 @@ references:
     url: "https://en.wikipedia.org/wiki/Fresnel_equations"
     license: "CC-BY-SA-4.0"
     note: "Normal-incidence reflectance of glass, about 4% per surface."
+  - title: "Periscope"
+    author: "Wikipedia contributors"
+    url: "https://en.wikipedia.org/wiki/Periscope"
+    license: "CC-BY-SA-4.0"
+    note: "Mirrors at 45 degrees in a simple periscope; prisms with total internal reflection in modern submarine periscopes."
 aliases: [riflessione e rifrazione, legge di Snell, riflessione totale]
 status: ai-draft
 generated_by: claude-opus-5-5
@@ -71,7 +76,7 @@ For $\theta_1 > \theta_c$ there is no refracted ray at all, and all the light is
 
 **Into glass.** A ray in air strikes glass ($n_2 = 1.50$) at $\theta_1 = 30^\circ$. Then $\sin\theta_2 = \sin 30^\circ/1.50 = 0.500/1.50 = 0.333$, so $\theta_2 = 19.5^\circ$. Light of vacuum wavelength $600\unit{nm}$ has wavelength $600/1.50 = 400\unit{nm}$ inside, with the same frequency.
 
-**Out of glass.** The critical angle for glass to air is $\theta_c = \arcsin(1/1.50) = 41.8^\circ$. A ray inside the glass meeting the surface at $30^\circ$ leaves at $\arcsin(1.50\times0.500) = \arcsin 0.750 = 48.6^\circ$; at $40^\circ$ it leaves at $\arcsin(1.50\times0.643) = \arcsin 0.964 = 74.6^\circ$, close to grazing; at $45^\circ$, beyond $\theta_c$, it does not leave at all. This is why a right-angle glass prism, with light meeting its long face at $45^\circ$, works as a mirror in binoculars.
+**Out of glass.** The critical angle for glass to air is $\theta_c = \arcsin(1/1.50) = 41.8^\circ$. A ray inside the glass meeting the surface at $30^\circ$ leaves at $\arcsin(1.50\times0.500) = \arcsin 0.750 = 48.6^\circ$; at $40^\circ$ it leaves at $\arcsin(1.50\times0.643) = \arcsin 0.964 = 74.6^\circ$, close to grazing; at $45^\circ$, beyond $\theta_c$, it does not leave at all. This is why a right-angle glass prism, with light meeting its long face at $45^\circ$, works as a mirror in a periscope.
 
 **Through a window.** A ray hits a glass plate $10\unit{mm}$ thick at $45^\circ$. Inside, $\sin\theta_2 = 0.707/1.50 = 0.471$, so $\theta_2 = 28.1^\circ$. At the second face the same law applied in reverse returns it to $45^\circ$, parallel to the original direction but shifted sideways by $d = t\sin(\theta_1-\theta_2)/\cos\theta_2 = 10\times\sin 16.9^\circ/\cos 28.1^\circ = 3.3\unit{mm}$.
 

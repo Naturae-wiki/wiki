@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 500" width="680" height="500" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<rect width="680" height="500" fill="#fff"/>
+<text x="134" y="18" text-anchor="middle" fill="#2F5D7C" font-weight="bold">More preload</text>
+<path d="M44 40 V212 H224" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="39" y="216" text-anchor="end" fill="#2b2724">0</text>
+<text x="39" y="161" text-anchor="end" fill="#2b2724">50</text>
+<text x="39" y="106" text-anchor="end" fill="#2b2724">100</text>
+<text x="39" y="51" text-anchor="end" fill="#2b2724">150</text>
+<text x="44" y="227" text-anchor="middle" fill="#2b2724">0</text>
+<text x="95" y="227" text-anchor="middle" fill="#2b2724">50</text>
+<text x="147" y="227" text-anchor="middle" fill="#2b2724">100</text>
+<text x="198" y="227" text-anchor="middle" fill="#2b2724">150</text>
+<path d="M51 212L106 49" fill="none" stroke="#2b2724" stroke-width="1.2" stroke-dasharray="2 3"/>
+<path d="M94 211L105 211L117 210L128 210L140 209L151 208L163 207L174 206L186 204L186 122L168 104L149 91L131 83L112 81L94 84Z" fill="none" stroke="#2b2724" stroke-width="1.5" stroke-dasharray="6 3"/>
+<path d="M100 211L114 210L127 210L140 209L153 208L167 206L180 205L193 203L207 200L207 109L185 87L164 72L143 63L122 61L100 65Z" fill="none" stroke="#2F5D7C" stroke-width="2.6"/>
+<text x="134" y="262" text-anchor="middle" fill="#2F5D7C">stroke volume 89 → 103 mL</text>
+<text x="356" y="18" text-anchor="middle" fill="#8C3B2E" font-weight="bold">More afterload</text>
+<path d="M266 40 V212 H446" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="266" y="227" text-anchor="middle" fill="#2b2724">0</text>
+<text x="317" y="227" text-anchor="middle" fill="#2b2724">50</text>
+<text x="369" y="227" text-anchor="middle" fill="#2b2724">100</text>
+<text x="420" y="227" text-anchor="middle" fill="#2b2724">150</text>
+<path d="M273 212L328 49" fill="none" stroke="#2b2724" stroke-width="1.2" stroke-dasharray="2 3"/>
+<path d="M316 211L327 211L339 210L350 210L362 209L373 208L385 207L396 206L408 204L408 122L390 104L371 91L353 83L334 81L316 84Z" fill="none" stroke="#2b2724" stroke-width="1.5" stroke-dasharray="6 3"/>
+<path d="M324 211L334 210L345 210L355 209L366 209L376 208L387 207L397 205L408 204L408 106L391 83L374 68L358 59L341 56L324 60Z" fill="none" stroke="#8C3B2E" stroke-width="2.6"/>
+<text x="356" y="262" text-anchor="middle" fill="#8C3B2E">stroke volume 89 → 82 mL</text>
+<text x="578" y="18" text-anchor="middle" fill="#5B7F3A" font-weight="bold">Stronger contraction</text>
+<path d="M488 40 V212 H668" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="488" y="227" text-anchor="middle" fill="#2b2724">0</text>
+<text x="539" y="227" text-anchor="middle" fill="#2b2724">50</text>
+<text x="591" y="227" text-anchor="middle" fill="#2b2724">100</text>
+<text x="642" y="227" text-anchor="middle" fill="#2b2724">150</text>
+<path d="M495 212L550 49" fill="none" stroke="#2b2724" stroke-width="1.2" stroke-dasharray="2 3"/>
+<path d="M495 212L531 49" fill="none" stroke="#5B7F3A" stroke-width="1.2" stroke-dasharray="2 3"/>
+<path d="M538 211L549 211L561 210L572 210L584 209L595 208L607 207L618 206L630 204L630 122L612 104L593 91L575 83L556 81L538 84Z" fill="none" stroke="#2b2724" stroke-width="1.5" stroke-dasharray="6 3"/>
+<path d="M527 211L540 211L553 210L566 210L578 209L591 208L604 207L617 206L630 204L630 112L609 91L589 76L568 68L548 65L527 69Z" fill="none" stroke="#5B7F3A" stroke-width="2.6"/>
+<text x="578" y="262" text-anchor="middle" fill="#5B7F3A">stroke volume 89 → 100 mL</text>
+<text x="48" y="34" text-anchor="start" fill="#2b2724">mmHg</text>
+<text x="356" y="243" text-anchor="middle" fill="#2b2724">volume, mL</text>
+<text x="60" y="288" text-anchor="start" fill="#2b2724" font-weight="bold">Ventricular function curves</text>
+<path d="M60 295 V455 H390" fill="none" stroke="#2b2724" stroke-width="1"/>
+<path d="M60 455v4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="60" y="472" text-anchor="middle" fill="#2b2724">0</text>
+<path d="M126 455v4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="126" y="472" text-anchor="middle" fill="#2b2724">5</text>
+<path d="M192 455v4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="192" y="472" text-anchor="middle" fill="#2b2724">10</text>
+<path d="M258 455v4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="258" y="472" text-anchor="middle" fill="#2b2724">15</text>
+<path d="M324 455v4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="324" y="472" text-anchor="middle" fill="#2b2724">20</text>
+<path d="M390 455v4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="390" y="472" text-anchor="middle" fill="#2b2724">25</text>
+<text x="55" y="459" text-anchor="end" fill="#2b2724">0</text>
+<text x="55" y="406" text-anchor="end" fill="#2b2724">50</text>
+<text x="55" y="352" text-anchor="end" fill="#2b2724">100</text>
+<text x="55" y="299" text-anchor="end" fill="#2b2724">150</text>
+<text x="65" y="306" text-anchor="start" fill="#2b2724">stroke volume, mL</text>
+<text x="225" y="489" text-anchor="middle" fill="#2b2724">filling pressure at end of diastole, mmHg</text>
+<path d="M65 439L68 432L71 425L73 419L76 414L78 409L81 405L84 401L86 398L100 383L113 372L126 364L139 356L152 350L166 344L179 339L192 335L205 331L218 327L232 324L245 321L258 318L271 315L284 312L298 310L311 307L324 305L337 303L350 301L364 299L377 297L390 295" fill="none" stroke="#5B7F3A" stroke-width="2.2" stroke-dasharray="8 3"/>
+<path d="M65 441L68 434L71 428L73 423L76 418L78 414L81 410L84 407L86 404L100 391L113 381L126 373L139 367L152 361L166 356L179 352L192 348L205 344L218 341L232 338L245 335L258 332L271 330L284 327L298 325L311 323L324 321L337 319L350 317L364 315L377 314L390 312" fill="none" stroke="#2b2724" stroke-width="2.6"/>
+<path d="M65 447L68 442L71 439L73 436L76 433L78 431L81 428L84 426L86 424L100 417L113 411L126 406L139 402L152 399L166 396L179 393L192 391L205 389L218 387L232 385L245 383L258 381L271 380L284 378L298 377L311 376L324 375L337 374L350 372L364 371L377 370L390 369" fill="none" stroke="#B07A2A" stroke-width="2.2" stroke-dasharray="3 3"/>
+<text x="396" y="299" text-anchor="start" fill="#5B7F3A">stronger</text>
+<text x="396" y="322" text-anchor="start" fill="#2b2724">normal</text>
+<text x="396" y="373" text-anchor="start" fill="#B07A2A">weak</text>
+<circle cx="156" cy="360" r="5" fill="#2b2724"/>
+<text x="165" y="377" text-anchor="start" fill="#2b2724">rest</text>
+<text x="478" y="330" text-anchor="start" fill="#2b2724">Dashed loop: the resting beat.</text>
+<text x="478" y="348" text-anchor="start" fill="#2b2724">Thick loop: one thing changed.</text>
+<text x="478" y="366" text-anchor="start" fill="#2b2724">Dotted line: strongest</text>
+<text x="478" y="384" text-anchor="start" fill="#2b2724">contraction; every loop</text>
+<text x="478" y="402" text-anchor="start" fill="#2b2724">ends on it.</text>
+</svg>

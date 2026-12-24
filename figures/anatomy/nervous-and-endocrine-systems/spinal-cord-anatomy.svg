@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 440" width="680" height="440" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724" stroke-linejoin="round" stroke-linecap="round">
+<defs><marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2b2724"/></marker></defs>
+<text x="140" y="18" text-anchor="middle" fill="#2b2724" font-weight="bold">Segments and vertebrae</text>
+<text x="84" y="42" text-anchor="middle" fill="#2F5D7C">cord segment</text>
+<text x="208" y="42" text-anchor="middle" fill="#B07A2A">vertebra</text>
+<rect x="105" y="56" width="22" height="69" fill="#2F5D7C" fill-opacity="0.3" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="97" y="94" text-anchor="end" fill="#2F5D7C" font-size="11">cervical C1–C8</text>
+<rect x="105" y="125" width="22" height="161" fill="#fff" fill-opacity="0.3" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="97" y="209" text-anchor="end" fill="#2F5D7C" font-size="11">thoracic T1–T12</text>
+<rect x="105" y="286" width="22" height="36" fill="#2F5D7C" fill-opacity="0.3" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="97" y="308" text-anchor="end" fill="#2F5D7C" font-size="11">lumbar L1–L5</text>
+<rect x="105" y="322" width="22" height="19" fill="#fff" fill-opacity="0.3" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="97" y="335" text-anchor="end" fill="#2F5D7C" font-size="11">sacral S1–S5</text>
+<rect x="175" y="57" width="26" height="10" rx="2" fill="none" stroke="#B07A2A"/>
+<text x="207" y="66" text-anchor="start" fill="#B07A2A" font-size="11">C1</text>
+<rect x="175" y="69" width="26" height="10" rx="2" fill="none" stroke="#B07A2A"/>
+<rect x="175" y="81" width="26" height="7" rx="2" fill="none" stroke="#B07A2A"/>
+<rect x="175" y="90" width="26" height="9" rx="2" fill="none" stroke="#B07A2A"/>
+<rect x="175" y="101" width="26" height="8" rx="2" fill="none" stroke="#B07A2A"/>
+<rect x="175" y="111" width="26" height="7" rx="2" fill="none" stroke="#B07A2A"/>
+<rect x="175" y="120" width="26" height="9" rx="2" fill="none" stroke="#B07A2A"/>
+<text x="207" y="128" text-anchor="start" fill="#B07A2A" font-size="11">C7</text>
+<rect x="175" y="131" width="26" height="11" rx="2" fill="none" stroke="#B07A2A"/>
+<text x="207" y="140" text-anchor="start" fill="#B07A2A" font-size="11">T1</text>
+<rect x="175" y="144" width="26" height="11" rx="2" fill="none" stroke="#B07A2A"/>
+<rect x="175" y="157" width="26" height="12" rx="2" fill="none" stroke="#B07A2A"/>
+<rect x="175" y="171" width="26" height="12" rx="2" fill="none" stroke="#B07A2A"/>
+<rect x="175" y="185" width="26" height="13" rx="2" fill="none" stroke="#B07A2A"/>
+<rect x="175" y="200" width="26" height="13" rx="2" fill="none" stroke="#B07A2A"/>
+<text x="207" y="210" text-anchor="start" fill="#B07A2A" font-size="11">T6</text>
+<rect x="175" y="215" width="26" height="14" rx="2" fill="none" stroke="#B07A2A"/>
+<rect x="175" y="231" width="26" height="14" rx="2" fill="none" stroke="#B07A2A"/>
+<rect x="175" y="247" width="26" height="15" rx="2" fill="none" stroke="#B07A2A"/>
+<rect x="175" y="264" width="26" height="16" rx="2" fill="none" stroke="#B07A2A"/>
+<rect x="175" y="282" width="26" height="16" rx="2" fill="none" stroke="#B07A2A"/>
+<rect x="175" y="300" width="26" height="19" rx="2" fill="none" stroke="#B07A2A"/>
+<text x="207" y="313" text-anchor="start" fill="#B07A2A" font-size="11">T12</text>
+<rect x="175" y="321" width="26" height="18" rx="2" fill="none" stroke="#B07A2A"/>
+<text x="207" y="334" text-anchor="start" fill="#B07A2A" font-size="11">L1</text>
+<rect x="175" y="341" width="26" height="20" rx="2" fill="none" stroke="#B07A2A"/>
+<rect x="175" y="363" width="26" height="18" rx="2" fill="none" stroke="#B07A2A"/>
+<text x="207" y="376" text-anchor="start" fill="#B07A2A" font-size="11">L3</text>
+<rect x="175" y="383" width="26" height="20" rx="2" fill="none" stroke="#B07A2A"/>
+<rect x="175" y="405" width="26" height="18" rx="2" fill="none" stroke="#B07A2A"/>
+<text x="207" y="418" text-anchor="start" fill="#B07A2A" font-size="11">L5</text>
+<path d="M127 92L161 92L173 100" fill="none" stroke="#8C3B2E" stroke-width="2"/>
+<path d="M127 196L161 206L173 214" fill="none" stroke="#8C3B2E" stroke-width="2"/>
+<path d="M127 291L161 332L173 340" fill="none" stroke="#8C3B2E" stroke-width="2"/>
+<path d="M127 319L161 416L173 424" fill="none" stroke="#8C3B2E" stroke-width="2"/>
+<text x="140" y="86" text-anchor="start" fill="#8C3B2E" font-size="11">C5</text>
+<text x="140" y="190" text-anchor="start" fill="#8C3B2E" font-size="11">T6</text>
+<text x="138" y="294" text-anchor="start" fill="#8C3B2E" font-size="11">L1</text>
+<text x="126" y="394" text-anchor="start" fill="#8C3B2E" font-size="11">L5</text>
+<text x="14" y="390" text-anchor="start" fill="#8C3B2E" font-size="11">red: roots of</text>
+<text x="14" y="405" text-anchor="start" fill="#8C3B2E" font-size="11">C5, T6, L1, L5</text>
+<text x="465" y="18" text-anchor="middle" fill="#2b2724" font-weight="bold">Cross-section, thoracic level</text>
+<text x="465" y="42" text-anchor="middle" fill="#2b2724">back (posterior)</text>
+<ellipse cx="465" cy="170" rx="150" ry="112" fill="none" stroke="#2b2724" stroke-width="3"/>
+<ellipse cx="465" cy="170" rx="143" ry="105" fill="none" stroke="#2b2724" stroke-dasharray="3 4"/>
+<ellipse cx="465" cy="170" rx="92" ry="70" fill="#fff" stroke="#2F5D7C" stroke-width="2.5"/>
+<polygon points="465,162 479,160 495,134 509,118 515,124 505,150 501,166 513,174 509,182 521,196 513,214 495,216 481,202 477,182 465,178 465,178 453,182 449,202 435,216 417,214 409,196 421,182 417,174 429,166 425,150 415,124 421,118 435,134 451,160 465,162" fill="#2b2724" fill-opacity="0.25" stroke="#2b2724"/>
+<circle cx="465" cy="170" r="4" fill="#fff" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M465 100V158" stroke="#2F5D7C" stroke-width="1.5"/><path d="M460 239L465 196L470 239" fill="#fff" stroke="#2F5D7C" stroke-width="2"/>
+<path d="M415 116Q355 100 309 156" fill="none" stroke="#5B7F3A" stroke-width="3"/>
+<path d="M415 216Q355 232 309 184" fill="none" stroke="#8C3B2E" stroke-width="3" stroke-dasharray="8 4"/>
+<path d="M309 156L289 170L265 170M309 184L289 170" fill="none" stroke="#2b2724" stroke-width="3"/>
+<ellipse cx="332" cy="131" rx="15" ry="9" transform="rotate(-40 332 131)" fill="#fff" stroke="#5B7F3A" stroke-width="2.5"/>
+<path d="M515 116Q575 100 621 156" fill="none" stroke="#5B7F3A" stroke-width="3"/>
+<path d="M515 216Q575 232 621 184" fill="none" stroke="#8C3B2E" stroke-width="3" stroke-dasharray="8 4"/>
+<path d="M621 156L641 170L665 170M621 184L641 170" fill="none" stroke="#2b2724" stroke-width="3"/>
+<ellipse cx="598" cy="131" rx="15" ry="9" transform="rotate(40 598 131)" fill="#fff" stroke="#5B7F3A" stroke-width="2.5"/>
+<circle cx="465" cy="132" r="8" fill="#fff" stroke="#2b2724"/>
+<text x="465" y="136" text-anchor="middle" fill="#2b2724" font-size="11" font-weight="bold">1</text>
+<circle cx="532" cy="178" r="8" fill="#fff" stroke="#2b2724"/>
+<text x="532" y="182" text-anchor="middle" fill="#2b2724" font-size="11" font-weight="bold">2</text>
+<circle cx="486" cy="228" r="8" fill="#fff" stroke="#2b2724"/>
+<text x="486" y="232" text-anchor="middle" fill="#2b2724" font-size="11" font-weight="bold">3</text>
+<circle cx="497" cy="137" r="8" fill="#fff" stroke="#2b2724"/>
+<text x="497" y="141" text-anchor="middle" fill="#2b2724" font-size="11" font-weight="bold">4</text>
+<circle cx="500" cy="204" r="8" fill="#fff" stroke="#2b2724"/>
+<text x="500" y="208" text-anchor="middle" fill="#2b2724" font-size="11" font-weight="bold">5</text>
+<circle cx="505" cy="178" r="8" fill="#fff" stroke="#2b2724"/>
+<text x="505" y="182" text-anchor="middle" fill="#2b2724" font-size="11" font-weight="bold">6</text>
+<text x="465" y="300" text-anchor="middle" fill="#2b2724">front (anterior)</text>
+<text x="290" y="324" text-anchor="start" fill="#2b2724">1 posterior column</text>
+<text x="490" y="324" text-anchor="start" fill="#2b2724">4 posterior horn</text>
+<text x="290" y="341" text-anchor="start" fill="#2b2724">2 lateral column</text>
+<text x="490" y="341" text-anchor="start" fill="#2b2724">5 anterior horn</text>
+<text x="290" y="358" text-anchor="start" fill="#2b2724">3 anterior column</text>
+<text x="490" y="358" text-anchor="start" fill="#2b2724">6 lateral horn</text>
+<text x="290" y="378" text-anchor="start" fill="#5B7F3A">green solid: dorsal (sensory) root, with ganglion</text>
+<text x="290" y="395" text-anchor="start" fill="#8C3B2E">red dashed: ventral (motor) root</text>
+<text x="290" y="412" text-anchor="start" fill="#2b2724">black: spinal nerve; outer ring: dura (solid) and</text>
+<text x="290" y="429" text-anchor="start" fill="#2b2724">arachnoid (dashed); pia lies on the cord (blue)</text>
+</svg>

@@ -25,7 +25,7 @@ The Earth is heated by the Sun and has nothing to lose heat to except space, whe
 
 ## The balance
 
-Let $S$ be the **solar constant**, the solar power per unit area crossing a surface perpendicular to the sunlight at the Earth's mean distance; a standard value is $S=1366\unit{W/m^2}$. The Earth, of radius $R$, intercepts the sunlight falling on its cross-section $\pi R^2$, and a fraction $\alpha$, the planetary **albedo** (about $0.30$), is reflected straight back by clouds, air and the surface. The absorbed power is $(1-\alpha)S\pi R^2$.
+Let $S$ be the **solar constant**, the solar power per unit area crossing a surface perpendicular to the sunlight at the Earth's mean distance; this page uses the older standard value $S=1366\unit{W/m^2}$ (recent satellite measurements give about $1361\unit{W/m^2}$, which lowers the temperatures below by only about $0.2\unit{K}$). The Earth, of radius $R$, intercepts the sunlight falling on its cross-section $\pi R^2$, and a fraction $\alpha$, the planetary **albedo** (about $0.30$), is reflected straight back by clouds, air and the surface. The absorbed power is $(1-\alpha)S\pi R^2$.
 
 The Earth emits from its whole surface $4\pi R^2$. Writing the emitted power per unit area as $\sigma T_\text{e}^4$, with $\sigma=5.670\times10^{-8}\unit{W\,m^{-2}\,K^{-4}}$ the Stefan-Boltzmann constant from [thermal radiation](../../thermodynamics/temperature-and-heat/thermal-radiation.md), defines the **effective (emission) temperature** $T_\text{e}$. Equilibrium means absorbed power equals emitted power:
 
@@ -82,4 +82,4 @@ The present imbalance is about $0.9\unit{W/m^2}$, meaning the Earth absorbs that
 
 ## Connections
 
-The balance rests on the Stefan-Boltzmann law of [thermal radiation](../../thermodynamics/temperature-and-heat/thermal-radiation.md), and on the albedo of clouds, ice and land. *Atmospheric thermodynamics* explains how temperature falls with height, which is what lets added absorbers lower the planet's emission. *Climate models* replace the single layer by many layers and columns, resolve the spectrum, and add convection, clouds, oceans and ice, but they are built on the same requirement that absorbed and emitted energy balance in the long run.
+The balance rests on the Stefan-Boltzmann law of [thermal radiation](../../thermodynamics/temperature-and-heat/thermal-radiation.md), and on the albedo of clouds, ice and land. [Atmospheric thermodynamics](../atmosphere-and-ocean/atmospheric-thermodynamics.md) explains how temperature falls with height, which is what lets added absorbers lower the planet's emission. *Climate models* replace the single layer by many layers and columns, resolve the spectrum, and add convection, clouds, oceans and ice, but they are built on the same requirement that absorbed and emitted energy balance in the long run.

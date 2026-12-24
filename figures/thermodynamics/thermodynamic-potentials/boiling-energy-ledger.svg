@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 300" width="660" height="300" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724" stroke-linejoin="round">
+<path d="M22 212H132V230H22Z" fill="#b9cddb" stroke="none" stroke-width="0"/>
+<path d="M22 70V230H132V70" fill="none" stroke="#2b2724" stroke-width="2"/>
+<path d="M23 202h108v10h-108z" fill="#cfc8bd" stroke="#2b2724" stroke-width="1"/>
+<path d="M44.0 174.0L44.0 191.0" fill="none" stroke="#2b2724" stroke-width="1.4"/>
+<polygon points="44.0,200.0 40.0,191.0 48.0,191.0" fill="#2b2724"/>
+<path d="M77.0 174.0L77.0 191.0" fill="none" stroke="#2b2724" stroke-width="1.4"/>
+<polygon points="77.0,200.0 73.0,191.0 81.0,191.0" fill="#2b2724"/>
+<path d="M110.0 174.0L110.0 191.0" fill="none" stroke="#2b2724" stroke-width="1.4"/>
+<polygon points="110.0,200.0 106.0,191.0 114.0,191.0" fill="#2b2724"/>
+<text x="77.0" y="168.0" fill="#2b2724" text-anchor="middle"><tspan font-style="italic">p</tspan> = 101.3 kPa</text>
+<text x="77.0" y="250.0" fill="#2F5D7C" text-anchor="middle">liquid, 0.00104 m³</text>
+<path d="M212 108H322V230H212Z" fill="#f1e4cf" stroke="none" stroke-width="0"/>
+<path d="M212 70V230H322V70" fill="none" stroke="#2b2724" stroke-width="2"/>
+<path d="M213 98h108v10h-108z" fill="#cfc8bd" stroke="#2b2724" stroke-width="1"/>
+<path d="M234.0 70.0L234.0 87.0" fill="none" stroke="#2b2724" stroke-width="1.4"/>
+<polygon points="234.0,96.0 230.0,87.0 238.0,87.0" fill="#2b2724"/>
+<path d="M267.0 70.0L267.0 87.0" fill="none" stroke="#2b2724" stroke-width="1.4"/>
+<polygon points="267.0,96.0 263.0,87.0 271.0,87.0" fill="#2b2724"/>
+<path d="M300.0 70.0L300.0 87.0" fill="none" stroke="#2b2724" stroke-width="1.4"/>
+<polygon points="300.0,96.0 296.0,87.0 304.0,87.0" fill="#2b2724"/>
+<text x="267.0" y="64.0" fill="#2b2724" text-anchor="middle"><tspan font-style="italic">p</tspan> = 101.3 kPa</text>
+<text x="267.0" y="250.0" fill="#B07A2A" text-anchor="middle">vapour, 1.673 m³</text>
+<path d="M142.0 160.0L193.0 160.0" fill="none" stroke="#2b2724" stroke-width="2"/>
+<polygon points="202.0,160.0 193.0,164.0 193.0,156.0" fill="#2b2724"/>
+<text x="172.0" y="150.0" fill="#2b2724" text-anchor="middle">boils</text>
+<path d="M77.0 290.0L77.0 271.0" fill="none" stroke="#8C3B2E" stroke-width="2.4"/>
+<polygon points="77.0,262.0 81.0,271.0 73.0,271.0" fill="#8C3B2E"/>
+<text x="90.0" y="284.0" fill="#8C3B2E" text-anchor="start">heat <tspan font-style="italic">Q</tspan> = 2256 kJ, at constant pressure, 100 °C</text>
+<text x="533.0" y="20.0" fill="#2b2724" text-anchor="middle">energy for 1 kg (kJ)</text>
+<path d="M400 262.0H650" fill="none" stroke="#2b2724" stroke-width="1.0"/>
+<path d="M420 58.1h72V262.0h-72z" fill="#ecd5d0" stroke="#8C3B2E" stroke-width="1.5"/>
+<text x="456.0" y="160.0" fill="#8C3B2E" text-anchor="middle"><tspan font-style="italic">Q</tspan> = Δ<tspan font-style="italic">H</tspan></text>
+<text x="456.0" y="177.0" fill="#8C3B2E" text-anchor="middle">2256</text>
+<path d="M520 73.4h72V262.0h-72z" fill="#cddbe5" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="556.0" y="167.7" fill="#2F5D7C" text-anchor="middle">Δ<tspan font-style="italic">U</tspan></text>
+<text x="556.0" y="184.7" fill="#2F5D7C" text-anchor="middle">2087</text>
+<path d="M520 58.1h72V73.4h-72z" fill="#dbe5cf" stroke="#5B7F3A" stroke-width="1.5" stroke-dasharray="4 2"/>
+<text x="598.0" y="66.7" fill="#5B7F3A" text-anchor="start"><tspan font-style="italic">p</tspan>Δ<tspan font-style="italic">V</tspan></text>
+<text x="598.0" y="81.7" fill="#5B7F3A" text-anchor="start">169</text>
+<path d="M492 58.1H520" fill="none" stroke="#2b2724" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="456.0" y="279.0" fill="#2b2724" text-anchor="middle">heat in</text>
+<text x="556.0" y="279.0" fill="#2b2724" text-anchor="middle">where it goes</text>
+</svg>

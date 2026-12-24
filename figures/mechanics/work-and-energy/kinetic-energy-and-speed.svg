@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 300" width="660" height="300" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<path d="M60.0 245.0H117.5" fill="none" stroke="#2F5D7C" stroke-width="1" stroke-dasharray="4 3"/>
+<path d="M117.5 245.0L117.5 240.2" fill="none" stroke="#2F5D7C" stroke-width="2.5"/><polygon points="117.5,233.2 120.7,240.2 114.3,240.2" fill="#2F5D7C"/>
+<text x="68.0" y="207.2" fill="#2F5D7C" text-anchor="start">+36 kJ (×1)</text>
+<path d="M117.5 233.2H175.0" fill="none" stroke="#5B7F3A" stroke-width="1" stroke-dasharray="4 3"/>
+<path d="M175.0 233.2L175.0 204.9" fill="none" stroke="#5B7F3A" stroke-width="2.5"/><polygon points="175.0,197.9 178.2,204.9 171.8,204.9" fill="#5B7F3A"/>
+<text x="181.0" y="219.5" fill="#5B7F3A" text-anchor="start">+109 kJ (×3)</text>
+<path d="M175.0 197.9H232.5" fill="none" stroke="#B07A2A" stroke-width="1" stroke-dasharray="4 3"/>
+<path d="M232.5 197.9L232.5 146.0" fill="none" stroke="#B07A2A" stroke-width="2.5"/><polygon points="232.5,139.0 235.7,146.0 229.3,146.0" fill="#B07A2A"/>
+<text x="238.5" y="172.4" fill="#B07A2A" text-anchor="start">+181 kJ (×5)</text>
+<path d="M232.5 139.0H290.0" fill="none" stroke="#8C3B2E" stroke-width="1" stroke-dasharray="4 3"/>
+<path d="M290.0 139.0L290.0 63.5" fill="none" stroke="#8C3B2E" stroke-width="2.5"/><polygon points="290.0,56.5 293.1,63.5 286.9,63.5" fill="#8C3B2E"/>
+<text x="296.0" y="127.7" fill="#8C3B2E" text-anchor="start">+253 kJ (×7)</text>
+<polyline points="60.0,245.0 71.5,244.5 83.0,243.1 94.5,240.8 106.0,237.5 117.5,233.2 129.0,228.0 140.5,221.9 152.0,214.8 163.5,206.8 175.0,197.9 186.5,188.0 198.0,177.1 209.5,165.4 221.0,152.6 232.5,139.0 244.0,124.3 255.5,108.8 267.0,92.3 278.5,74.9 290.0,56.5 301.5,37.2" fill="none" stroke="#2b2724" stroke-width="2"/>
+<path d="M60 30V245H310M60.0 245v4M117.5 245v4M175.0 245v4M232.5 245v4M290.0 245v4M60 245.0h-4M60 179.8h-4M60 114.7h-4M60 49.5h-4" fill="none" stroke="#2b2724" stroke-width="1.0"/>
+<text x="60.0" y="262.0" fill="#2b2724" text-anchor="middle">0</text>
+<text x="117.5" y="262.0" fill="#2b2724" text-anchor="middle">25</text>
+<text x="175.0" y="262.0" fill="#2b2724" text-anchor="middle">50</text>
+<text x="232.5" y="262.0" fill="#2b2724" text-anchor="middle">75</text>
+<text x="290.0" y="262.0" fill="#2b2724" text-anchor="middle">100</text>
+<text x="52.0" y="249.0" fill="#2b2724" text-anchor="end">0</text>
+<text x="52.0" y="183.8" fill="#2b2724" text-anchor="end">200</text>
+<text x="52.0" y="118.7" fill="#2b2724" text-anchor="end">400</text>
+<text x="52.0" y="53.5" fill="#2b2724" text-anchor="end">600</text>
+<text x="185.0" y="283.0" fill="#2b2724" text-anchor="middle">speed <tspan font-style="italic">v</tspan> (km/h)</text>
+<text transform="translate(16 138) rotate(-90)" text-anchor="middle">kinetic energy <tspan font-style="italic">K</tspan> (kJ)</text>
+<path d="M440 30V245" fill="none" stroke="#2b2724" stroke-width="1.0"/>
+<text x="545.0" y="20.0" fill="#2b2724" text-anchor="middle">braking distance</text>
+<rect x="440" y="50" width="9.5" height="24" fill="#2b2724" fill-opacity="0.2" stroke="#2b2724"/>
+<text x="455.5" y="66.0" fill="#2b2724" text-anchor="start">3.5 m</text>
+<text x="432.0" y="66.0" fill="#2b2724" text-anchor="end">25 km/h</text>
+<rect x="440" y="102" width="37.9" height="24" fill="#2b2724" fill-opacity="0.2" stroke="#2b2724"/>
+<text x="483.9" y="118.0" fill="#2b2724" text-anchor="start">14.0 m</text>
+<text x="432.0" y="118.0" fill="#2b2724" text-anchor="end">50 km/h</text>
+<rect x="440" y="154" width="85.3" height="24" fill="#2b2724" fill-opacity="0.2" stroke="#2b2724"/>
+<text x="531.3" y="170.0" fill="#2b2724" text-anchor="start">31.6 m</text>
+<text x="432.0" y="170.0" fill="#2b2724" text-anchor="end">75 km/h</text>
+<rect x="440" y="206" width="151.7" height="24" fill="#2b2724" fill-opacity="0.2" stroke="#2b2724"/>
+<text x="597.7" y="222.0" fill="#2b2724" text-anchor="start">56.2 m</text>
+<text x="432.0" y="222.0" fill="#2b2724" text-anchor="end">100 km/h</text>
+</svg>

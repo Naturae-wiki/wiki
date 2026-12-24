@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 560" width="680" height="560" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0 0 L8 4 L0 8 Z" fill="#2b2724"/></marker></defs>
+<rect width="680" height="560" fill="#fff"/>
+<path d="M33 34v195M46 34v195M59 34v195M72 34v195M98 34v195M111 34v195M124 34v195M137 34v195M163 34v195M176 34v195M189 34v195M202 34v195M228 34v195M241 34v195M254 34v195M267 34v195M293 34v195M306 34v195M319 34v195M332 34v195M20 47h312M20 60h312M20 73h312M20 86h312M20 112h312M20 125h312M20 138h312M20 151h312M20 177h312M20 190h312M20 203h312M20 216h312" fill="none" stroke="#ecd9cf" stroke-width="0.7"/>
+<path d="M20 34v195M85 34v195M150 34v195M215 34v195M280 34v195M20 34h312M20 99h312M20 164h312M20 229h312" fill="none" stroke="#cfa595" stroke-width="1"/>
+<polyline points="20,177 24,177 28,177 32,177 36,177 40,177 43,177 47,177 51,177 55,177 59,177 63,176 67,173 71,166 75,160 78,162 82,170 86,175 90,177 94,177 98,177 102,177 106,177 110,177 114,186 114,187 118,177 121,113 125,54 125,61 129,146 132,203 133,198 137,183 138,181 141,178 142,177 145,177 149,177 153,177 156,177 160,177 164,176 168,176 172,174 176,172 180,169 184,165 188,159 192,153 196,148 199,143 203,141 207,142 211,147 215,156 219,164 223,170 227,174 231,176 234,177 238,177 242,177 246,177 250,177 254,177 258,177 262,177 266,177 270,177 274,177 277,177 281,177 285,177 289,177 293,177 297,177 301,177 305,177 309,177 312,177 316,177 320,177 324,177 328,177 332,177" fill="none" stroke="#2b2724" stroke-width="2.3" stroke-linejoin="round"/>
+<text x="20" y="20" text-anchor="start" fill="#2b2724" font-weight="bold">One beat, lead II (drawn from mean durations)</text>
+<text x="76" y="148" text-anchor="middle" fill="#2F5D7C" font-weight="bold">P</text>
+<text x="130" y="54" text-anchor="start" fill="#8C3B2E" font-weight="bold">R</text>
+<text x="112" y="203" text-anchor="end" fill="#8C3B2E" font-weight="bold">Q</text>
+<text x="137" y="210" text-anchor="start" fill="#8C3B2E" font-weight="bold">S</text>
+<text x="205" y="130" text-anchor="middle" fill="#5B7F3A" font-weight="bold">T</text>
+<path d="M59 244v8M110 244v8M59 248H110" fill="none" stroke="#2F5D7C" stroke-width="1.8"/>
+<path d="M110 244v8M142 244v8M110 248H142" fill="none" stroke="#8C3B2E" stroke-width="1.8"/>
+<path d="M110 266v8M235 266v8M110 270H235" fill="none" stroke="#5B7F3A" stroke-width="1.8"/>
+<text x="54" y="252" text-anchor="end" fill="#2F5D7C">PR 156</text>
+<text x="148" y="252" text-anchor="start" fill="#8C3B2E">QRS 100 ms</text>
+<text x="241" y="274" text-anchor="start" fill="#5B7F3A">QT 385 ms</text>
+<text x="352" y="52" text-anchor="start" fill="#2F5D7C" font-weight="bold">P</text>
+<text x="352" y="67" text-anchor="start" fill="#2b2724">wave spreads through the atria</text>
+<text x="352" y="88" text-anchor="start" fill="#2b2724" font-weight="bold">P end to Q</text>
+<text x="352" y="103" text-anchor="start" fill="#2b2724">AV node, bundle, branches: silent</text>
+<text x="352" y="124" text-anchor="start" fill="#8C3B2E" font-weight="bold">QRS</text>
+<text x="352" y="139" text-anchor="start" fill="#2b2724">wave spreads through the ventricles</text>
+<text x="352" y="160" text-anchor="start" fill="#2b2724" font-weight="bold">ST</text>
+<text x="352" y="175" text-anchor="start" fill="#2b2724">all ventricular cells excited: flat</text>
+<text x="352" y="196" text-anchor="start" fill="#5B7F3A" font-weight="bold">T</text>
+<text x="352" y="211" text-anchor="start" fill="#2b2724">ventricles recover</text>
+<text x="352" y="246" text-anchor="start" fill="#2b2724">Small square: 0.04 s wide, 0.1 mV high</text>
+<text x="352" y="262" text-anchor="start" fill="#2b2724">Large square: 0.2 s wide, 0.5 mV high</text>
+<text x="20" y="306" text-anchor="start" fill="#2b2724" font-weight="bold">Why T points the same way as R</text>
+<path d="M62 418L68 418L73 418L79 416L80 411L82 402L84 386L84 379L86 367L87 353L89 346L90 343L91 343L92 341L94 341L96 341L97 341L99 341L101 341L101 341L102 341L104 341L106 341L107 341L107 341L109 341L111 341L112 341L118 341L124 341L129 341L135 341L140 341L146 341L152 341L157 341L163 341L168 341L174 341L180 341L185 341L191 341L196 341L202 341L208 341L213 341L219 342L224 343L230 345L236 349L241 356L247 366L252 379L258 393L264 403L269 410L275 414L280 416L286 417L292 418L297 418L303 418L308 418" fill="none" stroke="#2F5D7C" stroke-width="2.2"/>
+<path d="M62 418L68 418L73 418L79 418L80 418L82 418L84 418L84 418L86 418L87 418L89 418L90 418L91 418L92 418L94 418L96 418L97 417L99 415L101 409L101 406L102 397L104 379L106 362L107 353L107 350L109 344L111 342L112 341L118 341L124 341L129 341L135 341L140 341L146 341L152 341L157 341L163 341L168 341L174 341L180 341L185 341L191 341L196 341L202 342L208 344L213 346L219 352L224 360L230 373L236 386L241 399L247 407L252 412L258 415L264 417L269 418L275 418L280 418L286 418L292 418L297 418L303 418L308 418" fill="none" stroke="#B07A2A" stroke-width="2.2" stroke-dasharray="6 3"/>
+<text x="46" y="345" text-anchor="end" fill="#2b2724">+20</text>
+<text x="46" y="422" text-anchor="end" fill="#2b2724">−88</text>
+<text x="46" y="326" text-anchor="end" fill="#2b2724">mV</text>
+<text x="118" y="369" text-anchor="start" fill="#2F5D7C">inner cell</text>
+<text x="118" y="386" text-anchor="start" fill="#B07A2A">outer cell, dashed:</text>
+<text x="118" y="401" text-anchor="start" fill="#B07A2A">later, shorter</text>
+<path d="M62 515H308" fill="none" stroke="#9a918a" stroke-width="1" stroke-dasharray="2 3"/>
+<path d="M62 515L68 515L73 515L79 513L80 510L82 503L84 490L84 485L86 476L87 465L89 459L90 458L91 457L92 456L94 456L96 456L97 457L99 458L101 463L101 465L102 472L104 485L106 499L107 506L107 508L109 512L111 514L112 515L118 515L124 515L129 515L135 515L140 515L146 515L152 515L157 515L163 515L168 515L174 515L180 515L185 515L191 515L196 514L202 514L208 513L213 511L219 507L224 501L230 494L236 486L241 482L247 484L252 490L258 498L264 505L269 509L275 512L280 514L286 514L292 515L297 515L303 515L308 515" fill="none" stroke="#2b2724" stroke-width="2.2"/>
+<text x="104" y="462" text-anchor="start" fill="#8C3B2E" font-weight="bold">R</text>
+<text x="242" y="476" text-anchor="middle" fill="#5B7F3A" font-weight="bold">T</text>
+<text x="62" y="536" text-anchor="start" fill="#2b2724">difference, inner minus outer</text>
+<path d="M252 532h56" fill="none" stroke="#2b2724" stroke-width="2"/>
+<text x="314" y="536" text-anchor="start" fill="#2b2724">0.1 s</text>
+<text x="352" y="306" text-anchor="start" fill="#2b2724" font-weight="bold">Limb leads: one vector, three shadows</text>
+<path d="M410 342L610 342" fill="none" stroke="#9a918a" stroke-width="1.2"/>
+<path d="M510 342L547 342" fill="none" stroke="#2F5D7C" stroke-width="5"/>
+<path d="M510 400L510 342M547 443L547 342" fill="none" stroke="#2F5D7C" stroke-width="0.9" stroke-dasharray="3 3"/>
+<path d="M410 342L510 515" fill="none" stroke="#9a918a" stroke-width="1.2"/>
+<path d="M460 429L488 477" fill="none" stroke="#8C3B2E" stroke-width="5"/>
+<path d="M510 400L460 429M547 443L488 477" fill="none" stroke="#8C3B2E" stroke-width="0.9" stroke-dasharray="3 3"/>
+<path d="M610 342L510 515" fill="none" stroke="#9a918a" stroke-width="1.2"/>
+<path d="M560 429L551 445" fill="none" stroke="#5B7F3A" stroke-width="5"/>
+<path d="M510 400L560 429M547 443L551 445" fill="none" stroke="#5B7F3A" stroke-width="0.9" stroke-dasharray="3 3"/>
+<path d="M510 400L547 443" fill="none" stroke="#2b2724" stroke-width="2.6" marker-end="url(#a)"/>
+<text x="404" y="346" text-anchor="end" fill="#2b2724">right arm</text>
+<text x="615" y="346" text-anchor="start" fill="#2b2724">left arm</text>
+<text x="510" y="532" text-anchor="middle" fill="#2b2724">left leg</text>
+<text x="510" y="333" text-anchor="middle" fill="#2F5D7C">lead I: +0.6 mV</text>
+<text x="438" y="442" text-anchor="end" fill="#8C3B2E">lead II:</text>
+<text x="438" y="457" text-anchor="end" fill="#8C3B2E">+0.9 mV</text>
+<text x="586" y="442" text-anchor="start" fill="#5B7F3A">lead III:</text>
+<text x="586" y="457" text-anchor="start" fill="#5B7F3A">+0.3 mV</text>
+</svg>
