@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="410" viewBox="0 0 660 410" font-family="Helvetica, Arial, sans-serif">
+<line x1="90" y1="350" x2="90" y2="30" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="90" y1="350" x2="440" y2="350" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="89.7" y1="350" x2="89.7" y2="355" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="89.7" y="371" font-size="13" fill="#2b2724" text-anchor="middle">0.005</text>
+<line x1="170.8" y1="350" x2="170.8" y2="355" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="170.8" y="371" font-size="13" fill="#2b2724" text-anchor="middle">0.01</text>
+<line x1="251.8" y1="350" x2="251.8" y2="355" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="251.8" y="371" font-size="13" fill="#2b2724" text-anchor="middle">0.02</text>
+<line x1="359" y1="350" x2="359" y2="355" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="359" y="371" font-size="13" fill="#2b2724" text-anchor="middle">0.05</text>
+<line x1="440" y1="350" x2="440" y2="355" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="440" y="371" font-size="13" fill="#2b2724" text-anchor="middle">0.1</text>
+<line x1="85" y1="286" x2="90" y2="286" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="81" y="291" font-size="13" fill="#2b2724" text-anchor="end">10<tspan font-size="9.4" dy="-4.9">−5</tspan><tspan font-size="0.1" dy="4.9">​</tspan></text>
+<line x1="85" y1="158" x2="90" y2="158" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="81" y="163" font-size="13" fill="#2b2724" text-anchor="end">10<tspan font-size="9.4" dy="-4.9">−4</tspan><tspan font-size="0.1" dy="4.9">​</tspan></text>
+<line x1="85" y1="30" x2="90" y2="30" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="81" y="35" font-size="13" fill="#2b2724" text-anchor="end">10<tspan font-size="9.4" dy="-4.9">−3</tspan><tspan font-size="0.1" dy="4.9">​</tspan></text>
+<text x="265" y="396" font-size="14" fill="#2b2724" text-anchor="middle">concentration varied / (mol/L), logarithmic scale</text>
+<text transform="translate(28 190) rotate(-90)" font-size="14" fill="#2b2724" text-anchor="middle">initial rate / (mol/L per s), logarithmic scale</text>
+<line x1="149.2" y1="333.6" x2="435.4" y2="63.7" stroke="#8C3B2E" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="170.8" cy="312.6" r="5" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<circle cx="251.8" cy="238.3" r="5" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<circle cx="332.9" cy="159.6" r="5" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<circle cx="413.9" cy="84.1" r="5" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<line x1="115.6" y1="285.2" x2="401.8" y2="151.2" stroke="#2F5D7C" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="9 5"/>
+<rect x="132.6" y="270.4" width="9" height="9" rx="0" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<rect x="213.7" y="233.8" width="9" height="9" rx="0" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<rect x="294.7" y="193.2" width="9" height="9" rx="0" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<rect x="375.8" y="157.5" width="9" height="9" rx="0" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<line x1="116.9" y1="330.8" x2="434.6" y2="330.8" stroke="#5B7F3A" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="2 5"/>
+<text x="458" y="62" font-size="14" fill="#8C3B2E" text-anchor="start" font-weight="bold">NO varied: slope 1.98</text>
+<text x="458" y="81" font-size="13" fill="#2b2724" text-anchor="start">second order</text>
+<text x="458" y="132" font-size="14" fill="#2F5D7C" text-anchor="start" font-weight="bold">Cl<tspan font-size="10.1" dy="3.9">2</tspan><tspan font-size="0.1" dy="-3.9">​</tspan> varied: slope 0.98</text>
+<text x="458" y="151" font-size="13" fill="#2b2724" text-anchor="start">first order</text>
+<text x="458" y="326" font-size="14" fill="#5B7F3A" text-anchor="start" font-weight="bold">slope 0, for comparison</text>
+<text x="458" y="345" font-size="13" fill="#2b2724" text-anchor="start">zero order</text>
+</svg>

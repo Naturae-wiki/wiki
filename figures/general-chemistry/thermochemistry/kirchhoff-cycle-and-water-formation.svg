@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="350" viewBox="0 0 660 350" font-family="Helvetica, Arial, sans-serif">
+<text x="155" y="28" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">Two routes at the same pressure</text>
+<rect x="20" y="70" width="104" height="36" rx="5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="72" y="93" font-size="14" fill="#2b2724" text-anchor="middle">reactants, T<tspan font-size="10.1" dy="3.9">2</tspan><tspan font-size="0.1" dy="-3.9">​</tspan></text>
+<rect x="190" y="70" width="104" height="36" rx="5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="242" y="93" font-size="14" fill="#2b2724" text-anchor="middle">products, T<tspan font-size="10.1" dy="3.9">2</tspan><tspan font-size="0.1" dy="-3.9">​</tspan></text>
+<rect x="20" y="260" width="104" height="36" rx="5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="72" y="283" font-size="14" fill="#2b2724" text-anchor="middle">reactants, T<tspan font-size="10.1" dy="3.9">1</tspan><tspan font-size="0.1" dy="-3.9">​</tspan></text>
+<rect x="190" y="260" width="104" height="36" rx="5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="242" y="283" font-size="14" fill="#2b2724" text-anchor="middle">products, T<tspan font-size="10.1" dy="3.9">1</tspan><tspan font-size="0.1" dy="-3.9">​</tspan></text>
+<line x1="127" y1="88" x2="181" y2="88" stroke="#8C3B2E" stroke-width="2" stroke-linecap="round"/>
+<polygon points="187,88 179,84.4 179,91.6" fill="#8C3B2E"/>
+<text x="157" y="60" font-size="14" fill="#8C3B2E" text-anchor="middle">Δ<tspan font-size="10.1" dy="3.9">r</tspan><tspan font-size="0.1" dy="-3.9">​</tspan>H(T<tspan font-size="10.1" dy="3.9">2</tspan><tspan font-size="0.1" dy="-3.9">​</tspan>)</text>
+<line x1="72" y1="109" x2="72" y2="251" stroke="#2F5D7C" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 3"/>
+<polygon points="72,257 75.6,249 68.4,249" fill="#2F5D7C"/>
+<text x="82" y="172" font-size="14" fill="#2F5D7C" text-anchor="start">1. cool</text>
+<text x="82" y="192" font-size="14" fill="#2F5D7C" text-anchor="start">reactants</text>
+<line x1="127" y1="278" x2="181" y2="278" stroke="#2F5D7C" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 3"/>
+<polygon points="187,278 179,274.4 179,281.6" fill="#2F5D7C"/>
+<text x="157" y="316" font-size="14" fill="#2F5D7C" text-anchor="middle">2. react: Δ<tspan font-size="10.1" dy="3.9">r</tspan><tspan font-size="0.1" dy="-3.9">​</tspan>H(T<tspan font-size="10.1" dy="3.9">1</tspan><tspan font-size="0.1" dy="-3.9">​</tspan>)</text>
+<line x1="242" y1="257" x2="242" y2="115" stroke="#2F5D7C" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 3"/>
+<polygon points="242,109 238.4,117 245.6,117" fill="#2F5D7C"/>
+<text x="232" y="172" font-size="14" fill="#2F5D7C" text-anchor="end">3. warm</text>
+<text x="232" y="192" font-size="14" fill="#2F5D7C" text-anchor="end">products</text>
+<line x1="318" y1="20" x2="318" y2="335" stroke="#2b2724" stroke-width="1" stroke-linecap="round" stroke-dasharray="4 4"/>
+<text x="330" y="28" font-size="14" fill="#2b2724" text-anchor="start">Δ<tspan font-size="10.1" dy="3.9">r</tspan><tspan font-size="0.1" dy="-3.9">​</tspan>H° (kJ/mol), H<tspan font-size="10.1" dy="3.9">2</tspan><tspan font-size="0.1" dy="-3.9">​</tspan> + ½ O<tspan font-size="10.1" dy="3.9">2</tspan><tspan font-size="0.1" dy="-3.9">​</tspan> → H<tspan font-size="10.1" dy="3.9">2</tspan><tspan font-size="0.1" dy="-3.9">​</tspan>O(g)</text>
+<line x1="385" y1="300" x2="645" y2="300" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="385" y1="300" x2="385" y2="50" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="426.4" y1="300" x2="426.4" y2="305" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="426.4" y="321" font-size="13" fill="#2b2724" text-anchor="middle">500</text>
+<line x1="495.4" y1="300" x2="495.4" y2="305" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="495.4" y="321" font-size="13" fill="#2b2724" text-anchor="middle">1000</text>
+<line x1="564.4" y1="300" x2="564.4" y2="305" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="564.4" y="321" font-size="13" fill="#2b2724" text-anchor="middle">1500</text>
+<line x1="633.4" y1="300" x2="633.4" y2="305" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="633.4" y="321" font-size="13" fill="#2b2724" text-anchor="middle">2000</text>
+<line x1="380" y1="60" x2="385" y2="60" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="377" y="65" font-size="13" fill="#2b2724" text-anchor="end">−240</text>
+<line x1="380" y1="120" x2="385" y2="120" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="377" y="125" font-size="13" fill="#2b2724" text-anchor="end">−245</text>
+<line x1="380" y1="180" x2="385" y2="180" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="377" y="185" font-size="13" fill="#2b2724" text-anchor="end">−250</text>
+<line x1="380" y1="240" x2="385" y2="240" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="377" y="245" font-size="13" fill="#2b2724" text-anchor="end">−255</text>
+<line x1="380" y1="300" x2="385" y2="300" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="377" y="305" font-size="13" fill="#2b2724" text-anchor="end">−260</text>
+<text x="515" y="342" font-size="13" fill="#2b2724" text-anchor="middle">temperature (K)</text>
+<path d="M398.5,81.8L633.4,292" fill="none" stroke="#8C3B2E" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<path d="M398.5,81.8L402.5,85.3L406.4,88.8L410.3,92.2L414.2,95.6L418.1,99L422,102.3L425.9,105.6L429.9,108.8L433.8,111.9L437.7,115L441.6,118.1L445.5,121L449.4,123.9L453.3,126.8L457.3,129.6L461.2,132.3L465.1,134.9L469,137.5L472.9,140L476.8,142.4L480.7,144.7L484.7,147L488.6,149.2L492.5,151.3L496.4,153.4L500.3,155.4L504.2,157.3L508.1,159.1L512.1,160.9L516,162.6L519.9,164.3L523.8,165.8L527.7,167.3L531.6,168.8L535.5,170.2L539.5,171.5L543.4,172.8L547.3,174L551.2,175.2L555.1,176.3L559,177.4L562.9,178.4L566.9,179.3L570.8,180.3L574.7,181.1L578.6,182L582.5,182.8L586.4,183.5L590.3,184.2L594.3,184.9L598.2,185.5L602.1,186.1L606,186.7L609.9,187.2L613.8,187.7L617.7,188.2L621.7,188.7L625.6,189.1L629.5,189.5L633.4,189.8" fill="none" stroke="#2b2724" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="398.5" cy="81.8" r="4" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<text x="406.5" y="75.8" font-size="13" fill="#2b2724" text-anchor="start">table value, 298 K</text>
+<text x="645" y="163.2" font-size="13" fill="#2b2724" text-anchor="end">C<tspan font-size="9.4" dy="3.6">p</tspan><tspan font-size="0.1" dy="-3.6">​</tspan> varies with T</text>
+<text x="520.2" y="246" font-size="13" fill="#8C3B2E" text-anchor="end">C<tspan font-size="9.4" dy="3.6">p</tspan><tspan font-size="0.1" dy="-3.6">​</tspan> constant</text>
+</svg>
