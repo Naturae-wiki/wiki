@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 300" width="660" height="300" font-family="DejaVu Sans, Verdana, sans-serif" font-size="13" fill="#2b2724">
+<circle cx="140" cy="150" r="55" fill="none" stroke="#2b2724" stroke-width="1.6"/>
+<path d="M233.0 150.0L206.0 150.0" stroke="#2F5D7C" stroke-width="1.8"/><path d="M197.0 150.0L206.0 154.0L206.0 146.0Z" fill="#2F5D7C"/>
+<path d="M220.5 196.5L197.2 183.0" stroke="#2F5D7C" stroke-width="1.8"/><path d="M189.4 178.5L195.2 186.5L199.2 179.5Z" fill="#2F5D7C"/>
+<path d="M186.5 230.5L173.0 207.2" stroke="#2F5D7C" stroke-width="1.8"/><path d="M168.5 199.4L169.5 209.2L176.5 205.2Z" fill="#2F5D7C"/>
+<path d="M140.0 243.0L140.0 216.0" stroke="#2F5D7C" stroke-width="1.8"/><path d="M140.0 207.0L136.0 216.0L144.0 216.0Z" fill="#2F5D7C"/>
+<path d="M93.5 230.5L107.0 207.2" stroke="#2F5D7C" stroke-width="1.8"/><path d="M111.5 199.4L103.5 205.2L110.5 209.2Z" fill="#2F5D7C"/>
+<path d="M59.5 196.5L82.8 183.0" stroke="#2F5D7C" stroke-width="1.8"/><path d="M90.6 178.5L80.8 179.5L84.8 186.5Z" fill="#2F5D7C"/>
+<path d="M47.0 150.0L74.0 150.0" stroke="#2F5D7C" stroke-width="1.8"/><path d="M83.0 150.0L74.0 146.0L74.0 154.0Z" fill="#2F5D7C"/>
+<path d="M59.5 103.5L82.8 117.0" stroke="#2F5D7C" stroke-width="1.8"/><path d="M90.6 121.5L84.8 113.5L80.8 120.5Z" fill="#2F5D7C"/>
+<path d="M93.5 69.5L107.0 92.8" stroke="#2F5D7C" stroke-width="1.8"/><path d="M111.5 100.6L110.5 90.8L103.5 94.8Z" fill="#2F5D7C"/>
+<path d="M140.0 57.0L140.0 84.0" stroke="#2F5D7C" stroke-width="1.8"/><path d="M140.0 93.0L144.0 84.0L136.0 84.0Z" fill="#2F5D7C"/>
+<path d="M186.5 69.5L173.0 92.8" stroke="#2F5D7C" stroke-width="1.8"/><path d="M168.5 100.6L176.5 94.8L169.5 90.8Z" fill="#2F5D7C"/>
+<path d="M220.5 103.5L197.2 117.0" stroke="#2F5D7C" stroke-width="1.8"/><path d="M189.4 121.5L199.2 120.5L195.2 113.5Z" fill="#2F5D7C"/>
+<text x="140" y="155" text-anchor="middle" font-size="12">body at rest</text>
+<text x="140" y="285" text-anchor="middle">same p in every direction</text>
+<path d="M400 240L590 240L400 100Z" fill="#2F5D7C" fill-opacity="0.08" stroke="#2b2724" stroke-width="1.6"/>
+<path d="M412 240V228H400" fill="none" stroke="#2b2724"/>
+<path d="M552 240A38 38 0 0 1 559.4 217.5" fill="none" stroke="#2b2724"/>
+<text x="532" y="232" font-style="italic">θ</text>
+<path d="M340.0 170.0L388.0 170.0" stroke="#8C3B2E" stroke-width="2.0"/><path d="M397.0 170.0L388.0 166.0L388.0 174.0Z" fill="#8C3B2E"/>
+<text x="338" y="160.0" font-style="italic">p<tspan baseline-shift="sub" font-size="10">x</tspan> dz</text>
+<path d="M495.0 290.0L495.0 252.0" stroke="#8C3B2E" stroke-width="2.0"/><path d="M495.0 243.0L491.0 252.0L499.0 252.0Z" fill="#8C3B2E"/>
+<text x="503.0" y="284" font-style="italic">p<tspan baseline-shift="sub" font-size="10">z</tspan> dx</text>
+<path d="M530.6 121.7L502.1 160.3" stroke="#8C3B2E" stroke-width="2.0"/><path d="M496.8 167.6L505.3 162.7L498.9 158.0Z" fill="#8C3B2E"/>
+<text x="537.0" y="118.5" font-style="italic">p<tspan baseline-shift="sub" font-size="10">s</tspan> ds</text>
+<path d="M463.3 193.3V223.3" stroke="#2b2724" stroke-width="1.6" stroke-dasharray="4 3"/><path d="M459.3 221.3L463.3 230.3L467.3 221.3Z" fill="#2b2724"/>
+<text x="471.3" y="223.3" font-size="12">weight</text>
+<text x="495.0" y="22" text-anchor="middle" font-size="12">small fluid wedge</text>
+</svg>
