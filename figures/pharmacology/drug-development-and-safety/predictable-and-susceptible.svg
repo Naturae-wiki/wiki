@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 500" width="680" height="500" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724" stroke-linejoin="round">
+<rect width="680" height="500" fill="white"/>
+<text x="20" y="24" font-weight="bold" font-size="13">Two shapes of risk (invented curves)</text>
+<rect x="216" y="80" width="72" height="130" rx="0" fill="#e8eef3" stroke="#e8eef3" stroke-width="1"/>
+<text x="60" y="48" fill="#2F5D7C" font-weight="bold" font-size="13">Type A: everyone, sooner or later</text>
+<path d="M60 80V210H300" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="54" y="214" text-anchor="end">0</text>
+<text x="54" y="149" text-anchor="end">50</text>
+<text x="54" y="84" text-anchor="end">100 %</text>
+<path d="M60 210v5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="60" y="228" text-anchor="middle">1</text>
+<path d="M180 210v5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="180" y="228" text-anchor="middle">10</text>
+<path d="M300 210v5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="300" y="228" text-anchor="middle">100</text>
+<path d="M60 210L66 210L72 210L78 210L84 210L90 210L96 210L102 210L108 210L114 210L120 210L126 210L132 210L138 210L144 210L150 210L156 210L162 210L168 210L174 210L180 210L186 210L192 210L198 210L204 210L210 210L216 210L222 210L228 210L234 209L240 209L246 208L252 206L258 203L264 199L270 194L276 187L282 178L288 168L294 157L300 145" fill="none" stroke="#2F5D7C" stroke-width="2.6"/>
+<text x="252" y="74" text-anchor="middle">usual range</text>
+<text x="180" y="248" text-anchor="middle">concentration (arbitrary units, logarithmic)</text>
+<text x="68" y="100" fill="#2F5D7C">risk climbs steeply</text>
+<text x="68" y="116" fill="#2F5D7C">through and above</text>
+<text x="68" y="132" fill="#2F5D7C">the usual range</text>
+<rect x="556" y="80" width="72" height="130" rx="0" fill="#e8eef3" stroke="#e8eef3" stroke-width="1"/>
+<text x="400" y="48" fill="#8C3B2E" font-weight="bold" font-size="13">Type B: a susceptible few</text>
+<path d="M400 80V210H640" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="394" y="214" text-anchor="end">0</text>
+<text x="394" y="149" text-anchor="end">2</text>
+<text x="394" y="84" text-anchor="end">4 %</text>
+<path d="M400 210v5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="400" y="228" text-anchor="middle">1</text>
+<path d="M520 210v5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="520" y="228" text-anchor="middle">10</text>
+<path d="M640 210v5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="640" y="228" text-anchor="middle">100</text>
+<path d="M400 203L406 199L412 194L418 189L424 182L430 174L436 166L442 158L448 151L454 144L460 138L466 133L472 130L478 127L484 125L490 124L496 123L502 123L508 123L514 122L520 122L526 122L532 122L538 122L544 122L550 122L556 122L562 122L568 122L574 122L580 122L586 122L592 122L598 122L604 122L610 122L616 122L622 122L628 122L634 122L640 122" fill="none" stroke="#8C3B2E" stroke-width="2.6"/>
+<text x="592" y="74" text-anchor="middle">usual range</text>
+<text x="520" y="248" text-anchor="middle">concentration (arbitrary units, logarithmic)</text>
+<text x="472" y="160" fill="#8C3B2E">flat in the usual range:</text>
+<text x="472" y="176" fill="#8C3B2E">2.7 % are susceptible</text>
+<path d="M20 268H660" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="20" y="292" font-weight="bold" font-size="13">Abacavir: 1000 people like those in the PREDICT-1 trial</text>
+<rect x="20" y="306" width="640" height="30" rx="0" fill="white" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="624" y="306" width="36" height="30" rx="0" fill="#f3ead9" stroke="#2b2724" stroke-width="1.5"/>
+<text x="320" y="326" text-anchor="middle">944 without HLA-B*57:01: no confirmed reaction</text>
+<path d="M624 336L60 384M660 336V384" fill="none" stroke="#2b2724" stroke-width="1" stroke-dasharray="7 4"/>
+<rect x="60" y="384" width="289" height="40" rx="0" fill="#8C3B2E" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="349" y="384" width="311" height="40" rx="0" fill="#f3ead9" stroke="#2b2724" stroke-width="1.5"/>
+<text x="205" y="409" text-anchor="middle" fill="white" font-weight="bold">27 react</text>
+<text x="505" y="409" text-anchor="middle" font-weight="bold">29 do not</text>
+<text x="360" y="446" text-anchor="middle">the 56 carriers, enlarged</text>
+<text x="20" y="478">All 27 reactions (2.7 % of 1000) fall among the carriers, yet about half of the carriers do not react.</text>
+</svg>

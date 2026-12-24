@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" font-family="sans-serif">
+<path d="M78 82 Q105 82 132 82" fill="none" stroke="#8C3B2E" stroke-width="5"/>
+<path d="M168 82 Q195 82 222 82" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M240 100 Q240 127 240 154" fill="none" stroke="#8C3B2E" stroke-width="5"/>
+<path d="M222 172 Q195 172 168 172" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M132 172 Q105 172 78 172" fill="none" stroke="#8C3B2E" stroke-width="5"/>
+<path d="M150 100 Q150 127 150 154" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M458 82 Q485 82 512 82" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M548 82 Q575 82 602 82" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M620 100 Q620 127 620 154" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M602 172 Q575 172 548 172" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M512 172 Q485 172 458 172" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M530 100 Q530 127 530 154" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M60 350 L290 350" fill="none" stroke="#8a837c" stroke-width="1"/>
+<path d="M440 350 L670 350" fill="none" stroke="#8a837c" stroke-width="1"/>
+<circle cx="60" cy="82" r="18" fill="#d5e1ea" stroke="#2b2724" stroke-width="3"/>
+<circle cx="150" cy="82" r="18" fill="#d5e1ea" stroke="#2b2724" stroke-width="3"/>
+<circle cx="240" cy="82" r="18" fill="#d5e1ea" stroke="#2b2724" stroke-width="3"/>
+<circle cx="240" cy="172" r="18" fill="#d5e1ea" stroke="#2b2724" stroke-width="3"/>
+<circle cx="150" cy="172" r="18" fill="#d5e1ea" stroke="#2b2724" stroke-width="3"/>
+<circle cx="60" cy="172" r="18" fill="#d5e1ea" stroke="#2b2724" stroke-width="3"/>
+<circle cx="440" cy="82" r="18" fill="#d5e1ea" stroke="#2b2724" stroke-width="3"/>
+<circle cx="530" cy="82" r="18" fill="#ffffff" stroke="#2b2724" stroke-width="1.2"/>
+<circle cx="620" cy="82" r="18" fill="#d5e1ea" stroke="#2b2724" stroke-width="3"/>
+<circle cx="620" cy="172" r="18" fill="#ffffff" stroke="#2b2724" stroke-width="1.2"/>
+<circle cx="530" cy="172" r="18" fill="#d5e1ea" stroke="#2b2724" stroke-width="3"/>
+<circle cx="440" cy="172" r="18" fill="#ffffff" stroke="#2b2724" stroke-width="1.2"/>
+<rect x="60" y="270" width="46" height="24" fill="#e9e5df" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="106" y="270" width="46" height="24" fill="#e9e5df" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="152" y="270" width="138" height="24" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="60" y="296" width="46" height="24" fill="#e9e5df" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="106" y="296" width="46" height="24" fill="#e9e5df" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="60" y="322" width="46" height="24" fill="#e9e5df" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="106" y="322" width="46" height="24" fill="#e9e5df" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="440" y="270" width="46" height="24" fill="#e9e5df" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="486" y="270" width="46" height="24" fill="#e9e5df" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="532" y="270" width="46" height="24" fill="#e9e5df" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="440" y="296" width="46" height="24" fill="#e9e5df" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="486" y="296" width="46" height="24" fill="#e9e5df" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="532" y="296" width="46" height="24" fill="#e9e5df" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="440" y="322" width="138" height="24" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<text x="20" y="23.2" font-size="15" fill="#2b2724" font-weight="bold">(a) Vertex cover</text>
+<text x="150" y="50.9" font-size="14" fill="#2b2724" text-anchor="middle">algorithm: 6 vertices</text>
+<text x="60" y="86.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">1</text>
+<text x="150" y="86.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">2</text>
+<text x="240" y="86.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">3</text>
+<text x="240" y="176.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">4</text>
+<text x="150" y="176.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">5</text>
+<text x="60" y="176.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">6</text>
+<text x="530" y="50.9" font-size="14" fill="#2b2724" text-anchor="middle">optimum: 3 vertices</text>
+<text x="440" y="86.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">1</text>
+<text x="530" y="86.9" font-size="14" fill="#2b2724" text-anchor="middle">2</text>
+<text x="620" y="86.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">3</text>
+<text x="620" y="176.9" font-size="14" fill="#2b2724" text-anchor="middle">4</text>
+<text x="530" y="176.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">5</text>
+<text x="440" y="176.9" font-size="14" fill="#2b2724" text-anchor="middle">6</text>
+<text x="20" y="227.2" font-size="15" fill="#2b2724" font-weight="bold">(b) Scheduling on 3 machines</text>
+<text x="160" y="254.9" font-size="14" fill="#2b2724" text-anchor="middle">list order: finishes at 5</text>
+<text x="48" y="286.6" font-size="13" fill="#2b2724" text-anchor="end">M1</text>
+<text x="83" y="286.6" font-size="13" fill="#2b2724" text-anchor="middle">1</text>
+<text x="129" y="286.6" font-size="13" fill="#2b2724" text-anchor="middle">1</text>
+<text x="221" y="286.6" font-size="13" fill="#2b2724" text-anchor="middle">3</text>
+<text x="48" y="312.6" font-size="13" fill="#2b2724" text-anchor="end">M2</text>
+<text x="83" y="312.6" font-size="13" fill="#2b2724" text-anchor="middle">1</text>
+<text x="129" y="312.6" font-size="13" fill="#2b2724" text-anchor="middle">1</text>
+<text x="48" y="338.6" font-size="13" fill="#2b2724" text-anchor="end">M3</text>
+<text x="83" y="338.6" font-size="13" fill="#2b2724" text-anchor="middle">1</text>
+<text x="129" y="338.6" font-size="13" fill="#2b2724" text-anchor="middle">1</text>
+<text x="60" y="366.2" font-size="12" fill="#8a837c" text-anchor="middle">0</text>
+<text x="106" y="366.2" font-size="12" fill="#8a837c" text-anchor="middle">1</text>
+<text x="152" y="366.2" font-size="12" fill="#8a837c" text-anchor="middle">2</text>
+<text x="198" y="366.2" font-size="12" fill="#8a837c" text-anchor="middle">3</text>
+<text x="244" y="366.2" font-size="12" fill="#8a837c" text-anchor="middle">4</text>
+<text x="290" y="366.2" font-size="12" fill="#8a837c" text-anchor="middle">5</text>
+<text x="540" y="254.9" font-size="14" fill="#2b2724" text-anchor="middle">optimum: finishes at 3</text>
+<text x="428" y="286.6" font-size="13" fill="#2b2724" text-anchor="end">M1</text>
+<text x="463" y="286.6" font-size="13" fill="#2b2724" text-anchor="middle">1</text>
+<text x="509" y="286.6" font-size="13" fill="#2b2724" text-anchor="middle">1</text>
+<text x="555" y="286.6" font-size="13" fill="#2b2724" text-anchor="middle">1</text>
+<text x="428" y="312.6" font-size="13" fill="#2b2724" text-anchor="end">M2</text>
+<text x="463" y="312.6" font-size="13" fill="#2b2724" text-anchor="middle">1</text>
+<text x="509" y="312.6" font-size="13" fill="#2b2724" text-anchor="middle">1</text>
+<text x="555" y="312.6" font-size="13" fill="#2b2724" text-anchor="middle">1</text>
+<text x="428" y="338.6" font-size="13" fill="#2b2724" text-anchor="end">M3</text>
+<text x="509" y="338.6" font-size="13" fill="#2b2724" text-anchor="middle">3</text>
+<text x="440" y="366.2" font-size="12" fill="#8a837c" text-anchor="middle">0</text>
+<text x="486" y="366.2" font-size="12" fill="#8a837c" text-anchor="middle">1</text>
+<text x="532" y="366.2" font-size="12" fill="#8a837c" text-anchor="middle">2</text>
+<text x="578" y="366.2" font-size="12" fill="#8a837c" text-anchor="middle">3</text>
+<text x="624" y="366.2" font-size="12" fill="#8a837c" text-anchor="middle">4</text>
+<text x="670" y="366.2" font-size="12" fill="#8a837c" text-anchor="middle">5</text>
+</svg>

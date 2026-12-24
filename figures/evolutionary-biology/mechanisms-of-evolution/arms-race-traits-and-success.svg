@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="340" viewBox="0 0 660 340" font-family="Helvetica, Arial, sans-serif">
+<text x="160" y="24" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">Traits, equal rates</text>
+<text x="515" y="24" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">Successful attacks</text>
+<line x1="50" y1="60" x2="50" y2="275" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="50" y1="275" x2="270" y2="275" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="50" y1="275" x2="50" y2="280" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="50" y="296" font-size="13" fill="#2b2724" text-anchor="middle">0</text>
+<line x1="122" y1="275" x2="122" y2="280" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="122" y="296" font-size="13" fill="#2b2724" text-anchor="middle">100</text>
+<line x1="194" y1="275" x2="194" y2="280" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="194" y="296" font-size="13" fill="#2b2724" text-anchor="middle">200</text>
+<line x1="266" y1="275" x2="266" y2="280" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="266" y="296" font-size="13" fill="#2b2724" text-anchor="middle">300</text>
+<text x="160" y="322" font-size="13" fill="#2b2724" text-anchor="middle">generations</text>
+<line x1="400" y1="60" x2="400" y2="275" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="400" y1="275" x2="630" y2="275" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="400" y1="275" x2="400" y2="280" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="400" y="296" font-size="13" fill="#2b2724" text-anchor="middle">0</text>
+<line x1="475" y1="275" x2="475" y2="280" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="475" y="296" font-size="13" fill="#2b2724" text-anchor="middle">100</text>
+<line x1="550" y1="275" x2="550" y2="280" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="550" y="296" font-size="13" fill="#2b2724" text-anchor="middle">200</text>
+<line x1="625" y1="275" x2="625" y2="280" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="625" y="296" font-size="13" fill="#2b2724" text-anchor="middle">300</text>
+<text x="515" y="322" font-size="13" fill="#2b2724" text-anchor="middle">generations</text>
+<line x1="45" y1="275" x2="50" y2="275" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="40" y="279" font-size="13" fill="#2b2724" text-anchor="end">0</text>
+<line x1="45" y1="219" x2="50" y2="219" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="40" y="223" font-size="13" fill="#2b2724" text-anchor="end">2</text>
+<line x1="45" y1="163" x2="50" y2="163" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="40" y="167" font-size="13" fill="#2b2724" text-anchor="end">4</text>
+<line x1="45" y1="107" x2="50" y2="107" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="40" y="111" font-size="13" fill="#2b2724" text-anchor="end">6</text>
+<line x1="395" y1="275" x2="400" y2="275" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="390" y="279" font-size="13" fill="#2b2724" text-anchor="end">0</text>
+<line x1="395" y1="223.8" x2="400" y2="223.8" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="390" y="227.8" font-size="13" fill="#2b2724" text-anchor="end">0.25</text>
+<line x1="395" y1="172.5" x2="400" y2="172.5" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="390" y="176.5" font-size="13" fill="#2b2724" text-anchor="end">0.5</text>
+<line x1="395" y1="121.2" x2="400" y2="121.2" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="390" y="125.2" font-size="13" fill="#2b2724" text-anchor="end">0.75</text>
+<line x1="395" y1="70" x2="400" y2="70" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="390" y="74" font-size="13" fill="#2b2724" text-anchor="end">1</text>
+<path d="M50,247L53.6,244.2L57.2,241.5L60.8,238.7L64.4,236L68,233.2L71.6,230.5L75.2,227.7L78.8,225L82.4,222.2L86,219.5L89.6,216.7L93.2,214L96.8,211.2L100.4,208.5L104,205.7L107.6,203L111.2,200.2L114.8,197.5L118.4,194.7L122,191.9L125.6,189.2L129.2,186.4L132.8,183.7L136.4,180.9L140,178.2L143.6,175.4L147.2,172.7L150.8,169.9L154.4,167.2L158,164.4L161.6,161.7L165.2,158.9L168.8,156.2L172.4,153.4L176,150.7L179.6,147.9L183.2,145.2L186.8,142.4L190.4,139.6L194,136.9L197.6,134.1L201.2,131.4L204.8,128.6L208.4,125.9L212,123.1L215.6,120.4L219.2,117.6L222.8,114.9L226.4,112.1L230,109.4L233.6,106.6L237.2,103.9L240.8,101.1L244.4,98.4L248,95.6L251.6,92.9L255.2,90.1L258.8,87.4L262.4,84.6L266,81.8" fill="none" stroke="#8C3B2E" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M50,275L53.6,272.2L57.2,269.5L60.8,266.7L64.4,264L68,261.2L71.6,258.5L75.2,255.7L78.8,253L82.4,250.2L86,247.5L89.6,244.7L93.2,242L96.8,239.2L100.4,236.5L104,233.7L107.6,231L111.2,228.2L114.8,225.5L118.4,222.7L122,219.9L125.6,217.2L129.2,214.4L132.8,211.7L136.4,208.9L140,206.2L143.6,203.4L147.2,200.7L150.8,197.9L154.4,195.2L158,192.4L161.6,189.7L165.2,186.9L168.8,184.2L172.4,181.4L176,178.7L179.6,175.9L183.2,173.2L186.8,170.4L190.4,167.6L194,164.9L197.6,162.1L201.2,159.4L204.8,156.6L208.4,153.9L212,151.1L215.6,148.4L219.2,145.6L222.8,142.9L226.4,140.1L230,137.4L233.6,134.6L237.2,131.9L240.8,129.1L244.4,126.4L248,123.6L251.6,120.9L255.2,118.1L258.8,115.4L262.4,112.6L266,109.8" fill="none" stroke="#2F5D7C" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M50,247L53.6,245L57.2,242.9L60.8,240.9L64.4,239L68,237L71.6,235.1L75.2,233.1L78.8,231.3L82.4,229.4L86,227.5L89.6,225.7L93.2,223.9L96.8,222.2L100.4,220.4L104,218.7L107.6,217L111.2,215.3L114.8,213.7L118.4,212L122,210.4L125.6,208.9L129.2,207.3L132.8,205.8L136.4,204.3L140,202.8L143.6,201.4L147.2,200L150.8,198.6L154.4,197.2L158,195.9L161.6,194.6L165.2,193.3L168.8,192L172.4,190.7L176,189.5L179.6,188.3L183.2,187.1L186.8,186L190.4,184.8L194,183.7L197.6,182.6L201.2,181.6L204.8,180.5L208.4,179.5L212,178.5L215.6,177.5L219.2,176.5L222.8,175.6L226.4,174.6L230,173.7L233.6,172.9L237.2,172L240.8,171.1L244.4,170.3L248,169.5L251.6,168.7L255.2,167.9L258.8,167.1L262.4,166.4L266,165.7" fill="none" stroke="#8C3B2E" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7 4"/>
+<path d="M50,275L53.6,272.3L57.2,269.6L60.8,266.9L64.4,264.3L68,261.7L71.6,259.2L75.2,256.6L78.8,254.2L82.4,251.7L86,249.3L89.6,247L93.2,244.7L96.8,242.4L100.4,240.1L104,237.9L107.6,235.8L111.2,233.6L114.8,231.5L118.4,229.5L122,227.4L125.6,225.4L129.2,223.5L132.8,221.6L136.4,219.7L140,217.8L143.6,216L147.2,214.2L150.8,212.5L154.4,210.8L158,209.1L161.6,207.4L165.2,205.8L168.8,204.2L172.4,202.7L176,201.2L179.6,199.7L183.2,198.2L186.8,196.8L190.4,195.4L194,194L197.6,192.7L201.2,191.3L204.8,190.1L208.4,188.8L212,187.6L215.6,186.3L219.2,185.2L222.8,184L226.4,182.9L230,181.8L233.6,180.7L237.2,179.6L240.8,178.6L244.4,177.6L248,176.6L251.6,175.6L255.2,174.6L258.8,173.7L262.4,172.8L266,171.9" fill="none" stroke="#2F5D7C" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7 4"/>
+<text x="272" y="86.8" font-size="13" fill="#8C3B2E" text-anchor="start">predator</text>
+<text x="272" y="114.8" font-size="13" fill="#2F5D7C" text-anchor="start">prey</text>
+<text x="272" y="173.8" font-size="13" fill="#2b2724" text-anchor="start">with costs</text>
+<path d="M400,125.1L403.8,125.1L407.5,125.1L411.2,125.1L415,125.1L418.8,125.1L422.5,125.1L426.2,125.1L430,125.1L433.8,125.1L437.5,125.1L441.2,125.1L445,125.1L448.8,125.1L452.5,125.1L456.2,125.1L460,125.1L463.8,125.1L467.5,125.1L471.2,125.1L475,125.1L478.8,125.1L482.5,125.1L486.2,125.1L490,125.1L493.8,125.1L497.5,125.1L501.2,125.1L505,125.1L508.8,125.1L512.5,125.1L516.2,125.1L520,125.1L523.8,125.1L527.5,125.1L531.2,125.1L535,125.1L538.8,125.1L542.5,125.1L546.2,125.1L550,125.1L553.8,125.1L557.5,125.1L561.2,125.1L565,125.1L568.8,125.1L572.5,125.1L576.2,125.1L580,125.1L583.8,125.1L587.5,125.1L591.2,125.1L595,125.1L598.8,125.1L602.5,125.1L606.2,125.1L610,125.1L613.8,125.1L617.5,125.1L621.2,125.1L625,125.1" fill="none" stroke="#2b2724" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M400,125.1L403.8,126.1L407.5,127.1L411.2,128.1L415,129.1L418.8,130L422.5,130.9L426.2,131.8L430,132.7L433.8,133.6L437.5,134.5L441.2,135.3L445,136.2L448.8,137L452.5,137.8L456.2,138.6L460,139.4L463.8,140.1L467.5,140.9L471.2,141.6L475,142.3L478.8,143L482.5,143.7L486.2,144.4L490,145.1L493.8,145.7L497.5,146.3L501.2,147L505,147.6L508.8,148.2L512.5,148.7L516.2,149.3L520,149.9L523.8,150.4L527.5,150.9L531.2,151.4L535,151.9L538.8,152.4L542.5,152.9L546.2,153.4L550,153.9L553.8,154.3L557.5,154.7L561.2,155.2L565,155.6L568.8,156L572.5,156.4L576.2,156.8L580,157.2L583.8,157.6L587.5,157.9L591.2,158.3L595,158.6L598.8,159L602.5,159.3L606.2,159.6L610,159.9L613.8,160.2L617.5,160.5L621.2,160.8L625,161.1" fill="none" stroke="#B07A2A" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="7 4"/>
+<path d="M400,125.1L403.8,127.6L407.5,130.2L411.2,132.9L415,135.7L418.8,138.7L422.5,141.8L426.2,145.1L430,148.4L433.8,151.9L437.5,155.5L441.2,159.2L445,162.9L448.8,166.7L452.5,170.6L456.2,174.4L460,178.2L463.8,182L467.5,185.8L471.2,189.5L475,193.1L478.8,196.5L482.5,199.9L486.2,203.2L490,206.3L493.8,209.3L497.5,212.1L501.2,214.8L505,217.4L508.8,219.9L512.5,222.2L516.2,224.4L520,226.4L523.8,228.4L527.5,230.2L531.2,232L535,233.6L538.8,235.2L542.5,236.6L546.2,238L550,239.3L553.8,240.6L557.5,241.7L561.2,242.8L565,243.9L568.8,244.9L572.5,245.8L576.2,246.7L580,247.6L583.8,248.4L587.5,249.1L591.2,249.9L595,250.6L598.8,251.2L602.5,251.9L606.2,252.5L610,253L613.8,253.6L617.5,254.1L621.2,254.6L625,255.1" fill="none" stroke="#5B7F3A" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="2 4"/>
+<text x="625" y="116.1" font-size="13" fill="#2b2724" text-anchor="end">equal rates, no costs</text>
+<text x="625" y="182.1" font-size="13" fill="#B07A2A" text-anchor="end">with costs</text>
+<text x="478" y="219.7" font-size="13" fill="#5B7F3A" text-anchor="end">prey faster</text>
+</svg>

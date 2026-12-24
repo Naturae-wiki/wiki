@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="520" viewBox="0 0 660 520" font-family="Helvetica, Arial, sans-serif">
+<text x="150" y="26" font-size="14" fill="#2F5D7C" text-anchor="middle" font-weight="bold">glycolysis, downward</text>
+<text x="510" y="26" font-size="14" fill="#8C3B2E" text-anchor="middle" font-weight="bold">gluconeogenesis, upward</text>
+<rect x="238" y="55" width="184" height="30" rx="6" fill="none" stroke="#2b2724" stroke-width="1.2"/>
+<text x="330" y="75" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">glucose</text>
+<rect x="238" y="135" width="184" height="30" rx="6" fill="none" stroke="#2b2724" stroke-width="1.2"/>
+<text x="330" y="155" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">glucose 6-phosphate</text>
+<rect x="238" y="205" width="184" height="30" rx="6" fill="none" stroke="#2b2724" stroke-width="1.2"/>
+<text x="330" y="225" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">fructose 6-phosphate</text>
+<rect x="238" y="285" width="184" height="30" rx="6" fill="none" stroke="#2b2724" stroke-width="1.2"/>
+<text x="330" y="305" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">fructose 1,6-bisphosphate</text>
+<rect x="238" y="365" width="184" height="30" rx="6" fill="none" stroke="#2b2724" stroke-width="1.2"/>
+<text x="330" y="385" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">phosphoenolpyruvate</text>
+<rect x="238" y="475" width="184" height="30" rx="6" fill="none" stroke="#2b2724" stroke-width="1.2"/>
+<text x="330" y="495" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">pyruvate</text>
+<line x1="290" y1="87" x2="290" y2="126" stroke="#2F5D7C" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="290,132 293.6,124 286.4,124" fill="#2F5D7C"/>
+<text x="278" y="107" font-size="13" fill="#2F5D7C" text-anchor="end">hexokinase</text>
+<text x="278" y="123" font-size="13" fill="#2F5D7C" text-anchor="end">uses ATP</text>
+<line x1="370" y1="133" x2="370" y2="94" stroke="#8C3B2E" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="370,88 366.4,96 373.6,96" fill="#8C3B2E"/>
+<text x="382" y="107" font-size="13" fill="#8C3B2E" text-anchor="start">glucose 6-phosphatase</text>
+<text x="382" y="123" font-size="13" fill="#8C3B2E" text-anchor="start">releases phosphate</text>
+<line x1="290" y1="237" x2="290" y2="276" stroke="#2F5D7C" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="290,282 293.6,274 286.4,274" fill="#2F5D7C"/>
+<text x="278" y="257" font-size="13" fill="#2F5D7C" text-anchor="end">phosphofructokinase-1</text>
+<text x="278" y="273" font-size="13" fill="#2F5D7C" text-anchor="end">uses ATP</text>
+<line x1="370" y1="283" x2="370" y2="244" stroke="#8C3B2E" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="370,238 366.4,246 373.6,246" fill="#8C3B2E"/>
+<text x="382" y="257" font-size="13" fill="#8C3B2E" text-anchor="start">fructose 1,6-bisphosphatase</text>
+<text x="382" y="273" font-size="13" fill="#8C3B2E" text-anchor="start">releases phosphate</text>
+<line x1="330" y1="173" x2="330" y2="197" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="330,203 333.6,195 326.4,195" fill="#2b2724"/>
+<polygon points="330,167 326.4,175 333.6,175" fill="#2b2724"/>
+<text x="342" y="190" font-size="13" fill="#2b2724" text-anchor="start">1 shared step</text>
+<line x1="330" y1="323" x2="330" y2="357" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="330,363 333.6,355 326.4,355" fill="#2b2724"/>
+<polygon points="330,317 326.4,325 333.6,325" fill="#2b2724"/>
+<text x="342" y="345" font-size="13" fill="#2b2724" text-anchor="start">6 shared steps</text>
+<line x1="290" y1="397" x2="290" y2="466" stroke="#2F5D7C" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="290,472 293.6,464 286.4,464" fill="#2F5D7C"/>
+<text x="278" y="432" font-size="13" fill="#2F5D7C" text-anchor="end">pyruvate kinase</text>
+<text x="278" y="448" font-size="13" fill="#2F5D7C" text-anchor="end">makes ATP</text>
+<line x1="390" y1="473" x2="434.5" y2="453.4" stroke="#8C3B2E" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="440,451 431.2,450.9 434.1,457.5" fill="#8C3B2E"/>
+<rect x="400" y="420" width="110" height="28" rx="6" fill="none" stroke="#8C3B2E" stroke-width="1.2"/>
+<text x="455" y="439" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">oxaloacetate</text>
+<line x1="440" y1="418" x2="395.6" y2="400.2" stroke="#8C3B2E" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="390,398 396.1,404.3 398.8,397.6" fill="#8C3B2E"/>
+<text x="436" y="474" font-size="13" fill="#8C3B2E" text-anchor="start">pyruvate carboxylase, uses ATP</text>
+<text x="436" y="404" font-size="13" fill="#8C3B2E" text-anchor="start">PEP carboxykinase, uses GTP</text>
+</svg>

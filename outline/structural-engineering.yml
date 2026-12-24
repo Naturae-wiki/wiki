@@ -1,0 +1,138 @@
+area: structural-engineering
+title: "Structural and civil engineering"
+sections:
+  - id: structural-engineering/strength-of-materials
+    title: "Strength of materials"
+    pages:
+      - id: structural-engineering/strength-of-materials/axial-loading
+        title: "Bars under axial load"
+        summary: "Stress, strain and elongation of rods, thermal stresses, and the load sharing of bars in parallel."
+        prerequisites: [continuum-mechanics/stress-and-constitutive-laws/linear-elasticity-and-hookes-law, mechanics/angular-momentum/static-equilibrium]
+      - id: structural-engineering/strength-of-materials/shear-and-moment-diagrams
+        title: "Shear force and bending moment diagrams"
+        summary: "Internal forces along a beam from equilibrium, the relations between load, shear and moment, and where a beam breaks."
+        prerequisites: [mechanics/angular-momentum/static-equilibrium]
+      - id: structural-engineering/strength-of-materials/second-moment-of-area
+        title: "Second moment of area"
+        summary: "The property of a cross-section that sets bending stiffness, the parallel-axis theorem, and why I-beams have their shape."
+        prerequisites: [mechanics/rigid-body/parallel-axis-theorem]
+      - id: structural-engineering/strength-of-materials/stresses-in-beams
+        title: "Stresses in beams"
+        summary: "Bending stress across the section, the section modulus, shear stress in rectangular and I sections, and sizing a beam."
+        prerequisites: [structural-engineering/strength-of-materials/shear-and-moment-diagrams, structural-engineering/strength-of-materials/second-moment-of-area, continuum-mechanics/stress-and-constitutive-laws/beam-bending]
+      - id: structural-engineering/strength-of-materials/beam-deflections
+        title: "Beam deflections"
+        summary: "Deflection by integration, superposition and standard cases, and the limits set on a floor beam."
+        prerequisites: [structural-engineering/strength-of-materials/stresses-in-beams]
+      - id: structural-engineering/strength-of-materials/torsion-of-shafts
+        title: "Torsion of shafts"
+        summary: "Shear stress and twist of circular shafts, power transmission, and why thin open sections twist so easily."
+        prerequisites: [structural-engineering/strength-of-materials/axial-loading, continuum-mechanics/stress-and-constitutive-laws/elastic-moduli]
+      - id: structural-engineering/strength-of-materials/mohrs-circle
+        title: "Mohr's circle"
+        summary: "A graphical way to find normal and shear stresses on any plane, principal stresses and maximum shear."
+        prerequisites: [continuum-mechanics/stress-and-constitutive-laws/stress-tensor]
+      - id: structural-engineering/strength-of-materials/yield-criteria
+        title: "Yield criteria"
+        summary: "Tresca and von Mises: predicting yield under combined stresses from a simple tensile test."
+        prerequisites: [structural-engineering/strength-of-materials/mohrs-circle, materials-engineering/mechanical-behaviour/tensile-test]
+      - id: structural-engineering/strength-of-materials/thin-walled-pressure-vessels
+        title: "Thin-walled pressure vessels"
+        summary: "Hoop and longitudinal stress in cylinders and spheres, and how to choose the wall thickness."
+        prerequisites: [structural-engineering/strength-of-materials/mohrs-circle, fluid-dynamics/fluid-statics/pressure]
+      - id: structural-engineering/strength-of-materials/stress-concentrations
+        title: "Stress concentrations"
+        summary: "Why holes, notches and corners multiply the stress, stress concentration factors, and Saint-Venant's principle."
+        prerequisites: [structural-engineering/strength-of-materials/axial-loading]
+      - id: structural-engineering/strength-of-materials/column-buckling
+        title: "Buckling of columns"
+        summary: "The critical load of a slender column, effective length, slenderness ratio, and why real columns fail below Euler's value."
+        prerequisites: [structural-engineering/strength-of-materials/beam-deflections, differential-equations/ordinary-differential-equations/second-order-linear-odes]
+      - id: structural-engineering/strength-of-materials/energy-methods-for-structures
+        title: "Energy methods for structures"
+        summary: "Strain energy, Castigliano's theorem and the unit-load method for the deflection of beams and trusses."
+        prerequisites: [structural-engineering/strength-of-materials/beam-deflections, mechanics/lagrangian-mechanics/virtual-work-principle]
+
+  - id: structural-engineering/structural-analysis
+    title: "Structural analysis and design"
+    pages:
+      - id: structural-engineering/structural-analysis/structural-loads-and-safety
+        title: "Structural loads and safety"
+        summary: "Permanent, variable and accidental loads, characteristic values, partial safety factors and limit states."
+        prerequisites: [structural-engineering/strength-of-materials/axial-loading, probability-and-statistics/probability/gaussian-distribution]
+      - id: structural-engineering/structural-analysis/trusses
+        title: "Trusses"
+        summary: "Forces in pin-jointed bars by the methods of joints and sections, zero-force members and determinacy."
+        prerequisites: [mechanics/angular-momentum/static-equilibrium]
+      - id: structural-engineering/structural-analysis/statically-indeterminate-structures
+        title: "Statically indeterminate structures"
+        summary: "Structures with more supports than equilibrium can resolve, solved by adding compatibility of displacements."
+        prerequisites: [structural-engineering/strength-of-materials/beam-deflections, structural-engineering/structural-analysis/trusses]
+      - id: structural-engineering/structural-analysis/direct-stiffness-method
+        title: "Direct stiffness method"
+        summary: "Assembling member stiffness matrices into one linear system for all joint displacements, the basis of structural software."
+        prerequisites: [structural-engineering/structural-analysis/statically-indeterminate-structures, algebra/linear-algebra/linear-operators]
+      - id: structural-engineering/structural-analysis/cables-and-arches
+        title: "Cables and arches"
+        summary: "Shapes that carry load in pure tension or compression: parabola, catenary, horizontal thrust and the line of thrust."
+        prerequisites: [structural-engineering/strength-of-materials/shear-and-moment-diagrams]
+      - id: structural-engineering/structural-analysis/plastic-analysis-of-structures
+        title: "Plastic analysis of structures"
+        summary: "Plastic hinges, the shape factor and collapse mechanisms, and why a ductile structure carries more than first yield suggests."
+        prerequisites: [structural-engineering/strength-of-materials/stresses-in-beams, structural-engineering/structural-analysis/statically-indeterminate-structures, structural-engineering/strength-of-materials/yield-criteria]
+      - id: structural-engineering/structural-analysis/earthquake-response-of-structures
+        title: "Earthquake response of structures"
+        summary: "Structures as oscillators shaken at the base, response spectra, ductility and base isolation."
+        prerequisites: [mechanics/oscillations/driven-oscillator, structural-engineering/structural-analysis/structural-loads-and-safety]
+      - id: structural-engineering/structural-analysis/wind-effects-on-structures
+        title: "Wind effects on structures"
+        summary: "Wind pressure on buildings, gusts, vortex shedding, and what brought down the Tacoma Narrows bridge."
+        prerequisites: [structural-engineering/structural-analysis/structural-loads-and-safety, fluid-dynamics/viscous-fluids/lift-and-drag]
+      - id: structural-engineering/structural-analysis/reinforced-concrete-beams
+        title: "Reinforced concrete beams"
+        summary: "How steel carries the tension that concrete cannot, the moment capacity of a section, and why under-reinforced beams are safer."
+        prerequisites: [structural-engineering/strength-of-materials/stresses-in-beams, materials-engineering/ceramics-polymers-composites/concrete]
+      - id: structural-engineering/structural-analysis/prestressed-concrete
+        title: "Prestressed concrete"
+        summary: "Compressing concrete in advance with tendons so that service loads do not crack it, and the losses of prestress."
+        prerequisites: [structural-engineering/structural-analysis/reinforced-concrete-beams]
+      - id: structural-engineering/structural-analysis/bridges
+        title: "Bridges"
+        summary: "Beam, arch, truss, cable-stayed and suspension bridges, how each carries load, and the span each suits."
+        prerequisites: [structural-engineering/structural-analysis/cables-and-arches, structural-engineering/structural-analysis/trusses, structural-engineering/strength-of-materials/stresses-in-beams]
+
+  - id: structural-engineering/geotechnical-and-hydraulic-engineering
+    title: "Geotechnical and hydraulic engineering"
+    pages:
+      - id: structural-engineering/geotechnical-and-hydraulic-engineering/soil-phase-relations
+        title: "Soil classification and phase relations"
+        summary: "Grain size and plasticity, void ratio, water content, degree of saturation and unit weights."
+        prerequisites: [mechanics/newtonian-dynamics/weight]
+      - id: structural-engineering/geotechnical-and-hydraulic-engineering/effective-stress
+        title: "Effective stress in soils"
+        summary: "Terzaghi's principle that grains carry what water pressure does not, and why quicksand forms."
+        prerequisites: [structural-engineering/geotechnical-and-hydraulic-engineering/soil-phase-relations, fluid-dynamics/fluid-statics/hydrostatic-pressure]
+      - id: structural-engineering/geotechnical-and-hydraulic-engineering/seepage-through-soils
+        title: "Seepage through soils"
+        summary: "Darcy's law, permeability, flow nets, uplift and piping under a dam."
+        prerequisites: [structural-engineering/geotechnical-and-hydraulic-engineering/effective-stress, differential-equations/partial-differential-equations/laplace-and-poisson-equations]
+      - id: structural-engineering/geotechnical-and-hydraulic-engineering/consolidation-of-clay
+        title: "Consolidation of clay"
+        summary: "Slow settlement as water leaves loaded clay: compression index, Terzaghi's diffusion equation and settlement time."
+        prerequisites: [structural-engineering/geotechnical-and-hydraulic-engineering/effective-stress, structural-engineering/geotechnical-and-hydraulic-engineering/seepage-through-soils, differential-equations/partial-differential-equations/heat-equation]
+      - id: structural-engineering/geotechnical-and-hydraulic-engineering/soil-shear-strength
+        title: "Shear strength of soils"
+        summary: "Friction angle and cohesion in the Mohr-Coulomb criterion, and drained and undrained strength."
+        prerequisites: [structural-engineering/geotechnical-and-hydraulic-engineering/effective-stress, structural-engineering/strength-of-materials/mohrs-circle]
+      - id: structural-engineering/geotechnical-and-hydraulic-engineering/bearing-capacity-of-foundations
+        title: "Bearing capacity of foundations"
+        summary: "How soil fails under a footing, Terzaghi's bearing capacity factors, and when piles are needed."
+        prerequisites: [structural-engineering/geotechnical-and-hydraulic-engineering/soil-shear-strength]
+      - id: structural-engineering/geotechnical-and-hydraulic-engineering/earth-pressure-and-slope-stability
+        title: "Earth pressure and slope stability"
+        summary: "Active and passive pressure on retaining walls, and the factor of safety of a slope."
+        prerequisites: [structural-engineering/geotechnical-and-hydraulic-engineering/soil-shear-strength]
+      - id: structural-engineering/geotechnical-and-hydraulic-engineering/open-channel-flow
+        title: "Open-channel flow"
+        summary: "Manning's equation, specific energy, critical depth, the Froude number and the hydraulic jump."
+        prerequisites: [fluid-dynamics/ideal-fluids/bernoullis-principle, fluid-dynamics/ideal-fluids/continuity-equation]

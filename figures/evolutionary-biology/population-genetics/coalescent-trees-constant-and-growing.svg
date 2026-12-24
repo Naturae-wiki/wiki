@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="390" viewBox="0 0 660 390" font-family="Helvetica, Arial, sans-serif">
+<text x="180" y="24" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">Constant size</text>
+<line x1="57" y1="330" x2="57" y2="55" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="51" y1="330" x2="57" y2="330" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<text x="47" y="335" font-size="13" fill="#2b2724" text-anchor="end">0</text>
+<line x1="51" y1="250.5" x2="57" y2="250.5" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<text x="47" y="255.5" font-size="13" fill="#2b2724" text-anchor="end">0.5</text>
+<line x1="51" y1="171" x2="57" y2="171" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<text x="47" y="176" font-size="13" fill="#2b2724" text-anchor="end">1</text>
+<line x1="51" y1="91.5" x2="57" y2="91.5" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<text x="47" y="96.5" font-size="13" fill="#2b2724" text-anchor="end">1.5</text>
+<path d="M85,330L85,319.4L119,319.4L119,330" fill="none" stroke="#2F5D7C" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M187,330L187,303.5L221,303.5L221,330" fill="none" stroke="#2F5D7C" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M102,319.4L102,277L153,277L153,330" fill="none" stroke="#2F5D7C" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M204,303.5L204,224L255,224L255,330" fill="none" stroke="#2F5D7C" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M127.5,277L127.5,65L229.5,65L229.5,224" fill="none" stroke="#2F5D7C" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="85" cy="330" r="4" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="85" y="351" font-size="13" fill="#2b2724" text-anchor="middle">1</text>
+<circle cx="119" cy="330" r="4" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="119" y="351" font-size="13" fill="#2b2724" text-anchor="middle">2</text>
+<circle cx="153" cy="330" r="4" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="153" y="351" font-size="13" fill="#2b2724" text-anchor="middle">3</text>
+<circle cx="187" cy="330" r="4" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="187" y="351" font-size="13" fill="#2b2724" text-anchor="middle">4</text>
+<circle cx="221" cy="330" r="4" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="221" y="351" font-size="13" fill="#2b2724" text-anchor="middle">5</text>
+<circle cx="255" cy="330" r="4" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="255" y="351" font-size="13" fill="#2b2724" text-anchor="middle">6</text>
+<circle cx="178.5" cy="65" r="5" fill="#ffffff" stroke="#2F5D7C" stroke-width="2"/>
+<text x="178.5" y="53" font-size="13" fill="#2b2724" text-anchor="middle">common ancestor: 1.67</text>
+<text x="510" y="24" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">Exponential growth</text>
+<line x1="387" y1="330" x2="387" y2="55" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="381" y1="330" x2="387" y2="330" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<text x="377" y="335" font-size="13" fill="#2b2724" text-anchor="end">0</text>
+<line x1="381" y1="255.1" x2="387" y2="255.1" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<text x="377" y="260.1" font-size="13" fill="#2b2724" text-anchor="end">0.05</text>
+<line x1="381" y1="180.1" x2="387" y2="180.1" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<text x="377" y="185.1" font-size="13" fill="#2b2724" text-anchor="end">0.1</text>
+<line x1="381" y1="105.2" x2="387" y2="105.2" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<text x="377" y="110.2" font-size="13" fill="#2b2724" text-anchor="end">0.15</text>
+<path d="M415,330L415,266.5L449,266.5L449,330" fill="none" stroke="#8C3B2E" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M517,330L517,220.1L551,220.1L551,330" fill="none" stroke="#8C3B2E" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M432,266.5L432,177.4L483,177.4L483,330" fill="none" stroke="#8C3B2E" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M534,220.1L534,130.5L585,130.5L585,330" fill="none" stroke="#8C3B2E" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M457.5,177.4L457.5,65L559.5,65L559.5,130.5" fill="none" stroke="#8C3B2E" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="415" cy="330" r="4" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<text x="415" y="351" font-size="13" fill="#2b2724" text-anchor="middle">1</text>
+<circle cx="449" cy="330" r="4" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<text x="449" y="351" font-size="13" fill="#2b2724" text-anchor="middle">2</text>
+<circle cx="483" cy="330" r="4" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<text x="483" y="351" font-size="13" fill="#2b2724" text-anchor="middle">3</text>
+<circle cx="517" cy="330" r="4" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<text x="517" y="351" font-size="13" fill="#2b2724" text-anchor="middle">4</text>
+<circle cx="551" cy="330" r="4" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<text x="551" y="351" font-size="13" fill="#2b2724" text-anchor="middle">5</text>
+<circle cx="585" cy="330" r="4" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<text x="585" y="351" font-size="13" fill="#2b2724" text-anchor="middle">6</text>
+<circle cx="508.5" cy="65" r="5" fill="#ffffff" stroke="#8C3B2E" stroke-width="2"/>
+<text x="508.5" y="53" font-size="13" fill="#2b2724" text-anchor="middle">common ancestor: 0.18</text>
+<text x="330" y="378" font-size="13" fill="#2b2724" text-anchor="middle">sampled copies (present); vertical axes: time before present, in units of 2N generations</text>
+</svg>

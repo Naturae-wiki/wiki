@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 370" width="700" height="370" font-family="sans-serif">
+<path d="M110 300 L110 60" fill="none" stroke="#cfc9c0" stroke-width="1"/>
+<path d="M110 300 L410 300" fill="none" stroke="#cfc9c0" stroke-width="1"/>
+<path d="M210 300 L210 60" fill="none" stroke="#cfc9c0" stroke-width="1"/>
+<path d="M110 220 L410 220" fill="none" stroke="#cfc9c0" stroke-width="1"/>
+<path d="M310 300 L310 60" fill="none" stroke="#cfc9c0" stroke-width="1"/>
+<path d="M110 140 L410 140" fill="none" stroke="#cfc9c0" stroke-width="1"/>
+<path d="M410 300 L410 60" fill="none" stroke="#cfc9c0" stroke-width="1"/>
+<path d="M110 60 L410 60" fill="none" stroke="#cfc9c0" stroke-width="1"/>
+<path d="M450 110 L492 110" fill="none" stroke="#2F5D7C" stroke-width="3"/>
+<path d="M450 180 L492 180" fill="none" stroke="#8C3B2E" stroke-width="3" stroke-dasharray="7 4"/>
+<rect x="182" y="117.6" width="156" height="124.8" fill="#ecd9d4" stroke="#8C3B2E" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M410 60 L406.5 68.3 L413.5 68.3 Z" fill="#2F5D7C"/>
+<path d="M110 300 L210 300 L310 300 L410 300 L410 220 L410 140 L410 60" fill="none" stroke="#2F5D7C" stroke-width="3"/>
+<path d="M403 60 L399.5 68.3 L406.5 68.3 Z" fill="#8C3B2E"/>
+<path d="M110 293 L210 293 L210 220 L310 220 L403 220 L403 140 L403 60" fill="none" stroke="#8C3B2E" stroke-width="3" stroke-dasharray="7 4"/>
+<circle cx="110" cy="300" r="5" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="110" cy="220" r="5" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="110" cy="140" r="5" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="110" cy="60" r="5" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="210" cy="300" r="5" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="210" cy="220" r="5" fill="#8C3B2E" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="210" cy="140" r="5" fill="#8C3B2E" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="210" cy="60" r="5" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="310" cy="300" r="5" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="310" cy="220" r="5" fill="#8C3B2E" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="310" cy="140" r="5" fill="#8C3B2E" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="310" cy="60" r="5" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="410" cy="300" r="5" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="410" cy="220" r="5" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="410" cy="140" r="5" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="410" cy="60" r="5" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<text x="260" y="175.6" font-size="13" fill="#8C3B2E" text-anchor="middle">both have loaded,</text>
+<text x="260" y="193.6" font-size="13" fill="#8C3B2E" text-anchor="middle">neither has stored</text>
+<text x="160" y="324.6" font-size="13" fill="#2b2724" text-anchor="middle">load</text>
+<text x="96" y="264.6" font-size="13" fill="#2b2724" text-anchor="end">load</text>
+<text x="260" y="324.6" font-size="13" fill="#2b2724" text-anchor="middle">add</text>
+<text x="96" y="184.6" font-size="13" fill="#2b2724" text-anchor="end">add</text>
+<text x="360" y="324.6" font-size="13" fill="#2b2724" text-anchor="middle">store</text>
+<text x="96" y="104.5" font-size="13" fill="#2b2724" text-anchor="end">store</text>
+<text x="260" y="348.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">progress of thread A</text>
+<text x="50" y="40.9" font-size="14" fill="#2b2724" font-weight="bold">progress of thread B</text>
+<text x="504" y="105.9" font-size="14" fill="#2b2724">A, A, A, B, B, B</text>
+<text x="504" y="125.9" font-size="14" fill="#2F5D7C">5 becomes 7</text>
+<text x="504" y="175.9" font-size="14" fill="#2b2724">A, B, A, A, B, B</text>
+<text x="504" y="195.9" font-size="14" fill="#8C3B2E">5 becomes 6</text>
+</svg>

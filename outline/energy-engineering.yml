@@ -1,0 +1,130 @@
+area: energy-engineering
+title: "Thermal and energy engineering"
+sections:
+  - id: energy-engineering/engineering-heat-transfer
+    title: "Engineering heat transfer"
+    pages:
+      - id: energy-engineering/engineering-heat-transfer/thermal-resistance-networks
+        title: "Thermal resistance networks"
+        summary: "Walls, pipes and films as resistances in series and parallel, the overall heat transfer coefficient and critical insulation radius."
+        prerequisites: [thermodynamics/temperature-and-heat/thermal-conduction, thermodynamics/temperature-and-heat/convection]
+      - id: energy-engineering/engineering-heat-transfer/fins-and-heat-sinks
+        title: "Fins and heat sinks"
+        summary: "Extended surfaces that add area: temperature along a fin, fin efficiency, and cooling an electronic chip."
+        prerequisites: [energy-engineering/engineering-heat-transfer/thermal-resistance-networks, differential-equations/ordinary-differential-equations/second-order-linear-odes]
+      - id: energy-engineering/engineering-heat-transfer/transient-heat-conduction
+        title: "Transient heat conduction"
+        summary: "The Biot and Fourier numbers, lumped bodies that cool exponentially, and the semi-infinite solid."
+        prerequisites: [energy-engineering/engineering-heat-transfer/thermal-resistance-networks, differential-equations/partial-differential-equations/heat-equation]
+      - id: energy-engineering/engineering-heat-transfer/forced-convection-correlations
+        title: "Forced convection correlations"
+        summary: "Nusselt, Reynolds and Prandtl numbers, and the correlations that give heat transfer in pipes and over plates."
+        prerequisites: [thermodynamics/temperature-and-heat/convection, fluid-dynamics/viscous-fluids/boundary-layer]
+      - id: energy-engineering/engineering-heat-transfer/radiation-between-surfaces
+        title: "Radiation exchange between surfaces"
+        summary: "View factors, grey surfaces as resistances, and radiation shields."
+        prerequisites: [thermodynamics/temperature-and-heat/thermal-radiation, energy-engineering/engineering-heat-transfer/thermal-resistance-networks]
+      - id: energy-engineering/engineering-heat-transfer/boiling-and-condensation
+        title: "Boiling and condensation"
+        summary: "The boiling curve, critical heat flux, film condensation, and the heat pipe that uses both."
+        prerequisites: [thermodynamics/temperature-and-heat/latent-heat, energy-engineering/engineering-heat-transfer/forced-convection-correlations]
+      - id: energy-engineering/engineering-heat-transfer/heat-exchangers
+        title: "Heat exchangers"
+        summary: "Parallel and counter flow, the log mean temperature difference, and the effectiveness-NTU method."
+        prerequisites: [energy-engineering/engineering-heat-transfer/thermal-resistance-networks, energy-engineering/engineering-heat-transfer/forced-convection-correlations]
+
+  - id: energy-engineering/fluid-machinery
+    title: "Flow in pipes and fluid machinery"
+    pages:
+      - id: energy-engineering/fluid-machinery/pressure-losses-in-pipes
+        title: "Pressure losses in pipes"
+        summary: "The Darcy-Weisbach equation, friction factor and Moody chart, fittings, and pipes in series and parallel."
+        prerequisites: [fluid-dynamics/viscous-fluids/reynolds-number, fluid-dynamics/viscous-fluids/poiseuille-and-couette-flow, fluid-dynamics/ideal-fluids/bernoullis-principle]
+      - id: energy-engineering/fluid-machinery/flow-measurement
+        title: "Flow measurement"
+        summary: "Venturi, orifice and Pitot tubes, turbine, ultrasonic and electromagnetic meters, and their errors."
+        prerequisites: [fluid-dynamics/ideal-fluids/bernoullis-principle, energy-engineering/fluid-machinery/pressure-losses-in-pipes]
+      - id: energy-engineering/fluid-machinery/euler-turbomachine-equation
+        title: "Euler turbomachine equation"
+        summary: "The work exchanged between a rotor and a fluid from the change of angular momentum, with velocity triangles."
+        prerequisites: [mechanics/angular-momentum/angular-momentum-theorem, fluid-dynamics/ideal-fluids/continuity-equation]
+      - id: energy-engineering/fluid-machinery/pumps-and-cavitation
+        title: "Pumps and cavitation"
+        summary: "Pump and system curves, efficiency, affinity laws, and the suction head needed to avoid cavitation."
+        prerequisites: [energy-engineering/fluid-machinery/euler-turbomachine-equation, energy-engineering/fluid-machinery/pressure-losses-in-pipes]
+      - id: energy-engineering/fluid-machinery/hydraulic-turbines
+        title: "Hydraulic turbines"
+        summary: "Pelton, Francis and Kaplan turbines, specific speed, and the power of a hydroelectric plant."
+        prerequisites: [energy-engineering/fluid-machinery/euler-turbomachine-equation, energy-engineering/fluid-machinery/pumps-and-cavitation]
+
+  - id: energy-engineering/thermal-power-and-refrigeration
+    title: "Thermal power and refrigeration"
+    pages:
+      - id: energy-engineering/thermal-power-and-refrigeration/steam-properties
+        title: "Properties of steam"
+        summary: "Saturated and superheated steam, quality, steam tables, and the enthalpy-entropy diagram."
+        prerequisites: [thermodynamics/thermodynamic-phase-transitions/phase-diagrams, thermodynamics/thermodynamic-potentials/enthalpy]
+      - id: energy-engineering/thermal-power-and-refrigeration/rankine-cycle
+        title: "Rankine cycle"
+        summary: "The steam power cycle: pump, boiler, turbine and condenser, with reheat and feedwater heating to raise efficiency."
+        prerequisites: [energy-engineering/thermal-power-and-refrigeration/steam-properties, thermodynamics/second-law/heat-engines]
+      - id: energy-engineering/thermal-power-and-refrigeration/gas-turbines-and-combined-cycles
+        title: "Gas turbines and combined cycles"
+        summary: "Real Brayton cycles with component losses, the best pressure ratio, regeneration, and heat recovery in a steam cycle."
+        prerequisites: [thermodynamics/second-law/stirling-and-brayton-cycles, energy-engineering/thermal-power-and-refrigeration/rankine-cycle]
+      - id: energy-engineering/thermal-power-and-refrigeration/combustion
+        title: "Combustion"
+        summary: "Air-fuel ratio, heating values, adiabatic flame temperature, flammability limits and pollutant formation."
+        prerequisites: [thermodynamics/thermodynamic-potentials/enthalpy, general-chemistry/chemical-reactions/stoichiometry]
+      - id: energy-engineering/thermal-power-and-refrigeration/internal-combustion-engines
+        title: "Internal combustion engines"
+        summary: "Four-stroke spark and compression ignition engines: mean effective pressure, efficiencies, knock and turbocharging."
+        prerequisites: [energy-engineering/thermal-power-and-refrigeration/combustion, thermodynamics/second-law/otto-cycle, thermodynamics/second-law/diesel-cycle]
+      - id: energy-engineering/thermal-power-and-refrigeration/vapour-compression-refrigeration
+        title: "Vapour-compression refrigeration"
+        summary: "The cycle of refrigerators and heat pumps on a pressure-enthalpy diagram, real performance and refrigerants."
+        prerequisites: [thermodynamics/second-law/refrigerators-and-heat-pumps, energy-engineering/thermal-power-and-refrigeration/steam-properties]
+      - id: energy-engineering/thermal-power-and-refrigeration/psychrometrics
+        title: "Psychrometrics and air conditioning"
+        summary: "Moist air: humidity ratio, relative humidity, dew point and wet bulb, and the loads of cooling and drying air."
+        prerequisites: [energy-engineering/thermal-power-and-refrigeration/steam-properties, general-chemistry/chemical-reactions/gas-stoichiometry]
+      - id: energy-engineering/thermal-power-and-refrigeration/nuclear-power-plants
+        title: "Nuclear power plants"
+        summary: "From fission heat to electricity: pressurised and boiling water reactors, control, decay heat and safety systems."
+        prerequisites: [nuclear-physics/nuclear-reactions/nuclear-reactors, energy-engineering/thermal-power-and-refrigeration/rankine-cycle]
+
+  - id: energy-engineering/renewable-energy-and-storage
+    title: "Renewable energy and storage"
+    pages:
+      - id: energy-engineering/renewable-energy-and-storage/photovoltaic-systems
+        title: "Photovoltaic systems"
+        summary: "Solar cell current-voltage curve, modules, effects of light and temperature, maximum power tracking and yearly yield."
+        prerequisites: [condensed-matter-physics/semiconductors/semiconductor-devices, energy-engineering/renewable-energy-and-storage/solar-radiation-on-surfaces]
+      - id: energy-engineering/renewable-energy-and-storage/solar-radiation-on-surfaces
+        title: "Solar radiation on surfaces"
+        summary: "Position of the Sun, direct and diffuse radiation, air mass, and the best tilt of a panel."
+        prerequisites: [thermodynamics/temperature-and-heat/thermal-radiation]
+      - id: energy-engineering/renewable-energy-and-storage/solar-thermal-energy
+        title: "Solar thermal energy"
+        summary: "Flat-plate collectors and their efficiency line, and concentrating plants with their optimal temperature."
+        prerequisites: [energy-engineering/renewable-energy-and-storage/solar-radiation-on-surfaces, energy-engineering/engineering-heat-transfer/thermal-resistance-networks]
+      - id: energy-engineering/renewable-energy-and-storage/wind-turbines
+        title: "Wind turbines"
+        summary: "The Betz limit, power curve, tip-speed ratio, wind statistics and capacity factor."
+        prerequisites: [fluid-dynamics/ideal-fluids/bernoullis-principle, aerospace-engineering/aerodynamics/airfoils]
+      - id: energy-engineering/renewable-energy-and-storage/energy-storage
+        title: "Energy storage"
+        summary: "Pumped hydro, batteries, flywheels, compressed air and heat compared by energy, power, efficiency and duration."
+        prerequisites: [mechanics/work-and-energy/power, thermodynamics/second-law/heat-engines]
+      - id: energy-engineering/renewable-energy-and-storage/battery-packs
+        title: "Lithium-ion battery packs"
+        summary: "Cells in series and parallel, state of charge, internal resistance, balancing, ageing and thermal runaway."
+        prerequisites: [physical-chemistry/electrochemistry/batteries, electromagnetism/circuits/kirchhoffs-laws]
+      - id: energy-engineering/renewable-energy-and-storage/hydrogen-energy
+        title: "Hydrogen as an energy carrier"
+        summary: "Making hydrogen by electrolysis or from gas, compressing and storing it, and the efficiency of the round trip."
+        prerequisites: [physical-chemistry/electrochemistry/electrolysis, physical-chemistry/electrochemistry/fuel-cells]
+      - id: energy-engineering/renewable-energy-and-storage/levelised-cost-of-energy
+        title: "Levelised cost of energy"
+        summary: "Comparing power plants by discounted cost per unit of energy, and what this single number leaves out."
+        prerequisites: [energy-engineering/renewable-energy-and-storage/energy-storage]

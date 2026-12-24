@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" width="640" height="380" font-family="sans-serif">
+<path d="M80 50 L80 320 L510 320" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M80 320 L80 325" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M166 320 L166 325" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M252 320 L252 325" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M338 320 L338 325" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M424 320 L424 325" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M510 320 L510 325" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M75 320 L80 320" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M75 275 L80 275" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M75 230 L80 230" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M75 185 L80 185" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M75 140 L80 140" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M75 95 L80 95" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M75 50 L80 50" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M80 230 L510 72.5" fill="none" stroke="#2F5D7C" stroke-width="2.5"/>
+<path d="M80 275 L510 95" fill="none" stroke="#8C3B2E" stroke-width="2.5" stroke-dasharray="7 4"/>
+<path d="M295 320 L295 50" fill="none" stroke="#8a837c" stroke-width="1.2" stroke-dasharray="3 4"/>
+<circle cx="166" cy="198.5" r="6" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="424" cy="131" r="6" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<text x="80" y="339.2" font-size="12" fill="#2b2724" text-anchor="middle">0%</text>
+<text x="166" y="339.2" font-size="12" fill="#2b2724" text-anchor="middle">20%</text>
+<text x="252" y="339.2" font-size="12" fill="#2b2724" text-anchor="middle">40%</text>
+<text x="338" y="339.2" font-size="12" fill="#2b2724" text-anchor="middle">60%</text>
+<text x="424" y="339.2" font-size="12" fill="#2b2724" text-anchor="middle">80%</text>
+<text x="510" y="339.2" font-size="12" fill="#2b2724" text-anchor="middle">100%</text>
+<text x="71" y="324.2" font-size="12" fill="#2b2724" text-anchor="end">40%</text>
+<text x="71" y="279.2" font-size="12" fill="#2b2724" text-anchor="end">50%</text>
+<text x="71" y="234.2" font-size="12" fill="#2b2724" text-anchor="end">60%</text>
+<text x="71" y="189.2" font-size="12" fill="#2b2724" text-anchor="end">70%</text>
+<text x="71" y="144.2" font-size="12" fill="#2b2724" text-anchor="end">80%</text>
+<text x="71" y="99.2" font-size="12" fill="#2b2724" text-anchor="end">90%</text>
+<text x="71" y="54.2" font-size="12" fill="#2b2724" text-anchor="end">100%</text>
+<text x="295" y="358.6" font-size="13" fill="#2b2724" text-anchor="middle">share of mild cases in the group</text>
+<text x="80" y="40.5" font-size="13" fill="#2b2724">recovery rate</text>
+<text x="150" y="165.4" font-size="14" fill="#2F5D7C" text-anchor="middle" font-weight="bold">all treated: 67%</text>
+<text x="520" y="77.4" font-size="14" fill="#2F5D7C">treated</text>
+<text x="430" y="161.9" font-size="14" fill="#8C3B2E" font-weight="bold">all untreated: 82%</text>
+<text x="520" y="99.9" font-size="14" fill="#8C3B2E">untreated</text>
+<text x="303" y="311.1" font-size="13" fill="#2b2724">same mix for both</text>
+</svg>

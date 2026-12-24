@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" font-family="sans-serif">
+<path d="M110 146 L754 146" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M110 146 L110 151" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M179 146 L179 151" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M248 146 L248 151" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M317 146 L317 151" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M386 146 L386 151" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M455 146 L455 151" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M524 146 L524 151" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M593 146 L593 151" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M662 146 L662 151" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M731 146 L731 151" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M110 332 L754 332" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M110 332 L110 337" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M179 332 L179 337" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M248 332 L248 337" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M317 332 L317 337" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M386 332 L386 337" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M455 332 L455 337" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M524 332 L524 337" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M593 332 L593 337" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M662 332 L662 337" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M731 332 L731 337" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="110" y="38" width="23" height="24" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="133" y="42" width="230" height="16" fill="none" stroke="#8a837c" stroke-width="1.5" stroke-dasharray="4 4"/>
+<rect x="363" y="38" width="23" height="24" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="386" y="72" width="23" height="24" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="409" y="76" width="92" height="16" fill="none" stroke="#8a837c" stroke-width="1.5" stroke-dasharray="4 4"/>
+<rect x="501" y="72" width="23" height="24" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="524" y="106" width="23" height="24" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="547" y="110" width="161" height="16" fill="none" stroke="#8a837c" stroke-width="1.5" stroke-dasharray="4 4"/>
+<rect x="708" y="106" width="23" height="24" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="110" y="224" width="23" height="24" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="133" y="228" width="230" height="16" fill="none" stroke="#8a837c" stroke-width="1.5" stroke-dasharray="4 4"/>
+<rect x="363" y="224" width="23" height="24" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="133" y="258" width="23" height="24" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="156" y="262" width="92" height="16" fill="none" stroke="#8a837c" stroke-width="1.5" stroke-dasharray="4 4"/>
+<rect x="248" y="258" width="23" height="24" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="156" y="292" width="23" height="24" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="179" y="296" width="161" height="16" fill="none" stroke="#8a837c" stroke-width="1.5" stroke-dasharray="4 4"/>
+<rect x="340" y="292" width="23" height="24" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<text x="16" y="22.9" font-size="14" fill="#2b2724" font-weight="bold">Blocking calls, one thread</text>
+<text x="16" y="54.9" font-size="14" fill="#2b2724">request 1</text>
+<text x="16" y="88.9" font-size="14" fill="#2b2724">request 2</text>
+<text x="16" y="122.9" font-size="14" fill="#2b2724">request 3</text>
+<text x="110" y="166.2" font-size="12" fill="#2b2724" text-anchor="middle">0</text>
+<text x="179" y="166.2" font-size="12" fill="#2b2724" text-anchor="middle">3</text>
+<text x="248" y="166.2" font-size="12" fill="#2b2724" text-anchor="middle">6</text>
+<text x="317" y="166.2" font-size="12" fill="#2b2724" text-anchor="middle">9</text>
+<text x="386" y="166.2" font-size="12" fill="#2b2724" text-anchor="middle">12</text>
+<text x="455" y="166.2" font-size="12" fill="#2b2724" text-anchor="middle">15</text>
+<text x="524" y="166.2" font-size="12" fill="#2b2724" text-anchor="middle">18</text>
+<text x="593" y="166.2" font-size="12" fill="#2b2724" text-anchor="middle">21</text>
+<text x="662" y="166.2" font-size="12" fill="#2b2724" text-anchor="middle">24</text>
+<text x="731" y="166.2" font-size="12" fill="#2b2724" text-anchor="middle">27</text>
+<text x="754" y="138.2" font-size="12" fill="#2b2724" text-anchor="end">ms</text>
+<text x="16" y="208.9" font-size="14" fill="#2b2724" font-weight="bold">Event loop, one thread</text>
+<text x="16" y="240.9" font-size="14" fill="#2b2724">request 1</text>
+<text x="16" y="274.9" font-size="14" fill="#2b2724">request 2</text>
+<text x="16" y="308.9" font-size="14" fill="#2b2724">request 3</text>
+<text x="110" y="352.2" font-size="12" fill="#2b2724" text-anchor="middle">0</text>
+<text x="179" y="352.2" font-size="12" fill="#2b2724" text-anchor="middle">3</text>
+<text x="248" y="352.2" font-size="12" fill="#2b2724" text-anchor="middle">6</text>
+<text x="317" y="352.2" font-size="12" fill="#2b2724" text-anchor="middle">9</text>
+<text x="386" y="352.2" font-size="12" fill="#2b2724" text-anchor="middle">12</text>
+<text x="455" y="352.2" font-size="12" fill="#2b2724" text-anchor="middle">15</text>
+<text x="524" y="352.2" font-size="12" fill="#2b2724" text-anchor="middle">18</text>
+<text x="593" y="352.2" font-size="12" fill="#2b2724" text-anchor="middle">21</text>
+<text x="662" y="352.2" font-size="12" fill="#2b2724" text-anchor="middle">24</text>
+<text x="731" y="352.2" font-size="12" fill="#2b2724" text-anchor="middle">27</text>
+<text x="754" y="324.2" font-size="12" fill="#2b2724" text-anchor="end">ms</text>
+</svg>

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="340" viewBox="0 0 660 340" font-family="Helvetica, Arial, sans-serif">
+<text x="179.5" y="22" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">Charge of the atmosphere</text>
+<line x1="62" y1="280" x2="303" y2="280" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="62" y1="280" x2="62" y2="49" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="57" y1="280" x2="62" y2="280" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="54" y="285" font-size="13" fill="#2b2724" text-anchor="end">0</text>
+<line x1="57" y1="223.8" x2="62" y2="223.8" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="54" y="228.8" font-size="13" fill="#2b2724" text-anchor="end">0.1</text>
+<line x1="57" y1="167.5" x2="62" y2="167.5" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="54" y="172.5" font-size="13" fill="#2b2724" text-anchor="end">0.2</text>
+<line x1="57" y1="111.2" x2="62" y2="111.2" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="54" y="116.2" font-size="13" fill="#2b2724" text-anchor="end">0.3</text>
+<line x1="57" y1="55" x2="62" y2="55" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="54" y="60" font-size="13" fill="#2b2724" text-anchor="end">0.4</text>
+<line x1="62" y1="280" x2="62" y2="285" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="62" y="300" font-size="13" fill="#2b2724" text-anchor="middle">0</text>
+<line x1="101.2" y1="280" x2="101.2" y2="285" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="101.2" y="300" font-size="13" fill="#2b2724" text-anchor="middle">2</text>
+<line x1="140.3" y1="280" x2="140.3" y2="285" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="140.3" y="300" font-size="13" fill="#2b2724" text-anchor="middle">4</text>
+<line x1="179.5" y1="280" x2="179.5" y2="285" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="179.5" y="300" font-size="13" fill="#2b2724" text-anchor="middle">6</text>
+<line x1="218.7" y1="280" x2="218.7" y2="285" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="218.7" y="300" font-size="13" fill="#2b2724" text-anchor="middle">8</text>
+<line x1="257.8" y1="280" x2="257.8" y2="285" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="257.8" y="300" font-size="13" fill="#2b2724" text-anchor="middle">10</text>
+<line x1="297" y1="280" x2="297" y2="285" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="297" y="300" font-size="13" fill="#2b2724" text-anchor="middle">12</text>
+<text x="179.5" y="323" font-size="13" fill="#2b2724" text-anchor="middle">distance from the ion, r / nm</text>
+<text transform="translate(20 168) rotate(-90)" font-size="13" text-anchor="middle" fill="#2b2724">fraction of charge per nm</text>
+<path d="M62,280L62.4,267.8L63.1,246.8L64.1,222L65.2,195.9L66.5,170.2L67.9,146L69.4,124.4L71.1,105.8L72.8,90.7L74.7,79L76.6,71L78.7,66.3L80.8,64.8L83,66.1L85.3,70L87.7,76L90.1,83.8L92.6,93L95.2,103.2L97.9,114.2L100.6,125.7L103.4,137.3L106.3,148.9L109.2,160.3L112.2,171.4L115.2,182L118.3,192L121.5,201.4L124.7,210.2L127.9,218.2L131.3,225.6L134.6,232.3L138.1,238.4L141.5,243.8L145.1,248.7L148.7,253L152.3,256.8L156,260.2L159.7,263.1L163.5,265.6L167.3,267.8L171.2,269.7L175.1,271.4L179.1,272.8L183.1,273.9L187.2,275L191.3,275.8L195.4,276.5L199.6,277.1L203.9,277.6L208.1,278.1L212.5,278.4L216.8,278.7L221.2,278.9L225.7,279.1L230.2,279.3L234.7,279.4L239.2,279.6L243.8,279.6L248.5,279.7L253.2,279.8L257.9,279.8L262.6,279.9L267.4,279.9L272.3,279.9L277.1,279.9L282.1,279.9L287,280L292,280L297,280" fill="none" stroke="#8C3B2E" stroke-width="2.6" stroke-linejoin="round"/>
+<line x1="80.8" y1="64.8" x2="80.8" y2="280" stroke="#8C3B2E" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3"/>
+<path d="M62,280L62.4,278.8L63.1,276.5L64.1,273.7L65.2,270.5L66.5,267.1L67.9,263.4L69.4,259.6L71.1,255.8L72.8,251.9L74.7,248.1L76.6,244.4L78.7,240.8L80.8,237.4L83,234.1L85.3,231L87.7,228.2L90.1,225.5L92.6,223.1L95.2,220.9L97.9,219L100.6,217.3L103.4,215.8L106.3,214.6L109.2,213.6L112.2,212.9L115.2,212.4L118.3,212L121.5,211.9L124.7,212L127.9,212.3L131.3,212.8L134.6,213.4L138.1,214.1L141.5,215L145.1,216L148.7,217.2L152.3,218.4L156,219.8L159.7,221.2L163.5,222.7L167.3,224.2L171.2,225.8L175.1,227.4L179.1,229.1L183.1,230.8L187.2,232.5L191.3,234.2L195.4,235.9L199.6,237.6L203.9,239.3L208.1,241L212.5,242.6L216.8,244.3L221.2,245.9L225.7,247.5L230.2,249L234.7,250.5L239.2,251.9L243.8,253.3L248.5,254.7L253.2,256L257.9,257.3L262.6,258.6L267.4,259.7L272.3,260.9L277.1,262L282.1,263L287,264L292,265L297,265.9" fill="none" stroke="#2F5D7C" stroke-width="2.6" stroke-linejoin="round" stroke-dasharray="9 4"/>
+<line x1="121.5" y1="211.9" x2="121.5" y2="280" stroke="#2F5D7C" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3"/>
+<text x="105.1" y="94.4" font-size="14" fill="#8C3B2E" text-anchor="start">0.1 mol/L</text>
+<text x="105.1" y="114.1" font-size="13" fill="#8C3B2E" text-anchor="start">1/κ = 0.96 nm</text>
+<text x="152.1" y="183.2" font-size="14" fill="#2F5D7C" text-anchor="start">0.01 mol/L</text>
+<text x="152.1" y="202.4" font-size="13" fill="#2F5D7C" text-anchor="start">1/κ = 3.0 nm</text>
+<text x="515.5" y="22" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">Sodium chloride at 25 °C</text>
+<line x1="408" y1="280" x2="629" y2="280" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="408" y1="280" x2="408" y2="49" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="403" y1="55" x2="408" y2="55" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="400" y="60" font-size="13" fill="#2b2724" text-anchor="end">0</text>
+<line x1="403" y1="108.6" x2="408" y2="108.6" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="400" y="113.6" font-size="13" fill="#2b2724" text-anchor="end">−0.05</text>
+<line x1="403" y1="162.1" x2="408" y2="162.1" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="400" y="167.1" font-size="13" fill="#2b2724" text-anchor="end">−0.1</text>
+<line x1="403" y1="215.7" x2="408" y2="215.7" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="400" y="220.7" font-size="13" fill="#2b2724" text-anchor="end">−0.15</text>
+<line x1="403" y1="269.3" x2="408" y2="269.3" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="400" y="274.3" font-size="13" fill="#2b2724" text-anchor="end">−0.2</text>
+<line x1="408" y1="280" x2="408" y2="285" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="408" y="300" font-size="13" fill="#2b2724" text-anchor="middle">0</text>
+<line x1="461.8" y1="280" x2="461.8" y2="285" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="461.8" y="300" font-size="13" fill="#2b2724" text-anchor="middle">0.1</text>
+<line x1="515.5" y1="280" x2="515.5" y2="285" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="515.5" y="300" font-size="13" fill="#2b2724" text-anchor="middle">0.2</text>
+<line x1="569.2" y1="280" x2="569.2" y2="285" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="569.2" y="300" font-size="13" fill="#2b2724" text-anchor="middle">0.3</text>
+<line x1="623" y1="280" x2="623" y2="285" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="623" y="300" font-size="13" fill="#2b2724" text-anchor="middle">0.4</text>
+<text x="515.5" y="323" font-size="13" fill="#2b2724" text-anchor="middle">√I / (mol/L)<tspan font-size="9.4" dy="-4.9">1/2</tspan><tspan font-size="0.1" dy="4.9">​</tspan></text>
+<text x="338" y="170" font-size="13" fill="#2b2724" text-anchor="middle">log<tspan font-size="9.4" dy="3.6">10</tspan><tspan font-size="0.1" dy="-3.6">​</tspan> γ<tspan font-size="9.4" dy="3.6">±</tspan><tspan font-size="0.1" dy="-3.6">​</tspan></text>
+<path d="M408,55L623,273.6" fill="none" stroke="#8C3B2E" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="9 4"/>
+<path d="M408,55L412.3,59.3L416.6,63.6L420.9,67.7L425.2,71.8L429.5,75.8L433.8,79.7L438.1,83.5L442.4,87.3L446.7,90.9L451,94.6L455.3,98.1L459.6,101.6L463.9,105L468.2,108.3L472.5,111.6L476.8,114.9L481.1,118L485.4,121.2L489.7,124.2L494,127.2L498.3,130.2L502.6,133.1L506.9,135.9L511.2,138.8L515.5,141.5L519.8,144.2L524.1,146.9L528.4,149.5L532.7,152.1L537,154.7L541.3,157.2L545.6,159.6L549.9,162.1L554.2,164.5L558.5,166.8L562.8,169.1L567.1,171.4L571.4,173.7L575.7,175.9L580,178.1L584.3,180.2L588.6,182.3L592.9,184.4L597.2,186.5L601.5,188.5L605.8,190.5L610.1,192.5L614.4,194.4L618.7,196.3L623,198.2" fill="none" stroke="#B07A2A" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="2 4"/>
+<path d="M408,55L412.3,59.3L416.6,63.5L420.9,67.7L425.2,71.7L429.5,75.6L433.8,79.5L438.1,83.3L442.4,87L446.7,90.6L451,94.1L455.3,97.6L459.6,100.9L463.9,104.2L468.2,107.5L472.5,110.7L476.8,113.8L481.1,116.8L485.4,119.8L489.7,122.7L494,125.6L498.3,128.4L502.6,131.1L506.9,133.8L511.2,136.5L515.5,139.1L519.8,141.6L524.1,144.1L528.4,146.5L532.7,148.9L537,151.2L541.3,153.5L545.6,155.8L549.9,158L554.2,160.2L558.5,162.3L562.8,164.4L567.1,166.4L571.4,168.5L575.7,170.4L580,172.4L584.3,174.3L588.6,176.1L592.9,177.9L597.2,179.7L601.5,181.5L605.8,183.2L610.1,184.9L614.4,186.6L618.7,188.2L623,189.8" fill="none" stroke="#2F5D7C" stroke-width="2.6" stroke-linejoin="round"/>
+<text x="499.4" y="207.1" font-size="14" fill="#8C3B2E" text-anchor="end">limiting law</text>
+<text x="553.1" y="134.3" font-size="14" fill="#2F5D7C" text-anchor="start">measured</text>
+<text x="575.7" y="213.6" font-size="14" fill="#B07A2A" text-anchor="start">extended</text>
+</svg>

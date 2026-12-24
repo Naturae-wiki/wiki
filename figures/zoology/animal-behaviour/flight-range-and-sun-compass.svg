@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="350" viewBox="0 0 660 350" font-family="Helvetica, Arial, sans-serif">
+<text x="195" y="24" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">Range without refuelling</text>
+<line x1="65" y1="285" x2="325" y2="285" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="65" y1="285" x2="65" y2="50" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="65" y="303" font-size="13" fill="#2b2724" text-anchor="middle">0</text>
+<text x="151.7" y="303" font-size="13" fill="#2b2724" text-anchor="middle">0.2</text>
+<text x="238.3" y="303" font-size="13" fill="#2b2724" text-anchor="middle">0.4</text>
+<text x="325" y="303" font-size="13" fill="#2b2724" text-anchor="middle">0.6</text>
+<text x="57" y="289" font-size="13" fill="#2b2724" text-anchor="end">0</text>
+<text x="57" y="242" font-size="13" fill="#2b2724" text-anchor="end">2</text>
+<text x="57" y="195" font-size="13" fill="#2b2724" text-anchor="end">4</text>
+<text x="57" y="148" font-size="13" fill="#2b2724" text-anchor="end">6</text>
+<text x="57" y="101" font-size="13" fill="#2b2724" text-anchor="end">8</text>
+<text x="57" y="54" font-size="13" fill="#2b2724" text-anchor="end">10</text>
+<text x="195" y="325" font-size="13" fill="#2b2724" text-anchor="middle">fat as a fraction of take-off mass</text>
+<text x="25" y="40" font-size="13" fill="#2b2724" text-anchor="start">thousand km</text>
+<path d="M65,285L325,130.3" fill="none" stroke="#B07A2A" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<path d="M65,285L69.3,282.4L73.7,279.8L78,277.1L82.3,274.5L86.7,271.8L91,269L95.3,266.3L99.7,263.5L104,260.7L108.3,257.8L112.7,255L117,252L121.3,249.1L125.7,246.1L130,243.1L134.3,240L138.7,237L143,233.8L147.3,230.7L151.7,227.5L156,224.2L160.3,220.9L164.7,217.6L169,214.2L173.3,210.8L177.7,207.4L182,203.9L186.3,200.3L190.7,196.7L195,193L199.3,189.3L203.7,185.6L208,181.7L212.3,177.9L216.7,173.9L221,169.9L225.3,165.9L229.7,161.7L234,157.5L238.3,153.3L242.7,148.9L247,144.5L251.3,140.1L255.7,135.5L260,130.8L264.3,126.1L268.7,121.3L273,116.4L277.3,111.4L281.7,106.3L286,101.1L290.3,95.7L294.7,90.3L299,84.8L303.3,79.1L307.7,73.3L312,67.4L316.3,61.3L320.7,55.1" fill="none" stroke="#2F5D7C" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="238.3" cy="153.3" r="4.5" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<text x="228.3" y="147.3" font-size="13" fill="#2b2724" text-anchor="end">example</text>
+<text x="325" y="240.3" font-size="13" fill="#B07A2A" text-anchor="end">if weight stayed constant</text>
+<text x="510" y="24" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">Sun compass at true noon</text>
+<text x="430" y="52" font-size="13" fill="#2b2724" text-anchor="middle">clock right</text>
+<circle cx="430" cy="165" r="55" fill="none" stroke="#b8b0a3" stroke-width="1.5"/>
+<text x="430" y="101" font-size="13" fill="#2b2724" text-anchor="middle">N</text>
+<text x="495" y="170" font-size="13" fill="#2b2724" text-anchor="middle">E</text>
+<text x="365" y="170" font-size="13" fill="#2b2724" text-anchor="middle">W</text>
+<circle cx="430" cy="262" r="10" fill="#f0d9a8" stroke="#B07A2A" stroke-width="1.5"/>
+<text x="446" y="267" font-size="13" fill="#B07A2A" text-anchor="start">Sun</text>
+<text x="444" y="236" font-size="13" fill="#2b2724" text-anchor="middle">S</text>
+<line x1="430" y1="224" x2="430" y2="249" stroke="#B07A2A" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="3 4"/>
+<text x="430" y="310" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">flies south</text>
+<text x="585" y="52" font-size="13" fill="#2b2724" text-anchor="middle">clock 6 h slow</text>
+<circle cx="585" cy="165" r="55" fill="none" stroke="#b8b0a3" stroke-width="1.5"/>
+<text x="585" y="101" font-size="13" fill="#2b2724" text-anchor="middle">N</text>
+<text x="650" y="170" font-size="13" fill="#2b2724" text-anchor="middle">E</text>
+<text x="520" y="170" font-size="13" fill="#2b2724" text-anchor="middle">W</text>
+<circle cx="585" cy="262" r="10" fill="#f0d9a8" stroke="#B07A2A" stroke-width="1.5"/>
+<text x="601" y="267" font-size="13" fill="#B07A2A" text-anchor="start">Sun</text>
+<text x="599" y="236" font-size="13" fill="#2b2724" text-anchor="middle">S</text>
+<line x1="585" y1="224" x2="585" y2="249" stroke="#B07A2A" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="3 4"/>
+<text x="585" y="310" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">flies west</text>
+<line x1="430" y1="165" x2="430" y2="212" stroke="#2F5D7C" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="430,218 433.6,210 426.4,210" fill="#2F5D7C"/>
+<line x1="585" y1="165" x2="538" y2="165" stroke="#8C3B2E" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="532,165 540,168.6 540,161.4" fill="#8C3B2E"/>
+</svg>

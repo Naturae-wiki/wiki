@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 540" width="680" height="540" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724" stroke-linejoin="round">
+<rect width="680" height="540" fill="white"/>
+<text x="20" y="24" font-weight="bold" font-size="13">The same 10 extra cases among 100 000 users in a year</text>
+<text x="20" y="50" font-weight="bold" font-size="13">Rare event: 1 expected</text>
+<rect x="30" y="86" width="51" height="40" rx="0" fill="#e8eef3" stroke="#2F5D7C" stroke-width="1.2"/>
+<path d="M47 80V126" fill="none" stroke="#2F5D7C" stroke-width="2.4"/>
+<path d="M216 80V126" fill="none" stroke="#8C3B2E" stroke-width="2.4" stroke-dasharray="7 4"/>
+<circle cx="216" cy="80" r="5" fill="#8C3B2E" stroke="#2b2724" stroke-width="1.5"/>
+<text x="225" y="78" fill="#8C3B2E" font-weight="bold">11 observed</text>
+<path d="M30 126H300" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M30 126v5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="30" y="144" text-anchor="middle">0</text>
+<path d="M114 126v5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="114" y="144" text-anchor="middle">5</text>
+<path d="M199 126v5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="199" y="144" text-anchor="middle">10</text>
+<path d="M283 126v5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="283" y="144" text-anchor="middle">15</text>
+<text x="165" y="162" text-anchor="middle">cases</text>
+<text x="30" y="184" fill="#8C3B2E" font-weight="bold">far outside chance: noticed</text>
+<text x="360" y="50" font-weight="bold" font-size="13">Common event: 500 expected</text>
+<rect x="445" y="86" width="121" height="40" rx="0" fill="#e8eef3" stroke="#2F5D7C" stroke-width="1.2"/>
+<path d="M505 80V126" fill="none" stroke="#2F5D7C" stroke-width="2.4"/>
+<path d="M518 80V126" fill="none" stroke="#8C3B2E" stroke-width="2.4" stroke-dasharray="7 4"/>
+<circle cx="518" cy="80" r="5" fill="#8C3B2E" stroke="#2b2724" stroke-width="1.5"/>
+<text x="528" y="78" fill="#8C3B2E" font-weight="bold">510 observed</text>
+<path d="M370 126H640" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M370 126v5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="370" y="144" text-anchor="middle">400</text>
+<path d="M438 126v5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="438" y="144" text-anchor="middle">450</text>
+<path d="M505 126v5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="505" y="144" text-anchor="middle">500</text>
+<path d="M572 126v5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="572" y="144" text-anchor="middle">550</text>
+<path d="M640 126v5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="640" y="144" text-anchor="middle">600</text>
+<text x="505" y="162" text-anchor="middle">cases</text>
+<text x="370" y="184" fill="#2F5D7C" font-weight="bold">inside chance: invisible in the count</text>
+<text x="20" y="206">Blue line: expected without the drug. Pale box: two standard deviations (Poisson) either side.</text>
+<path d="M20 220H660" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="20" y="244" font-weight="bold" font-size="13">Reports only: the ratio depends on who writes them (true ratio 10)</text>
+<text x="20" y="274">9 of 10 cases unreported, all events alike</text>
+<rect x="330" y="262" width="94" height="18" rx="0" fill="#5B7F3A" stroke="#2b2724" stroke-width="1.2"/>
+<text x="428" y="276" font-weight="bold">PRR 10</text>
+<text x="20" y="316">news story: this pair reported 3 times as often</text>
+<rect x="330" y="304" width="277" height="18" rx="0" fill="#B07A2A" stroke="#2b2724" stroke-width="1.2"/>
+<text x="611" y="318" font-weight="bold">PRR 29</text>
+<text x="20" y="358">the drug also doubles all other reports</text>
+<rect x="330" y="346" width="47" height="18" rx="0" fill="#B07A2A" stroke="#2b2724" stroke-width="1.2"/>
+<text x="381" y="360" font-weight="bold">PRR 5</text>
+<path d="M425 256V376" fill="none" stroke="#8C3B2E" stroke-width="1.8" stroke-dasharray="7 4"/>
+<text x="425" y="392" text-anchor="middle" fill="#8C3B2E">true ratio</text>
+<path d="M20 404H660" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="20" y="428" font-weight="bold" font-size="13">From report to decision</text>
+<rect x="20" y="440" width="112" height="66" rx="8" fill="#e8eef3" stroke="#2b2724" stroke-width="1.5"/>
+<text x="76" y="460" text-anchor="middle" font-weight="bold" font-size="13">Reports</text>
+<text x="76" y="478" text-anchor="middle">one suspicion</text>
+<text x="76" y="494" text-anchor="middle">at a time</text>
+<path d="M132 473L150 473" fill="none" stroke="#2b2724" stroke-width="1.8"/>
+<path d="M150 473L143 476L143 470Z" fill="#2b2724" stroke="#2b2724" stroke-width="1"/>
+<rect x="152" y="440" width="112" height="66" rx="8" fill="#e8eef3" stroke="#2b2724" stroke-width="1.5"/>
+<text x="208" y="460" text-anchor="middle" font-weight="bold" font-size="13">Signal</text>
+<text x="208" y="478" text-anchor="middle">more than</text>
+<text x="208" y="494" text-anchor="middle">expected?</text>
+<path d="M264 473L282 473" fill="none" stroke="#2b2724" stroke-width="1.8"/>
+<path d="M282 473L275 476L275 470Z" fill="#2b2724" stroke="#2b2724" stroke-width="1"/>
+<rect x="284" y="440" width="112" height="66" rx="8" fill="#e8eef3" stroke="#2b2724" stroke-width="1.5"/>
+<text x="340" y="460" text-anchor="middle" font-weight="bold" font-size="13">Validation</text>
+<text x="340" y="478" text-anchor="middle">new? sound</text>
+<text x="340" y="494" text-anchor="middle">cases?</text>
+<path d="M396 473L414 473" fill="none" stroke="#2b2724" stroke-width="1.8"/>
+<path d="M414 473L407 476L407 470Z" fill="#2b2724" stroke="#2b2724" stroke-width="1"/>
+<rect x="416" y="440" width="112" height="66" rx="8" fill="#e8eef3" stroke="#2b2724" stroke-width="1.5"/>
+<text x="472" y="460" text-anchor="middle" font-weight="bold" font-size="13">Study</text>
+<text x="472" y="478" text-anchor="middle">risk, with a</text>
+<text x="472" y="494" text-anchor="middle">denominator</text>
+<path d="M528 473L546 473" fill="none" stroke="#2b2724" stroke-width="1.8"/>
+<path d="M546 473L539 476L539 470Z" fill="#2b2724" stroke="#2b2724" stroke-width="1"/>
+<rect x="548" y="440" width="112" height="66" rx="8" fill="#f3ead9" stroke="#2b2724" stroke-width="1.5"/>
+<text x="604" y="460" text-anchor="middle" font-weight="bold" font-size="13">Action</text>
+<text x="604" y="478" text-anchor="middle">warn, restrict,</text>
+<text x="604" y="494" text-anchor="middle">withdraw</text>
+<path d="M604 506V526H76V514" fill="none" stroke="#8C3B2E" stroke-width="1.6" stroke-dasharray="7 4"/>
+<path d="M76 520L76 508" fill="none" stroke="#8C3B2E" stroke-width="1.8"/>
+<path d="M76 508L79 515L73 515Z" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1"/>
+</svg>

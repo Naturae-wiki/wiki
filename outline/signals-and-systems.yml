@@ -1,0 +1,122 @@
+area: signals-and-systems
+title: "Signals and systems"
+sections:
+  - id: signals-and-systems/linear-systems
+    title: "Signals and linear systems"
+    pages:
+      - id: signals-and-systems/linear-systems/continuous-and-discrete-signals
+        title: "Continuous and discrete signals"
+        summary: "Signals as functions of time or sequences of numbers: steps, impulses, exponentials and sinusoids, energy and power, periodicity."
+        prerequisites: [analysis/distributions-and-function-spaces/dirac-delta]
+      - id: signals-and-systems/linear-systems/linear-time-invariant-systems
+        title: "Linear time-invariant systems"
+        summary: "Why linearity and time invariance make the impulse response a complete description, and how to read causality and stability from it."
+        prerequisites: [signals-and-systems/linear-systems/continuous-and-discrete-signals, analysis/fourier-analysis-and-transforms/convolution]
+      - id: signals-and-systems/linear-systems/transfer-functions
+        title: "Transfer functions"
+        summary: "The ratio of output to input in the Laplace domain, how it follows from a differential equation, and what it gives at sinusoidal input."
+        prerequisites: [signals-and-systems/linear-systems/linear-time-invariant-systems, analysis/fourier-analysis-and-transforms/laplace-transform]
+      - id: signals-and-systems/linear-systems/poles-and-zeros
+        title: "Poles and zeros"
+        summary: "How the roots of the denominator and numerator of a transfer function set modes, stability, transients and frequency response."
+        prerequisites: [signals-and-systems/linear-systems/transfer-functions]
+      - id: signals-and-systems/linear-systems/bode-plots
+        title: "Bode plots"
+        summary: "Gain in decibels and phase against the logarithm of frequency, drawn from the poles and zeros with straight-line asymptotes."
+        prerequisites: [signals-and-systems/linear-systems/poles-and-zeros]
+      - id: signals-and-systems/linear-systems/random-signals-and-power-spectra
+        title: "Random signals and power spectra"
+        summary: "Autocorrelation and power spectral density of stationary random signals, white noise, and what a linear system does to a spectrum."
+        prerequisites: [signals-and-systems/linear-systems/linear-time-invariant-systems, probability-and-statistics/stochastic-processes/stochastic-processes, analysis/fourier-analysis-and-transforms/fourier-transform]
+
+  - id: signals-and-systems/digital-signal-processing
+    title: "Digital signal processing"
+    pages:
+      - id: signals-and-systems/digital-signal-processing/aliasing-and-reconstruction
+        title: "Aliasing and reconstruction"
+        summary: "What happens below the Nyquist rate, anti-aliasing filters, the zero-order hold, and how a signal is rebuilt from its samples in practice."
+        prerequisites: [signals-and-systems/linear-systems/continuous-and-discrete-signals, analysis/fourier-analysis-and-transforms/sampling-theorem]
+      - id: signals-and-systems/digital-signal-processing/quantisation-noise
+        title: "Quantisation noise"
+        summary: "The error of rounding samples to a finite number of levels, the 6 dB per bit rule, dither, oversampling and noise shaping."
+        prerequisites: [signals-and-systems/digital-signal-processing/aliasing-and-reconstruction, signals-and-systems/linear-systems/random-signals-and-power-spectra]
+      - id: signals-and-systems/digital-signal-processing/z-transform
+        title: "The z-transform"
+        summary: "The discrete counterpart of the Laplace transform: region of convergence, difference equations, and stability inside the unit circle."
+        prerequisites: [signals-and-systems/linear-systems/linear-time-invariant-systems, analysis/complex-analysis/laurent-series]
+      - id: signals-and-systems/digital-signal-processing/discrete-fourier-transform
+        title: "Discrete Fourier transform"
+        summary: "The spectrum of a finite sequence: frequency bins, circular convolution, zero padding, and its relation to the continuous transform."
+        prerequisites: [signals-and-systems/digital-signal-processing/aliasing-and-reconstruction, analysis/fourier-analysis-and-transforms/fourier-transform]
+      - id: signals-and-systems/digital-signal-processing/spectral-leakage-and-windows
+        title: "Spectral leakage and windows"
+        summary: "Why a finite record smears spectral lines, and how window functions trade main-lobe width against side lobes."
+        prerequisites: [signals-and-systems/digital-signal-processing/discrete-fourier-transform]
+      - id: signals-and-systems/digital-signal-processing/fir-filters
+        title: "FIR filters"
+        summary: "Digital filters with a finite impulse response: always stable, with exactly linear phase if symmetric, and designed by the window method."
+        prerequisites: [signals-and-systems/digital-signal-processing/z-transform, signals-and-systems/digital-signal-processing/spectral-leakage-and-windows]
+      - id: signals-and-systems/digital-signal-processing/iir-filters
+        title: "IIR filters"
+        summary: "Recursive digital filters, their design from analogue prototypes with the bilinear transform, and their sensitivity to rounding."
+        prerequisites: [signals-and-systems/digital-signal-processing/z-transform, signals-and-systems/linear-systems/poles-and-zeros, signals-and-systems/linear-systems/bode-plots]
+      - id: signals-and-systems/digital-signal-processing/short-time-fourier-transform
+        title: "Short-time Fourier transform"
+        summary: "Spectrograms that show how a spectrum changes in time, and the trade-off between time and frequency resolution."
+        prerequisites: [signals-and-systems/digital-signal-processing/spectral-leakage-and-windows]
+      - id: signals-and-systems/digital-signal-processing/matched-filter
+        title: "Matched filter"
+        summary: "The filter that gives the best signal-to-noise ratio for a known pulse in white noise, with its derivation from the Cauchy-Schwarz inequality."
+        prerequisites: [signals-and-systems/linear-systems/random-signals-and-power-spectra]
+      - id: signals-and-systems/digital-signal-processing/wiener-filter
+        title: "Wiener filter"
+        summary: "The linear filter with the smallest mean square error when signal and noise spectra are known, from the orthogonality principle."
+        prerequisites: [signals-and-systems/linear-systems/random-signals-and-power-spectra]
+
+  - id: signals-and-systems/communications
+    title: "Communications engineering"
+    pages:
+      - id: signals-and-systems/communications/amplitude-modulation
+        title: "Amplitude modulation"
+        summary: "Carrying a message in the amplitude of a carrier: sidebands, modulation index, power, envelope and coherent detection."
+        prerequisites: [analysis/fourier-analysis-and-transforms/fourier-transform, signals-and-systems/linear-systems/continuous-and-discrete-signals]
+      - id: signals-and-systems/communications/frequency-modulation
+        title: "Frequency modulation"
+        summary: "Carrying a message in the instantaneous frequency: Bessel sidebands, Carson's rule, and the exchange of bandwidth for noise immunity."
+        prerequisites: [signals-and-systems/communications/amplitude-modulation, differential-equations/special-functions/bessel-functions]
+      - id: signals-and-systems/communications/intersymbol-interference
+        title: "Pulse shaping and intersymbol interference"
+        summary: "How bandlimited pulses overlap, Nyquist's criterion for zero interference, raised-cosine pulses and the eye diagram."
+        prerequisites: [signals-and-systems/digital-signal-processing/aliasing-and-reconstruction]
+      - id: signals-and-systems/communications/digital-modulation
+        title: "Digital modulation"
+        summary: "Phase-shift keying and quadrature amplitude modulation as points in a constellation, symbol rate and spectral efficiency."
+        prerequisites: [signals-and-systems/communications/amplitude-modulation, signals-and-systems/communications/intersymbol-interference]
+      - id: signals-and-systems/communications/bit-error-rate
+        title: "Bit error rate"
+        summary: "The probability of deciding a wrong bit in Gaussian noise as a function of the energy per bit, for the common modulations."
+        prerequisites: [signals-and-systems/communications/digital-modulation, signals-and-systems/digital-signal-processing/matched-filter, probability-and-statistics/probability/gaussian-distribution]
+      - id: signals-and-systems/communications/noise-figure-and-link-budget
+        title: "Noise figure and link budget"
+        summary: "Adding up transmitted power, antenna gains, path loss and receiver noise to see whether a radio link works."
+        prerequisites: [electromagnetism/radiation/antennas, electromagnetism/electronics/electronic-noise]
+      - id: signals-and-systems/communications/orthogonal-frequency-division-multiplexing
+        title: "Orthogonal frequency-division multiplexing"
+        summary: "Splitting a fast stream over many slow orthogonal carriers with a Fourier transform, and the cyclic prefix that defeats echoes."
+        prerequisites: [signals-and-systems/communications/digital-modulation, signals-and-systems/digital-signal-processing/discrete-fourier-transform]
+      - id: signals-and-systems/communications/antenna-arrays-and-beamforming
+        title: "Antenna arrays and beamforming"
+        summary: "The array factor of regularly spaced antennas, steering a beam with phase shifts, and grating lobes."
+        prerequisites: [electromagnetism/radiation/antennas]
+      - id: signals-and-systems/communications/radar
+        title: "Radar"
+        summary: "The radar equation, range from pulse delay, velocity from the Doppler shift, and pulse compression with chirps."
+        prerequisites: [signals-and-systems/communications/noise-figure-and-link-budget, signals-and-systems/digital-signal-processing/matched-filter, mechanics/mechanical-waves/doppler-effect]
+      - id: signals-and-systems/communications/satellite-navigation
+        title: "Satellite navigation"
+        summary: "Position and clock offset from the signals of at least four satellites, the sources of error, and the relativistic clock corrections."
+        prerequisites: [signals-and-systems/digital-signal-processing/matched-filter, mechanics/gravitation-and-central-forces/circular-orbits]
+      - id: signals-and-systems/communications/optical-fibre-communications
+        title: "Optical fibre communications"
+        summary: "Attenuation, dispersion, amplifiers and wavelength multiplexing, and how they set the reach and capacity of a fibre link."
+        prerequisites: [optics/fibers-and-photonics/dielectric-waveguides, signals-and-systems/communications/digital-modulation]

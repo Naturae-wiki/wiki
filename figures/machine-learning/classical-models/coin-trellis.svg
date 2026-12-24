@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" font-family="sans-serif">
+<path d="M203 110 Q260 110 317 110" fill="none" stroke="#2F5D7C" stroke-width="3"/>
+<path d="M198.2 127.2 Q260 165 321.8 202.8" fill="none" stroke="#8a837c" stroke-width="1" stroke-dasharray="4 4"/>
+<path d="M198.2 202.8 Q260 165 321.8 127.2" fill="none" stroke="#8a837c" stroke-width="1" stroke-dasharray="4 4"/>
+<path d="M203 220 Q260 220 317 220" fill="none" stroke="#2F5D7C" stroke-width="3"/>
+<path d="M383 110 Q440 110 497 110" fill="none" stroke="#2F5D7C" stroke-width="3"/>
+<path d="M378.2 127.2 Q440 165 501.8 202.8" fill="none" stroke="#8a837c" stroke-width="1" stroke-dasharray="4 4"/>
+<path d="M378.2 202.8 Q440 165 501.8 127.2" fill="none" stroke="#8a837c" stroke-width="1" stroke-dasharray="4 4"/>
+<path d="M383 220 Q440 220 497 220" fill="none" stroke="#2F5D7C" stroke-width="3"/>
+<circle cx="170" cy="110" r="32" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="170" cy="110" r="28" fill="none" stroke="#2b2724"/>
+<circle cx="170" cy="220" r="32" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M317 110 L308.7 106.5 L308.7 113.5 Z" fill="#2F5D7C"/>
+<path d="M321.8 202.8 L316.6 195.5 L312.9 201.5 Z" fill="#8a837c"/>
+<path d="M321.8 127.2 L312.9 128.5 L316.6 134.5 Z" fill="#8a837c"/>
+<path d="M317 220 L308.7 216.5 L308.7 223.5 Z" fill="#2F5D7C"/>
+<circle cx="350" cy="110" r="32" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="350" cy="110" r="28" fill="none" stroke="#2b2724"/>
+<circle cx="350" cy="220" r="32" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M497 110 L488.7 106.5 L488.7 113.5 Z" fill="#2F5D7C"/>
+<path d="M501.8 202.8 L496.6 195.5 L492.9 201.5 Z" fill="#8a837c"/>
+<path d="M501.8 127.2 L492.9 128.5 L496.6 134.5 Z" fill="#8a837c"/>
+<path d="M497 220 L488.7 216.5 L488.7 223.5 Z" fill="#2F5D7C"/>
+<circle cx="530" cy="110" r="32" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="530" cy="110" r="28" fill="none" stroke="#2b2724"/>
+<circle cx="530" cy="220" r="32" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<text x="20" y="114.9" font-size="14" fill="#2b2724" font-weight="bold">fair (F)</text>
+<text x="20" y="224.9" font-size="14" fill="#2b2724" font-weight="bold">biased (B)</text>
+<text x="170" y="39.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">toss 1: H</text>
+<text x="170" y="114.5" font-size="13" fill="#2b2724" text-anchor="middle">0.25</text>
+<text x="170" y="224.6" font-size="13" fill="#2b2724" text-anchor="middle">0.45</text>
+<text x="350" y="39.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">toss 2: H</text>
+<text x="260" y="100.5" font-size="13" fill="#2b2724" text-anchor="middle">0.8</text>
+<text x="240" y="138.2" font-size="12" fill="#2b2724" text-anchor="middle">0.2</text>
+<text x="240" y="200.2" font-size="12" fill="#2b2724" text-anchor="middle">0.2</text>
+<text x="260" y="238.6" font-size="13" fill="#2b2724" text-anchor="middle">0.8</text>
+<text x="350" y="114.5" font-size="13" fill="#2b2724" text-anchor="middle">0.1</text>
+<text x="350" y="224.6" font-size="13" fill="#2b2724" text-anchor="middle">0.324</text>
+<text x="530" y="39.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">toss 3: T</text>
+<text x="440" y="100.5" font-size="13" fill="#2b2724" text-anchor="middle">0.8</text>
+<text x="420" y="138.2" font-size="12" fill="#2b2724" text-anchor="middle">0.2</text>
+<text x="420" y="200.2" font-size="12" fill="#2b2724" text-anchor="middle">0.2</text>
+<text x="440" y="238.6" font-size="13" fill="#2b2724" text-anchor="middle">0.8</text>
+<text x="530" y="114.5" font-size="13" fill="#2b2724" text-anchor="middle">0.04</text>
+<text x="530" y="224.6" font-size="13" fill="#2b2724" text-anchor="middle">0.02592</text>
+<text x="320" y="286.6" font-size="13" fill="#2b2724" text-anchor="middle">thick: best predecessor;  dashed: other moves;  double ring: best path</text>
+</svg>

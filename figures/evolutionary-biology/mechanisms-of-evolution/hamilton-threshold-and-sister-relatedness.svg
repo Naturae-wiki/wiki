@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="330" viewBox="0 0 660 330" font-family="Helvetica, Arial, sans-serif">
+<text x="185" y="24" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">Benefit needed for each unit of cost</text>
+<line x1="60" y1="60" x2="60" y2="270" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="60" y1="270" x2="310" y2="270" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="60" y1="270" x2="60" y2="275" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="60" y="291" font-size="13" fill="#2b2724" text-anchor="middle">0</text>
+<line x1="122.5" y1="270" x2="122.5" y2="275" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="122.5" y="291" font-size="13" fill="#2b2724" text-anchor="middle">0.25</text>
+<line x1="185" y1="270" x2="185" y2="275" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="185" y="291" font-size="13" fill="#2b2724" text-anchor="middle">0.5</text>
+<line x1="247.5" y1="270" x2="247.5" y2="275" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="247.5" y="291" font-size="13" fill="#2b2724" text-anchor="middle">0.75</text>
+<line x1="310" y1="270" x2="310" y2="275" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="310" y="291" font-size="13" fill="#2b2724" text-anchor="middle">1</text>
+<line x1="55" y1="270" x2="60" y2="270" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="50" y="274" font-size="13" fill="#2b2724" text-anchor="end">0</text>
+<line x1="55" y1="228" x2="60" y2="228" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="50" y="232" font-size="13" fill="#2b2724" text-anchor="end">2</text>
+<line x1="55" y1="186" x2="60" y2="186" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="50" y="190" font-size="13" fill="#2b2724" text-anchor="end">4</text>
+<line x1="55" y1="144" x2="60" y2="144" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="50" y="148" font-size="13" fill="#2b2724" text-anchor="end">6</text>
+<line x1="55" y1="102" x2="60" y2="102" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="50" y="106" font-size="13" fill="#2b2724" text-anchor="end">8</text>
+<line x1="55" y1="60" x2="60" y2="60" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="50" y="64" font-size="13" fill="#2b2724" text-anchor="end">10</text>
+<text x="185" y="316" font-size="13" fill="#2b2724" text-anchor="middle">relatedness r</text>
+<text x="14" y="46" font-size="13" fill="#2b2724" text-anchor="start">b/c</text>
+<path d="M85,60L87.8,81.2L90.6,98.6L93.4,113L96.2,125.2L99.1,135.6L101.9,144.6L104.7,152.5L107.5,159.5L110.3,165.7L113.1,171.2L115.9,176.1L118.8,180.6L121.6,184.7L124.4,188.4L127.2,191.9L130,195L132.8,197.9L135.6,200.6L138.4,203.1L141.2,205.4L144.1,207.5L146.9,209.6L149.7,211.5L152.5,213.2L155.3,214.9L158.1,216.5L160.9,218L163.8,219.4L166.6,220.7L169.4,222L172.2,223.2L175,224.3L177.8,225.4L180.6,226.5L183.4,227.5L186.2,228.4L189.1,229.3L191.9,230.2L194.7,231L197.5,231.8L200.3,232.6L203.1,233.3L205.9,234L208.8,234.7L211.6,235.4L214.4,236L217.2,236.6L220,237.2L222.8,237.8L225.6,238.3L228.4,238.8L231.2,239.3L234.1,239.8L236.9,240.3L239.7,240.8L242.5,241.2L245.3,241.7L248.1,242.1L250.9,242.5L253.8,242.9L256.6,243.3L259.4,243.7L262.2,244L265,244.4L267.8,244.7L270.6,245.1L273.4,245.4L276.2,245.7L279.1,246L281.9,246.3L284.7,246.6L287.5,246.9L290.3,247.2L293.1,247.5L295.9,247.7L298.8,248L301.6,248.3L304.4,248.5L307.2,248.8L310,249" fill="none" stroke="#8C3B2E" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="91.2" cy="102" r="4.5" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<text x="101.2" y="97" font-size="13" fill="#2b2724" text-anchor="start">cousins</text>
+<circle cx="122.5" cy="186" r="4.5" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<text x="132.5" y="181" font-size="13" fill="#2b2724" text-anchor="start">half siblings</text>
+<circle cx="185" cy="228" r="4.5" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<text x="195" y="223" font-size="13" fill="#2b2724" text-anchor="start">full siblings</text>
+<text x="235" y="130" font-size="13" fill="#5B7F3A" text-anchor="middle" font-style="italic">helping spreads</text>
+<text x="112" y="259" font-size="13" fill="#8C3B2E" text-anchor="middle" font-style="italic">helping declines</text>
+<text x="515" y="24" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">Sisters in a haplodiploid colony</text>
+<line x1="396" y1="60" x2="396" y2="270" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="396" y1="270" x2="645" y2="270" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="391" y1="270" x2="396" y2="270" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="386" y="274" font-size="13" fill="#2b2724" text-anchor="end">0</text>
+<line x1="391" y1="204.5" x2="396" y2="204.5" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="386" y="208.5" font-size="13" fill="#2b2724" text-anchor="end">0.25</text>
+<line x1="391" y1="139" x2="396" y2="139" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="386" y="143" font-size="13" fill="#2b2724" text-anchor="end">0.5</text>
+<line x1="391" y1="73.5" x2="396" y2="73.5" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="386" y="77.5" font-size="13" fill="#2b2724" text-anchor="end">0.75</text>
+<text x="352" y="46" font-size="13" fill="#2b2724" text-anchor="start">r to a sister</text>
+<line x1="396" y1="139" x2="645" y2="139" stroke="#2F5D7C" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="7 4"/>
+<text x="645" y="131" font-size="13" fill="#2F5D7C" text-anchor="end">own daughter: 0.5</text>
+<line x1="412" y1="270" x2="412" y2="78.5" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<circle cx="412" cy="73.5" r="4.5" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<text x="412" y="291" font-size="13" fill="#2b2724" text-anchor="middle">1</text>
+<line x1="436" y1="270" x2="436" y2="144" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<circle cx="436" cy="139" r="4.5" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<text x="436" y="291" font-size="13" fill="#2b2724" text-anchor="middle">2</text>
+<line x1="460" y1="270" x2="460" y2="165.8" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<circle cx="460" cy="160.8" r="4.5" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<text x="460" y="291" font-size="13" fill="#2b2724" text-anchor="middle">3</text>
+<line x1="484" y1="270" x2="484" y2="176.8" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<circle cx="484" cy="171.8" r="4.5" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<text x="484" y="291" font-size="13" fill="#2b2724" text-anchor="middle">4</text>
+<line x1="508" y1="270" x2="508" y2="183.3" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<circle cx="508" cy="178.3" r="4.5" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<text x="508" y="291" font-size="13" fill="#2b2724" text-anchor="middle">5</text>
+<line x1="532" y1="270" x2="532" y2="187.7" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<circle cx="532" cy="182.7" r="4.5" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<text x="532" y="291" font-size="13" fill="#2b2724" text-anchor="middle">6</text>
+<line x1="556" y1="270" x2="556" y2="190.8" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<circle cx="556" cy="185.8" r="4.5" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<text x="556" y="291" font-size="13" fill="#2b2724" text-anchor="middle">7</text>
+<line x1="580" y1="270" x2="580" y2="193.1" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<circle cx="580" cy="188.1" r="4.5" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<text x="580" y="291" font-size="13" fill="#2b2724" text-anchor="middle">8</text>
+<line x1="604" y1="270" x2="604" y2="194.9" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<circle cx="604" cy="189.9" r="4.5" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<text x="604" y="291" font-size="13" fill="#2b2724" text-anchor="middle">9</text>
+<line x1="628" y1="270" x2="628" y2="196.4" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<circle cx="628" cy="191.4" r="4.5" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<text x="628" y="291" font-size="13" fill="#2b2724" text-anchor="middle">10</text>
+<text x="520" y="316" font-size="13" fill="#2b2724" text-anchor="middle">males mated with the queen</text>
+</svg>

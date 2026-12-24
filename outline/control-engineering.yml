@@ -1,0 +1,110 @@
+area: control-engineering
+title: "Control engineering"
+sections:
+  - id: control-engineering/classical-control
+    title: "Classical control"
+    pages:
+      - id: control-engineering/classical-control/feedback-control-systems
+        title: "Feedback control systems"
+        summary: "Why comparing an output with its target makes a system accurate in spite of disturbances, and the price paid in stability."
+        prerequisites: [signals-and-systems/linear-systems/transfer-functions]
+      - id: control-engineering/classical-control/modelling-dynamic-systems
+        title: "Modelling dynamic systems"
+        summary: "Turning mechanical, electrical, thermal and fluid systems into differential equations and transfer functions, and linearising around an operating point."
+        prerequisites: [signals-and-systems/linear-systems/transfer-functions, differential-equations/ordinary-differential-equations/linear-systems-of-odes]
+      - id: control-engineering/classical-control/block-diagrams
+        title: "Block diagrams"
+        summary: "The graphical algebra of interconnected systems: series, parallel and feedback blocks, and reduction to one transfer function."
+        prerequisites: [signals-and-systems/linear-systems/transfer-functions]
+      - id: control-engineering/classical-control/transient-response
+        title: "Transient response of first- and second-order systems"
+        summary: "Rise time, overshoot and settling time of step responses, and how they follow from the time constant, damping ratio and natural frequency."
+        prerequisites: [signals-and-systems/linear-systems/poles-and-zeros, mechanics/oscillations/damped-oscillator]
+      - id: control-engineering/classical-control/routh-hurwitz-criterion
+        title: "Routh-Hurwitz criterion"
+        summary: "Deciding from the coefficients of a polynomial, without finding its roots, whether all of them lie in the left half-plane."
+        prerequisites: [signals-and-systems/linear-systems/poles-and-zeros, control-engineering/classical-control/block-diagrams]
+      - id: control-engineering/classical-control/steady-state-error
+        title: "Steady-state error and system type"
+        summary: "How many integrators a loop needs to follow a step, ramp or parabola without error, and what limits disturbance rejection."
+        prerequisites: [control-engineering/classical-control/block-diagrams, control-engineering/classical-control/feedback-control-systems]
+      - id: control-engineering/classical-control/root-locus
+        title: "Root locus"
+        summary: "The paths of the closed-loop poles as the gain grows, with the rules to sketch them and read off a suitable gain."
+        prerequisites: [control-engineering/classical-control/block-diagrams, control-engineering/classical-control/transient-response, control-engineering/classical-control/routh-hurwitz-criterion]
+      - id: control-engineering/classical-control/nyquist-stability-criterion
+        title: "Nyquist stability criterion"
+        summary: "Counting encirclements of the point -1 by the open-loop frequency response to know the stability of the closed loop."
+        prerequisites: [control-engineering/classical-control/block-diagrams, signals-and-systems/linear-systems/bode-plots, analysis/complex-analysis/residue-theorem]
+      - id: control-engineering/classical-control/gain-and-phase-margins
+        title: "Gain and phase margins"
+        summary: "How far a stable loop is from instability, read on Bode plots, and what the margins say about overshoot and delay."
+        prerequisites: [control-engineering/classical-control/nyquist-stability-criterion]
+      - id: control-engineering/classical-control/pid-control
+        title: "PID control"
+        summary: "What the proportional, integral and derivative terms each do, tuning rules, integral windup and the filtering of the derivative."
+        prerequisites: [control-engineering/classical-control/steady-state-error, control-engineering/classical-control/transient-response]
+      - id: control-engineering/classical-control/lead-and-lag-compensators
+        title: "Lead and lag compensators"
+        summary: "Shaping the loop frequency response: phase lead for damping and speed, lag for low-frequency accuracy."
+        prerequisites: [control-engineering/classical-control/gain-and-phase-margins, control-engineering/classical-control/steady-state-error]
+      - id: control-engineering/classical-control/time-delay-and-feedforward
+        title: "Dead time, feedforward and cascade control"
+        summary: "Why delay limits every feedback loop, the Smith predictor, and how extra measurements improve a loop."
+        prerequisites: [control-engineering/classical-control/pid-control, control-engineering/classical-control/gain-and-phase-margins]
+
+  - id: control-engineering/state-space-control
+    title: "State-space and optimal control"
+    pages:
+      - id: control-engineering/state-space-control/state-space-models
+        title: "State-space models"
+        summary: "Writing a system as first-order equations in a state vector, the matrix exponential, and the link with transfer functions."
+        prerequisites: [control-engineering/classical-control/modelling-dynamic-systems, algebra/linear-algebra/eigenvalues-and-eigenvectors]
+      - id: control-engineering/state-space-control/controllability-and-observability
+        title: "Controllability and observability"
+        summary: "Whether the input can reach every state and the output reveal it, with the rank tests and what a hidden mode means."
+        prerequisites: [control-engineering/state-space-control/state-space-models]
+      - id: control-engineering/state-space-control/pole-placement
+        title: "State feedback and pole placement"
+        summary: "Choosing the closed-loop eigenvalues of a controllable system with a gain matrix, and Ackermann's formula."
+        prerequisites: [control-engineering/state-space-control/controllability-and-observability]
+      - id: control-engineering/state-space-control/state-observers
+        title: "State observers"
+        summary: "Estimating states that are not measured from a model corrected by the output, and the separation principle."
+        prerequisites: [control-engineering/state-space-control/pole-placement]
+      - id: control-engineering/state-space-control/linear-quadratic-regulator
+        title: "Linear-quadratic regulator"
+        summary: "The state feedback that minimises a quadratic cost of error and effort, from the Riccati equation."
+        prerequisites: [control-engineering/state-space-control/pole-placement, analysis/variational-and-asymptotic-methods/lagrange-multipliers]
+      - id: control-engineering/state-space-control/kalman-filter
+        title: "Kalman filter"
+        summary: "The recursive estimate of a state from noisy measurements that weighs prediction and data by their uncertainties."
+        prerequisites: [control-engineering/state-space-control/state-space-models, probability-and-statistics/probability/gaussian-distribution]
+      - id: control-engineering/state-space-control/model-predictive-control
+        title: "Model predictive control"
+        summary: "Solving a constrained optimisation over a moving horizon at every step and applying only the first move."
+        prerequisites: [control-engineering/state-space-control/linear-quadratic-regulator, control-engineering/digital-and-nonlinear-control/digital-control]
+
+  - id: control-engineering/digital-and-nonlinear-control
+    title: "Digital and nonlinear control"
+    pages:
+      - id: control-engineering/digital-and-nonlinear-control/digital-control
+        title: "Digital control"
+        summary: "Controllers that run on a computer: sampling, zero-order hold, discretisation, choice of the sampling period and stability in z."
+        prerequisites: [control-engineering/classical-control/pid-control, signals-and-systems/digital-signal-processing/z-transform]
+      - id: control-engineering/digital-and-nonlinear-control/system-identification
+        title: "System identification"
+        summary: "Building a model from measured inputs and outputs: step tests, least squares on difference equations, and validation on new data."
+        prerequisites: [signals-and-systems/digital-signal-processing/z-transform, control-engineering/classical-control/transient-response]
+      - id: control-engineering/digital-and-nonlinear-control/lyapunov-stability
+        title: "Lyapunov stability in control"
+        summary: "Proving stability of a nonlinear system with an energy-like function, LaSalle's principle, and designing a controller from it."
+        prerequisites: [control-engineering/state-space-control/state-space-models, differential-equations/ordinary-differential-equations/stability-of-ode-solutions]
+      - id: control-engineering/digital-and-nonlinear-control/describing-functions
+        title: "Describing functions and relay control"
+        summary: "Predicting limit cycles caused by relays, saturation and backlash by approximating a nonlinearity with its first harmonic."
+        prerequisites: [control-engineering/classical-control/nyquist-stability-criterion, mechanics/nonlinear-dynamics-and-chaos/limit-cycles]
+      - id: control-engineering/digital-and-nonlinear-control/robust-control
+        title: "Robust control"
+        summary: "Keeping stability and performance when the model is uncertain: sensitivity functions, the small-gain theorem and the waterbed effect."
+        prerequisites: [control-engineering/classical-control/gain-and-phase-margins, control-engineering/state-space-control/state-space-models]

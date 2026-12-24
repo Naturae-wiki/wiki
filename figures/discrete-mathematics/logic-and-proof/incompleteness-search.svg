@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 370" width="800" height="370" font-family="sans-serif">
+<path d="M185 94 L185 133" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M185 192 L185 241" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M80 163 L40 163 L40 72 L79 72" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="80" y="50" width="210" height="44" fill="#e9e5df" stroke="#2b2724" stroke-width="1.5" rx="8"/>
+<rect x="80" y="134" width="210" height="58" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5" rx="8"/>
+<rect x="80" y="242" width="210" height="44" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5" rx="8"/>
+<path d="M185 133 L188.5 124.7 L181.5 124.7 Z" fill="#2b2724"/>
+<path d="M185 241 L188.5 232.7 L181.5 232.7 Z" fill="#2b2724"/>
+<path d="M79 72 L70.7 68.5 L70.7 75.5 Z" fill="#2b2724"/>
+<rect x="410" y="72" width="185" height="270" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="422" y="84" width="161" height="140" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5" rx="12"/>
+<rect x="595" y="72" width="185" height="270" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="607" y="84" width="161" height="140" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5" rx="12"/>
+<text x="20" y="24.9" font-size="14" fill="#2b2724" font-weight="bold">(a) The machine D, run on its own description</text>
+<text x="185" y="76.9" font-size="14" fill="#2b2724" text-anchor="middle">take the next text</text>
+<text x="185" y="159.2" font-size="14" fill="#2b2724" text-anchor="middle">is it a proof in T of</text>
+<text x="185" y="176.7" font-size="14" fill="#2b2724" text-anchor="middle">G = “D does not halt”?</text>
+<text x="185" y="268.9" font-size="14" fill="#2b2724" text-anchor="middle">halt</text>
+<text x="196" y="220.9" font-size="14" fill="#2b2724">yes</text>
+<text x="34" y="122.9" font-size="14" fill="#2b2724" text-anchor="end">no</text>
+<text x="185" y="314.9" font-size="14" fill="#2b2724" text-anchor="middle">Then G would be false and T would</text>
+<text x="185" y="334.9" font-size="14" fill="#2b2724" text-anchor="middle">prove G and not G. If T is consistent,</text>
+<text x="185" y="354.9" font-size="14" fill="#2b2724" text-anchor="middle">this box is never reached.</text>
+<text x="400" y="24.9" font-size="14" fill="#2b2724" font-weight="bold">(b) Sentences of arithmetic, for a T that</text>
+<text x="400" y="42.9" font-size="14" fill="#2b2724" font-weight="bold">proves only true sentences</text>
+<text x="502.5" y="64.9" font-size="14" fill="#2b2724" text-anchor="middle" font-style="italic">true</text>
+<text x="502.5" y="106.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">proved by T</text>
+<text x="502.5" y="138.9" font-size="14" fill="#2b2724" text-anchor="middle">0 = 0</text>
+<text x="502.5" y="166.9" font-size="14" fill="#2b2724" text-anchor="middle">S0 + S0 = SS0</text>
+<text x="502.5" y="194.9" font-size="14" fill="#2b2724" text-anchor="middle">not (S0 = 0)</text>
+<text x="502.5" y="252.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">not proved</text>
+<text x="502.5" y="282.9" font-size="14" fill="#2b2724" text-anchor="middle">G</text>
+<text x="502.5" y="310.9" font-size="14" fill="#2b2724" text-anchor="middle">Con(T)</text>
+<text x="687.5" y="64.9" font-size="14" fill="#2b2724" text-anchor="middle" font-style="italic">false</text>
+<text x="687.5" y="106.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">refuted by T</text>
+<text x="687.5" y="138.9" font-size="14" fill="#2b2724" text-anchor="middle">not (0 = 0)</text>
+<text x="687.5" y="166.9" font-size="14" fill="#2b2724" text-anchor="middle">not (S0 + S0 = SS0)</text>
+<text x="687.5" y="194.9" font-size="14" fill="#2b2724" text-anchor="middle">S0 = 0</text>
+<text x="687.5" y="252.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">not refuted</text>
+<text x="687.5" y="282.9" font-size="14" fill="#2b2724" text-anchor="middle">not G</text>
+<text x="687.5" y="310.9" font-size="14" fill="#2b2724" text-anchor="middle">not Con(T)</text>
+</svg>
