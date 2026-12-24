@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 270" width="620" height="270" font-family="sans-serif">
+<path d="M250 38 L250 215" fill="none" stroke="#8a837c" stroke-width="1.5" stroke-dasharray="4 5"/>
+<path d="M420 38 L420 215" fill="none" stroke="#8a837c" stroke-width="1.5" stroke-dasharray="4 5"/>
+<path d="M90 60 L590 60" fill="none" stroke="#2b2724" stroke-width="2.5"/>
+<path d="M250 60 L250 149" fill="none" stroke="#2F5D7C" stroke-width="2"/>
+<path d="M250 150 L590 150" fill="none" stroke="#2b2724" stroke-width="2.5"/>
+<path d="M420 60 L420 104" fill="none" stroke="#2F5D7C" stroke-width="2"/>
+<path d="M420 105 L590 105" fill="none" stroke="#2b2724" stroke-width="2.5"/>
+<path d="M420 150 L420 194" fill="none" stroke="#2F5D7C" stroke-width="2"/>
+<path d="M420 195 L590 195" fill="none" stroke="#2b2724" stroke-width="2.5"/>
+<rect x="104" y="47" width="40" height="26" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M250 149 L253.5 140.7 L246.5 140.7 Z" fill="#2F5D7C"/>
+<rect x="264" y="137" width="40" height="26" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M420 104 L423.5 95.7 L416.5 95.7 Z" fill="#2F5D7C"/>
+<rect x="434" y="92" width="40" height="26" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M420 194 L423.5 185.7 L416.5 185.7 Z" fill="#2F5D7C"/>
+<rect x="434" y="182" width="40" height="26" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<text x="250" y="28.9" font-size="14" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">fork()</text>
+<text x="420" y="28.9" font-size="14" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">fork()</text>
+<text x="124" y="64.5" font-size="13" fill="#2b2724" text-anchor="middle">P</text>
+<text x="284" y="154.6" font-size="13" fill="#2b2724" text-anchor="middle">C1</text>
+<text x="454" y="109.5" font-size="13" fill="#2b2724" text-anchor="middle">C2</text>
+<text x="454" y="199.6" font-size="13" fill="#2b2724" text-anchor="middle">C3</text>
+<text x="8" y="64.5" font-size="13" fill="#2b2724">original</text>
+<text x="170" y="244.9" font-size="14" fill="#2b2724" text-anchor="middle">1 process</text>
+<text x="335" y="244.9" font-size="14" fill="#2b2724" text-anchor="middle">2 processes</text>
+<text x="510" y="244.9" font-size="14" fill="#2b2724" text-anchor="middle">4 processes</text>
+</svg>

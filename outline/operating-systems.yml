@@ -39,6 +39,14 @@ sections:
         title: "Deadlock"
         summary: "Processes waiting for each other forever, the four conditions behind it, and prevention, avoidance and detection."
         prerequisites: [operating-systems/concurrency/semaphores-and-monitors, discrete-mathematics/graph-theory/graphs]
+      - id: operating-systems/concurrency/lock-free-programming
+        title: "Lock-free programming"
+        summary: "Sharing data between threads with atomic instructions instead of locks."
+        prerequisites: [operating-systems/concurrency/race-conditions-and-mutual-exclusion, computer-architecture/memory-and-parallelism/memory-consistency-models]
+      - id: operating-systems/concurrency/event-driven-programming
+        title: "Event-driven programming and asynchronous input/output"
+        summary: "Serving many slow tasks with one thread that reacts to events."
+        prerequisites: [operating-systems/processes-and-scheduling/threads, operating-systems/processes-and-scheduling/operating-system-kernel]
   - id: operating-systems/memory-and-storage
     title: "Memory and storage"
     pages:
@@ -62,3 +70,14 @@ sections:
         title: "Virtual machines and containers"
         summary: "Sharing one computer among isolated systems, by simulating hardware or by isolating processes."
         prerequisites: [operating-systems/memory-and-storage/virtual-memory-and-paging]
+  - id: operating-systems/protection
+    title: "Protection"
+    pages:
+      - id: operating-systems/protection/access-control
+        title: "Access control"
+        summary: "Who may do what to which object, with permission lists, capabilities and roles."
+        prerequisites: [operating-systems/processes-and-scheduling/operating-system-kernel, operating-systems/memory-and-storage/file-systems]
+      - id: operating-systems/protection/real-time-systems
+        title: "Real-time systems"
+        summary: "Systems in which a late answer is a wrong one, and tests that every deadline will be met."
+        prerequisites: [operating-systems/processes-and-scheduling/cpu-scheduling]

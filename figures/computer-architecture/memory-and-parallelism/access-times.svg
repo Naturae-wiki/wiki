@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 310" width="720" height="310" font-family="sans-serif">
+<path d="M130 20 L130 250 L630 250" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M130 250 L130 255" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M201.4 250 L201.4 255" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M272.9 250 L272.9 255" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M344.3 250 L344.3 255" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M415.7 250 L415.7 255" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M487.1 250 L487.1 255" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M558.6 250 L558.6 255" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M630 250 L630 255" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M201.4 20 L201.4 250" fill="none" stroke="#d6d1ca" stroke-width="1"/>
+<path d="M272.9 20 L272.9 250" fill="none" stroke="#d6d1ca" stroke-width="1"/>
+<path d="M344.3 20 L344.3 250" fill="none" stroke="#d6d1ca" stroke-width="1"/>
+<path d="M415.7 20 L415.7 250" fill="none" stroke="#d6d1ca" stroke-width="1"/>
+<path d="M487.1 20 L487.1 250" fill="none" stroke="#d6d1ca" stroke-width="1"/>
+<path d="M558.6 20 L558.6 250" fill="none" stroke="#d6d1ca" stroke-width="1"/>
+<path d="M630 20 L630 250" fill="none" stroke="#d6d1ca" stroke-width="1"/>
+<rect x="130" y="28" width="12.6" height="24" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="147.6" y="30" width="51" height="20" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<rect x="130" y="65" width="49.9" height="24" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="184.9" y="67" width="34" height="20" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<rect x="130" y="102" width="86" height="24" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="221" y="104" width="42.5" height="20" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<rect x="130" y="139" width="133.9" height="24" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="268.9" y="141" width="42.5" height="20" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<rect x="130" y="176" width="362.8" height="24" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="497.8" y="178" width="51" height="20" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<rect x="130" y="213" width="500" height="24" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="635" y="215" width="42.5" height="20" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="130" y="269.2" font-size="12" fill="#2b2724" text-anchor="middle">1 ns</text>
+<text x="201.4" y="269.2" font-size="12" fill="#2b2724" text-anchor="middle">10 ns</text>
+<text x="272.9" y="269.2" font-size="12" fill="#2b2724" text-anchor="middle">100 ns</text>
+<text x="344.3" y="269.2" font-size="12" fill="#2b2724" text-anchor="middle">1 µs</text>
+<text x="415.7" y="269.2" font-size="12" fill="#2b2724" text-anchor="middle">10 µs</text>
+<text x="487.1" y="269.2" font-size="12" fill="#2b2724" text-anchor="middle">100 µs</text>
+<text x="558.6" y="269.2" font-size="12" fill="#2b2724" text-anchor="middle">1 ms</text>
+<text x="630" y="269.2" font-size="12" fill="#2b2724" text-anchor="middle">10 ms</text>
+<text x="380" y="288.6" font-size="13" fill="#2b2724" text-anchor="middle">access time, logarithmic scale</text>
+<text x="120" y="44.5" font-size="13" fill="#2b2724" text-anchor="end">L1 cache</text>
+<text x="151.6" y="44.5" font-size="13" fill="#2b2724" font-weight="bold">1.5 ns</text>
+<text x="120" y="81.5" font-size="13" fill="#2b2724" text-anchor="end">L2 cache</text>
+<text x="188.9" y="81.5" font-size="13" fill="#2b2724" font-weight="bold">5 ns</text>
+<text x="120" y="118.5" font-size="13" fill="#2b2724" text-anchor="end">L3 cache</text>
+<text x="225" y="118.5" font-size="13" fill="#2b2724" font-weight="bold">16 ns</text>
+<text x="120" y="155.6" font-size="13" fill="#2b2724" text-anchor="end">main memory</text>
+<text x="272.9" y="155.6" font-size="13" fill="#2b2724" font-weight="bold">75 ns</text>
+<text x="120" y="192.6" font-size="13" fill="#2b2724" text-anchor="end">flash drive</text>
+<text x="501.8" y="192.6" font-size="13" fill="#2b2724" font-weight="bold">120 µs</text>
+<text x="120" y="229.6" font-size="13" fill="#2b2724" text-anchor="end">magnetic disc</text>
+<text x="639" y="229.6" font-size="13" fill="#2b2724" font-weight="bold">10 ms</text>
+</svg>

@@ -32,6 +32,14 @@ sections:
         title: "Chomsky hierarchy"
         summary: "Four nested classes of grammars and the machines that match them, from regular to recursively enumerable."
         prerequisites: [theory-of-computation/automata-and-languages/pushdown-automata, theory-of-computation/computability/turing-machines]
+      - id: theory-of-computation/automata-and-languages/minimisation-of-finite-automata
+        title: "Minimisation of finite automata"
+        summary: "The smallest automaton for a regular language, unique up to names, and the Myhill-Nerode theorem."
+        prerequisites: [theory-of-computation/automata-and-languages/finite-automata, discrete-mathematics/logic-and-proof/equivalence-relations-and-partial-orders]
+      - id: theory-of-computation/automata-and-languages/cellular-automata
+        title: "Cellular automata"
+        summary: "Grids of cells updated by one local rule, from simple patterns to universal computation."
+        prerequisites: [theory-of-computation/computability/universal-turing-machine]
   - id: theory-of-computation/computability
     title: "Computability"
     pages:
@@ -59,6 +67,10 @@ sections:
         title: "Lambda calculus"
         summary: "Computation as function application and substitution, equal in power to Turing machines."
         prerequisites: [theory-of-computation/computability/church-turing-thesis]
+      - id: theory-of-computation/computability/primitive-recursive-and-recursive-functions
+        title: "Primitive recursive and recursive functions"
+        summary: "Computable functions built from simple ones by composition, recursion and search."
+        prerequisites: [theory-of-computation/computability/church-turing-thesis, algorithms-and-data-structures/foundations/recursion]
   - id: theory-of-computation/computational-complexity
     title: "Computational complexity"
     pages:
@@ -86,3 +98,15 @@ sections:
         title: "Randomised and quantum complexity classes"
         summary: "What polynomial time gains from coin tosses and from qubits: the classes BPP and BQP and their known relations to P and NP."
         prerequisites: [theory-of-computation/computational-complexity/p-and-np, algorithms-and-data-structures/design-techniques/randomised-algorithms, quantum-mechanics/quantum-information-and-computation/quantum-circuits]
+      - id: theory-of-computation/computational-complexity/boolean-circuit-complexity
+        title: "Boolean circuit complexity"
+        summary: "Measuring computation by the size and depth of circuits, and why most functions need huge ones."
+        prerequisites: [computer-architecture/digital-logic/boolean-algebra-and-logic-gates, theory-of-computation/computational-complexity/p-and-np, computer-architecture/digital-logic/combinational-circuits]
+      - id: theory-of-computation/computational-complexity/interactive-proofs
+        title: "Interactive proofs"
+        summary: "A weak verifier that questions a powerful prover, and the surprising strength this gives."
+        prerequisites: [theory-of-computation/computational-complexity/polynomial-space, theory-of-computation/computational-complexity/randomised-and-quantum-complexity-classes]
+      - id: theory-of-computation/computational-complexity/communication-complexity
+        title: "Communication complexity"
+        summary: "How many bits two parties must exchange to compute a function of both their inputs."
+        prerequisites: [algorithms-and-data-structures/design-techniques/randomised-algorithms]
