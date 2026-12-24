@@ -1,0 +1,123 @@
+area: abstract-algebra
+title: Abstract algebra
+sections:
+- id: abstract-algebra/groups
+  title: "Structure of groups"
+  pages:
+  - id: abstract-algebra/groups/quotient-groups-and-homomorphisms
+    title: "Quotient groups and homomorphisms"
+    summary: "Maps that respect the group operation, normal subgroups as their kernels, and the isomorphism theorems."
+    prerequisites: [algebra/group-theory/groups-and-subgroups]
+  - id: abstract-algebra/groups/group-actions
+    title: "Group actions"
+    summary: "Groups moving the points of a set, orbits and stabilisers, and counting orbits with Burnside's lemma."
+    prerequisites: [abstract-algebra/groups/quotient-groups-and-homomorphisms]
+  - id: abstract-algebra/groups/sylow-theorems
+    title: "Sylow theorems"
+    summary: "Subgroups of prime power order exist, are conjugate, and their number is constrained, which limits the possible groups."
+    prerequisites: [abstract-algebra/groups/group-actions, algebra/group-theory/finite-groups]
+  - id: abstract-algebra/groups/finitely-generated-abelian-groups
+    title: "Finitely generated abelian groups"
+    summary: "Every such group is a product of cyclic groups, in an essentially unique way."
+    prerequisites: [abstract-algebra/groups/quotient-groups-and-homomorphisms]
+  - id: abstract-algebra/groups/solvable-and-simple-groups
+    title: "Solvable and simple groups"
+    summary: "Breaking a group into simple pieces, composition series, and why the alternating group on five letters is simple."
+    prerequisites: [abstract-algebra/groups/quotient-groups-and-homomorphisms, algebra/group-theory/finite-groups]
+  - id: abstract-algebra/groups/free-groups-and-presentations
+    title: "Free groups and presentations"
+    summary: "Groups with no relations but the necessary ones, and describing any group by generators and relations."
+    prerequisites: [abstract-algebra/groups/quotient-groups-and-homomorphisms]
+- id: abstract-algebra/rings
+  title: "Rings"
+  pages:
+  - id: abstract-algebra/rings/rings
+    title: "Rings"
+    summary: "Sets with addition and multiplication, zero divisors, units, integral domains and fields of fractions."
+    prerequisites: [algebra/group-theory/groups-and-subgroups]
+  - id: abstract-algebra/rings/ideals-and-quotient-rings
+    title: "Ideals and quotient rings"
+    summary: "Subsets that absorb multiplication, the rings they define, and prime and maximal ideals."
+    prerequisites: [abstract-algebra/rings/rings, abstract-algebra/groups/quotient-groups-and-homomorphisms]
+  - id: abstract-algebra/rings/polynomial-rings
+    title: "Polynomial rings"
+    summary: "Polynomials as algebraic objects: division, roots, Gauss's lemma and tests for irreducibility."
+    prerequisites: [abstract-algebra/rings/ideals-and-quotient-rings]
+  - id: abstract-algebra/rings/unique-factorisation-domains
+    title: "Unique factorisation domains"
+    summary: "When elements factor uniquely into irreducibles: Euclidean domains, principal ideal domains and where it fails."
+    prerequisites: [abstract-algebra/rings/polynomial-rings, discrete-mathematics/number-theory/euclidean-algorithm]
+  - id: abstract-algebra/rings/noetherian-rings
+    title: "Noetherian rings"
+    summary: "Rings whose ideals are all finitely generated, the ascending chain condition and Hilbert's basis theorem."
+    prerequisites: [abstract-algebra/rings/polynomial-rings]
+  - id: abstract-algebra/rings/localisation-of-rings
+    title: "Localisation of rings"
+    summary: "Making chosen elements invertible, local rings, and studying a ring one prime at a time."
+    prerequisites: [abstract-algebra/rings/ideals-and-quotient-rings]
+  - id: abstract-algebra/rings/quaternions
+    title: "Quaternions"
+    summary: "A four-dimensional number system without commutative multiplication, and its use to describe rotations."
+    prerequisites: [abstract-algebra/rings/rings, calculus/functions-and-numbers/complex-numbers, geometry/vector-algebra/cross-product]
+- id: abstract-algebra/fields-and-galois-theory
+  title: "Fields and Galois theory"
+  pages:
+  - id: abstract-algebra/fields-and-galois-theory/field-extensions
+    title: "Field extensions"
+    summary: "Enlarging a field by a root of a polynomial, the degree of an extension, algebraic and transcendental elements."
+    prerequisites: [abstract-algebra/rings/polynomial-rings, algebra/linear-algebra/bases-and-dimension]
+  - id: abstract-algebra/fields-and-galois-theory/ruler-and-compass-constructions
+    title: "Ruler and compass constructions"
+    summary: "Why doubling the cube and trisecting a general angle are impossible, and which regular polygons can be drawn."
+    prerequisites: [abstract-algebra/fields-and-galois-theory/field-extensions]
+  - id: abstract-algebra/fields-and-galois-theory/splitting-fields
+    title: "Splitting fields"
+    summary: "The smallest field in which a polynomial factors completely, separability and algebraic closure."
+    prerequisites: [abstract-algebra/fields-and-galois-theory/field-extensions]
+  - id: abstract-algebra/fields-and-galois-theory/galois-theory
+    title: "Fundamental theorem of Galois theory"
+    summary: "The correspondence between the intermediate fields of an extension and the subgroups of its symmetry group."
+    prerequisites: [abstract-algebra/fields-and-galois-theory/splitting-fields, abstract-algebra/groups/quotient-groups-and-homomorphisms]
+  - id: abstract-algebra/fields-and-galois-theory/insolvability-of-the-quintic
+    title: "Insolvability of the quintic"
+    summary: "No formula with radicals solves every equation of degree five, because its Galois group is not solvable."
+    prerequisites: [abstract-algebra/fields-and-galois-theory/galois-theory, abstract-algebra/groups/solvable-and-simple-groups]
+  - id: abstract-algebra/fields-and-galois-theory/cyclotomic-fields
+    title: "Cyclotomic fields"
+    summary: "Fields generated by roots of unity, cyclotomic polynomials and their abelian Galois groups."
+    prerequisites: [abstract-algebra/fields-and-galois-theory/galois-theory, discrete-mathematics/number-theory/fermat-and-euler-theorems]
+- id: abstract-algebra/modules-and-categories
+  title: "Modules and categories"
+  pages:
+  - id: abstract-algebra/modules-and-categories/modules
+    title: "Modules"
+    summary: "Vector spaces over a ring instead of a field, free modules, torsion and what no longer works."
+    prerequisites: [abstract-algebra/rings/ideals-and-quotient-rings, algebra/linear-algebra/bases-and-dimension]
+  - id: abstract-algebra/modules-and-categories/modules-over-principal-ideal-domains
+    title: "Modules over principal ideal domains"
+    summary: "One structure theorem behind both abelian groups and the Jordan form, proved with the Smith normal form."
+    prerequisites: [abstract-algebra/modules-and-categories/modules, abstract-algebra/rings/unique-factorisation-domains, abstract-algebra/groups/finitely-generated-abelian-groups, algebra/linear-algebra/jordan-normal-form]
+  - id: abstract-algebra/modules-and-categories/exact-sequences
+    title: "Exact sequences"
+    summary: "Chains of maps where each image is the next kernel, split sequences, and the five and snake lemmas."
+    prerequisites: [abstract-algebra/modules-and-categories/modules]
+  - id: abstract-algebra/modules-and-categories/tensor-products-of-modules
+    title: "Tensor products of modules"
+    summary: "The universal home of bilinear maps over a ring, changing scalars, and why the result can vanish."
+    prerequisites: [abstract-algebra/modules-and-categories/exact-sequences, algebra/linear-algebra/tensor-product]
+  - id: abstract-algebra/modules-and-categories/categories-and-functors
+    title: "Categories and functors"
+    summary: "Objects and arrows as a common language, with functors between categories and natural transformations between functors."
+    prerequisites: [abstract-algebra/groups/quotient-groups-and-homomorphisms, abstract-algebra/modules-and-categories/modules]
+  - id: abstract-algebra/modules-and-categories/universal-properties-and-limits
+    title: "Universal properties and limits"
+    summary: "Defining products, kernels and gluings by the maps they admit rather than by their elements."
+    prerequisites: [abstract-algebra/modules-and-categories/categories-and-functors]
+  - id: abstract-algebra/modules-and-categories/yoneda-lemma
+    title: "Yoneda lemma"
+    summary: "An object is determined by the arrows into it, stated and proved."
+    prerequisites: [abstract-algebra/modules-and-categories/categories-and-functors]
+  - id: abstract-algebra/modules-and-categories/adjoint-functors
+    title: "Adjoint functors"
+    summary: "Pairs of functors such as free and forgetful, with units, counits and the preservation of limits."
+    prerequisites: [abstract-algebra/modules-and-categories/universal-properties-and-limits, abstract-algebra/modules-and-categories/yoneda-lemma]

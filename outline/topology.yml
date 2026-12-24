@@ -1,0 +1,89 @@
+area: topology
+title: Topology
+sections:
+- id: topology/general-topology
+  title: "General topology"
+  pages:
+  - id: topology/general-topology/topological-spaces
+    title: "Topological spaces"
+    summary: "Continuity without distance: open sets, bases, closure and the topologies a set can carry."
+    prerequisites: [real-analysis/metric-spaces/metric-spaces, discrete-mathematics/logic-and-proof/sets-relations-and-functions]
+  - id: topology/general-topology/continuous-maps-and-homeomorphisms
+    title: "Continuous maps and homeomorphisms"
+    summary: "Maps that pull open sets back to open sets, and when two spaces are the same for topology."
+    prerequisites: [topology/general-topology/topological-spaces]
+  - id: topology/general-topology/subspaces-products-and-quotients
+    title: "Subspaces, products and quotients"
+    summary: "Building new spaces from old: restricting, multiplying and gluing, up to the torus and the projective plane."
+    prerequisites: [topology/general-topology/continuous-maps-and-homeomorphisms, discrete-mathematics/logic-and-proof/equivalence-relations-and-partial-orders]
+  - id: topology/general-topology/connectedness
+    title: "Connectedness"
+    summary: "Spaces in one piece, connected by paths or not, and using this to tell spaces apart."
+    prerequisites: [topology/general-topology/continuous-maps-and-homeomorphisms]
+  - id: topology/general-topology/compactness
+    title: "Compactness"
+    summary: "Every open cover has a finite part that still covers, a form of finiteness, up to Tychonoff's theorem."
+    prerequisites: [topology/general-topology/subspaces-products-and-quotients, real-analysis/metric-spaces/compact-metric-spaces]
+  - id: topology/general-topology/separation-axioms-and-urysohns-lemma
+    title: "Separation axioms and Urysohn's lemma"
+    summary: "How well open sets tell points and closed sets apart, and continuous functions built from them."
+    prerequisites: [topology/general-topology/compactness]
+- id: topology/algebraic-topology
+  title: "Algebraic topology"
+  pages:
+  - id: topology/algebraic-topology/homotopy
+    title: "Homotopy"
+    summary: "Deforming one map into another, homotopy equivalence and contractible spaces."
+    prerequisites: [topology/general-topology/subspaces-products-and-quotients]
+  - id: topology/algebraic-topology/fundamental-group
+    title: "Fundamental group"
+    summary: "Loops up to deformation as a group, computed for the circle with the winding number."
+    prerequisites: [topology/algebraic-topology/homotopy, topology/general-topology/connectedness, abstract-algebra/groups/quotient-groups-and-homomorphisms]
+  - id: topology/algebraic-topology/covering-spaces
+    title: "Covering spaces"
+    summary: "Spaces that unwrap another, lifting of paths, and the match between coverings and subgroups."
+    prerequisites: [topology/algebraic-topology/fundamental-group]
+  - id: topology/algebraic-topology/seifert-van-kampen-theorem
+    title: "Seifert-van Kampen theorem"
+    summary: "The fundamental group of a union from those of its parts, with surfaces and the figure eight as examples."
+    prerequisites: [topology/algebraic-topology/fundamental-group, abstract-algebra/groups/free-groups-and-presentations]
+  - id: topology/algebraic-topology/simplicial-complexes-and-euler-characteristic
+    title: "Simplicial complexes and Euler characteristic"
+    summary: "Spaces built from triangles, and an alternating count that does not depend on the triangulation."
+    prerequisites: [topology/general-topology/subspaces-products-and-quotients]
+  - id: topology/algebraic-topology/classification-of-surfaces
+    title: "Classification of surfaces"
+    summary: "Every closed surface is a sphere, a sum of tori or a sum of projective planes, told apart by two invariants."
+    prerequisites: [topology/algebraic-topology/simplicial-complexes-and-euler-characteristic]
+  - id: topology/algebraic-topology/homology
+    title: "Homology"
+    summary: "Counting holes of each dimension with cycles that are not boundaries, computed for simple spaces."
+    prerequisites: [topology/algebraic-topology/simplicial-complexes-and-euler-characteristic, abstract-algebra/groups/finitely-generated-abelian-groups]
+  - id: topology/algebraic-topology/mayer-vietoris-sequence
+    title: "Mayer-Vietoris sequence"
+    summary: "An exact sequence that computes the homology of a union, applied to spheres, tori and surfaces."
+    prerequisites: [topology/algebraic-topology/homology, abstract-algebra/modules-and-categories/exact-sequences]
+  - id: topology/algebraic-topology/brouwer-fixed-point-theorem
+    title: "Brouwer fixed point theorem"
+    summary: "Every continuous map of a ball to itself leaves a point fixed, proved with homology and with Sperner's lemma."
+    prerequisites: [topology/algebraic-topology/homology]
+  - id: topology/algebraic-topology/degree-of-a-map
+    title: "Degree of a map and the hairy ball theorem"
+    summary: "How many times a sphere wraps around itself, and why a sphere has no nowhere-zero tangent field in even dimensions."
+    prerequisites: [topology/algebraic-topology/homology]
+  - id: topology/algebraic-topology/cohomology
+    title: "Cohomology"
+    summary: "The dual of homology, with a product that tells apart spaces having the same homology."
+    prerequisites: [topology/algebraic-topology/mayer-vietoris-sequence]
+  - id: topology/algebraic-topology/de-rham-cohomology
+    title: "De Rham cohomology"
+    summary: "Closed forms modulo exact ones, a way to detect holes with calculus."
+    prerequisites: [geometry/differential-geometry/differential-forms, topology/algebraic-topology/cohomology]
+  - id: topology/algebraic-topology/higher-homotopy-groups
+    title: "Higher homotopy groups"
+    summary: "Maps of spheres up to deformation, the Hopf fibration and why these groups are hard to compute."
+    prerequisites: [topology/algebraic-topology/covering-spaces, topology/algebraic-topology/degree-of-a-map]
+  - id: topology/algebraic-topology/knots
+    title: "Knots"
+    summary: "Closed curves in space, Reidemeister moves, and invariants that prove a knot cannot be undone."
+    prerequisites: [topology/algebraic-topology/homotopy]
