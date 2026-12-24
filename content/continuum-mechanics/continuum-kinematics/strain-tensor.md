@@ -77,7 +77,7 @@ with the larger one at the angle given by $2\theta_p=\operatorname{atan2}\left(\
 
 ## Worked example: three strain gauges
 
-A strain gauge is a thin foil resistor glued to a surface. It measures the elongation along its own axis and nothing else, so one gauge cannot reveal a shear. Three gauges at $0^\circ$, $45^\circ$ and $90^\circ$ (a *rosette*) are enough for the whole strain in the plane of the surface. Suppose they read
+A strain gauge is a thin foil resistor glued to a surface. To a good approximation it responds only to the elongation along its own axis, so one gauge cannot reveal a shear. Three gauges at $0^\circ$, $45^\circ$ and $90^\circ$ (a *rosette*) are enough for the whole strain in the plane of the surface. Suppose they read
 
 $$
 \varepsilon_{0}=400\times10^{-6},\qquad \varepsilon_{45}=500\times10^{-6},\qquad \varepsilon_{90}=-100\times10^{-6}.
@@ -89,7 +89,7 @@ $$
 \varepsilon_{12}=500\times10^{-6}-150\times10^{-6}=350\times10^{-6}.
 $$
 
-The right angle between the axes has closed by $\gamma_{12}=700\times10^{-6}\unit{rad}$, about $0.04^\circ$. The principal strains are $150\times10^{-6}\pm\sqrt{250^2+350^2}\times10^{-6}$, that is $580\times10^{-6}$ and $-280\times10^{-6}$, with the largest elongation at $\theta_p=\tfrac12\operatorname{atan2}(350,250)=27.2^\circ$. None of the three gauges showed so large a value. The quadratic terms neglected are of order $10^{-7}$, less than a thousandth of the strains.
+The right angle between the axes has closed by $\gamma_{12}=700\times10^{-6}\unit{rad}$, about $0.04^\circ$. The principal strains are $150\times10^{-6}\pm\sqrt{250^2+350^2}\times10^{-6}$, that is $580\times10^{-6}$ and $-280\times10^{-6}$, with the largest elongation at $\theta_p=\tfrac12\operatorname{atan2}(350,250)=27.2^\circ$. None of the three gauges showed so large a value. If the rotation of the surface is no larger than these strains, the quadratic terms neglected are of order $10^{-7}$, less than a thousandth of the strains.
 
 ![Left: a unit square of material before (dotted) and after (solid) the plane strain of the example, with displacements enlarged 500 times. The sides change length by the normal strains and the right angle closes by twice the tensor shear strain. Right: elongation of a fibre against its direction. The dots are the three gauges; the extremes, at 27.2 and 117.2 degrees, are the principal strains](../../../figures/continuum-mechanics/continuum-kinematics/strain-components-and-directions.svg)
 
@@ -116,7 +116,7 @@ This is a **compatibility condition**. A field such as $\varepsilon_{11}=ax_2^2$
 - **Losing the factor 2 in shear.** $\gamma_{12}=2\varepsilon_{12}$. Only $\varepsilon_{12}$ rotates as a component of a [tensor](../../geometry/vector-and-tensor-calculus/cartesian-tensors.md); a matrix with $\gamma$ off the diagonal gives wrong principal strains.
 - **Calling a shear an absolute fact.** The components depend on the axes. In principal axes the same state has no shear at all.
 - **Reading displacement as strain.** A large displacement may carry no strain. Only gradients count, and only their symmetric part.
-- **Assuming that strain means force.** A free body heated uniformly expands with $\varepsilon_{ij}=\alpha\,\Delta T\,\delta_{ij}$ (see [thermal expansion](../../thermodynamics/temperature-and-heat/thermal-expansion.md)) and no force is involved.
+- **Assuming that strain means force.** A free isotropic body heated uniformly expands with $\varepsilon_{ij}=\alpha\,\Delta T\,\delta_{ij}$ (see [thermal expansion](../../thermodynamics/temperature-and-heat/thermal-expansion.md)) and no force is involved.
 
 ## Connections
 

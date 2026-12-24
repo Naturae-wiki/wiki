@@ -14,7 +14,7 @@ Fill a glass with water, cover it with a card, turn it upside down and let go of
 
 ## The idea in words
 
-A layer of dense fluid resting on a light one can be in perfect equilibrium, like a pencil on its point. If the interface is exactly level, the pressure is the same all along it and nothing moves. Suppose now that it has a small ripple. Where the interface is higher, the column of fluid above a given level contains less dense fluid and weighs less. There the light fluid is pushed up with less opposition. Where the interface hangs down, the column is heavier and sinks. Every deviation is amplified.
+A layer of dense fluid resting on a light one can be in perfect equilibrium, like a pencil on its point. If the interface is exactly level, the pressure is the same all along it and nothing moves. Suppose now that it has a small ripple. Where the interface is higher, the column of fluid above a given level contains more of the light fluid and less of the dense one, and so it weighs less. There the light fluid is pushed up with less opposition. Where the interface hangs down, the column is heavier and sinks. Every deviation is amplified.
 
 The energy comes from gravity: exchanging the two fluids lowers the centre of mass. What limits the process at the start is inertia, since both fluids have to be moved out of each other's way.
 
@@ -96,13 +96,13 @@ $$
 \dot h^2 = 4\alpha Agh \quad\Rightarrow\quad h = \alpha\,Ag\,t^2,
 $$
 
-as one checks by substitution. The initial wavelength has been forgotten, and only $Ag$ remains to set the scale. The pure number $\alpha$ has to be measured or simulated. Values are typically a few hundredths, and they depend somewhat on the initial disturbances.
+as one checks by substitution. The initial wavelength has been forgotten, and only $Ag$ remains to set the scale. The pure number $\alpha$ has to be measured or simulated. Values are typically a few hundredths (a laser-driven experiment gave $0.038 \pm 0.008$), and they depend somewhat on the initial disturbances.
 
 ## Worked examples
 
 **The glass of water.** With $\rho_2 = 998\unit{kg/m^3}$, $\rho_1 = 1.2\unit{kg/m^3}$ and $\gamma = 0.073\unit{N/m}$, $A \approx 1$ and $\lambda_\text{c} = 1.7\unit{cm}$. The fastest wavelength is $3.0\unit{cm}$, with $s = 37\unit{s^{-1}}$: the amplitude grows by a factor $e$ every $27\unit{ms}$. A ripple of $10\unit{\mu m}$ reaches $1\unit{cm}$, a factor of $1000$, in about $\ln1000/s = 0.19\unit{s}$. (The last part of this growth is no longer in the linear regime, so this is an estimate.)
 
-In a tube so narrow that no unstable ripple fits in it, water does stay up. In a flat gap, half a wavelength must be less than about $\lambda_\text{c}/2 = 9\unit{mm}$. This is why a drinking straw closed at the top holds its water with an open lower end, while a glass does not.
+In a tube so narrow that no unstable ripple fits in it, water does stay up. Take a flat gap, whose walls let the edges of the surface slide freely. The volume of water is fixed, so the longest ripple that fits rises at one wall and sinks at the other: it is half a wavelength. The surface is stable if the gap is narrower than $\lambda_\text{c}/2 = 9\unit{mm}$. If the edges are held fixed, the gap can be wider. This is why a drinking straw closed at the top holds its water with an open lower end, while a glass does not.
 
 **Salt water over fresh water.** Densities $1025$ and $1000\unit{kg/m^3}$ give $A = 0.0123$. A ripple of $10\unit{cm}$ grows at $\sqrt{0.0123\times9.81\times62.8}\unit{s^{-1}} = 2.8\unit{s^{-1}}$, nine times more slowly than it would for water over a vacuum. With $\nu = 1.0\times10^{-6}\unit{m^2/s}$, the approximate viscous formula gives a fastest wavelength of $2.5\unit{mm}$: fine fingers appear first. Taking $\alpha = 0.05$ as an example, the mixing zone reaches $h = 0.15\unit{m}$ after $5\unit{s}$ and $0.61\unit{m}$ after $10\unit{s}$.
 

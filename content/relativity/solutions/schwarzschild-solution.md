@@ -5,12 +5,18 @@ summary: The vacuum spacetime outside a spherical non-rotating mass.
 prerequisites: [relativity/foundations-of-general-relativity/einstein-field-equations, relativity/foundations-of-general-relativity/geodesics]
 tags: [general-relativity, schwarzschild-metric, exact-solutions, schwarzschild-radius, geodesics]
 aliases: [soluzione di Schwarzschild, metrica di Schwarzschild]
+references:
+  - title: "Semiclassical causal geodesics: Schwarzschild spacetime case"
+    author: Aleksandra Pędrak, Andrzej Góźdź, Patryk Mach, Włodzimierz Piechocki
+    url: https://arxiv.org/abs/2611.34358
+    license: CC-BY-4.0
+    note: "Metric in Schwarzschild coordinates, conserved energy and angular momentum, and radial equation of a geodesic (eqs. 1, 8 and 9)."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
 ---
 
-Newton's theory needs one line to describe the gravity of a spherical body: outside it, the potential is $-GM/r$. What takes the place of that line in general relativity? The answer is a metric, that is, a rule which says how much time a clock records and how long a ruler must be at each distance from the mass. Karl Schwarzschild found it in 1916, within months of Einstein's equations. Two things change with respect to flat spacetime. Clocks near the mass run slow compared with clocks far away, and circles around the mass are farther apart than their circumferences suggest. Almost every classic test of general relativity is a study of motion in this one geometry.
+Newton's theory needs one line to describe the gravity of a spherical body: outside it, the potential is $-GM/r$. What takes the place of that line in general relativity? The answer is a metric, that is, a rule which says how much time a clock records and how long a ruler must be at each distance from the mass. Karl Schwarzschild's paper with this metric was presented in January 1916, two months after Einstein's equations. Two things change with respect to flat spacetime. Clocks near the mass run slow compared with clocks far away, and circles around the mass are farther apart than their circumferences suggest. Almost every classic test of general relativity is a study of motion in this one geometry.
 
 ## The metric
 

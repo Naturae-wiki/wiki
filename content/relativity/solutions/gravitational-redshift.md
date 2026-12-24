@@ -82,7 +82,7 @@ $$
 
 A line at $500\unit{nm}$ moves by $1.06\unit{pm}$. The same shift would come from a source receding at $cz = 636\unit{m/s}$. Motions of gas in the solar atmosphere produce Doppler shifts of similar size, which is what makes the measurement difficult.
 
-**A white dwarf.** Take $M = 1.02\,M_\odot$ and $R = 0.0084\,R_\odot$, values like those of Sirius B. Then $z = 2.57\times10^{-4}$, equivalent to $77\unit{km/s}$. For [white dwarfs](../../astrophysics/compact-objects/white-dwarfs.md) in binaries, where the companion reveals the true motion, the shift measures $M/R$.
+**A white dwarf.** Sirius B has $M = 1.018\,M_\odot$ and $R = 5634\unit{km}$. Then $z = 2.67\times10^{-4}$, equivalent to $80\unit{km/s}$. The Hubble Space Telescope has measured $80.65\pm0.77\unit{km/s}$ from a hydrogen line. For [white dwarfs](../../astrophysics/compact-objects/white-dwarfs.md) in binaries, where the companion reveals the true motion, the shift measures $M/R$.
 
 **A neutron star.** For $1.4\,M_\odot$ and $12\unit{km}$, $r_\text s/R = 0.345$ and $1+z = 1/\sqrt{0.655} = 1.235$. A photon that leaves with $1.00\unit{keV}$ arrives with $0.81\unit{keV}$. The weak-field formula would give $z = 0.172$: it is no longer good enough.
 

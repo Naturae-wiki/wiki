@@ -43,7 +43,7 @@ $$
 \vec F_\text{rad} = m\tau\,\dot{\vec a} = \frac{q^2}{6\pi\varepsilon_0c^3}\,\dot{\vec a}
 $$
 
-This is the **Abraham-Lorentz force**. It is proportional to the *rate of change of the acceleration*. The argument shows only that this force is sufficient, not that it is the only one possible: a force that does no work on average could be added. A direct calculation confirms it. Take a small charged spherical shell of radius $R$ and add up the forces that its parts exert on one another, with the delay due to the finite speed of light. For slow motion the result, quoted here without proof, is
+This is the **Abraham-Lorentz force**. It is proportional to the *rate of change of the acceleration*. The argument shows only that this force is sufficient, not that it is the only one possible: a force that does no work on average could be added. A direct calculation settles the matter. Take a small charged spherical shell of radius $R$ and add up the forces that its parts exert on one another, with the delay due to the finite speed of light. For slow motion the result, quoted here without proof, is
 
 $$
 \vec F_\text{self} = -\frac{q^2}{6\pi\varepsilon_0c^2R}\,\vec a + \frac{q^2}{6\pi\varepsilon_0c^3}\,\dot{\vec a} + \dots
@@ -67,7 +67,7 @@ $$
 \vec a = \vec a_0\,e^{t/\tau}
 $$
 
-Unless $\vec a_0 = 0$, a free charge accelerates itself without limit, by a factor $e$ every $10^{-23}\unit s$. Nothing of the kind happens.
+Unless $\vec a_0 = 0$, a free charge accelerates itself without limit, by a factor $e$ every $6\times10^{-24}\unit s$ for an electron. Nothing of the kind happens.
 
 **Pre-acceleration.** One can reject these solutions by demanding that $\vec a$ stay bounded in the distant future. Multiply the equation by $e^{-t/\tau}$ to get $\frac{\dd}{\dd t}(\vec a\,e^{-t/\tau}) = -\vec F e^{-t/\tau}/m\tau$, and integrate from $t$ to infinity:
 
@@ -89,7 +89,7 @@ $$
 m\vec a \approx \vec F + \tau\,\frac{\dd\vec F}{\dd t}
 $$
 
-where $\dd\vec F/\dd t$ is the rate of change along the path of the particle. This is the low-speed form of the **Landau-Lifshitz equation**. It contains no derivative of the acceleration, needs only the initial position and velocity, and has neither runaways nor pre-acceleration. The error is of relative order $(\omega\tau)^2$ for a force of angular frequency $\omega$: a sinusoidal force gives $1 - i\omega\tau$ in place of the exact factor $1/(1 + i\omega\tau)$. For visible light $\omega\tau \approx 2\times10^{-8}$.
+where $\dd\vec F/\dd t$ is the rate of change along the path of the particle. This is the low-speed form of the **Landau-Lifshitz equation**. It contains no derivative of the acceleration, needs only the initial position and velocity, and has neither runaways nor pre-acceleration. The error is of relative order $(\omega\tau)^2$ for a force of angular frequency $\omega$: a sinusoidal force, written as $e^{-i\omega t}$, gives $1 - i\omega\tau$ in place of the exact factor $1/(1 + i\omega\tau)$. For visible light $\omega\tau \approx 2\times10^{-8}$.
 
 ## Worked examples
 
@@ -99,7 +99,7 @@ $$
 \ddot{\vec x} + \Gamma\dot{\vec x} + \omega_0^2\vec x = 0,\qquad \Gamma = \tau\omega_0^2
 $$
 
-This is an ordinary damped oscillator. Its amplitude falls as $e^{-\Gamma t/2}$ and its energy as $e^{-\Gamma t}$. For an electron that oscillates at the frequency of light of $500\unit{nm}$, $\omega_0 = 3.77\times10^{15}\unit{rad/s}$ and $\Gamma = 8.9\times10^7\unit{s^{-1}}$. The energy lasts $1/\Gamma = 11\unit{ns}$, some $6.7\times10^6$ cycles. Many excited atoms live for a time of this order.
+This is an ordinary damped oscillator. Its amplitude falls as $e^{-\Gamma t/2}$ and its energy as $e^{-\Gamma t}$. For an electron that oscillates at the frequency of light of $500\unit{nm}$, $\omega_0 = 3.77\times10^{15}\unit{rad/s}$ and $\Gamma = 8.9\times10^7\unit{s^{-1}}$. The energy falls by a factor $e$ in $1/\Gamma = 11\unit{ns}$, some $6.7\times10^6$ cycles. Many excited atoms live for a time of this order.
 
 A wave that dies out is not perfectly monochromatic. The width of its spectral line in angular frequency is $\Gamma$. In wavelength it is $\Delta\lambda = \lambda^2\Gamma/2\pi c$. With $\omega_0 = 2\pi c/\lambda$ this is $2\pi c\tau = 1.2\times10^{-14}\unit m$, the same for every $\lambda$. This is the classical *natural width*.
 
@@ -136,7 +136,7 @@ with $I = \tfrac12\varepsilon_0cE_0^2$ and $\sigma_T = \frac{8\pi}{3}(e^2/4\pi\v
 - **Expecting $\vec F_\text{rad}$ to oppose the velocity.** For periodic motion it does so on average. In general it follows $\dot{\vec a}$.
 - **Finding a paradox in constant acceleration.** There $\dot{\vec a} = 0$ and $\vec F_\text{rad} = 0$, yet $P \neq 0$. The energy comes, for the time being, from the field near the charge. The account closes when the acceleration starts and ends.
 - **Solving the third-order equation numerically forward in time.** Rounding errors excite the runaway, and it soon swamps everything. Use the reduced form.
-- **Using these formulas at high speed.** The relativistic equation, due to Dirac, has the same difficulties, and the same cure. For electrons of very high energy in intense fields the reaction becomes large, and photon emission must be treated by quantum theory.
+- **Using these formulas at high speed.** The relativistic form, called the Lorentz-Abraham-Dirac equation, has the same difficulties, and the same cure. For electrons of very high energy in intense fields the reaction becomes large, and photon emission must be treated by quantum theory.
 
 ## Connections
 

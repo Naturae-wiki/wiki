@@ -29,7 +29,7 @@ $$
 \nu_i = \sum_{j=1}^M R_{ij}\,\mu_j + \beta_i .
 $$
 
-The sum over all measured bins, $\varepsilon_j = \sum_iR_{ij}\le1$, is the **efficiency** for true bin $j$: the probability that the event is recorded somewhere. The matrix is found with a calibration source or a detector simulation. We assume that it is known, and that the events are independent, so that $n_i$ is a [Poisson](../../probability-and-statistics/probability/binomial-and-poisson-distributions.md) variable of mean $\nu_i$ and variance $\nu_i$.
+The sum over all measured bins, $\varepsilon_j = \sum_iR_{ij}\le1$, is the **efficiency** for true bin $j$: the probability that the event is recorded somewhere. The matrix is found with a calibration source or a detector simulation. We assume that it is known, and that events are produced at random and independently, so that $n_i$ is a [Poisson](../../probability-and-statistics/probability/binomial-and-poisson-distributions.md) variable of mean $\nu_i$ and variance $\nu_i$.
 
 ## Direct inversion, and why it fails
 

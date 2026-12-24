@@ -107,7 +107,7 @@ and so $\tilde V_\text{in} = (1 + 3s + s^2)\,\tilde V_\text{out}$. At $\omega = 
 
 ## Worked examples
 
-**Hum and speech.** A signal contains speech around $1\unit{kHz}$ and a disturbance from the mains at $50\unit{Hz}$, of equal amplitude. A high-pass filter with $R = 10\unit{k\Omega}$ and $C = 32\unit{nF}$ has $f_\text c = 500\unit{Hz}$. It lets through $0.0995$ of the disturbance ($-20\unit{dB}$) and $0.894$ of the speech ($-1.0\unit{dB}$). The speech is now nine times stronger.
+**Hum and speech.** A signal contains speech around $1\unit{kHz}$ and a disturbance from the mains at $50\unit{Hz}$, of equal amplitude. A high-pass filter with $R = 10\unit{k\Omega}$ and $C = 32\unit{nF}$ has $f_\text c = 500\unit{Hz}$. It lets through $0.10$ of the disturbance ($-20\unit{dB}$) and $0.89$ of the speech ($-1.0\unit{dB}$). The amplitude of the speech is now nine times that of the hum.
 
 **A loudspeaker crossover.** For the large speaker, treated as a resistor of $8.0\unit\Omega$, we want a second-order Butterworth low-pass filter at $3.0\unit{kHz}$. From $\mathcal Q = R/\omega_0L = 1/\sqrt2$,
 
@@ -137,7 +137,7 @@ At $5\unit{kHz}$, $T/4RC = 0.50$ and $V_\text m = 0.46\unit V$, the value reache
 
 - **Taking the cutoff as a sharp edge.** It is the point at $-3\unit{dB}$ by convention.
 - **Forgetting source and load.** A load $R_\text L$ across the output of the RC low-pass filter lowers the gain at zero frequency to $R_\text L/(R + R_\text L)$ and raises the cutoff.
-- **Ignoring the phase.** Different frequencies are delayed by different times, and a pulse changes shape even if all gains are 1.
+- **Ignoring the phase.** In general different frequencies are delayed by different times, and a pulse changes shape even if all gains are 1.
 - **Using $10\log$ for amplitudes.** The factor 20 is for voltages, 10 for powers.
 - **Hoping for an ideal filter.** A gain of 1 up to a frequency and 0 beyond cannot be built. Its response to a sudden pulse would begin before the pulse arrives. One can only come close to it, with more components and a longer delay.
 - **Trusting ideal components.** At high frequency a coil behaves like a capacitor and a capacitor like a coil, and a filter may start to let signals through again.

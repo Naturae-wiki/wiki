@@ -88,7 +88,7 @@ $$
 A = \frac{3\varepsilon_d}{\varepsilon_m+2\varepsilon_d}, \qquad B = \frac{\varepsilon_m-\varepsilon_d}{\varepsilon_m+2\varepsilon_d} .
 $$
 
-The term in $B$ is the field of a dipole $p = 4\pi\varepsilon_0\varepsilon_da^3B\,E_0$. The response is largest when
+The term in $B$ is the field of a dipole $p = 4\pi\varepsilon_0\varepsilon_da^3B\,E_0$. If $\varepsilon_m''$ is small and varies slowly, the response is largest when
 
 $$
 \varepsilon_m'(\omega) = -2\varepsilon_d ,
@@ -130,7 +130,7 @@ The resonance depends on $\varepsilon_d$ within a few tens or hundreds of nanome
 
 - **Confusing the three plasmons.** The bulk oscillation of free electrons is at $\omega_p$; the surface wave exists at all frequencies up to $\omega_p/\sqrt{1+\varepsilon_d}$; the sphere resonates at $\omega_p/\sqrt{1+2\varepsilon_d}$ (values for $\varepsilon_b = 1$).
 - **Expecting confinement without a price.** The more the field is compressed, the more of the energy is in the metal, and the faster it is lost. Near the upper limit $\ell_p$ shrinks to less than a micrometre.
-- **Saying that the diffraction limit is violated.** That limit concerns waves propagating in a uniform medium. The field of a plasmon is evanescent and does not travel away.
+- **Saying that the diffraction limit is violated.** That limit concerns waves propagating in a uniform medium. The field of a plasmon is evanescent: it decays away from the surface and does not radiate into the space around it.
 - **Applying the sphere formula to large particles.** Beyond a radius of about 20 or $30\unit{nm}$ the field is not uniform over the particle, radiation adds damping, and the resonance shifts to the red.
 - **Trusting local permittivities at every scale.** For gaps or particles of one or two nanometres, quantum and non-local effects become important.
 

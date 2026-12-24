@@ -77,7 +77,7 @@ $$
 \mathrm{Ra}_\text{c} = \frac{(3\pi^2/2)^3}{\pi^2/2} = \frac{27\pi^4}{4} \approx 657.5 .
 $$
 
-**Rigid plates.** Between solid plates the fluid sticks, and the conditions are $w = \partial w/\partial z = \theta = 0$. The equations are the same, but the solution at threshold has to be found numerically. It gives $\mathrm{Ra}_\text{c} = 1708$ at $a = 3.12$. The extra friction at the plates raises the threshold. The wavelength is $2\pi h/a = 2.02\,h$, so each roll, half a wavelength wide, is almost as wide as it is high.
+**Rigid plates.** Between solid plates the fluid sticks, and the conditions are $w = \partial w/\partial z = \theta = 0$. The equations are the same, but the solution at threshold has to be found numerically. It gives $\mathrm{Ra}_\text{c} = 1708$ at $a = 3.12$. The extra friction at the plates raises the threshold. The wavelength is $2\pi h/a = 2.02\,h$, so each roll, half a wavelength wide, is about as wide as it is high.
 
 ![Left: streamlines and isotherms of the first motion in a layer with stress-free surfaces. Warm fluid rises in the middle and bends the isotherms upwards; neighbouring rolls turn in opposite senses. Right: Rayleigh number above which a disturbance of given wavenumber grows, for free surfaces and for rigid plates. The lowest point of each curve is the threshold of convection and selects the width of the rolls](../../../figures/fluid-dynamics/instabilities-and-turbulence/convection-rolls-and-threshold.svg)
 

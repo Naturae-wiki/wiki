@@ -88,7 +88,7 @@ $$
 
 If the light is unpolarized, its two polarizations flicker independently and only half of the intensity pairs contribute, which gives a further factor $\tfrac12$.
 
-**Signal and noise.** Let $A$ be the area of each collector, in $\mathrm{m^2}$, $\eta$ the detection efficiency, and $n$ the number of photons per unit area, time and optical bandwidth, a pure number per $\mathrm{m^2}$. With an optical bandwidth $\Delta\nu$ each detector registers on average $N = \eta An\,\Delta\nu\,T$ counts in the time $T$. The excess of the product of the two counts is $\tfrac12|\gamma_{12}|^2N^2\tau_c/T$. Its random fluctuation is about $N$, because each count fluctuates independently by $\sqrt N$. Averaging over the $t/T$ intervals of an observation of length $t$, and using $\Delta\nu\,\tau_c \approx 1$,
+**Signal and noise.** Let $A$ be the area of each collector, in $\mathrm{m^2}$, $\eta$ the detection efficiency, and $n$ the number of photons per unit area, time and optical bandwidth, a pure number per $\mathrm{m^2}$. With an optical bandwidth $\Delta\nu$ each detector registers on average $N = \eta An\,\Delta\nu\,T$ counts in the time $T$. The instrument multiplies the *deviations* of the two counts from their means. The average of this product is the signal, $\tfrac12|\gamma_{12}|^2N^2\tau_c/T$. Its random fluctuation is about $N$, because each deviation is mostly shot noise of size $\sqrt N$, independent of the other. Averaging over the $t/T$ intervals of an observation of length $t$, and using $\Delta\nu\,\tau_c \approx 1$,
 
 $$
 \frac SN \approx \tfrac12\,\eta An\,|\gamma_{12}|^2\sqrt{\frac tT} .

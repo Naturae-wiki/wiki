@@ -23,13 +23,13 @@ How they survive differs from one flow to another, and there is no single road t
 
 ## When every disturbance dies
 
-Let $\vec U(\vec r)$ be a steady flow of an incompressible fluid of kinematic viscosity $\nu$ between fixed or steadily moving walls, and $\vec U + \vec u$ another flow with the same boundary values, so that $\vec u = 0$ at the walls. We do *not* assume that $\vec u$ is small. Subtract the [Navier-Stokes equations](../viscous-fluids/navier-stokes-equations.md) of the two flows:
+Let $\vec U(\vec r)$ be a steady flow of an incompressible fluid of kinematic viscosity $\nu$ between walls that are fixed or slide steadily along themselves, and $\vec U + \vec u$ another flow with the same boundary values, so that $\vec u = 0$ at the walls. We do *not* assume that $\vec u$ is small. Subtract the [Navier-Stokes equations](../viscous-fluids/navier-stokes-equations.md) of the two flows:
 
 $$
 \frac{\partial\vec u}{\partial t} + (\vec U\cdot\nabla)\vec u + (\vec u\cdot\nabla)\vec U + (\vec u\cdot\nabla)\vec u = -\frac1\rho\nabla p' + \nu\nabla^2\vec u,\qquad \nabla\cdot\vec u = 0,
 $$
 
-where $p'$ is the difference of the pressures. Take the scalar product with $\vec u$ and integrate over the volume. We assume that $\vec u$ is periodic, or vanishes, in the directions without walls.
+where $p'$ is the difference of the pressures. Take the scalar product with $\vec u$ and integrate over the volume. We assume that $\vec u$ and $p'$ are periodic, or vanish, in the directions without walls.
 
 - The second and fourth terms are $\vec U\cdot\nabla(\tfrac12u^2)$ and $\vec u\cdot\nabla(\tfrac12u^2)$. Both velocities have zero divergence, so these are divergences of $\tfrac12u^2\vec U$ and $\tfrac12u^2\vec u$. Their integrals become fluxes through the boundary and vanish.
 - The pressure term is $-\nabla\cdot(p'\vec u)/\rho$ and vanishes in the same way.
@@ -69,7 +69,7 @@ $$
 A^4 - A^2 - r = 0 \quad\Rightarrow\quad A^2 = \frac{1 \pm\sqrt{1 + 4r}}{2} .
 $$
 
-For $-\tfrac14 < r < 0$ both roots are positive. The larger is stable, and the smaller is a *threshold*. At $r = -0.1$ the threshold is $A = 0.34$ and the upper state $A = 0.94$. A disturbance of $0.33$ dies, one of $0.35$ grows threefold. The transition is sudden, and there is hysteresis: once established, the upper state persists until $r$ falls below $-\tfrac14$.
+For $-\tfrac14 < r < 0$ both roots are positive. The larger is stable, and the smaller is a *threshold*. At $r = -0.1$ the threshold is $A = 0.34$ and the upper state $A = 0.94$. A disturbance of $0.33$ dies, one of $0.35$ grows to $0.94$. The transition is sudden, and there is hysteresis: once established, the upper state persists until $r$ falls below $-\tfrac14$.
 
 ![Steady amplitudes of a disturbance against the control parameter; arrows show how the amplitude changes in time. Left: the smooth flow gives way gradually to a new flow. Right: to the left of r = 0 the smooth flow survives small disturbances but not those above the dashed threshold, which lead at once to the upper state](../../../figures/fluid-dynamics/instabilities-and-turbulence/gradual-and-sudden-onset.svg)
 
@@ -79,7 +79,7 @@ For $-\tfrac14 < r < 0$ both roots are positive. The larger is stable, and the s
 
 **Waves in a boundary layer.** In the laminar layer on a flat plate, very small waves travelling downstream, called *Tollmien-Schlichting waves*, begin to grow when the Reynolds number based on the displacement thickness $\delta^*$ exceeds about 520. Viscosity plays a surprising part here: it shifts the phase between the components of the velocity, and so *allows* the wave to extract energy. As the wave is carried along it grows, becomes three-dimensional and breaks down into spots of turbulence, which spread and merge. If the stream is noisy or the wall rough, disturbances are large from the start and the stage of waves is skipped (*bypass* transition).
 
-**Pipes.** Laminar flow in a circular pipe follows the second picture in an extreme form. As far as calculations and experiments tell, it is stable to infinitely small disturbances at *every* Reynolds number. The threshold amplitude, however, becomes smaller as $\mathrm{Re}$ grows. In ordinary pipes the unavoidable disturbances exceed it above about $2000$, while with great care laminar flow has been kept up to values tens of times higher. Near the lower limit turbulence comes in isolated patches called *puffs*, tens of diameters long, carried along by the flow. A puff may decay or split into two, at unpredictable moments. Turbulence lasts if splitting is the more frequent, and measurements put the balance at $\mathrm{Re} \approx 2040$. So a critical value does exist for pipes, but it is a statistical property of many puffs, not the threshold of an instability of the smooth flow.
+**Pipes.** Laminar flow in a circular pipe follows the second picture in an extreme form. As far as calculations and experiments tell, it is stable to infinitely small disturbances at *every* Reynolds number. The threshold amplitude, however, becomes smaller as $\mathrm{Re}$ grows. In ordinary pipes the unavoidable disturbances exceed it above about $2000$, while with great care laminar flow has been kept up to values tens of times higher. Near the lower limit turbulence comes in isolated patches called *puffs*, tens of diameters long, carried along by the flow. A puff may decay or split into two, at unpredictable moments. Turbulence lasts if splitting is the more frequent, and experiments put the balance at $\mathrm{Re} \approx 2040$, with an uncertainty of about 20. So a critical value does exist for pipes, but it is a statistical property of many puffs, not the threshold of an instability of the smooth flow.
 
 ## Worked example: air along a plate
 

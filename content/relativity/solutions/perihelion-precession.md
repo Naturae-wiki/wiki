@@ -5,6 +5,12 @@ summary: The anomalous advance of planetary orbits, notably Mercury's, explained
 prerequisites: [relativity/solutions/schwarzschild-solution]
 tags: [general-relativity, perihelion, mercury, orbits, schwarzschild-metric, tests-of-relativity]
 aliases: [precessione del perielio, avanzamento del perielio, precessione del perielio di Mercurio]
+references:
+  - title: "The advance of Mercury's perihelion"
+    author: Bertrand Berche, Ernesto Medina
+    url: https://arxiv.org/abs/2402.04643
+    license: CC-BY-4.0
+    note: "Contributions to Mercury's advance: equinoxes 5025.6, planets 531.5, solar asphericity 0.01, remainder 42.6, relativity 42.98 arcseconds per century; special relativity alone gives a sixth."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -20,7 +26,7 @@ $$
 \Delta\varphi = \frac{6\pi GM}{c^2a\,(1-e^2)}
 $$
 
-in radians, to first order in $GM/(c^2a)$. Here $G$ is the gravitational constant in $\mathrm{m^3\,kg^{-1}\,s^{-2}}$ and $c$ the speed of light. The length $p = a(1-e^2)$ is the *semi-latus rectum* of the ellipse, so $\Delta\varphi = 3\pi r_\text s/p$.
+in radians, to first order in $GM/(c^2p)$, where $p = a(1-e^2)$ is the *semi-latus rectum* of the ellipse. Here $G$ is the gravitational constant in $\mathrm{m^3\,kg^{-1}\,s^{-2}}$ and $c$ the speed of light. In terms of $p$ the angle is $\Delta\varphi = 3\pi r_\text s/p$.
 
 ## The orbit equation
 
@@ -102,7 +108,7 @@ $$
 0.10352''\times415.20 = 42.98''\ \text{per century}.
 $$
 
-The motion seen from the Earth is much larger. Most of it is apparent: the reference direction, the equinox, itself moves by about $5000''$ per century because of the [precession](../../mechanics/rigid-body/precession-and-nutation.md) of the Earth's axis. The other planets, mainly Venus, Jupiter and the Earth, really turn the ellipse by a little more than $530''$. What was left over, first noticed by Urbain Le Verrier in 1859, was about $43''$. The flattening of the Sun adds less than a tenth of a second of arc.
+The motion seen from the Earth is much larger. Most of it is apparent: the reference direction, the equinox, itself moves by about $5000''$ per century because of the [precession](../../mechanics/rigid-body/precession-and-nutation.md) of the Earth's axis. The other planets, mainly Venus, Jupiter and the Earth, really turn the ellipse by a little more than $530''$. A remainder is left over. Urbain Le Verrier noticed it in 1859 and put it at $38''$; Simon Newcomb corrected it to $43''$ in 1882. The flattening of the Sun adds less than a tenth of a second of arc.
 
 **Other systems.** The formula gives $8.6''$ per century for Venus, $3.8''$ for the Earth and $1.4''$ for Mars. For two comparable masses the same formula holds to this order, with $M$ the total mass and $a$ the semi-major axis of the relative orbit. The binary pulsar PSR B1913+16 has a total mass of $2.83\,M_\odot$, a period of $0.323$ days and $e = 0.617$. Kepler's third law gives $a = 1.95\times10^9\unit m$, and the advance is $4.2$ degrees *per year*. There the logic is reversed: the measured rate is used to find the total mass.
 
@@ -118,7 +124,7 @@ The motion seen from the Earth is much larger. Most of it is apparent: the refer
 - **Attributing all of Mercury's precession to relativity.** Relativity supplies the last 43 seconds of arc out of more than 570 of real motion.
 - **Comparing advances per orbit and per century.** Venus has a smaller value per orbit and also fewer orbits.
 - **Forgetting $1-e^2$.** For Mercury it matters by 4 percent, for the binary pulsar by 38 percent.
-- **Explaining it as the growth of mass with speed.** Special relativity added to Newton's force does not give the right number. The whole Schwarzschild metric is needed.
+- **Explaining it as the growth of mass with speed.** Special relativity added to Newton's force gives only about a sixth of the observed excess. The whole Schwarzschild metric is needed.
 - **Reading "advance" as a change of the orbital plane.** The ellipse turns within its plane. The Sun's rotation, neglected here, has a further and much smaller effect.
 
 ## Connections

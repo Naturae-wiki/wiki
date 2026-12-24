@@ -72,7 +72,7 @@ $$
 (\vec r\times\vec f)_i = \sum_j\frac{\partial M_{ij}}{\partial x_j} - \frac{\partial l_i}{\partial t}
 $$
 
-which is the last line of the table. A stress tensor that was not symmetric would make the field exert a torque on itself, with nothing to account for it.
+which is the last line of the table. A stress tensor that was not symmetric would leave an extra torque here, which $\vec r\times\vec g$ and its flux could not account for.
 
 **Global form.** Let $\vec P$ and $\vec L$ be the momentum and angular momentum of the matter in $V$, and suppose that only electromagnetic forces act. Then
 
@@ -90,11 +90,11 @@ $$
 F = qvB = \frac{\mu_0q^2v^2}{4\pi d^2} = \frac{v^2}{c^2}\,\frac{q^2}{4\pi\varepsilon_0d^2}
 $$
 
-This force is along $-y$, while the electric forces between the two act along the line that joins them, the $x$ axis. Nothing balances it. So $\vec P$ is not constant, and at that instant the momentum in the field changes at the opposite rate. For two electrons at $10^6\unit{m/s}$ this ratio is $1.1\times10^{-5}$: small, which is why the third law works so well in ordinary mechanics.
+This force is along $-y$, while the electric forces between the two act along the line that joins them, the $x$ axis. Nothing balances it. So $\vec P$ is not constant, and at that instant the momentum in the field changes at the opposite rate (radiation is negligible at low speed). For two electrons at $10^6\unit{m/s}$ the magnetic force is $v^2/c^2 = 1.1\times10^{-5}$ of the electric one: small, which is why the third law works so well in ordinary mechanics.
 
 ## Worked example: the cylinders that start to turn
 
-A long solenoid of radius $R$ with $n$ turns per metre carries the current $I$. Inside, $B = \mu_0nI$ along $\uK$; outside, $B = 0$. Two insulating cylinders of length $\ell$, free to turn, share its axis. The inner one, of radius $a < R$, has charge $+Q$ spread uniformly on its surface; the outer one, of radius $b > R$, has $-Q$. We take $\ell\gg b$ and neglect the ends. By [Gauss's law](../electrostatics-in-vacuum/gauss-law.md), at distance $s$ from the axis,
+A long solenoid of radius $R$ with $n$ turns per metre carries the current $I$. Inside, $B = \mu_0nI$ along $\uK$; outside, $B = 0$. Two insulating cylinders of length $\ell$, free to turn, share its axis. The inner one, of radius $a < R$, has charge $+Q$ spread uniformly on its surface; the outer one, of radius $b > R$, has $-Q$. The winding is thin and has no net charge, so it does not change $\vec E$ on either side of it. We take $\ell\gg b$ and neglect the ends. By [Gauss's law](../electrostatics-in-vacuum/gauss-law.md), at distance $s$ from the axis,
 
 $$
 \vec E = \frac{Q}{2\pi\varepsilon_0\ell s}\,\vers s\quad\text{for } a < s < b
@@ -147,8 +147,8 @@ The outer cylinder receives $-3.5\times10^{-10}\unit{J\,s}$. If it has a mass of
 
 ## Common mistakes and limits
 
-- **Thinking that field momentum needs motion.** It needs only $\vec E\times\vec B\ne0$. In static fields the energy flux runs in closed paths, and so does the momentum density.
-- **Using the fields of one body only.** $\vec g$ is quadratic, and here it exists only because of the *cross* product of one body's $\vec E$ with another's $\vec B$.
+- **Thinking that field momentum needs motion.** It needs only $\vec E\times\vec B\ne0$. In static fields that do no work on charges ($\vec J\cdot\vec E = 0$) the energy flux has zero divergence: it circulates, and so does the momentum density.
+- **Using the fields of one body only.** $\vec g$ is quadratic, and here it comes entirely from the product of one body's $\vec E$ with another's $\vec B$.
 - **Changing origin halfway.** $\vec l$ and $M_{ij}$ depend on the origin. If the total momentum is not zero, the total $\int\vec l\,\dd V$ does too.
 - **Forgetting the surface term.** "Conserved" for a finite region means balanced, not constant.
 - **Forgetting non-electromagnetic forces.** The forces that hold the charges on the cylinders or the coil in place must be added to the balance of matter when they come from outside.

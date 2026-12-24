@@ -5,6 +5,12 @@ summary: Locking the phases of many longitudinal modes to produce a train of ult
 prerequisites: [optics/lasers/optical-resonators]
 tags: [optics, lasers, mode-locking, ultrashort-pulses, longitudinal-modes, time-bandwidth-product]
 aliases: [aggancio di fase dei modi, sincronizzazione dei modi, laser a modi agganciati]
+references:
+  - title: "refractiveindex.info database: fused silica (n)"
+    author: M. N. Polyanskiy and contributors (data of I. H. Malitson)
+    url: https://raw.githubusercontent.com/polyanskiy/refractiveindex.info-database/main/database/data/main/SiO2/nk/Malitson.yml
+    license: CC0-1.0
+    note: Dispersion formula, used to compute the group-delay dispersion of 36 fs2 per millimetre at 800 nm.
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -65,7 +71,7 @@ $$
 \tau_\text{p} = 2\sqrt{\ln2}\;T_0, \qquad B = \frac{\sqrt{\ln2}}{\pi T_0} \quad\Rightarrow\quad \tau_\text{p}B = \frac{2\ln2}\pi = 0.441 .
 $$
 
-The value depends on the shape; for a pulse of the form $1/\cosh^2$ it is $0.315$. Any other relation between the phases, except one that is linear in frequency (which only displaces the pulse in time), makes a Gaussian spectrum give a *longer* pulse. A pulse with the minimum duration for its spectrum is called **transform-limited**.
+The value depends on the shape; for a pulse of the form $1/\cosh^2$ it is $0.315$. Any other relation between the phases, except one that is linear in frequency (which only displaces the pulse in time), makes a given spectrum give a *longer* pulse, if the duration is measured by the root-mean-square spread of the intensity in time. A pulse with the minimum duration for its spectrum is called **transform-limited**.
 
 ## What locks the phases
 
@@ -79,7 +85,7 @@ The fastest version uses the *optical Kerr effect*. The refractive index of a cr
 
 ## The role of dispersion
 
-The derivation required modes at *exactly* equal distances. With dispersion the group index varies with frequency, and so does the spacing. In the language of time, different colours take different times to go round, and the pulse spreads.
+The derivation required modes at *exactly* equal distances. With dispersion the group index varies with frequency, and so does the spacing of the cavity resonances. In the language of time, different colours take different times to go round, and the pulse spreads. In a laser that stays locked the locking mechanism still forces the emitted lines to be equidistant, but over a narrower band or with unequal phases, and the pulse is longer.
 
 Suppose that a transform-limited Gaussian pulse passes through an element that gives its component at $\omega$, measured from the centre, the phase $\tfrac12D\omega^2$. $D$ is the **group-delay dispersion**, in $\mathrm{s^2}$. The spectrum becomes $e^{-\omega^2(T_0^2-iD)/2}$. The inverse transform is again a Gaussian, with $T_0^2$ replaced by $T_0^2-iD$, and
 
@@ -101,11 +107,11 @@ The spreading is worse for short pulses. A femtosecond laser must therefore cont
 
 - Number of modes: $B/\Delta\nu = 5.9\times10^5$.
 - Shortest Gaussian pulse: $0.441/B = 9.4\unit{fs}$. The period of the light is $2.7\unit{fs}$, so there are three or four oscillations. The pulse occupies $2.8\unit{\mu m}$ of a cavity almost two metres long.
-- With an average output of $0.50\unit{W}$, each pulse has the energy $0.50\unit{W}/80\unit{MHz} = 6.3\unit{nJ}$. The peak power of a Gaussian pulse is $0.94$ times energy over duration, about $0.63\unit{MW}$: more than a million times the average.
+- With an average output of $0.50\unit{W}$, each pulse has the energy $0.50\unit{W}/80\unit{MHz} = 6.3\unit{nJ}$. The peak power of a Gaussian pulse is $0.94$ times energy over duration, about $0.62\unit{MW}$: more than a million times the average.
 
 **A helium-neon laser.** The gain is $1.5\unit{GHz}$ wide, so no pulse can be much shorter than $0.441/(1.5\unit{GHz}) = 0.29\unit{ns}$. In a cavity of $30\unit{cm}$ the round trip is $2.0\unit{ns}$ and only about three modes oscillate. The "pulses" are then only a deep modulation of the intensity. Short pulses need a medium with a broad gain, such as titanium-sapphire or dyes.
 
-**Three millimetres of glass.** For fused silica at $800\unit{nm}$ the group-delay dispersion is about $36\unit{fs^2}$ per millimetre, so a plate of $3.0\unit{mm}$ has $D = 108\unit{fs^2}$. A pulse of $10\unit{fs}$ comes out with $\tau' = 10\sqrt{1+2.99^2}\unit{fs} = 32\unit{fs}$. One of $100\unit{fs}$ comes out with $100.05\unit{fs}$.
+**Three millimetres of glass.** For fused silica at $800\unit{nm}$ the group-delay dispersion is about $36\unit{fs^2}$ per millimetre, so a plate of $3.0\unit{mm}$ has $D = 108\unit{fs^2}$. A pulse of $10\unit{fs}$ comes out with $\tau' = 10\sqrt{1+2.99^2}\unit{fs} = 32\unit{fs}$. One of $100\unit{fs}$ comes out with $100.04\unit{fs}$.
 
 ## Checks and limiting cases
 

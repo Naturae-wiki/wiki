@@ -2,8 +2,9 @@
 
 Left: a Gaussian pulse and the frequency shift it acquires by self-phase modulation. Centre: its
 power spectrum before and after a peak nonlinear phase of 3.5 pi, by a numerical Fourier integral.
-Right: radius of a Gaussian beam entering a Kerr medium at its waist, against distance, for several
-powers in units of the power at which spreading and focusing balance.
+Right: root-mean-square radius of a Gaussian beam entering a Kerr medium at its waist, against
+distance, for several powers in units of the power at which spreading and focusing balance. For
+twice that power the curve stops where the intensity on the axis diverges.
 Used by content/optics/nonlinear-optics/kerr-effect.md.
 
 Writes a small hand-built SVG (no matplotlib) next to this script.
@@ -58,7 +59,8 @@ for phi, color, dash in ((0, BLUE, "2 3"), (PHI, RED, "")):
     top = max(v for _, v in s)
     out.append(poly([(wx(w), YB - 170 * v / top) for w, v in s], color, dash))
 
-# --- Beam radius: (w/w0)^2 = 1 + (1 - p) (z/zR)^2, down to a tenth of the initial radius ---
+# --- Rms beam radius: (w/w0)^2 = 1 + (1 - p) (z/zR)^2, valid up to the collapse of the centre ---
+Z_COLLAPSE = 0.581               # for p = 2, from a numerical solution of the radial envelope equation
 zx = scale(2, 0, 1.6)
 
 
@@ -71,16 +73,18 @@ for p, color, dash in ((0, INK, ""), (1, BLUE, "2 3"), (2, RED, "7 4")):
     for i in range(65):
         z = 0.025 * i
         q = 1 + (1 - p) * z * z
-        if q < 0.01:
+        if p == 2 and z > Z_COLLAPSE:
             break
         pts.append((zx(z), ry(sqrt(q))))
     if p == 2:
-        pts.append((zx(sqrt(0.99)), ry(0.1)))
+        xc, yc = zx(Z_COLLAPSE), ry(sqrt(1 - Z_COLLAPSE ** 2))
+        pts.append((xc, yc))
+        out.append(f'<path d="M{xc - 5:.1f} {yc - 5:.1f}l10 10m0 -10l-10 10" stroke="{RED}" stroke-width="2"/>')
     out.append(poly(pts, color, dash))
 ticks = "".join(f"M{zx(v)} {YB}v5" for v in (0, 0.5, 1, 1.5)) + "".join(f"M482 {ry(v)}h-5" for v in (0, 1, 2))
 ticks += "".join(f"M{wx(v):.1f} {YB}v5" for v in (-10, 0, 10)) + "".join(f"M{tx(v):.1f} {YB}v5" for v in (-2, 0, 2))
 out.append(f'<path d="{ticks}" stroke="{INK}"/></g><g text-anchor="middle">')
-T = [(110, 20, INK, "pulse"), (330, 20, INK, "spectrum"), (562, 20, INK, "beam radius / initial"),
+T = [(110, 20, INK, "pulse"), (330, 20, INK, "spectrum"), (562, 20, INK, "rms radius / initial"),
      (110, 280, INK, "time / T₀"), (330, 280, INK, "frequency shift × T₀"),
      (562, 280, INK, "distance / Rayleigh range"), (140, 62, INK, "intensity"),
      (52, 194, RED, "shift")]
@@ -93,7 +97,7 @@ out.append('</g><g text-anchor="end">')
 out += [f'<text x="473" y="{ry(v) + 4}">{v}</text>' for v in (0, 1, 2)]
 out.append("</g>")
 out += [f'<text x="{x:.0f}" y="{y:.0f}" fill="{c}">{t}</text>' for x, y, c, t in (
-    (zx(.25), ry(1.62), INK, "weak beam"), (zx(1.05), ry(.82), BLUE, "P = P₀"),
-    (zx(.12), ry(.5), RED, "P = 2P₀"))]
+    (zx(.25), ry(1.62), INK, "weak beam"), (zx(1.1), ry(1.07), BLUE, "P = P₀"),
+    (zx(.06), ry(.4), RED, "P = 2P₀"), (zx(.6), ry(.62), RED, "collapse"))]
 out.append("</svg>")
 Path(__file__).with_suffix(".svg").write_text("\n".join(out) + "\n", encoding="utf-8")

@@ -10,7 +10,7 @@ generated_by: claude-opus-5-6
 reviews: []
 ---
 
-A pencil balanced on its tip is in equilibrium: the forces on it add to zero. Nobody expects it to stay there. A plasma held by a magnetic field has the same problem. It is easy to find arrangements in which $\vec J\times\vec B$ balances $\nabla p$ at every point. It is hard to find one in which a small deformation does not grow, and grow quickly: hot plasmas move at the Alfvén or sound speed, so a column a few centimetres thick can be destroyed in less than a microsecond.
+A pencil balanced on its tip is in equilibrium: the forces on it add to zero. Nobody expects it to stay there. A plasma held by a magnetic field has the same problem. It is easy to find arrangements in which $\vec J\times\vec B$ balances $\nabla p$ at every point. It is hard to find one in which a small deformation does not grow, and grow quickly: hot plasmas move at the Alfvén or sound speed, so a column a centimetre thick can be destroyed in about a microsecond.
 
 This page treats the large-scale instabilities, those contained in the [MHD equations](../magnetohydrodynamics/mhd-equations.md). They draw on two reserves of energy: the magnetic energy of the **current** flowing in the plasma, and the **pressure** of a gas that would like to expand. The first drives the *sausage* and the *kink*, the second the *interchange*.
 
@@ -118,7 +118,7 @@ $$
 
 Go outwards, where the pressure falls: $\delta p<0$. If $V$ *decreases* outwards, both terms are positive and the plasma is stable. If $V$ increases outwards, the plasma is unstable as soon as the pressure falls faster than $|\delta p|/p=\gamma_a\,\delta V/V$. Roughly, the field should grow stronger away from the plasma: the plasma should sit in a **magnetic well**.
 
-There is a mechanical picture. Along a field line with radius of curvature $R_c$, particles feel centrifugal forces that add up to $2p/R_c$ per unit volume, equivalent to a gravity $g\approx2p/(\rho R_c)$ pointing away from the centre of curvature. If the lines curve round the plasma, this gravity points from dense plasma to vacuum, and the plasma "falls" out in flutes, as water falls out of an overturned glass. As in that case, the growth rate is about $\sqrt{g/L_p}$ for wavelengths no longer than the thickness $L_p$ of the boundary.
+There is a mechanical picture. On a field line with radius of curvature $R_c$, the parallel motion of the particles gives a centrifugal force $p/R_c$ per unit volume. At low $\beta$ the field weakens away from the centre of curvature over the same length $R_c$, and the force $-\mu\nabla B$ on the gyrating particles, with $\mu$ their magnetic moment, adds another $p/R_c$. The sum $2p/R_c$ is equivalent to a gravity $g\approx2p/(\rho R_c)$ pointing away from the centre of curvature. If the lines curve round the plasma, this gravity points from dense plasma to vacuum, and the plasma "falls" out in flutes, as water falls out of an overturned glass. As in that case, the growth rate is about $\sqrt{g/L_p}$ for wavelengths no longer than the thickness $L_p$ of the boundary.
 
 ## Worked examples
 
@@ -132,7 +132,7 @@ $$
 
 At $0.6\unit{MA}$, $B_\theta=0.24\unit{T}$ and $q(a)=3.2$. Real machines keep $q(a)$ above about 2, usually near 3, because kinks with more complicated shapes appear at higher $q$. The formula ignores the curvature of the torus and assumes a circular section.
 
-**A simple mirror.** Between two coils the lines bulge outwards, the unfavourable curvature. For a deuterium plasma with both temperatures at $k_BT=100\unit{eV}$, $R_c=1\unit{m}$ and $L_p=0.1\unit{m}$, $g=4k_BT/(m_iR_c)=1.9\times10^{10}\unit{m/s^2}$ and $1/\gamma\approx2.3\unit{\mu s}$. In that time an ion of thermal speed $\sqrt{k_BT/m_i}=7\times10^4\unit{m/s}$ travels only $16\unit{cm}$: the plasma is lost sideways long before it could leak out of the ends.
+**A simple mirror.** Between two coils the lines bulge outwards, the unfavourable curvature. For a deuterium plasma with both temperatures at $k_BT=100\unit{eV}$, $R_c=1\unit{m}$ and $L_p=0.1\unit{m}$, $g=4k_BT/(m_iR_c)=1.9\times10^{10}\unit{m/s^2}$ and $1/\gamma\approx2.3\unit{\mu s}$. In that time an ion of thermal speed $\sqrt{k_BT/m_i}=7\times10^4\unit{m/s}$ travels only $16\unit{cm}$. In a machine several metres long, the deformation grows many times over before a typical ion has made one trip from end to end.
 
 ## Checks
 

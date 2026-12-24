@@ -91,7 +91,7 @@ $$
 \bar m = \langle W\rangle, \qquad (\Delta m)^2 = \bar m + (\Delta W)^2 \ge \bar m .
 $$
 
-This is the dividing line. A classical wave, with whatever fluctuations, always gives a variance at least equal to the mean. Counts with $(\Delta m)^2 < \bar m$, after instrumental effects are excluded, cannot come from a classical field.
+This is the dividing line. A classical wave, with whatever fluctuations, always gives a variance at least equal to the mean. Counts with $(\Delta m)^2 < \bar m$, after instrumental effects such as the dead time described below are excluded, cannot come from a classical field.
 
 **The connection.** The quantum formula has the same appearance if $W$ is replaced by $\eta a^\dagger a$ and the products are normally ordered. In a coherent state each $a$ gives $\alpha$ and each $a^\dagger$ gives $\alpha^*$, so $W = \eta|\alpha|^2$ is an ordinary number, and the two theories agree exactly.
 
@@ -123,7 +123,7 @@ $$
 R' = \frac{R}{1 + R\tau_d} .
 $$
 
-With $\tau_d = 50\unit{ns}$, a rate of $10^5\unit{s^{-1}}$ is underestimated by $0.5\%$, and one of $10^7\unit{s^{-1}}$ by a third. The formula assumes that photons arriving in the dead time do not prolong it.
+With $\tau_d = 50\unit{ns}$, a rate of $10^5\unit{s^{-1}}$ is underestimated by $0.5\%$, and one of $10^7\unit{s^{-1}}$ by a third. The formula assumes that photons arriving in the dead time do not prolong it. Dead time also spaces the clicks more regularly, so it can make the counts of ordinary light look sub-Poissonian.
 
 ## Checks and limiting cases
 

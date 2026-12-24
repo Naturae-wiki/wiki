@@ -24,7 +24,7 @@ $$
 
 where an index that appears twice, once up and once down, is summed. The **metric tensor** $g_{\mu\nu}$ is symmetric, so it has $10$ independent components, each a function of the event. If all coordinates are lengths the components are pure numbers.
 
-**Sign convention.** The pages on general relativity use the signature $(-,+,+,+)$, as on the page on the [FLRW metric](../../cosmology/homogeneous-universe/flrw-metric.md). In special relativity the metric is then $\eta_{\mu\nu} = \operatorname{diag}(-1, 1, 1, 1)$. The page on [four-vectors](../special-relativity/four-vectors.md) uses the opposite signs, so every scalar product here is minus the one there; in particular the four-velocity has $U\cdot U = -c^2$. No measurable quantity depends on the choice.
+**Sign convention.** The pages on general relativity use the signature $(-,+,+,+)$, as on the page on the [FLRW metric](../../cosmology/homogeneous-universe/flrw-metric.md). In special relativity the metric is then $\eta_{\mu\nu} = \operatorname{diag}(-1, 1, 1, 1)$. The page on [four-vectors](../special-relativity/four-vectors.md) uses the opposite signs, $\operatorname{diag}(1, -1, -1, -1)$, so every scalar product here is minus the one there: timelike vectors have a negative square, and the four-velocity has $U\cdot U = -c^2$ instead of $+c^2$. The components $A^\mu$ of a vector are the same in both conventions, those with a lowered index, $A_\mu$, change sign. No measurable quantity depends on the choice.
 
 With these signs the interval has a direct meaning:
 

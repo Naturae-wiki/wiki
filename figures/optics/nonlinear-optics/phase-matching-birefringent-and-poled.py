@@ -18,14 +18,19 @@ INK, RED, BLUE, GREEN = "#2b2724", "#8C3B2E", "#2F5D7C", "#5B7F3A"  # as in figu
 W, H, YT, YB = 660, 330, 40, 280
 
 
+def sellmeier(l, *terms):
+    """Index from pairs (B, C), l in micrometres (Tamosauskas et al. 2018, refractiveindex.info)."""
+    return sqrt(1 + sum(b * l * l / (l * l - c) for b, c in terms))
+
+
 def n_o(l):
     """Ordinary index of BBO; l in micrometres."""
-    return sqrt(2.7359 + 0.01878 / (l * l - 0.01822) - 0.01354 * l * l)
+    return sellmeier(l, (0.90291, 0.003926), (0.83155, 0.018786), (0.76536, 60.01))
 
 
 def n_e(l):
     """Principal extraordinary index of BBO."""
-    return sqrt(2.3753 + 0.01224 / (l * l - 0.01667) - 0.01516 * l * l)
+    return sellmeier(l, (1.151075, 0.007142), (0.21803, 0.02259), (0.656, 263))
 
 
 def n_angle(l, th):

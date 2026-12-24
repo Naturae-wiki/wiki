@@ -28,7 +28,7 @@ $$
 
 The indices are taken for coordinates that are lengths.
 
-**The source.** For an observer at rest in a local inertial frame, $T^{00}$ is the energy density, $c\,T^{0i}$ the energy flux, and $T^{ij}$ the stress, with pressure on the diagonal (see [energy-momentum tensor](../../mechanics/classical-field-theory/energy-momentum-tensor.md)). A **perfect fluid** with mass density $\rho$ (energy density divided by $c^2$) and pressure $p$ in its rest frame, and four-velocity $U^\mu$, has
+**The source.** For an observer at rest in a local inertial frame, $T^{00}$ is the energy density, $c\,T^{0i}$ the energy flux, and $T^{ij}$ the stress, with pressure on the diagonal (see [energy-momentum tensor](../../mechanics/classical-field-theory/energy-momentum-tensor.md)). These components do not depend on the choice of signature; the trace $g^{\mu\nu}T_{\mu\nu}$ does, and changes sign with it. A **perfect fluid** with mass density $\rho$ (energy density divided by $c^2$) and pressure $p$ in its rest frame, and four-velocity $U^\mu$, has
 
 $$
 T_{\mu\nu} = \left(\rho + \frac p{c^2}\right)U_\mu U_\nu + p\,g_{\mu\nu} .
@@ -71,7 +71,7 @@ $$
 R_{00} = \frac{4\pi G}{c^2}\left(\rho + \frac{3p}{c^2}\right).
 $$
 
-A small ball of free particles, released at rest with respect to the fluid, has $\ddot V/V = -c^2R_{00}$, so what makes it shrink is $\rho + 3p/c^2$ and not $\rho$ alone. For ordinary matter $p\ll\rho c^2$ and the difference is negligible. For radiation $p = \rho c^2/3$, and the effect is twice that of dust with the same energy density.
+A small ball of particles that feel only gravity, released at rest with respect to the fluid, has $\ddot V/V = -c^2R_{00}$, so what makes it shrink is $\rho + 3p/c^2$ and not $\rho$ alone. For ordinary matter $p\ll\rho c^2$ and the difference is negligible. For radiation $p = \rho c^2/3$, and the effect is twice that of dust with the same energy density.
 
 **The motion of matter.** The identity $\nabla^\mu G_{\mu\nu} = 0$ forces $\nabla^\mu T_{\mu\nu} = 0$. For dust, $T^{\mu\nu} = \rho U^\mu U^\nu$ and
 
@@ -83,7 +83,7 @@ Multiply by $U_\nu$. As $U_\nu U^\nu = -c^2$ is constant, $U_\nu U^\mu\nabla_\mu
 
 **Counting.** There are $10$ equations for the $10$ functions $g_{\mu\nu}$. But the $4$ identities $\nabla^\mu G_{\mu\nu} = 0$ leave only $6$ independent equations for the evolution. This is as it should be: the $4$ coordinates may be chosen freely, so $4$ of the $10$ functions cannot be determined by physics.
 
-**Nonlinearity.** The curvature contains products of $\Gamma$ and the inverse metric. The sum of two solutions is not a solution, and exact solutions are known mainly for cases with much symmetry.
+**Nonlinearity.** The curvature contains products of $\Gamma$ and the inverse metric. The sum of two solutions is in general not a solution, and exact solutions are known mainly for cases with much symmetry.
 
 ## The cosmological constant
 
@@ -93,7 +93,7 @@ $$
 G_{\mu\nu} + \Lambda g_{\mu\nu} = \kappa T_{\mu\nu},
 $$
 
-with $\Lambda$ in $\mathrm{m^{-2}}$. In the signature $(+,-,-,-)$ the metric changes sign and $G_{\mu\nu}$ does not, so the term is written $-\Lambda g_{\mu\nu}$. Moved to the right, it acts like a fluid with $T_{\mu\nu} = -(\Lambda/\kappa)\,g_{\mu\nu}$. Comparison with the perfect fluid gives $p = -\rho c^2$ and $\rho = \Lambda c^2/(8\pi G)$, a constant density with negative pressure. Then $\rho + 3p/c^2 = -2\rho$, and for $\Lambda > 0$ free particles are driven apart. Einstein added the term in 1917 to obtain a static universe. It is used today to describe the accelerating expansion, and is far too small to matter in the Solar System.
+with $\Lambda$ in $\mathrm{m^{-2}}$. In the signature $(+,-,-,-)$ the metric changes sign and $G_{\mu\nu}$ and $T_{\mu\nu}$ do not, so the term is written $-\Lambda g_{\mu\nu}$. Moved to the right, it acts like a fluid with $T_{\mu\nu} = -(\Lambda/\kappa)\,g_{\mu\nu}$. Comparison with the perfect fluid gives $p = -\rho c^2$ and $\rho = \Lambda c^2/(8\pi G)$, a constant density with negative pressure. Then $\rho + 3p/c^2 = -2\rho$, and for $\Lambda > 0$ free particles are driven apart. Einstein added the term in 1917 to obtain a static universe. It is used today to describe the accelerating expansion, and is far too small to matter in the Solar System.
 
 ## Worked examples
 
@@ -115,7 +115,7 @@ $$
 
 This ratio, the **compactness**, is $1.4\times10^{-9}$ for the Earth, $4.2\times10^{-6}$ for the Sun, and $0.34$ for a neutron star of $1.4$ solar masses and radius $12\unit{km}$. When it is small, Newton's theory is a good approximation. When it approaches $1$, Newton's theory fails.
 
-![Radius against mean density. On the thick line the size of a body equals the curvature length set by its density, that is, its compactness 2GM/rc² is 1; the parallel lines mark smaller values. The Earth and the Sun lie far below it, a neutron star close to it. The sphere with radius equal to the speed of light over the Hubble constant, filled at the critical density, lies on the line by definition](../../../figures/relativity/foundations-of-general-relativity/density-size-compactness.svg)
+![Radius against mean density. On the thick line the size of a body equals the curvature length set by its density, that is, its compactness 2GM/rc² is 1; the parallel lines mark smaller values. The Earth, the Sun and even a white dwarf lie far below it, a neutron star close to it. The sphere with radius equal to the speed of light over the Hubble constant, filled at the critical density, lies on the line by definition](../../../figures/relativity/foundations-of-general-relativity/density-size-compactness.svg)
 
 ## Checks
 

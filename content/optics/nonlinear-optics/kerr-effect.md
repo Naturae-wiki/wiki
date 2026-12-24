@@ -5,6 +5,22 @@ summary: Intensity-dependent refractive index, leading to self-focusing and self
 prerequisites: [optics/nonlinear-optics/third-order-susceptibility]
 tags: [optics, nonlinear-optics, nonlinear-refractive-index, self-focusing, self-phase-modulation, ultrashort-pulses]
 aliases: [effetto Kerr ottico, effetto Kerr, automodulazione di fase]
+references:
+  - title: "refractiveindex.info database: fused silica (n2, compilation)"
+    author: M. N. Polyanskiy and contributors (data of D. Milam)
+    url: https://raw.githubusercontent.com/polyanskiy/refractiveindex.info-database/main/database/data/main/SiO2/n2/Milam.yml
+    license: CC0-1.0
+    note: Nonlinear index 2.74e-20 m2/W at 1053 nm, the upper end of the range quoted for silica.
+  - title: "refractiveindex.info database: fused silica (n2, Z-scan)"
+    author: M. N. Polyanskiy and contributors (data of R. DeSalvo et al.)
+    url: https://raw.githubusercontent.com/polyanskiy/refractiveindex.info-database/main/database/data/main/SiO2/n2/DeSalvo.yml
+    license: CC0-1.0
+    note: Nonlinear index 2.14e-20 m2/W at 1064 nm, the lower end of the range quoted for silica.
+  - title: "refractiveindex.info database: argon (n2)"
+    author: M. N. Polyanskiy and contributors (data of S. Zahedpour et al.)
+    url: https://raw.githubusercontent.com/polyanskiy/refractiveindex.info-database/main/database/data/main/Ar/n2/Zahedpour.yml
+    license: CC0-1.0
+    note: Nonlinear index about 1e-23 m2/W at atmospheric pressure, from 0.4 to 2.4 micrometres.
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -22,7 +38,7 @@ $$
 n = n_0+n_2I, \qquad n_2 = \frac{3\chi^{(3)}}{4n_0^2\varepsilon_0c} .
 $$
 
-$n_2$, in $\mathrm{m^2/W}$, is the **nonlinear refractive index**. For fused silica in the near infrared it is about $2.6\times10^{-20}\unit{m^2/W}$. Other glasses reach values some ten or a hundred times larger, and gases at atmospheric pressure have values about a thousand times smaller. We assume $n_2$ real, positive and instantaneous: the index at a point follows the intensity at that point and moment.
+$n_2$, in $\mathrm{m^2/W}$, is the **nonlinear refractive index**. For fused silica in the near infrared, measurements give between about $2.1$ and $2.8\times10^{-20}\unit{m^2/W}$, depending on method and wavelength; we use $2.6\times10^{-20}\unit{m^2/W}$. Some special glasses have values many times larger. Argon at atmospheric pressure has about $1\times10^{-23}\unit{m^2/W}$, some thousands of times less. We assume $n_2$ real, positive and instantaneous: the index at a point follows the intensity at that point and moment.
 
 The name recalls the older *electro-optic* Kerr effect, studied by John Kerr in the 1870s, in which a static field makes a material birefringent. There the change is proportional to the square of the applied field. Here the field is that of the light.
 
@@ -60,7 +76,7 @@ $$
 
 So the spectrum broadens in proportion to $\varphi_\text{max}$, while the intensity *in time* does not change at all. The spectrum is not smooth. Every shift between zero and the maximum is produced at two different instants of the same edge, and the two contributions interfere. The result is a row of peaks, about $\varphi_\text{max}/\pi+\tfrac12$ of them, with the outermost the strongest.
 
-![Left: a Gaussian pulse (solid) and the shift of its instantaneous frequency (dashed), negative on the leading edge and positive on the trailing one; vertical scales are arbitrary. Centre: power spectrum before (dotted) and after (solid) the pulse has gained a peak nonlinear phase of 3.5π, each scaled to its own maximum. Right: radius of a beam that enters the medium at its waist. A weak beam spreads by diffraction; at the balance power P₀ the radius stays constant; at twice that power, the model gives a collapse after one Rayleigh range.](../../../figures/optics/nonlinear-optics/self-phase-modulation-and-self-focusing.svg)
+![Left: a Gaussian pulse (solid) and the shift of its instantaneous frequency (dashed), negative on the leading edge and positive on the trailing one; vertical scales are arbitrary. Centre: power spectrum before (dotted) and after (solid) the pulse has gained a peak nonlinear phase of 3.5π, each scaled to its own maximum. Right: root-mean-square radius of a Gaussian beam that enters the medium at its waist. A weak beam spreads by diffraction; at the balance power P₀ this radius stays constant; at twice that power it shrinks, until the centre of the beam collapses (cross) at 0.58 Rayleigh ranges.](../../../figures/optics/nonlinear-optics/self-phase-modulation-and-self-focusing.svg)
 
 **In a fibre.** Light in a single-mode fibre keeps its transverse profile, and only the power $P$ matters. If $a(z)$ is an amplitude such that $|a|^2 = P$,
 
@@ -108,7 +124,7 @@ $$
 \frac{\dd^2\langle r^2\rangle}{\dd z^2} = \frac{4H}{kP} .
 $$
 
-If $H>0$ the beam in the end spreads. If $H<0$, $\langle r^2\rangle$ would become negative at a finite distance, which is impossible, so the solution must break down before: the beam **collapses**.
+If $H>0$, $\langle r^2\rangle$ finally grows. If $H<0$, $\langle r^2\rangle$ would become negative at a finite distance, which is impossible, so the solution must break down before: the beam **collapses**.
 
 For $A = \sqrt{I_0}\,e^{-r^2/w^2}$, $|\nabla_\perp A|^2 = (4r^2/w^4)I$ and $\langle r^2\rangle = w^2/2$, so the first integral is $P/(kw^2)$. The second contains $\int I^2\,\dd S = I_0^2\pi w^2/4 = P^2/(\pi w^2)$. Therefore
 
@@ -122,7 +138,7 @@ $$
 P_0 = \frac{2\pi}{k_0^2n_0n_2} = \frac{\lambda^2}{2\pi n_0n_2} \approx 0.159\,\frac{\lambda^2}{n_0n_2} .
 $$
 
-Above $P_0$ a Gaussian beam that starts with flat wavefronts is certain to collapse in this model. Collapse can begin slightly earlier. The beam profile that balances exactly, found numerically, carries $P_\text{cr} = 0.148\,\lambda^2/(n_0n_2)$, and below this **critical power** no beam collapses.
+Above $P_0$ a Gaussian beam that starts with flat wavefronts is certain to collapse in this model. Collapse is possible at a slightly lower power, because the centre of the beam can contract while the outer part carries the rest of the light away. The beam profile that balances exactly, found numerically, carries $P_\text{cr} = 0.148\,\lambda^2/(n_0n_2)$, and below this **critical power** no beam collapses.
 
 Integrating the equation for $\langle r^2\rangle$, with $z_\text{R} = kw_0^2/2$ the Rayleigh range in the medium, gives for the radius defined by $w^2 = 2\langle r^2\rangle$
 
@@ -130,11 +146,11 @@ $$
 \frac{w^2}{w_0^2} = 1+\left(1-\frac P{P_0}\right)\frac{z^2}{z_\text{R}^2} ,
 $$
 
-the curves on the right of the figure.
+the curves on the right of the figure. For $P > P_0$ this reaches zero at $z_\text{R}/\sqrt{P/P_0-1}$. That distance is only an upper limit. The formula describes the average radius, while the centre, where the intensity is highest, contracts faster than the edges. Solving the envelope equation numerically for a Gaussian beam, we find that the intensity on the axis diverges already at $0.58\,z_\text{R}$ for $P = 2P_0$ and at $0.15\,z_\text{R}$ for $P = 10P_0$, where the formula gives $z_\text{R}$ and $0.33\,z_\text{R}$.
 
 ## Worked examples
 
-**Fused silica at $1064\unit{nm}$.** With $n_0 = 1.45$, $P_0 = 4.8\unit{MW}$ and $P_\text{cr} = 4.4\unit{MW}$. A continuous laser never reaches this. A pulse of $1\unit{mJ}$ lasting $100\unit{ps}$ has $10\unit{MW}$, and does. For $P = 2P_0$ and $w_0 = 1\unit{mm}$ the model collapses after $z_\text{R} = 4.3\unit{m}$; for $10P_0$ after $z_\text{R}/3 = 1.4\unit{m}$. In a short window the beam leaves before focusing. In a long amplifier it may not, and self-focusing destroys the glass.
+**Fused silica at $1064\unit{nm}$.** With $n_0 = 1.45$, $P_0 = 4.8\unit{MW}$ and $P_\text{cr} = 4.4\unit{MW}$. Ordinary continuous lasers are far below this. A pulse of $1\unit{mJ}$ lasting $100\unit{ps}$ has $10\unit{MW}$, and does. With $w_0 = 1\unit{mm}$, $z_\text{R} = 4.3\unit{m}$. The beam collapses after $0.58\,z_\text{R} = 2.5\unit{m}$ for $P = 2P_0$, and after $0.15\,z_\text{R} = 0.64\unit{m}$ for $10P_0$. In a short window the beam leaves before focusing. In a long amplifier it may not, and self-focusing destroys the glass.
 
 **A lens in a laser.** A pulse with a peak power of $1.0\unit{MW}$ crosses $3.0\unit{mm}$ of silica with $w = 50\unit{\mu m}$. Then $I_0 = 2.5\times10^{14}\unit{W/m^2}$, $\Delta n = 6.6\times10^{-6}$, $\varphi_\text{max} = 0.12\unit{rad}$ and $f = 31\unit{mm}$. An index change in the sixth decimal place makes a lens that is far from negligible, but only while the pulse is there. A continuous wave of $1\unit{W}$ would see $f = 31\unit{km}$. A laser cavity arranged so that this lens reduces the losses favours short pulses.
 

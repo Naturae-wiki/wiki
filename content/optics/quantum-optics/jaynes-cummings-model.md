@@ -36,7 +36,7 @@ $$
 
 The **coupling** $g$ is an angular frequency, in $\mathrm{s^{-1}}$. It is large for a large dipole and a small cavity.
 
-**Rotating-wave approximation.** Without coupling, $a$ evolves as $e^{-i\omega t}$ and $\sigma_-$ as $e^{-i\omega_0t}$. So $\sigma_+a$ and $\sigma_-a^\dagger$ vary at the slow frequency $\omega - \omega_0$, while $\sigma_+a^\dagger$ and $\sigma_-a$ vary at $\omega + \omega_0$. The latter create or destroy two excitations together. If $g \ll \omega$ and $\omega \approx \omega_0$ they average out before having any effect, and are dropped:
+**Rotating-wave approximation.** Without coupling, $a$ evolves as $e^{-i\omega t}$ and $\sigma_-$ as $e^{-i\omega_0t}$. So $\sigma_+a$ and $\sigma_-a^\dagger$ vary at the slow frequency $\omega - \omega_0$, while $\sigma_+a^\dagger$ and $\sigma_-a$ vary at $\omega + \omega_0$. The latter create or destroy two excitations together. If $\omega \approx \omega_0$ and the coupling is weak, $g\sqrt{n+1} \ll \omega$ for the photon numbers present, they average out before having any effect, and are dropped:
 
 $$
 H = \hbar\omega\,a^\dagger a + \tfrac12\hbar\omega_0\sigma_z + \hbar g\left(\sigma_+a + \sigma_-a^\dagger\right) .
@@ -94,7 +94,7 @@ $$
 
 Consider a *coherent state*, the state that most resembles a classical wave. It has Poisson statistics, with variance equal to the mean $\bar n$, here taken much larger than 1.
 
-**Collapse.** Near the mean, $2g\sqrt{n+1} \approx 2g\sqrt{\bar n} + (g/\sqrt{\bar n})(n-\bar n)$. The phases of the different terms spread. For a Gaussian distribution of variance $\bar n$, the average of $\cos$ is multiplied by $\exp[-\tfrac12(gt/\sqrt{\bar n})^2\bar n] = e^{-g^2t^2/2}$. The oscillation disappears after a time $t_c \approx 1/g$, whatever $\bar n$.
+**Collapse.** Near the mean, $2g\sqrt{n+1} \approx 2g\sqrt{\bar n} + (g/\sqrt{\bar n})(n-\bar n)$. The phases of the different terms spread. For a Gaussian distribution of variance $\bar n$, the average of $\cos$ is multiplied by $\exp[-\tfrac12(gt/\sqrt{\bar n})^2\bar n] = e^{-g^2t^2/2}$. The oscillation falls to $1/e$ of its initial size at $t_c \approx \sqrt2/g$, whatever $\bar n$.
 
 **Revival.** The photon number is an integer. So neighbouring terms differ in phase by $gt/\sqrt{\bar n}$, and when this reaches $2\pi$ they are all in step again:
 
@@ -120,13 +120,13 @@ Take $g/2\pi = 25\unit{kHz}$, the order of magnitude for highly excited atoms in
 
 - **Empty cavity, resonance.** The excitation returns to the atom with the period $\pi/g = 20\unit{\mu s}$. If the atom leaves after $10\unit{\mu s}$, it has left exactly one photon. After $5\unit{\mu s}$ the state is $(|e,0\rangle - i|g,1\rangle)/\sqrt2$, in which atom and field are entangled.
 - **Ten photons.** In the state $|n=10\rangle$ the period is $\sqrt{11}$ times shorter, $6.0\unit{\mu s}$.
-- **Coherent field, $\bar n = 10$.** The collapse takes about $1/g = 6.4\unit{\mu s}$, and the revival comes at about $126\unit{\mu s}$.
+- **Coherent field, $\bar n = 10$.** The oscillation falls to $1/e$ in $\sqrt2/g = 9.0\unit{\mu s}$. The formula puts the revival at $126\unit{\mu s}$; the exact sum has its largest oscillation at about $133\unit{\mu s}$.
 - **Detuning $\Delta/2\pi = 250\unit{kHz}$, no photons.** The probability of emission never exceeds $4g^2/(\Delta^2+4g^2) = 3.8\%$. Each photon shifts the atomic frequency by $2g^2/(2\pi\Delta) = 5\unit{kHz}$, enough to turn the phase of a superposition of $|g\rangle$ and $|e\rangle$ by $\pi$ in $100\unit{\mu s}$.
 
 ## Checks and limiting cases
 
 - **No coupling.** For $g \to 0$, $\Omega_n = |\Delta|$ and the energies are those of $H_0$.
-- **Classical limit.** For $\bar n \gg 1$ the frequency is $2g\sqrt{\bar n} = d\,(2\mathcal E_0\sqrt{\bar n})/\hbar$ at an antinode. The quantity in brackets is the amplitude of the classical wave with the same energy, so this is the Rabi frequency $dE_\text{max}/\hbar$ of an atom in a classical field. The collapse time stays $1/g$, but contains more and more oscillations.
+- **Classical limit.** For $\bar n \gg 1$ the frequency is $2g\sqrt{\bar n} = d\,(2\mathcal E_0\sqrt{\bar n})/\hbar$ at an antinode. The quantity in brackets is the amplitude of the classical wave with the same energy, so this is the Rabi frequency $dE_\text{max}/\hbar$ of an atom in a classical field. The collapse time stays $\sqrt2/g$, but contains more and more oscillations.
 - **Dimensions.** $d\,\mathcal E_0$ is $\mathrm{C\,m\cdot V/m} = \mathrm J$, and divided by $\hbar$ is $\mathrm{s^{-1}}$.
 
 ## Common mistakes and limits

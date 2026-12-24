@@ -118,7 +118,7 @@ where $\omega = 2\pi c/\lambda$. The effective volume $V_\text{eff}$ is the inte
 
 ## Common mistakes and limits
 
-- **Mixing full and half widths.** Many papers call $\kappa$ and $\gamma$ the decay rates of the *amplitudes*, half of those used here. Then $C = g^2/\kappa\gamma$ or $g^2/2\kappa\gamma$.
+- **Mixing full and half widths.** Many papers call $\kappa$ and $\gamma$ the decay rates of the *amplitudes*, half of those used here. In their symbols the cooperativity of this page is $g^2/\kappa\gamma$; some define it as half of that, $g^2/2\kappa\gamma$.
 - **Thinking that the cavity changes the atom.** The dipole $d$ is the same. What changes is the density of modes at the atomic frequency.
 - **Taking a large $C$ for strong coupling.** A cavity with $\kappa \gg g$ may have $C \gg 1$ without any oscillation.
 - **Using Purcell's formula without limit.** It holds only while $4g^2/\kappa \ll \kappa$. Beyond this the photon returns, and the rate stops growing with $Q$.

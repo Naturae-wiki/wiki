@@ -125,7 +125,7 @@ $$
 R_1R_2\,\delta t\times600\unit{s} = 1500
 $$
 
-coincidences per bin. If the bin at zero delay contains 150, then $g^{(2)}(0) = 0.10$, with a statistical error $\sqrt{150}/1500 = 0.008$. It is well below $\tfrac12$. If the emitter is perfect, the residue corresponds to $\rho = \sqrt{0.90} = 0.95$: about $5\%$ of the counts are background.
+coincidences per bin. If the bin at zero delay contains 150, then $g^{(2)}(0) = 0.10$, with a statistical error $\sqrt{150}/1500 = 0.008$. It is well below $\tfrac12$. If the whole residue is due to background, $\rho = \sqrt{0.90} = 0.95$: about $5\%$ of the counts do not come from the emitter. This is a slight overestimate. Averaged over a bin from $-0.5$ to $+0.5\unit{ns}$, a perfect dip of $8\unit{ns}$ already gives $0.03$ and not zero; allowing for this, $\rho = 0.96$.
 
 **The same light seen by its variance.** At full efficiency $Q = -2(2.0\times10^7)/(1.25\times10^8) = -0.32$. If only $2\%$ of the photons are detected, $Q = -0.0064$, a deviation of less than $1\%$ from Poisson statistics that is hard to separate from instrumental effects. The dip of $g^{(2)}$ is untouched by the losses.
 
@@ -138,7 +138,7 @@ coincidences per bin. If the bin at zero delay contains 150, then $g^{(2)}(0) = 
 
 ## Common mistakes and limits
 
-- **Identifying antibunching with sub-Poissonian light.** The first is a statement on the *slope* of $g^{(2)}(\tau)$, the second on the variance in a counting time. They often occur together, but neither implies the other.
+- **Identifying antibunching with sub-Poissonian light.** The first says that $g^{(2)}(\tau)$ rises above its value at zero delay, the second is a statement on the variance in a counting time. They often occur together, but neither implies the other.
 - **Ignoring the time resolution.** If the detectors are slower than the structure in $g^{(2)}$, peak and dip are washed out. Light from an ordinary lamp measures $g^{(2)} \approx 1$ for this reason, not because it is coherent.
 - **Deducing coherence from $g^{(2)} = 1$.** Any light with steady intensity gives 1, whatever its phase does.
 - **Normalizing with the wrong value.** $g^{(2)}$ must tend to 1 at long delays. An emitter with a dark state also bunches at intermediate delays, and this level must not be used as the reference.

@@ -17,7 +17,7 @@ This is the content of Thevenin's theorem, and it rests on one property, *linear
 
 ## Assumptions and notation
 
-The network consists of [impedances](impedance.md) with fixed values and of **independent sources**. A voltage source keeps a given voltage $\mathcal E$ between its terminals whatever the current, and a current source delivers a given current whatever the voltage. We write everything for phasors at one angular frequency $\omega$, in the steady state, with currents in amperes and impedances in ohms. Direct current is the special case in which impedances are resistances and phasors are real numbers. To lighten the notation we drop the tilde: here $V$, $I$ and $\mathcal E$ are phasors. We also assume that the equations of the network have one and only one solution. With positive resistances this is the rule. It fails for contradictory circuits, such as two different ideal batteries in parallel.
+The network consists of [impedances](impedance.md) with fixed values and of **independent sources**. A voltage source keeps a given voltage $\mathcal E$ between its terminals whatever the current, and a current source delivers a given current whatever the voltage. We write everything for phasors at one angular frequency $\omega$, in the steady state, with currents in amperes and impedances in ohms. Direct current is the special case in which impedances are resistances and phasors are real numbers. To lighten the notation we drop the tilde: here $V$, $I$ and $\mathcal E$ are phasors. We also assume that the equations of the network have one and only one solution. With positive resistances this is the rule. It fails for contradictory circuits, such as two different ideal batteries in parallel, and for an ideal coil and capacitor without resistance exactly at their resonance.
 
 ## Node analysis
 
@@ -33,7 +33,7 @@ The sum runs over the branches at node $k$, with $V_j = 0$ if the branch goes to
 
 ## Mesh analysis
 
-The other choice makes the *current* law automatic. In a circuit that can be drawn on paper without crossings, assign to each window, or **mesh**, a current that runs round it, all in the same sense. A branch between two meshes carries the difference of the two. Each mesh current that enters a node also leaves it, so the current law holds. The voltage law for each mesh gives $\mathbf Z\mathbf I = \mathbf E$. On the diagonal stands the sum of the impedances round the mesh, off it minus the shared impedance.
+The other choice makes the *current* law automatic. In a circuit that can be drawn on paper without crossings, assign to each window, or **mesh**, a current that runs round it, all in the same sense. A branch between two meshes carries the difference of the two. Each mesh current that enters a node also leaves it, so the current law holds. The voltage law for each mesh gives $\mathbf Z\mathbf I = \mathbf E$, where $\mathbf E$ collects the voltage sources met round each mesh. (A current source with an impedance in parallel is first turned into a voltage source in series, as shown below under Norton's form.) On the diagonal stands the sum of the impedances round the mesh, off it minus the shared impedance.
 
 With $N$ nodes and $B$ branches the first method has $N - 1$ equations, the second $B - N + 1$. Use the shorter one.
 
@@ -51,7 +51,7 @@ So **every voltage and every current is the sum of those produced by each source
 
 ## Thevenin's theorem
 
-**Statement.** Take a linear network with two terminals A and B. For anything connected to them, it behaves as a single voltage source $V_\text{th}$ in series with a single impedance $Z_\text{th}$:
+**Statement.** Take a linear network with two terminals A and B, linked to the outside only through them (no magnetic coupling, no source inside controlled from outside). For anything connected to them, it behaves as a single voltage source $V_\text{th}$ in series with a single impedance $Z_\text{th}$:
 
 $$
 V = V_\text{th} - Z_\text{th}I
@@ -59,7 +59,7 @@ $$
 
 where $V$ is the voltage of A relative to B and $I$ the current that leaves the network at A and returns at B. $V_\text{th}$ is the voltage with the terminals open. $Z_\text{th}$ is the impedance measured between the terminals with all internal independent sources switched off.
 
-**Proof.** Whatever is connected outside, the network feels only the current $I$ that it draws. So replace the outside with a current source that draws the same $I$. If the solution is unique, nothing inside changes. Now apply superposition with two groups of sources.
+**Proof.** Whatever is connected outside, the network feels only the current $I$ that it draws. So replace the outside with a current source that draws the same $I$. If the solution with this source is still unique, nothing inside changes. (This excludes an ideal current source alone, which has only a Norton form.) Now apply superposition with two groups of sources.
 
 1. *Internal sources on, external one off.* A current source that is off is a cut. The terminals are open, and the voltage is $V_\text{th}$ by definition.
 2. *Internal sources off, external one on.* The network has only impedances, so its voltage is proportional to the current. A current $I$ that *enters* at A would give $+Z_\text{th}I$. Here it leaves, and the voltage is $-Z_\text{th}I$.

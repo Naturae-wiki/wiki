@@ -76,7 +76,7 @@ h_2 - h_1 = \tfrac12(p_2 - p_1)\left(\frac1{\rho_1} + \frac1{\rho_2}\right)
 e_2 - e_1 = \tfrac12(p_1 + p_2)\left(\frac1{\rho_1} - \frac1{\rho_2}\right).
 $$
 
-(The second form follows by subtracting $p_2/\rho_2 - p_1/\rho_1$ from the first.) This is the **Hugoniot equation**. It contains no velocity. It describes a curve, the set of all states that can be reached from state 1 by a single shock. The second form has a simple reading: seen from the gas ahead, the internal energy gained is the work done by the *mean* of the two pressures. A slow adiabatic compression would follow the changing pressure instead, and needs less work.
+(The second form follows by subtracting $p_2/\rho_2 - p_1/\rho_1$ from the first.) This is the **Hugoniot equation**. It contains no velocity. It describes a curve, the set of all states that can be reached from state 1 by a single shock. The second form has a simple reading: the internal energy gained equals the work that a constant pressure, the *mean* of $p_1$ and $p_2$, would do in the same compression. A slow adiabatic compression to the same density follows the changing pressure instead, and needs less work.
 
 ## The ideal gas
 
@@ -157,7 +157,7 @@ $$
 \frac{\rho_2}{\rho_1} \to \frac{\gamma + 1}{\gamma - 1},\qquad p_2 \to \frac{2}{\gamma + 1}\,\rho_1v_1^2,\qquad M_2^2 \to \frac{\gamma - 1}{2\gamma} .
 $$
 
-The density ratio is $6$ for $\gamma = 1.4$ and $4$ for a monatomic gas, $\gamma = \tfrac53$. In the second case, with mean mass $m$ per particle and Boltzmann's constant $k_\text{B}$, $k_\text{B}T_2 = mp_2/\rho_2 = \tfrac3{16}mv_1^2$. A shock of $1000\unit{km/s}$ in ionized interstellar gas, with $m = 0.6$ atomic mass units, heats it to $1.4\times10^7\unit{K}$.
+The density ratio is $6$ for $\gamma = 1.4$ and $4$ for a monatomic gas, $\gamma = \tfrac53$. In the second case, with mean mass $m$ per particle and Boltzmann's constant $k_\text{B}$, $k_\text{B}T_2 = mp_2/\rho_2 = \tfrac3{16}mv_1^2$. A shock of $1000\unit{km/s}$ in gas that is already ionized, with $m = 0.6$ atomic mass units, and with magnetic forces neglected and ions and electrons at one temperature, heats it to $1.4\times10^7\unit{K}$.
 - **Dimensions.** $\rho v^2$ is in pascals, and $v^2$ in $\mathrm{m^2/s^2 = J/kg}$, like $h$.
 
 ## Oblique shocks

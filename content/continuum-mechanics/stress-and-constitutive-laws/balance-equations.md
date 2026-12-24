@@ -62,7 +62,7 @@ $$
 \rho\,\frac{Dv_i}{Dt}=\partial_j\sigma_{ij}+\rho\,b_i .
 $$
 
-This is **Cauchy's equation of motion**, Newton's second law per unit volume. On the left is mass times acceleration, on the right the net force. A *uniform* stress, however large, gives no net force on an interior element, because opposite faces are pulled equally. Only differences of stress accelerate matter.
+This is **Cauchy's equation of motion**, Newton's second law per unit volume. On the left is mass times acceleration, on the right the net force. A *uniform* stress, however large, gives no net force on an interior element, because opposite faces are pulled equally. Stress accelerates matter only where it varies from point to point.
 
 If nothing accelerates, what remains are the **equilibrium equations** $\partial_j\sigma_{ij}+\rho b_i=0$. Where the body ends, the stress must match the traction applied from outside: $\sigma_{ij}n_j=t_i^{\text{ext}}$, and in particular $\sigma_{ij}n_j=0$ on a free surface.
 
@@ -103,7 +103,7 @@ The constant comes from the end that is free.
 - **Hanging from the top, at rest.** $\sigma(0)=0$, so $C=0$. At the top $\sigma=7850\cdot9.81\cdot100=7.70\unit{MPa}$, in tension. With a section of $1\unit{cm^2}$ the force there is $770\unit{N}$, which is the weight of the rod.
 - **Lifted from the top with $a=2.0\unit{m/s^2}$.** The stress at the top rises to $9.27\unit{MPa}$.
 - **In free fall.** $a=-g$, so $\sigma=0$ everywhere: weight acts on every element, but no element has to hold up another.
-- **Standing on the ground.** Now the free end is the top, $\sigma(L)=0$, so $\sigma=-\rho g(L-x)$: compression, greatest at the base.
+- **Standing on the ground.** Now the free end is the top, $\sigma(L)=0$, so $\sigma=-\rho g(L-x)$: compression, greatest at the base. (A real rod this long and thin would need side supports, or it would buckle.)
 
 ![Axial stress against height in a steel rod 100 m long, for the four cases of the example. Hanging at rest and lifted, the rod is in tension that grows from zero at its free lower end; in free fall there is no stress; standing on the ground it is compressed, most of all at the base. The slope of each line is the density times the sum of g and the acceleration](../../../figures/continuum-mechanics/stress-and-constitutive-laws/rod-axial-stress-cases.svg)
 

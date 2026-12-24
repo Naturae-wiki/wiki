@@ -12,7 +12,7 @@ generated_by: claude-opus-5-6
 reviews: []
 ---
 
-A magnet bends the path of a fast electron, and the electron shines. If it is slow, it radiates at the frequency at which it goes round, a radio wave in ordinary laboratory fields, spread over nearly all directions. If it moves at almost the speed of light, everything changes. The light comes out along the tangent to the path, like the beam of a car's headlamp on a bend. It is far more intense. And its spectrum stretches from radio waves to X-rays, although the electron goes round only a few million times a second.
+A magnet bends the path of a fast electron, and the electron shines. If it is slow, it radiates at the frequency at which it goes round, a radio wave or microwave in ordinary laboratory fields, spread over nearly all directions. If it moves at almost the speed of light, everything changes. The light comes out along the tangent to the path, like the beam of a car's headlamp on a bend. It is far more intense. And its spectrum stretches from radio waves to X-rays, although the electron goes round only a few million times a second.
 
 This is **synchrotron radiation**, named after the type of accelerator in which it was first seen as visible light. It is a burden for the builders of electron accelerators and a gift for everyone who needs bright X-rays. This page takes a single charge on a circular arc and derives the power, the beam and the length of the pulse from the exact fields of a moving charge.
 

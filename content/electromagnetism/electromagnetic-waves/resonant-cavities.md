@@ -106,7 +106,7 @@ $$
 
 Apart from a number, this is the ratio between the volume of the box and the volume of the layer in which the current flows, $6a^2\delta$. The result is general: energy lives in the volume, loss on the surface, so $\mathcal Q\sim\text{volume}/(\text{area}\times\delta)$.
 
-If the source is removed, the energy decays as $e^{-\omega t/\mathcal Q}$. If the source is kept on and its frequency varied, the response has the width $\Delta f = f/\mathcal Q$, as in a resonant circuit.
+If the source is removed, the energy decays as $e^{-\omega t/\mathcal Q}$. If the source is kept on and its frequency varied, the stored energy is at least half its maximum over a band of width $\Delta f = f/\mathcal Q$ (for $\mathcal Q\gg1$), as in a resonant circuit.
 
 ## Worked examples
 
@@ -136,7 +136,7 @@ $$
 N(f)\approx\frac{8\pi V}{3}\left(\frac fc\right)^3,\qquad V = abd
 $$
 
-For the oven this gives 108 against the true 105. Shape has dropped out. This count is the first step in the theory of *black-body radiation*, whose failure in classical physics led to the quantum.
+For the oven this gives 108 against the true 105. Shape has dropped out. This count is the first step in the theory of *black-body radiation*. Combined with classical physics it gives a wrong spectrum, and the way out led to the quantum.
 
 ## Checks and limiting cases
 

@@ -10,7 +10,7 @@ generated_by: claude-opus-5-6
 reviews: []
 ---
 
-The tail of ionised gas behind a comet always points away from the Sun, even when the comet is moving outwards and the tail runs ahead of it. Something is blowing. It is the **solar wind**: a thin plasma, mostly protons and electrons, that streams from the Sun in all directions at hundreds of kilometres per second and carries the Sun's magnetic field with it.
+The tail of ionised gas behind a comet always points almost straight away from the Sun, even when the comet is moving outwards and the tail runs ahead of it. Something is blowing. It is the **solar wind**: a thin plasma, mostly protons and electrons, that streams from the Sun in all directions at hundreds of kilometres per second and carries the Sun's magnetic field with it.
 
 Why should a star leak? Its gravity holds the corona, the hot outer atmosphere, very strongly: the escape speed at the solar surface is $618\unit{km/s}$, while a proton at a million kelvin has a typical speed of only about $130\unit{km/s}$. Eugene Parker's answer, in 1958, was that the corona is too hot to be in equilibrium with the near-vacuum of space. It has to expand, and the expansion passes smoothly through the speed of sound. Space probes confirmed a continuous supersonic wind within a few years.
 
@@ -109,11 +109,11 @@ nearly a million tonnes per second, yet only $1.5\times10^{-14}$ solar masses pe
 
 **Pressure on obstacles.** The momentum flux is $\rho u^2=1.3\unit{nPa}$. With $B=5\unit{nT}$ the magnetic pressure is a hundred times less, $0.010\unit{nPa}$. The flow is what a planet's magnetic field has to stop.
 
-**The Alfvén surface.** With the same numbers the radial field is $B_r=3.4\unit{nT}$, and $B_r/\sqrt{\mu_0\rho}=33\unit{km/s}$. The flow is about $12$ times faster. Closer in, for constant $u$, $\rho$ and $B_r$ both vary as $1/r^2$, so $B_r/\sqrt{\mu_0\rho}\propto1/r$. The two speeds become equal at about $1\unit{au}/12$, or $18$ solar radii. Inside this **Alfvén surface** the field can force the plasma to turn with the Sun and magnetic disturbances can travel back to it. Outside, nothing returns. The estimate is rough, since the wind is still accelerating there. NASA's *Parker Solar Probe* reported its first crossing of this surface in 2021, at a comparable distance.
+**The Alfvén surface.** With the same numbers the radial field is $B_r=3.4\unit{nT}$, and $B_r/\sqrt{\mu_0\rho}=33\unit{km/s}$. The flow is about $12$ times faster. Closer in, for constant $u$, $\rho$ and $B_r$ both vary as $1/r^2$, so $B_r/\sqrt{\mu_0\rho}\propto1/r$. The two speeds become equal at about $1\unit{au}/12$, or $18$ solar radii. Inside this **Alfvén surface** the field can force the plasma to turn with the Sun and magnetic disturbances can travel back to it. Outside, Alfvén waves are swept away by the wind and cannot return to the Sun. The estimate is rough, since the wind is still accelerating there. NASA's *Parker Solar Probe* reported its first crossing of this surface in 2021, at a comparable distance.
 
 ## Where the wind ends
 
-The momentum flux falls as $1/r^2$. When it is no longer much larger than the pressure of the interstellar medium, the wind slows abruptly in a **termination shock**. If that pressure is of order $0.2\unit{pPa}$, the numbers above give $\sqrt{1.3\times10^{-9}/2\times10^{-13}}\approx80\unit{au}$. *Voyager 1* met the shock at about $94\unit{au}$ in 2004. Beyond it a slow, hot layer extends to the **heliopause**, the boundary with interstellar plasma, which the same probe crossed in 2012 at about $120\unit{au}$. The whole region filled by the solar wind is the **heliosphere**.
+The momentum flux falls as $1/r^2$. When it is no longer much larger than the pressure of the interstellar medium, the wind slows abruptly in a **termination shock**. If that pressure is of order $0.2\unit{pPa}$, the numbers above give $\sqrt{1.3\times10^{-9}/2\times10^{-13}}\approx80\unit{au}$. *Voyager 1* met the shock at about $94\unit{au}$ in 2004. Beyond it a slow, hot layer extends to the **heliopause**, the boundary with interstellar plasma, which the same probe crossed in 2012 at about $122\unit{au}$. The whole region filled by the solar wind is the **heliosphere**.
 
 ## Checks
 

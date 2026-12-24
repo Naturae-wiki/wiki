@@ -52,7 +52,7 @@ $$
 K_\text{th} = \frac{M_\text f^2-(m_1+m_2)^2}{2m_2}\,c^2 = -Q\;\frac{m_1+m_2+M_\text f}{2m_2} ,
 $$
 
-where the second form uses $a^2-b^2 = (a-b)(a+b)$ and $Q = (m_1+m_2-M_\text f)c^2$. The factor multiplying $-Q$ is greater than one. The surplus stays in the motion of the products as a whole, which conservation of momentum imposes. In two equal beams that collide head-on nothing is wasted, and a total kinetic energy $-Q$ is enough.
+where the second form uses $a^2-b^2 = (a-b)(a+b)$ and $Q = (m_1+m_2-M_\text f)c^2$. The factor multiplying $-Q$ is greater than one. The surplus stays in the motion of the products as a whole, which conservation of momentum imposes. When two particles collide head-on with opposite momenta, as in two equal beams, nothing is wasted, and a total kinetic energy $-Q$ is enough.
 
 **Antiprotons.** In $p+p\to p+p+p+\bar p$ all masses equal $m_p$, with $m_pc^2 = 938.27\unit{MeV}$. Here $M_\text f = 4m_p$, so
 
@@ -136,7 +136,7 @@ $$
 - **Nuclear reactions.** If $|Q|$ is small compared with the rest energies, $M_\text f\approx m_1+m_2$ and $K_\text{th}\approx-Q\,(1+m_1/m_2)$, the usual Newtonian formula.
 - **Heavy target.** For $m_2\to\infty$, $K_\text{th}\to-Q$: a very heavy body absorbs momentum at almost no cost in energy.
 - **Decay limit.** For $M = m_1+m_2$, $p^* = 0$. For equal masses $E_1 = E_2 = Mc^2/2$.
-- **One photon.** An isolated photon cannot turn into $e^+e^-$: its invariant mass is $0$, less than $2m_e$, at any energy. A nucleus nearby must take part.
+- **One photon.** An isolated photon cannot turn into $e^+e^-$: its invariant mass is $0$, less than $2m_e$, at any energy. Another body, such as a nucleus nearby, must take part.
 
 ## Common mistakes
 

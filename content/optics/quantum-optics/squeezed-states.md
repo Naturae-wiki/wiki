@@ -144,7 +144,7 @@ A squeezed vacuum of 10 decibels has $e^{-2r} = 0.10$, so $r = 1.151$.
 
 ## Common mistakes and limits
 
-- **Thinking that squeezed light violates the uncertainty principle.** It saturates it. The noise is moved, not eliminated.
+- **Thinking that squeezed light violates the uncertainty principle.** An ideal squeezed state reaches the minimum of the product, and one that has suffered losses lies above it. The noise is moved, not eliminated.
 - **Expecting an ordinary detector to show less noise with squeezed vacuum.** It counts photons and sees more fluctuations. The benefit appears only in the chosen quadrature.
 - **Confusing low noise with low energy.** The squeezed vacuum has more energy than the vacuum.
 - **Forgetting that squeezing is fragile.** Attenuation leaves a coherent state coherent, but carries every squeezed state towards the vacuum.

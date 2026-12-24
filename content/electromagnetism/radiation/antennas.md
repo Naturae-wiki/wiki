@@ -81,7 +81,7 @@ $$
 
 or $2.15\unit{dBi}$. The directivity is hardly better than that of a short dipole, and the beam between the directions of half power is $78^\circ$ wide instead of $90^\circ$. The great advantage is the resistance. Seventy-three ohms are far more than the ohmic resistance of a normal rod, so $\eta \approx 1$, and they suit common cables well.
 
-At exactly $\lambda/2$ the antenna also has a small inductive reactance. Real dipoles are cut a few per cent shorter, which makes the impedance purely resistive.
+At exactly $\lambda/2$ the antenna also has an inductive reactance, about $43\unit\Omega$ for a very thin wire. Real dipoles are cut a few per cent shorter, which makes the impedance purely resistive.
 
 ![Left: current along a half-wave dipole (dotted, drawn as distance from the wire) and its radiated power by direction (solid), compared with a short dipole (dashed); each pattern is scaled to the same maximum. Right: patterns, in the plane perpendicular to the wires, of two parallel antennas at the marked points: half a wavelength apart and in phase (solid), and a quarter wavelength apart with the right one a quarter cycle late (dashed)](../../../figures/electromagnetism/radiation/half-wave-dipole-and-pairs.svg)
 

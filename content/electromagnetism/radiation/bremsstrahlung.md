@@ -33,7 +33,7 @@ $$
 
 where the substitution $vt = b\tan u$ turns the last integral into $\frac{1}{b^3v}\int_{-\pi/2}^{\pi/2}\cos^2u\,\dd u = \frac{\pi}{2b^3v}$.
 
-The formula already shows the main facts. The energy grows as $Z^2$: heavy nuclei radiate best. It falls as $1/m^2$: electrons radiate, protons hardly. It falls as $1/b^3$: only close passages matter.
+The formula already shows the main facts. The energy grows as $Z^2$: heavy nuclei radiate best. At given $b$ and $v$ it falls as $1/m^2$: electrons radiate, protons hardly. It falls as $1/b^3$: only close passages matter.
 
 ## The spectrum: flat up to a limit
 
@@ -113,9 +113,9 @@ For tungsten ($Z = 74$) at $100\unit{keV}$, with $L \approx 6$ and $v^2/c^2 \app
 
 When $v$ approaches $c$ three things change.
 
-- **The loss grows with energy.** Collision losses level off, while the radiated energy per unit length becomes proportional to the electron's energy $E$: $-\dd E/\dd x = E/X_0$, hence $E = E_0e^{-x/X_0}$. The *radiation length* $X_0$ is about $5.6\unit{mm}$ in lead and $36\unit{cm}$ in water. Above some tens of MeV, or less in heavy elements, bremsstrahlung is the main way in which electrons lose energy.
+- **The loss grows with energy.** Collision losses level off, while the radiated energy per unit length becomes proportional to the electron's energy $E$: $-\dd E/\dd x = E/X_0$. While this loss dominates, the mean energy falls as $E = E_0e^{-x/X_0}$. The *radiation length* $X_0$ is about $5.6\unit{mm}$ in lead and $36\unit{cm}$ in water. Above some tens of MeV, or less in heavy elements, bremsstrahlung is the main way in which electrons lose energy.
 - **The radiation goes forward,** into a cone of angle about $mc^2/E$ around the direction of motion. For $v \ll c$ the pattern is Larmor's $\sin^2\theta$ around the acceleration.
-- **Mass still protects heavy particles.** At equal speed the loss goes as $1/m^2$. A muon radiates about $43\,000$ times less than an electron, and so crosses metres of iron.
+- **Mass still protects heavy particles.** At equal energy, far above $mc^2$, the loss goes roughly as $1/m^2$. A muon radiates about $207^2 \approx 43\,000$ times less than an electron of the same energy, and so can cross metres of iron.
 
 ## Checks
 

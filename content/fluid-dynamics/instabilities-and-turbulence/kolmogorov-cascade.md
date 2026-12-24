@@ -10,13 +10,13 @@ generated_by: claude-opus-5-6
 reviews: []
 ---
 
-Stir coffee with one slow turn of the spoon and pour in a little milk. The spoon makes one swirl a few centimetres wide, yet within a second or two the milk is drawn into threads thinner than a hair. Nobody made the thin threads: the large swirl broke up into smaller ones, and these into smaller ones still. Turbulence works like this everywhere, from a cup to a storm. In 1941 Andrei Kolmogorov found that, whatever does the stirring, the way energy is shared among the sizes should be nearly the same.
+Stir coffee with one slow turn of the spoon and pour in a little milk. The spoon makes one swirl a few centimetres wide, yet within a second or two the milk is drawn into threads as fine as a hair. Nobody made the thin threads: the large swirl broke up into smaller ones, and these into smaller ones still. Turbulence works like this everywhere, from a cup to a storm. In 1941 Andrei Kolmogorov found that, whatever does the stirring, the way energy is shared among the sizes should be nearly the same.
 
 ## The idea in words
 
 Energy enters a turbulent flow at the size of whatever stirs it: a spoon, a mountain, the width of a pipe. Eddies of that size are far too large for friction to matter. They are unstable, and they pass their energy to smaller eddies. These are still too large for friction, and they pass it on. The chain ends at a size so small that viscosity can turn the motion into heat.
 
-Think of a staircase of fountains, in which water runs from one basin into the next. In a steady state the same amount of water passes every basin each second. The flow is set by the tap at the top. The drain at the bottom does not decide how much leaves, only at which level the staircase ends. Lewis Richardson described this image in 1922, and it is called the **energy cascade**.
+Think of a staircase of fountains, in which water runs from one basin into the next. In a steady state the same amount of water passes every basin each second. The flow is set by the tap at the top. The drain at the bottom does not decide how much leaves, only at which level the staircase ends. This is the **energy cascade**. Lewis Richardson had described the passage from large whirls to smaller and smaller ones, down to viscosity, in 1922.
 
 ## The budget of energy
 
@@ -52,7 +52,7 @@ $$
 \ell_\text{K} = \left(\frac{\nu^3}{\varepsilon}\right)^{1/4},
 $$
 
-often written $\eta$. The corresponding velocity is $(\nu\varepsilon)^{1/4}$ and the time $(\nu/\varepsilon)^{1/2}$. Insert $\varepsilon = u^3/L$, and let $\mathrm{Re} = uL/\nu$ be the [Reynolds number](../viscous-fluids/reynolds-number.md) of the large eddies:
+often written $\eta$. It is an order of magnitude: friction is already felt by larger eddies. In the model spectrum of the figure, half of the dissipation occurs at wavelengths above about $19\,\ell_\text{K}$. The corresponding velocity is $(\nu\varepsilon)^{1/4}$ and the time $(\nu/\varepsilon)^{1/2}$. Insert $\varepsilon = u^3/L$, and let $\mathrm{Re} = uL/\nu$ be the [Reynolds number](../viscous-fluids/reynolds-number.md) of the large eddies:
 
 $$
 \frac{L}{\ell_\text{K}} = \left(\frac{\varepsilon L^4}{\nu^3}\right)^{1/4} = \left(\frac{u^3L^3}{\nu^3}\right)^{1/4} = \mathrm{Re}^{3/4} .
@@ -89,7 +89,7 @@ This is the **five-thirds law**. Dimensional analysis cannot give $C$. Experimen
 
 - $\varepsilon \approx u^3/L = 0.010\unit{W/kg}$. All of it becomes heat, but it would warm the air by only $0.04\unit{K}$ in an hour.
 - $\mathrm{Re} = 6.7\times10^6$ and $L/\ell_\text{K} = \mathrm{Re}^{3/4} = 1.3\times10^5$.
-- $\ell_\text{K} = 0.76\unit{mm}$. The smallest eddies are about a millimetre in size and turn in about $0.04\unit{s}$, while the largest take $100\unit{s}$.
+- $\ell_\text{K} = 0.76\unit{mm}$. Eddies of this smallest size turn in about $0.04\unit{s}$, while the largest take $100\unit{s}$.
 - Between two points $1\unit{m}$ apart the velocities typically differ by $(\varepsilon\ell)^{1/3} = 0.2\unit{m/s}$.
 
 **The price of computing it.** A simulation that resolves everything needs points about $\ell_\text{K}$ apart in three dimensions, some $\mathrm{Re}^{9/4} = 2\times10^{15}$ of them for this wind. This is why turbulence is usually *modelled*.
@@ -105,7 +105,7 @@ This is the **five-thirds law**. Dimensional analysis cannot give $C$. Experimen
 
 ## How exact is it?
 
-The hypotheses were a bold guess, and they are not quite right. Dissipation is not spread evenly: at any moment it is concentrated in thin, scattered regions, a property called **intermittency**. The scaling $u_\ell \sim (\varepsilon\ell)^{1/3}$ would make the mean of the $n$-th power of the velocity difference grow as $\ell^{n/3}$. For $n = 3$ this follows from the equations of motion, given isotropy and finite dissipation. For $n = 2$, which corresponds to the spectrum, the deviation is small. For large $n$ it is clear: for $n = 6$ measurements give an exponent of about $1.8$ instead of $2$.
+The hypotheses were a bold guess, and they are not quite right. Dissipation is not spread evenly: at any moment it is concentrated in thin, scattered regions, a property called **intermittency**. The scaling $u_\ell \sim (\varepsilon\ell)^{1/3}$ would make the mean of the $n$-th power of the velocity difference grow as $\ell^{n/3}$. For $n = 3$, and the velocity component along the line joining the two points, this follows from the equations of motion, given isotropy and finite dissipation. For $n = 2$, which corresponds to the spectrum, the deviation is small. For large $n$ it is clear: for $n = 6$ measurements give an exponent of about $1.8$ instead of $2$.
 
 ## Common mistakes and limits
 

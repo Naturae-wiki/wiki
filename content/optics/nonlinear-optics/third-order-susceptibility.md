@@ -5,6 +5,22 @@ summary: Cubic dependence of polarization on the field, present in all media, le
 prerequisites: [optics/nonlinear-optics/second-order-susceptibility]
 tags: [optics, nonlinear-optics, susceptibility, four-wave-mixing, third-harmonic, two-photon-absorption]
 aliases: [suscettività del terzo ordine, suscettività non lineare del terzo ordine, suscettività cubica]
+references:
+  - title: "refractiveindex.info database: fused silica (n2, compilation)"
+    author: M. N. Polyanskiy and contributors (data of D. Milam)
+    url: https://raw.githubusercontent.com/polyanskiy/refractiveindex.info-database/main/database/data/main/SiO2/n2/Milam.yml
+    license: CC0-1.0
+    note: Nonlinear index 2.74e-20 m2/W at 1053 nm, the upper end of the range quoted for silica.
+  - title: "refractiveindex.info database: fused silica (n2, Z-scan)"
+    author: M. N. Polyanskiy and contributors (data of R. DeSalvo et al.)
+    url: https://raw.githubusercontent.com/polyanskiy/refractiveindex.info-database/main/database/data/main/SiO2/n2/DeSalvo.yml
+    license: CC0-1.0
+    note: Nonlinear index 2.14e-20 m2/W at 1064 nm, the lower end of the range quoted for silica.
+  - title: "refractiveindex.info database: fused silica (n)"
+    author: M. N. Polyanskiy and contributors (data of I. H. Malitson)
+    url: https://raw.githubusercontent.com/polyanskiy/refractiveindex.info-database/main/database/data/main/SiO2/nk/Malitson.yml
+    license: CC0-1.0
+    note: Dispersion formula, used for the indices at 1064 and 355 nm and the third-harmonic coherence length.
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -87,7 +103,7 @@ $$
 \ddot x+\Gamma\dot x+\omega_0^2x+b\,x^3 = -\frac em\,\mathrm{Re}\left(E_0e^{-i\omega t}\right) ,
 $$
 
-with $b$ in $\mathrm{m^{-2}\,s^{-2}}$, positive if the spring stiffens. The potential energy, $\tfrac12m\omega_0^2x^2+\tfrac14mbx^4$, is even. Assume $|b|x^2 \ll \omega_0^2$ and write $x = x_1+x_3$, with $x_1$ of first and $x_3$ of third order in $E_0$. With $D(\omega) = \omega_0^2-\omega^2-i\Gamma\omega$, the first order is
+with $b$ in $\mathrm{m^{-2}\,s^{-2}}$, positive if the spring stiffens. The field of the neighbouring dipoles on each electron is neglected. The potential energy, $\tfrac12m\omega_0^2x^2+\tfrac14mbx^4$, is even. Assume $|b|x^2 \ll \omega_0^2$ and write $x = x_1+x_3$, with $x_1$ of first and $x_3$ of third order in $E_0$. With $D(\omega) = \omega_0^2-\omega^2-i\Gamma\omega$, the first order is
 
 $$
 x_1 = \mathrm{Re}\left(Xe^{-i\omega t}\right), \qquad X = -\frac em\,\frac{E_0}{D(\omega)} .
@@ -131,7 +147,7 @@ $$
 |\chi^{(3)}| \approx \frac{Ne^4}{\varepsilon_0m^3\omega_0^6d_a^2} = 4\times10^{-23}\unit{m^2/V^2} .
 $$
 
-For fused silica, measurements of the index change give about $1.9\times10^{-22}\unit{m^2/V^2}$, a few times more. The estimate is $\chi^{(1)}/E_\text{at}^2$, where $E_\text{at} = m\omega_0^2d_a/e = 1.7\times10^{11}\unit{V/m}$ is the field that would pull an electron by $d_a$.
+For fused silica, measurements of the index change near $1\unit{\mu m}$ correspond to about $1.6$ to $2.0\times10^{-22}\unit{m^2/V^2}$, a few times more. Below we use $1.9\times10^{-22}\unit{m^2/V^2}$. The estimate is $\chi^{(1)}/E_\text{at}^2$, where $E_\text{at} = m\omega_0^2d_a/e = 1.7\times10^{11}\unit{V/m}$ is the field that would pull an electron by $d_a$.
 
 **A strong pulse in glass.** At $I = 1.0\times10^{16}\unit{W/m^2}$ ($1\unit{TW/cm^2}$), with $n = 1.45$, the field amplitude is $2.3\times10^9\unit{V/m}$, and $\Delta n = 2.6\times10^{-4}$. It seems negligible, but over one centimetre at $1064\unit{nm}$ the phase changes by $2\pi\,\Delta n\,L/\lambda = 15\unit{rad}$.
 

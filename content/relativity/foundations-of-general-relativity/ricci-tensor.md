@@ -12,7 +12,7 @@ reviews: []
 
 Release a small ball of coffee grounds and let every grain fall freely. Above the Earth the ball becomes a rugby ball, longer in the vertical and thinner in the horizontal, but at first its volume does not change. Now imagine a ball of particles that can fall through the Earth's interior without friction. That ball shrinks, because the matter inside it pulls the particles together.
 
-The Riemann tensor describes both effects. The **Ricci tensor** isolates the second: the change of volume. Where there is no matter it is zero, and what remains of the curvature only changes shapes. This makes it the natural candidate for a law that links curvature to matter at the same place.
+The Riemann tensor describes both effects. The **Ricci tensor** isolates the second: the change of volume. Where there is no matter it is zero (leaving aside a cosmological constant), and what remains of the curvature only changes shapes. This makes it the natural candidate for a law that links curvature to matter at the same place.
 
 ## Definitions
 

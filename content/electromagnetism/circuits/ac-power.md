@@ -11,7 +11,7 @@ generated_by: claude-opus-5-6
 reviews: []
 ---
 
-A motor on the mains draws $12\unit A$ at $230\unit V$. Multiply, and you expect $2.9\unit{kW}$. The meter says $2.0\unit{kW}$. Nothing is broken. For part of each cycle the motor *returns* energy to the network, because its coils store some and give it back. The current that carries this energy to and fro does no useful work, yet it flows through the wires and heats them as much as any other.
+A motor on the mains draws $12.4\unit A$ at $230\unit V$. Multiply, and you expect $2.9\unit{kW}$. The meter says $2.0\unit{kW}$. Nothing is broken. For part of each cycle the motor *returns* energy to the network, because its coils store some and give it back. The current that carries this energy to and fro does no useful work, yet it flows through the wires and heats them as much as any other.
 
 So in AC circuits there are two questions. How much energy is delivered, on average? And how much extra current is needed because energy sloshes back and forth? This page answers both with one complex number.
 
@@ -51,7 +51,7 @@ $$
 P(t) = P\left[1 + \cos2(\omega t + \varphi_V)\right] + Q\,\sin2(\omega t + \varphi_V),\qquad Q = V_\text{rms}I_\text{rms}\sin\theta
 $$
 
-The first term is never negative (for $P\geq0$): it pulsates between 0 and $2P$ and carries energy one way. The second averages to zero. It is energy that goes back and forth, and its amplitude $Q$ is called the **reactive power**. It has the same dimensions as $P$, but to keep the two apart its unit is called the **var** (volt-ampere reactive). (Here $Q$ is not a charge.)
+The first term is never negative (for $P\geq0$): it pulsates between 0 and $2P$ and carries energy one way. The second averages to zero. It is energy that goes back and forth, and $Q$, whose modulus is the amplitude of this exchange, is called the **reactive power**. It has the same dimensions as $P$, but to keep the two apart its unit is called the **var** (volt-ampere reactive). (Here $Q$ is not a charge.)
 
 The sign follows $\theta$. A coil, with the voltage in advance, has $Q > 0$ and is said to *absorb* reactive power. A capacitor has $Q < 0$ and *supplies* it. With $V_\text{rms} = |Z|I_\text{rms}$, $R = |Z|\cos\theta$ and $X = |Z|\sin\theta$,
 
@@ -65,7 +65,7 @@ $$
 Q = 2\omega\left(\langle W_L\rangle - \langle W_C\rangle\right)
 $$
 
-It vanishes when the magnetic and electric energies are equal on average. Then coils and capacitors exchange energy with each other and leave the source alone.
+It vanishes when the magnetic and electric energies are equal on average. Then the source supplies no reactive power: the capacitors supply all that the coils absorb.
 
 ## Complex power
 
@@ -138,7 +138,7 @@ The three cosines are the real parts of three phasors at the corners of an equil
 - **Dimensions.** $\omega CV^2$ is in $\mathrm{s^{-1}\,(A\,s/V)\,V^2 = V\,A}$.
 - **Resistor.** $\theta = 0$, $Q = 0$, $P = V_\text{rms}I_\text{rms}$.
 - **Ideal coil or capacitor.** $\theta = \pm90^\circ$, $P = 0$, $S = |Q|$.
-- **Direct check.** A coil with $20\unit\Omega$ and $31.4\unit\Omega$ of reactance on $230\unit V$ draws $6.18\unit A$: $P = 763\unit W$, $Q = 1198\unit{var}$, and $\sqrt{P^2 + Q^2} = 1420\unit{VA} = 230\times6.18$.
+- **Direct check.** A coil with $20\unit\Omega$ and $31.4\unit\Omega$ of reactance on $230\unit V$ draws $6.18\unit A$: $P = 763\unit W$, $Q = 1198\unit{var}$, and $\sqrt{P^2 + Q^2} = 1.42\unit{kVA}$, equal to $V_\text{rms}I_\text{rms}$.
 
 ## Common mistakes and limits
 

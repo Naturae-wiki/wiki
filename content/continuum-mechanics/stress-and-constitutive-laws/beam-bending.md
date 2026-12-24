@@ -19,7 +19,7 @@ The mechanism is simple. When a bar bends downwards at the ends, the fibres near
 Let $x$ run along a straight beam, let $y$ be the distance from the neutral axis, positive **downwards**, and let $w(x)$ be the downward deflection of the axis. The load $q(x)$, in $\mathrm{N/m}$, also acts downwards. **Euler-Bernoulli theory** assumes that
 
 1. the beam is slender: its length is much greater than its depth;
-2. plane sections stay plane, undeformed and perpendicular to the bent axis;
+2. plane sections stay plane and perpendicular to the bent axis;
 3. slopes are small, $|w'|\ll1$, with $w'=\dd w/\dd x$;
 4. the material is isotropic and linearly elastic, and the sides are free, so that $\sigma=Y\varepsilon$ along the fibres, with $Y$ Young's modulus;
 5. the load acts in a plane of symmetry of the section, and there is no net axial force.
@@ -109,7 +109,7 @@ $$
 
 At the clamp $|M|=FL=0.060\unit{N\,m}$, and the surface stress is $|M|(h/2)/I=14\unit{MPa}$. The strain there is only $7\times10^{-5}$, although the end has moved by several times the thickness: bending turns tiny strains into visible displacements. Turned on its edge, the ruler has $b$ and $h$ exchanged. $I$ grows by $(25/1.0)^2=625$, and the same force moves the end by $7\unit{\mu m}$.
 
-**A bookshelf.** A board $90\unit{cm}$ long, $25\unit{cm}$ deep and $18\unit{mm}$ thick rests on two supports. Assume $Y=3.0\unit{GPa}$, a round value for chipboard, and books weighing $250\unit{N/m}$. Then $I=1.215\times10^{-7}\unit{m^4}$, $YI=365\unit{N\,m^2}$, and the sag at the centre is $5\cdot250\cdot0.90^4/(384\cdot365)=5.9\unit{mm}$. The greatest stress is $1.9\unit{MPa}$. A third support in the middle, or a board half as long, helps far more than a better board: with the same load per metre the sag of a simply supported span varies as $L^4$, and halving the span divides it by 16.
+**A bookshelf.** A board $90\unit{cm}$ long, $25\unit{cm}$ deep and $18\unit{mm}$ thick rests on two supports. Assume $Y=3.0\unit{GPa}$, a round value for chipboard, and a load of $250\unit{N/m}$, books and board together. Then $I=1.215\times10^{-7}\unit{m^4}$, $YI=365\unit{N\,m^2}$, and the sag at the centre is $5\cdot250\cdot0.90^4/(384\cdot365)=5.9\unit{mm}$. The greatest stress is $1.9\unit{MPa}$. A third support in the middle, or a board half as long, helps far more than a better board: with the same load per metre the sag of a simply supported span varies as $L^4$, and halving the span divides it by 16.
 
 ## Checks
 

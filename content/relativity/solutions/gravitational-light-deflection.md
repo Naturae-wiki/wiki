@@ -5,6 +5,12 @@ summary: The bending of light rays by a mass, the basis of gravitational lensing
 prerequisites: [relativity/solutions/schwarzschild-solution]
 tags: [general-relativity, light-deflection, gravitational-lensing, null-geodesics, tests-of-relativity]
 aliases: [deflessione gravitazionale della luce, deflessione della luce, curvatura dei raggi luminosi]
+references:
+  - title: "Two-Point Padé Approximants for the Deflection of Light in the Schwarzschild Black Hole Metric"
+    author: Don N. Page
+    url: https://arxiv.org/abs/2604.19952
+    license: CC-BY-4.0
+    note: "Weak-field deflection 4GM/(c^2 b), twice the Newtonian value; divergence at the critical impact parameter 3 sqrt(3) GM/c^2; confirmation at the 1919 eclipse."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -60,7 +66,7 @@ $$
 u = \frac{\sin\varphi}{b}+\frac{3GM}{2c^2b^2}\left(1+\frac13\cos2\varphi\right).
 $$
 
-We have chosen the solution symmetric about $\varphi = \pi/2$, the closest approach.
+We have chosen the solution symmetric about $\varphi = \pi/2$, the closest approach. A further term proportional to $\sin\varphi$ would also be symmetric, but it would change the value $1/b^2$ of the constant $u'^2+u^2-r_\text su^3$, so it is absent.
 
 **The angle.** The ray is at infinity where $u = 0$. Near $\varphi = 0$ set $\varphi = -\varepsilon$ with $\varepsilon$ small. Then $\sin\varphi\approx-\varepsilon$ and $\cos2\varphi\approx1$, so
 
@@ -100,7 +106,7 @@ $$
 \alpha = \frac{4\times1.327\times10^{20}}{(2.998\times10^8)^2\times6.957\times10^8} = 8.49\times10^{-6}\unit{rad} = 1.75'' .
 $$
 
-The half value would be $0.88''$. During the total eclipse of 29 May 1919 two British expeditions, one with Arthur Eddington on the island of Príncipe and one at Sobral in Brazil, photographed stars near the darkened Sun. Their results favoured the larger value, with an uncertainty that was still considerable. Radio telescopes, which need no eclipse, have since confirmed the formula much more precisely.
+The half value would be $0.88''$. During the total eclipse of 29 May 1919 two British expeditions, one with Arthur Eddington on the island of Príncipe and one at Sobral in Brazil, photographed stars near the darkened Sun. Their results favoured the larger value, with an uncertainty of about 30 percent. Radio telescopes, which need no eclipse, have since confirmed the formula much more precisely.
 
 **Far from the Sun.** For an observer at a finite distance $D$, who sees the star at angle $\chi$ from the Sun, only part of the bending has taken place. Stopping the integral above at the observer gives $\alpha = \frac{2GM}{c^2b}(1+\cos\chi)$, with $b = D\sin\chi$. At $90^\circ$ from the Sun, with $D = 1\unit{AU}$, this is $4.1$ milliarcseconds, which space astrometry cannot neglect.
 

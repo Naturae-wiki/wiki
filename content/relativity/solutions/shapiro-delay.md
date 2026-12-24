@@ -5,6 +5,12 @@ summary: The extra travel time of signals passing near a massive body.
 prerequisites: [relativity/solutions/schwarzschild-solution]
 tags: [general-relativity, shapiro-delay, radar-ranging, binary-pulsars, tests-of-relativity]
 aliases: [ritardo di Shapiro, effetto Shapiro, ritardo gravitazionale]
+references:
+  - title: "Shapiro Delay Measurements from Fifteen Years of PSR J1231-1411 Radio Observations"
+    author: H. Thankful Cromartie and others
+    url: https://arxiv.org/abs/2511.10529
+    license: CC-BY-4.0
+    note: "Shapiro 1964; GM/c^3 of the Sun, 4.925 microseconds; delay greatest with the pulsar behind its companion; range and shape give the companion mass and sin i, hence both masses."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

@@ -5,6 +5,17 @@ summary: Boundaries of spacetime regions from which nothing can escape, and the 
 prerequisites: [relativity/solutions/schwarzschild-solution]
 tags: [general-relativity, event-horizon, black-holes, eddington-finkelstein-coordinates, singularity, photon-sphere]
 aliases: [orizzonte degli eventi, buchi neri, buco nero di Schwarzschild]
+references:
+  - title: "Semiclassical causal geodesics: Schwarzschild spacetime case"
+    author: Aleksandra Pędrak, Andrzej Góźdź, Patryk Mach, Włodzimierz Piechocki
+    url: https://arxiv.org/abs/2611.34358
+    license: CC-BY-4.0
+    note: "Ingoing Eddington-Finkelstein coordinates, regular at the horizon, and the metric in them with the time coordinate v - r (eqs. 2 to 4)."
+  - title: "Oppenheimer-Snyder type collapse for a collisionless gas"
+    author: Håkan Andréasson, Gerhard Rein
+    url: https://arxiv.org/abs/2410.06701
+    license: CC-BY-4.0
+    note: "Oppenheimer and Snyder 1939: a homogeneous ball of matter without pressure collapses to a singularity hidden behind an event horizon."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -74,7 +85,7 @@ $$
 2\,\dd v\,\dd r = \dd s^2+\left(1-\frac{r_\text s}r\right)\dd v^2-r^2\dd\Omega^2 .
 $$
 
-For $r<r_\text s$ no term on the right is positive. Towards the future $v$ does not decrease, so $\dd r\le0$ whatever the motion or the thrust of the engines. Inside the horizon, decreasing $r$ is not a direction in space but the direction of time. The centre is not a place that one may avoid. It is a moment that arrives.
+For $r<r_\text s$ no term on the right is positive. Towards the future $v$ never decreases: ingoing light keeps it constant, and everything else crosses ingoing rays from earlier to later ones. So $\dd r\le0$ whatever the motion or the thrust of the engines; and the ingoing ray itself, with $\dd v = 0$, falls by construction. Inside the horizon, decreasing $r$ is not a direction in space but the direction of time. The centre is not a place that one may avoid. It is a moment that arrives.
 
 ![Left: light near the horizon, with the time coordinate ct* equal to v minus r. Blue triangles are future light cones: their left edges are always at 45 degrees, while the right edges tilt inwards, are vertical at the horizon and point to the singularity inside. Dashed red lines are light rays sent outwards. Right: radius of a body falling from rest at great distance. In its own time (solid) it crosses the horizon and reaches the centre; in the time t of a distant observer (dashed) it only approaches the horizon](../../../figures/relativity/solutions/horizon-light-cones-and-fall.svg)
 

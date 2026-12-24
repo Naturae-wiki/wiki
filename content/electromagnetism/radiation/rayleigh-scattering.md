@@ -40,7 +40,7 @@ $$
 \sigma = \frac{\langle P\rangle}{I} = \frac{\alpha^2\omega^4}{6\pi\varepsilon_0^2c^4} = \frac{8\pi}{3}\left(\frac{\alpha}{4\pi\varepsilon_0}\right)^2k^4
 $$
 
-The last form is the one to remember. The quantity $\alpha/4\pi\varepsilon_0$ is a volume, about the volume of the particle. Its square times $k^4$ is an area. If $\alpha$ does not change with frequency, then
+The last form is the one to remember. The quantity $\alpha/4\pi\varepsilon_0$ is a volume, usually of the order of the particle's own or smaller. Its square times $k^4$ is an area. If $\alpha$ does not change with frequency, then
 
 $$
 \sigma \propto \frac{1}{\lambda^4}

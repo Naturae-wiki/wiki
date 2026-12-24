@@ -117,10 +117,10 @@ $$
 h_{00} = \frac{2GM}{Rc^2} = 1.39\times10^{-9} .
 $$
 
-The metric differs from flat by about one part in a billion. The acceleration depends on the slope: $\partial_rh_{00} = -2GM/(R^2c^2) = -2.19\times10^{-16}\unit{m^{-1}}$, and
+The metric differs from flat by about one part in a billion. The acceleration depends on the slope: $\partial_rh_{00} = -2GM/(R^2c^2) = -2.1844\times10^{-16}\unit{m^{-1}}$, and
 
 $$
-\frac{c^2}2\,\partial_rh_{00} = -\tfrac12\times(2.998\times10^8)^2\times2.19\times10^{-16} = -9.82\unit{m/s^2} .
+\frac{c^2}2\,\partial_rh_{00} = -\tfrac12\times(2.998\times10^8)^2\times2.1844\times10^{-16} = -9.82\unit{m/s^2} .
 $$
 
 The factor $c^2\approx9\times10^{16}\unit{m^2/s^2}$ makes everyday weight out of a tiny distortion. Between the ground and a point $1\unit{km}$ higher $h_{00}$ changes by only $2.2\times10^{-13}$.

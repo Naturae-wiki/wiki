@@ -89,7 +89,7 @@ $$
 
 Most metals, glasses and rocks lie between about $0.2$ and $0.45$.
 
-![Shear, bulk and longitudinal moduli divided by Young's modulus, against Poisson's ratio, over the whole range allowed by stability. Towards one half the bulk and longitudinal moduli grow without limit and the solid behaves as incompressible; towards minus one the shear modulus does. The vertical dotted line marks 0.29, typical of steel](../../../figures/continuum-mechanics/stress-and-constitutive-laws/moduli-against-poisson-ratio.svg)
+![Shear, bulk and longitudinal moduli divided by Young's modulus, against Poisson's ratio, over the whole range allowed by stability. Towards one half the bulk and longitudinal moduli grow without limit and the solid behaves as incompressible; towards minus one the shear and longitudinal moduli do. The vertical dotted line marks 0.29, typical of steel](../../../figures/continuum-mechanics/stress-and-constitutive-laws/moduli-against-poisson-ratio.svg)
 
 ## Typical values
 
@@ -101,9 +101,9 @@ Values of $Y$ and $\nu$ are rounded and vary with composition and treatment. The
 | copper | $130$ | $0.34$ | $49$ | $135$ | $200$ |
 | aluminium | $70$ | $0.35$ | $26$ | $78$ | $112$ |
 | window glass | $70$ | $0.22$ | $29$ | $42$ | $80$ |
-| soft rubber | $0.002$ | $0.4995$ | $0.00067$ | $0.67$ | $0.67$ |
+| soft rubber | $0.002$ | $0.4998$ | $0.00067$ | $1.7$ | $1.7$ |
 
-The rubber row shows how misleading one number can be. Its Young's modulus is a hundred thousand times smaller than that of steel, its bulk modulus only a few hundred times.
+The rubber row shows how misleading one number can be. Its Young's modulus is a hundred thousand times smaller than that of steel, its bulk modulus only about a hundred times. That bulk modulus depends entirely on the tiny difference $1-2\nu$, so in practice it is measured directly and $\nu$ is deduced from it.
 
 ## Worked examples
 
@@ -123,9 +123,9 @@ The rubber row shows how misleading one number can be. Its Young's modulus is a 
 
 - **Mixing up stiffness and strength.** The modulus says how much a material deforms under a load, not the load at which it breaks. Mild and high-strength steel have nearly the same $Y$.
 - **Mixing up modulus and stiffness of an object.** A thick bar is stiffer than a thin one of the same material: the spring constant $YA/L$ depends on the shape, $Y$ does not.
-- **Using $Y$ when the sides are held.** In a thin layer glued between rigid plates, or in a plane wave in a large block, the modulus is close to $M$. For the rubber of the table $M/Y\approx330$.
+- **Using $Y$ when the sides are held.** In a very thin layer glued between rigid plates, or in a plane wave in a large block, the modulus is close to $M$. For the rubber of the table $M/Y\approx830$.
 - **Using the relations for a single crystal, wood or a fibre composite.** These are anisotropic. They have more than two constants, and $G=Y/[2(1+\nu)]$ does not hold.
-- **Ignoring how the test is done.** A fast compression is adiabatic and a slow one isothermal, and $K$ differs slightly. In solids the difference is usually of the order of a per cent, in gases it is large.
+- **Ignoring how the test is done.** A fast compression is adiabatic and a slow one isothermal, and $K$ differs slightly. In solids at room temperature the difference is usually a few per cent or less, in gases it is large.
 
 ## Connections
 

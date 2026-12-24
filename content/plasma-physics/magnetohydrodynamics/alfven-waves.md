@@ -93,7 +93,7 @@ $$
 \vec v_g=v_A\,\uK .
 $$
 
-Whatever the direction of $\vec k$, the energy runs along $\vec B_0$ at exactly $v_A$. The crests move at $v_A\cos\theta$, which is slower. A disturbance made on one bundle of field lines therefore stays on that bundle, in contrast with sound, which spreads out in all directions. The energy flux is energy density times speed,
+Whatever the direction of $\vec k$, the energy runs along $\vec B_0$ at exactly $v_A$ (or against it, for the solution $\omega=-k_zv_A$). The crests move at $v_A\cos\theta$, which is slower. A disturbance made on one bundle of field lines therefore stays on that bundle, in contrast with sound, which spreads out in all directions. The energy flux is energy density times speed,
 
 $$
 F=\rho_0\langle u^2\rangle v_A ,
@@ -141,4 +141,4 @@ At $T=10^6\unit{K}$ the sound speed is $1.7\times10^5\unit{m/s}$, forty times le
 
 ## Connections
 
-The wave combines the tension found in the [MHD equations](mhd-equations.md) with the fact that field and fluid move together, the subject of *frozen-in magnetic flux*. The Alfvén speed is the natural unit of speed in MHD. It limits how fast a magnetised plasma can respond, so it sets the growth rate of *MHD instabilities* and the outflow speed in *magnetic reconnection*. The *solar wind* carries Alfvén waves outwards from the Sun and is itself divided into two regions by the surface where its speed equals $v_A$.
+The wave combines the tension found in the [MHD equations](mhd-equations.md) with the fact that field and fluid move together, the subject of *frozen-in magnetic flux*. The Alfvén speed is the natural unit of speed in MHD. When $\beta$ is small it sets how fast a plasma can respond, and so the scale of the growth rate of *MHD instabilities* and the outflow speed in *magnetic reconnection*. The *solar wind* carries Alfvén waves outwards from the Sun and is itself divided into two regions by the surface where its speed equals $v_A$.

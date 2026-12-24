@@ -131,7 +131,7 @@ with $g < 0$ in spacetime. In the plane $\sqrt{|g|} = r$, and this is the famili
 ## Common mistakes
 
 - **Taking nonzero $\Gamma$ as a sign of gravity from matter.** They are nonzero in polar coordinates on a flat sheet. Curvature needs their derivatives, combined in the *Riemann tensor*.
-- **Raising and lowering their indices like a tensor's under a change of coordinates.** $\Gamma_{\sigma\mu\nu}$ is a convenient shorthand, not a tensor.
+- **Transforming them like a tensor.** Under a change of coordinates the second term of the rule above is needed too, also for $\Gamma_{\sigma\mu\nu}$, which is a convenient shorthand and not a tensor with a lowered index.
 - **Forgetting the factor 2 in the sums.** $\Gamma^\lambda_{\mu\nu}U^\mu U^\nu$ contains $\Gamma^\lambda_{12}$ and $\Gamma^\lambda_{21}$, equal terms that both count.
 - **Setting $\Gamma = 0$ over a region.** This is possible at an event, and even along the whole worldline of a freely falling body, but over a whole region only if spacetime is flat there.
 

@@ -37,7 +37,7 @@ $$
 \beta > \frac1n
 $$
 
-The *wake* itself has the half-angle $90^\circ - \theta_c$ behind the charge.
+The *wake* itself has the half-angle $90^\circ - \theta_c$ behind the charge, if $n$ is the same at all the frequencies involved.
 
 ## Derivation from Maxwell's equations
 
@@ -116,7 +116,7 @@ Per interval of wavelength this goes as $1/\lambda^2$, so the spectrum is contin
 **An electron of $1.0\unit{MeV}$.** It has $\beta = 0.941$, so $\cos\theta_c = 1/(0.941\times1.33) = 0.799$ and $\theta_c = 37.0^\circ$. Between $400$ and $700\unit{nm}$ it emits, while its energy is still near that value,
 
 $$
-\frac{\dd N}{\dd x} = \frac{2\pi}{137}\times0.361\times\left(\frac{1}{4.0\times10^{-7}} - \frac{1}{7.0\times10^{-7}}\right)\unit{m^{-1}} = 1.8\times10^4\unit{m^{-1}}
+\frac{\dd N}{\dd x} = \frac{2\pi}{137}\times0.362\times\left(\frac{1}{4.0\times10^{-7}} - \frac{1}{7.0\times10^{-7}}\right)\unit{m^{-1}} = 1.8\times10^4\unit{m^{-1}}
 $$
 
 about 180 photons per centimetre. For $\beta \to 1$ the figure is 214, with a total energy of $520\unit{eV/cm}$. Collisions with electrons cost a particle about $2\unit{MeV/cm}$ in water, so visible Cherenkov light is a tiny part of the loss.
@@ -134,7 +134,7 @@ about 180 photons per centimetre. For $\beta \to 1$ the figure is 214, with a to
 
 - **Saying that something moves faster than light in vacuum.** The charge stays below $c$. It exceeds the *phase velocity* in the medium.
 - **Mixing up the two angles.** The light goes forward at $\theta_c$; the wake opens backward at $90^\circ - \theta_c$.
-- **Calling it bremsstrahlung.** No acceleration is involved, and the intensity does not depend on the particle's mass, only on its charge and speed.
+- **Calling it bremsstrahlung.** No acceleration is involved, and in a given medium the intensity depends only on the particle's charge and speed, not on its mass.
 - **Using the static permittivity.** For water it is about 80; at optical frequencies $n^2 \approx 1.77$.
 - **Short paths.** On a path of only a few wavelengths the wavelets do not cancel sharply outside $\theta_c$, and the cone is blurred. The formula assumes a long path.
 - **Absorption.** Near an absorption line $n$ is complex. The same calculation then also contains energy left in the medium, and light can't be separated so simply.

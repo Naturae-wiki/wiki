@@ -87,7 +87,7 @@ an equation to be solved numerically:
 | $1.5$ | $0.58$ | $0.095$ | $8.1$ |
 | $2$ | $0.80$ | $0.31$ | $4.5$ |
 | $3$ | $0.94$ | $0.90$ | $2.7$ |
-| $4$ | $0.980$ | $1.61$ | $2.0$ |
+| $4$ | $0.980$ | $1.61$ | $2.1$ |
 | $8$ | $0.9997$ | $4.92$ | $1.3$ |
 
 (The last column comes from integrating the two equations numerically.) In all, $N_\text{i}-N_\text{f} = \eta N_\text{i}$ photons are emitted. If a fraction $\eta_\text{c}$ of the losses is useful transmission through the output mirror, the energy and the peak power delivered are
@@ -109,7 +109,7 @@ A Nd:YAG rod of length $\ell = 5.0\unit{cm}$ and radius $3.0\unit{mm}$ is comple
 - **Storage.** Let the pump bring the inversion to $r = 4$, which means $0.77\%$ of the neodymium. The stored energy is $4N_\text{th}h\nu = 0.28\unit{J}$, with $h\nu = 1.87\times10^{-19}\unit{J}$.
 - **Energy.** $\eta = 0.98$, and $\eta_\text{c} = \ln2/0.743 = 0.93$. The pulse carries $E = 0.26\unit{J}$.
 - **Peak power.** $q_\text{max} = 1.61N_\text{th} = 6.1\times10^{17}$ photons and $P_\text{max} = 39\unit{MW}$.
-- **Times.** The pulse is $2.0\tau_c = 5.5\unit{ns}$ wide at half maximum. The build-up takes about $13.6\tau_c = 37\unit{ns}$ by the formula, and $39\unit{ns}$ in the numerical solution.
+- **Times.** The pulse is $2.1\tau_c = 5.6\unit{ns}$ wide at half maximum. The build-up takes about $13.6\tau_c = 37\unit{ns}$ by the formula, and $39\unit{ns}$ in the numerical solution.
 
 To store $0.28\unit{J}$ within a lifetime of $230\unit{\mu s}$ takes a power of the order of a kilowatt. Q-switching multiplies it by more than ten thousand, without adding any energy.
 

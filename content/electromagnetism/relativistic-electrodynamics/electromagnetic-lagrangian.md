@@ -129,7 +129,7 @@ $$
 L = \frac{\varepsilon_0V}{4}\left(\dot{\mathsf a}^2 - c^2k^2\mathsf a^2\right)
 $$
 
-It is the Lagrangian of a [harmonic oscillator](../../mechanics/oscillations/harmonic-oscillator.md), with $\mathsf a$ in place of the displacement. Its equation is $\ddot{\mathsf a} = -c^2k^2\mathsf a$: the mode oscillates at $\omega = ck$. The electric term plays the part of kinetic energy and the magnetic term that of potential energy. For half a wave in $1.0\unit m$, $k = \pi\unit{rad/m}$ and the frequency is $c/2\unit{m^{-1}} = 150\unit{MHz}$. This is the starting point for the quantum theory of light.
+It is the Lagrangian of a [harmonic oscillator](../../mechanics/oscillations/harmonic-oscillator.md), with $\mathsf a$ in place of the displacement. Its equation is $\ddot{\mathsf a} = -c^2k^2\mathsf a$: the mode oscillates at $\omega = ck$. The electric term plays the part of kinetic energy and the magnetic term that of potential energy. For half a wave in $1.0\unit m$, $k = \pi\unit{rad/m}$ and the frequency is $ck/2\pi = 150\unit{MHz}$. This is the starting point for the quantum theory of light.
 
 ## Worked example: the static field as a minimum
 
@@ -153,7 +153,7 @@ $$
 W_p = \frac{\varepsilon_0}{2}\int_a^b\frac{V_0^2\,p^2r^{2p-2}}{(a^p - b^p)^2}\,2\pi r\,\dd r = \frac{\pi\varepsilon_0V_0^2}{2}\,p\,\frac{b^p + a^p}{b^p - a^p}
 $$
 
-As $p\to0$, $b^p - a^p\approx p\ln(b/a)$, and $W_p$ tends to $\pi\varepsilon_0V_0^2/\ln(b/a)$, its smallest value. There $\phi_p$ becomes the logarithm $V_0\ln(b/r)/\ln(b/a)$, the exact solution. Writing $W = \tfrac12CV_0^2$, the crude choice $p = 1$, a straight line, gives a capacitance of $41.7\unit{pF/m}$, and the exact value is $34.6\unit{pF/m}$. Even the wrong shape is wrong by only $21\%$, and always in excess, because errors in the potential count only to second order.
+As $p\to0$, $b^p - a^p\approx p\ln(b/a)$, and $W_p$ tends to $\pi\varepsilon_0V_0^2/\ln(b/a)$, its smallest value. There $\phi_p$ becomes the logarithm $V_0\ln(b/r)/\ln(b/a)$, the exact solution. Writing $W = \tfrac12CV_0^2$, the crude choice $p = 1$, a straight line, gives a capacitance of $41.7\unit{pF/m}$, and the exact value is $34.6\unit{pF/m}$. Even this wrong shape misses by only $21\%$, because errors in the potential count only to second order. The estimate is always in excess, because the true energy is the minimum.
 
 ![Left: three trial potentials between the conductors of a coaxial cable, all with the right values at both ends: a straight line (dashed), a steep curve (dotted) and the logarithm that solves Laplace's equation (solid). Right: the field energy of the trial potentials against the exponent p, relative to the true value. The minimum is at the true field, p = 0](../../../figures/electromagnetism/relativistic-electrodynamics/coax-trial-potentials.svg)
 

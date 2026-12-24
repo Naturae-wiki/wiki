@@ -59,7 +59,7 @@ $$
 \sin\bar D\,\cos\frac{\theta'_+-\theta'_-}{2} = \frac{m\lambda}{d} .
 $$
 
-The cosine differs from 1 only by a term of second order in $i$. For $i=1^\circ$ and the red hydrogen line on a grating of $600$ lines per millimetre, one side alone gives a wavelength wrong by about $2.4\unit{nm}$. The average is wrong by only $0.12\unit{nm}$. And since $2\bar D$ is the angle *between* the two telescope positions, the zero of the scale drops out completely.
+The cosine differs from 1 only by a term of second order in $i$. For $i=1^\circ$ and the red hydrogen line on a grating of $600$ lines per millimetre, one side alone gives a wavelength wrong by $2.2$ to $2.5\unit{nm}$, too large on one side and too small on the other. The average is wrong by only $0.12\unit{nm}$. And since $2\bar D$ is the angle *between* the two telescope positions, the zero of the scale drops out completely.
 
 **Resolution.** If $N$ slits are illuminated, two wavelengths $\Delta\lambda$ apart can be separated when
 
@@ -97,11 +97,11 @@ which agrees with the accepted $1.09678\times10^7\unit{m^{-1}}$. The energy need
 
 ## Worked example: resolving two close lines
 
-**Sodium doublet.** The yellow lines at $589.00$ and $589.59\unit{nm}$ need $\lambda/\Delta\lambda\approx 990$. In first order about $1000$ slits must be illuminated, less than $2\unit{mm}$ of our grating.
+**Sodium doublet.** The yellow lines at $589.00$ and $589.59\unit{nm}$ need $\lambda/\Delta\lambda\approx1000$. In first order about $1000$ slits must be illuminated, less than $2\unit{mm}$ of our grating.
 
 **Deuterium.** The heavier nucleus of deuterium moves less, which shifts the red line by $0.18\unit{nm}$ to shorter wavelength. Here $\lambda/\Delta\lambda\approx3700$, so a beam at least $6\unit{mm}$ wide is needed in first order, with a slit narrow enough to profit from it.
 
-No line is infinitely sharp, however good the instrument. The thermal motion of the atoms spreads the wavelengths by the Doppler effect. For hydrogen at $300\unit{K}$ the full width of the red line at half maximum is $0.008\unit{nm}$, far below the resolution here but dominant in better instruments.
+No line is infinitely sharp, however good the instrument. The thermal motion of the atoms spreads the wavelengths by the Doppler effect. For hydrogen at $300\unit{K}$ the full width of the red line at half maximum is $0.008\unit{nm}$, far below the resolution here but important in better instruments.
 
 ## Checks
 

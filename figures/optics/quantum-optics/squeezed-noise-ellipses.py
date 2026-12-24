@@ -116,8 +116,9 @@ def db(deg, eta):
 
 
 out.append(f'<path d="M440 {q.y(0):.1f}H645" stroke="{INK}" stroke-dasharray="4 3"/>')
-q.curve([(d, db(d, 1)) for d in range(0, 181, 3)], BLUE)
-q.curve([(d, db(d, 0.9)) for d in range(0, 181, 3)], RED, "6 3")
+DEG = [*range(0, 20), *range(20, 160, 4), *range(160, 181)]
+q.curve([(d, db(d, 1)) for d in DEG], BLUE)
+q.curve([(d, db(d, 0.9)) for d in DEG], RED, "6 3")
 text(q.x(90), q.y(0) - 6, "vacuum", "middle")
 key(498, 176, "η = 1", BLUE)
 key(498, 196, "η = 0.9", RED, "6 3")

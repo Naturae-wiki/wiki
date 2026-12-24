@@ -32,7 +32,7 @@ The rule holds for **test bodies**: small enough not to feel tidal effects, not 
 
 ## The two definitions agree
 
-The first definition was obtained from the equivalence principle on the previous page. Now start from the second. For any parameter $\lambda$ write $\dot x^\mu = \dd x^\mu/\dd\lambda$ and
+The first definition was obtained from the equivalence principle on the previous page. Now start from the second. For any parameter $\lambda$ along the path (not to be confused with an index $\lambda$) write $\dot x^\mu = \dd x^\mu/\dd\lambda$ and
 
 $$
 \tau = \int F\,\dd\lambda,\qquad F = \frac1c\sqrt{-2L},\qquad L = \tfrac12\,g_{\mu\nu}(x)\,\dot x^\mu\dot x^\nu .
@@ -72,7 +72,7 @@ $$
 p_\kappa = g_{\kappa\nu}\,\frac{\dd x^\nu}{\dd\lambda} = \text{constant along the geodesic}.
 $$
 
-A static metric gives a conserved energy ($-p_0$), and symmetry about an axis gives a conserved angular momentum, as with [cyclic coordinates](../../mechanics/lagrangian-mechanics/cyclic-coordinates.md) in mechanics.
+If the metric does not depend on $x^0$, $-p_0$ is conserved: it is proportional to the energy, and the minus sign, which makes it positive, comes from the signature. In the same way symmetry about an axis gives a conserved angular momentum, as with [cyclic coordinates](../../mechanics/lagrangian-mechanics/cyclic-coordinates.md) in mechanics.
 
 **Example: light in an expanding universe.** Take $\dd s^2 = -c^2\dd t^2 + a(t)^2\dd x^2$, a spatially flat FLRW metric along one direction. Nothing depends on $x$, so $a^2\,\dd x/\dd\lambda = P$ is constant. The ray is null, hence $c\,\dd t/\dd\lambda = a\,\dd x/\dd\lambda = P/a$. For a clock at rest in these coordinates the frequency of the light is proportional to $\dd t/\dd\lambda$, so it falls as $1/a$. This is the cosmological redshift.
 

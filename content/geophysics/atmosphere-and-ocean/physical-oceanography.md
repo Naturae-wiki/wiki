@@ -77,7 +77,7 @@ This has two great consequences.
 
 ## The overturning circulation
 
-In a few places near the poles, cooling and the salt rejected by growing sea ice make surface water dense enough to sink to great depth. It spreads through the ocean basins and returns to the surface elsewhere, helped by winds around Antarctica and by the slow mixing that tides and winds maintain. This **thermohaline** or overturning circulation is weak in speed but important in effect: it stores heat and dissolved gases in the deep sea for hundreds of years.
+In a few places at high latitudes, cooling and the salt rejected by growing sea ice make surface water dense enough to sink to great depth. It spreads through the ocean basins and returns to the surface elsewhere, helped by winds around Antarctica and by the slow mixing that tides and winds maintain. This **thermohaline** or overturning circulation is weak in speed but important in effect: it stores heat and dissolved gases in the deep sea for hundreds of years.
 
 Ocean transports are measured in **sverdrups**, $1\unit{Sv} = 10^6\unit{m^3/s}$. If $17\unit{Sv}$ flow north near the surface of the Atlantic and return at depth $15\unit{K}$ colder, the heat carried north is
 

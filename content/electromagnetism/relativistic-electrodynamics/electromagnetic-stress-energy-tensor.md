@@ -12,7 +12,7 @@ generated_by: claude-opus-5-6
 reviews: []
 ---
 
-A charged capacitor stands on a table. In the laboratory it holds electric energy and nothing else: no current of energy, no momentum. Someone runs past it. For this observer the field moves, a magnetic field appears beside the electric one, and energy flows. How much energy, and how much flow? One might guess that energy density and energy flux mix like the time and space parts of a four-vector. They don't. The answer needs a third ingredient, the *stress* in the field, its tension and pressure.
+A charged capacitor stands on a table. In the laboratory it holds electric energy, but there is no current of energy and no momentum. Someone runs past it. For this observer the field moves, a magnetic field appears beside the electric one, and energy flows. How much energy, and how much flow? One might guess that energy density and energy flux mix like the time and space parts of a four-vector. They don't. The answer needs a third ingredient, the *stress* in the field, its tension and pressure.
 
 Energy density, energy flux, momentum density and stress are the sixteen entries of one array, the **electromagnetic stress-energy tensor**. No smaller set of them is complete for all observers. In return, conservation of energy and of momentum become one equation.
 
@@ -98,7 +98,7 @@ $$
 \frac{\partial g_i}{\partial t} - \sum_j\frac{\partial\sigma_{ij}}{\partial x_j} = -f_i
 $$
 
-which is the balance of momentum. In relativity neither can hold without the other, since a moving observer mixes them. Where there are no charges, $\partial_\mu T^{\mu\nu} = 0$. If the matter has a stress-energy tensor of its own, with divergence $+f^\nu$, the sum of the two has zero divergence, and total energy and momentum are conserved.
+which is the balance of momentum. In relativity neither can hold for all observers without the other, since a change of observer mixes them. Where there are no charges, $\partial_\mu T^{\mu\nu} = 0$. If the matter has a stress-energy tensor of its own, with divergence $+f^\nu$, the sum of the two has zero divergence, and total energy and momentum are conserved.
 
 ## Worked example: running past a capacitor
 
@@ -152,4 +152,4 @@ At $5772\unit K$, the effective temperature of the Sun's surface, black-body rad
 
 ## Connections
 
-The page unites [Poynting's theorem](../maxwells-equations/poynting-theorem.md) and the [Maxwell stress tensor](../maxwells-equations/maxwell-stress-tensor.md) in the language of the [field tensor](electromagnetic-field-tensor.md). It can also be derived from the *Lagrangian of the electromagnetic field*. In general relativity the stress-energy tensor is the source of gravity, so electromagnetic fields, and light, attract. The relation $p = u/3$ governs radiation inside stars and in the early universe.
+The page unites [Poynting's theorem](../maxwells-equations/poynting-theorem.md) and the [Maxwell stress tensor](../maxwells-equations/maxwell-stress-tensor.md) in the language of the [field tensor](electromagnetic-field-tensor.md). It can also be derived from the *Lagrangian of the electromagnetic field*. In general relativity the stress-energy tensor is the source of gravity, so electromagnetic fields, light included, produce gravity. The relation $p = u/3$ holds for the radiation inside stars and in the early universe.

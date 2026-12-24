@@ -5,6 +5,22 @@ summary: Conditions on wave vectors for efficient nonlinear conversion, achieved
 prerequisites: [optics/nonlinear-optics/second-harmonic-generation, optics/optics-of-media/crystal-optics]
 tags: [optics, nonlinear-optics, phase-matching, birefringence, quasi-phase-matching, walk-off]
 aliases: [adattamento di fase, accordo di fase, quasi-adattamento di fase]
+references:
+  - title: "refractiveindex.info database: beta barium borate, ordinary ray"
+    author: M. N. Polyanskiy and contributors (data of G. Tamošauskas et al.)
+    url: https://raw.githubusercontent.com/polyanskiy/refractiveindex.info-database/main/database/data/main/BaB2O4/nk/Tamosauskas-o.yml
+    license: CC0-1.0
+    note: Sellmeier coefficients for the ordinary index, used for the matching angles, the angular tolerance and the figure.
+  - title: "refractiveindex.info database: beta barium borate, extraordinary ray"
+    author: M. N. Polyanskiy and contributors (data of G. Tamošauskas et al.)
+    url: https://raw.githubusercontent.com/polyanskiy/refractiveindex.info-database/main/database/data/main/BaB2O4/nk/Tamosauskas-e.yml
+    license: CC0-1.0
+    note: Sellmeier coefficients for the extraordinary index, used for the matching angles, the walk-off and the figure.
+  - title: "refractiveindex.info database: lithium niobate, extraordinary ray"
+    author: M. N. Polyanskiy and contributors (data of D. E. Zelmon et al.)
+    url: https://raw.githubusercontent.com/polyanskiy/refractiveindex.info-database/main/database/data/main/LiNbO3/nk/Zelmon-e.yml
+    license: CC0-1.0
+    note: Sellmeier coefficients at 21 °C, used for the indices at 1064 and 532 nm and the poling period.
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -81,10 +97,10 @@ Matching the phases is not enough. The effective coefficient $d$ also depends on
 Beta barium borate (BBO) is a negative uniaxial crystal. Its dispersion formulas give, for a fundamental of $1064\unit{nm}$,
 
 $$
-n_\text{o}(\omega) = 1.6545, \qquad n_\text{o}(2\omega) = 1.6742, \qquad n_\text{e}(2\omega) = 1.5547 .
+n_\text{o}(\omega) = 1.6544, \qquad n_\text{o}(2\omega) = 1.6741, \qquad n_\text{e}(2\omega) = 1.5547 .
 $$
 
-**The angle.** The formula gives $\sin^2\theta_\text{m} = 0.150$ and $\theta_\text{m} = 22.8^\circ$. The same formulas give $29.2^\circ$ for $800\unit{nm}$ and $47.6^\circ$ for $532\unit{nm}$. As the wavelength decreases, dispersion grows faster than birefringence. At a fundamental of $410\unit{nm}$ the angle reaches $90^\circ$, and below it type I doubling in BBO is impossible, although the crystal is still transparent.
+**The angle.** The formula gives $\sin^2\theta_\text{m} = 0.151$ and $\theta_\text{m} = 22.8^\circ$. The same formulas give $29.2^\circ$ for $800\unit{nm}$ and $47.4^\circ$ for $532\unit{nm}$. As the wavelength decreases, dispersion grows faster than birefringence. At a fundamental of $410\unit{nm}$ the angle reaches $90^\circ$, and below it type I doubling in BBO is impossible, although the crystal is still transparent.
 
 **Without matching.** If both waves were ordinary, the index difference would be $0.0197$ and the coherence length $\lambda/(4\times0.0197) = 13.5\unit{\mu m}$.
 
