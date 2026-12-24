@@ -10,7 +10,7 @@ references:
     author: Wikipedia contributors
     url: https://en.wikipedia.org/wiki/Heisenberg_picture
     license: CC-BY-SA-4.0
-    note: Checked the definition, the formula for the evolved operator, the comparison of the pictures, the 1925 origin and the remark on unequal-time commutators.
+    note: Checked the definition, the formula for the evolved operator, the comparison of the pictures and the remark on unequal-time commutators.
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

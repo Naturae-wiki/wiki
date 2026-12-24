@@ -65,13 +65,13 @@ Because a variance cannot be negative, $C_V\ge0$ in the canonical ensemble. This
 
 ## Derivation for the particle number
 
-The grand partition function is $\mathcal Z = \sum_ie^{-\beta(E_i-\mu N_i)}$. Each derivative with respect to $\mu$ brings down $\beta N_i$, so by the same algebra
+The grand partition function is $\Xi = \sum_ie^{-\beta(E_i-\mu N_i)}$. Each derivative with respect to $\mu$ brings down $\beta N_i$, so by the same algebra
 
 $$
-\langle(\Delta N)^2\rangle = \frac{1}{\beta^2}\frac{\partial^2\ln\mathcal Z}{\partial\mu^2} = k_\text{B}T\left(\frac{\partial\langle N\rangle}{\partial\mu}\right)_{T,V}
+\langle(\Delta N)^2\rangle = \frac{1}{\beta^2}\frac{\partial^2\ln\Xi}{\partial\mu^2} = k_\text{B}T\left(\frac{\partial\langle N\rangle}{\partial\mu}\right)_{T,V}
 $$
 
-where the last step uses $\langle N\rangle = k_\text{B}T\,\partial\ln\mathcal Z/\partial\mu$.
+where the last step uses $\langle N\rangle = k_\text{B}T\,\partial\ln\Xi/\partial\mu$.
 
 To bring in the compressibility, use the [Gibbs-Duhem relation](../../thermodynamics/open-and-chemical-systems/euler-relation-and-gibbs-duhem.md). At constant temperature it reads $\dd p = n\,\dd\mu$. Therefore
 
@@ -121,4 +121,4 @@ where $T_\text{c}$ is the critical temperature. One percent above $T_\text{c}$ t
 
 ## Connections
 
-The results come from second derivatives of $\ln Z$ and $\ln\mathcal Z$, introduced in the [canonical](partition-function.md) and [grand canonical](grand-canonical-ensemble.md) ensembles. The variances computed here say how far quantities stray at one instant, but not how fast. Time dependence enters with *Brownian motion*, *linear response* and the *fluctuation-dissipation theorem*, which extends the link between spontaneous fluctuations and response to changing perturbations. The spatial structure of density fluctuations is described by the *pair correlation function*, and their growth near a transition by *critical exponents*.
+The results come from second derivatives of $\ln Z$ and $\ln\Xi$, introduced in the [canonical](partition-function.md) and [grand canonical](grand-canonical-ensemble.md) ensembles. The variances computed here say how far quantities stray at one instant, but not how fast. Time dependence enters with *Brownian motion*, *linear response* and the *fluctuation-dissipation theorem*, which extends the link between spontaneous fluctuations and response to changing perturbations. The spatial structure of density fluctuations is described by the *pair correlation function*, and their growth near a transition by *critical exponents*.

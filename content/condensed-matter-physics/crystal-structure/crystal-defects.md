@@ -66,7 +66,7 @@ $$
 \frac nN = e^{1.5}\,e^{-1.17/0.1162} = 4.48\times4.23\times10^{-5} = 1.9\times10^{-4},
 $$
 
-the measured value: about one site in five thousand is empty. At $1000\unit{K}$ the formula gives $5.7\times10^{-6}$, and at $300\unit{K}$ only $10^{-19}$. The uncertainty of $0.11\unit{eV}$ matters more as $T$ falls, so the last figure is an order of magnitude at best. It is also never reached in practice: at room temperature vacancies in copper hardly move, and a cooled sample keeps many more than the equilibrium number.
+the measured value: about one site in five thousand is empty. At $1000\unit{K}$ the formula gives $5.7\times10^{-6}$, and at $300\unit{K}$ only $10^{-19}$. The uncertainty of $0.11\unit{eV}$ matters more as $T$ falls: at $300\unit{K}$ it changes the result by a factor of about 70 either way, so the last figure is only a rough indication. It is also never reached in practice: at room temperature vacancies in copper hardly move, and a cooled sample keeps many more than the equilibrium number.
 
 ## Dislocations and the Burgers vector
 
@@ -86,7 +86,7 @@ $$
 \tau_\text{max} = \frac{G}{2\pi}\frac bd .
 $$
 
-For copper, a face-centred cubic metal with lattice constant $a=0.3615\unit{nm}$ and $G\approx48\unit{GPa}$, the close-packed planes are $d=a/\sqrt3=0.209\unit{nm}$ apart and $b=a/\sqrt2=0.256\unit{nm}$. The result is $\tau_\text{max}\approx9\unit{GPa}$. More realistic force laws lower this by a few times, but measured strengths of pure single crystals lie between about $0.5$ and $10\unit{MPa}$, about a thousand times less.
+For copper, a face-centred cubic metal with lattice constant $a=0.3615\unit{nm}$ and $G\approx48\unit{GPa}$, the close-packed planes are $d=a/\sqrt3=0.209\unit{nm}$ apart and $b=a/\sqrt2=0.256\unit{nm}$. The result is $\tau_\text{max}\approx9\unit{GPa}$. More realistic force laws lower this by a few times, but measured strengths of pure single crystals lie between about $0.5$ and $10\unit{MPa}$, a thousand times less or lower still.
 
 In 1934 Taylor, Orowan and Polanyi independently explained the gap: the planes do not slide rigidly. A dislocation moves through the crystal, and only the atoms near its line shift at any moment. When the line has crossed the whole crystal, the two halves are displaced by exactly $b$. Dislocations were seen moving in the electron microscope in 1956.
 

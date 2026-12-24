@@ -97,7 +97,7 @@ $$
 s=(E+m_2)^2-|\vec p\,|^2=m_1^2+m_2^2+2Em_2 .
 $$
 
-For two identical beams of energy $E$ meeting head-on the total momentum is zero and $\sqrt s=2E$. The first grows only as the square root of the beam energy, the second in proportion to it, as the right panel of the figure shows.
+For two identical beams of energy $E$ meeting head-on the total momentum is zero and $\sqrt s=2E$. Once $E$ is much larger than the masses, the first grows only as the square root of the beam energy, while the second always grows in proportion to it, as the right panel of the figure shows.
 
 **Threshold.** A reaction with products of masses $m_3,m_4,\dots$ is possible only if $\sqrt s\ge\sum m_f$, because in the centre-of-mass frame each product has at least its rest energy. With a target at rest the minimum kinetic energy of the projectile, $T=E-m_1$, is
 
@@ -138,7 +138,7 @@ three times the rest energy created. The Bevatron at Berkeley, with protons of a
 
 ## Common mistakes
 
-- **Adding masses.** The invariant mass of a system is not the sum of the masses. Two massless photons can have $M=135\unit{MeV}$. In general $M\ge\sum m_i$, with equality only if the particles are at rest relative to each other.
+- **Adding masses.** The invariant mass of a system is not the sum of the masses. Two massless photons can have $M=135\unit{MeV}$. In general $M\ge\sum m_i$, and for massive particles equality holds only if they are at rest relative to each other.
 - **Adding magnitudes of momenta.** The momenta add as vectors. Opposite momenta cancel, which is what makes colliders efficient.
 - **Letting the mass grow with speed.** In this subject $m$ always means the invariant mass. The energy grows with speed, the mass does not.
 - **Confusing conserved and invariant.** The total energy is conserved in a given frame but differs between frames. The mass of one particle is invariant but the sum of the masses is not conserved. The total invariant mass $\sqrt s$ is both.

@@ -48,7 +48,7 @@ $$
 |\psi_a\rangle = \frac{P_a|\psi\rangle}{\sqrt{p(a)}}
 $$
 
-**5. Time evolution.** While the system is isolated, the state obeys the Schrödinger equation
+**5. Time evolution.** While the system is isolated, or acted on only by prescribed external fields, the state obeys the Schrödinger equation
 $$
 \mathrm i\hbar\,\frac{\dd}{\dd t}|\psi(t)\rangle = H\,|\psi(t)\rangle
 $$
@@ -75,7 +75,7 @@ $$
 $$
 Total probability stays equal to $1$ at all times.
 
-**Solution for a constant Hamiltonian.** Let $H|n\rangle = E_n|n\rangle$ and expand $|\psi(t)\rangle = \sum_n c_n(t)|n\rangle$. Applying $\langle n|$ to the Schrödinger equation gives $\mathrm i\hbar\,\dot c_n = E_nc_n$, whose solution is an exponential. Therefore
+**Solution for a constant Hamiltonian.** Let $H|n\rangle = E_n|n\rangle$, with orthonormal eigenkets $|n\rangle$ that form a basis, and expand $|\psi(t)\rangle = \sum_n c_n(t)|n\rangle$. Applying $\langle n|$ to the Schrödinger equation gives $\mathrm i\hbar\,\dot c_n = E_nc_n$, whose solution is an exponential. Therefore
 $$
 |\psi(t)\rangle = \sum_n c_n(0)\,e^{-\mathrm iE_nt/\hbar}\,|n\rangle
 $$
@@ -112,14 +112,14 @@ At $t = 12.0\unit{ns}$, $\omega t = 2.113\unit{rad}$, so $p(+1) = 0.242$, $p(-1)
 
 **Limiting cases.** As $B\to0$, $\omega\to0$ and $p(+1) = 1$ at every time: with no field nothing changes. If the initial state is an energy eigenstate, $|0\rangle$, evolution multiplies it by a global phase only, so no probability ever changes. Such states are called stationary.
 
-**Energy statistics.** In the state $|\psi(t)\rangle$ each energy $\pm\hbar\omega/2$ has probability $1/2$ at all times, so $\langle H\rangle = 0$ is constant, as expected for an isolated system.
+**Energy statistics.** In the state $|\psi(t)\rangle$ each energy $\pm\hbar\omega/2$ has probability $1/2$ at all times, so $\langle H\rangle = 0$ is constant, as expected when $H$ does not depend on time.
 
 ## Common mistakes
 
 - **Ignoring relative phases.** A global phase is invisible, but the relative phase between components is not. In the example the whole time dependence of $p(+1)$ comes from it.
-- **Adding probabilities instead of amplitudes.** For one outcome, first add the complex amplitudes, then take the squared modulus.
+- **Adding probabilities instead of amplitudes.** When several terms lead to the same final ket, first add the complex amplitudes, then take the squared modulus. Probabilities are added only for orthogonal final kets, as $P_a$ does when an eigenvalue has several eigenkets.
 - **Reading a superposition as ignorance.** The state $|+\rangle$ is not "up or down, we do not know which". A random mixture of up and down would give $X=+1$ half of the time, while $|+\rangle$ gives it always at $t=0$.
-- **Using the Schrödinger equation through a measurement.** The equation in postulate 5 applies to an isolated system, and a system coupled to an apparatus is not isolated.
+- **Using the Schrödinger equation through a measurement.** The equation in postulate 5 does not apply to a system coupled to an apparatus, which is neither isolated nor acted on only by a prescribed field.
 
 ## Limits and connections
 

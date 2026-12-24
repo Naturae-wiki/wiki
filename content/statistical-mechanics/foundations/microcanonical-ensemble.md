@@ -34,7 +34,7 @@ Consider an isolated system with $N$ particles in a volume $V$, whose energy lie
 **Postulate of equal a priori probabilities.** In equilibrium, each of the $\Omega(E,V,N)$ accessible microstates $i$ has the same probability,
 
 $$
-p_i = \frac{1}{\Omega}\quad\text{if } E\le E_i\le E+\delta E,\qquad p_i = 0\quad\text{otherwise}
+P_i = \frac{1}{\Omega}\quad\text{if } E\le E_i\le E+\delta E,\qquad P_i = 0\quad\text{otherwise}
 $$
 
 In quantum mechanics the microstates are energy eigenstates and $\Omega$ is a pure number. For a classical system we use phase space. Let $\Phi(E)$ be the volume of the region where the Hamiltonian satisfies $H\le E$, in units of $(\mathrm{J\,s})^{3N}$. One quantum state occupies a volume $h^{3N}$, with $h$ the Planck constant, and permuting $N$ identical particles does not give a new state, so
@@ -54,7 +54,7 @@ The postulate cannot be derived from thermodynamics; it is judged by its consequ
 - **It is stationary.** By [Liouville's theorem](../../mechanics/hamiltonian-mechanics/liouvilles-theorem.md), a density that depends only on the energy does not change in time, as equilibrium requires.
 - **It is what a long observation gives, if the motion is ergodic.** According to the [ergodic hypothesis](ergodic-hypothesis.md), the time spent in each part of the energy shell is proportional to its phase-space volume.
 
-Both arguments assume that energy is the only relevant conserved quantity. If there are others, such as the total angular momentum of an isolated rotating cloud, the word "accessible" must be read as "with the same values of all of them".
+Neither argument is a proof. A uniform shell is stationary, but so are other densities, and ergodicity on the whole shell requires energy to be the only relevant conserved quantity. If there are others, such as the total angular momentum of an isolated rotating cloud, the word "accessible" must be read as "with the same values of all of them".
 
 ## Derivation: counting the states of an ideal gas
 
@@ -83,17 +83,17 @@ $$
 P(\varepsilon)\propto\varepsilon^{1/2}\left(1-\frac{\varepsilon}{E}\right)^{\frac{3(N-1)}{2}-1},\qquad 0\le\varepsilon\le E
 $$
 
-Now let $N\to\infty$ with the mean energy per atom $e=E/N$ fixed. Since $(1-x/M)^M\to e^{-x}$, the bracket tends to $\exp(-3\varepsilon/2e)$. For a monatomic gas the [kinetic theory](../../thermodynamics/kinetic-theory-of-gases/temperature-and-molecular-kinetic-energy.md) gives $e=\frac32k_BT$, with $T$ the temperature and $k_B$ the Boltzmann constant, and so
+Now let $N\to\infty$ with the mean energy per atom $e=E/N$ fixed. Since $(1-x/M)^M\to e^{-x}$, the bracket tends to $\exp(-3\varepsilon/2e)$. For a monatomic gas the [kinetic theory](../../thermodynamics/kinetic-theory-of-gases/temperature-and-molecular-kinetic-energy.md) gives $e=\frac32k_\text{B}T$, with $T$ the temperature and $k_\text{B}$ the Boltzmann constant, and so
 
 $$
-P(\varepsilon)\propto\varepsilon^{1/2}\,e^{-\varepsilon/k_BT}
+P(\varepsilon)\propto\varepsilon^{1/2}\,e^{-\varepsilon/k_\text{B}T}
 $$
 
 which is the energy form of the [Maxwell distribution of speeds](../../thermodynamics/kinetic-theory-of-gases/distribution-of-molecular-speeds.md). The exponential was not assumed. It came from counting the states of the rest of the gas.
 
 ## Worked example: five atoms
 
-Five atoms in an isolated box have on average $e=\frac32k_BT$ with $T=300\unit K$, that is $6.21\times10^{-21}\unit J$ each and $E=3.11\times10^{-20}\unit J$ in total. How likely is it that a given atom has more than three times the mean energy?
+Five atoms in an isolated box have on average $e=\frac32k_\text{B}T$ with $T=300\unit K$, that is $6.21\times10^{-21}\unit J$ each and $E=3.11\times10^{-20}\unit J$ in total. How likely is it that a given atom has more than three times the mean energy?
 
 With $x=\varepsilon/E$ the density is proportional to $x^{1/2}(1-x)^5$ and the question is about $x>\frac35$. The integral over the whole range is $\Gamma(\frac32)\Gamma(6)/\Gamma(\frac{15}2)$, and numerical integration above $\frac35$ gives
 

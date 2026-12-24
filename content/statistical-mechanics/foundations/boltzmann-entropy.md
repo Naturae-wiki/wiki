@@ -35,15 +35,15 @@ The numbers involved are so large that we take their logarithm. There is also a 
 For an isolated system with energy $E$ (known to within a small width $\delta E$), volume $V$ and $N$ particles, let $\Omega(E,V,N)$ be the number of accessible microstates. The **Boltzmann entropy** is
 
 $$
-S(E,V,N) = k_B\ln\Omega(E,V,N)
+S(E,V,N) = k_\text{B}\ln\Omega(E,V,N)
 $$
 
-where $k_B=1.380649\times10^{-23}\unit{J/K}$ is the Boltzmann constant. $\Omega$ is a pure number, so $S$ is measured in $\mathrm{J/K}$.
+where $k_\text{B}=1.380649\times10^{-23}\unit{J/K}$ is the Boltzmann constant. $\Omega$ is a pure number, so $S$ is measured in $\mathrm{J/K}$.
 
-The same formula is used for a single **macrostate** $M$ of the system, such as "a third of the energy is in the left half". If $W(M)$ is the number of microstates in it, then $S(M)=k_B\ln W(M)$, and since the microstates are equally likely, the probability of $M$ is
+The same formula is used for a single **macrostate** $M$ of the system, such as "a third of the energy is in the left half". If $W(M)$ is the number of microstates in it, then $S(M)=k_\text{B}\ln W(M)$, and since the microstates are equally likely, the probability of $M$ is
 
 $$
-P(M) = \frac{W(M)}{\Omega} = e^{[S(M)-S]/k_B}
+P(M) = \frac{W(M)}{\Omega} = e^{[S(M)-S]/k_\text{B}}
 $$
 
 Boltzmann established the logarithmic relation between entropy and probability in the 1870s; the compact form $S=k\log W$, carved on his tombstone, was written by Planck around 1900. $W$ comes from *Wahrscheinlichkeit*, German for probability, and $\log$ means the natural logarithm.
@@ -56,7 +56,7 @@ $$
 f(\Omega_1\Omega_2) = f(\Omega_1)+f(\Omega_2)
 $$
 
-Treat $\Omega_1=x$ and $\Omega_2=y$ as continuous variables and differentiate with respect to $y$: $x f'(xy)=f'(y)$. Setting $y=1$ gives $f'(x)=f'(1)/x$, so $f(x)=f'(1)\ln x+\text{const}$. Putting $x=y=1$ in the original equation gives $f(1)=0$, so the constant is zero. Only a logarithm works, and its prefactor sets the unit. The value $k_B$ makes the result agree with the kelvin scale, as the ideal gas shows below.
+Treat $\Omega_1=x$ and $\Omega_2=y$ as continuous variables and differentiate with respect to $y$: $x f'(xy)=f'(y)$. Setting $y=1$ gives $f'(x)=f'(1)/x$, so $f(x)=f'(1)\ln x+\text{const}$. Putting $x=y=1$ in the original equation gives $f(1)=0$, so the constant is zero. Only a logarithm works, and its prefactor sets the unit. The value $k_\text{B}$ makes the result agree with the kelvin scale, as the ideal gas shows below.
 
 ## Temperature and pressure from counting
 
@@ -77,10 +77,10 @@ $$
 **Ideal gas.** For $N$ free atoms the microcanonical count gives $\Omega\propto V^NE^{3N/2-1}$. For large $N$ the $-1$ is negligible and
 
 $$
-S = Nk_B\ln V+\tfrac32Nk_B\ln E+(\text{terms without }E,V)
+S = Nk_\text{B}\ln V+\tfrac32Nk_\text{B}\ln E+(\text{terms without }E,V)
 $$
 
-Then $1/T=\frac32Nk_B/E$, so $E=\frac32Nk_BT$, and $p/T=Nk_B/V$, which is the [ideal gas law](../../thermodynamics/temperature-and-heat/ideal-gas-law.md) $pV=Nk_BT$. Had we chosen another prefactor in $S$, the gas constant would come out wrong: this is what fixes $k_B$.
+Then $1/T=\frac32Nk_\text{B}/E$, so $E=\frac32Nk_\text{B}T$, and $p/T=Nk_\text{B}/V$, which is the [ideal gas law](../../thermodynamics/temperature-and-heat/ideal-gas-law.md) $pV=Nk_\text{B}T$. Had we chosen another prefactor in $S$, the gas constant would come out wrong: this is what fixes $k_\text{B}$.
 
 ## Worked example: two solids sharing energy
 
@@ -92,28 +92,28 @@ $$
 
 Solid A has $30$ oscillators, solid B has $60$, and they share $90$ quanta. The figure shows $\ln\Omega_A$, $\ln\Omega_B$ and their sum for every division.
 
-![Left: entropies of solid A (30 oscillators), solid B (60 oscillators) and their sum against the number of quanta in A out of 90; the sum is largest at about 30, where the two slopes are equal and opposite. Right: the probability of each division, which becomes much narrower when both solids and the energy are ten times larger](../../../figures/statistical-mechanics/foundations/entropy-of-two-solids.svg)
+![Left: entropies of solid A (30 oscillators), solid B (60 oscillators) and their sum against the number of quanta in A out of 90; the sum is largest at about 30, where the two slopes are equal and opposite. Right: the probability of each division, which becomes much narrower when both solids and the energy are ten times larger. In the axis label k is the Boltzmann constant](../../../figures/statistical-mechanics/foundations/entropy-of-two-solids.svg)
 
-At $q_A=30$ the entropies are $S_A=38.6\,k_B$ and $S_B=79.9\,k_B$, in total $118.5\,k_B$. This is one quantum per oscillator in both solids, and it is also the mean value of $q_A$ (the single most probable value is $29$, a small effect of the finite size). If instead A held $60$ of the $90$ quanta, the total would be $108.2\,k_B$, and the division would be less likely by the factor $e^{108.23-118.48}\approx3.5\times10^{-5}$. For solids ten times larger the corresponding factor is $5\times10^{-45}$. The relative standard deviation of A's share of the energy falls from $7.0\%$ to $2.2\%$ of the total, a factor $\sqrt{10}$.
+At $q_A=30$ the entropies are $S_A=38.6\,k_\text{B}$ and $S_B=79.9\,k_\text{B}$, in total $118.5\,k_\text{B}$. This is one quantum per oscillator in both solids, and it is also the mean value of $q_A$ (the single most probable value is $29$, a small effect of the finite size). If instead A held $60$ of the $90$ quanta, the total would be $108.2\,k_\text{B}$, and the division would be less likely by the factor $e^{108.23-118.48}\approx3.5\times10^{-5}$. For solids ten times larger the corresponding factor is $5\times10^{-45}$. The relative standard deviation of A's share of the energy falls from $7.0\%$ to $2.2\%$ of the total, a factor close to $\sqrt{10}$.
 
-**Temperature.** For large $M$ and $q$, Stirling's formula $\ln n!\simeq n\ln n-n$ gives $\partial\ln\Omega/\partial q=\ln[(q+M)/q]$. With one quantum per oscillator this is $\ln2$. Since $E=q\epsilon$, $1/T=(k_B/\epsilon)\ln2$. If $\epsilon/k_B=200\unit K$, a typical size for vibrations in a solid, then $T=200\unit K/\ln2=289\unit K$, for both solids.
+**Temperature.** For large $M$ and $q$, Stirling's formula $\ln n!\simeq n\ln n-n$ gives $\partial\ln\Omega/\partial q=\ln[(q+M)/q]$. With one quantum per oscillator this is $\ln2$. Since $E=q\epsilon$, $1/T=(k_\text{B}/\epsilon)\ln2$. If $\epsilon/k_\text{B}=200\unit K$, a typical size for vibrations in a solid, then $T=200\unit K/\ln2=289\unit K$, for both solids.
 
 ## Checks
 
-**Free expansion.** Let one mole of ideal gas double its volume at constant energy. Then $\Omega$ is multiplied by $2^{N_A}$, with $N_A=6.022\times10^{23}$, and $\Delta S=k_BN_A\ln2=R\ln2=5.76\unit{J/K}$, where $R=N_Ak_B$ is the gas constant. This is the value found for the [free expansion](../../thermodynamics/first-law/free-expansion.md) by thermodynamic methods.
+**Free expansion.** Let one mole of ideal gas double its volume at constant energy. Then $\Omega$ is multiplied by $2^{N_A}$, with $N_A=6.022\times10^{23}$, and $\Delta S=k_\text{B}N_A\ln2=R\ln2=5.76\unit{J/K}$, where $R=N_Ak_\text{B}$ is the gas constant. This is the value found for the [free expansion](../../thermodynamics/first-law/free-expansion.md) by thermodynamic methods.
 
-**The width $\delta E$.** Changing $\delta E$ by a factor $100$ adds $k_B\ln100=4.6\,k_B$ to the entropy. Compared with a macroscopic $S$ of order $10^{23}k_B$ this is nothing, so the arbitrary choice has no consequence.
+**The width $\delta E$.** Changing $\delta E$ by a factor $100$ adds $k_\text{B}\ln100=4.6\,k_\text{B}$ to the entropy. Compared with a macroscopic $S$ of order $10^{23}k_\text{B}$ this is nothing, so the arbitrary choice has no consequence.
 
 **A single state.** If $\Omega=1$, then $S=0$. A system with a unique ground state has zero entropy at the lowest energy, in line with the [third law](../../thermodynamics/thermodynamic-potentials/third-law.md).
 
-**How rare are violations?** Heat of one microjoule passing from a body at $299\unit K$ to one at $300\unit K$ would lower the entropy by $1.11\times10^{-11}\unit{J/K}$, that is $8.1\times10^{11}k_B$. The probability of finding such a fluctuation is of order $e^{-8\times10^{11}}$. The second law is statistical, but for ordinary bodies its exceptions are never seen.
+**How rare are violations?** Heat of one microjoule passing from a body at $299\unit K$ to one at $300\unit K$ would lower the entropy by $1.11\times10^{-11}\unit{J/K}$, that is $8.1\times10^{11}k_\text{B}$. The probability of finding such a fluctuation is of order $e^{-8\times10^{11}}$. The second law is statistical, but for ordinary bodies its exceptions are never seen.
 
 ## Common mistakes and limits
 
 - **Entropy as "disorder".** The word is vague and sometimes misleading. Entropy counts microstates compatible with given macroscopic data; use the count, not the impression.
 - **Speaking of the entropy of a microstate.** A single microstate belongs to a macrostate, and it is the macrostate that has $W$ and an entropy.
 - **Expecting entropy to be non-decreasing for each part.** A cooling body loses entropy. The total of the isolated whole is what grows.
-- **Using $k_B\ln\Omega$ when the states are not equally likely.** For general probabilities $p_i$ the formula is the Gibbs entropy $S=-k_B\sum_ip_i\ln p_i$. With $p_i=1/\Omega$ for $\Omega$ states it gives $-k_B\ln(1/\Omega)=k_B\ln\Omega$, the present case.
+- **Using $k_\text{B}\ln\Omega$ when the states are not equally likely.** For general probabilities $P_i$ the formula is the Gibbs entropy $S=-k_\text{B}\sum_iP_i\ln P_i$. With $P_i=1/\Omega$ for $\Omega$ states it gives $-k_\text{B}\ln(1/\Omega)=k_\text{B}\ln\Omega$, the present case.
 - **Ignoring the size.** Fluctuations around the maximum are visible in small systems. "Entropy is maximal" is a precise statement only when the number of particles is large.
 
 ## Connections

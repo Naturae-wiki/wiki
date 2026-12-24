@@ -20,7 +20,7 @@ The state of a particle is a vector $|\psi\rangle$, and a vector can be describe
 
 ## The idea in words
 
-A piece of music can be recorded as air pressure against time or as a score listing which notes sound. Neither is more real than the other, and each can be worked out from the other. The wave function $\psi(x)$ answers most directly the question "where might the particle be found?", since $|\psi(x)|^2$ is the probability per unit length. The function $\varphi(p)$ answers the question "what momentum might be measured?", since $|\varphi(p)|^2$ is the probability per unit momentum.
+A piece of music can be recorded as air pressure against time or as its spectrum, the list of amplitudes and phases of the pure tones it contains. Neither is more real than the other, and each can be worked out from the other. The wave function $\psi(x)$ answers most directly the question "where might the particle be found?", since $|\psi(x)|^2$ is the probability per unit length. The function $\varphi(p)$ answers the question "what momentum might be measured?", since $|\varphi(p)|^2$ is the probability per unit momentum.
 
 The link between them is de Broglie's relation. A state of definite momentum $p$ is a wave of wavelength $h/p$. Writing $\psi(x)$ as a sum of such waves and reading off how much of each is present gives $\varphi(p)$.
 
@@ -51,7 +51,7 @@ In SI units $\psi$ is measured in $\mathrm{m^{-1/2}}$ and $\varphi$ in $(\mathrm
 
 ## Derivation from the commutator
 
-The only input is the canonical [commutator](commutators.md) $[\hat x,\hat p] = \mathrm i\hbar$.
+The main input is the canonical [commutator](commutators.md) $[\hat x,\hat p] = \mathrm i\hbar$. We also use that $\hat x$ and $\hat p$ are self-adjoint and that, for a spinless particle, each position $x$ has only one independent eigenket.
 
 **Step 1: momentum generates translations.** By repeated use of the product rule for commutators, $[\hat x,\hat p^n] = \mathrm i\hbar\,n\,\hat p^{\,n-1}$. Summing a power series gives $[\hat x,f(\hat p)] = \mathrm i\hbar f'(\hat p)$. Take $f(\hat p) = T(a) = e^{-\mathrm ia\hat p/\hbar}$, where $a$ is a length. Since $f' = -(\mathrm ia/\hbar)f$, we find $[\hat x,T(a)] = a\,T(a)$, and therefore
 $$

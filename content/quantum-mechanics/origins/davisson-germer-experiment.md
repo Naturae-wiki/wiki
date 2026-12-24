@@ -29,7 +29,7 @@ Send electrons straight down onto the flat face of a crystal and count how many 
 
 Davisson had been studying how electrons scatter from metals since the early 1920s, for reasons unrelated to de Broglie. During the work with Germer, air entered the vacuum chamber and oxidised the nickel target. They heated it strongly to remove the oxide, and the heating turned the metal, previously made of many tiny crystals, into a few large ones. When the measurements resumed, the scattering pattern had changed completely.
 
-The meaning became clear after the summer of 1926, when Davisson attended a scientific meeting in Oxford and learned that Max Born was citing his own earlier data as possible evidence for de Broglie's waves. Walter Elsasser, in Göttingen, had already suggested crystals as a test. Davisson and Germer then searched for the predicted beams with a single crystal, and published in 1927.
+The meaning became clear after the summer of 1926, when Davisson attended a scientific meeting in Oxford and learned that Max Born was citing Davisson's earlier data as possible evidence for de Broglie's waves. Walter Elsasser, in Göttingen, had already suggested crystals as a test. Davisson and Germer then searched for the predicted beams with a single crystal, and published in 1927.
 
 The apparatus has three essential parts, all in vacuum:
 
@@ -65,10 +65,10 @@ $$
 \lambda \approx \frac{1.226\unit{nm}}{\sqrt{V/(1\unit{V})}}
 $$
 
-**Row spacing.** Nickel is a face-centred cubic [crystal](../../condensed-matter-physics/crystal-structure/crystal-lattices.md) with cube edge $a = 0.352\unit{nm}$. The nearest-neighbour distance is $a/\sqrt2$. On the (111) face the atoms form equilateral triangles with this side, and the distance between adjacent close-packed rows is the height of the triangle:
+**Row spacing.** Nickel is a face-centred cubic [crystal](../../condensed-matter-physics/crystal-structure/crystal-lattices.md) with cube edge $a = 0.3524\unit{nm}$. The nearest-neighbour distance is $a/\sqrt2$. On the (111) face the atoms form equilateral triangles with this side, and the distance between adjacent close-packed rows is the height of the triangle:
 
 $$
-D = \frac{\sqrt3}{2}\,\frac{a}{\sqrt2} = a\sqrt{\frac38} = 0.216\unit{nm}
+D = \frac{\sqrt3}{2}\,\frac{a}{\sqrt2} = a\sqrt{\frac38} = 0.2158\unit{nm}
 $$
 
 This number comes from X-ray measurements of nickel, so it is independent of the electron data.
@@ -91,7 +91,7 @@ $$
 
 The two values differ by 1%. An error of one degree in $\theta$ changes $D\sin\theta$ by $0.0024\unit{nm}$, or 1.5%, so the agreement is as good as the angle allows.
 
-**A second voltage.** At $65\unit{V}$ a beam was seen at $44^\circ$. Diffraction gives $0.150\unit{nm}$, de Broglie $0.152\unit{nm}$. The higher voltage gives a shorter wavelength and a smaller angle, as expected.
+**A second voltage.** With the crystal turned by $60^\circ$ about the incoming beam, which leaves the row spacing $D$ the same but changes how the deeper layers lie, a beam was seen at $65\unit{V}$ and $44^\circ$. Diffraction gives $0.150\unit{nm}$, de Broglie $0.152\unit{nm}$. The higher voltage gives a shorter wavelength and a smaller angle, as expected.
 
 ## Why the beam is strongest near 54 volts
 

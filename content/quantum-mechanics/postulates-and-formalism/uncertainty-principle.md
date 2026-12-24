@@ -72,9 +72,9 @@ whose solution is $\psi(x) \propto e^{\mathrm i p_0x/\hbar}\,e^{-\lambda(x-x_0)^
 
 ## Worked examples
 
-**An electron in an atom.** In the ground state of hydrogen each coordinate of the electron has a spread equal to the Bohr radius, $\Delta x = 0.0529\unit{nm}$. The principle requires
+**An electron in an atom.** In the ground state of hydrogen each coordinate of the electron has a spread equal to the Bohr radius, $\Delta x = 0.05292\unit{nm}$. The principle requires
 $$
-\Delta p \ge \frac{\hbar}{2\,\Delta x} = \frac{1.0546\times10^{-34}\unit{J\,s}}{2\times0.0529\times10^{-9}\unit{m}} = 9.96\times10^{-25}\unit{kg\,m/s}
+\Delta p \ge \frac{\hbar}{2\,\Delta x} = \frac{1.0546\times10^{-34}\unit{J\,s}}{2\times0.05292\times10^{-9}\unit{m}} = 9.96\times10^{-25}\unit{kg\,m/s}
 $$
 The electron has mass $m = 9.109\times10^{-31}\unit{kg}$, so this is a spread in velocity of at least $1.09\times10^6\unit{m/s}$. The mean momentum of the bound electron is zero, hence $\langle p_x^2\rangle = (\Delta p)^2$, and the kinetic energy of motion along $x$ is at least
 $$

@@ -102,7 +102,7 @@ $$
 \psi_0(x)=\frac{1}{(\pi x_0^2)^{1/4}}\,\mathrm e^{-x^2/2x_0^2}.
 $$
 
-It has one solution up to a constant, and that solution can be normalized. There is thus a single ladder and no degeneracy. The probability density $|\psi_0|^2$ is a [Gaussian](../../probability-and-statistics/probability/gaussian-distribution.md) with standard deviation $x_0/\sqrt2$. Applying $a^\dagger$ to it produces the higher wave functions, with their [Hermite polynomials](../../differential-equations/special-functions/hermite-polynomials.md).
+It has one solution up to a constant, and that solution can be normalized. Any state with eigenvalue $n$, lowered $n$ times, becomes a multiple of this $|0\rangle$, and since $a^\dagger a=N$ multiplies each state by its eigenvalue, climbing back $n$ steps returns the original state times a nonzero number. So every state with eigenvalue $n$ is a multiple of $(a^\dagger)^n|0\rangle$: there is a single ladder and no degeneracy. The probability density $|\psi_0|^2$ is a [Gaussian](../../probability-and-statistics/probability/gaussian-distribution.md) with standard deviation $x_0/\sqrt2$. Applying $a^\dagger$ to it produces the higher wave functions, with their [Hermite polynomials](../../differential-equations/special-functions/hermite-polynomials.md).
 
 ## Worked example: a vibrating molecule
 

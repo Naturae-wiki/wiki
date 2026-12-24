@@ -25,7 +25,7 @@ Two kinds of uncertainty can appear together. The first is quantum: even with th
 
 The predictions of quantum mechanics combine both in a simple way. Every probability depends on a ket only through the projector $|\psi\rangle\langle\psi|$, and it depends on that projector linearly. Averaging predictions over our ignorance is therefore the same as averaging the projectors first. The averaged projector is the density matrix $\rho$, and once we have it we can forget the list of kets it came from.
 
-A state that can be written as a single projector is **pure**; any other state is **mixed**. A mixture must not be confused with a superposition. A superposition of $|0\rangle$ and $|1\rangle$ is one definite ket whose components interfere; a mixture is one or the other, with no interference between them.
+A state that can be written as a single projector is **pure**; any other state is **mixed**. A mixture must not be confused with a superposition. A superposition of $|0\rangle$ and $|1\rangle$ is one definite ket whose components interfere; a mixture gives the same statistics as a source that emits one or the other at random, with no interference between them.
 
 ## Precise statement
 

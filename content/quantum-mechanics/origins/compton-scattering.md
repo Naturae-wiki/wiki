@@ -22,7 +22,7 @@ generated_by: claude-opus-5-6
 reviews: []
 ---
 
-When X-rays pass through matter, some of them are deflected, and the deflected rays have a longer wavelength than the original ones. The increase depends on the angle of deflection and on nothing else: not on the material, nor on the initial wavelength. Arthur Compton explained this in 1923 by treating the process as a collision between two particles, a photon and an electron. The photon loses energy and momentum to the electron, exactly as one billiard ball does to another, and a photon with less energy has a longer wavelength.
+When X-rays pass through matter, some of them are deflected, and part of the deflected radiation has a longer wavelength than the original. The increase depends on the angle of deflection and on nothing else: not on the material, nor on the initial wavelength. Arthur Compton explained this in 1923 by treating the process as a collision between two particles, a photon and an electron. The photon loses energy and momentum to the electron, exactly as one billiard ball does to another, and a photon with less energy has a longer wavelength.
 
 ## The idea in words
 

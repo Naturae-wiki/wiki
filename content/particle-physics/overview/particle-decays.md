@@ -10,12 +10,12 @@ references:
     author: Wikipedia contributors
     url: https://en.wikipedia.org/wiki/Particle_decay
     license: CC-BY-SA-4.0
-    note: Checked the exponential survival law, the total rate as a sum over modes, branching ratios, and the ingredients of the golden-rule decay rate.
+    note: Checked the exponential survival law, the total rate as a sum over modes, branching ratios, the ingredients of the golden-rule decay rate, and the neutral-pion lifetime.
   - title: Pion
     author: Wikipedia contributors
     url: https://en.wikipedia.org/wiki/Pion
     license: CC-BY-SA-4.0
-    note: Checked pion masses, lifetimes and branching fractions, and the measured ratio of electron to muon decays of the charged pion.
+    note: Checked the charged-pion mass, lifetime and branching fractions, and the measured ratio of electron to muon decays of the charged pion.
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -127,7 +127,7 @@ $$
 
 and corrections of a few percent bring it to the measured value.
 
-**Two extremes.** The neutral pion decays electromagnetically with $\tau=8.5\times10^{-17}\unit{s}$, a width of $7.7\unit{eV}$. The $Z$ boson has $\Gamma=2.495\unit{GeV}$, so $\tau=2.6\times10^{-25}\unit{s}$: here the width is easy to measure and the lifetime is deduced from it.
+**Two extremes.** The neutral pion decays electromagnetically with $\tau=8.4\times10^{-17}\unit{s}$, a width of $7.8\unit{eV}$. The $Z$ boson has $\Gamma=2.495\unit{GeV}$, so $\tau=2.6\times10^{-25}\unit{s}$: here the width is easy to measure and the lifetime is deduced from it.
 
 ## Checks
 

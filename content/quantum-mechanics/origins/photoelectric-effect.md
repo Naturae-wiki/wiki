@@ -60,7 +60,7 @@ Using $K_\text{max} = eV_\text{s}$ and dividing by $e$,
 $$
 V_\text{s} = \frac{h}{e}\,f - \frac{\phi}{e}
 $$
-This is a straight line in $f$. Its slope $h/e = 4.136\times10^{-15}\unit{V\,s}$ is the same for every metal; only the intercept depends on the material. Setting $K_\text{max}=0$ gives the threshold
+This is a straight line in $f$. Its slope $h/e = 4.136\times10^{-15}\unit{V\,s}$ is the same for every metal; only the intercept depends on the material. (A voltage caused by the contact between different metals is ignored here; see the limits below.) Setting $K_\text{max}=0$ gives the threshold
 $$
 f_0 = \frac{\phi}{h},\qquad \lambda_0 = \frac{c}{f_0} = \frac{hc}{\phi}
 $$

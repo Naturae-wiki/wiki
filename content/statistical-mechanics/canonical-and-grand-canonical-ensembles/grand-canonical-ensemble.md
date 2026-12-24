@@ -29,22 +29,22 @@ The picture to keep in mind is a small open box inside a large one. The large bo
 Consider a system of fixed volume $V$, weakly coupled to a reservoir at temperature $T$ and chemical potential $\mu$ (in joules per particle). A microstate $i$ now specifies the number of particles $N_i$ as well as the energy $E_i$. Its equilibrium probability is
 
 $$
-P_i = \frac{e^{-\beta(E_i-\mu N_i)}}{\mathcal Z},\qquad \mathcal Z(T,V,\mu) = \sum_i e^{-\beta(E_i-\mu N_i)},\qquad \beta = \frac{1}{k_\text{B}T}
+P_i = \frac{e^{-\beta(E_i-\mu N_i)}}{\Xi},\qquad \Xi(T,V,\mu) = \sum_i e^{-\beta(E_i-\mu N_i)},\qquad \beta = \frac{1}{k_\text{B}T}
 $$
 
-The dimensionless sum $\mathcal Z$ is the **grand partition function**. Grouping the states by particle number expresses it through the canonical partition functions $Z_N$ of the system with exactly $N$ particles:
+The dimensionless sum $\Xi$ is the **grand partition function**, also written $\mathcal Z$. Grouping the states by particle number expresses it through the canonical partition functions $Z_N$ of the system with exactly $N$ particles:
 
 $$
-\mathcal Z = \sum_{N=0}^{\infty} z^N Z_N(T,V),\qquad z = e^{\beta\mu}
+\Xi = \sum_{N=0}^{\infty} z^N Z_N(T,V),\qquad z = e^{\beta\mu}
 $$
 
 where $z$ is the **fugacity** and $Z_0 = 1$ for the empty system. The thermodynamic function obtained from it is the [grand potential](../../thermodynamics/open-and-chemical-systems/grand-potential.md)
 
 $$
-\Omega(T,V,\mu) = -k_\text{B}T\ln\mathcal Z = U - TS - \mu\langle N\rangle
+\Omega(T,V,\mu) = -k_\text{B}T\ln\Xi = U - TS - \mu\langle N\rangle
 $$
 
-with $U = \langle E\rangle$ the mean energy and $S$ the entropy. For a large homogeneous system $\Omega = -pV$, with $p$ the pressure.
+with $U = \langle E\rangle$ the mean energy and $S$ the entropy. For a large homogeneous system $\Omega = -pV$, with $p$ the pressure. The letter is traditional: this $\Omega$ is an energy and must not be confused with the number of microstates $\Omega$ of the [microcanonical ensemble](../foundations/microcanonical-ensemble.md).
 
 ## Derivation
 
@@ -60,35 +60,35 @@ $$
 S_\text{R}(E_\text{tot}-E_i,N_\text{tot}-N_i) = S_\text{R}(E_\text{tot},N_\text{tot}) - \frac{E_i}{T} + \frac{\mu N_i}{T}
 $$
 
-All joint microstates are equally likely, so $P_i\propto e^{-(E_i-\mu N_i)/k_\text{B}T}$, and normalization supplies $1/\mathcal Z$.
+All joint microstates are equally likely, so $P_i\propto e^{-(E_i-\mu N_i)/k_\text{B}T}$, and normalization supplies $1/\Xi$.
 
-**The grand potential.** Insert $\ln P_i = -\beta E_i + \beta\mu N_i - \ln\mathcal Z$ into the Gibbs entropy $S = -k_\text{B}\sum_iP_i\ln P_i$:
-
-$$
-S = \frac{U}{T} - \frac{\mu\langle N\rangle}{T} + k_\text{B}\ln\mathcal Z
-$$
-
-Multiplying by $T$ and rearranging gives $-k_\text{B}T\ln\mathcal Z = U - TS - \mu\langle N\rangle$, as stated.
-
-**The averages.** Differentiating $\ln\mathcal Z$ with respect to $\mu$ at fixed $T$ and $V$ brings down a factor $\beta N_i$ in each term, so
+**The grand potential.** Insert $\ln P_i = -\beta E_i + \beta\mu N_i - \ln\Xi$ into the Gibbs entropy $S = -k_\text{B}\sum_iP_i\ln P_i$:
 
 $$
-\langle N\rangle = k_\text{B}T\left(\frac{\partial\ln\mathcal Z}{\partial\mu}\right)_{T,V} = -\left(\frac{\partial\Omega}{\partial\mu}\right)_{T,V}
+S = \frac{U}{T} - \frac{\mu\langle N\rangle}{T} + k_\text{B}\ln\Xi
 $$
 
-Differentiating with respect to $\beta$ at fixed $\mu$ gives $-\partial\ln\mathcal Z/\partial\beta = U - \mu\langle N\rangle$. The remaining quantities are $S = -(\partial\Omega/\partial T)_{V,\mu}$ and $p = -(\partial\Omega/\partial V)_{T,\mu}$.
+Multiplying by $T$ and rearranging gives $-k_\text{B}T\ln\Xi = U - TS - \mu\langle N\rangle$, as stated.
+
+**The averages.** Differentiating $\ln\Xi$ with respect to $\mu$ at fixed $T$ and $V$ brings down a factor $\beta N_i$ in each term, so
+
+$$
+\langle N\rangle = k_\text{B}T\left(\frac{\partial\ln\Xi}{\partial\mu}\right)_{T,V} = -\left(\frac{\partial\Omega}{\partial\mu}\right)_{T,V}
+$$
+
+Differentiating with respect to $\beta$ at fixed $\mu$ gives $-\partial\ln\Xi/\partial\beta = U - \mu\langle N\rangle$. The remaining quantities are $S = -(\partial\Omega/\partial T)_{V,\mu}$ and $p = -(\partial\Omega/\partial V)_{T,\mu}$.
 
 **Factorization.** Suppose the system consists of independent sites or single-particle states labelled by $s$, with occupation numbers $n_s$, so that $E = \sum_s n_s\varepsilon_s$ and $N = \sum_s n_s$. Because the total $N$ is unrestricted, each $n_s$ is summed freely and
 
 $$
-\mathcal Z = \prod_s \mathcal Z_s,\qquad \mathcal Z_s = \sum_{n_s} e^{-\beta(\varepsilon_s-\mu)n_s}
+\Xi = \prod_s \Xi_s,\qquad \Xi_s = \sum_{n_s} e^{-\beta(\varepsilon_s-\mu)n_s}
 $$
 
 At fixed $N$ the constraint $\sum_s n_s = N$ would couple all the sums. This factorization is the main practical advantage of the ensemble.
 
 ## Worked example: atoms on a surface
 
-A surface offers $M$ separate sites, each of which can hold at most one atom, bound with energy $\varepsilon = -0.12\unit{eV}$ relative to an atom at rest in the gas. We neglect interactions between adsorbed atoms and any internal or vibrational states. The surrounding gas is the reservoir. One site has two states, empty and occupied, so $\mathcal Z_s = 1 + e^{-\beta(\varepsilon-\mu)}$ and its mean occupation is
+A surface offers $M$ separate sites, each of which can hold at most one atom, bound with energy $\varepsilon = -0.12\unit{eV}$ relative to an atom at rest in the gas. We neglect interactions between adsorbed atoms and any internal or vibrational states. The surrounding gas is the reservoir. One site has two states, empty and occupied, so $\Xi_s = 1 + e^{-\beta(\varepsilon-\mu)}$ and its mean occupation is
 
 $$
 \theta = \frac{e^{-\beta(\varepsilon-\mu)}}{1+e^{-\beta(\varepsilon-\mu)}} = \frac{1}{e^{\beta(\varepsilon-\mu)}+1}
@@ -97,10 +97,10 @@ $$
 **Chemical potential of the gas.** For one atom of mass $m$ in a volume $V$, integrating the Boltzmann factor over momentum gives $Z_1 = V(2\pi mk_\text{B}T)^{3/2}/h^3 = V/\lambda^3$, where $\lambda = h/\sqrt{2\pi mk_\text{B}T}$ is the **thermal wavelength**. For a dilute gas of identical atoms $Z_N = Z_1^N/N!$, and the sum over $N$ is an exponential series:
 
 $$
-\mathcal Z = \sum_N\frac{1}{N!}\left(\frac{zV}{\lambda^3}\right)^N = e^{zV/\lambda^3}
+\Xi = \sum_N\frac{1}{N!}\left(\frac{zV}{\lambda^3}\right)^N = e^{zV/\lambda^3}
 $$
 
-Hence $\langle N\rangle = zV/\lambda^3$. Since $\Omega = -pV$ gives $pV = k_\text{B}T\ln\mathcal Z = \langle N\rangle k_\text{B}T$, we find $\mu = k_\text{B}T\ln(p\lambda^3/k_\text{B}T)$. Substituting,
+Hence $\langle N\rangle = zV/\lambda^3$. Since $\Omega = -pV$ gives $pV = k_\text{B}T\ln\Xi = \langle N\rangle k_\text{B}T$, we find $\mu = k_\text{B}T\ln(p\lambda^3/k_\text{B}T)$. Substituting,
 
 $$
 \theta = \frac{p}{p+p_0},\qquad p_0(T) = \frac{k_\text{B}T}{\lambda^3}\,e^{\varepsilon/k_\text{B}T}
@@ -118,7 +118,7 @@ This is the **Langmuir isotherm**. At the pressure $p_0$ half of the sites are f
 
 **Limits.** For $p\ll p_0$ the occupation is $\theta\approx p/p_0$, proportional to pressure, as expected for atoms that do not compete for sites. For $p\gg p_0$ it saturates at $1$.
 
-**Distribution of $N$.** In the ideal gas the probability of finding $N$ atoms in $V$ is $z^NZ_N/\mathcal Z = e^{-\langle N\rangle}\langle N\rangle^N/N!$, a [Poisson distribution](../../probability-and-statistics/probability/binomial-and-poisson-distributions.md). This is what one expects from many atoms placed independently. In a cube of side $5\unit{nm}$ in a gas at $300\unit K$ and $1\unit{atm}$, $\langle N\rangle = 3.06$ and the cube is empty $4.7\%$ of the time.
+**Distribution of $N$.** In the ideal gas the probability of finding $N$ atoms in $V$ is $z^NZ_N/\Xi = e^{-\langle N\rangle}\langle N\rangle^N/N!$, a [Poisson distribution](../../probability-and-statistics/probability/binomial-and-poisson-distributions.md). This is what one expects from many atoms placed independently. In a cube of side $5\unit{nm}$ in a gas at $300\unit K$ and $1\unit{atm}$, $\langle N\rangle = 3.06$ and the cube is empty $4.7\%$ of the time.
 
 **Agreement with the canonical ensemble.** For large systems with short-range forces the relative spread of $N$ is negligible away from phase transitions, and both ensembles give the same equation of state, as $pV = \langle N\rangle k_\text{B}T$ shows here.
 

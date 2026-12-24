@@ -32,7 +32,7 @@ $$
 B(Z,N)=\left[Z\,M(^1\mathrm H)+N\,m_n-M(Z,N)\right]c^2 ,
 $$
 
-where $M(Z,N)$ is the mass of the neutral atom in its ground state, $M(^1\mathrm H)=1.007825\unit{u}$ that of the hydrogen atom, $m_n=1.008665\unit{u}$ that of the neutron, and $c$ the speed of light. With masses in atomic mass units, $1\unit{u}\,c^2=931.494\unit{MeV}$. The binding energies of the electrons, which almost cancel, are neglected. A bound nucleus has $B>0$.
+where $M(Z,N)$ is the mass of the neutral atom in its ground state, $M(^1\mathrm H)=1.007825\unit{u}$ that of the hydrogen atom, $m_n=1.008665\unit{u}$ that of the neutron, and $c$ the speed of light. With masses in atomic mass units, $1\unit{u}\,c^2=931.494\unit{MeV}$. The binding energies of the electrons, less than $1\unit{MeV}$ in total even for uranium, are neglected. A bound nucleus has $B>0$.
 
 The **binding energy per nucleon** is the average $B/A$. The **separation energy** is the cost of removing one particular nucleon. For a neutron,
 
@@ -95,7 +95,7 @@ A least-squares fit to the masses of the naturally occurring nuclides with $A\ge
 ## Checks
 
 - **Dimensions.** $a_vA$, $a_sA^{2/3}$ and $a_cZ^2A^{-1/3}$ are all energies, since $A$ and $Z$ are pure numbers. The combination $e^2/(4\pi\varepsilon_0R)$ is $\mathrm{MeV\,fm/fm}=\mathrm{MeV}$.
-- **Limiting case.** For a single nucleon the exact definition gives $B=0$. The smooth estimate gives a negative value at $A=1$, a reminder that it describes nuclei large enough to have an interior.
+- **Limiting case.** For a single nucleon the exact definition gives $B=0$. The smooth estimate, with the $a_v\approx15.8\unit{MeV}$ of the same fit, gives a negative value at $A=1$, a reminder that it describes nuclei large enough to have an interior.
 - **Without electric charge.** If $a_c\to0$, then $A^*\to\infty$: $B/A$ would keep rising towards $a_v$, and there would be no fission energy.
 
 ## Common mistakes

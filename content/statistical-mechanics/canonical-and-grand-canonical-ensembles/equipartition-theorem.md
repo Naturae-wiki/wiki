@@ -26,7 +26,7 @@ The figure shows this on the left. The two distributions have different widths, 
 
 The result grew out of the kinetic theory of gases. Maxwell argued in 1859 that energy is shared equally between translation and rotation, and Boltzmann extended the principle in 1876.
 
-![Left: position distributions of a stiff spring (dashed) and a soft spring (solid) at the same temperature; the widths differ but the mean potential energies are equal. Right: for a quantum oscillator the thermal energy above the ground state (solid) and the heat capacity (dashed), relative to the classical values, drop to zero when kT is small compared with the level spacing ħω](../../../figures/statistical-mechanics/canonical-and-grand-canonical-ensembles/equipartition-and-freezing.svg)
+![Left: position distributions of a stiff spring (dashed) and a soft spring (solid) at the same temperature; the widths differ but the mean potential energies are equal. Right: for a quantum oscillator the thermal energy above the ground state (solid) and the heat capacity (dashed), relative to the classical values, drop to zero when kT is small compared with the level spacing ħω. In the labels k is the Boltzmann constant](../../../figures/statistical-mechanics/canonical-and-grand-canonical-ensembles/equipartition-and-freezing.svg)
 
 ## Precise statement
 

@@ -54,7 +54,7 @@ $$
 $$
 Dividing the second equation by $\mathrm i$ and adding the first gives $2\langle u|B|v\rangle = 0$ for all $u,v$. So $B = 0$ and $A = A^\dagger$. Real averages in all states force the operator to be Hermitian.
 
-**Completeness.** Finally, the [spectral theorem](../../algebra/linear-algebra/spectral-theorem.md) guarantees that the eigenkets of a self-adjoint operator span the space, $\sum_aP_a = \mathbb 1$, so the probabilities of all results add up to one.
+**Completeness.** Finally, the [spectral theorem](../../algebra/linear-algebra/spectral-theorem.md) guarantees that the eigenkets of a self-adjoint operator with discrete spectrum, as in any finite dimension, span the space: $\sum_aP_a = \mathbb 1$, so the probabilities of all results add up to one.
 
 ## Functions of an observable and the spread
 

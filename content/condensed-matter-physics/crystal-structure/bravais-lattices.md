@@ -31,7 +31,7 @@ The second question is: does that convenient cell have lattice points only at it
 
 ## Precise statement
 
-The **point group** of a lattice is the set of all rotations, reflections and their products that keep one lattice point fixed and map the lattice onto itself. Two lattices belong to the same Bravais type if one can be deformed continuously into the other without losing, at any stage, any of the symmetry operations that they share. Equivalently, their full symmetry groups, translations included, have the same structure.
+The **point group** of a lattice is the set of all rotations, reflections and their products that keep one lattice point fixed and map the lattice onto itself. Two lattices belong to the same Bravais type if they have the same point group and one can be deformed continuously into the other without losing, at any stage, any of its operations. Equivalently, their full symmetry groups, translations included, have the same structure.
 
 Let $a$, $b$, $c$ be the lengths of the edges of the conventional cell (in $\unit{nm}$), and $\alpha$, $\beta$, $\gamma$ the angles between $\vec b$ and $\vec c$, $\vec c$ and $\vec a$, $\vec a$ and $\vec b$. The centring symbols are P (primitive, corners only), I (one extra point at the body centre), F (extra points at all face centres), C (extra points on the two faces spanned by $\vec a$ and $\vec b$) and R (rhombohedral). A point group is written here in the Hermann-Mauguin notation used by crystallographers, and its *order* is the number of operations in it.
 
@@ -111,7 +111,7 @@ Is it centred? Since $\vec a_1=(\vec B+\vec C-\vec A)/2$, there is a lattice poi
 - **Reading the system from the cell lengths alone.** Conditions such as $a=b$ are necessary, not sufficient. A cell can have equal edges and right angles by accident, at one temperature, while the atoms have lower symmetry. The symmetry decides, not the numbers.
 - **Mixing up the symmetry of the lattice and of the crystal.** The basis can lower the symmetry. A crystal with a cubic lattice may lack inversion or fourfold axes, which is why there are 32 crystallographic point groups but only 7 for lattices.
 - **Taking the conventional cell for the primitive one.** Cells marked C or I contain two lattice points and those marked F contain four.
-- **Counting rhombohedral as hexagonal.** The rhombohedral lattice can be described with a hexagonal cell holding three points, but it has only threefold axes and is a separate type.
+- **Counting rhombohedral as hexagonal.** The rhombohedral lattice can be described with a hexagonal cell holding three points, but its main axis is threefold, not sixfold, and it is a separate type.
 
 ## Connections
 

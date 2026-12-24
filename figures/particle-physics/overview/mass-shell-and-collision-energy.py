@@ -45,7 +45,7 @@ out.append(f'<text x="{x2(e) - 8:.1f}" y="{y2(2 * e) - 6:.1f}" text-anchor="end"
 out.append(f'<text x="{x2(e) + 8:.1f}" y="{y2(sf) + 17:.1f}">113 GeV</text>')
 out.append(f'<text x="425" y="128" fill="{BLUE}">two equal beams</text>')
 out.append(f'<text x="486" y="246" fill="{RED}">proton target at rest</text>')
-for s, yy, c in (("proton", y1(MP) - 13, BLUE), ("kaon", y1(.494) - 13, RED), ("pion", y1(.14) - 17, GREEN)):
+for s, yy, c in (("proton", y1(MP) - 13, BLUE), ("kaon", y1(.494) - 13, RED), ("pion", y1(.14) - 21, GREEN)):
     out.append(f'<text x="56" y="{yy:.1f}" fill="{c}">{s}</text>')
 out.append(f'<text x="118" y="{Y0 - 26}">photon, E = p</text>')
 out.append('<g text-anchor="middle">')

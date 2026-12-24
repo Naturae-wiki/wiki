@@ -87,7 +87,7 @@ If $\omega_2=\omega_1$ the first term is constant and $\overline{XY}=0.24\cos60^
 
 ![Left: orbits of the two oscillators in the scaled plane; with equal frequencies the orbit is a closed ellipse, with frequency ratio √2 it fills a rectangle, and neither fills the disc allowed by the energy. Right: the time average of XY tends to 0.12 in the first case and to the microcanonical value 0 in the second](../../../figures/statistical-mechanics/foundations/ergodic-two-oscillators.svg)
 
-**Ergodic on something smaller.** With $E_1$ and $E_2$ fixed, the state is given by two phase angles, that is, a point on a torus. An average over time of $\cos[(k\omega_1+l\omega_2)t+\text{const}]$, with integers $k,l$ not both zero, vanishes unless $k\omega_1+l\omega_2=0$. If $\omega_2/\omega_1$ is irrational this never happens, so every Fourier component of an observable averages to zero except the constant one, which is the uniform average over the torus. The motion is then ergodic on the torus, although not on the energy surface. The [integrable systems](../../mechanics/integrable-systems-and-perturbations/integrable-systems.md) of mechanics all behave in this way.
+**Ergodic on something smaller.** With $E_1$ and $E_2$ fixed, the state is given by two phase angles, that is, a point on a torus. An average over time of $\cos[(k\omega_1+l\omega_2)t+\text{const}]$, with integers $k,l$ not both zero, vanishes unless $k\omega_1+l\omega_2=0$. If $\omega_2/\omega_1$ is irrational this never happens, so every Fourier component of an observable averages to zero except the constant one, which is the uniform average over the torus. The motion is then ergodic on the torus, although not on the energy surface. Bounded [integrable systems](../../mechanics/integrable-systems-and-perturbations/integrable-systems.md) with two or more degrees of freedom behave in the same way: each trajectory stays on a torus inside the energy surface, and it covers that torus evenly only if the frequencies satisfy no such integer relation.
 
 ## Checks
 
@@ -107,7 +107,7 @@ The reason is that macroscopic observables are special. For large numbers of par
 
 ## Common mistakes
 
-- **"The trajectory visits every microstate."** It cannot. At best it comes arbitrarily close to almost all of them, with the right time fractions.
+- **"The trajectory visits every microstate."** It cannot. In an ergodic system a typical trajectory comes arbitrarily close to every point of the energy surface, with the right time fractions, but it does not pass through all of them.
 - **Confusing ergodicity with approach to equilibrium.** The irrational flow on a torus is ergodic, but a small cloud of points moves rigidly and never spreads. Spreading requires a stronger property, called *mixing*.
 - **Deducing ergodicity from Liouville's theorem.** Liouville's theorem says that a uniform distribution stays uniform. It holds equally for the two oscillators above, which are not ergodic.
 - **Confusing it with recurrence.** The [Poincaré recurrence theorem](../../mechanics/hamiltonian-mechanics/poincare-recurrence-theorem.md) guarantees returns near the starting point, and applies to non-ergodic systems too.

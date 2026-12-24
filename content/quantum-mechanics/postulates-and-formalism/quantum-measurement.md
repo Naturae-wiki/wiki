@@ -84,7 +84,7 @@ Start from $|0\rangle$. Measuring $Z$ gives $+1$ with certainty. Now measure $X$
 $$
 p_N = \Big(\cos^2\frac{\pi}{2N}\Big)^N \approx 1-\frac{\pi^2}{4N}\qquad(N\to\infty)
 $$
-For $N = 1, 2, 10, 100$ it equals $0$, $0.25$, $0.781$ and $0.976$. In the limit the measurements carry the spin all the way round with certainty. This shows that the change of state in a measurement is real: a passive reading of existing values could not turn the spin. The same mathematics lies behind the quantum Zeno effect, in which frequent measurements of one fixed observable hold a state in place.
+For $N = 1, 2, 10, 100$ it equals $0$, $0.25$, $0.781$ and $0.976$. In the limit the measurements carry the spin all the way round with certainty. This shows that a measurement acts on the system: a reading that left the spin as it was could not turn it. The same mathematics lies behind the quantum Zeno effect, in which frequent measurements of one fixed observable hold a state in place.
 
 **Certain results leave no disturbance.** If $|\psi\rangle$ is an eigenstate with eigenvalue $a$, then $P_a|\psi\rangle = |\psi\rangle$, $p(a) = 1$ and the state is unchanged.
 

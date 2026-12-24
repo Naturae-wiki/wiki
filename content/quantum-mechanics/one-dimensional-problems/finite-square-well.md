@@ -17,7 +17,7 @@ generated_by: claude-opus-5-6
 reviews: []
 ---
 
-A finite square well is a region of low potential energy between two walls of finite height. It keeps the main lesson of the [infinite square well](infinite-square-well.md), that confinement makes energies discrete, and corrects its two unrealistic features. The wave function does not stop at the walls but extends into them, and only a limited number of states is bound. Above the top of the walls the particle is free and any energy is allowed.
+A finite square well is a region of low potential energy between two walls of finite height. It keeps the main lesson of the [infinite square well](infinite-square-well.md), that confinement makes energies discrete, and corrects its two unrealistic features. The wave function does not stop at the walls but extends into them, and only a limited number of states is bound. Above the top of the walls the particle is no longer bound and any energy is allowed.
 
 ## The idea in words
 
@@ -51,7 +51,7 @@ and their energies are $E=V_0\,z^2/z_0^2$. The number of bound states is $N=\lce
 
 **Matching conditions.** Integrate the Schrödinger equation $\psi''=\frac{2m}{\hbar^2}(V-E)\psi$ over a short interval of length $2\epsilon$ around a wall. The left side gives the change of $\psi'$. The right side is the integral of a bounded function over a vanishing interval, so it tends to zero with $\epsilon$. Hence $\psi'$ is continuous, and so is $\psi$. This argument fails for infinite walls, where $V$ is not bounded.
 
-**Even and odd states.** The potential is symmetric, $V(-x)=V(x)$. If $\psi(x)$ solves the equation with energy $E$, so does $\psi(-x)$, and therefore so do the sum and difference $\psi(x)\pm\psi(-x)$. The first is even and the second is odd. In one dimension a bound level has only one independent wave function, so each bound state is itself even or odd. This lets us impose the conditions at $x=L/2$ only; the other wall follows by symmetry.
+**Even and odd states.** The potential is symmetric, $V(-x)=V(x)$. If $\psi(x)$ solves the equation with energy $E$, so does $\psi(-x)$, and therefore so do the sum and difference $\psi(x)\pm\psi(-x)$. The first is even and the second is odd. A bound level has only one independent wave function: on the far right it must be a multiple of the decaying exponential $e^{-\kappa x}$, defined above, and its value and slope there fix it everywhere. So each bound state is itself even or odd. This lets us impose the conditions at $x=L/2$ only; the other wall follows by symmetry.
 
 **Even states.** Inside, $\psi=A\cos kx$. Outside, for $x>L/2$, the solutions are $e^{\pm\kappa x}$, and the growing one is discarded, leaving $\psi=B\,e^{-\kappa(x-L/2)}$. Continuity of $\psi$ and $\psi'$ at $x=L/2$ gives
 

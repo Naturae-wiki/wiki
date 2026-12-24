@@ -30,7 +30,7 @@ First take two different gases, say argon on the left and neon on the right. Whe
 
 Now take argon on both sides. If we imagine that each atom carries an invisible number, atoms 1 to $N$ start on the left and $N+1$ to $2N$ on the right, and after the partition is removed the numbers get mixed exactly as argon and neon did. Counting labelled atoms therefore gives the same increase of entropy. But no experiment can see the numbers, and in quantum mechanics they do not exist: identical particles have no individual identity to be tracked. Counting arrangements that differ only by a permutation of labels as different states is the error.
 
-![Left: when the partition is removed, two different gases mix and the entropy rises, while for the same gas on both sides nothing changes. Right: the entropy change per particle predicted by counting for the same gas; it stays at ln 2 when atoms are labelled and tends to zero as N grows when the count is divided by the number of permutations](../../../figures/statistical-mechanics/foundations/gibbs-paradox-counting.svg)
+![Left: when the partition is removed, two different gases mix and the entropy rises, while for the same gas on both sides nothing changes. Right: the entropy change per particle predicted by counting for the same gas; it stays at ln 2 when atoms are labelled and tends to zero as N grows when the count is divided by the number of permutations. In the labels k is the Boltzmann constant](../../../figures/statistical-mechanics/foundations/gibbs-paradox-counting.svg)
 
 ## Precise statement
 
@@ -46,55 +46,55 @@ $$
 \Omega = \frac{\Omega_\text{lab}}{N!}
 $$
 
-because $N!$ labelled states correspond to each physical state. The [Boltzmann entropy](boltzmann-entropy.md) is $S=k_B\ln\Omega$, with $k_B$ the Boltzmann constant. Entropy must be **extensive**: joining two equal samples at equal temperature and pressure must double it, up to corrections that are negligible for large $N$. The paradox is that $k_B\ln\Omega_\text{lab}$ is not extensive; the resolution is that $k_B\ln\Omega$ is.
+because $N!$ labelled states correspond to each physical state. The [Boltzmann entropy](boltzmann-entropy.md) is $S=k_\text{B}\ln\Omega$, with $k_\text{B}$ the Boltzmann constant. Entropy must be **extensive**: joining two equal samples at equal temperature and pressure must double it, up to corrections that are negligible for large $N$. The paradox is that $k_\text{B}\ln\Omega_\text{lab}$ is not extensive; the resolution is that $k_\text{B}\ln\Omega$ is.
 
 ## Derivation
 
 **Entropy of labelled atoms.** Use Stirling's formula $\ln\Gamma(3N/2)\simeq\frac{3N}2\ln\frac{3N}2-\frac{3N}2$ and drop $\ln(\delta E/E)$, which does not grow with $N$:
 
 $$
-S_\text{lab} = Nk_B\left[\ln V+\frac32\ln\frac{4\pi mE}{3Nh^2}+\frac32\right]
+S_\text{lab} = Nk_\text{B}\left[\ln V+\frac32\ln\frac{4\pi mE}{3Nh^2}+\frac32\right]
 $$
 
-Insert $E=\frac32Nk_BT$, where $T$ is the temperature, and define the **thermal wavelength** $\lambda=h/\sqrt{2\pi mk_BT}$, a length in metres. The logarithm of the momentum part becomes $\frac32\ln(2\pi mk_BT/h^2)=-3\ln\lambda$, so
+Insert $E=\frac32Nk_\text{B}T$, where $T$ is the temperature, and define the **thermal wavelength** $\lambda=h/\sqrt{2\pi mk_\text{B}T}$, a length in metres. The logarithm of the momentum part becomes $\frac32\ln(2\pi mk_\text{B}T/h^2)=-3\ln\lambda$, so
 
 $$
-S_\text{lab} = Nk_B\left[\ln\frac{V}{\lambda^3}+\frac32\right]
+S_\text{lab} = Nk_\text{B}\left[\ln\frac{V}{\lambda^3}+\frac32\right]
 $$
 
 **The paradox.** Join two samples, each with $N$ atoms in $V$ at the same temperature. The change is
 
 $$
-\Delta S_\text{lab} = S_\text{lab}(2N,2V)-2S_\text{lab}(N,V) = 2Nk_B\ln\frac{2V}{V} = 2Nk_B\ln2
+\Delta S_\text{lab} = S_\text{lab}(2N,2V)-2S_\text{lab}(N,V) = 2Nk_\text{B}\ln\frac{2V}{V} = 2Nk_\text{B}\ln2
 $$
 
 This is the entropy of mixing of two *different* gases, obtained here for a gas that has not changed at all. The origin is the lone $V$ in the logarithm: doubling the system doubles $N$ but also raises $\ln V$.
 
-**The correct entropy.** Subtract $k_B\ln N!\simeq k_B(N\ln N-N)$:
+**The correct entropy.** Subtract $k_\text{B}\ln N!\simeq k_\text{B}(N\ln N-N)$:
 
 $$
-S = Nk_B\left[\ln\frac{V}{N\lambda^3}+\frac52\right]
+S = Nk_\text{B}\left[\ln\frac{V}{N\lambda^3}+\frac52\right]
 $$
 
 This is the **Sackur–Tetrode equation**, found independently by Otto Sackur and Hugo Tetrode in 1912. Now only the volume per atom $V/N$ appears. Doubling $N$ and $V$ leaves the bracket unchanged, so $S$ doubles exactly and $\Delta S=0$.
 
-**Different gases.** For $N$ atoms of A and $N$ of B, permutations within each species are divided out, giving a factor $1/(N!\,N!)$ both before and after mixing. It cancels in the difference. Each gas goes from $V$ to $2V$, and $\Delta S=2Nk_B\ln2$ survives, as it must.
+**Different gases.** For $N$ atoms of A and $N$ of B, permutations within each species are divided out, giving a factor $1/(N!\,N!)$ both before and after mixing. It cancels in the difference. Each gas goes from $V$ to $2V$, and $\Delta S=2Nk_\text{B}\ln2$ survives, as it must.
 
 **Beyond Stirling.** At fixed temperature only the factors $V^N$ and $N!$ matter, and the comparison can be made without approximating the factorials:
 
 $$
-\frac{\Delta S}{k_B} = \ln\frac{(2V)^{2N}/(2N)!}{(V^N/N!)^2} = \ln\frac{2^{2N}(N!)^2}{(2N)!}\simeq\frac12\ln(\pi N)
+\frac{\Delta S}{k_\text{B}} = \ln\frac{(2V)^{2N}/(2N)!}{(V^N/N!)^2} = \ln\frac{2^{2N}(N!)^2}{(2N)!}\simeq\frac12\ln(\pi N)
 $$
 
-The fraction $(2N)!/[2^{2N}(N!)^2]$ is the probability that $2N$ independent atoms divide exactly equally between the two halves. So the small remainder has a clear meaning: with the partition in place the division is exactly $N$ and $N$, while without it the numbers can fluctuate. For one mole on each side it is $28\,k_B$, or $3.9\times10^{-22}\unit{J/K}$, compared with a labelled prediction of order $10^{24}\,k_B$.
+The fraction $(2N)!/[2^{2N}(N!)^2]$ is the probability that $2N$ independent atoms divide exactly equally between the two halves. So the small remainder has a clear meaning: with the partition in place the division is exactly $N$ and $N$, while without it the numbers can fluctuate. For one mole on each side it is $28\,k_\text{B}$, or $3.9\times10^{-22}\unit{J/K}$, compared with a labelled prediction of order $10^{24}\,k_\text{B}$.
 
 ## Worked example: argon
 
 Take argon, with atomic mass $m=39.948\unit u=6.634\times10^{-26}\unit{kg}$, at $T=298.15\unit K$ and pressure $p=10^5\unit{Pa}$.
 
-**Thermal wavelength.** $\lambda=h/\sqrt{2\pi mk_BT}=1.60\times10^{-11}\unit m$, smaller than an atom.
+**Thermal wavelength.** $\lambda=h/\sqrt{2\pi mk_\text{B}T}=1.60\times10^{-11}\unit m$, smaller than an atom.
 
-**Volume per atom.** $V/N=k_BT/p=4.12\times10^{-26}\unit{m^3}$, so $V/(N\lambda^3)=1.006\times10^7$.
+**Volume per atom.** $V/N=k_\text{B}T/p=4.12\times10^{-26}\unit{m^3}$, so $V/(N\lambda^3)=1.006\times10^7$.
 
 **Molar entropy.** With $R=8.314\unit{J/(mol\,K)}$ the gas constant,
 
@@ -110,9 +110,9 @@ The CODATA table of key thermodynamic values lists $154.846\unit{J/(mol\,K)}$ fo
 
 **Dimensions.** $V/(N\lambda^3)$ is a volume divided by a volume, so the logarithm has a pure number as its argument. In $S_\text{lab}$, $V/\lambda^3$ is also a pure number: dimensional analysis alone does not reveal the error, but extensivity does.
 
-**Equation of state.** Since $N!$ does not depend on $E$ or $V$, the derivatives $1/T=\partial S/\partial E$ and $p/T=\partial S/\partial V$ are the same with and without it. Both counts give $pV=Nk_BT$. This is why the error can go unnoticed until $N$ changes. The [chemical potential](../../thermodynamics/open-and-chemical-systems/chemical-potential.md), which is a derivative with respect to $N$, does depend on it.
+**Equation of state.** Since $N!$ does not depend on $E$ or $V$, the derivatives $1/T=\partial S/\partial E$ and $p/T=\partial S/\partial V$ are the same with and without it. Both counts give $pV=Nk_\text{B}T$. This is why the error can go unnoticed until $N$ changes. The [chemical potential](../../thermodynamics/open-and-chemical-systems/chemical-potential.md), which is a derivative with respect to $N$, does depend on it.
 
-**One atom on each side.** For $N=1$ the exact formula gives $\Delta S=k_B\ln2$, not zero. Two atoms known to be one per side have half as many states as two atoms free to be anywhere. Extensivity is a property of large systems.
+**One atom on each side.** For $N=1$ the exact formula gives $\Delta S=k_\text{B}\ln2$, not zero. Two atoms known to be one per side have half as many states as two atoms free to be anywhere. Extensivity is a property of large systems.
 
 **Where the count fails.** Dividing by $N!$ is right only if the atoms almost always occupy different one-particle states, which requires $V/(N\lambda^3)\gg1$. For argon here this ratio is $10^7$. As $T\to0$, $\lambda$ grows, and the Sackur–Tetrode entropy becomes negative, a sign that it no longer applies. Then bosons and fermions must be counted separately.
 

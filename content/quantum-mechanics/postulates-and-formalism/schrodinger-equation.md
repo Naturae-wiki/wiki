@@ -20,7 +20,7 @@ If we know the state of a quantum system now, what will it be later? The Schröd
 
 ## The idea in words
 
-A state of definite energy $E$ does very little: its wave function is multiplied by a phase that turns like the hand of a clock, with angular frequency $\omega = E/\hbar$. A global phase cannot be observed, so nothing measurable changes, and the state is called **stationary**. Any other state is a sum of stationary states. Their clock hands turn at different rates, so the way in which the terms add up or cancel at each point changes with time. All motion in quantum mechanics is this changing interference.
+A state of definite energy $E$ does very little: its wave function is multiplied by a phase that turns like the hand of a clock, with angular frequency $\omega = E/\hbar$. A global phase cannot be observed, so nothing measurable changes, and the state is called **stationary**. If the energy operator does not change with time, any other state is a sum of stationary states. Their clock hands turn at different rates, so the way in which the terms add up or cancel at each point changes with time. All motion in such a system is this changing interference.
 
 The equation therefore has two forms. The time-dependent form gives the evolution of any state. The stationary, or time-independent, form is an eigenvalue problem that finds the states of definite energy and the allowed energies.
 
@@ -52,7 +52,7 @@ A postulate cannot be proved, but two simple requirements almost determine its f
 $$
 U^\dagger U = \mathbb 1 + \mathrm i(G^\dagger-G)\,\delta t = \mathbb 1
 $$
-which forces $G^\dagger = G$. Hence $\mathrm i\,\dd|\psi\rangle/\dd t = G|\psi\rangle$, with $G$ self-adjoint and measured in $\mathrm{s^{-1}}$.
+which forces $G^\dagger = G$. The same argument applies to a short step starting at any time $t$, so $|\psi(t+\delta t)\rangle-|\psi(t)\rangle = -\mathrm iG\,\delta t\,|\psi(t)\rangle$. Hence $\mathrm i\,\dd|\psi\rangle/\dd t = G|\psi\rangle$, with $G$ self-adjoint and measured in $\mathrm{s^{-1}}$.
 
 **Identifying $G$ with energy.** The relation $E = \hbar\omega$ says that a state of energy $E$ oscillates as $e^{-\mathrm iEt/\hbar}$. For such a state $G$ must give $E/\hbar$, so $G = H/\hbar$. For a free particle with momentum $p$ this produces the plane wave $e^{\mathrm i(px-Et)/\hbar}$. Substituting it in the wave equation with $V=0$ gives $E = p^2/2m$, the classical kinetic energy. This is the physical input that no symmetry argument about probability can supply.
 

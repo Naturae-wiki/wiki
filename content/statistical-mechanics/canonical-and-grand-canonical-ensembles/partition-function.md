@@ -61,9 +61,9 @@ Here $U = \langle E\rangle$ is the mean energy and $S$ the entropy.
 
 ## Derivation of the Boltzmann factor
 
-Let the system and reservoir together be isolated, with total energy $E_\text{tot}$. Weak contact means that the interaction energy is negligible, so when the system is in the single microstate $i$ the reservoir has energy $E_\text{tot} - E_i$. If $W_\text{R}(E)$ is the number of reservoir microstates at energy $E$, equal probability for all joint microstates gives $P_i \propto 1\times W_\text{R}(E_\text{tot}-E_i)$.
+Let the system and reservoir together be isolated, with total energy $E_\text{tot}$. Weak contact means that the interaction energy is negligible, so when the system is in the single microstate $i$ the reservoir has energy $E_\text{tot} - E_i$. If $\Omega_\text{R}(E)$ is the number of reservoir microstates at energy $E$, equal probability for all joint microstates gives $P_i \propto 1\times \Omega_\text{R}(E_\text{tot}-E_i)$.
 
-The [Boltzmann entropy](../foundations/boltzmann-entropy.md) of the reservoir is $S_\text{R} = k_\text{B}\ln W_\text{R}$. Expand it for $E_i \ll E_\text{tot}$:
+The [Boltzmann entropy](../foundations/boltzmann-entropy.md) of the reservoir is $S_\text{R} = k_\text{B}\ln \Omega_\text{R}$. Expand it for $E_i \ll E_\text{tot}$:
 
 $$
 S_\text{R}(E_\text{tot}-E_i) = S_\text{R}(E_\text{tot}) - E_i\frac{\partial S_\text{R}}{\partial E} + \frac{E_i^2}{2}\frac{\partial^2 S_\text{R}}{\partial E^2} - \dots
@@ -87,7 +87,7 @@ $$
 S = -\left(\frac{\partial F}{\partial T}\right)_{V,N},\qquad p = -\left(\frac{\partial F}{\partial V}\right)_{T,N},\qquad \mu = \left(\frac{\partial F}{\partial N}\right)_{T,V}
 $$
 
-Since $\ln P_i = -\beta E_i - \ln Z$, the entropy $S = (U-F)/T$ can also be written $S = -k_\text{B}\sum_iP_i\ln P_i$, the **Gibbs entropy**. For $W$ equally likely states it reduces to $k_\text{B}\ln W$.
+Since $\ln P_i = -\beta E_i - \ln Z$, the entropy $S = (U-F)/T$ can also be written $S = -k_\text{B}\sum_iP_i\ln P_i$, the **Gibbs entropy**. For $\Omega$ equally likely states it reduces to $k_\text{B}\ln\Omega$.
 
 **Independent parts.** If the energy is a sum $E = E_a + E_b$ of independent parts, the exponential factorizes and $Z = Z_aZ_b$. Free energies then add. For $N$ identical but distinguishable units, such as atoms fixed at lattice sites, $Z = Z_1^N$.
 

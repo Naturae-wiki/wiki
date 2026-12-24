@@ -56,9 +56,9 @@ $$
 \vec v_\text{s} = \frac{\hbar}{m}\nabla\theta .
 $$
 
-Elephter Andronikashvili measured the two densities, in work published in 1946, by timing the oscillations of a stack of closely spaced discs hanging in the liquid. The normal component is dragged along and adds to the inertia; the superfluid stays at rest. The figure shows modern values. At $1\unit{K}$ the normal fraction is already below $1\%$.
+Elephter Andronikashvili measured the two densities, in work published in 1946, by timing the oscillations of a stack of closely spaced discs hanging in the liquid. The normal component is dragged along and adds to the inertia; the superfluid stays at rest. The figure shows modern recommended values. At $1\unit{K}$ the normal fraction is already below $1\%$.
 
-![Left: superfluid and normal fractions of helium-4 against temperature, from the recommended data of Donnelly and Barenghi, with the normal fraction computed for a gas of phonons and rotons. Right: energy of an excitation against wave number; dashed part interpolated. The dotted line of slope 58 m/s just touches the curve near the roton minimum](../../../figures/condensed-matter-physics/superfluidity/two-fluid-fractions-and-excitations.svg)
+![Left: superfluid and normal fractions of helium-4 against temperature, from the recommended values of R. J. Donnelly and C. F. Barenghi, J. Phys. Chem. Ref. Data 27, 1217 (1998), with the normal fraction computed for a gas of phonons and rotons. Right: energy of an excitation against wave number; dashed part interpolated. The dotted line of slope 58 m/s just touches the curve near the roton minimum](../../../figures/condensed-matter-physics/superfluidity/two-fluid-fractions-and-excitations.svg)
 
 ## Where the results come from
 
@@ -126,7 +126,7 @@ With the parameters above, $\rho_\text{n}/\rho$ is $0.0066$ at $1.0\unit{K}$ and
 
 ## Common mistakes and limits
 
-- **Equating the superfluid fraction with the condensate fraction.** At $T=0$ the superfluid fraction is $100\%$, but only about $10\%$ of the atoms are in the zero-momentum state. Interactions push the others out, yet they still take part in the superflow.
+- **Equating the superfluid fraction with the condensate fraction.** At $T=0$ the superfluid fraction is $100\%$, but less than $10\%$ of the atoms are in the zero-momentum state. Interactions push the others out, yet they still take part in the superflow.
 - **Expecting superflow up to $58\unit{m/s}$.** Flow usually breaks down far earlier, near $0.2\unit{m/s}$ in the creeping film, because creating vortices needs less than creating rotons. The scale is $(\kappa/2\pi d)\ln(d/\xi)$ for a channel of width $d$ and core size $\xi$: about $0.15\unit{m/s}$ for $d=1\unit{\mu m}$ and $\xi=0.1\unit{nm}$.
 - **Saying that helium II has no viscosity, full stop.** Flow through a fine channel shows none, but an object oscillating in the bulk is damped, because it drags the normal component.
 - **Treating the transition as ideal Bose-Einstein condensation.** The formula for an ideal gas at the density of helium gives $3.13\unit{K}$. That is close enough to suggest the connection, first proposed by Fritz London in 1938, but the shape of the transition is different.

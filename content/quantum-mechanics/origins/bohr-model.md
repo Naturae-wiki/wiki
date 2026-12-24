@@ -88,7 +88,7 @@ where $R_\infty$ is the Rydberg constant. This has the form of the formula that 
 
 Jumps that end on $n_1 = 1$ form the *Lyman* series, those ending on $n_1=2$ the *Balmer* series, and those ending on $n_1=3$ the *Paschen* series.
 
-**The red line, $3\to2$.** The energies are $E_3 = -1.511\unit{eV}$ and $E_2 = -3.400\unit{eV}$, so the photon carries $1.889\unit{eV}$. Using $R_\text{H}$,
+**The red line, $3\to2$.** With the reduced mass included, $\mathrm{Ry}$ becomes $13.598\unit{eV}$ and the energies are $E_3 = -1.511\unit{eV}$ and $E_2 = -3.400\unit{eV}$, so the photon carries $1.889\unit{eV}$. Using $R_\text{H}$,
 $$
 \frac1\lambda = 1.09678\times10^7\left(\frac14 - \frac19\right)\unit{m^{-1}} = 1.52330\times10^6\unit{m^{-1}},\qquad \lambda = 656.5\unit{nm}
 $$
