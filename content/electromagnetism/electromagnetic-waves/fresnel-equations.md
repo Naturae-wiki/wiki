@@ -107,7 +107,7 @@ $$
 \tan\theta_\text{B} = \frac{n_2}{n_1}
 $$
 
-There is a physical picture. The reflected wave is produced by the electrons of medium 2, which oscillate along the electric field there. At $\theta_\text{B}$, for p polarization, that direction coincides with the direction in which the reflected ray would leave, and an oscillating charge does not radiate along its own line of motion.
+There is a physical picture, for light that arrives from vacuum or air. The reflected wave is produced by the electrons of medium 2, which oscillate along the electric field there. At $\theta_\text{B}$, for p polarization, that direction coincides with the direction in which the reflected ray would leave, and an oscillating charge does not radiate along its own line of motion.
 
 ## Total internal reflection
 

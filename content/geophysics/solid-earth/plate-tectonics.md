@@ -17,7 +17,7 @@ reviews: []
 ---
 Mark every earthquake of the last few decades on a world map and a striking pattern appears. The dots do not cover the globe. They line up in narrow belts that enclose large, quiet areas. The quiet areas are the **plates**: pieces of the Earth's stiff outer shell that move as nearly rigid bodies, a few centimetres a year, about as fast as fingernails grow. The belts are their edges, where the relative motion is taken up by faults, volcanoes and mountains.
 
-This idea organizes almost all of geology. It explains why South America and Africa fit together, why the ocean floor is young while the continents are old, why the deepest earthquakes lie under volcanic arcs, and why the Himalaya are high. This page describes the plates, shows how to compute their motion, and explains what drives them.
+This idea organizes almost all of geology. It explains why South America and Africa fit together, why the ocean floor is young while the continents are old, why deep earthquakes occur only near certain ocean trenches and volcanic arcs, and why the Himalaya are high. This page describes the plates, shows how to compute their motion, and explains what drives them.
 
 ## What a plate is
 

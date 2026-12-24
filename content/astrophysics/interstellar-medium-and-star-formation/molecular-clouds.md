@@ -16,7 +16,7 @@ generated_by: claude-opus-5-6
 reviews: []
 ---
 
-Some patches of the Milky Way look like holes in the starry background. They are the opposite of holes: they are the densest and coldest parts of the interstellar gas, so full of dust that starlight cannot cross them. Inside, shielded from ultraviolet light, hydrogen atoms have paired up into molecules, and the temperature has fallen to $10$ or $20\unit K$. These **molecular clouds** fill less than 1 percent of the volume between the stars, yet hold a large share of the interstellar gas of a galaxy like ours, perhaps half. Almost all stars are born in them. Two questions shape their study. How do we weigh a cloud whose main ingredient emits no light? And why, with so much gravity and so little heat, has the whole cloud not already collapsed into stars?
+Some patches of the Milky Way look like holes in the starry background. They are the opposite of holes: they are the densest and coldest parts of the interstellar gas, so full of dust that starlight cannot cross them. Inside, shielded from ultraviolet light, hydrogen atoms have paired up into molecules, and the temperature has fallen to $10$ or $20\unit K$. These **molecular clouds** fill less than 1 percent of the volume between the stars, yet hold a large share of the interstellar gas in the inner part of a galaxy like ours: roughly half of what lies inside the Sun's orbit. Almost all stars are born in them. Two questions shape their study. How do we weigh a cloud whose main ingredient emits no light? And why, with so much gravity and so little heat, has the whole cloud not already collapsed into stars?
 
 ## From giant clouds to cores
 
@@ -125,7 +125,7 @@ Why so inefficient? Turbulence and magnetic fields oppose collapse on large scal
 
 - **Dimensions.** $\sigma^2R/G$: $\mathrm{(m^2/s^2)\,m/(m^3\,kg^{-1}\,s^{-2})} = \mathrm{kg}$. $G\rho$ is an inverse time squared.
 - **Limits.** For $\sigma\to0$ no mass can be in balance: a motionless cold cloud must collapse.
-- **"Dense" is relative.** A core of $10^5\unit{cm^{-3}}$ is still some $10^{14}$ times thinner than air.
+- **"Dense" is relative.** A core of $10^5\unit{cm^{-3}}$ still has some $10^{14}$ times fewer molecules per unit volume than air.
 - **"Virial" does not prove "bound".** A cloud in free collapse has nearly the same $\sigma$, within a factor $\sqrt2$, as one in balance.
 - **Turbulence is not a permanent support.** Supersonic motions dissipate in shocks in about one crossing time, $2R/\sigma = 20$ million years here, unless something keeps stirring.
 - **Dark is not always molecular cloud, nor the reverse.** Clouds without bright stars behind them do not look dark at all; CO finds them.

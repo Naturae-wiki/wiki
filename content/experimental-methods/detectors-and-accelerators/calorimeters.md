@@ -24,7 +24,7 @@ A detector that works this way is a **calorimeter**. The name is borrowed from t
 Two processes drive a shower started by an electron or a photon. An electron passing a nucleus is deflected and radiates a photon (*bremsstrahlung*). A photon of high enough energy converts near a nucleus into an electron and a positron, the *pair production* described in [photon attenuation](../../nuclear-physics/radiation-matter-interaction/photon-attenuation.md). Two properties of the material set the scale.
 
 - The **radiation length** $X_0$ is the mean distance over which a high-energy electron loses all but $1/e$ of its energy by bremsstrahlung. A high-energy photon travels on average $\tfrac97X_0$ before making a pair, so one length describes both steps.
-- The **critical energy** $E_c$ is the energy at which an electron loses as much by ionization as by radiation. Above it, showers multiply; below it, electrons mostly ionize and stop. A useful equivalent definition is that $E_c$ is the ionization loss in one radiation length.
+- The **critical energy** $E_c$ is the energy at which an electron loses as much by ionization as by radiation. Above it, showers multiply; below it, electrons mostly ionize and stop. A second definition, which gives nearly the same value and is the one used below, takes $E_c$ as the energy at which the ionization loss in one radiation length equals the electron's energy.
 
 The shower's width is set by the scattering of its slower electrons. About $90\%$ of the energy lies within a cylinder whose radius is the **Molière radius**, $R_M \approx (21.2\unit{MeV}/E_c)\,X_0$, and about $95\%$ within twice that radius.
 
@@ -84,7 +84,7 @@ $$
 \frac{\sigma}{E} = \frac{1}{\sqrt n} = \sqrt{\frac{E_c\,s}{X_0E_0}} \;\propto\; \frac{1}{\sqrt{E_0}}.
 $$
 
-For lead plates $2\unit{mm}$ apart, $s/X_0 = 0.36$ and $n \approx 380$ for each GeV, so $\sigma/E \approx 5\%/\sqrt{E}$ with $E$ in GeV. This is a lower limit. The slow electrons cross at an angle or stop inside the lead, crossings by the same track are correlated, and real devices of this kind reach about $10\%/\sqrt E$.
+For lead plates $2\unit{mm}$ thick with thin, light active layers between them, $s = 2\unit{mm}$, $s/X_0 = 0.36$ and $n \approx 380$ for each GeV, so $\sigma/E \approx 5\%/\sqrt{E}$ with $E$ in GeV. This is a lower limit. The slow electrons cross at an angle or stop inside the lead, crossings by the same track are correlated, and real devices of this kind reach about $10\%/\sqrt E$.
 
 Two further contributions complete the usual formula. The electronic noise is a fixed energy, so its relative weight falls as $1/E$. Non-uniformities, calibration errors and leakage give an error proportional to $E$. Independent errors add in quadrature:
 

@@ -111,7 +111,7 @@ $$
 \chi_m = \frac{\mu_0N\cdot8\mu_B^2}{3k_BT} = 1.8\times10^{-6}
 $$
 
-a positive value, in good agreement with the measured one of about $1.9\times10^{-6}$. Nitrogen, whose electrons are all paired, is diamagnetic. The difference is used to measure the oxygen content of gases.
+a positive value, within about $10\%$ of the measured one. Nitrogen, whose electrons are all paired, is diamagnetic. The difference is used to measure the oxygen content of gases.
 
 **How far from saturation?** For one spin per atom at $1\unit T$ and $300\unit K$, $M/N\mu_B = \tanh0.0022 = 0.0022$: the excess of aligned moments is two in a thousand. To reach $x = 1$ at room temperature would take $450\unit T$. At $1\unit K$, instead, $x = 0.67$ and $M/N\mu_B = 0.59$. Saturation belongs to low temperatures.
 

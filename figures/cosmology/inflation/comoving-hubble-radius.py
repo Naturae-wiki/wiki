@@ -15,7 +15,7 @@ from pathlib import Path
 INK, RED, BLUE = "#2b2724", "#8C3B2E", "#2F5D7C"  # as in figures/naturae.py
 W, H = 680, 340
 Y0, Y1 = 272, 46
-OR, OM = 9.1e-5, 0.31
+OR, OM = 8.5e-5, 0.31
 OL = 1 - OR - OM
 N = 65
 T_R, T_0 = 1e15 * 1.160452e13, 2.725     # kelvin

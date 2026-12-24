@@ -85,7 +85,7 @@ $$
 M = \frac{a^3}{P^2} = \frac{1027^3}{16.05^2}\,M_\odot = 4.2\times10^6\,M_\odot .
 $$
 
-At its closest S2 passes at about $120\unit{AU}$, some $1500$ Schwarzschild radii, moving at $7700\unit{km/s}$. All that mass is inside that orbit and shows no light of stars.
+At its closest S2 passes at about $120\unit{AU}$, some $1400$ Schwarzschild radii, moving at $7700\unit{km/s}$. All that mass is inside that orbit and shows no light of stars.
 
 **2. A star pulled by a dark companion.** In an *X-ray binary* a normal star circles an unseen partner that feeds on its gas. From the Doppler shifts of the visible star we get the period $P$ and the amplitude $K$ of its velocity along the line of sight. Suppose circular orbits, with radii $a_1$ (star, mass $M_1$) and $a_2$ (partner, mass $M_2$) about the centre of mass, $a = a_1+a_2$ and $M_1a_1 = M_2a_2$. Seen at an inclination $i$, $K = 2\pi a_1\sin i/P$. Insert $a = a_1(M_1+M_2)/M_2$ in Kepler's law $4\pi^2a^3/P^2 = G(M_1+M_2)$:
 
@@ -97,7 +97,7 @@ The **mass function** $f$ is a lower limit to the partner's mass, whatever $M_1$
 
 **3. Gravitational waves.** On 14 September 2015 the LIGO detectors recorded the merger of two black holes of roughly 35 and 30 solar masses, GW150914. About $3\,M_\odot c^2 = 5\times10^{47}\unit J$ left as gravitational waves in a fraction of a second. Such signals give the masses directly and show that black holes also grow by merging.
 
-**And an image.** In April 2019 the Event Horizon Telescope, a network of radio dishes, showed a bright ring around a dark centre in the galaxy M87. For $6.5\times10^9\,M_\odot$ at $16.8\unit{Mpc}$ the predicted shadow diameter is $3\sqrt3\,r_\text s/d = 40$ microarcseconds, and the observed ring is about $42$. For Sagittarius A\* the prediction is $52$, and its image, published later, agrees too.
+**And an image.** In April 2019 the Event Horizon Telescope, a network of radio dishes, showed a bright ring around a dark centre in the galaxy M87. For $6.5\times10^9\,M_\odot$ at $16.8\unit{Mpc}$ the predicted shadow diameter is $3\sqrt3\,r_\text s/d = 40$ microarcseconds, and the observed ring is about $42$. For Sagittarius A\*, with the mass and distance above, the prediction is $53$, and its image, published later, agrees too.
 
 ## Families and origins
 
@@ -105,7 +105,7 @@ The **mass function** $f$ is a lower limit to the partner's mass, whatever $M_1$
 - **Supermassive black holes**, $10^5$ to $10^{10}\,M_\odot$, sit at the centres of most large galaxies. When they are fed they shine as *active galactic nuclei*. How they started is an open question. They may have grown from remnants of the first stars or from the direct collapse of large gas clouds, by accretion and mergers.
 - **Intermediate** ones, $10^2$ to $10^5\,M_\odot$, are few and less certain.
 
-Karl Schwarzschild found the solution in 1916, and J. Robert Oppenheimer and Hartland Snyder showed in 1939 that a collapsing ball of gas without pressure ends this way.
+Karl Schwarzschild published the solution in 1916, and J. Robert Oppenheimer and Hartland Snyder showed in 1939 that a collapsing ball of gas without pressure ends this way.
 
 ## Checks and common mistakes
 

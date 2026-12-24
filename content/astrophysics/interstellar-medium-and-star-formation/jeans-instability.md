@@ -90,7 +90,7 @@ $$
 R>\sqrt{\frac{15}{4\pi}}\,\frac{c_s}{\sqrt{G\rho}}\approx1.09\,\frac{c_s}{\sqrt{G\rho}} .
 $$
 
-The scaling is the same, and the corresponding mass is $1.9\,M_J$. Different definitions differ by such factors, and none is "the" exact limit of a real cloud. For a sphere of gas at one temperature, in equilibrium and squeezed by outside pressure, the exact greatest stable mass is $1.18\,c_s^4/(G^{3/2}P_\text{ext}^{1/2})$, the *Bonnor–Ebert mass*. With $P_\text{ext} = \rho c_s^2$ at the edge it is $0.40\,M_J$, where $M_J$ is computed with the edge density.
+The scaling is the same, and the corresponding mass is $1.9\,M_J$. Different definitions differ by such factors, and none is "the" exact limit of a real cloud. For a sphere of gas at one temperature, in equilibrium and squeezed by outside pressure, the exact greatest stable mass is $1.18\,c_s^4/(G^{3/2}P_\text{ext}^{1/2})$, the *Bonnor–Ebert mass*. With $P_\text{ext} = \rho c_s^2$ at the edge it is $0.41\,M_J$, where $M_J$ is computed with the edge density.
 
 ## Worked example: a dense core
 

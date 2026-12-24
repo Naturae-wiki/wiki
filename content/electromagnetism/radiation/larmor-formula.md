@@ -88,7 +88,7 @@ By Gauss's law $E_r = q/(4\pi\varepsilon_0r^2)$ in the shell too. So $E_\perp = 
 
 For an electron the constant is $e^2/6\pi\varepsilon_0c^3 = 5.71\times10^{-54}\unit{W\,s^4/m^2}$. Only very large accelerations radiate noticeably.
 
-**Stopping an electron.** An electron of $10\unit{keV}$ has $v \approx 0.20c$. Suppose it is brought to rest uniformly in $1.0\unit{\mu m}$ of metal. Then $a = v^2/2d = 1.8\times10^{21}\unit{m/s^2}$ and $P = 3.4\times10^{-14}\unit W$, for a time $2d/v = 1.8\times10^{-11}\unit s$. The energy radiated is $3.7\times10^{-6}\unit{eV}$, a fraction $4\times10^{-10}$ of the total. X-ray tubes do far better than this, because the real motion isn't uniform: close to a nucleus the acceleration is enormously greater for a very short time, and $P$ grows as $a^2$.
+**Stopping an electron.** An electron of $10\unit{keV}$ has $v \approx 0.20c$. Suppose it is brought to rest uniformly in $1.0\unit{\mu m}$ of metal. Then $a = v^2/2d = 1.8\times10^{21}\unit{m/s^2}$ and $P = 1.8\times10^{-11}\unit W$, for a time $2d/v = 3.4\times10^{-14}\unit s$. The energy radiated is $3.7\times10^{-6}\unit{eV}$, a fraction $4\times10^{-10}$ of the total. X-ray tubes do far better than this, because the real motion isn't uniform: close to a nucleus the acceleration is enormously greater for a very short time, and $P$ grows as $a^2$.
 
 **An electron in a magnetic field.** In $B = 1.0\unit T$ a slow electron circles at $\omega = eB/m = 1.76\times10^{11}\unit{rad/s}$, with $a = \omega v$. Its kinetic energy $K = \tfrac12mv^2$ of motion across the field is lost at the rate
 

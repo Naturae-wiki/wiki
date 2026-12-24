@@ -67,7 +67,7 @@ Notice what was *not* used. The flow may be unsteady and compressible, and the l
 
 Recall from the page on [vorticity](vorticity.md) that a *vortex line* is tangent everywhere to $\vec\omega = \nabla\times\vec v$, that a *vortex tube* is made of the vortex lines through a closed curve, and that the circulation round a tube is the flux of $\vec\omega$ through it. This flux is called the **strength** of the tube. The order of the theorems varies from book to book.
 
-**1. The strength of a vortex tube is the same all along it.** This follows from $\nabla\cdot\vec\omega = 0$ alone and holds at each instant in any fluid, even a viscous one. A tube therefore cannot simply end in the fluid: it closes on itself, like a smoke ring, or reaches a boundary.
+**1. The strength of a vortex tube is the same all along it.** This follows from $\nabla\cdot\vec\omega = 0$ alone and holds at each instant in any fluid, even a viscous one. A tube therefore cannot simply end in the fluid. It may close on itself, like a smoke ring, or reach a boundary; it may also wind through the fluid without ever closing.
 
 **2. Vortex lines move with the fluid.** Under the assumptions of Kelvin's theorem, parcels that lie on a vortex line at one time lie on a vortex line at all times.
 

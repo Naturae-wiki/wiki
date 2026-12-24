@@ -10,7 +10,7 @@ aliases: [radiazione di dipolo elettrico, dipolo oscillante, dipolo hertziano]
 references:
 - title: Dipole
   author: Wikipedia contributors
-  url: https://en.wikipedia.org/wiki/Electric_Dipole_Radiation
+  url: https://en.wikipedia.org/wiki/Dipole
   license: CC-BY-SA-4.0
   note: Checked in words the setting, the far-zone condition, the sine pattern around the plane perpendicular to the moment, the fourth power of the frequency and the link with the blue sky.
 status: ai-draft

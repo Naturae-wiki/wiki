@@ -35,7 +35,7 @@ $$
 
 It does not depend on the exact voltage, which makes the chamber stable and accurate. That is why ionization chambers are the standard instruments of [radiation dosimetry](../../medical-physics/medical-physics/radiation-dosimetry.md).
 
-**Example.** Americium-241 emits alpha particles of $5.49\unit{MeV}$. One that stops completely in air makes $N = 5.49\times10^6/34 \approx 1.6\times10^5$ pairs, a charge of $2.6\times10^{-14}\unit{C}$. With $1000$ alpha particles per second the current is $2.6\times10^{-11}\unit{A}$, or $26\unit{pA}$. It is measurable with a good electrometer, but it shows the weakness of the method: a single lightly ionizing particle, which leaves only about a hundred pairs per centimetre of argon, is lost in the electronic noise.
+**Example.** Americium-241 emits alpha particles of $5.49\unit{MeV}$. For alpha particles in air $W$ is slightly larger than for electrons, about $35\unit{eV}$. One that stops completely in air makes $N = 5.49\times10^6/35 \approx 1.6\times10^5$ pairs, a charge of $2.5\times10^{-14}\unit{C}$. With $1000$ alpha particles per second the current is $2.5\times10^{-11}\unit{A}$, or $25\unit{pA}$. It is measurable with a good electrometer, but it shows the weakness of the method: a single lightly ionizing particle, which leaves only about a hundred pairs per centimetre of argon, is lost in the electronic noise.
 
 ## Gas amplification around a thin wire
 

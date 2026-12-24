@@ -5,6 +5,12 @@ summary: Number states of definite photon number, with no classical analogue.
 prerequisites: [optics/quantum-optics/field-quantization]
 tags: [quantum-optics, fock-states, photon-number, photon-statistics, antibunching, single-photons]
 aliases: [stati di Fock, stati numero]
+references:
+  - title: Photon antibunching
+    author: Wikipedia contributors
+    url: https://en.wikipedia.org/wiki/Photon_antibunching
+    license: CC-BY-SA-4.0
+    note: Checked the first observation of antibunching by Kimble, Dagenais and Mandel in resonance fluorescence, and that a variance below the mean is non-classical.
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -12,7 +18,7 @@ reviews: []
 
 How much light is in a pulse? For a classical wave the answer is an energy, which can have any value. For a quantized mode the energy comes in steps, and one can ask for a state with *exactly* three photons, or exactly one. These are the **number states**, or **Fock states**, named after Vladimir Fock. They are the simplest states of the quantum theory of light, and the strangest from the classical point of view.
 
-Certainty about the number has a price. A state with exactly $n$ photons has no phase. At any instant, the field is as likely to point up as down, and its mean is zero at every time and place, although its energy is not. The picture to keep in mind is a wheel that is known to turn at a certain speed, while nothing at all can be known about the position of its spokes. Such light cannot be described as a wave with random amplitude and phase, however complicated the randomness. This page makes the statement precise and shows an experiment that proves it.
+Certainty about the number has a price. A state with exactly $n$ photons has no phase. At any instant, the field is as likely to point up as down, and its mean is zero at every time and place, although its energy is not. The picture to keep in mind is a wheel that is known to turn at a certain speed, while nothing at all can be known about the position of its spokes. Such light cannot be described as a wave with random amplitude and phase, however complicated the randomness. This page makes the statement precise and describes an experiment that can test it.
 
 ## Definition and construction
 
@@ -62,7 +68,7 @@ $$
 \langle n|X_1^2|n\rangle = \tfrac14\langle n|a^2 + a^{\dagger2} + aa^\dagger + a^\dagger a|n\rangle = \tfrac14\left[(n+1) + n\right] = \frac{2n+1}{4} ,
 $$
 
-and the same for $X_2$. Hence $\Delta X_1\Delta X_2 = (2n+1)/4$. The least value permitted by the commutator is $\tfrac14$, reached only by the vacuum. The noise of the field *increases* with $n$.
+and the same for $X_2$. Hence $\Delta X_1\Delta X_2 = (2n+1)/4$. The least value permitted by the commutator is $\tfrac14$. Among the number states only the vacuum reaches it. The noise of the field *increases* with $n$.
 
 **There is no preferred phase.** Shifting the phase of the oscillation by $\varphi$ is done by the operator $e^{-i\varphi\hat n}$. On a number state it gives $e^{-i\varphi n}|n\rangle$, the same state up to a factor of modulus 1. Every probability is unchanged. So the distribution of the field is the same at all phases, and the phase is completely undefined.
 
@@ -96,7 +102,9 @@ $$
 g^{(2)} = \frac{\langle\hat n_c\hat n_d\rangle}{\langle\hat n_c\rangle\langle\hat n_d\rangle} = \frac{\langle a^\dagger a^\dagger aa\rangle}{\langle a^\dagger a\rangle^2} = \frac{n(n-1)}{n^2} = 1 - \frac1n \qquad (n \ge 1) .
 $$
 
-It is less than 1 for every number state, which no classical wave allows. The clearest case is $n = 1$: $g^{(2)} = 0$. One photon makes one detector click or the other, never both. The result needs no assumption on the efficiency of the detectors, because losses reduce numerator and denominator by the same factor. The first observation of light with $g^{(2)} < 1$ was made in 1977 by Kimble, Dagenais and Mandel, with the fluorescence of sodium atoms.
+It is less than 1 for every number state, which no classical wave allows. The clearest case is $n = 1$: $g^{(2)} = 0$. One photon makes one detector click or the other, never both. The result needs no assumption on the efficiency of the detectors, because losses reduce numerator and denominator by the same factor.
+
+A related sign of non-classical light is **antibunching**: coincidences are rarer at zero delay than at longer delays, which a steady classical source does not allow either. Kimble, Dagenais and Mandel first observed it, in work published in 1977, with the fluorescence of sodium atoms. An atom that has just emitted a photon must be excited again before it can emit another.
 
 ## Fragile states
 

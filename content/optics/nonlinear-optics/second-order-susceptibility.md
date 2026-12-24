@@ -129,7 +129,7 @@ $$
 \chi^{(2)} = \frac{ma\varepsilon_0^2}{N^2e^3}\,\left[\chi^{(1)}(\omega)\right]^2\chi^{(1)}(2\omega) .
 $$
 
-It is found empirically that the coefficient in front varies much less from one crystal to another than $\chi^{(2)}$ itself. Hence a practical guide: crystals with a high refractive index tend to be strongly nonlinear.
+It is found empirically that the coefficient in front varies much less from one crystal to another than $\chi^{(2)}$ itself. Hence a practical guide: among crystals without inversion symmetry, those with a high refractive index tend to be the more strongly nonlinear.
 
 ## Directions matter
 

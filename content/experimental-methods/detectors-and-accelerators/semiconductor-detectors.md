@@ -62,7 +62,7 @@ $$
 V_d = \frac{eN_D d^2}{2\varepsilon}.
 $$
 
-**Example: silicon.** For $N_D = 10^{12}\unit{cm^{-3}}$ and $d = 300\unit{\mu m}$, $V_d = 70\unit{V}$. At $30\unit{V}$ only $197\unit{\mu m}$ would be depleted. At $100\unit{V}$ the mean field is $V/d = 3.3\unit{kV/cm}$. With mobilities (drift speed per unit field) of $1350\unit{cm^2/(V\,s)}$ for electrons and $450\unit{cm^2/(V\,s)}$ for holes, crossing the plate at the mean field takes $7\unit{ns}$ and $20\unit{ns}$: this is a fast detector.
+**Example: silicon.** For $N_D = 10^{12}\unit{cm^{-3}}$ and $d = 300\unit{\mu m}$, $V_d = 70\unit{V}$. At $30\unit{V}$ only $197\unit{\mu m}$ would be depleted. At $100\unit{V}$ the mean field is $V/d = 3.3\unit{kV/cm}$. With mobilities (drift speed per unit field) of $1350\unit{cm^2/(V\,s)}$ for electrons and $450\unit{cm^2/(V\,s)}$ for holes, crossing the plate at the mean field takes about $7\unit{ns}$ and $20\unit{ns}$. The true times are somewhat longer, because at such fields the drift speed no longer grows in proportion to the field, but this is a fast detector.
 
 **Example: germanium.** To absorb gamma rays one needs centimetres, not micrometres. With the same doping, $1\unit{cm}$ of silicon would need $77\unit{kV}$. The way out is purity. Germanium can be refined until only about $10^{10}$ electrically active impurities per $\mathrm{cm^3}$ remain, fewer than one per $10^{12}$ atoms, and then $V_d = 565\unit{V}$ for $1\unit{cm}$. This is **high-purity germanium** (HPGe).
 

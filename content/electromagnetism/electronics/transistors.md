@@ -23,7 +23,7 @@ $$
 I_E = I_C + I_B
 $$
 
-**How it works.** The forward junction injects electrons from the emitter into the base, as in any diode. In an isolated diode they would leave through the base contact. Here the base is so thin that nearly all of them wander across it before they can be lost, and arrive at the second junction. That junction is reverse biased for the mobile charges of its own two sides, but for electrons coming from the p side the step leads downhill. They are swept into the collector.
+**How it works.** The forward junction injects electrons from the emitter into the base, as in any diode. In an isolated diode they would stay on the p side until they recombined with holes. Here the base is so thin that nearly all of them wander across it before that can happen, and arrive at the second junction. That junction is reverse biased for the mobile charges of its own two sides, but for electrons coming from the p side the step leads downhill. They are swept into the collector.
 
 **The collector current.** Let the base have thickness $w$ (m) and area $A$ ($\mathrm{m^2}$), and let $n(x)$ be the number density of injected electrons in it. At the emitter side, $x = 0$, a forward voltage multiplies the small equilibrium density $n_0$ by the Boltzmann factor $e^{V_{BE}/V_T}$, where $V_T = k_BT/e = 25.9\unit{mV}$ at $300\unit K$. At the collector side they are carried away at once, so $n(w)\approx0$. If few are lost on the way, the current is the same at each $x$. It is due to diffusion, which is proportional to the slope of $n$, so the slope is constant and
 
@@ -121,7 +121,7 @@ $$
 I_D = \tfrac12k(V_{GS} - V_\text{th})^2
 $$
 
-For $\mu_n = 0.050\unit{m^2/(V\,s)}$, a silicon dioxide layer $10\unit{nm}$ thick (relative permittivity $3.9$, so $C_\text{ox} = 3.45\times10^{-3}\unit{F/m^2}$) and $W/\ell = 10$, $k = 1.73\unit{mA/V^2}$. With $V_\text{th} = 0.7\unit V$ and $V_{GS} = 2.0\unit V$ the saturation current is $1.46\unit{mA}$. For small $V_{DS}$ the device is a resistor of $1/k(V_{GS} - V_\text{th}) = 446\unit\Omega$, controlled by the gate.
+For $\mu_n = 0.050\unit{m^2/(V\,s)}$, a silicon dioxide layer $10\unit{nm}$ thick (relative permittivity $3.9$, so $C_\text{ox} = 3.45\times10^{-3}\unit{F/m^2}$) and $W/\ell = 10$, $k = 1.73\unit{mA/V^2}$. With $V_\text{th} = 0.7\unit V$ and $V_{GS} = 2.0\unit V$ the saturation current is $1.46\unit{mA}$. For small $V_{DS}$ the device is a resistor of $1/[k(V_{GS} - V_\text{th})] = 446\unit\Omega$, controlled by the gate.
 
 Beware of a clash of names. The *saturation* of a MOSFET is the flat part of its curves, used for amplifying, and corresponds to the *active* region of a bipolar transistor.
 
@@ -130,7 +130,7 @@ Beware of a clash of names. The *saturation* of a MOSFET is the flat part of its
 - **Dimensions.** $eADn_0/w$ is in $\mathrm{C\cdot m^2\cdot(m^2/s)\cdot m^{-3}/m = A}$. $k$ is in $\mathrm{(m^2/V\,s)(F/m^2) = A/V^2}$, because $\mathrm{F = A\,s/V}$.
 - **Continuity.** At $V_{DS} = V_{GS} - V_\text{th}$ the two MOSFET formulas agree, and $\dd I_D/\dd V_{DS} = 0$ there.
 - **Thick base.** For $w\to\infty$ the diffusion current goes to zero: two separate diodes back to back are not a transistor.
-- **Energy.** The signal power at the output is taken from the supply. The device itself always absorbs power.
+- **Energy.** The signal power at the output is taken from the supply. The transistor itself, on average, only absorbs power.
 
 ## Common mistakes and limits
 

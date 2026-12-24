@@ -47,7 +47,7 @@ $$
 t_\text{relax}\approx\frac{N}{8\ln N}\,\frac{R}{v} .
 $$
 
-**Numbers.** For a galaxy with $N = 10^{11}$ stars of one solar mass within $10\unit{kpc}$, $v = 210\unit{km/s}$, the crossing time is $4.7\times10^7$ years and $t_\text{relax}\approx2\times10^{16}$ years, a million times the age of the universe. A globular cluster with $10^5$ stars of $0.5\,M_\odot$ within $5\unit{pc}$ has $v = 6.6\unit{km/s}$, crosses in $7\times10^5$ years, and relaxes in under a billion. Clusters are shaped by encounters. Galaxies are **collisionless**. The more particles share the mass, the smoother the field: this is why dark matter made of light particles is collisionless too.
+**Numbers.** For a galaxy with $N = 10^{11}$ stars of one solar mass within $10\unit{kpc}$, $v = 210\unit{km/s}$, the crossing time is $4.7\times10^7$ years and $t_\text{relax}\approx2\times10^{16}$ years, a million times the age of the universe. A globular cluster with $10^5$ stars of $0.5\,M_\odot$ within $5\unit{pc}$ has $v = 6.6\unit{km/s}$, crosses in $7\times10^5$ years, and relaxes in under a billion. Clusters are shaped by encounters. Galaxies are **collisionless**. The more particles share the mass, the smoother the field: this is why dark matter made of light particles, if they interact only through gravity, is collisionless too.
 
 ## The collisionless Boltzmann equation
 
@@ -101,7 +101,7 @@ Relative to the guiding centre the star traces a small ellipse, the **epicycle**
 
 ![Left: computed orbit of a star in a galaxy with a flat rotation curve of 220 km/s, during four radial oscillations; it is a rosette that does not close. Right: one oscillation of the same orbit, seen by an observer who turns with the star's mean rotation. The computed path (solid) is close to the epicycle ellipse (dashed), although the excursion is as large as 1 kpc in 8](../../../figures/astrophysics/galaxies/star-orbit-epicycle.svg)
 
-**Limiting cases.** Around a point mass $\Omega\propto R^{-3/2}$, so $R\,\dd\Omega/\dd R = -\tfrac32\Omega$ and $\kappa = \Omega$: one oscillation per turn, a closed Kepler ellipse. In a uniform sphere $\Omega$ is constant and $\kappa = 2\Omega$, an ellipse with its centre at the galaxy's centre. A flat rotation curve lies between: $\Omega\propto1/R$ and $\kappa = \sqrt2\,\Omega$. Since $\sqrt2$ is irrational, the orbit never closes.
+**Limiting cases.** Around a point mass $\Omega\propto R^{-3/2}$, so $R\,\dd\Omega/\dd R = -\tfrac32\Omega$ and $\kappa = \Omega$: one oscillation per turn, a closed Kepler ellipse. In a uniform sphere $\Omega$ is constant and $\kappa = 2\Omega$, an ellipse with its centre at the galaxy's centre. A flat rotation curve lies between: $\Omega\propto1/R$ and $\kappa = \sqrt2\,\Omega$. Since $\sqrt2$ is irrational, a nearly circular orbit does not close.
 
 **Example: the Sun's neighbourhood.** The Oort constants defined for the [Milky Way](milky-way.md) satisfy $\Omega = A-B$ and $R\,\dd\Omega/\dd R = -2A$, so $\kappa^2 = 4\Omega(\Omega-A) = -4B(A-B)$. With $A = 15.3$ and $B = -11.9\unit{km\,s^{-1}\,kpc^{-1}}$,
 

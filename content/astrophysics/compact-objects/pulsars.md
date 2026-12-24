@@ -28,7 +28,7 @@ $$
 \bar\rho\ \ge\ \frac{3\pi}{GP^2} .
 $$
 
-(The estimate is Newtonian and ignores flattening.) A period alone gives a minimum mean density $\bar\rho$. For $P = 1.337\unit s$ it is $7.9\times10^{10}\unit{kg/m^3}$, possible for a very dense white dwarf. But the pulsar in the Crab Nebula, found in 1968, has $P = 33\unit{ms}$ and requires $1.3\times10^{14}\unit{kg/m^3}$, far denser than any stable white dwarf can be. Vibrations of a neutron star would be too fast, a few milliseconds or less. Vibrations and orbits have a second fault: an orbit that loses energy gets *faster*, while pulsars were seen to slow down. A rotating neutron star, the model proposed by Franco Pacini and Thomas Gold, fits everything.
+(The estimate is Newtonian and ignores flattening.) A period alone gives a minimum mean density $\bar\rho$. For $P = 1.337\unit s$ it is $7.9\times10^{10}\unit{kg/m^3}$, possible for a very dense white dwarf. But the pulsar in the Crab Nebula, found in 1968, has $P = 33\unit{ms}$ and requires $1.3\times10^{14}\unit{kg/m^3}$, denser than any stable white dwarf can be. Vibrations of a neutron star would be too fast, with periods of a few milliseconds or less. The orbit of two bodies fails too: as it loses energy its period gets *shorter*, while pulsars were seen to slow down. A rotating neutron star, the model proposed by Franco Pacini and Thomas Gold, fits everything.
 
 ## Losing energy: the magnetic dipole model
 

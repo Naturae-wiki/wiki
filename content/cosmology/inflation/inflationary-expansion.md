@@ -99,7 +99,7 @@ $$
 e^N\ge\frac{a_fH}{a_0H_0}.
 $$
 
-To evaluate the right-hand side, assume that reheating is instantaneous, to a temperature $T_R$, and that the universe has since expanded with $a\propto1/T$. This ignores the changes in the number of particle species. In the radiation era $H=H_0\sqrt{\Omega_r}\,(a_0/a)^2$, with $\Omega_r\approx9.1\times10^{-5}$ the present fraction of the critical density in radiation, including neutrinos treated as massless. So
+To evaluate the right-hand side, assume that reheating is instantaneous, to a temperature $T_R$, and that the universe has since expanded with $a\propto1/T$. This ignores the changes in the number of particle species. In the radiation era $H=H_0\sqrt{\Omega_r}\,(a_0/a)^2$, with $\Omega_r\approx8.5\times10^{-5}$ the present fraction of the critical density in radiation, including neutrinos treated as massless (for $H_0=70\unit{km\,s^{-1}\,Mpc^{-1}}$, as on the page on the *Friedmann equations*). So
 
 $$
 \frac{a_fH}{a_0H_0}=\sqrt{\Omega_r}\,\frac{a_0}{a_f}=\sqrt{\Omega_r}\,\frac{T_R}{T_0}.
@@ -108,13 +108,13 @@ $$
 **Example.** Suppose $k_BT_R=10^{15}\unit{GeV}$, so $T_R=1.16\times10^{28}\unit{K}$. With $T_0=2.725\unit{K}$,
 
 $$
-e^N\ge\sqrt{9.1\times10^{-5}}\times\frac{1.16\times10^{28}}{2.725}\approx4.1\times10^{25},
+e^N\ge\sqrt{8.5\times10^{-5}}\times\frac{1.16\times10^{28}}{2.725}\approx3.9\times10^{25},
 \qquad N\ge59 .
 $$
 
 Including the $106.75$ effective species of the Standard Model raises this to $59.6$. Lowering the temperature by a factor of ten lowers $N$ by $\ln10=2.3$: at $10^{13}\unit{GeV}$ about $54$ are enough. This is the origin of the familiar "sixty e-folds". The true distance to the edge of the visible universe is about three times $c/H_0$, which adds roughly one more. The energy at which inflation took place is not known, so neither is the exact number.
 
-**How long does it take?** With those $106.75$ species, the density at $10^{15}\unit{GeV}$ gives $H\approx2.1\times10^{36}\unit{s^{-1}}$. Sixty e-folds last $60/H\approx3\times10^{-35}\unit{s}$. The Hubble radius $c/H\approx1.4\times10^{-28}\unit{m}$ hardly changes in that time, while a region that starts with this size grows to $1.4\times10^{-28}\times e^{60}\approx1.6\times10^{-2}\unit{m}$, a couple of centimetres. The subsequent expansion by $a_0/a_f\approx1.3\times10^{28}$ carries it to about $2\times10^{26}\unit{m}$, larger than today's Hubble radius $c/H_0\approx1.4\times10^{26}\unit{m}$.
+**How long does it take?** With those $106.75$ species, the density at $10^{15}\unit{GeV}$ gives $H\approx2.1\times10^{36}\unit{s^{-1}}$. Sixty e-folds last $60/H\approx3\times10^{-35}\unit{s}$. The Hubble radius $c/H\approx1.4\times10^{-28}\unit{m}$ hardly changes in that time, while a region that starts with this size grows to $1.4\times10^{-28}\times e^{60}\approx1.6\times10^{-2}\unit{m}$, a couple of centimetres. The subsequent expansion by $a_0/a_f\approx1.3\times10^{28}$ carries it to about $2\times10^{26}\unit{m}$, larger than today's Hubble radius $c/H_0\approx1.3\times10^{26}\unit{m}$.
 
 ## Checks
 

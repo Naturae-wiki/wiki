@@ -27,14 +27,14 @@ $$
 where $\vec v$ is the velocity and $p$ the pressure, with the hydrostatic part removed. At solid surfaces the no-slip condition holds. The density has disappeared. Three properties follow from the form of the equations.
 
 - **Linearity.** Solutions can be added. If the velocity of the walls is doubled, all velocities and all stresses double. So the drag on a body is proportional to its speed.
-- **Reversibility.** If $(\vec v, p)$ is a solution, so is $(-\vec v, -p)$. Move the walls back along the same path, and every parcel of fluid returns to where it began, however slowly or quickly this is done. A swimmer whose stroke looks the same when played backwards gets nowhere.
+- **Reversibility.** If $(\vec v, p)$ is a solution, so is $(-\vec v, -p)$. Move the walls back along the same path, and every parcel of fluid returns to where it began, however slowly or quickly this is done, as long as inertia stays negligible. A swimmer whose stroke looks the same when played backwards gets nowhere.
 - **Harmonic pressure.** The divergence of the first equation gives $\nabla^2p = \eta\nabla^2(\nabla\cdot\vec v) = 0$.
 
 ## Flow past a sphere
 
 A solid sphere of radius $a$ is held at rest in an unbounded fluid that far away moves with uniform velocity $U$. Use spherical coordinates centred on it, with $\theta$ measured from the direction of the stream. By symmetry $\vec v$ has only the components $v_r$ and $v_\theta$.
 
-**The pressure.** It must obey Laplace's equation, be proportional to $U$, and change sign when the stream is reversed. The simplest solution of this kind that dies away at infinity is
+**The pressure.** It must obey Laplace's equation, and by linearity its departure from the value $p_\infty$ far away must be proportional to $U$ and change sign when the stream is reversed. The simplest solution of this kind that dies away at infinity is
 
 $$
 p = p_\infty + A\,\frac{\cos\theta}{r^2},
@@ -123,7 +123,7 @@ $$
 
 ## Common mistakes and limits
 
-- **Using Stokes' law for large bodies.** Including the first effects of inertia multiplies the drag by about $1 + \tfrac{3}{16}\mathrm{Re}$, with $\mathrm{Re}$ based on the diameter: $2$ per cent at $\mathrm{Re} = 0.1$, about $19$ per cent at $1$. For a water drop in air $\mathrm{Re}$ is already $0.1$ at a radius of $18\unit{\mu m}$. A raindrop is far outside the range.
+- **Using Stokes' law for large bodies.** Including the first effects of inertia multiplies the drag by about $1 + \tfrac{3}{16}\mathrm{Re}$, with $\mathrm{Re}$ based on the diameter. That is $2$ per cent more at $\mathrm{Re} = 0.1$. At $\mathrm{Re} = 1$ the excess is already well over $10$ per cent, and the correction itself is no longer accurate. For a water drop in air $\mathrm{Re}$ is already $0.1$ at a radius of $18\unit{\mu m}$. A raindrop is far outside the range.
 - **Thinking that a streamlined shape helps.** Here a long tail adds surface and friction. What counts most is size.
 - **Neglecting walls and neighbours.** Because the disturbance reaches so far, a vessel ten times wider than the sphere still slows it noticeably. In a dense suspension the grains hinder each other.
 - **Expecting the theory to hold at any distance.** At a distance of about $a/\mathrm{Re}$ the neglected inertial term becomes as large as the viscous one, however small $\mathrm{Re}$ is. For a sphere the damage is slight. For an infinitely long cylinder across a stream it is fatal: the Stokes equations then have no steady solution that matches a uniform stream, which is *Stokes' paradox*.

@@ -112,7 +112,7 @@ $$
 
 Differentiating confirms the solution. Acting on the vacuum, $a(0)|0\rangle = 0$, and so $a(t)|0\rangle = \alpha(t)|0\rangle$. The state at time $t$ is an eigenstate of $a$ with the eigenvalue $\alpha(t)$, a coherent state, and $\alpha(t)$ is just the amplitude of a classical oscillator under the same force.
 
-The operator that produces it from the vacuum is the **displacement operator**, $|\alpha\rangle = D(\alpha)|0\rangle$ up to a phase, with
+Apart from a phase factor, the evolution from the vacuum is the action of the **displacement operator**: $|\alpha\rangle = D(\alpha)|0\rangle$, with
 
 $$
 D(\alpha) = e^{\alpha a^\dagger - \alpha^*a}, \qquad D^\dagger(\alpha)\,a\,D(\alpha) = a + \alpha .

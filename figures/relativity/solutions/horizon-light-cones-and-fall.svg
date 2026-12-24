@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 360" width="680" height="360" font-family="DejaVu Sans, Verdana, sans-serif" font-size="13" fill="#2b2724">
+<path d="M45 300H367" stroke="#2b2724"/>
+<path d="M45 300V32" stroke="#2b2724" stroke-width="4" stroke-dasharray="7 3"/>
+<path d="M137 300V32" stroke="#2b2724" stroke-width="2.2"/>
+<polyline points="130.6,300.0 130.5,299.4 130.5,297.5 130.4,294.5 130.2,290.4 130.0,285.2 129.8,279.0 129.5,272.0 129.1,264.3 128.7,256.0 128.3,247.1 127.8,237.9 127.3,228.3 126.8,218.5 126.2,208.5 125.5,198.4 124.8,188.2 124.1,178.1 123.3,168.0 122.4,158.0 121.6,148.2 120.6,138.4 119.7,128.8 118.7,119.4 117.6,110.1 116.5,101.0 115.4,92.2 114.2,83.5 112.9,75.0 111.6,66.8 110.3,58.7 108.9,50.9 107.5,43.2 106.1,35.8" fill="none" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="7 4"/>
+<polyline points="143.4,300.0 143.5,298.2 143.7,292.8 144.0,284.1 144.4,272.6 145.0,258.7 145.7,242.9 146.5,225.8 147.4,207.6 148.5,188.8 149.6,169.6 151.0,150.2 152.4,130.8 153.9,111.6 155.6,92.6 157.4,73.8 159.3,55.3 161.4,37.1" fill="none" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="7 4"/>
+<polyline points="173.8,300.0 173.9,299.7 174.0,298.7 174.3,297.1 174.7,294.9 175.1,292.1 175.7,288.7 176.4,284.7 177.2,280.1 178.1,275.1 179.2,269.6 180.3,263.6 181.5,257.2 182.9,250.4 184.3,243.2 185.9,235.7 187.5,227.9 189.3,219.8 191.2,211.4 193.2,202.8 195.3,194.0 197.5,185.0 199.8,175.8 202.2,166.4 204.7,156.9 207.3,147.3 210.1,137.5 212.9,127.6 215.9,117.7 218.9,107.6 222.1,97.4 225.4,87.2 228.8,76.9 232.2,66.6 235.8,56.2 239.5,45.7 243.4,35.2" fill="none" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="7 4"/>
+<path d="M63.7 222.1L91.0 249.4L78.8 212.7z" fill="#2F5D7C" fill-opacity="0.25" stroke="#2F5D7C" stroke-width="1.6"/>
+<path d="M109.7 157.7L137.0 185.0L137.0 146.4z" fill="#2F5D7C" fill-opacity="0.25" stroke="#2F5D7C" stroke-width="1.6"/>
+<path d="M178.7 261.6L206.0 289.0L216.2 251.7z" fill="#2F5D7C" fill-opacity="0.25" stroke="#2F5D7C" stroke-width="1.6"/>
+<path d="M266.1 245.1L293.4 272.4L309.5 237.3z" fill="#2F5D7C" fill-opacity="0.25" stroke="#2F5D7C" stroke-width="1.6"/>
+<path d="M266.1 97.9L293.4 125.2L309.5 90.1z" fill="#2F5D7C" fill-opacity="0.25" stroke="#2F5D7C" stroke-width="1.6"/>
+<text x="137" y="319" text-anchor="middle">1</text>
+<text x="229" y="319" text-anchor="middle">2</text>
+<text x="321" y="319" text-anchor="middle">3</text>
+<text x="45" y="319" text-anchor="middle">0</text>
+<text x="206" y="343" text-anchor="middle"><tspan font-style="italic">r</tspan>/<tspan font-style="italic">r</tspan><tspan font-size="10" dy="3">s</tspan></text>
+<text x="137" y="22" text-anchor="middle">horizon</text><text x="33" y="22">singularity</text>
+<text transform="translate(28 190) rotate(-90)"><tspan font-style="italic">ct</tspan>*/<tspan font-style="italic">r</tspan><tspan font-size="10" dy="3">s</tspan></text>
+<path d="M440.0 300H655.0M440.0 300V45" stroke="#2b2724" fill="none"/>
+<path d="M440.0 249.0H655.0" stroke="#2b2724" stroke-dasharray="3 4"/>
+<polyline points="440.0,45.0 443.7,51.4 447.4,57.8 451.1,64.1 454.6,70.5 458.2,76.9 461.7,83.2 465.1,89.6 468.5,96.0 471.8,102.4 475.1,108.8 478.3,115.1 481.5,121.5 484.6,127.9 487.7,134.2 490.7,140.6 493.6,147.0 496.5,153.4 499.3,159.8 502.1,166.1 504.7,172.5 507.4,178.9 509.9,185.2 512.4,191.6 514.8,198.0 517.2,204.4 519.4,210.8 521.6,217.1 523.7,223.5 525.7,229.9 527.6,236.2 529.5,242.6 531.2,249.0 532.8,255.4 534.3,261.8 535.7,268.1 537.0,274.5 538.1,280.9 539.0,287.2 539.8,293.6 540.2,300.0" fill="none" stroke="#8C3B2E" stroke-width="2"/>
+<polyline points="440.0,45.0 463.2,76.9 482.2,103.8 497.9,126.6 511.0,145.7 522.1,161.9 531.5,175.5 539.7,187.0 546.7,196.7 552.9,204.9 558.4,211.8 563.3,217.6 567.8,222.5 571.9,226.7 575.7,230.2 579.3,233.1 582.6,235.6 585.8,237.7 588.8,239.5 591.7,241.0 594.5,242.2 597.2,243.3 599.9,244.2 602.5,244.9 605.0,245.6 607.5,246.1 610.0,246.6 612.4,246.9 614.8,247.3 617.2,247.5 619.6,247.8 622.0,248.0 624.3,248.1 626.7,248.3 629.0,248.4 631.3,248.5 633.6,248.6 635.9,248.6 638.3,248.7 640.6,248.7 642.9,248.8 645.2,248.8 647.5,248.8 649.8,248.9 652.1,248.9 654.3,248.9" fill="none" stroke="#2F5D7C" stroke-width="2" stroke-dasharray="8 4"/>
+<text x="432" y="305" text-anchor="end">0</text>
+<text x="432" y="254" text-anchor="end">1</text>
+<text x="432" y="203" text-anchor="end">2</text>
+<text x="432" y="152" text-anchor="end">3</text>
+<text x="432" y="101" text-anchor="end">4</text>
+<text x="432" y="50" text-anchor="end">5</text>
+<path d="M440.0 300v4" stroke="#2b2724"/><text x="440" y="319" text-anchor="middle">0</text>
+<path d="M507.2 300v4" stroke="#2b2724"/><text x="507" y="319" text-anchor="middle">5</text>
+<path d="M574.4 300v4" stroke="#2b2724"/><text x="574" y="319" text-anchor="middle">10</text>
+<path d="M641.6 300v4" stroke="#2b2724"/><text x="642" y="319" text-anchor="middle">15</text>
+<text x="432" y="22"><tspan font-style="italic">r</tspan>/<tspan font-style="italic">r</tspan><tspan font-size="10" dy="3">s</tspan></text>
+<text x="487" y="343">time, in units of <tspan font-style="italic">r</tspan><tspan font-size="10" dy="3">s</tspan><tspan dy="-3">/</tspan><tspan font-style="italic">c</tspan></text>
+<text x="486" y="284" text-anchor="middle" fill="#8C3B2E">own time τ</text>
+<text x="542" y="183" fill="#2F5D7C">distant time <tspan font-style="italic">t</tspan></text>
+<text x="655" y="267" text-anchor="end">horizon</text>
+</svg>

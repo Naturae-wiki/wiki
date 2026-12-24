@@ -55,7 +55,7 @@ This is the central result. **Every mass has a highest temperature it can reach 
 
 **Example: the smallest star.** For gas of solar composition, $\mu = 0.61$ and $\mu_e = 1.17$, so $K = 7.7\times10^6$ in SI units. With $M = 0.08\,M_\odot = 1.59\times10^{29}\unit{kg}$ the formula gives $T_\text{max} = 2.1\times10^6\unit K$. Sustained hydrogen burning in small stars needs about 3 million kelvins, which the formula reaches at $0.105\,M_\odot$. Detailed models give roughly $0.08\,M_\odot$. Lighter objects are **brown dwarfs**, which glow for a while and fade.
 
-**Example: lighting helium.** For pure helium, $\mu = 4/3$ and $\mu_e = 2$, a temperature of $10^8\unit K$ requires a mass of $0.40\,M_\odot$. This is why a star of less than about half the Sun's mass never burns helium.
+**Example: lighting helium.** For pure helium, $\mu = 4/3$ and $\mu_e = 2$, a temperature of $10^8\unit K$ requires a mass of $0.42\,M_\odot$ (the curves in the figure, which use the relativistic formula for the electron pressure, give $0.40$). This is why a star of less than about half the Sun's mass never burns helium.
 
 **Checks.** The product $c_1GM^{2/3}\rho^{1/3}$ has the units of $GM/R$, energy per unit mass, like $k_BT/m_\text u$. If $\hbar\to0$, then $K\to0$ and $T_\text{max}\to\infty$: without quantum mechanics every ball of gas would ignite everything. At $T = 0$ the balance gives $\rho\propto M^2$, hence $R\propto M^{-1/3}$, the white dwarf relation. When the electrons become relativistic their pressure grows only as $\rho^{4/3}$, no faster than the pressure needed. Above the Chandrasekhar mass, $1.4\,M_\odot$, there is then no maximum at all, and such a core can go on heating to the last fuel.
 
@@ -110,7 +110,7 @@ The boundaries are approximate and depend on composition, rotation and mass loss
 - **"The Sun will explode."** It is far too light for core collapse.
 - **Planetary nebulae have nothing to do with planets.** The name comes from their look in small telescopes.
 - **Limits of the maximum-temperature argument.** It adds two pressures that in reality merge smoothly, keeps the composition uniform and the mass fixed, and ignores shells. It gives thresholds to within some tens of percent, not evolutionary tracks.
-- **Single stars only.** Many stars have close companions. Transfer of mass changes the story, and a white dwarf made to ignite its carbon explodes completely, as a *type Ia supernova*.
+- **Single stars only.** Many stars have close companions. Transfer of mass changes the story, and a white dwarf made to ignite its carbon can explode completely, as a *type Ia supernova*.
 
 The evidence is in star clusters. Their stars share an age and differ in mass, and the point where the main sequence ends moves down with age exactly as these lifetimes require.
 

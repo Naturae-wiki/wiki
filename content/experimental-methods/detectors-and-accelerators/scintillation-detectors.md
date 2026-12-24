@@ -80,13 +80,13 @@ For the example this gives $2.355\sqrt{1.33/5031} = 3.8\%$. Real NaI(Tl) detecto
 
 ![Top: signal chain of a scintillation counter. A gamma ray frees a fast electron, the scintillator emits light in all directions, the photocathode turns some of it into electrons and the dynodes multiply them. Bottom: computed spectra of the energy deposited by 662 keV gamma rays. In the crystal (solid) a peak at the full energy stands above the Compton continuum, which ends near 478 keV; in plastic (dashed) only the continuum remains. The share of events in the peak, 40 per cent, is illustrative.](../../../figures/experimental-methods/detectors-and-accelerators/scintillator-photomultiplier-spectrum.svg)
 
-A monochromatic gamma source does not give a single line. If the photon is absorbed by the photoelectric effect, all its energy stays in the crystal and the event falls in the **full-energy peak**. If it scatters off an electron and the scattered photon escapes, only the electron's energy is recorded. In Compton scattering through an angle $\theta$ a photon of energy $E$ keeps the energy $E' = E/[1 + (E/m_ec^2)(1-\cos\theta)]$, where $m_ec^2 = 511\unit{keV}$. The electron takes the most for $\theta = 180°$:
+A monochromatic gamma source does not give a single line. If the photon is absorbed by the photoelectric effect, at once or after scattering inside the crystal, all its energy stays there and the event falls in the **full-energy peak**. If it scatters once off an electron and the scattered photon escapes, only the electron's energy is recorded. In Compton scattering through an angle $\theta$ a photon of energy $E$ keeps the energy $E' = E/[1 + (E/m_ec^2)(1-\cos\theta)]$, where $m_ec^2 = 511\unit{keV}$. The electron takes the most for $\theta = 180°$:
 
 $$
 T_\text{max} = E - \frac{E}{1 + 2E/m_ec^2} = E\,\frac{2E/m_ec^2}{1 + 2E/m_ec^2}.
 $$
 
-For $E = 662\unit{keV}$, $2E/m_ec^2 = 2.59$ and $T_\text{max} = 478\unit{keV}$. This is the **Compton edge**, where the continuum ends. The photoelectric cross section grows steeply with atomic number, so crystals containing iodine ($Z = 53$) or bismuth ($Z = 83$) show a strong full-energy peak. Plastic, made of carbon and hydrogen, shows practically none, and is used for timing and counting rather than for identifying gamma lines.
+For $E = 662\unit{keV}$, $2E/m_ec^2 = 2.59$ and $T_\text{max} = 478\unit{keV}$. This is the **Compton edge**, where the continuum from single scattering ends. (In a real crystal a few photons scatter twice or more before escaping, and partly fill the gap between the edge and the peak.) The photoelectric cross section grows steeply with atomic number, so crystals containing iodine ($Z = 53$) or bismuth ($Z = 83$) show a strong full-energy peak. Plastic, made of carbon and hydrogen, shows practically none, and is used for timing and counting rather than for identifying gamma lines.
 
 ## Timing and quenching
 
@@ -109,7 +109,7 @@ where $S$ is the light yield without quenching and only the product $kB$ is meas
 
 ## Common mistakes
 
-- **Taking every count at 662 keV in a spectrum as "the" signal.** Most of the events may lie in the continuum; they come from the same gamma rays.
+- **Taking the continuum for a separate radiation.** Most of the events may lie below the peak, yet they come from the same $662\unit{keV}$ gamma rays.
 - **Improving resolution by raising the gain.** The gain enlarges signal and fluctuations together. Only more photoelectrons help.
 - **Using the electron calibration for heavy particles.** Quenching makes a $5\unit{MeV}$ alpha particle look like an electron of far lower energy.
 - **Ignoring the high voltage.** $G=\delta^k$ amplifies small changes: with $k = 10$, a $1\%$ rise in $\delta$ raises the gain by about $10\%$.

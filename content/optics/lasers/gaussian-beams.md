@@ -29,7 +29,7 @@ $$
 - $w(z)$, in metres, is the **beam radius**: the distance from the axis at which the amplitude is $1/e$ and the intensity $1/e^2 = 13.5\%$ of the value on the axis. Its minimum $w_0$ is the **waist radius**.
 - $z_R$ is the **Rayleigh range**, the distance from the waist at which the radius has grown by $\sqrt2$ and the area has doubled.
 - $R(z)$ is the radius of curvature of the wavefronts, positive when they diverge towards $+z$.
-- $\zeta(z)$ is the **Gouy phase**, a slow phase lag relative to a plane wave.
+- $\zeta(z)$ is the **Gouy phase**. Along the axis the phase grows a little less than the $kz$ of a plane wave, so near the waist the crests are slightly more than $\lambda$ apart.
 
 This is an approximate solution of the wave equation, valid if the beam is much wider than the wavelength, $w_0 \gg \lambda/\pi$, and if polarization effects are neglected.
 
@@ -139,7 +139,13 @@ $$
 
 which is real if $L < R_2$, as expected.
 
-**Frequencies.** The phase on the axis from one mirror to the other must be a multiple of $\pi$: $kL - \arctan(L/z_R) = q\pi$, with $q$ now an integer. The Gouy phase shifts the frequencies of the simple formula $qc/2L$. There is also a family of wider modes, the **Hermite-Gaussian** ones, in which the Gaussian is multiplied by [Hermite polynomials](../../differential-equations/special-functions/hermite-polynomials.md) of orders $m$ and $n$ in $x$ and $y$. Their Gouy phase is $(m+n+1)\zeta$, so each has its own frequencies.
+**Frequencies.** The phase on the axis from one mirror to the other must be a multiple of $\pi$: $kL - \arctan(L/z_R) = j\pi$, with $j$ an integer (the letter $q$ is taken here). In a cavity with refractive index 1, $k = 2\pi\nu/c$ gives
+
+$$
+\nu_j = \frac{c}{2L}\left[j + \frac1\pi\arctan\frac{L}{z_R}\right] .
+$$
+
+The Gouy phase shifts all the frequencies of the simple formula $jc/2L$ by the same amount and leaves their spacing unchanged. There is also a family of wider modes, the **Hermite-Gaussian** ones, in which the Gaussian is multiplied by [Hermite polynomials](../../differential-equations/special-functions/hermite-polynomials.md) of orders $m$ and $n$ in $x$ and $y$. Their Gouy phase is $(m+n+1)\zeta$, so each has its own frequencies.
 
 ## Worked example: a helium-neon laser
 
@@ -164,7 +170,7 @@ Now let the beam leave through the flat mirror, assumed not to act as a lens, an
 
 - **Taking $w$ as a diameter**, or as the width at half maximum. The diameter at half maximum is $\sqrt{2\ln2}\,w = 1.18\,w$.
 - **Thinking of $w$ as an edge.** An aperture of radius $w$ cuts $13.5\%$ of the power and adds diffraction rings.
-- **Placing the waist at the focal point in every case.** It is so only for $z_R \gg f$.
+- **Placing the new waist at the focal point in every case.** With the old waist on the lens, it is so only for $z_R \gg f$. In general the position depends on where the old waist is.
 - **Mixing sign conventions.** With $e^{+i\omega t}$, many books write $q = z + iz_R$ and $1/q = 1/R - i\lambda/(\pi w^2)$. Physical results are the same.
 - **Using the formulas for very tight focusing.** When $w_0$ approaches $\lambda$, $\theta$ is no longer small and the paraxial equation fails.
 

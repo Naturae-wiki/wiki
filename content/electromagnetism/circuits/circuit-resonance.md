@@ -180,4 +180,4 @@ Maxwell showed in 1868 that the response of such a circuit to alternating curren
 
 ## Connections
 
-The page examines the dip of $|Z|$ found in [impedance](impedance.md), and joins it to the damped oscillations of the [RLC circuit](rlc-circuits.md): the width of the peak and the rate of decay are the same quantity, $R/L$. Resonant circuits are the basis of band-pass *filters* and of oscillators. The power absorbed at and away from resonance is treated in *power in AC circuits*.
+The page examines the dip of $|Z|$ found in [impedance](impedance.md), and joins it to the damped oscillations of the [RLC circuit](rlc-circuits.md): the width of the peak and the rate at which the stored energy decays are the same quantity, $R/L$. Resonant circuits are the basis of band-pass *filters* and of oscillators. The power absorbed at and away from resonance is treated in *power in AC circuits*.

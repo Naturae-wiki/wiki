@@ -76,7 +76,7 @@ HD 209458 b was the first planet seen in transit, in 1999. Take rounded values: 
 $$
 m = K\left(\frac{P}{2\pi G}\right)^{1/3}M_*^{2/3} = 1.3\times10^{27}\unit{kg} = 0.68\ \text{Jupiter masses}.
 $$
-2. $R_p = \sqrt{0.0146}\times1.16\,R_\odot = 9.8\times10^7\unit m = 1.39$ Jupiter radii.
+2. $R_p = \sqrt{0.0146}\times1.16\,R_\odot = 9.8\times10^7\unit m = 1.36$ Jupiter radii (equatorial, $7.15\times10^7\unit m$).
 3. The density is $m/(\tfrac43\pi R_p^3) = 330\unit{kg/m^3}$, a third of that of water. It is a ball of gas, swollen by the heat of a star only $a = 0.047\unit{AU}$ away.
 
 Neither method alone could tell this. Together they distinguish gas from rock, which is why planets with both measurements matter most for the theory of their formation. During the transit some starlight also filters through the planet's atmosphere, which opens the way to its composition.

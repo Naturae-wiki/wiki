@@ -152,7 +152,7 @@ At $10\unit{GHz}$ the root is $\sqrt{1 - 0.6557^2} = 0.755$. The free wavelength
 - **Dimensions.** $c/2a$ is in $\mathrm{(m/s)/m} = \mathrm{Hz}$; $abE_0^2/\mu_0c$ is in $\mathrm{m^2\,(V/m)^2/\Omega = W}$.
 - **High frequency.** For $f \gg f_{mn}$, $v_\text{ph}, v_\text{g} \to c$ and $\lambda_\text{g} \to \lambda$: the walls hardly matter.
 - **At cutoff.** $k_z = 0$ and $v_\text{g} = 0$. The field oscillates across the tube without moving along it.
-- **Parallel plates.** For $b \to \infty$ only the walls at $x = 0$ and $x = a$ remain, and the TE$_{m0}$ modes keep their cutoffs $mc/2a$.
+- **Parallel plates.** For $b \to \infty$ only the walls at $x = 0$ and $x = a$ remain, and the TE$_{m0}$ modes keep their cutoffs $mc/2a$. The two plates are now separate conductors, so a transverse wave without cutoff also exists, with $\vec E$ pointing from one plate to the other.
 
 ## Common mistakes and limits
 

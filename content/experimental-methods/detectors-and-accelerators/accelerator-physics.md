@@ -81,7 +81,7 @@ $$
 \sin\frac\mu2 = \frac{d}{2f}, \qquad\text{stable if}\quad f > \frac d2 .
 $$
 
-The condition does not change when $f\to-f$, so the same line of magnets focuses in **both** planes. The reason is geometric: particles are farther from the axis in the focusing lenses than in the defocusing ones, so the inward kicks win. This is **strong focusing**, published by Courant, Livingston and Snyder in 1952. The slow oscillations around the ideal orbit are called **betatron oscillations**, and $\mu$ is their phase advance per cell.
+The condition does not change when $f\to-f$, so the same line of magnets focuses in **both** planes. The reason is geometric: particles are farther from the axis in the focusing lenses than in the defocusing ones, so the inward kicks win. This is **strong focusing**, published by Ernest Courant, Stanley Livingston and Hartland Snyder in 1952; Nicholas Christofilos had found it independently a little earlier, without publishing it in a journal. The slow oscillations around the ideal orbit are called **betatron oscillations**, and $\mu$ is their phase advance per cell.
 
 ![Computed horizontal paths of three particles through lenses that alternately focus (F) and defocus (D), 10 m apart. Top: with a focal length of 16.7 m the particles oscillate about the axis and stay close to it. Bottom: with a focal length just below half the spacing each lens over-corrects, the excursions grow from cell to cell and the particles are lost.](../../../figures/experimental-methods/detectors-and-accelerators/alternating-gradient-focusing.svg)
 

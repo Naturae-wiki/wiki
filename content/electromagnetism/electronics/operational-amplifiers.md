@@ -136,7 +136,7 @@ $$
 
 This **comparator** turns a continuous voltage into a yes or no, the first step from analogue to digital. (Components made for the purpose switch faster than ordinary op-amps.)
 
-A noisy input that crosses the reference slowly would make the output flicker. The cure is a little *positive* feedback. Apply the signal to the $-$ input, and connect the $+$ input to a divider that brings back a fraction $b$ of the output. The threshold is then $+bV_\text{sat}$ while the output is high and $-bV_\text{sat}$ while it is low. With $V_\text{sat} = 12\unit V$ and $b = 0.10$, the output goes low when the input rises above $1.2\unit V$, and high again only when it falls below $-1.2\unit V$. Disturbances smaller than the gap of $2.4\unit V$ have no effect. This is a *Schmitt trigger*, and its response is a loop with memory.
+A noisy input that crosses the reference slowly would make the output flicker. The cure is a little *positive* feedback. Apply the signal to the $-$ input, and connect the $+$ input to a divider that brings back a fraction $b$ of the output. The threshold is then $+bV_\text{sat}$ while the output is high and $-bV_\text{sat}$ while it is low. With $V_\text{sat} = 12\unit V$ and $b = 0.10$, the output goes low when the input rises above $1.2\unit V$, and high again only when it falls below $-1.2\unit V$. Once the output has switched, a disturbance smaller than the gap of $2.4\unit V$ can't switch it back. This is a *Schmitt trigger*, and its response is a loop with memory.
 
 ## Checks
 

@@ -147,12 +147,12 @@ $$
 
 If the losses are small, expanding the root to first order gives the attenuation $\alpha = R'/2Z_0 + G'Z_0/2$, in $\mathrm{m^{-1}}$. For the cable above at $100\unit{MHz}$, with copper conductors and the current confined to the skin, $R' = 1.2\unit{\Omega/m}$. The amplitude falls by $1/e$ in $85\unit m$.
 
-In general different frequencies travel at different speeds and fade differently, so pulses spread. Lord Kelvin had described this spreading for submarine telegraph cables in 1855, with a model without inductance. Oliver Heaviside published the full equations in 1885. They contain a remarkable case: if $R'/L' = G'/C'$, then $\gamma = \sqrt{L'C'}\,(R'/L' + i\omega)$. The attenuation and the speed are then the same at all frequencies, and pulses become weaker but keep their shape.
+In general different frequencies travel at different speeds and fade differently, so pulses spread. Lord Kelvin had described this spreading for submarine telegraph cables in 1855, with a model without inductance. Oliver Heaviside added the inductance, and in 1885 published the equations in their modern form. They contain a remarkable case: if $R'/L' = G'/C'$, then $\gamma = \sqrt{L'C'}\,(R'/L' + i\omega)$. The attenuation and the speed are then the same at all frequencies, and pulses become weaker but keep their shape.
 
 ## Checks
 
 - **Dimensions.** $\mathrm{H/F} = \mathrm{(V\,s/A)/(A\,s/V)} = \Omega^2$, so $\sqrt{L'/C'}$ is in ohms; $L'C'$ is in $\mathrm{s^2/m^2}$.
-- **Short line.** For $k\ell \ll 1$, $Z_\text{in} \to Z_L$: ordinary wires.
+- **Short line.** For $k\ell \to 0$, $Z_\text{in} \to Z_L$: ordinary wires. How short is short enough depends on the load. The two terms with $\tan k\ell$ are negligible if $k\ell$ is much smaller than both $|Z_L|/Z_0$ and $Z_0/|Z_L|$.
 - **Matched line.** $Z_L = Z_0$ gives $Z_\text{in} = Z_0$ for any length.
 - **Energy.** With $V = Z_0I$, $\tfrac12L'I^2 = \tfrac12C'V^2$: the two energies are equal, as in a plane wave.
 

@@ -126,7 +126,7 @@ Light also spreads by diffraction. For mirrors of radius $a$ the relevant number
 
 **Threshold of a neodymium laser.** A rod with $\ell = 5.0\unit{cm}$ and $\alpha = 0.5\unit{m^{-1}}$ stands between mirrors with $\mathcal R_1 = 1$ and $\mathcal R_2 = 0.90$. Then $\gamma_\text{th} = 0.5 + \ln(1/0.90)/0.10 = 1.55\unit{m^{-1}}$. With $\sigma = 2.8\times10^{-23}\unit{m^2}$, $\Delta N_\text{th} = 5.5\times10^{22}\unit{m^{-3}}$, only $0.04\%$ of the $1.38\times10^{26}$ ions per cubic metre.
 
-**A cavity with a forbidden range.** Let $R_1 = 0.5\unit{m}$ and $R_2 = 1.0\unit{m}$. At $L = 0.4\unit{m}$, $g_1g_2 = 0.2\times0.6 = 0.12$: stable, with $\varphi = 139^\circ$ per round trip. At $L = 0.75\unit{m}$, $g_1g_2 = -0.5\times0.25 = -0.125$. Then $\mu + 1/\mu = -2.5$ and $\mu = -2$: the height doubles, and changes side, at every round trip. At $L = 1.2\unit{m}$, $g_1g_2 = (-1.4)(-0.2) = 0.28$, stable again. Making a cavity longer can restore it.
+**A cavity with a forbidden range.** Let $R_1 = 0.5\unit{m}$ and $R_2 = 1.0\unit{m}$. At $L = 0.4\unit{m}$, $g_1g_2 = 0.2\times0.6 = 0.12$: stable, with $\varphi = 139^\circ$ per round trip. At $L = 0.75\unit{m}$, $g_1g_2 = -0.5\times0.25 = -0.125$. Then $\mu + 1/\mu = -2.5$, with the roots $\mu = -2$ and $\mu = -\tfrac12$. For almost every ray the first soon dominates: the height changes side and doubles at every round trip. At $L = 1.2\unit{m}$, $g_1g_2 = (-1.4)(-0.2) = 0.28$, stable again. Making a cavity longer can restore it.
 
 ## Checks and limiting cases
 

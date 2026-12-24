@@ -117,7 +117,7 @@ so each step down in magnitude brings about ten times more events. Because the e
 
 - **Confusing magnitude with intensity.** Magnitude describes the source and is one number per earthquake. Intensity describes the shaking and damage at a place, and depends on distance, depth and soil.
 - **Calling the epicentre the source.** It is only the surface projection of the point where rupture began. A great earthquake breaks hundreds of kilometres of fault.
-- **Reading "one unit more" as "a bit more".** It means ten times the amplitude at a fixed long period and about $32$ times the energy.
+- **Reading "one unit more" as "a bit more".** On the scales based on amplitude it means ten times the amplitude of the ground motion, at the period the scale uses and below saturation. In seismic moment, and roughly in energy, it means about $32$ times.
 - **Using Gutenberg-Richter to predict.** It gives average rates, never the date of the next event.
 
 ## Connections

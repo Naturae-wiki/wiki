@@ -95,7 +95,7 @@ $$
 c = c_\text{g} = \sqrt{gh} .
 $$
 
-All long waves travel at the same speed, without dispersion. At a depth of one twentieth of a wavelength the formula is already good to within $1.6$ per cent.
+All long waves travel at the same speed, without dispersion. At a depth of one twentieth of a wavelength the formula already gives $c$ to within $1.6$ per cent, and $c_\text{g}$ to within $5$.
 
 ![Left: orbits of the water under a wave that travels to the right, with the parcels at one instant; amplitudes are exaggerated. In deep water the orbits are circles that shrink quickly with depth. In shallow water they are flat ellipses, and the water slides back and forth along the bottom. Right: phase and group speed against wavelength. For short waves the group is half as fast as the crests; for waves much longer than the depth both approach the same limit](../../../figures/fluid-dynamics/ideal-fluids/gravity-wave-orbits-and-speed.svg)
 

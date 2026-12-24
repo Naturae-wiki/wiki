@@ -19,7 +19,7 @@ reviews: []
 
 Stroke a needle with a magnet and it becomes a magnet itself. Take the magnet away and the needle remembers. Heat it until it glows and the memory is gone. Iron, cobalt, nickel and some of their compounds and alloys behave in this way, and their magnetization can be more than a million times stronger than that of aluminium in the same field.
 
-The atomic moments of iron are no bigger than those of many substances that hardly respond to a magnet. What is special is that neighbouring moments hold each other parallel. No field from outside is needed: below a certain temperature a small region of iron is *always* magnetized almost to the limit. A piece that seems unmagnetized is divided into many such regions, the **domains**, whose directions compensate. An applied field does not create the magnetization. It rearranges what is already there. The rearrangement partly sticks, and that is the origin of the memory, called **hysteresis**.
+The atomic moments of iron are no bigger than those of many substances that hardly respond to a magnet. What is special is that neighbouring moments hold each other parallel. No field from outside is needed: well below a certain temperature a small region of iron is *always* magnetized almost to the limit. A piece that seems unmagnetized is divided into many such regions, the **domains**, whose directions compensate. An applied field does not create the magnetization. It rearranges what is already there. The rearrangement partly sticks, and that is the origin of the memory, called **hysteresis**.
 
 ## Spontaneous magnetization and the Curie temperature
 
@@ -79,7 +79,7 @@ the **Curie-Weiss law**. The susceptibility grows without limit as the material 
 
 ## Domains
 
-If iron is magnetized almost completely at room temperature, why is a nail not a magnet? A uniformly magnetized body produces a field outside and a demagnetizing field inside, and these cost energy. For a wide plate magnetized perpendicular to its faces $\vec H = -\vec M$ inside, and the energy per unit volume is $\tfrac12\mu_0M^2$, for iron $1.9\times10^6\unit{J/m^3}$. If the plate splits into strips magnetized alternately up and down, the field lines close from one strip to the next near the surface, and most of this energy is saved.
+If iron is magnetized almost completely at room temperature, why is a nail not a magnet? A uniformly magnetized body produces a field outside and a demagnetizing field inside, and these cost energy. For a wide plate magnetized perpendicular to its faces $\vec H = -\vec M$ inside, and the energy per unit volume is $\tfrac12\mu_0M^2$, for iron at room temperature ($M = 1.7\times10^6\unit{A/m}$) $1.8\times10^6\unit{J/m^3}$. If the plate splits into strips magnetized alternately up and down, the field lines close from one strip to the next near the surface, and most of this energy is saved.
 
 The division has a price. Between two domains there is a **domain wall**, a thin layer in which the moments turn gradually from one direction to the other, and neighbours that are not quite parallel cost exchange energy. Let $\gamma$ be the wall energy per unit area. For strips of width $w$ in a plate of thickness $L$, much larger than $w$, the walls cost $\gamma L/w$ per unit area of plate. The field near the two faces extends to a depth of order $w$, and its energy per unit area is $a\mu_0M^2w$; summing the field of the strips gives $a = 0.136$, if the magnetization stays exactly perpendicular to the faces. The total is smallest where the derivative with respect to $w$ vanishes:
 
@@ -87,7 +87,7 @@ $$
 -\frac{\gamma L}{w^2} + a\mu_0M^2 = 0\quad\Rightarrow\quad w = \sqrt{\frac{\gamma L}{a\mu_0M^2}}
 $$
 
-With $L = 1\unit{cm}$, $M = 1.7\times10^6\unit{A/m}$ and a wall energy of order $10^{-3}\unit{J/m^2}$, $w$ is of the order of $5\unit{\mu m}$, and the energy falls from $1.8\times10^4$ to about $4\unit{J/m^2}$. This is a guide to orders of magnitude. In real iron, small domains at the surface close the flux inside the metal, and the strips can be much wider. In very small particles, on the other hand, a wall costs more than it saves, and the particle is a single domain.
+With $L = 1\unit{cm}$, the same $M$ and a wall energy of order $10^{-3}\unit{J/m^2}$, $w$ is of the order of $5\unit{\mu m}$, and the energy falls from $1.8\times10^4$ to about $4\unit{J/m^2}$. This is a guide to orders of magnitude. In real iron, small domains at the surface close the flux inside the metal, and the strips can be much wider. In very small particles, on the other hand, a wall costs more than it saves, and the particle is a single domain.
 
 ## Hysteresis
 
@@ -127,7 +127,7 @@ $$
 2H_c\times2B = 100\unit{A/m}\times3.0\unit T = 300\unit{J/m^3}
 $$
 
-At $50\unit{Hz}$ this makes $15\unit{kW/m^3}$ or, with a density of $7650\unit{kg/m^3}$, $2.0\unit{W/kg}$. A hard material with $H_c = 10^6\unit{A/m}$ would dissipate twenty thousand times more.
+At $50\unit{Hz}$ this makes $15\unit{kW/m^3}$ or, with a density of $7650\unit{kg/m^3}$, $2.0\unit{W/kg}$. A hard material with $H_c = 10^6\unit{A/m}$, taken through the same range of $B$, would dissipate twenty thousand times more.
 
 ## Checks
 

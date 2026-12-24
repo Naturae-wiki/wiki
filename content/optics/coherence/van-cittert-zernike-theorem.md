@@ -10,7 +10,7 @@ generated_by: claude-opus-5-6
 reviews: []
 ---
 
-A star is a chaos of atoms, each emitting without regard for the others. Yet its light, when it reaches us, is so orderly that two telescopes many metres apart can combine it and see fringes. The page on [spatial coherence](spatial-coherence.md) showed why for a strip and a pair of slits. The Van Cittert-Zernike theorem is the general statement, for a source of any shape and brightness: the degree of coherence between two points depends only on their separation, and as a function of that separation it is the *Fourier transform* of the picture of the source.
+A star is a chaos of atoms, each emitting without regard for the others. Yet its light, when it reaches us, is so orderly that two telescopes many metres apart can combine it and see fringes. The page on [spatial coherence](spatial-coherence.md) showed why for a strip and a pair of slits. The Van Cittert-Zernike theorem is the general statement, for a source of any shape and brightness: apart from a phase factor, the degree of coherence between two points depends only on their separation, and as a function of that separation it is the *Fourier transform* of the picture of the source.
 
 The consequence is remarkable. To know what a source looks like it is not necessary to form an image of it. One can measure how the fields at pairs of points are correlated, for many separations, and compute the picture. This is how arrays of radio telescopes see. The theorem carries the names of two Dutch physicists, Pieter Hendrik van Cittert and Frits Zernike, who obtained it in the 1930s.
 
@@ -61,7 +61,7 @@ $$
 \langle U^*(\xi,\eta)\,U(\xi',\eta')\rangle = \kappa\,I(\xi,\eta)\,\delta(\xi-\xi')\,\delta(\eta-\eta') .
 $$
 
-The constant $\kappa$, an area, is needed because the [delta function](../../analysis/distributions-and-function-spaces/dirac-delta.md) of an area has units $\mathrm{m^{-2}}$. It stands for the tiny region, of the order of $\lambda^2$, over which the field of a real source is correlated. The double integral collapses to a single one, with $\xi'=\xi$ and $\eta'=\eta$.
+The constant $\kappa$, an area, is needed because the [delta function](../../analysis/distributions-and-function-spaces/dirac-delta.md) of an area has units $\mathrm{m^{-2}}$. It stands for the tiny region, of the order of $\lambda^2$, over which the field of a real source is correlated. The integrals over $\xi'$ and $\eta'$ can then be done at once: they set $\xi'=\xi$ and $\eta'=\eta$.
 
 **The phase.** Now the terms $\xi^2$ and $\eta^2$ cancel:
 
