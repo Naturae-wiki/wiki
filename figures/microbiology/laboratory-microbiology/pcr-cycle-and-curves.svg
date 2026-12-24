@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 390" width="700" height="390" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724" stroke-linejoin="round" stroke-linecap="round">
+<text x="16" y="22" text-anchor="start" font-size="13" fill="#2b2724" font-weight="bold">One cycle</text>
+<path d="M30 48H160" fill="none" stroke="#2F5D7C" stroke-width="4"/>
+<path d="M30 60H160" fill="none" stroke="#B07A2A" stroke-width="4"/>
+<path d="M38 51v6M50 51v6M62 51v6M74 51v6M86 51v6M98 51v6M110 51v6M122 51v6M134 51v6M146 51v6M158 51v6" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="174" y="58" text-anchor="start" font-size="11" fill="#2b2724">target DNA</text>
+<path d="M95 68v18m-5 -7l5 7l5 -7" fill="none" stroke="#2b2724" stroke-width="1.8"/>
+<path d="M30 104H160" fill="none" stroke="#2F5D7C" stroke-width="4"/>
+<path d="M30 130H160" fill="none" stroke="#B07A2A" stroke-width="4"/>
+<text x="174" y="112" text-anchor="start" font-size="11" fill="#2b2724" font-weight="bold">1 Denature, 95 °C</text>
+<text x="174" y="127" text-anchor="start" font-size="11" fill="#2b2724">strands separate</text>
+<path d="M95 138v18m-5 -7l5 7l5 -7" fill="none" stroke="#2b2724" stroke-width="1.8"/>
+<path d="M30 174H160" fill="none" stroke="#2F5D7C" stroke-width="4"/>
+<path d="M160 184H130" fill="none" stroke="#8C3B2E" stroke-width="5"/>
+<path d="M30 202H60" fill="none" stroke="#8C3B2E" stroke-width="5"/>
+<path d="M30 212H160" fill="none" stroke="#B07A2A" stroke-width="4"/>
+<text x="174" y="186" text-anchor="start" font-size="11" fill="#2b2724" font-weight="bold">2 Anneal, 50 to 65 °C</text>
+<text x="174" y="201" text-anchor="start" font-size="11" fill="#2b2724">primers bind</text>
+<path d="M95 220v18m-5 -7l5 7l5 -7" fill="none" stroke="#2b2724" stroke-width="1.8"/>
+<path d="M30 258H160" fill="none" stroke="#2F5D7C" stroke-width="4"/>
+<path d="M130 268H40m7 -5l-7 5l7 5" fill="none" stroke="#B07A2A" stroke-width="4"/>
+<path d="M160 268H130" fill="none" stroke="#8C3B2E" stroke-width="5"/>
+<path d="M60 292H150m-7 -5l7 5l-7 5" fill="none" stroke="#2F5D7C" stroke-width="4"/>
+<path d="M30 292H60" fill="none" stroke="#8C3B2E" stroke-width="5"/>
+<path d="M30 302H160" fill="none" stroke="#B07A2A" stroke-width="4"/>
+<text x="174" y="272" text-anchor="start" font-size="11" fill="#2b2724" font-weight="bold">3 Extend, 72 °C</text>
+<text x="174" y="287" text-anchor="start" font-size="11" fill="#2b2724">polymerase copies</text>
+<text x="16" y="336" text-anchor="start" font-size="11" fill="#2b2724">Two double strands; after n cycles,</text>
+<text x="16" y="351" text-anchor="start" font-size="11" fill="#2b2724">up to 2 to the power n.</text>
+<path d="M318 14V376" fill="none" stroke="#b9b0a4" stroke-width="1"/>
+<text x="334" y="22" text-anchor="start" font-size="13" fill="#2b2724" font-weight="bold">Real-time signal, computed</text>
+<path d="M380 42V320H680" fill="none" stroke="#2b2724" stroke-width="1.6"/>
+<path d="M380 320v5" fill="none" stroke="#2b2724" stroke-width="1.4"/>
+<text x="380" y="339" text-anchor="middle" font-size="11" fill="#2b2724">0</text>
+<path d="M455 320v5" fill="none" stroke="#2b2724" stroke-width="1.4"/>
+<text x="455" y="339" text-anchor="middle" font-size="11" fill="#2b2724">10</text>
+<path d="M530 320v5" fill="none" stroke="#2b2724" stroke-width="1.4"/>
+<text x="530" y="339" text-anchor="middle" font-size="11" fill="#2b2724">20</text>
+<path d="M605 320v5" fill="none" stroke="#2b2724" stroke-width="1.4"/>
+<text x="605" y="339" text-anchor="middle" font-size="11" fill="#2b2724">30</text>
+<path d="M680 320v5" fill="none" stroke="#2b2724" stroke-width="1.4"/>
+<text x="680" y="339" text-anchor="middle" font-size="11" fill="#2b2724">40</text>
+<text x="530" y="358" text-anchor="middle" font-size="12" fill="#2b2724">cycle number</text>
+<path d="M380 320h-5" fill="none" stroke="#2b2724" stroke-width="1.4"/>
+<text x="371" y="324" text-anchor="end" font-size="11" fill="#2b2724">0</text>
+<path d="M380 197h-5" fill="none" stroke="#2b2724" stroke-width="1.4"/>
+<text x="371" y="201" text-anchor="end" font-size="11" fill="#2b2724">50</text>
+<path d="M380 75h-5" fill="none" stroke="#2b2724" stroke-width="1.4"/>
+<text x="371" y="79" text-anchor="end" font-size="11" fill="#2b2724">100</text>
+<text transform="translate(343 185) rotate(-90)" text-anchor="middle" font-size="12">signal (% of plateau)</text>
+<path d="M380 295H680" fill="none" stroke="#2b2724" stroke-width="1.4" stroke-dasharray="6 5"/>
+<text x="386" y="289" text-anchor="start" font-size="11" fill="#2b2724">threshold</text>
+<path d="M380 320L388 320L395 320L402 320L410 320L418 320L425 320L432 320L440 319L448 319L455 317L462 315L470 310L478 301L485 283L492 251L500 202L508 141L515 92L522 76L530 75L538 75L545 75L552 75L560 75L568 75L575 75L582 75L590 75L598 75L605 75L612 75L620 75L628 75L635 75L642 75L650 75L658 75L665 75L672 75L680 75" fill="none" stroke="#2F5D7C" stroke-width="2.6"/>
+<circle cx="480" cy="295" r="4" fill="#2F5D7C"/>
+<text x="488" y="312" text-anchor="start" font-size="11" fill="#2F5D7C" font-weight="bold">13</text>
+<text x="510" y="44" text-anchor="middle" font-size="11" fill="#2F5D7C" font-weight="bold">1,000,000</text>
+<path d="M380 320L388 320L395 320L402 320L410 320L418 320L425 320L432 320L440 320L448 320L455 320L462 320L470 320L478 320L485 320L492 320L500 320L508 320L515 319L522 319L530 317L538 315L545 310L552 300L560 282L568 250L575 200L582 139L590 91L598 76L605 75L612 75L620 75L628 75L635 75L642 75L650 75L658 75L665 75L672 75L680 75" fill="none" stroke="#B07A2A" stroke-width="2.6" stroke-dasharray="9 4"/>
+<circle cx="554" cy="295" r="4" fill="#B07A2A"/>
+<text x="562" y="312" text-anchor="start" font-size="11" fill="#B07A2A" font-weight="bold">23</text>
+<text x="584" y="44" text-anchor="middle" font-size="11" fill="#B07A2A" font-weight="bold">1000</text>
+<path d="M380 320L388 320L395 320L402 320L410 320L418 320L425 320L432 320L440 320L448 320L455 320L462 320L470 320L478 320L485 320L492 320L500 320L508 320L515 320L522 320L530 320L538 320L545 320L552 320L560 320L568 319L575 318L582 317L590 313L598 307L605 295L612 273L620 234L628 179L635 119L642 82L650 75L658 75L665 75L672 75L680 75" fill="none" stroke="#8C3B2E" stroke-width="2.6" stroke-dasharray="2 5"/>
+<circle cx="605" cy="295" r="4" fill="#8C3B2E"/>
+<text x="613" y="312" text-anchor="start" font-size="11" fill="#8C3B2E" font-weight="bold">30</text>
+<text x="630" y="44" text-anchor="middle" font-size="11" fill="#8C3B2E" font-weight="bold">10</text>
+<text x="334" y="378" text-anchor="start" font-size="11" fill="#2b2724">Above the curves: starting copies. At the dots: Ct</text>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 350" width="680" height="350" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<marker id="i" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L8 4L0 8z" fill="#2b2724"/></marker>
+<marker id="r" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L8 4L0 8z" fill="#8C3B2E"/></marker>
+<marker id="b" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L8 4L0 8z" fill="#2F5D7C"/></marker>
+<text x="170" y="22" fill="#2b2724" text-anchor="middle" font-weight="bold">Share of the swallowed drug that is left</text>
+<text x="515" y="22" fill="#2b2724" text-anchor="middle" font-weight="bold">Same amount into a vein or swallowed</text>
+<path d="M40 270H320" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<rect x="48" y="70" width="34" height="200" fill="#c5d3de" stroke="#2F5D7C" />
+<text x="65" y="64" fill="#2F5D7C" text-anchor="middle" font-weight="bold">100</text>
+<rect x="86" y="70" width="34" height="200" fill="url(#h)" stroke="#B07A2A" />
+<text x="103" y="64" fill="#B07A2A" text-anchor="middle" font-weight="bold">100</text>
+<text x="84" y="288" fill="#2b2724" text-anchor="middle">enters gut wall</text>
+<rect x="142" y="186" width="34" height="84" fill="#c5d3de" stroke="#2F5D7C" />
+<text x="159" y="180" fill="#2F5D7C" text-anchor="middle" font-weight="bold">42</text>
+<rect x="180" y="104" width="34" height="166" fill="url(#h)" stroke="#B07A2A" />
+<text x="197" y="98" fill="#B07A2A" text-anchor="middle" font-weight="bold">83</text>
+<text x="178" y="288" fill="#2b2724" text-anchor="middle">after gut wall</text>
+<rect x="236" y="208" width="34" height="62" fill="#c5d3de" stroke="#2F5D7C" />
+<text x="253" y="202" fill="#2F5D7C" text-anchor="middle" font-weight="bold">31</text>
+<rect x="274" y="120" width="34" height="150" fill="url(#h)" stroke="#B07A2A" />
+<text x="291" y="114" fill="#B07A2A" text-anchor="middle" font-weight="bold">75</text>
+<text x="272" y="288" fill="#2b2724" text-anchor="middle">after liver</text>
+<defs><pattern id="h" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 6L6 0" stroke="#B07A2A"/></pattern></defs>
+<rect x="48" y="306" width="16" height="12" fill="#c5d3de" stroke="#2F5D7C" />
+<text x="72" y="317" fill="#2b2724" >midazolam alone, %</text>
+<rect x="48" y="328" width="16" height="12" fill="url(#h)" stroke="#B07A2A" />
+<text x="72" y="339" fill="#2b2724" >with an inhibitor of CYP3A, %</text>
+<path d="M390 50V270H670" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<path d="M390 70L397 89L404 106L410 122L417 136L424 149L430 160L437 171L444 180L451 189L458 196L464 203L471 210L478 215L484 221L491 225L498 230L505 233L512 237L518 240L525 243L532 246L538 248L545 250L552 252L559 254L566 255L572 257L579 258L586 259L592 260L599 261L606 262L613 263L620 263L626 264L633 265L640 265L646 266L653 266L660 266L660 270L390 270z" fill="#c5d3de" stroke="none" stroke-width="0" opacity="0.5"/>
+<path d="M390 270L397 247L404 235L410 230L417 229L424 229L430 231L437 234L444 237L451 239L458 242L464 245L471 247L478 249L484 251L491 253L498 254L505 256L512 257L518 258L525 260L532 261L538 261L545 262L552 263L559 264L566 264L572 265L579 265L586 266L592 266L599 267L606 267L613 267L620 267L626 268L633 268L640 268L646 268L653 268L660 269L660 270z" fill="#d9b3ab" stroke="none" stroke-width="0" />
+<path d="M390 70L397 89L404 106L410 122L417 136L424 149L430 160L437 171L444 180L451 189L458 196L464 203L471 210L478 215L484 221L491 225L498 230L505 233L512 237L518 240L525 243L532 246L538 248L545 250L552 252L559 254L566 255L572 257L579 258L586 259L592 260L599 261L606 262L613 263L620 263L626 264L633 265L640 265L646 266L653 266L660 266" fill="none" stroke="#2F5D7C" stroke-width="2.2" />
+<path d="M390 270L397 247L404 235L410 230L417 229L424 229L430 231L437 234L444 237L451 239L458 242L464 245L471 247L478 249L484 251L491 253L498 254L505 256L512 257L518 258L525 260L532 261L538 261L545 262L552 263L559 264L566 264L572 265L579 265L586 266L592 266L599 267L606 267L613 267L620 267L626 268L633 268L640 268L646 268L653 268L660 269" fill="none" stroke="#8C3B2E" stroke-width="2.2" stroke-dasharray="6 3"/>
+<path d="M390 270v5" fill="none" stroke="#2b2724" stroke-width="1" />
+<text x="390" y="288" fill="#2b2724" text-anchor="middle">0</text>
+<path d="M444 270v5" fill="none" stroke="#2b2724" stroke-width="1" />
+<text x="444" y="288" fill="#2b2724" text-anchor="middle">2</text>
+<path d="M498 270v5" fill="none" stroke="#2b2724" stroke-width="1" />
+<text x="498" y="288" fill="#2b2724" text-anchor="middle">4</text>
+<path d="M552 270v5" fill="none" stroke="#2b2724" stroke-width="1" />
+<text x="552" y="288" fill="#2b2724" text-anchor="middle">6</text>
+<path d="M606 270v5" fill="none" stroke="#2b2724" stroke-width="1" />
+<text x="606" y="288" fill="#2b2724" text-anchor="middle">8</text>
+<path d="M660 270v5" fill="none" stroke="#2b2724" stroke-width="1" />
+<text x="660" y="288" fill="#2b2724" text-anchor="middle">10</text>
+<path d="M390 170h-5" fill="none" stroke="#2b2724" stroke-width="1" />
+<text x="381" y="174" fill="#2b2724" text-anchor="end">50</text>
+<path d="M390 70h-5" fill="none" stroke="#2b2724" stroke-width="1" />
+<text x="381" y="74" fill="#2b2724" text-anchor="end">100</text>
+<text x="525" y="306" fill="#2b2724" text-anchor="middle">time, h</text>
+<text x="398" y="48" fill="#2b2724" >concentration, % of the starting value</text>
+<text x="470" y="130" fill="#2F5D7C"  font-weight="bold">into a vein: area 250</text>
+<text x="520" y="208" fill="#8C3B2E"  font-weight="bold">swallowed: area 78</text>
+<text x="390" y="325" fill="#2b2724" >Ratio of areas: F = 77.5 / 250 = 0.31</text>
+</svg>
