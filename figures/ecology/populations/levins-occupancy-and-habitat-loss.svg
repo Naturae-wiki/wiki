@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="350" viewBox="0 0 660 350" font-family="Helvetica, Arial, sans-serif">
+<text x="172" y="28" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">Steady state</text>
+<line x1="55" y1="60" x2="55" y2="295" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="55" y1="295" x2="290" y2="295" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="55" y1="295" x2="290" y2="65" stroke="#2b2724" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="6 4"/>
+<path d="M55,295L196,295L290,203" fill="none" stroke="#2F5D7C" stroke-width="3" stroke-linejoin="round"/>
+<line x1="243" y1="236.1" x2="243" y2="123.9" stroke="#8C3B2E" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="243,117.9 239.4,125.9 246.6,125.9" fill="#8C3B2E"/>
+<polygon points="243,242.1 246.6,234.1 239.4,234.1" fill="#8C3B2E"/>
+<text x="237" y="175" font-size="13" fill="#8C3B2E" text-anchor="end">e/c</text>
+<text x="249" y="175" font-size="13" fill="#8C3B2E" text-anchor="start">empty</text>
+<text x="153.7" y="152.4" font-size="13" fill="#2b2724" text-anchor="end">suitable, h</text>
+<text x="188.9" y="276.6" font-size="13" fill="#2F5D7C" text-anchor="end">occupied, p*</text>
+<text x="55" y="312" font-size="13" fill="#2b2724" text-anchor="middle">0</text>
+<text x="48" y="299" font-size="13" fill="#2b2724" text-anchor="end">0</text>
+<text x="172.5" y="312" font-size="13" fill="#2b2724" text-anchor="middle">0.5</text>
+<text x="48" y="184" font-size="13" fill="#2b2724" text-anchor="end">0.5</text>
+<text x="290" y="312" font-size="13" fill="#2b2724" text-anchor="middle">1</text>
+<text x="48" y="69" font-size="13" fill="#2b2724" text-anchor="end">1</text>
+<text x="208" y="312" font-size="13" fill="#8C3B2E" text-anchor="middle">0.6</text>
+<text x="172" y="334" font-size="13" fill="#2b2724" text-anchor="middle">suitable patches h</text>
+<text x="485" y="28" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">After habitat loss at time 0</text>
+<line x1="385" y1="60" x2="385" y2="295" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="385" y1="295" x2="595" y2="295" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="385" y1="95" x2="595" y2="95" stroke="#2b2724" stroke-width="2" stroke-linecap="round"/>
+<path d="M385,145L388.5,155.9L392,164.6L395.5,171.7L399,177.6L402.5,182.5L406,186.8L409.5,190.4L413,193.5L416.5,196.2L420,198.6L423.5,200.7L427,202.6L430.5,204.2L434,205.7L437.5,207L441,208.2L444.5,209.2L448,210.2L451.5,211L455,211.8L458.5,212.5L462,213.2L465.5,213.7L469,214.3L472.5,214.7L476,215.2L479.5,215.6L483,215.9L486.5,216.3L490,216.6L493.5,216.9L497,217.1L500.5,217.3L504,217.6L507.5,217.8L511,217.9L514.5,218.1L518,218.3L521.5,218.4L525,218.5L528.5,218.6L532,218.7L535.5,218.8L539,218.9L542.5,219L546,219.1L549.5,219.2L553,219.2L556.5,219.3L560,219.3L563.5,219.4L567,219.4L570.5,219.5L574,219.5L577.5,219.6L581,219.6L584.5,219.6L588,219.7L591.5,219.7L595,219.7" fill="none" stroke="#2F5D7C" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M385,185L388.5,199.2L392,210.4L395.5,219.5L399,227L402.5,233.3L406,238.7L409.5,243.3L413,247.3L416.5,250.8L420,254L423.5,256.7L427,259.2L430.5,261.5L434,263.5L437.5,265.3L441,267L444.5,268.5L448,270L451.5,271.3L455,272.5L458.5,273.6L462,274.6L465.5,275.6L469,276.5L472.5,277.3L476,278.1L479.5,278.9L483,279.6L486.5,280.2L490,280.8L493.5,281.4L497,282L500.5,282.5L504,283L507.5,283.5L511,283.9L514.5,284.3L518,284.7L521.5,285.1L525,285.5L528.5,285.8L532,286.2L535.5,286.5L539,286.8L542.5,287.1L546,287.3L549.5,287.6L553,287.9L556.5,288.1L560,288.3L563.5,288.6L567,288.8L570.5,289L574,289.2L577.5,289.4L581,289.6L584.5,289.7L588,289.9L591.5,290.1L595,290.2" fill="none" stroke="#8C3B2E" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="7 4"/>
+<text x="591.5" y="87" font-size="13" fill="#2b2724" text-anchor="end">no loss</text>
+<text x="591.5" y="208" font-size="13" fill="#2F5D7C" text-anchor="end">25% lost</text>
+<text x="591.5" y="261" font-size="13" fill="#8C3B2E" text-anchor="end">45% lost</text>
+<text x="378" y="299" font-size="13" fill="#2b2724" text-anchor="end">0</text>
+<text x="378" y="199" font-size="13" fill="#2b2724" text-anchor="end">0.2</text>
+<text x="378" y="99" font-size="13" fill="#2b2724" text-anchor="end">0.4</text>
+<text x="385" y="312" font-size="13" fill="#2b2724" text-anchor="middle">0</text>
+<text x="455" y="312" font-size="13" fill="#2b2724" text-anchor="middle">40</text>
+<text x="525" y="312" font-size="13" fill="#2b2724" text-anchor="middle">80</text>
+<text x="595" y="312" font-size="13" fill="#2b2724" text-anchor="middle">120</text>
+<text x="490" y="334" font-size="13" fill="#2b2724" text-anchor="middle">time (years)</text>
+<text x="380" y="50" font-size="13" fill="#2b2724" text-anchor="start">occupied fraction p</text>
+</svg>

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="400" viewBox="0 0 660 400" font-family="Helvetica, Arial, sans-serif">
+<text x="150" y="22" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">Assembly (schematic)</text>
+<text x="20" y="52" font-size="13" fill="#2b2724" text-anchor="start">1  dimer: two parallel chains</text>
+<path d="M60,72L65,74.4L70,75.8L75,75.8L80,74.4L85,72L90,69.6L95,68.2L100,68.2L105,69.6L110,72L115,74.4L120,75.8L125,75.8L130,74.4L135,72L140,69.6L145,68.2L150,68.2L155,69.6L160,72L165,74.4L170,75.8L175,75.8L180,74.4L185,72L190,69.6L195,68.2L200,68.2L205,69.6L210,72" fill="none" stroke="#2F5D7C" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M60,72L65,69.6L70,68.2L75,68.2L80,69.6L85,72L90,74.4L95,75.8L100,75.8L105,74.4L110,72L115,69.6L120,68.2L125,68.2L130,69.6L135,72L140,74.4L145,75.8L150,75.8L155,74.4L160,72L165,69.6L170,68.2L175,68.2L180,69.6L185,72L190,74.4L195,75.8L200,75.8L205,74.4L210,72" fill="none" stroke="#2b2724" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="60" cy="72" r="4" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<text x="20" y="116" font-size="13" fill="#2b2724" text-anchor="start">2  tetramer: antiparallel, staggered</text>
+<path d="M40,136L45,138.4L50,139.8L55,139.8L60,138.4L65,136L70,133.6L75,132.2L80,132.2L85,133.6L90,136L95,138.4L100,139.8L105,139.8L110,138.4L115,136L120,133.6L125,132.2L130,132.2L135,133.6L140,136L145,138.4L150,139.8L155,139.8L160,138.4L165,136L170,133.6L175,132.2L180,132.2L185,133.6L190,136" fill="none" stroke="#2F5D7C" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M40,136L45,133.6L50,132.2L55,132.2L60,133.6L65,136L70,138.4L75,139.8L80,139.8L85,138.4L90,136L95,133.6L100,132.2L105,132.2L110,133.6L115,136L120,138.4L125,139.8L130,139.8L135,138.4L140,136L145,133.6L150,132.2L155,132.2L160,133.6L165,136L170,138.4L175,139.8L180,139.8L185,138.4L190,136" fill="none" stroke="#2b2724" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="40" cy="136" r="4" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<path d="M90,150L95,152.4L100,153.8L105,153.8L110,152.4L115,150L120,147.6L125,146.2L130,146.2L135,147.6L140,150L145,152.4L150,153.8L155,153.8L160,152.4L165,150L170,147.6L175,146.2L180,146.2L185,147.6L190,150L195,152.4L200,153.8L205,153.8L210,152.4L215,150L220,147.6L225,146.2L230,146.2L235,147.6L240,150" fill="none" stroke="#2F5D7C" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M90,150L95,147.6L100,146.2L105,146.2L110,147.6L115,150L120,152.4L125,153.8L130,153.8L135,152.4L140,150L145,147.6L150,146.2L155,146.2L160,147.6L165,150L170,152.4L175,153.8L180,153.8L185,152.4L190,150L195,147.6L200,146.2L205,146.2L210,147.6L215,150L220,152.4L225,153.8L230,153.8L235,152.4L240,150" fill="none" stroke="#2b2724" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="240" cy="150" r="4" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<text x="20" y="194" font-size="13" fill="#2b2724" text-anchor="start">3  about eight tetramers, side by side</text>
+<line x1="90" y1="206" x2="210" y2="206" stroke="#2b2724" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="90" y1="211" x2="210" y2="211" stroke="#2F5D7C" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="90" y1="216" x2="210" y2="216" stroke="#2b2724" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="90" y1="221" x2="210" y2="221" stroke="#2F5D7C" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="90" y1="226" x2="210" y2="226" stroke="#2b2724" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="90" y1="231" x2="210" y2="231" stroke="#2F5D7C" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="90" y1="236" x2="210" y2="236" stroke="#2b2724" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="90" y1="241" x2="210" y2="241" stroke="#2F5D7C" stroke-width="2.4" stroke-linecap="round"/>
+<text x="20" y="276" font-size="13" fill="#2b2724" text-anchor="start">4  units join end to end and compact</text>
+<line x1="30" y1="290" x2="118" y2="290" stroke="#2b2724" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="30" y1="295" x2="118" y2="295" stroke="#2F5D7C" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="30" y1="300" x2="118" y2="300" stroke="#2b2724" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="30" y1="305" x2="118" y2="305" stroke="#2F5D7C" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="30" y1="310" x2="118" y2="310" stroke="#2b2724" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="30" y1="315" x2="118" y2="315" stroke="#2F5D7C" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="112" y1="290" x2="200" y2="290" stroke="#2F5D7C" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="112" y1="295" x2="200" y2="295" stroke="#2b2724" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="112" y1="300" x2="200" y2="300" stroke="#2F5D7C" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="112" y1="305" x2="200" y2="305" stroke="#2b2724" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="112" y1="310" x2="200" y2="310" stroke="#2F5D7C" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="112" y1="315" x2="200" y2="315" stroke="#2b2724" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="194" y1="290" x2="276" y2="290" stroke="#2b2724" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="194" y1="295" x2="276" y2="295" stroke="#2F5D7C" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="194" y1="300" x2="276" y2="300" stroke="#2b2724" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="194" y1="305" x2="276" y2="305" stroke="#2F5D7C" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="194" y1="310" x2="276" y2="310" stroke="#2b2724" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="194" y1="315" x2="276" y2="315" stroke="#2F5D7C" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="30" cy="350" r="4" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<text x="42" y="355" font-size="13" fill="#2b2724" text-anchor="start">head end of a dimer</text>
+<text x="20" y="380" font-size="13" fill="#2b2724" text-anchor="start">the two filament ends are equivalent</text>
+<text x="500" y="22" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">Stretching one filament (model)</text>
+<line x1="370" y1="340" x2="640" y2="340" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="370" y1="340" x2="370" y2="60" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="370" y1="340" x2="370" y2="345" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="370" y="360" font-size="13" fill="#2b2724" text-anchor="middle">0</text>
+<line x1="460" y1="340" x2="460" y2="345" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="460" y="360" font-size="13" fill="#2b2724" text-anchor="middle">50</text>
+<line x1="550" y1="340" x2="550" y2="345" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="550" y="360" font-size="13" fill="#2b2724" text-anchor="middle">100</text>
+<line x1="622" y1="340" x2="622" y2="345" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="622" y="360" font-size="13" fill="#2b2724" text-anchor="middle">140</text>
+<line x1="365" y1="340" x2="370" y2="340" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="361" y="345" font-size="13" fill="#2b2724" text-anchor="end">0</text>
+<line x1="365" y1="252" x2="370" y2="252" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="361" y="257" font-size="13" fill="#2b2724" text-anchor="end">200</text>
+<line x1="365" y1="164" x2="370" y2="164" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="361" y="169" font-size="13" fill="#2b2724" text-anchor="end">400</text>
+<line x1="365" y1="76" x2="370" y2="76" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="361" y="81" font-size="13" fill="#2b2724" text-anchor="end">600</text>
+<text x="500" y="382" font-size="13" fill="#2b2724" text-anchor="middle">extension beyond rest length (%)</text>
+<text x="378" y="56" font-size="13" fill="#2b2724" text-anchor="start">force (pN)</text>
+<path d="M370,340L370.5,336.5L371,333L371.4,329.4L371.9,325.9L372.4,322.4L372.9,318.9L373.4,315.4L373.9,311.8L374.3,308.3L374.8,304.8L375.3,301.3L375.8,297.8L376.3,294.2L376.8,290.7L377.4,287.2L377.9,283.7L378.5,280.2L379.1,276.6L379.7,273.1L380.4,269.6L381.2,266.1L382.1,262.6L383.1,259L384.4,255.5L385.9,252L387.8,248.5L390.2,245L393.3,241.4L397.3,237.9L402.4,234.4L408.9,230.9L417.1,227.4L427.2,223.8L439.5,220.3L453.8,216.8L469.8,213.3L487.1,209.8L504.9,206.2L522.2,202.7L538.2,199.2L552.5,195.7L564.8,192.2L574.9,188.6L583.1,185.1L589.6,181.6L594.7,178.1L598.7,174.6L601.8,171L604.2,167.5L606.1,164L607.6,160.5L608.9,157L609.9,153.4L610.8,149.9L611.6,146.4L612.3,142.9L612.9,139.4L613.5,135.8L614.1,132.3L614.6,128.8L615.2,125.3L615.7,121.8L616.2,118.2L616.7,114.7L617.2,111.2L617.7,107.7L618.1,104.2L618.6,100.6L619.1,97.1L619.6,93.6L620.1,90.1L620.6,86.6L621,83L621.5,79.5L622,76" fill="none" stroke="#8C3B2E" stroke-width="2.6" stroke-linejoin="round"/>
+<text x="396" y="316" font-size="13" fill="#2b2724" text-anchor="start">helices stretch</text>
+<text x="488" y="246" font-size="13" fill="#2b2724" text-anchor="middle">helices open</text>
+<text x="575" y="120" font-size="13" fill="#2b2724" text-anchor="end">extended</text>
+<text x="575" y="136" font-size="13" fill="#2b2724" text-anchor="end">chains pulled</text>
+</svg>
