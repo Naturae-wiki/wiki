@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 330" width="700" height="330" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<text x="165" y="22" text-anchor="middle">one step of a sweep to the right</text>
+<path d="M42 76H287" stroke="#2b2724" stroke-width="2"/><path d="M42 76v28M91 76v28M140 76v28M189 76v28M238 76v28M287 76v28" stroke="#2b2724"/>
+<circle cx="42" cy="76" r="14" fill="white"/><circle cx="42" cy="76" r="14" fill="#2F5D7C" fill-opacity="0.2" stroke="#2F5D7C" stroke-width="2"/><text x="42" y="80" text-anchor="middle">L</text>
+<circle cx="91" cy="76" r="14" fill="white"/><circle cx="91" cy="76" r="14" fill="#2F5D7C" fill-opacity="0.2" stroke="#2F5D7C" stroke-width="2"/><text x="91" y="80" text-anchor="middle">L</text>
+<circle cx="140" cy="76" r="14" fill="white"/><circle cx="140" cy="76" r="14" fill="#8C3B2E" fill-opacity="0.2" stroke="#8C3B2E" stroke-width="2"/><text x="140" y="80" text-anchor="middle"> </text>
+<circle cx="189" cy="76" r="14" fill="white"/><circle cx="189" cy="76" r="14" fill="#8C3B2E" fill-opacity="0.2" stroke="#8C3B2E" stroke-width="2"/><text x="189" y="80" text-anchor="middle"> </text>
+<circle cx="238" cy="76" r="14" fill="white"/><circle cx="238" cy="76" r="14" fill="#5B7F3A" fill-opacity="0.2" stroke="#5B7F3A" stroke-width="2"/><text x="238" y="80" text-anchor="middle">R</text>
+<circle cx="287" cy="76" r="14" fill="white"/><circle cx="287" cy="76" r="14" fill="#5B7F3A" fill-opacity="0.2" stroke="#5B7F3A" stroke-width="2"/><text x="287" y="80" text-anchor="middle">R</text>
+<rect x="121" y="57" width="87" height="38" rx="19" fill="white" stroke="#8C3B2E" stroke-width="2"/><rect x="121" y="57" width="87" height="38" rx="19" fill="#8C3B2E" fill-opacity="0.2"/><text x="164.5" y="80" text-anchor="middle">Θ</text><path d="M140 95v9M189 95v9" stroke="#2b2724"/>
+<text x="165" y="48" text-anchor="middle">1. find the lowest state Θ of H for two sites</text>
+<text x="165" y="138" text-anchor="middle">2. split Θ and keep D singular values</text>
+<path d="M42 166H287" stroke="#2b2724" stroke-width="2"/><path d="M42 166v28M91 166v28M140 166v28M189 166v28M238 166v28M287 166v28" stroke="#2b2724"/>
+<circle cx="42" cy="166" r="14" fill="white"/><circle cx="42" cy="166" r="14" fill="#2F5D7C" fill-opacity="0.2" stroke="#2F5D7C" stroke-width="2"/><text x="42" y="170" text-anchor="middle">L</text>
+<circle cx="91" cy="166" r="14" fill="white"/><circle cx="91" cy="166" r="14" fill="#2F5D7C" fill-opacity="0.2" stroke="#2F5D7C" stroke-width="2"/><text x="91" y="170" text-anchor="middle">L</text>
+<circle cx="140" cy="166" r="14" fill="white"/><circle cx="140" cy="166" r="14" fill="#2F5D7C" fill-opacity="0.2" stroke="#2F5D7C" stroke-width="2"/><text x="140" y="170" text-anchor="middle">L</text>
+<circle cx="189" cy="166" r="14" fill="white"/><circle cx="189" cy="166" r="14" fill="#8C3B2E" fill-opacity="0.2" stroke="#8C3B2E" stroke-width="2"/><text x="189" y="170" text-anchor="middle"> </text>
+<circle cx="238" cy="166" r="14" fill="white"/><circle cx="238" cy="166" r="14" fill="#5B7F3A" fill-opacity="0.2" stroke="#5B7F3A" stroke-width="2"/><text x="238" y="170" text-anchor="middle">R</text>
+<circle cx="287" cy="166" r="14" fill="white"/><circle cx="287" cy="166" r="14" fill="#5B7F3A" fill-opacity="0.2" stroke="#5B7F3A" stroke-width="2"/><text x="287" y="170" text-anchor="middle">R</text>
+<text x="189" y="170" text-anchor="middle">SV</text>
+<text x="165" y="228" text-anchor="middle">3. move on by one site; turn back at the end</text><path d="M60 250H270m-8 -4l8 4l-8 4M270 268H60m8 -4l-8 4l8 4" stroke="#2b2724" fill="none"/>
+<text x="165" y="296" text-anchor="middle">L and R tensors are orthonormal,</text><text x="165" y="312" text-anchor="middle">so the step is an ordinary eigenvalue problem</text>
+<path d="M400 40V280H660M400 280.0h-4M400 253.3h-4M400 226.7h-4M400 200.0h-4M400 173.3h-4M400 146.7h-4M400 120.0h-4M400 93.3h-4M400 66.7h-4M400 40.0h-4M421.7 280v4M493.9 280v4M566.1 280v4M638.3 280v4" fill="none" stroke="#2b2724"/>
+<text x="392" y="284.0" text-anchor="end">10⁻¹⁰</text>
+<text x="392" y="257.3" text-anchor="end">10⁻⁹</text>
+<text x="392" y="230.7" text-anchor="end">10⁻⁸</text>
+<text x="392" y="204.0" text-anchor="end">10⁻⁷</text>
+<text x="392" y="177.3" text-anchor="end">10⁻⁶</text>
+<text x="392" y="150.7" text-anchor="end">10⁻⁵</text>
+<text x="392" y="124.0" text-anchor="end">10⁻⁴</text>
+<text x="392" y="97.3" text-anchor="end">10⁻³</text>
+<text x="392" y="70.7" text-anchor="end">10⁻²</text>
+<text x="392" y="44.0" text-anchor="end">10⁻¹</text>
+<text x="421.7" y="298" text-anchor="middle">4</text>
+<text x="493.9" y="298" text-anchor="middle">8</text>
+<text x="566.1" y="298" text-anchor="middle">16</text>
+<text x="638.3" y="298" text-anchor="middle">32</text>
+<polyline points="421.7,54.8 493.9,102.6 566.1,154.8 638.3,222.2" fill="none" stroke="#8C3B2E" stroke-width="2"/>
+<circle cx="421.7" cy="54.8" r="4.5" fill="#8C3B2E"/>
+<circle cx="493.9" cy="102.6" r="4.5" fill="#8C3B2E"/>
+<circle cx="566.1" cy="154.8" r="4.5" fill="#8C3B2E"/>
+<circle cx="638.3" cy="222.2" r="4.5" fill="#8C3B2E"/>
+<polyline points="421.7,91.3 493.9,139.3 566.1,179.7 638.3,253.4" fill="none" stroke="#2F5D7C" stroke-width="2" stroke-dasharray="7 4"/>
+<rect x="417.7" y="87.3" width="8" height="8" fill="#2F5D7C"/>
+<rect x="489.9" y="135.3" width="8" height="8" fill="#2F5D7C"/>
+<rect x="562.1" y="175.7" width="8" height="8" fill="#2F5D7C"/>
+<rect x="634.3" y="249.4" width="8" height="8" fill="#2F5D7C"/>
+<text x="505.9" y="98.6" fill="#8C3B2E">energy error / J</text><text x="483.9" y="187.3" fill="#2F5D7C" text-anchor="middle">discarded weight</text><text x="530.0" y="318" text-anchor="middle">bond dimension D</text><text x="530.0" y="22" text-anchor="middle">20 spins, compared with the exact energy</text>
+</svg>
