@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 400" width="660" height="400" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724" stroke-linejoin="round" stroke-linecap="round">
+<path d="M360 200a160 160 0 1 0 -320 0a160 160 0 1 0 320 0ZM312 200a32 32 0 1 0 -64 0a32 32 0 1 0 64 0Z" fill="#B07A2A" fill-opacity="0.15" fill-rule="evenodd" stroke="none"/>
+<path d="M10 200H400M200 390V10" stroke="#2b2724" stroke-width="0.8" fill="none"/>
+<path d="M360 200a160 160 0 1 0 -320 0a160 160 0 1 0 320 0Z" stroke="#2F5D7C" stroke-width="2" fill="none"/>
+<path d="M49 163L42 172L39 161" stroke="#2F5D7C" stroke-width="2" fill="none"/>
+<path d="M351 237L358 228L361 239" stroke="#2F5D7C" stroke-width="2" fill="none"/>
+<path d="M312 200a32 32 0 1 0 -64 0a32 32 0 1 0 64 0Z" stroke="#8C3B2E" stroke-width="2" fill="none" stroke-dasharray="6 4"/>
+<path d="M279 173L268 170L277 163" stroke="#8C3B2E" stroke-width="2" fill="none"/>
+<path d="M281 227L292 230L283 237" stroke="#8C3B2E" stroke-width="2" fill="none"/>
+<path d="M240 200a40 40 0 1 0 -80 0a40 40 0 1 0 80 0Z" stroke="#5B7F3A" stroke-width="2" fill="none" stroke-dasharray="2 4"/>
+<path d="M189 233L198 240L187 243" stroke="#5B7F3A" stroke-width="2" fill="none"/>
+<path d="M211 167L202 160L213 157" stroke="#5B7F3A" stroke-width="2" fill="none"/>
+<path d="M275 195l10 10m0 -10l-10 10" stroke="#8C3B2E" stroke-width="2.2"/>
+<text x="260" y="250"><tspan font-style="italic">z</tspan>₀ = 1</text>
+<text x="396" y="194">Re <tspan font-style="italic">z</tspan></text>
+<text x="206" y="20">Im <tspan font-style="italic">z</tspan></text>
+<text x="8" y="44" fill="#2F5D7C"><tspan font-style="italic">C</tspan>: |<tspan font-style="italic">z</tspan>| = 2</text>
+<text x="100" y="250" fill="#5B7F3A">|<tspan font-style="italic">z</tspan>| = 1/2</text>
+<text x="292" y="160" fill="#8C3B2E">|<tspan font-style="italic">z</tspan> − 1| = 0.4</text>
+<text x="420" y="40">∮ <tspan font-style="italic">e</tspan><tspan dy="-5" font-size="9"><tspan font-style="italic">z</tspan></tspan><tspan dy="5"> / (<tspan font-style="italic">z</tspan> − 1) d<tspan font-style="italic">z</tspan>, computed:</tspan></text>
+<path d="M420 66h24" stroke="#2F5D7C" stroke-width="2"/>
+<text x="452" y="70">|<tspan font-style="italic">z</tspan>| = 2: 17.08<tspan font-style="italic">i</tspan></text>
+<path d="M420 92h24" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="452" y="96">|<tspan font-style="italic">z</tspan> − 1| = 0.4: 17.08<tspan font-style="italic">i</tspan></text>
+<path d="M420 118h24" stroke="#5B7F3A" stroke-width="2" stroke-dasharray="2 4"/>
+<text x="452" y="122">|<tspan font-style="italic">z</tspan>| = 1/2: 0</text>
+<text x="420" y="170">2π<tspan font-style="italic">i</tspan>·<tspan font-style="italic">e</tspan> = 17.08<tspan font-style="italic">i</tspan>  (Cauchy formula)</text>
+<text x="420" y="210">shaded ring: integrand holomorphic,</text>
+<text x="420" y="228">so the blue and red integrals agree</text>
+<text x="420" y="246">(Cauchy theorem on the ring).</text>
+<text x="420" y="282">green circle: <tspan font-style="italic">z</tspan>₀ outside,</text>
+<text x="420" y="300">integrand holomorphic inside, so 0.</text>
+</svg>

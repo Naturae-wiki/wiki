@@ -54,6 +54,10 @@ $$
 \operatorname{Var}(X) = \frac{91}{6} - 3.5^2 = \frac{35}{12} \approx 2.917, \qquad \sigma \approx 1.708
 $$
 
+The figure shows this distribution. On the left are the six equal probabilities, with the mean $\mu = 3.5$ (which is not a value the die can show) and the interval from $\mu - \sigma$ to $\mu + \sigma$. On the right is the CDF $F(x)$ of the first section: for a discrete variable it is a staircase that jumps by $p_i = 1/6$ at each value $x_i$ and is flat in between, and the filled dot marks the value of $F$ at the jump.
+
+![Distribution of a fair die. Left: the probabilities of the six faces, with the mean $\mu = 3.5$ and the interval $\mu \pm \sigma$. Right: the cumulative distribution function, a staircase with jumps of $1/6$.](../../../figures/probability-and-statistics/probability/fair-die-distribution.svg)
+
 **Dimensional check.** If $X$ is a length in metres, $\mu$ and $\sigma$ are in metres and $\operatorname{Var}(X)$ in $\mathrm{m^2}$, consistent with the definition. If $X$ is constant, $\operatorname{Var}(X) = 0$, the limiting case of no randomness.
 
 ## Use in physics
