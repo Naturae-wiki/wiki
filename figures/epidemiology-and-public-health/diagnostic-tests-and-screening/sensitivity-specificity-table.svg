@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" width="680" height="330" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<defs><pattern id="h" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V6" stroke="#2F5D7C" stroke-width="2"/></pattern></defs>
+<text x="166" y="22" font-weight="bold" text-anchor="middle">Reference standard</text>
+<text x="166" y="44" text-anchor="middle" fill="#8C3B2E">condition</text>
+<text x="166" y="60" text-anchor="middle" fill="#8C3B2E">present</text>
+<text x="258" y="44" text-anchor="middle" fill="#2F5D7C">condition</text>
+<text x="258" y="60" text-anchor="middle" fill="#2F5D7C">absent</text>
+<text x="22" y="148" font-weight="bold" transform="rotate(-90 22 144)" text-anchor="middle">Test</text>
+<text x="112" y="122" text-anchor="end">positive</text>
+<text x="112" y="174" text-anchor="end">negative</text>
+<text x="112" y="218" text-anchor="end">total</text>
+<rect x="120" y="86" width="92" height="144" fill="none" stroke="#8C3B2E" stroke-width="2.5" rx="4"/>
+<rect x="212" y="86" width="92" height="144" fill="none" stroke="#2F5D7C" stroke-width="2.5" stroke-dasharray="7 4" rx="4"/>
+<path d="M120 92h184M120 144h184M120 196h184" stroke="#2b2724"/>
+<text x="166" y="114" text-anchor="middle" font-size="11">TP</text>
+<text x="166" y="133" text-anchor="middle" font-size="16" font-weight="bold">180</text>
+<text x="258" y="114" text-anchor="middle" font-size="11">FP</text>
+<text x="258" y="133" text-anchor="middle" font-size="16" font-weight="bold">40</text>
+<text x="166" y="166" text-anchor="middle" font-size="11">FN</text>
+<text x="166" y="185" text-anchor="middle" font-size="16" font-weight="bold">20</text>
+<text x="258" y="166" text-anchor="middle" font-size="11">TN</text>
+<text x="258" y="185" text-anchor="middle" font-size="16" font-weight="bold">760</text>
+<text x="166" y="218" text-anchor="middle">200</text>
+<text x="258" y="218" text-anchor="middle">800</text>
+<text x="166" y="256" text-anchor="middle" fill="#8C3B2E">sensitivity</text>
+<text x="166" y="272" text-anchor="middle" fill="#8C3B2E">180/200</text>
+<text x="166" y="288" text-anchor="middle" fill="#8C3B2E">= 0.90</text>
+<text x="258" y="256" text-anchor="middle" fill="#2F5D7C">specificity</text>
+<text x="258" y="272" text-anchor="middle" fill="#2F5D7C">760/800</text>
+<text x="258" y="288" text-anchor="middle" fill="#2F5D7C">= 0.95</text>
+<text x="516" y="22" font-weight="bold" text-anchor="middle">A cut-off on a continuous marker</text>
+<path d="M516 151 L518 159 L521 166 L523 173 L526 180 L528 187 L530 194 L533 200 L535 206 L538 211 L540 217 L542 221 L545 226 L547 230 L550 234 L552 237 L554 240 L557 243 L559 246 L562 248 L564 250 L566 252 L569 253 L571 255 L574 256 L576 257 L578 258 L581 258 L583 259 L586 260 L588 260 L590 260 L593 261 L595 261 L598 261 L600 261 L602 261 L605 262 L607 262 L610 262 L612 262 L614 262 L617 262 L619 262 L622 262 L624 262 L626 262 L629 262 L631 262 L634 262 L636 262 L638 262 L641 262 L643 262 L646 262 L648 262 L650 262 L653 262 L655 262 L658 262 L660 262 L660 262 L516 262 Z" fill="url(#h)" stroke="none"/>
+<path d="M372 262 L374 262 L377 262 L379 262 L382 262 L384 262 L386 262 L389 262 L391 262 L394 262 L396 262 L398 262 L401 262 L403 262 L406 262 L408 262 L410 262 L413 262 L415 262 L418 262 L420 262 L422 262 L425 262 L427 262 L430 261 L432 261 L434 261 L437 261 L439 261 L442 260 L444 260 L446 260 L449 259 L451 258 L454 258 L456 257 L458 256 L461 255 L463 253 L466 252 L468 250 L470 248 L473 246 L475 243 L478 240 L480 237 L482 234 L485 230 L487 226 L490 221 L492 217 L494 211 L497 206 L499 200 L502 194 L504 187 L506 180 L509 173 L511 166 L514 159 L516 151 L516 262 L372 262 Z" fill="#8C3B2E" fill-opacity="0.35" stroke="none"/>
+<path d="M372 260 L377 259 L382 258 L386 256 L391 253 L396 250 L401 246 L406 240 L410 234 L415 226 L420 217 L425 206 L430 194 L434 180 L439 166 L444 151 L449 137 L454 123 L458 110 L463 98 L468 89 L473 83 L478 80 L482 80 L487 83 L492 89 L497 98 L502 110 L506 123 L511 137 L516 151 L521 166 L526 180 L530 194 L535 206 L540 217 L545 226 L550 234 L554 240 L559 246 L564 250 L569 253 L574 256 L578 258 L583 259 L588 260 L593 261 L598 261 L602 261 L607 262 L612 262 L617 262 L622 262 L626 262 L631 262 L636 262 L641 262 L646 262 L650 262 L655 262 L660 262" fill="none" stroke="#2F5D7C" stroke-width="2" stroke-dasharray="7 4"/>
+<path d="M372 262 L377 262 L382 262 L386 262 L391 262 L396 262 L401 262 L406 262 L410 262 L415 262 L420 262 L425 262 L430 261 L434 261 L439 261 L444 260 L449 259 L454 258 L458 256 L463 253 L468 250 L473 246 L478 240 L482 234 L487 226 L492 217 L497 206 L502 194 L506 180 L511 166 L516 151 L521 137 L526 123 L530 110 L535 98 L540 89 L545 83 L550 80 L554 80 L559 83 L564 89 L569 98 L574 110 L578 123 L583 137 L588 151 L593 166 L598 180 L602 194 L607 206 L612 217 L617 226 L622 234 L626 240 L631 246 L636 250 L641 253 L646 256 L650 258 L655 259 L660 260" fill="none" stroke="#8C3B2E" stroke-width="2"/>
+<path d="M372 262H660" stroke="#2b2724"/>
+<path d="M516 52V268" stroke="#2b2724" stroke-width="1.5" stroke-dasharray="3 3"/>
+<text x="516" y="46" text-anchor="middle">cut-off c = 1</text>
+<text x="430" y="97" text-anchor="middle" fill="#2F5D7C">absent</text>
+<text x="602" y="97" text-anchor="middle" fill="#8C3B2E">present</text>
+<text x="508" y="282" text-anchor="end" fill="#8C3B2E" font-weight="bold">FN</text>
+<text x="524" y="282" fill="#2F5D7C" font-weight="bold">FP</text>
+<text x="372" y="282">← test negative</text>
+<text x="660" y="282" text-anchor="end">test positive →</text>
+<text x="516" y="308" text-anchor="middle" font-size="11">marker value (arbitrary units)</text>
+</svg>
