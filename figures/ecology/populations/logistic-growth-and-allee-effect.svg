@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="370" viewBox="0 0 660 370" font-family="Helvetica, Arial, sans-serif">
+<text x="155" y="28" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">Size against time</text>
+<line x1="50" y1="60" x2="50" y2="300" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="50" y1="300" x2="284" y2="300" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="50" y1="150" x2="284" y2="150" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="50" y1="225" x2="126.6" y2="225" stroke="#d8d0c0" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="126.6" y1="225" x2="126.6" y2="300" stroke="#d8d0c0" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3"/>
+<text x="43" y="304.5" font-size="13" fill="#2b2724" text-anchor="end">0</text>
+<text x="43" y="229.5" font-size="13" fill="#2b2724" text-anchor="end">K/2</text>
+<text x="43" y="154.5" font-size="13" fill="#2b2724" text-anchor="end">K</text>
+<text x="50" y="319" font-size="13" fill="#2b2724" text-anchor="middle">0</text>
+<text x="102" y="319" font-size="13" fill="#2b2724" text-anchor="middle">2</text>
+<text x="154" y="319" font-size="13" fill="#2b2724" text-anchor="middle">4</text>
+<text x="206" y="319" font-size="13" fill="#2b2724" text-anchor="middle">6</text>
+<text x="258" y="319" font-size="13" fill="#2b2724" text-anchor="middle">8</text>
+<text x="167" y="342" font-size="13" fill="#2b2724" text-anchor="middle">time, in units of 1/r</text>
+<path d="M50,292.5L53.3,291.5L56.7,290.4L60,289.2L63.4,287.9L66.7,286.4L70.1,284.7L73.4,282.8L76.7,280.8L80.1,278.5L83.4,276L86.8,273.3L90.1,270.4L93.5,267.2L96.8,263.8L100.1,260.1L103.5,256.2L106.8,252.2L110.2,247.9L113.5,243.4L116.9,238.8L120.2,234.1L123.5,229.3L126.9,224.5L130.2,219.7L133.6,214.9L136.9,210.3L140.3,205.7L143.6,201.3L146.9,197L150.3,193L153.6,189.1L157,185.5L160.3,182.2L163.7,179L167,176.1L170.3,173.5L173.7,171L177,168.8L180.4,166.8L183.7,165L187.1,163.3L190.4,161.9L193.7,160.5L197.1,159.3L200.4,158.3L203.8,157.3L207.1,156.5L210.5,155.7L213.8,155.1L217.1,154.5L220.5,153.9L223.8,153.5L227.2,153.1L230.5,152.7L233.9,152.4L237.2,152.1L240.5,151.8L243.9,151.6L247.2,151.4L250.6,151.3L253.9,151.1L257.3,151L260.6,150.9L263.9,150.8L267.3,150.7L270.6,150.6L274,150.5L277.3,150.5L280.7,150.4L284,150.4" fill="none" stroke="#2F5D7C" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M50,75L53.3,87.8L56.7,97.9L60,106L63.4,112.7L66.7,118.1L70.1,122.7L73.4,126.5L76.7,129.7L80.1,132.4L83.4,134.8L86.8,136.8L90.1,138.5L93.5,140L96.8,141.3L100.1,142.4L103.5,143.3L106.8,144.2L110.2,144.9L113.5,145.5L116.9,146.1L120.2,146.6L123.5,147L126.9,147.4L130.2,147.7L133.6,148L136.9,148.2L140.3,148.4L143.6,148.6L146.9,148.8L150.3,148.9L153.6,149.1L157,149.2L160.3,149.3L163.7,149.4L167,149.4L170.3,149.5L173.7,149.6L177,149.6L180.4,149.7L183.7,149.7L187.1,149.7L190.4,149.8L193.7,149.8L197.1,149.8L200.4,149.8L203.8,149.9L207.1,149.9L210.5,149.9L213.8,149.9L217.1,149.9L220.5,149.9L223.8,149.9L227.2,149.9L230.5,150L233.9,150L237.2,150L240.5,150L243.9,150L247.2,150L250.6,150L253.9,150L257.3,150L260.6,150L263.9,150L267.3,150L270.6,150L274,150L277.3,150L280.7,150L284,150" fill="none" stroke="#5B7F3A" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="2 4"/>
+<path d="M50,292.5L51.5,292.1L53,291.6L54.5,291.1L56,290.6L57.4,290L58.9,289.4L60.4,288.8L61.9,288.1L63.4,287.4L64.9,286.7L66.4,285.9L67.9,285.1L69.3,284.2L70.8,283.3L72.3,282.3L73.8,281.3L75.3,280.2L76.8,279L78.3,277.8L79.8,276.4L81.2,275.1L82.7,273.6L84.2,272L85.7,270.4L87.2,268.6L88.7,266.8L90.2,264.8L91.7,262.8L93.2,260.6L94.6,258.2L96.1,255.8L97.6,253.2L99.1,250.4L100.6,247.5L102.1,244.4L103.6,241.1L105.1,237.7L106.5,234L108,230.1L109.5,226L111,221.6L112.5,217L114,212.1L115.5,206.9L117,201.5L118.5,195.7L119.9,189.5L121.4,183L122.9,176.1L124.4,168.8L125.9,161.1L127.4,152.9L128.9,144.2L130.4,135.1L131.8,125.4L133.3,115.1L134.8,104.2L136.3,92.6L137.8,80.4L139.3,67.5" fill="none" stroke="#8C3B2E" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="8 4"/>
+<circle cx="126.6" cy="225" r="4" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="147.5" y="90" font-size="13" fill="#8C3B2E" text-anchor="start">exponential</text>
+<text x="169.6" y="207" font-size="13" fill="#2F5D7C" text-anchor="start">logistic,</text>
+<text x="169.6" y="224" font-size="13" fill="#2F5D7C" text-anchor="start">start 0.05K</text>
+<text x="69.5" y="100.5" font-size="13" fill="#5B7F3A" text-anchor="start">start 1.5K</text>
+<text x="500" y="28" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">Growth rate against size</text>
+<line x1="385" y1="60" x2="385" y2="299" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="385" y1="250" x2="633.4" y2="250" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="378" y="254.5" font-size="13" fill="#2b2724" text-anchor="end">0</text>
+<text x="378" y="79.5" font-size="13" fill="#2b2724" text-anchor="end">rK/4</text>
+<line x1="381" y1="75" x2="385" y2="75" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M385,250L388.4,239.8L391.8,229.8L395.3,220.2L398.7,210.9L402.1,201.9L405.5,193.2L408.9,184.8L412.3,176.7L415.8,168.9L419.2,161.5L422.6,154.3L426,147.5L429.4,140.9L432.8,134.7L436.3,128.8L439.7,123.2L443.1,117.9L446.5,112.9L449.9,108.2L453.3,103.8L456.8,99.7L460.2,96L463.6,92.5L467,89.4L470.4,86.6L473.8,84.1L477.3,81.8L480.7,79.9L484.1,78.3L487.5,77.1L490.9,76.1L494.3,75.4L497.8,75.1L501.2,75L504.6,75.3L508,75.9L511.4,76.7L514.9,77.9L518.3,79.4L521.7,81.2L525.1,83.3L528.5,85.8L531.9,88.5L535.4,91.5L538.8,94.9L542.2,98.6L545.6,102.5L549,106.8L552.4,111.4L555.9,116.3L559.3,121.5L562.7,127L566.1,132.8L569.5,139L572.9,145.4L576.4,152.2L579.8,159.2L583.2,166.6L586.6,174.3L590,182.3L593.4,190.5L596.9,199.2L600.3,208.1L603.7,217.3L607.1,226.8L610.5,236.7L613.9,246.8L617.4,257.3L620.8,268L624.2,279.1" fill="none" stroke="#2F5D7C" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M385,250L388.4,252.8L391.8,255.2L395.3,256.9L398.7,258.3L402.1,259.1L405.5,259.5L408.9,259.4L412.3,258.9L415.8,258.1L419.2,256.8L422.6,255.3L426,253.3L429.4,251.1L432.8,248.6L436.3,245.8L439.7,242.8L443.1,239.6L446.5,236.1L449.9,232.5L453.3,228.7L456.8,224.8L460.2,220.7L463.6,216.5L467,212.3L470.4,208L473.8,203.6L477.3,199.3L480.7,194.9L484.1,190.6L487.5,186.3L490.9,182L494.3,177.9L497.8,173.8L501.2,169.9L504.6,166.1L508,162.5L511.4,159.1L514.9,155.9L518.3,152.9L521.7,150.2L525.1,147.7L528.5,145.5L531.9,143.7L535.4,142.2L538.8,141L542.2,140.2L545.6,139.8L549,139.8L552.4,140.2L555.9,141.1L559.3,142.5L562.7,144.4L566.1,146.8L569.5,149.7L572.9,153.2L576.4,157.2L579.8,161.9L583.2,167.2L586.6,173.1L590,179.7L593.4,187L596.9,195L600.3,203.7L603.7,213.2L607.1,223.4L610.5,234.4L613.9,246.2L617.4,258.8L620.8,272.3L624.2,286.7" fill="none" stroke="#8C3B2E" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="8 4"/>
+<line x1="385" y1="103" x2="624.2" y2="103" stroke="#B07A2A" stroke-width="2" stroke-linecap="round" stroke-dasharray="2 4"/>
+<text x="624.2" y="96" font-size="13" fill="#B07A2A" text-anchor="end">harvest H</text>
+<text x="500" y="66" font-size="13" fill="#2F5D7C" text-anchor="middle">logistic</text>
+<text x="493.1" y="218.5" font-size="13" fill="#8C3B2E" text-anchor="start">Allee</text>
+<circle cx="454" cy="103" r="4.5" fill="#fbf8f2" stroke="#2b2724" stroke-width="1.8"/>
+<circle cx="546" cy="103" r="4.5" fill="#2b2724" stroke="#2b2724" stroke-width="1.8"/>
+<circle cx="431" cy="250" r="4.5" fill="#fbf8f2" stroke="#2b2724" stroke-width="1.8"/>
+<circle cx="615" cy="250" r="4.5" fill="#2b2724" stroke="#2b2724" stroke-width="1.8"/>
+<text x="431" y="276" font-size="13" fill="#2b2724" text-anchor="middle">A</text>
+<text x="500" y="276" font-size="13" fill="#2b2724" text-anchor="middle">K/2</text>
+<line x1="500" y1="250" x2="500" y2="255" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="603.5" y="276" font-size="13" fill="#2b2724" text-anchor="middle">K</text>
+<text x="500" y="342" font-size="13" fill="#2b2724" text-anchor="middle">population size N</text>
+</svg>
