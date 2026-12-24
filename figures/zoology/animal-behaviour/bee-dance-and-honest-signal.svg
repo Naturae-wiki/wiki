@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="350" viewBox="0 0 660 350" font-family="Helvetica, Arial, sans-serif">
+<text x="80" y="24" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">On the comb</text>
+<text x="235" y="24" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">Outside</text>
+<line x1="60" y1="250" x2="60" y2="80" stroke="#2b2724" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="60" y="70" font-size="13" fill="#2b2724" text-anchor="middle">up</text>
+<path d="M60,200L62.9,200.1L65.8,200.3L68.7,200.8L71.5,201.3L74.3,202.1L77.1,203L79.8,204.1L82.4,205.3L85,206.7L87.5,208.2L89.9,209.9L92.1,211.7" fill="none" stroke="#2b2724" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="84" y="188" font-size="13" fill="#2b2724" text-anchor="middle">40°</text>
+<line x1="60" y1="250" x2="146.1" y2="147.4" stroke="#8C3B2E" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="150,142.8 142.1,146.6 147.6,151.2" fill="#8C3B2E"/>
+<line x1="215" y1="250" x2="215" y2="80" stroke="#2b2724" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="215" y="70" font-size="13" fill="#B07A2A" text-anchor="middle">sun</text>
+<path d="M215,200L217.9,200.1L220.8,200.3L223.7,200.8L226.5,201.3L229.3,202.1L232.1,203L234.8,204.1L237.4,205.3L240,206.7L242.5,208.2L244.9,209.9L247.1,211.7" fill="none" stroke="#2b2724" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="239" y="188" font-size="13" fill="#2b2724" text-anchor="middle">40°</text>
+<line x1="215" y1="250" x2="301.1" y2="147.4" stroke="#5B7F3A" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="305,142.8 297.1,146.6 302.6,151.2" fill="#5B7F3A"/>
+<text x="120" y="126" font-size="13" fill="#8C3B2E" text-anchor="middle">waggle run</text>
+<text x="290" y="126" font-size="13" fill="#5B7F3A" text-anchor="middle">food</text>
+<text x="60" y="270" font-size="13" fill="#2b2724" text-anchor="middle">dancer</text>
+<text x="215" y="270" font-size="13" fill="#2b2724" text-anchor="middle">hive</text>
+<text x="155" y="305" font-size="13" fill="#2b2724" text-anchor="middle">angle to the vertical = angle to the sun</text>
+<text x="155" y="325" font-size="13" fill="#2b2724" text-anchor="middle">longer waggle run = greater distance</text>
+<text x="512" y="24" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">Cost and benefit of display</text>
+<line x1="385" y1="285" x2="640" y2="285" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="385" y1="285" x2="385" y2="50" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="385" y="303" font-size="13" fill="#2b2724" text-anchor="middle">0</text>
+<text x="470" y="303" font-size="13" fill="#2b2724" text-anchor="middle">1</text>
+<text x="555" y="303" font-size="13" fill="#2b2724" text-anchor="middle">2</text>
+<text x="640" y="303" font-size="13" fill="#2b2724" text-anchor="middle">3</text>
+<text x="377" y="289" font-size="13" fill="#2b2724" text-anchor="end">0</text>
+<text x="377" y="210.7" font-size="13" fill="#2b2724" text-anchor="end">2</text>
+<text x="377" y="132.3" font-size="13" fill="#2b2724" text-anchor="end">4</text>
+<text x="377" y="54" font-size="13" fill="#2b2724" text-anchor="end">6</text>
+<text x="512" y="325" font-size="13" fill="#2b2724" text-anchor="middle">display intensity s</text>
+<path d="M385,285L640,50" fill="none" stroke="#5B7F3A" stroke-width="2" stroke-linejoin="round"/>
+<path d="M385,285L388.5,284.9L391.9,284.7L395.4,284.4L398.9,284L402.4,283.4L405.8,282.6L409.3,281.8L412.8,280.8L416.2,279.7L419.7,278.5L423.2,277.1L426.6,275.6L430.1,274L433.6,272.2L437.1,270.3L440.5,268.3L444,266.1L447.5,263.9L450.9,261.4L454.4,258.9L457.9,256.2L461.3,253.4L464.8,250.5L468.3,247.4L471.8,244.2L475.2,240.9L478.7,237.4L482.2,233.8L485.6,230.1L489.1,226.2L492.6,222.3L496,218.2L499.5,213.9L503,209.5L506.5,205L509.9,200.4L513.4,195.6L516.9,190.7L520.3,185.7L523.8,180.6L527.3,175.3L530.7,169.9L534.2,164.3L537.7,158.6L541.2,152.8L544.6,146.9L548.1,140.8L551.6,134.6L555,128.3L558.5,121.8L562,115.2L565.4,108.5L568.9,101.6L572.4,94.6L575.9,87.5L579.3,80.3L582.8,72.9L586.3,65.4L589.7,57.8L593.2,50" fill="none" stroke="#8C3B2E" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<line x1="470" y1="245.8" x2="470" y2="206.7" stroke="#2b2724" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="2 3"/>
+<circle cx="470" cy="206.7" r="4" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="470" cy="245.8" r="4" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M385,285L389.2,285L393.5,284.8L397.8,284.6L402,284.2L406.2,283.8L410.5,283.2L414.8,282.6L419,281.9L423.2,281L427.5,280.1L431.8,279.1L436,277.9L440.2,276.7L444.5,275.4L448.8,274L453,272.5L457.2,270.9L461.5,269.1L465.8,267.3L470,265.4L474.2,263.4L478.5,261.3L482.8,259.1L487,256.8L491.2,254.4L495.5,251.9L499.8,249.3L504,246.6L508.2,243.8L512.5,240.9L516.8,238L521,234.9L525.2,231.7L529.5,228.4L533.8,225L538,221.5L542.2,218L546.5,214.3L550.8,210.5L555,206.7L559.2,202.7L563.5,198.6L567.8,194.5L572,190.2L576.2,185.9L580.5,181.4L584.8,176.9L589,172.2L593.2,167.5L597.5,162.6L601.8,157.7L606,152.6L610.2,147.5L614.5,142.2L618.8,136.9L623,131.5L627.2,125.9L631.5,120.3L635.8,114.6L640,108.8" fill="none" stroke="#2F5D7C" stroke-width="2" stroke-linejoin="round"/>
+<line x1="555" y1="206.7" x2="555" y2="128.3" stroke="#2b2724" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="2 3"/>
+<circle cx="555" cy="128.3" r="4" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="555" cy="206.7" r="4" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<text x="464" y="196.7" font-size="13" fill="#2b2724" text-anchor="end">gain 1</text>
+<text x="563" y="228.2" font-size="13" fill="#2b2724" text-anchor="start">gain 2</text>
+<text x="638.3" y="45.8" font-size="13" fill="#5B7F3A" text-anchor="end">benefit</text>
+<text x="522.7" y="73.5" font-size="13" fill="#8C3B2E" text-anchor="end">cost, q = 1</text>
+<text x="638.3" y="261.5" font-size="13" fill="#2F5D7C" text-anchor="end">cost, q = 2</text>
+</svg>

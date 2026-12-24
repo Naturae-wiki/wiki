@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="330" viewBox="0 0 660 330" font-family="Helvetica, Arial, sans-serif">
+<text x="172.5" y="20" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">Conditioning and extinction</text>
+<line x1="50" y1="275" x2="295" y2="275" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="50" y1="275" x2="50" y2="55" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="50" y1="275" x2="50" y2="280" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="50" y="295" font-size="13" fill="#2b2724" text-anchor="middle">0</text>
+<line x1="110" y1="275" x2="110" y2="280" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="110" y="295" font-size="13" fill="#2b2724" text-anchor="middle">5</text>
+<line x1="170" y1="275" x2="170" y2="280" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="170" y="295" font-size="13" fill="#2b2724" text-anchor="middle">10</text>
+<line x1="230" y1="275" x2="230" y2="280" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="230" y="295" font-size="13" fill="#2b2724" text-anchor="middle">15</text>
+<line x1="290" y1="275" x2="290" y2="280" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="290" y="295" font-size="13" fill="#2b2724" text-anchor="middle">20</text>
+<line x1="45" y1="275" x2="50" y2="275" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="41" y="279" font-size="13" fill="#2b2724" text-anchor="end">0</text>
+<line x1="45" y1="167.5" x2="50" y2="167.5" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="41" y="171.5" font-size="13" fill="#2b2724" text-anchor="end">0.5</text>
+<line x1="45" y1="60" x2="50" y2="60" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="41" y="64" font-size="13" fill="#2b2724" text-anchor="end">1</text>
+<text x="172.5" y="317" font-size="13" fill="#2b2724" text-anchor="middle">trials</text>
+<text x="45" y="44" font-size="13" fill="#2b2724" text-anchor="start">associative strength V</text>
+<line x1="170" y1="275" x2="170" y2="60" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 4"/>
+<path d="M50,275L62,221.2L74,180.9L86,150.7L98,128L110,111L122,98.3L134,88.7L146,81.5L158,76.1L170,72.1L182,122.8L194,160.9L206,189.4L218,210.8L230,226.9L242,238.9L254,247.9L266,254.7L278,259.8L290,263.6" fill="none" stroke="#2F5D7C" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="50" cy="275" r="3" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="62" cy="221.2" r="3" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="74" cy="180.9" r="3" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="86" cy="150.7" r="3" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="98" cy="128" r="3" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="110" cy="111" r="3" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="122" cy="98.3" r="3" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="134" cy="88.7" r="3" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="146" cy="81.5" r="3" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="158" cy="76.1" r="3" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="170" cy="72.1" r="3" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="182" cy="122.8" r="3" fill="#fbf8f2" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="194" cy="160.9" r="3" fill="#fbf8f2" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="206" cy="189.4" r="3" fill="#fbf8f2" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="218" cy="210.8" r="3" fill="#fbf8f2" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="230" cy="226.9" r="3" fill="#fbf8f2" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="242" cy="238.9" r="3" fill="#fbf8f2" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="254" cy="247.9" r="3" fill="#fbf8f2" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="266" cy="254.7" r="3" fill="#fbf8f2" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="278" cy="259.8" r="3" fill="#fbf8f2" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="290" cy="263.6" r="3" fill="#fbf8f2" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="136.4" y="215" font-size="13" fill="#2b2724" text-anchor="middle">bell + food</text>
+<text x="239.6" y="110" font-size="13" fill="#2b2724" text-anchor="middle">bell alone</text>
+<text x="510" y="20" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">When does learning pay?</text>
+<line x1="385" y1="275" x2="635" y2="275" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="385" y1="275" x2="385" y2="55" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="385" y1="275" x2="385" y2="280" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="385" y="295" font-size="13" fill="#2b2724" text-anchor="middle">0</text>
+<line x1="447.5" y1="275" x2="447.5" y2="280" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="447.5" y="295" font-size="13" fill="#2b2724" text-anchor="middle">10</text>
+<line x1="510" y1="275" x2="510" y2="280" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="510" y="295" font-size="13" fill="#2b2724" text-anchor="middle">20</text>
+<line x1="572.5" y1="275" x2="572.5" y2="280" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="572.5" y="295" font-size="13" fill="#2b2724" text-anchor="middle">30</text>
+<line x1="635" y1="275" x2="635" y2="280" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="635" y="295" font-size="13" fill="#2b2724" text-anchor="middle">40</text>
+<line x1="380" y1="275" x2="385" y2="275" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="376" y="279" font-size="13" fill="#2b2724" text-anchor="end">0</text>
+<line x1="380" y1="167.5" x2="385" y2="167.5" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="376" y="171.5" font-size="13" fill="#2b2724" text-anchor="end">0.5</text>
+<line x1="380" y1="60" x2="385" y2="60" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="376" y="64" font-size="13" fill="#2b2724" text-anchor="end">1</text>
+<text x="510" y="317" font-size="13" fill="#2b2724" text-anchor="middle">times the situation is met, N</text>
+<text x="380" y="44" font-size="13" fill="#2b2724" text-anchor="start">chance p that the fixed response is right</text>
+<path d="M403.8,275L407.1,242.8L410.4,219L413.7,200.7L417,186.1L420.3,174.3L423.6,164.5L426.9,156.3L430.2,149.2L433.5,143.1L436.8,137.8L440.1,133.2L443.4,129L446.7,125.3L450,122L453.3,119L456.6,116.3L459.9,113.8L463.2,111.5L466.5,109.5L469.8,107.5L473.1,105.7L476.4,104.1L479.7,102.6L483,101.1L486.3,99.8L489.6,98.5L492.9,97.3L496.2,96.2L499.6,95.2L502.9,94.2L506.2,93.3L509.5,92.4L512.8,91.6L516.1,90.8L519.4,90L522.7,89.3L526,88.6L529.3,87.9L532.6,87.3L535.9,86.7L539.2,86.1L542.5,85.6L545.8,85.1L549.1,84.6L552.4,84.1L555.7,83.6L559,83.2L562.3,82.7L565.6,82.3L568.9,81.9L572.2,81.5L575.5,81.2L578.8,80.8L582.1,80.4L585.4,80.1L588.8,79.8L592.1,79.5L595.4,79.2L598.7,78.9L602,78.6L605.3,78.3L608.6,78L611.9,77.8L615.2,77.5L618.5,77.3L621.8,77L625.1,76.8L628.4,76.6L631.7,76.3L635,76.1" fill="none" stroke="#8C3B2E" stroke-width="2.4" stroke-linejoin="round"/>
+<text x="409.8" y="80" font-size="13" fill="#2b2724" text-anchor="start" font-weight="bold">fixed</text>
+<text x="547.5" y="190" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">learning does better</text>
+<circle cx="416.2" cy="124.5" r="4.5" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="572.5" cy="124.5" r="4.5" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<text x="417.2" y="115.5" font-size="13" fill="#2b2724" text-anchor="middle">A</text>
+<text x="585.5" y="129.5" font-size="13" fill="#2b2724" text-anchor="middle">B</text>
+</svg>
