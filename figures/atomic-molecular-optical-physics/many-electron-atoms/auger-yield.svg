@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 330" width="700" height="330" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<defs><marker id="r" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#8C3B2E"/></marker><marker id="b" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#2F5D7C"/></marker></defs>
+<path d="M42 258h120M42 150h120M42 118h120" stroke="#2b2724"/><path d="M42 80h120" stroke="#2b2724" stroke-dasharray="2 4"/><circle cx="93" cy="258" r="4.5" stroke="#2b2724" fill="#2b2724"/><circle cx="111" cy="258" r="4.5" stroke="#2b2724" fill="white" stroke-dasharray="2 2"/><circle cx="75" cy="150" r="4.5" stroke="#2b2724" fill="#2b2724"/><circle cx="129" cy="150" r="4.5" stroke="#2b2724" fill="#2b2724"/><circle cx="57" cy="118" r="4.5" stroke="#2b2724" fill="#2b2724"/><circle cx="75" cy="118" r="4.5" stroke="#2b2724" fill="#2b2724"/><circle cx="93" cy="118" r="4.5" stroke="#2b2724" fill="#2b2724"/><circle cx="111" cy="118" r="4.5" stroke="#2b2724" fill="white"/><circle cx="129" cy="118" r="4.5" stroke="#2b2724" fill="#2b2724"/><circle cx="147" cy="118" r="4.5" stroke="#2b2724" fill="#2b2724"/>
+<text x="102" y="20" text-anchor="middle">X-ray photon</text>
+<path d="M111 125V251" stroke="#8C3B2E" stroke-width="1.8" marker-end="url(#r)"/>
+<path d="M204 258h120M204 150h120M204 118h120" stroke="#2b2724"/><path d="M204 80h120" stroke="#2b2724" stroke-dasharray="2 4"/><circle cx="255" cy="258" r="4.5" stroke="#2b2724" fill="#2b2724"/><circle cx="273" cy="258" r="4.5" stroke="#2b2724" fill="white" stroke-dasharray="2 2"/><circle cx="237" cy="150" r="4.5" stroke="#2b2724" fill="#2b2724"/><circle cx="291" cy="150" r="4.5" stroke="#2b2724" fill="#2b2724"/><circle cx="219" cy="118" r="4.5" stroke="#2b2724" fill="#2b2724"/><circle cx="237" cy="118" r="4.5" stroke="#2b2724" fill="#2b2724"/><circle cx="255" cy="118" r="4.5" stroke="#2b2724" fill="#2b2724"/><circle cx="273" cy="118" r="4.5" stroke="#2b2724" fill="white"/><circle cx="291" cy="118" r="4.5" stroke="#2b2724" fill="white"/><circle cx="309" cy="118" r="4.5" stroke="#2b2724" fill="#2b2724"/>
+<text x="264" y="20" text-anchor="middle">Auger electron</text>
+<path d="M273 125V251" stroke="#8C3B2E" stroke-width="1.8" marker-end="url(#r)"/>
+<path d="M118 205q4 -7 8 0q4 7 8 0q4 -7 8 0q4 7 8 0q4 -7 8 0q4 7 8 0l6 0" fill="none" stroke="#2F5D7C" stroke-width="1.8" marker-end="url(#b)"/><text x="132" y="228" fill="#2F5D7C">photon</text>
+<path d="M291 111V44" stroke="#2F5D7C" stroke-width="1.8" marker-end="url(#b)"/>
+<text x="6" y="262">K</text>
+<text x="6" y="154">L₁</text>
+<text x="6" y="122">L₂,₃</text>
+<text x="42" y="74" font-size="11">ionization limit</text>
+<circle cx="16" cy="306" r="4.5" fill="#2b2724"/><text x="26" y="310">electron</text><circle cx="96" cy="306" r="4.5" fill="white" stroke="#2b2724" stroke-dasharray="2 2"/><text x="106" y="310">initial vacancy</text><circle cx="216" cy="306" r="4.5" fill="white" stroke="#2b2724"/><text x="226" y="310">final vacancy</text>
+<path d="M396.0 40V280H686.0M396.0 280v4M442.8 280v4M489.5 280v4M536.3 280v4M583.1 280v4M629.9 280v4M676.6 280v4M396.0 280.0h-4M396.0 220.0h-4M396.0 160.0h-4M396.0 100.0h-4M396.0 40.0h-4" fill="none" stroke="#2b2724"/>
+<text x="396.0" y="298" text-anchor="middle">0</text>
+<text x="442.8" y="298" text-anchor="middle">10</text>
+<text x="489.5" y="298" text-anchor="middle">20</text>
+<text x="536.3" y="298" text-anchor="middle">30</text>
+<text x="583.1" y="298" text-anchor="middle">40</text>
+<text x="629.9" y="298" text-anchor="middle">50</text>
+<text x="676.6" y="298" text-anchor="middle">60</text>
+<text x="389.0" y="284.0" text-anchor="end">0</text>
+<text x="389.0" y="224.0" text-anchor="end">25</text>
+<text x="389.0" y="164.0" text-anchor="end">50</text>
+<text x="389.0" y="104.0" text-anchor="end">75</text>
+<text x="389.0" y="44.0" text-anchor="end">100</text>
+<text x="364" y="20">K vacancies (%)</text><text x="541.0" y="320" text-anchor="middle">atomic number Z</text>
+<path d="M396.0 280.0L405.4 280.0L414.7 279.9L424.1 279.7L433.4 279.0L442.8 277.5L452.1 274.9L461.5 270.8L470.8 264.7L480.2 256.3L489.5 245.7L498.9 232.9L508.3 218.3L517.6 202.6L527.0 186.3L536.3 170.2L545.7 154.7L555.0 140.3L564.4 127.3L573.7 115.7L583.1 105.4L592.5 96.6L601.8 88.9L611.2 82.4L620.5 76.7L629.9 71.9L639.2 67.8L648.6 64.3L657.9 61.3L667.3 58.8L676.6 56.5" fill="none" stroke="#2F5D7C" stroke-width="1.5"/>
+<path d="M396.0 40.0L405.4 40.0L414.7 40.1L424.1 40.3L433.4 41.0L442.8 42.5L452.1 45.1L461.5 49.2L470.8 55.3L480.2 63.7L489.5 74.3L498.9 87.1L508.3 101.7L517.6 117.4L527.0 133.7L536.3 149.8L545.7 165.3L555.0 179.7L564.4 192.7L573.7 204.3L583.1 214.6L592.5 223.4L601.8 231.1L611.2 237.6L620.5 243.3L629.9 248.1L639.2 252.2L648.6 255.7L657.9 258.7L667.3 261.2L676.6 263.5" fill="none" stroke="#8C3B2E" stroke-width="1.5" stroke-dasharray="6 3"/>
+<circle cx="442.8" cy="276.2" r="2.8" fill="#2F5D7C"/>
+<circle cx="452.1" cy="273.8" r="2.8" fill="#2F5D7C"/>
+<circle cx="461.5" cy="269.7" r="2.8" fill="#2F5D7C"/>
+<circle cx="470.8" cy="263.0" r="2.8" fill="#2F5D7C"/>
+<circle cx="480.2" cy="253.8" r="2.8" fill="#2F5D7C"/>
+<circle cx="489.5" cy="244.7" r="2.8" fill="#2F5D7C"/>
+<circle cx="498.9" cy="227.7" r="2.8" fill="#2F5D7C"/>
+<circle cx="508.3" cy="211.4" r="2.8" fill="#2F5D7C"/>
+<circle cx="517.6" cy="195.8" r="2.8" fill="#2F5D7C"/>
+<circle cx="527.0" cy="181.1" r="2.8" fill="#2F5D7C"/>
+<circle cx="536.3" cy="167.4" r="2.8" fill="#2F5D7C"/>
+<circle cx="545.7" cy="154.5" r="2.8" fill="#2F5D7C"/>
+<circle cx="555.0" cy="142.2" r="2.8" fill="#2F5D7C"/>
+<circle cx="564.4" cy="131.0" r="2.8" fill="#2F5D7C"/>
+<circle cx="573.7" cy="120.4" r="2.8" fill="#2F5D7C"/>
+<circle cx="583.1" cy="110.8" r="2.8" fill="#2F5D7C"/>
+<circle cx="592.5" cy="101.9" r="2.8" fill="#2F5D7C"/>
+<circle cx="601.8" cy="93.8" r="2.8" fill="#2F5D7C"/>
+<circle cx="611.2" cy="86.3" r="2.8" fill="#2F5D7C"/>
+<circle cx="620.5" cy="79.4" r="2.8" fill="#2F5D7C"/>
+<circle cx="629.9" cy="73.4" r="2.8" fill="#2F5D7C"/>
+<circle cx="639.2" cy="68.1" r="2.8" fill="#2F5D7C"/>
+<circle cx="648.6" cy="63.3" r="2.8" fill="#2F5D7C"/>
+<circle cx="657.9" cy="59.2" r="2.8" fill="#2F5D7C"/>
+<circle cx="667.3" cy="55.6" r="2.8" fill="#2F5D7C"/>
+<circle cx="676.6" cy="52.7" r="2.8" fill="#2F5D7C"/>
+<path d="M440.2 41.2h5.2v5.2h-5.2zM449.5 43.6h5.2v5.2h-5.2zM458.9 47.7h5.2v5.2h-5.2zM468.2 54.4h5.2v5.2h-5.2zM477.6 63.6h5.2v5.2h-5.2zM486.9 72.7h5.2v5.2h-5.2zM496.3 89.7h5.2v5.2h-5.2zM505.7 106.0h5.2v5.2h-5.2zM515.0 121.6h5.2v5.2h-5.2zM524.4 136.3h5.2v5.2h-5.2zM533.7 150.0h5.2v5.2h-5.2zM543.1 162.9h5.2v5.2h-5.2zM552.4 175.2h5.2v5.2h-5.2zM561.8 186.4h5.2v5.2h-5.2zM571.1 197.0h5.2v5.2h-5.2zM580.5 206.6h5.2v5.2h-5.2zM589.9 215.5h5.2v5.2h-5.2zM599.2 223.6h5.2v5.2h-5.2zM608.6 231.1h5.2v5.2h-5.2zM617.9 238.0h5.2v5.2h-5.2zM627.3 244.0h5.2v5.2h-5.2zM636.6 249.3h5.2v5.2h-5.2zM646.0 254.1h5.2v5.2h-5.2zM655.3 258.2h5.2v5.2h-5.2zM664.7 261.8h5.2v5.2h-5.2zM674.0 264.7h5.2v5.2h-5.2z" fill="#8C3B2E"/><text x="433.4" y="73.6" fill="#8C3B2E">Auger</text><text x="615.8" y="121.6" fill="#2F5D7C">X-ray</text></svg>
