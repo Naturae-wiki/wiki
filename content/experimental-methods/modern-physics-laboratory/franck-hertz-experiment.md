@@ -8,7 +8,7 @@ aliases: [esperimento di Franck-Hertz, esperienza di Franck e Hertz]
 references:
   - title: Franck–Hertz experiment
     author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Franck-Hertz_experiment
+    url: https://en.wikipedia.org/wiki/Franck%E2%80%93Hertz_experiment
     license: CC-BY-SA-4.0
     note: Checked the 1914 papers, the tube at 115 °C and 100 Pa, the dips every 4.9 V, the 254 nm light, the neon values, Bohr's reading and the growth of the spacing (Rapior et al. 2006).
 status: ai-draft

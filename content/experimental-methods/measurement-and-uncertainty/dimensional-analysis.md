@@ -8,7 +8,7 @@ aliases: [analisi dimensionale, teorema di Buckingham, teorema pi greco]
 references:
   - title: Dimensional analysis
     author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Dimension_(physical_quantity)
+    url: https://en.wikipedia.org/wiki/Dimensional_analysis
     license: CC-BY-SA-4.0
     note: Checked homogeneity, dimensionless arguments of functions, torque and energy as a limit of the method, and the roles of Fourier (1822) and Rayleigh (1877).
   - title: Buckingham π theorem

@@ -15,7 +15,7 @@ references:
     author: Wikipedia contributors
     url: https://en.wikipedia.org/wiki/GW170817
     license: CC-BY-SA-4.0
-    note: Checked the delay of 1.74 s, the distance of about 130 million light-years, the off-axis angle, the bounds on the speed of gravity and the times of the X-ray and radio afterglow.
+    note: Checked the delay of 1.74 s, the distance of about 130 million light-years, the off-axis angle (given as about 30 degrees), the bounds on the speed of gravity, the X-ray and radio afterglow times.
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

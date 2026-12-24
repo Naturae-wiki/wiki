@@ -13,7 +13,7 @@ references:
     note: Checked the wire and volume forms, the restriction to steady currents, the 1820 origin, the case of a moving point charge, and the zero divergence of the field.
   - title: Vacuum permeability
     author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Permeability_Of_Free_Space
+    url: https://en.wikipedia.org/wiki/Vacuum_permeability
     license: CC-BY-SA-4.0
     note: Checked the value of the constant, its units, and that since 2019 it is measured rather than exact, agreeing with 4 pi e-7 to about one part in 1e10.
 status: ai-draft

@@ -10,7 +10,7 @@ references:
     author: Wikipedia contributors
     url: https://en.wikipedia.org/wiki/Relativity_of_simultaneity
     license: CC-BY-SA-4.0
-    note: Checked the history (Lorentz's local time, Poincaré 1900, Einstein 1905, Comstock 1910), the carriage argument, and the slope v/c of the lines of simultaneity.
+    note: Checked the history (Lorentz's local time, Poincaré 1900, Einstein 1905, Comstock 1910), the carriage argument, and the lines of simultaneity (example with v = 0.25 c).
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

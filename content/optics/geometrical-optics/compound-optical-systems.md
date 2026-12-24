@@ -13,7 +13,7 @@ references:
     note: Checked the definitions of the focal, principal and nodal points, their coincidence when the medium is the same on both sides, and the history (Gauss 1841, Listing 1845).
   - title: Lens
     author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Lensmaker's_equation
+    url: https://en.wikipedia.org/wiki/Lens
     license: CC-BY-SA-4.0
     note: Checked the sign convention for the radii, focal length measured from the principal planes, back focal distance, and two lenses becoming afocal at a separation equal to the sum of the focal lengths.
 status: ai-draft

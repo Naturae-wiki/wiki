@@ -15,7 +15,7 @@ references:
     author: Wikipedia contributors
     url: https://en.wikipedia.org/wiki/Young%E2%80%93Laplace_equation
     license: CC-BY-SA-4.0
-    note: Checked the link between pressure jump and mean curvature, minimal surfaces for zero pressure difference, the history (Young, Laplace, Gauss) and the capillary length of water.
+    note: Checked pressure jump and curvature, minimal surfaces, the history (Young, Laplace, Gauss). It gives the capillary length of water as about 2 mm; 2.7 mm is computed here.
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

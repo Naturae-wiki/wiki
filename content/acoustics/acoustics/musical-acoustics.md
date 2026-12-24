@@ -10,7 +10,7 @@ references:
     author: "Wikipedia contributors"
     url: "https://en.wikipedia.org/wiki/Inharmonicity"
     license: "CC-BY-SA-4.0"
-    note: "Partials of stiff strings run sharp, quantities that set the coefficient, stretched piano octaves, mode locking in bowed and blown instruments, inharmonic percussion."
+    note: "Partials of stiff strings run sharp, quantities that set the coefficient, stretched piano octaves, mode locking in bowed and reed instruments, inharmonic percussion."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

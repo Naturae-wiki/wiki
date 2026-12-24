@@ -8,7 +8,7 @@ aliases: [legge di Coulomb, forza di Coulomb, forza elettrostatica]
 references:
   - title: Coulomb's law
     author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Electric_force
+    url: https://en.wikipedia.org/wiki/Coulomb%27s_law
     license: CC-BY-SA-4.0
     note: Checked the statement, the conditions of validity, the superposition principle, the history (Priestley 1767, Robison 1769, Cavendish, Coulomb 1785) and the tested range of distances.
   - title: Vacuum permittivity

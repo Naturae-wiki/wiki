@@ -8,7 +8,7 @@ aliases: [specchi e lenti, specchi sferici, lenti sottili]
 references:
   - title: Lens
     author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Thin_lens
+    url: https://en.wikipedia.org/wiki/Lens
     license: CC-BY-SA-4.0
     note: Checked the definition of a thin lens, the signs of object and image distance and magnification, that inverse focal lengths add for thin lenses close together, and the three principal rays.
   - title: Curved mirror

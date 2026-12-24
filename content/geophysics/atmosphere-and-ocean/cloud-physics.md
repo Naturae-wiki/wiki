@@ -8,14 +8,14 @@ aliases: [fisica delle nubi, microfisica delle nubi]
 references:
   - title: Cloud physics
     author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Cloud_Physics
+    url: https://en.wikipedia.org/wiki/Cloud_physics
     license: CC-BY-SA-4.0
     note: Checked that supersaturation rarely exceeds 1-2 percent, the role of nuclei, supercooling down to about -38 C, ice nucleating particles, the warm-rain process and Bergeron's mechanism.
   - title: Köhler theory
     author: Wikipedia contributors
     url: https://en.wikipedia.org/wiki/K%C3%B6hler_theory
     license: CC-BY-SA-4.0
-    note: Checked the Kelvin and Raoult terms, Köhler's 1936 paper, and the example of a 0.05 micrometre salt particle activating at 0.35 percent (0.34 percent with the formula here).
+    note: Checked the Kelvin and Raoult terms, Köhler's 1936 paper, and the example of a salt particle of dry diameter 0.05 micrometres, which grows freely at 0.35 percent but not at 0.3.
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

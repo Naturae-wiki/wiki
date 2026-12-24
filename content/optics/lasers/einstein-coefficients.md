@@ -13,7 +13,7 @@ references:
     note: Checked the definitions and units of the coefficients, their independence of the state of the gas, the change of B with the spectral variable, and the history (Einstein 1916, Dirac 1927).
   - title: Hydrogen line
     author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/21-cm_line
+    url: https://en.wikipedia.org/wiki/Hydrogen_line
     license: CC-BY-SA-4.0
     note: Source of the frequency (1420.4 MHz), the spontaneous emission rate of 2.9e-15 per second and the lifetime of about 11 million years.
 status: ai-draft

@@ -8,7 +8,7 @@ aliases: [coerenza spaziale, coerenza trasversale]
 references:
   - title: Coherence (physics)
     author: Wikipedia contributors
-    url: https://en.wikipedia.org/wiki/Spatial_coherence
+    url: https://en.wikipedia.org/wiki/Coherence_(physics)
     license: CC-BY-SA-4.0
     note: Checked the definition of spatial coherence as correlation between points, coherence area as the range with significant interference, visibility as its measure, and the filament and pinhole examples.
   - title: Betelgeuse
