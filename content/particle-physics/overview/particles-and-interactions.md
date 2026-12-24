@@ -37,7 +37,7 @@ The matter particles are **fermions** of spin $\tfrac12$, measured in units of t
 | 2 | charm $c$, $1.3\unit{GeV}$ | strange $s$, $90\unit{MeV}$ | muon $\mu$, $106\unit{MeV}$ | $\nu_\mu$ |
 | 3 | top $t$, $173\unit{GeV}$ | bottom $b$, $4.2\unit{GeV}$ | tau $\tau$, $1.78\unit{GeV}$ | $\nu_\tau$ |
 
-Neutrinos have masses too, but they are so small that only upper limits of around an electronvolt are known. Ordinary matter is made entirely of the first generation: up and down quarks form protons and neutrons, and electrons complete the atoms. The heavier quarks and charged leptons appear in cosmic rays and accelerators and decay quickly into lighter particles.
+Neutrinos have masses too, but so small that their values are not yet known: each lies below about an electronvolt, and *neutrino oscillations* show that at least one is $0.05\unit{eV}$ or more. Ordinary matter is made entirely of the first generation: up and down quarks form protons and neutrons, and electrons complete the atoms. The heavier quarks and charged leptons appear in cosmic rays and accelerators and decay quickly into lighter particles.
 
 Each quark also carries one of three **colour** charges, the charge of the strong interaction. Quarks are never seen alone: they are confined inside **hadrons**, almost always three quarks (baryons, such as the proton) or a quark and an antiquark (mesons, such as the pion); a few exotic hadrons with four or five quarks and antiquarks are also known. Every particle has an antiparticle with the same mass and opposite charges; for a few neutral particles, such as the photon, the antiparticle is the particle itself.
 

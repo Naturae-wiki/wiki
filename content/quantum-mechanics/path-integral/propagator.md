@@ -125,7 +125,7 @@ The Gaussian integral over $y$ turns the two prefactors into the single one with
 - **Treating $|K|^2\,\dd x$ as a normalized probability.** The state $|x'\rangle$ is not normalizable, and here $\int|K_0|^2\dd x$ diverges. Probabilities come from $|\psi|^2$, after the integration over the initial state.
 - **Adding probabilities at the intermediate time.** The composition rule adds amplitudes. Replacing each $K$ by $|K|^2$ would describe a particle whose position is measured on the way.
 - **Dropping the factor $\sqrt{1/\mathrm i}$.** The constant phase $-\pi/4$ is needed for the composition rule and for the limit $K_0\to\delta(x-x')$ as $t\to0$.
-- **Confusing the propagator with the Green's function.** The retarded [Green's function](../../differential-equations/greens-functions/propagators.md) is $G = \theta(t)\,K/\mathrm i\hbar$, where the step function $\theta(t)$ is $1$ for $t>0$ and $0$ for $t<0$. It satisfies the equation with a source $\delta(t)\,\delta(x-x')$, whereas $K$ satisfies the equation without a source. Field theory often uses "propagator" for a Green's function.
+- **Confusing the propagator with the Green's function.** The retarded [Green's function](../../differential-equations/greens-functions/propagators.md) is $G = \theta(t)\,K/\mathrm i\hbar$, where the step function $\theta(t)$ is $1$ for $t>0$ and $0$ for $t<0$. It satisfies $(\mathrm i\hbar\,\partial_t-H)\,G = \delta(t)\,\delta(x-x')$; the linked page puts the same source in $(\partial_t+\mathrm iH/\hbar)\,G$ and so has $G = \theta(t)\,K$. By contrast, $K$ satisfies the equation without a source. Field theory often uses "propagator" for a Green's function.
 
 ## Limits and connections
 

@@ -63,7 +63,7 @@ $$
 
 *Check.* On the left, the logarithm is $\ln(6.0465/0.8102) = 2.0100$, which times $2.4$ is $4.824$; the other two terms add $1.277 - 4.972 = -3.695$, for a total of $1.129$. On the right, $0.6470\times1.7454 = 1.129$. The two shaded areas are $0.0618$ each.
 
-*For carbon dioxide*, with $T_c = 304.2\unit{K}$ and $p_c = 7.38\unit{MPa}$, this isotherm is at $273.8\unit{K}$ and the predicted vapour pressure is $4.8\unit{MPa}$. The measured one is about $3.5\unit{MPa}$. The construction itself is exact thermodynamics; the discrepancy belongs to the van der Waals equation that is fed into it.
+*For carbon dioxide*, with $T_c = 304.1\unit{K}$ and $p_c = 7.38\unit{MPa}$, this isotherm is at $273.7\unit{K}$ and the predicted vapour pressure is $4.8\unit{MPa}$. The measured one is about $3.5\unit{MPa}$. The construction itself is exact thermodynamics; the discrepancy belongs to the van der Waals equation that is fed into it.
 
 ## The same rule seen from the free energy
 

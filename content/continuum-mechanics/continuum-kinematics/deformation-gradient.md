@@ -28,7 +28,7 @@ $$
 F_{iJ}(\vec X,t)=\frac{\partial \chi_i(\vec X,t)}{\partial X_J},\qquad i,J\in\{1,2,3\}.
 $$
 
-The convention of writing current-configuration indices in lower case and reference indices in upper case, as in [index notation](../../geometry/vector-and-tensor-calculus/index-notation.md), is a reminder that $F$ connects two different configurations. It is often called a two-point tensor for that reason. Since both $\vec x$ and $\vec X$ are lengths, $F$ is dimensionless.
+In [index notation](../../geometry/vector-and-tensor-calculus/index-notation.md), the convention of writing current-configuration indices in lower case and reference indices in upper case is a reminder that $F$ connects two different configurations. It is often called a two-point tensor for that reason. Since both $\vec x$ and $\vec X$ are lengths, $F$ is dimensionless.
 
 Its meaning comes from a first-order Taylor expansion. Take two neighbouring material points with labels $\vec X$ and $\vec X+\dd\vec X$. Their current positions differ by
 

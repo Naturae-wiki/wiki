@@ -124,7 +124,7 @@ Six moves suffice, and no shorter solution exists: of the 16 positions that can 
 
 Marking a vertex when it leaves the queue, and not when it enters, lets it be queued several times before it is processed. In the example D would be queued by B and again by C. If its list is read again each time, the bound on the running time is lost; if its parent is overwritten, the tree may change as well.
 
-Breadth-first search counts edges and ignores their weights. If the direct road from A to B is 10 km long and the route through C consists of two roads of 1 km, the search reports the direct road, which has fewer edges but is five times as long. It gives shortest routes by length only when all edges have the same positive length.
+Breadth-first search counts edges and ignores their weights. If the direct road from A to B is 10 km long and the route through C consists of two roads of 1 km, the search reports the direct road, which has fewer edges but is five times as long. In general, it gives shortest routes by length only when all edges have the same positive length.
 
 Replacing the queue with a stack destroys the layers, and with them the guarantee on distances. Finally, a single search explores only what the source can reach. To visit a whole graph, repeat the search from each vertex not yet discovered, keeping the marks between one search and the next; the total cost is still $O(n+m)$.
 

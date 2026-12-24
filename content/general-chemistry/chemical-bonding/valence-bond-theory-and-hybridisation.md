@@ -36,7 +36,7 @@ This picture works directly for $\mathrm{H_2}$, but runs into trouble with carbo
 
 ## Overlap, sigma bonds and pi bonds
 
-Take two hydrogen atoms, each with one electron in a $1s$ orbital. As they approach, the orbitals begin to share the same region of space, and the electron pair is attracted by both nuclei. The energy falls until the repulsions between the nuclei and between the electrons balance the gain, at $74\unit{pm}$, where the molecule lies $436\unit{kJ/mol}$ below the separated atoms.
+Take two hydrogen atoms, each with one electron in a $1s$ orbital. As they approach, the orbitals begin to share the same region of space, and the electron pair is attracted by both nuclei. The energy falls until the repulsions between the nuclei and between the electrons balance the gain, at $74\unit{pm}$. Separating the atoms again takes $436\unit{kJ/mol}$.
 
 Two kinds of overlap must be distinguished.
 

@@ -27,7 +27,7 @@ $$
 
 so the energy $\tfrac12m\dot x^2 + V(x)$ is conserved, and a particle held between two turning points moves back and forth periodically. The two terms play different parts.
 
-- The **cubic force** $\alpha x^3$ is symmetric: it changes both sides of the well alike. With $\alpha > 0$ the force is *hardening*, stronger than linear; with $\alpha < 0$ it is *softening*. When $\beta = 0$ this is the undriven, undamped [Duffing oscillator](../nonlinear-dynamics-and-chaos/duffing-oscillator.md).
+- The **cubic force** $\alpha x^3$ is symmetric: it changes both sides of the well alike. With $\alpha > 0$ the force is *hardening*, stronger than linear; with $\alpha < 0$ it is *softening*. When $\beta = 0$ this is the undriven, undamped [Duffing oscillator](../nonlinear-dynamics-and-chaos/duffing-oscillator.md), where the cubic coefficient is usually called $\beta$ instead of $\alpha$.
 - The **quadratic force** $\beta x^2$ makes the well lopsided: stiffer on one side, softer on the other.
 
 ![Left: a lopsided well (solid) with quadratic force coefficient $\beta < 0$ and the parabola of the same curvature (dashed). Horizontal lines join the turning points at five energies; the dots mark their midpoints, which move towards the gentle side as the energy grows. Right: frequency against squared amplitude for a cubic force, exact (solid) and with the first correction only (dashed). The dot marks the worked example.](../../../figures/mechanics/oscillations/anharmonic-wells-and-frequency.svg)

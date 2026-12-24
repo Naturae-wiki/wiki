@@ -99,7 +99,7 @@ Check: $+1 + 3\times(-\tfrac23) = -1$, the charge of the ion. The three bonds mu
 
 ## Comparison with measured values
 
-Benzene, $\mathrm{C_6H_6}$, has two equivalent forms with alternating single and double bonds, so every C–C bond should have order $1.5$. An average C–C single bond is $154\unit{pm}$ long and a double bond $133\unit{pm}$. All six bonds of benzene measure about $139\unit{pm}$: they are equal, and lie between the two values, as predicted.
+Benzene, $\mathrm{C_6H_6}$, has two equivalent forms with alternating single and double bonds, so every C–C bond should have order $1.5$. An average C–C single bond is $154\unit{pm}$ long and a double bond $134\unit{pm}$. All six bonds of benzene measure about $139\unit{pm}$: they are equal, and lie between the two values, as predicted.
 
 Delocalisation also lowers the energy. Benzene is more stable, by about $150\unit{kJ/mol}$, than expected for a hypothetical ring with three fixed double bonds. This difference is called the **resonance energy**. It compares a real molecule with an imaginary one, so its value depends on how the reference is chosen.
 

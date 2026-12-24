@@ -105,9 +105,9 @@ Landau's formula must give the same. In the moving liquid the Fermi sphere is di
 
 ## Worked example: liquid helium-3
 
-Helium-3 atoms are fermions of spin $\tfrac12$. At zero pressure and low temperature the liquid has $n = 16.28\unit{nm^{-3}}$, so $k_\text{F} = (3\pi^2n)^{1/3} = 7.84\unit{nm^{-1}}$.
+Helium-3 atoms are fermions of spin $\tfrac12$. At zero pressure and low temperature the liquid has $n = 16.35\unit{nm^{-3}}$, so $k_\text{F} = (3\pi^2n)^{1/3} = 7.85\unit{nm^{-1}}$.
 
-**From the heat capacity.** Its measured slope gives $m^*/m = 2.80$, hence $F_1^\text{s} = 5.4$. The Fermi velocity is $v_\text{F}^* = \hbar k_\text{F}/m^* = 59.0\unit{m/s}$, and $E_\text{F}^*/k_\text{B} = 1.77\unit K$, instead of $4.94\unit K$ for free atoms.
+**From the heat capacity.** Its measured slope gives $m^*/m = 2.80$, hence $F_1^\text{s} = 5.4$. The Fermi velocity is $v_\text{F}^* = \hbar k_\text{F}/m^* = 59.0\unit{m/s}$, and $E_\text{F}^*/k_\text{B} = 1.77\unit K$, instead of $4.96\unit K$ for free atoms.
 
 **From sound.** The sound velocity $c$ obeys $mc^2 = n\,\partial\mu/\partial n$. With the results above, $c^2 = \tfrac13(v_\text{F}^*)^2(m^*/m)(1+F_0^\text{s})$. The measured $c\approx183\unit{m/s}$ gives $1+F_0^\text{s} = 10.3$. The liquid is thus harder to compress than the free gas by a factor $10.3/2.80 = 3.7$: the atoms have hard cores.
 
