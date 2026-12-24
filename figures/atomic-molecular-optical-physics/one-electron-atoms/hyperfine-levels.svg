@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 330" width="660" height="330" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<text x="90" y="22" font-weight="bold">hydrogen 1s, <tspan font-style="italic">I</tspan> = 1/2</text>
+<path d="M40 160h90" stroke="#2b2724" stroke-width="2"/>
+<text x="60" y="178"><tspan font-style="italic">J</tspan> = 1/2</text>
+<path d="M130 160L170 118" stroke="#2b2724" stroke-dasharray="3 3" fill="none"/>
+<path d="M130 160L170 288" stroke="#2b2724" stroke-dasharray="3 3" fill="none"/>
+<path d="M130 160H270" stroke="#B07A2A" stroke-dasharray="7 4"/>
+<text x="274" y="164" fill="#B07A2A" font-size="11">mean</text>
+<path d="M170 118h90" stroke="#8C3B2E" stroke-width="3"/>
+<text x="195" y="110" fill="#8C3B2E"><tspan font-style="italic">F</tspan> = 1</text>
+<text x="120" y="122" font-size="11">1/4 <tspan font-style="italic">A</tspan></text>
+<circle cx="206" cy="127" r="3" fill="#8C3B2E"/>
+<circle cx="215" cy="127" r="3" fill="#8C3B2E"/>
+<circle cx="224" cy="127" r="3" fill="#8C3B2E"/>
+<path d="M170 288h90" stroke="#2F5D7C" stroke-width="3"/>
+<text x="195" y="280" fill="#2F5D7C"><tspan font-style="italic">F</tspan> = 0</text>
+<text x="120" y="292" font-size="11">−3/4 <tspan font-style="italic">A</tspan></text>
+<rect x="212" y="294" width="6" height="6" fill="#2F5D7C"/>
+<path d="M290 120V286M286 278L290 286L294 278M286 128L290 120L294 128" stroke="#5B7F3A" stroke-width="1.5" fill="none"/>
+<text x="80" y="318" fill="#5B7F3A"><tspan font-style="italic">A</tspan> = 1420.406 MHz (21.1 cm)</text>
+<text x="410" y="22" font-weight="bold">caesium-133 6s, <tspan font-style="italic">I</tspan> = 7/2</text>
+<path d="M360 160h90" stroke="#2b2724" stroke-width="2"/>
+<text x="380" y="178"><tspan font-style="italic">J</tspan> = 1/2</text>
+<path d="M450 160L490 86" stroke="#2b2724" stroke-dasharray="3 3" fill="none"/>
+<path d="M450 160L490 256" stroke="#2b2724" stroke-dasharray="3 3" fill="none"/>
+<path d="M450 160H590" stroke="#B07A2A" stroke-dasharray="7 4"/>
+<text x="594" y="164" fill="#B07A2A" font-size="11">mean</text>
+<path d="M490 86h90" stroke="#8C3B2E" stroke-width="3"/>
+<text x="515" y="78" fill="#8C3B2E"><tspan font-style="italic">F</tspan> = 4</text>
+<text x="440" y="90" font-size="11">7/4 <tspan font-style="italic">A</tspan></text>
+<circle cx="499" cy="95" r="3" fill="#8C3B2E"/>
+<circle cx="508" cy="95" r="3" fill="#8C3B2E"/>
+<circle cx="517" cy="95" r="3" fill="#8C3B2E"/>
+<circle cx="526" cy="95" r="3" fill="#8C3B2E"/>
+<circle cx="535" cy="95" r="3" fill="#8C3B2E"/>
+<circle cx="544" cy="95" r="3" fill="#8C3B2E"/>
+<circle cx="553" cy="95" r="3" fill="#8C3B2E"/>
+<circle cx="562" cy="95" r="3" fill="#8C3B2E"/>
+<circle cx="571" cy="95" r="3" fill="#8C3B2E"/>
+<path d="M490 256h90" stroke="#2F5D7C" stroke-width="3"/>
+<text x="515" y="248" fill="#2F5D7C"><tspan font-style="italic">F</tspan> = 3</text>
+<text x="440" y="260" font-size="11">−9/4 <tspan font-style="italic">A</tspan></text>
+<rect x="505" y="262" width="6" height="6" fill="#2F5D7C"/>
+<rect x="514" y="262" width="6" height="6" fill="#2F5D7C"/>
+<rect x="523" y="262" width="6" height="6" fill="#2F5D7C"/>
+<rect x="532" y="262" width="6" height="6" fill="#2F5D7C"/>
+<rect x="541" y="262" width="6" height="6" fill="#2F5D7C"/>
+<rect x="550" y="262" width="6" height="6" fill="#2F5D7C"/>
+<rect x="559" y="262" width="6" height="6" fill="#2F5D7C"/>
+<path d="M610 88V254M606 246L610 254L614 246M606 96L610 88L614 96" stroke="#5B7F3A" stroke-width="1.5" fill="none"/>
+<text x="400" y="318" fill="#5B7F3A">4 <tspan font-style="italic">A</tspan> = 9192.632 MHz (3.26 cm)</text>
+</svg>
