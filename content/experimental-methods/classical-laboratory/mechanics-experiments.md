@@ -50,7 +50,7 @@ The factor 2 comes from $T^2$: differentiating, $\dd g/g=\dd L/L-2\,\dd T/T$. Ra
 
 **Several lengths.** In panel (a), lengths of $0.30$ to $1.10\unit{m}$ give $T^2$ values from $1.22$ to $4.45\unit{s^2}$ (an illustrative set, made with small timing offsets of a few hundredths of a second). The least-squares slope is $4.035\pm0.026\unit{s^2/m}$, so $g=4\pi^2/4.035=9.78\pm0.06\unit{m/s^2}$, and the intercept, $-0.005\unit{s^2}$, is consistent with zero.
 
-**Free fall.** For $h=1.000\unit{m}$, $t=\sqrt{2h/g}\approx0.452\unit{s}$. A timing error of $1\unit{ms}$ changes $g$ by $2\times0.001/0.452\approx0.44\%$, so the timer must be good to a fraction of a millisecond for a result as good as the pendulum's.
+**Free fall.** For $h=1.000\unit{m}$, $t=\sqrt{2h/g}\approx0.452\unit{s}$. A timing error of $1\unit{ms}$ changes $g$ by $2\times0.001/0.452\approx0.44\%$, so a timer good to a millisecond already gives a result as good as the pendulum's.
 
 **Spring.** A $0.200\unit{kg}$ mass stretches a spring by $0.098\unit{m}$: $k=0.200\times9.81/0.098\approx20.0\unit{N/m}$. The predicted period is $2\pi\sqrt{0.200/20.0}\approx0.628\unit{s}$, but with a $30\unit{g}$ spring it is $2\pi\sqrt{0.210/20.0}\approx0.644\unit{s}$, a $2.5\%$ difference that a careful measurement easily sees.
 
@@ -63,7 +63,7 @@ The factor 2 comes from $T^2$: differentiating, $\dd g/g=\dd L/L-2\,\dd T/T$. Ra
 ## Common mistakes
 
 - **Measuring $L$ to the top of the bob,** not its centre.
-- **Timing one swing,** or counting "one" at the start, which gives 21 swings for 20.
+- **Timing one swing,** or counting "one" at the start, which gives 19 swings for 20.
 - **Large amplitudes,** which bias $g$ low because the period is too long.
 - **Quoting too many digits:** the uncertainty fixes the last meaningful digit of the result.
 - **Treating a systematic error as random:** repeating the same biased measurement only makes the wrong answer look more precise.

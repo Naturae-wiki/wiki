@@ -40,7 +40,7 @@ status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []
 ---
-Look up at night and every star seems fixed to the inside of a huge dome. Their distances are wildly different, but to locate an object we only need its **direction**, and a direction is a point on a sphere. Astronomers therefore picture the **celestial sphere**: a sphere of arbitrary radius centred on the observer, onto which every object is projected along the line of sight. Fixing a point on it takes two angles, exactly as latitude and longitude fix a place on Earth. A **celestial coordinate system** is a choice of which great circle plays the role of the equator and where longitude starts; different choices suit different questions, and all of them are rotations of one another.
+Look up at night and every star seems fixed to the inside of a huge dome. Their distances are wildly different, but to locate an object we only need its **direction**, and a direction is a point on a sphere. Astronomers therefore picture the **celestial sphere**: a sphere of arbitrary radius centred on the observer, onto which every object is projected along the line of sight. Fixing a point on it takes two angles, exactly as latitude and longitude fix a place on Earth. A **celestial coordinate system** is a choice of which great circle plays the role of the equator and where longitude starts; different choices suit different questions, and all of them are rotations of one another, apart from the sense in which the longitude is counted.
 
 ## The celestial sphere and the recipe for a coordinate system
 
@@ -88,7 +88,7 @@ A star crosses the meridian (it **transits**) when $\mathrm{LST} = \alpha$.
 
 ## Changing from one system to another
 
-Since all these systems share the centre and differ only in orientation, converting is a rotation. The cleanest way is to write $\vers{s}$ in the old frame, write the new axes in the old frame, and take [dot products](../../geometry/vector-algebra/dot-product.md): each component of $\vers{s}$ along a new unit axis is $\vers{s}$ dotted with that axis.
+Since all these systems share the centre and differ only in orientation, converting is a rotation, combined with a reversal of sense when one longitude runs eastward and the other westward. The cleanest way is to write $\vers{s}$ in the old frame, write the new axes in the old frame, and take [dot products](../../geometry/vector-algebra/dot-product.md): each component of $\vers{s}$ along a new unit axis is $\vers{s}$ dotted with that axis.
 
 Take equatorial to horizontal for an observer at geographic latitude $\varphi$. As the meridian section below shows, the celestial pole stands at altitude $\varphi$ above the north point. Use the hour-angle frame: $\vers{P}$ towards the north celestial pole, $\vers{Q}$ towards the point where the meridian crosses the celestial equator above the horizon, and $\vers{W}$ towards the west point of the horizon, which lies on the equator at $H = 6\ \mathrm{h}$. Then
 
@@ -145,12 +145,12 @@ $$
 
 Both are negative, so $A$ lies between $180^\circ$ and $270^\circ$: $A = 180^\circ + \arctan(0.4789/0.8282) = 210.0^\circ$, a little west of south-south-west.
 
-**Rising and setting.** Setting $a = 0$ in the altitude formula gives $\cos H_0 = -\tan\varphi\tan\delta = -1.257\times(-0.3004) = 0.3777$, so $H_0 = 67.8^\circ = 4\ \mathrm{h}\,31\ \mathrm{min}$. Sirius is above the geometric horizon for $2H_0 \approx 9\ \mathrm{h}$ of each sidereal day.
+**Rising and setting.** Setting $a = 0$ in the altitude formula gives $\cos H_0 = -\tan\varphi\tan\delta = -1.257\times(-0.3004) = 0.3776$, so $H_0 = 67.8^\circ = 4\ \mathrm{h}\,31\ \mathrm{min}$. Sirius is above the geometric horizon for $2H_0 \approx 9\ \mathrm{h}$ of each sidereal day.
 
 **Galactic latitude.** With $\alpha - \alpha_\text{NGP} = -91.57^\circ$,
 
 $$
-\sin b = 0.4560\times(-0.2877) + 0.8900\times0.9577\times(-0.0274) = -0.1312 - 0.0234 = -0.1545,
+\sin b = 0.4560\times(-0.2877) + 0.8900\times0.9577\times(-0.0274) = -0.1312 - 0.0234 = -0.1546,
 $$
 
 so $b = -8.89^\circ$: Sirius lies just south of the plane of the Milky Way. The full conversion gives $l = 227.2^\circ$.
@@ -171,7 +171,7 @@ so $b = -8.89^\circ$: Sirius lies just south of the plane of the Milky Way. The 
 - **Opposite senses.** Right ascension grows eastward, hour angle westward. Mixing them flips east and west.
 - **Azimuth conventions.** Some texts measure azimuth from south towards west; this page uses north through east. State which.
 - **Quadrants.** $\arctan(y/x)$ cannot tell $30^\circ$ from $210^\circ$; use $\operatorname{atan2}$, as in the example.
-- **Forgetting the epoch.** Earth's axis precesses, so the celestial poles and the equinox drift by about $50.3''$ per year, one turn in about $26\,000$ years. Equatorial and ecliptic coordinates are always given for an equinox, usually J2000.0; by 2026 the equinox has moved about $22'$.
+- **Forgetting the epoch.** Earth's axis precesses, so the equinox drifts along the ecliptic by about $50.3''$ per year, one turn in about $26\,000$ years, while the celestial poles circle the ecliptic poles in the same time. Equatorial and ecliptic coordinates are always given for an equinox, usually J2000.0; by 2026 the equinox has moved about $22'$.
 - **Taking altitudes literally near the horizon.** These formulas are geometric. Atmospheric refraction lifts objects near the horizon by about half a degree, and for nearby bodies such as the Moon the observer's offset from Earth's centre (parallax) matters.
 
 ## Where this leads

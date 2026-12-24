@@ -95,7 +95,7 @@ $$
 \frac{142.05\unit{ns}}{0.12\unit{ns}}\approx 1.2\times10^{3},
 $$
 
-the same order as $1/\alpha$, with the rest from the larger three-body phase space and numerical factors of the full calculation. The higher modes are rarer still: the four-photon decay of para-positronium has a branching ratio of about $1.4\times10^{-6}$.
+between eight and nine times $1/\alpha$. The rest comes from the numerical factors of the full calculation, including the small phase space available to three photons: to lowest order the ratio is $9\pi/[4(\pi^2-9)\,\alpha]\approx1.1\times10^{3}$. The higher modes are rarer still: the four-photon decay of para-positronium has a branching ratio of about $1.4\times10^{-6}$.
 
 ## Worked example 2: the neutral pion
 

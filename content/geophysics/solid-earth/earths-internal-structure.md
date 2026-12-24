@@ -24,7 +24,7 @@ status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []
 ---
-Nobody has ever seen the inside of the Earth. The deepest hole ever drilled reaches about $12\unit{km}$, less than $0.2\,\%$ of the way to the centre. Everything we know about the interior below that comes from indirect evidence: how much the planet weighs, how it spins, and above all how the waves from earthquakes travel through it. Put together, these measurements give a clear picture of a planet built in shells, like an onion: a thin rocky **crust**, a thick solid but slowly flowing **mantle**, a liquid iron **outer core**, and a solid iron **inner core**. This page describes those layers and shows how physics, starting from a few numbers anyone can check, forces this structure on us.
+Nobody has ever seen the inside of the Earth. The deepest hole ever drilled reaches about $12\unit{km}$, less than $0.2\,\%$ of the way to the centre. Almost everything we know about the interior below that comes from indirect evidence: how much the planet weighs, how it spins, and above all how the waves from earthquakes travel through it. Put together, these measurements give a clear picture of a planet built in shells, like an onion: a thin rocky **crust**, a thick solid but slowly flowing **mantle**, a liquid iron **outer core**, and a solid iron **inner core**. This page describes those layers and shows how physics, starting from a few numbers anyone can check, forces this structure on us.
 
 ## The layers
 
@@ -41,7 +41,7 @@ The crust is thin under the oceans (about $5$ to $10\unit{km}$) and thick under 
 
 ![Left: half of a cross-section through the Earth, to scale, with boundary depths in kilometres; the crust is too thin to show except as the outline. Right: approximate density against depth, after the Preliminary Reference Earth Model, with the mean density $5.51\unit{g/cm^3}$ dashed.](../../../figures/geophysics/solid-earth/earth-layers-density.svg)
 
-The density values in the table and figure are rounded from the standard one-dimensional reference model of the Earth, built in 1981 from thousands of seismic observations. They are averages over depth; the real Earth varies a little from place to place.
+The density values in the table and figure are rounded from the standard one-dimensional reference model of the Earth, built in 1981 from thousands of seismic observations. They are averages around the globe at each depth; the real Earth varies a little from place to place.
 
 ## Evidence one: the planet is denser than its rocks
 
@@ -59,7 +59,7 @@ $$
 
 With $g = 9.82\unit{m/s^2}$ (gravity alone, without the small effect of rotation) and $R = 6.371\times10^6\unit{m}$, this gives $M = 5.97\times10^{24}\unit{kg}$ and $\bar\rho = 5.51\times10^3\unit{kg/m^3}$. Dimensional check: $(\mathrm{m/s^2}) / (\mathrm{m^3\,kg^{-1}\,s^{-2}}\cdot\mathrm{m}) = \mathrm{kg/m^3}$, as a density must be.
 
-Surface rocks have densities of only $2.7$ to $3.0\unit{g/cm^3}$, half the mean. So the interior must contain much denser material. Compression alone cannot make ordinary rock twice as dense, so something heavier, and iron is the obvious candidate, must sit at depth. Iron meteorites, thought to be fragments of the cores of broken small planets, support the idea.
+Surface rocks have densities of only $2.7$ to $3.0\unit{g/cm^3}$, half the mean. So the interior must contain much denser material. Pressure makes deep rock denser, but not enough: even at the base of the mantle it reaches only about $5.6\unit{g/cm^3}$, barely the mean. So something heavier, and iron is the obvious candidate, must sit at depth. Iron meteorites, thought to be fragments of the cores of broken small planets, support the idea.
 
 ## Evidence two: how the Earth spins
 
@@ -73,7 +73,7 @@ $$
 \rho_c = \frac{\bar\rho - \rho_m(1-x^3)}{x^3} = \frac{5.51 - 4.5\times0.837}{0.163} \approx 10.7\unit{g/cm^3}
 $$
 
-The core needed is about twice as dense as the mantle, close to the reference model. It holds about $32\,\%$ of the Earth's mass in $16\,\%$ of its volume. Now test this model against the spin. A uniform sphere of density $\rho$ and radius $r$ has moment of inertia $\tfrac{8\pi}{15}\rho r^5$, so for two layers
+The core needed is about $2.4$ times as dense as the mantle, close to the reference model. It holds about $32\,\%$ of the Earth's mass in $16\,\%$ of its volume. Now test this model against the spin. A uniform sphere of density $\rho$ and radius $r$ has moment of inertia $\tfrac{8\pi}{15}\rho r^5$, so for two layers
 
 $$
 \frac{C}{MR^2} = \frac25\,\frac{\rho_c x^5 + \rho_m(1-x^5)}{\bar\rho} = 0.4\times\frac{10.7\times0.0486 + 4.5\times0.951}{5.51} \approx 0.348
@@ -81,13 +81,13 @@ $$
 
 ## Checks and what they tell us
 
-The two-layer answer, $0.348$, lies between the uniform sphere ($0.4$) and the measured $0.3307$. Two limits make sense: if $\rho_c = \rho_m$ the formula gives back $0.4$, and the more mass is pushed into the core, the smaller the factor. That the real Earth sits lower still says that density also rises *within* the mantle and core, because the enormous pressure at depth compresses the rock and iron. The figure shows exactly this: steady increases inside each layer, plus jumps at the boundaries.
+The two-layer answer, $0.348$, lies between the uniform sphere ($0.4$) and the measured $0.3307$. Two limits make sense: if $\rho_c = \rho_m$ the formula gives back $0.4$, and the more mass is pushed into the core, the smaller the factor. Since $4.5\unit{g/cm^3}$ is close to the mantle's true average, the fact that the real Earth sits lower still says that density also rises *within* the mantle and core, because the enormous pressure at depth compresses the rock and iron. The figure shows exactly this: steady increases inside each layer, plus jumps at the boundaries.
 
 ## Evidence three: earthquake waves
 
 Earthquakes send out two kinds of body waves: compressional P waves, which travel through solids and liquids, and shear S waves, which travel only through solids because a liquid cannot resist shear. Their speeds depend on the material, so their paths bend and reflect at every boundary.
 
-Stations more than about $104°$ of arc from an earthquake receive no direct S waves. Richard Oldham noticed missing S waves in 1906, and Beno Gutenberg placed the boundary responsible near $2900\unit{km}$ depth in 1913. The simplest explanation is a liquid outer core that blocks S waves. P waves do cross the core, but they slow down sharply on entering it and are bent so strongly that there is a P-wave shadow between about $104°$ and $140°$. In 1936 Inge Lehmann found weak P waves arriving inside this shadow and explained them by reflection from a solid inner core.
+Stations more than about $104°$ of arc from an earthquake receive no direct S waves. Richard Oldham inferred a central core in 1906 from waves that arrived late at distant stations, and Beno Gutenberg placed its boundary near $2900\unit{km}$ depth in 1913. The simplest explanation is a liquid outer core that blocks S waves. P waves do cross the core, but they slow down sharply on entering it and are bent so strongly that there is a P-wave shadow between about $104°$ and $140°$. In 1936 Inge Lehmann found weak P waves arriving inside this shadow and explained them by reflection from a distinct inner core, which was later recognised to be solid.
 
 A liquid, electrically conducting outer core also explains the Earth's magnetic field, which is generated by the flow of molten iron.
 

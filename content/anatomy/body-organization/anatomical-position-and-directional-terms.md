@@ -36,7 +36,7 @@ In the anatomical position the body stands upright and at rest, with:
 - the forearms turned so that the palms face forwards and the thumbs point away from the body;
 - the lower limbs straight, with the feet flat on the ground, together or slightly apart.
 
-The palms-forward detail matters. When the arms hang relaxed, the palms usually face the thighs and the two bones of the forearm, the radius and the ulna, cross each other. Turning the palms forwards (supination) brings the two bones side by side, so each can be described as lying on one side of the forearm without qualification.
+The palms-forward detail matters. When the arms hang relaxed, the palms usually face the thighs, and if they are turned to face backwards (pronation) the two bones of the forearm, the radius and the ulna, cross each other. Turning the palms forwards (supination) brings the two bones side by side, so each can be described as lying on one side of the forearm without qualification.
 
 **The position is a convention, not a requirement.** Directional terms always refer to the body as if it were in the anatomical position. A hand is distal to the shoulder even when the elbow is bent and the hand is raised above the head, and the face of a person lying on their back is still on the anterior side of the head. Lying face up is called **supine** and lying face down **prone**; these describe the actual posture, and do not change the meaning of any directional term.
 

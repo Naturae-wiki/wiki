@@ -63,9 +63,9 @@ $$
 \omega_{pe} = \sqrt{\frac{n_e e^2}{\varepsilon_0 m_e}}, \qquad f_{pe} = \frac{\omega_{pe}}{2\pi} \approx 8.98\unit{Hz}\times\sqrt{n_e/(1\unit{m^{-3}})} .
 $$
 
-This **electron plasma frequency** is the natural rate at which a plasma restores neutrality. Electromagnetic waves below it cannot propagate through the plasma, because the electrons follow the wave's field and cancel it; waves above it pass through. The two scales are linked: $\lambda_D\,\omega_{pe} = \sqrt{k_B T_e/m_e}$, the thermal speed of the electrons, so the Debye length is the distance an electron travels in about one plasma period divided by $2\pi$.
+This **electron plasma frequency** is the natural rate at which a plasma restores neutrality. Without a background magnetic field, electromagnetic waves below it cannot propagate through the plasma, because the electrons follow the wave's field and cancel it; waves above it pass through. The two scales are linked: $\lambda_D\,\omega_{pe} = \sqrt{k_B T_e/m_e}$, the thermal speed of the electrons, so the Debye length is the distance an electron travels in about one plasma period divided by $2\pi$.
 
-![Electron density against electron temperature on logarithmic axes, with dashed lines of constant Debye length from 1 nm to 1 km and a solid line where one electron sits in each Debye sphere. Typical plasmas, from intergalactic gas through the solar wind, the ionosphere, glow discharges and tokamaks to the solar core, all lie on the side where the Debye sphere holds many electrons.](../../../figures/plasma-physics/basic-concepts/plasma-density-temperature.svg)
+![Electron density against electron temperature on logarithmic axes, with dashed lines of constant Debye length from 1 nm to 1 km and a solid line where one electron sits in each Debye sphere. Typical plasmas, from intergalactic gas through the solar wind, the ionosphere, glow discharges and tokamaks to the solar core, all lie on the side where the Debye sphere holds more than one electron, the solar core only just.](../../../figures/plasma-physics/basic-concepts/plasma-density-temperature.svg)
 
 ## Worked example: a glow discharge and the ionosphere
 
@@ -77,12 +77,12 @@ Take a laboratory glow discharge in a tube $1\unit{cm}$ across, with $n_e = 10^{
 
 How neutral is it? Remove just $1\,\%$ of the electrons from a sphere of radius $R = 1\unit{cm}$. The sphere holds $\frac{4\pi}{3}R^3 n_e = 4.19\times10^{-6}\unit{m^3}\times10^{16}\unit{m^{-3}} = 4.2\times10^{10}$ electrons, so the net charge is $Q = 4.2\times10^8\,e = 6.7\times10^{-11}\unit{C}$ and the potential at its surface is $Q/(4\pi\varepsilon_0 R) \approx 60\unit{V}$. Electrons with only $2.6\unit{eV}$ of thermal energy cannot climb such a hill; they rush back and neutrality is restored within about a plasma period. That is quasi-neutrality in numbers.
 
-The same formulas explain long-distance radio. The ionosphere's upper layer has $n_e \sim 10^{12}\unit{m^{-3}}$, so $f_{pe} \approx 8.98\times10^6\unit{Hz} \approx 9\unit{MHz}$. Short-wave radio below this frequency, sent straight up, is reflected back to the ground, while FM radio and satellite signals at hundreds of megahertz and above pass through.
+The same formulas explain long-distance radio. The ionosphere's upper layer has $n_e \sim 10^{12}\unit{m^{-3}}$, so $f_{pe} \approx 8.98\times10^6\unit{Hz} \approx 9\unit{MHz}$. Short-wave radio below this frequency, sent straight up, is reflected back to the ground, while FM radio at about $100\unit{MHz}$ and satellite signals at higher frequencies pass through.
 
 ## Checks
 
-- **Limits.** As $T_e\to 0$, $\lambda_D\to 0$: cold charges shield perfectly. As $n_e\to 0$, $\lambda_D\to\infty$ and $N_D$ need not be large: a few stray ions in air do not make a plasma.
-- **The figure.** Every example in the figure has $N_D$ far above one, from about $10^4$ for the ionosphere to about $10^{15}$ in intergalactic space. The dense solar core is the exception that nearly fails, with only a few electrons per Debye sphere.
+- **Limits.** As $T_e\to 0$, $\lambda_D\to 0$: cold charges shield perfectly. As $n_e\to 0$, $\lambda_D\to\infty$ and outgrows any container, even though $N_D\propto T_e^{3/2}n_e^{-1/2}$ grows too: a few stray ions in air fail the condition $\lambda_D\ll L$ and do not make a plasma.
+- **The figure.** Every example in the figure but one has $N_D$ far above one, from about $4\times10^4$ for the ionosphere to about $10^{15}$ in intergalactic space. The dense solar core is the exception that nearly fails, with only a few electrons per Debye sphere.
 - **Masses.** Ions, thousands of times heavier, oscillate far more slowly, with $\omega_{pi} = \omega_{pe}\sqrt{Z m_e/m_i}$; the electrons do the fast work.
 
 ## Common mistakes

@@ -94,7 +94,7 @@ Prefixes scale a unit by powers of ten: kilo ($10^3$), mega ($10^6$), milli ($10
 
 ## Worked examples
 
-**A joule in base units.** Lifting $1\unit{kg}$ through $1\unit{m}$ against a force of $1\unit{N}$ takes one joule. Writing out the units,
+**A joule in base units.** Pushing a body through $1\unit{m}$ with a force of $1\unit{N}$ takes one joule. Writing out the units,
 
 $$
 1\unit{J} = 1\unit{N}\times1\unit{m} = 1\unit{kg\,m\,s^{-2}}\times1\unit{m} = 1\unit{kg\,m^2\,s^{-2}}

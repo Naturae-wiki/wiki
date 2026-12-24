@@ -24,7 +24,7 @@ A scalar is $k=0$; the components of a vector $\vec V$ give a $k=1$ tensor with 
 
 ## Statement
 
-For states $|\alpha jm\rangle$, where $\alpha$ collects all other quantum numbers, one has (Sakurai's convention)
+For states $|\alpha jm\rangle$, where $\alpha$ collects all other quantum numbers, one has (Edmonds' convention)
 
 $$
 \langle\alpha'j'm'|T^k_q|\alpha jm\rangle=\langle j\,m;k\,q|j'm'\rangle\,\frac{\langle\alpha'j'\|T^k\|\alpha j\rangle}{\sqrt{2j'+1}} .
@@ -47,4 +47,4 @@ With $2j'+1=1$ the three matrix elements have equal magnitude $|\langle0\|T^1\|1
 
 ## Applications
 
-Selection rules for atomic electric dipole transitions ($\Delta l=\pm1$, $\Delta m=0,\pm1$) come from $k=1$. Magnetic moments of nuclei and the Landé projection theorem (the statement that within a multiplet $\vec V\propto\vec J$) follow from the case where $T^1$ and $\vec J$ act in the same multiplet, and quadrupole moments from $k=2$. In particle physics the same theorem, applied to isospin, relates the amplitudes of different charge states of a decay to a few reduced amplitudes.
+Selection rules for atomic electric dipole transitions ($\Delta l=\pm1$, $\Delta m=0,\pm1$) come from $k=1$ together with parity, which excludes $\Delta l=0$. Magnetic moments of nuclei and the Landé projection theorem (the statement that within a multiplet $\vec V\propto\vec J$) follow from the case where $T^1$ and $\vec J$ act in the same multiplet, and quadrupole moments from $k=2$. In particle physics the same theorem, applied to isospin, relates the amplitudes of different charge states of a decay to a few reduced amplitudes.
