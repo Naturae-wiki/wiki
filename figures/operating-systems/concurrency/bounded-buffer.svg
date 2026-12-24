@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 401" width="660" height="401" font-family="sans-serif">
+<rect x="337" y="36" width="28" height="24" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="365" y="36" width="28" height="24" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="337" y="67" width="28" height="24" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="365" y="67" width="28" height="24" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="337" y="98" width="28" height="24" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="365" y="98" width="28" height="24" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="8" y="127" width="644" height="28" fill="#ecd9d4" stroke="#ecd9d4" stroke-width="1.5"/>
+<rect x="337" y="129" width="28" height="24" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="365" y="129" width="28" height="24" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="337" y="160" width="28" height="24" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="365" y="160" width="28" height="24" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="337" y="191" width="28" height="24" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="365" y="191" width="28" height="24" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="337" y="222" width="28" height="24" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="365" y="222" width="28" height="24" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="337" y="253" width="28" height="24" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="365" y="253" width="28" height="24" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="8" y="282" width="644" height="28" fill="#ecd9d4" stroke="#ecd9d4" stroke-width="1.5"/>
+<rect x="337" y="284" width="28" height="24" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="365" y="284" width="28" height="24" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="337" y="315" width="28" height="24" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="365" y="315" width="28" height="24" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="337" y="346" width="28" height="24" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="365" y="346" width="28" height="24" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<text x="36" y="24.6" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">step</text>
+<text x="170" y="24.6" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">event</text>
+<text x="365" y="24.6" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">buffer</text>
+<text x="480" y="24.6" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">free</text>
+<text x="570" y="24.6" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">items</text>
+<text x="36" y="52.5" font-size="13" fill="#2b2724" text-anchor="middle">0</text>
+<text x="70" y="52.5" font-size="13" fill="#8a837c">empty buffer</text>
+<text x="480" y="52.9" font-size="14" fill="#2b2724" text-anchor="middle">2</text>
+<text x="570" y="52.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">0</text>
+<text x="36" y="83.5" font-size="13" fill="#2b2724" text-anchor="middle">1</text>
+<text x="70" y="83.5" font-size="13" fill="#2F5D7C">producer puts 1</text>
+<text x="351" y="83.5" font-size="13" fill="#2b2724" text-anchor="middle">1</text>
+<text x="480" y="83.9" font-size="14" fill="#2b2724" text-anchor="middle">1</text>
+<text x="570" y="83.9" font-size="14" fill="#2b2724" text-anchor="middle">1</text>
+<text x="36" y="114.5" font-size="13" fill="#2b2724" text-anchor="middle">2</text>
+<text x="70" y="114.5" font-size="13" fill="#2F5D7C">producer puts 2</text>
+<text x="351" y="114.5" font-size="13" fill="#2b2724" text-anchor="middle">1</text>
+<text x="379" y="114.5" font-size="13" fill="#2b2724" text-anchor="middle">2</text>
+<text x="480" y="114.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">0</text>
+<text x="570" y="114.9" font-size="14" fill="#2b2724" text-anchor="middle">2</text>
+<text x="36" y="145.6" font-size="13" fill="#2b2724" text-anchor="middle">3</text>
+<text x="70" y="145.6" font-size="13" fill="#2F5D7C">free is 0: producer waits</text>
+<text x="351" y="145.6" font-size="13" fill="#2b2724" text-anchor="middle">1</text>
+<text x="379" y="145.6" font-size="13" fill="#2b2724" text-anchor="middle">2</text>
+<text x="480" y="145.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">0</text>
+<text x="570" y="145.9" font-size="14" fill="#2b2724" text-anchor="middle">2</text>
+<text x="36" y="176.6" font-size="13" fill="#2b2724" text-anchor="middle">4</text>
+<text x="70" y="176.6" font-size="13" fill="#8C3B2E">consumer takes 1</text>
+<text x="379" y="176.6" font-size="13" fill="#2b2724" text-anchor="middle">2</text>
+<text x="480" y="176.9" font-size="14" fill="#2b2724" text-anchor="middle">1</text>
+<text x="570" y="176.9" font-size="14" fill="#2b2724" text-anchor="middle">1</text>
+<text x="36" y="207.6" font-size="13" fill="#2b2724" text-anchor="middle">5</text>
+<text x="70" y="207.6" font-size="13" fill="#2F5D7C">producer wakes, puts 3</text>
+<text x="351" y="207.6" font-size="13" fill="#2b2724" text-anchor="middle">3</text>
+<text x="379" y="207.6" font-size="13" fill="#2b2724" text-anchor="middle">2</text>
+<text x="480" y="207.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">0</text>
+<text x="570" y="207.9" font-size="14" fill="#2b2724" text-anchor="middle">2</text>
+<text x="36" y="238.6" font-size="13" fill="#2b2724" text-anchor="middle">6</text>
+<text x="70" y="238.6" font-size="13" fill="#8C3B2E">consumer takes 2</text>
+<text x="351" y="238.6" font-size="13" fill="#2b2724" text-anchor="middle">3</text>
+<text x="480" y="238.9" font-size="14" fill="#2b2724" text-anchor="middle">1</text>
+<text x="570" y="238.9" font-size="14" fill="#2b2724" text-anchor="middle">1</text>
+<text x="36" y="269.6" font-size="13" fill="#2b2724" text-anchor="middle">7</text>
+<text x="70" y="269.6" font-size="13" fill="#8C3B2E">consumer takes 3</text>
+<text x="480" y="269.9" font-size="14" fill="#2b2724" text-anchor="middle">2</text>
+<text x="570" y="269.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">0</text>
+<text x="36" y="300.6" font-size="13" fill="#2b2724" text-anchor="middle">8</text>
+<text x="70" y="300.6" font-size="13" fill="#8C3B2E">items is 0: consumer waits</text>
+<text x="480" y="300.9" font-size="14" fill="#2b2724" text-anchor="middle">2</text>
+<text x="570" y="300.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">0</text>
+<text x="36" y="331.6" font-size="13" fill="#2b2724" text-anchor="middle">9</text>
+<text x="70" y="331.6" font-size="13" fill="#2F5D7C">producer puts 4</text>
+<text x="379" y="331.6" font-size="13" fill="#2b2724" text-anchor="middle">4</text>
+<text x="480" y="331.9" font-size="14" fill="#2b2724" text-anchor="middle">1</text>
+<text x="570" y="331.9" font-size="14" fill="#2b2724" text-anchor="middle">1</text>
+<text x="36" y="362.6" font-size="13" fill="#2b2724" text-anchor="middle">10</text>
+<text x="70" y="362.6" font-size="13" fill="#8C3B2E">consumer wakes, takes 4</text>
+<text x="480" y="362.9" font-size="14" fill="#2b2724" text-anchor="middle">2</text>
+<text x="570" y="362.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">0</text>
+</svg>

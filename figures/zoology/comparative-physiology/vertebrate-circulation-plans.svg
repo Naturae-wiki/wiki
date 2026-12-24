@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="420" viewBox="0 0 660 420" font-family="Helvetica, Arial, sans-serif">
+<text x="78" y="22" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">Fish</text>
+<text x="78" y="41" font-size="13" fill="#2b2724" text-anchor="middle">one circuit</text>
+<rect x="30" y="58" width="96" height="30" rx="8" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="78" y="78" font-size="13" fill="#2b2724" text-anchor="middle">gills</text>
+<rect x="30" y="330" width="96" height="30" rx="8" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="78" y="350" font-size="13" fill="#2b2724" text-anchor="middle">body</text>
+<rect x="33" y="212" width="40" height="35" rx="0" fill="#C3D5E1" stroke="#2b2724" stroke-width="1.5"/>
+<text x="53" y="234.5" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">A</text>
+<rect x="33" y="155" width="40" height="40" rx="0" fill="#C3D5E1" stroke="#2b2724" stroke-width="1.5"/>
+<text x="53" y="180" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">V</text>
+<line x1="53" y1="212" x2="53" y2="201" stroke="#2F5D7C" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="53,195 49.4,203 56.6,203" fill="#2F5D7C"/>
+<line x1="53" y1="330" x2="53" y2="253" stroke="#2F5D7C" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="6 4"/>
+<polygon points="53,247 49.4,255 56.6,255" fill="#2F5D7C"/>
+<line x1="53" y1="155" x2="53" y2="94" stroke="#2F5D7C" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="6 4"/>
+<polygon points="53,88 49.4,96 56.6,96" fill="#2F5D7C"/>
+<path d="M126,73L140,73L140,345" fill="none" stroke="#8C3B2E" stroke-width="2.4" stroke-linejoin="round"/>
+<line x1="140" y1="345" x2="132" y2="345" stroke="#8C3B2E" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="126,345 134,348.6 134,341.4" fill="#8C3B2E"/>
+<text x="243" y="22" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">Frog</text>
+<text x="243" y="41" font-size="13" fill="#2b2724" text-anchor="middle">one ventricle</text>
+<rect x="195" y="58" width="96" height="30" rx="8" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="243" y="78" font-size="13" fill="#2b2724" text-anchor="middle">lungs</text>
+<rect x="195" y="330" width="96" height="30" rx="8" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="243" y="350" font-size="13" fill="#2b2724" text-anchor="middle">body</text>
+<rect x="201" y="155" width="40" height="34" rx="0" fill="#C3D5E1" stroke="#2b2724" stroke-width="1.5"/>
+<text x="221" y="177" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">RA</text>
+<rect x="245" y="155" width="40" height="34" rx="0" fill="#EBC9C0" stroke="#2b2724" stroke-width="1.5"/>
+<text x="265" y="177" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">LA</text>
+<rect x="201" y="193" width="84" height="54" rx="0" fill="#DCD0D3" stroke="#2b2724" stroke-width="1.5"/>
+<text x="243" y="214" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">V</text>
+<path d="M195,345L171,345L171,172" fill="none" stroke="#2F5D7C" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<line x1="171" y1="172" x2="195" y2="172" stroke="#2F5D7C" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="6 4"/>
+<polygon points="201,172 193,168.4 193,175.6" fill="#2F5D7C"/>
+<path d="M201,210L185,210L185,125L223,125" fill="none" stroke="#2F5D7C" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<line x1="223" y1="125" x2="223" y2="94" stroke="#2F5D7C" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="6 4"/>
+<polygon points="223,88 219.4,96 226.6,96" fill="#2F5D7C"/>
+<path d="M291,73L309,73L309,172" fill="none" stroke="#8C3B2E" stroke-width="2.4" stroke-linejoin="round"/>
+<line x1="309" y1="172" x2="291" y2="172" stroke="#8C3B2E" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="285,172 293,175.6 293,168.4" fill="#8C3B2E"/>
+<line x1="265" y1="247" x2="265" y2="324" stroke="#8C3B2E" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="265,330 268.6,322 261.4,322" fill="#8C3B2E"/>
+<text x="411" y="22" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">Turtle, lizard</text>
+<text x="411" y="41" font-size="13" fill="#2b2724" text-anchor="middle">partly divided</text>
+<rect x="363" y="58" width="96" height="30" rx="8" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="411" y="78" font-size="13" fill="#2b2724" text-anchor="middle">lungs</text>
+<rect x="363" y="330" width="96" height="30" rx="8" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="411" y="350" font-size="13" fill="#2b2724" text-anchor="middle">body</text>
+<rect x="369" y="155" width="40" height="34" rx="0" fill="#C3D5E1" stroke="#2b2724" stroke-width="1.5"/>
+<text x="389" y="177" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">RA</text>
+<rect x="413" y="155" width="40" height="34" rx="0" fill="#EBC9C0" stroke="#2b2724" stroke-width="1.5"/>
+<text x="433" y="177" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">LA</text>
+<rect x="369" y="193" width="84" height="54" rx="0" fill="#DCD0D3" stroke="#2b2724" stroke-width="1.5"/>
+<line x1="411" y1="247" x2="411" y2="222" stroke="#2b2724" stroke-width="4" stroke-linecap="round"/>
+<text x="411" y="214" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">V</text>
+<path d="M363,345L339,345L339,172" fill="none" stroke="#2F5D7C" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<line x1="339" y1="172" x2="363" y2="172" stroke="#2F5D7C" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="6 4"/>
+<polygon points="369,172 361,168.4 361,175.6" fill="#2F5D7C"/>
+<path d="M369,210L353,210L353,125L391,125" fill="none" stroke="#2F5D7C" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<line x1="391" y1="125" x2="391" y2="94" stroke="#2F5D7C" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="6 4"/>
+<polygon points="391,88 387.4,96 394.6,96" fill="#2F5D7C"/>
+<path d="M459,73L477,73L477,172" fill="none" stroke="#8C3B2E" stroke-width="2.4" stroke-linejoin="round"/>
+<line x1="477" y1="172" x2="459" y2="172" stroke="#8C3B2E" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="453,172 461,175.6 461,168.4" fill="#8C3B2E"/>
+<line x1="433" y1="247" x2="433" y2="324" stroke="#8C3B2E" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="433,330 436.6,322 429.4,322" fill="#8C3B2E"/>
+<text x="579" y="22" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">Bird, mammal</text>
+<text x="579" y="41" font-size="13" fill="#2b2724" text-anchor="middle">fully divided</text>
+<rect x="531" y="58" width="96" height="30" rx="8" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="579" y="78" font-size="13" fill="#2b2724" text-anchor="middle">lungs</text>
+<rect x="531" y="330" width="96" height="30" rx="8" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="579" y="350" font-size="13" fill="#2b2724" text-anchor="middle">body</text>
+<rect x="537" y="155" width="40" height="34" rx="0" fill="#C3D5E1" stroke="#2b2724" stroke-width="1.5"/>
+<text x="557" y="177" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">RA</text>
+<rect x="581" y="155" width="40" height="34" rx="0" fill="#EBC9C0" stroke="#2b2724" stroke-width="1.5"/>
+<text x="601" y="177" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">LA</text>
+<rect x="537" y="193" width="40" height="54" rx="0" fill="#C3D5E1" stroke="#2b2724" stroke-width="1.5"/>
+<text x="557" y="225" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">RV</text>
+<rect x="581" y="193" width="40" height="54" rx="0" fill="#EBC9C0" stroke="#2b2724" stroke-width="1.5"/>
+<text x="601" y="225" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">LV</text>
+<path d="M531,345L507,345L507,172" fill="none" stroke="#2F5D7C" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<line x1="507" y1="172" x2="531" y2="172" stroke="#2F5D7C" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="6 4"/>
+<polygon points="537,172 529,168.4 529,175.6" fill="#2F5D7C"/>
+<path d="M537,210L521,210L521,125L559,125" fill="none" stroke="#2F5D7C" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<line x1="559" y1="125" x2="559" y2="94" stroke="#2F5D7C" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="6 4"/>
+<polygon points="559,88 555.4,96 562.6,96" fill="#2F5D7C"/>
+<path d="M627,73L645,73L645,172" fill="none" stroke="#8C3B2E" stroke-width="2.4" stroke-linejoin="round"/>
+<line x1="645" y1="172" x2="627" y2="172" stroke="#8C3B2E" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="621,172 629,175.6 629,168.4" fill="#8C3B2E"/>
+<line x1="601" y1="247" x2="601" y2="324" stroke="#8C3B2E" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="601,330 604.6,322 597.4,322" fill="#8C3B2E"/>
+<line x1="60" y1="396" x2="100" y2="396" stroke="#2F5D7C" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="6 4"/>
+<text x="108" y="400" font-size="13" fill="#2b2724" text-anchor="start">oxygen-poor blood</text>
+<line x1="260" y1="396" x2="300" y2="396" stroke="#8C3B2E" stroke-width="2.4" stroke-linecap="round"/>
+<text x="308" y="400" font-size="13" fill="#2b2724" text-anchor="start">oxygen-rich blood</text>
+<text x="445" y="400" font-size="13" fill="#2b2724" text-anchor="start">A atrium, V ventricle</text>
+</svg>

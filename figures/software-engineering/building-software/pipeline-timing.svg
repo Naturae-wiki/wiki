@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 710 455" width="710" height="455" font-family="sans-serif">
+<path d="M130 410 L662 410" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M130 410 L130 415" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M206 410 L206 415" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M282 410 L282 415" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M358 410 L358 415" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M434 410 L434 415" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M510 410 L510 415" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M586 410 L586 415" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M662 410 L662 415" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="130" y="34" width="76" height="22" fill="#d5e1ea" stroke="#2b2724" stroke-width="3"/>
+<rect x="206" y="62" width="38" height="22" fill="#e9e5df" stroke="#2b2724" stroke-width="1"/>
+<rect x="206" y="90" width="114" height="22" fill="#d5e1ea" stroke="#2b2724" stroke-width="3"/>
+<rect x="320" y="118" width="228" height="22" fill="#d5e1ea" stroke="#2b2724" stroke-width="3"/>
+<rect x="548" y="146" width="114" height="22" fill="#d5e1ea" stroke="#2b2724" stroke-width="3"/>
+<rect x="130" y="208" width="76" height="22" fill="#d5e1ea" stroke="#2b2724" stroke-width="3"/>
+<rect x="206" y="236" width="38" height="22" fill="#e9e5df" stroke="#2b2724" stroke-width="1"/>
+<rect x="206" y="264" width="114" height="22" fill="#d5e1ea" stroke="#2b2724" stroke-width="3"/>
+<rect x="320" y="292" width="76" height="22" fill="#d5e1ea" stroke="#2b2724" stroke-width="3"/>
+<rect x="320" y="320" width="76" height="22" fill="#d5e1ea" stroke="#2b2724" stroke-width="3"/>
+<rect x="320" y="348" width="76" height="22" fill="#d5e1ea" stroke="#2b2724" stroke-width="3"/>
+<rect x="396" y="376" width="114" height="22" fill="#d5e1ea" stroke="#2b2724" stroke-width="3"/>
+<text x="20" y="22.9" font-size="14" fill="#2b2724" font-weight="bold">One integration job: ends at 14 min</text>
+<text x="120" y="49.5" font-size="13" fill="#2b2724" text-anchor="end">build</text>
+<text x="168" y="49.5" font-size="13" fill="#2b2724" text-anchor="middle">2</text>
+<text x="120" y="77.5" font-size="13" fill="#2b2724" text-anchor="end">style check</text>
+<text x="225" y="77.5" font-size="13" fill="#2b2724" text-anchor="middle">1</text>
+<text x="120" y="105.5" font-size="13" fill="#2b2724" text-anchor="end">unit tests</text>
+<text x="263" y="105.5" font-size="13" fill="#2b2724" text-anchor="middle">3</text>
+<text x="120" y="133.6" font-size="13" fill="#2b2724" text-anchor="end">integration</text>
+<text x="434" y="133.6" font-size="13" fill="#2b2724" text-anchor="middle">6</text>
+<text x="120" y="161.6" font-size="13" fill="#2b2724" text-anchor="end">staging</text>
+<text x="605" y="161.6" font-size="13" fill="#2b2724" text-anchor="middle">3</text>
+<text x="20" y="196.9" font-size="14" fill="#2b2724" font-weight="bold">Three integration jobs: ends at 10 min</text>
+<text x="120" y="223.6" font-size="13" fill="#2b2724" text-anchor="end">build</text>
+<text x="168" y="223.6" font-size="13" fill="#2b2724" text-anchor="middle">2</text>
+<text x="120" y="251.6" font-size="13" fill="#2b2724" text-anchor="end">style check</text>
+<text x="225" y="251.6" font-size="13" fill="#2b2724" text-anchor="middle">1</text>
+<text x="120" y="279.6" font-size="13" fill="#2b2724" text-anchor="end">unit tests</text>
+<text x="263" y="279.6" font-size="13" fill="#2b2724" text-anchor="middle">3</text>
+<text x="120" y="307.6" font-size="13" fill="#2b2724" text-anchor="end">integration 1</text>
+<text x="358" y="307.6" font-size="13" fill="#2b2724" text-anchor="middle">2</text>
+<text x="120" y="335.6" font-size="13" fill="#2b2724" text-anchor="end">integration 2</text>
+<text x="358" y="335.6" font-size="13" fill="#2b2724" text-anchor="middle">2</text>
+<text x="120" y="363.6" font-size="13" fill="#2b2724" text-anchor="end">integration 3</text>
+<text x="358" y="363.6" font-size="13" fill="#2b2724" text-anchor="middle">2</text>
+<text x="120" y="391.6" font-size="13" fill="#2b2724" text-anchor="end">staging</text>
+<text x="453" y="391.6" font-size="13" fill="#2b2724" text-anchor="middle">3</text>
+<text x="130" y="428.2" font-size="12" fill="#2b2724" text-anchor="middle">0</text>
+<text x="206" y="428.2" font-size="12" fill="#2b2724" text-anchor="middle">2</text>
+<text x="282" y="428.2" font-size="12" fill="#2b2724" text-anchor="middle">4</text>
+<text x="358" y="428.2" font-size="12" fill="#2b2724" text-anchor="middle">6</text>
+<text x="434" y="428.2" font-size="12" fill="#2b2724" text-anchor="middle">8</text>
+<text x="510" y="428.2" font-size="12" fill="#2b2724" text-anchor="middle">10</text>
+<text x="586" y="428.2" font-size="12" fill="#2b2724" text-anchor="middle">12</text>
+<text x="662" y="428.2" font-size="12" fill="#2b2724" text-anchor="middle">14</text>
+<text x="676" y="428.2" font-size="12" fill="#2b2724">min</text>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 400" width="700" height="400" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724" stroke-linejoin="round">
+<text x="165" y="24" text-anchor="middle" font-weight="bold" font-size="13">GABA-A receptor from outside the cell</text>
+<circle cx="165" cy="133" r="34" fill="white" stroke="#B07A2A" stroke-width="2.5"/>
+<text x="165" y="139" text-anchor="middle" fill="#B07A2A" font-size="18" font-weight="bold">γ</text>
+<circle cx="106" cy="176" r="34" fill="white" stroke="#2F5D7C" stroke-width="2.5"/>
+<text x="106" y="182" text-anchor="middle" fill="#2F5D7C" font-size="18" font-weight="bold">β</text>
+<circle cx="129" cy="245" r="34" fill="white" stroke="#5B7F3A" stroke-width="2.5"/>
+<text x="129" y="251" text-anchor="middle" fill="#5B7F3A" font-size="18" font-weight="bold">α</text>
+<circle cx="201" cy="245" r="34" fill="white" stroke="#2F5D7C" stroke-width="2.5"/>
+<text x="201" y="251" text-anchor="middle" fill="#2F5D7C" font-size="18" font-weight="bold">β</text>
+<circle cx="224" cy="176" r="34" fill="white" stroke="#5B7F3A" stroke-width="2.5"/>
+<text x="224" y="182" text-anchor="middle" fill="#5B7F3A" font-size="18" font-weight="bold">α</text>
+<circle cx="165" cy="195" r="20" fill="#e3e9ee" stroke="#2b2724"/>
+<text x="165" y="200" text-anchor="middle">Cl⁻</text>
+<path d="M87 211L96 227L78 227Z" fill="#2b2724" stroke="#2b2724" stroke-width="1"/>
+<path d="M243 211L252 227L234 227Z" fill="#2b2724" stroke="#2b2724" stroke-width="1"/>
+<path d="M213 120L222 129L213 138L204 129Z" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1"/>
+<path d="M221 121L248 98" fill="none" stroke="#8C3B2E" stroke-width="1.2"/>
+<text x="215" y="76" fill="#8C3B2E">benzodiazepine site,</text>
+<text x="215" y="91" fill="#8C3B2E">between α and γ</text>
+<path d="M30 318L39 334L21 334Z" fill="#2b2724" stroke="#2b2724" stroke-width="1"/>
+<text x="48" y="331">GABA site, between β and α (two)</text>
+<path d="M30 346L39 355L30 364L21 355Z" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1"/>
+<text x="48" y="360">benzodiazepine site (one)</text>
+<text x="20" y="387">Barbiturates bind elsewhere on the receptor.</text>
+<text x="530" y="24" text-anchor="middle" font-weight="bold" font-size="13">Conductance in a simple model</text>
+<path d="M400 65V330H675" fill="none" stroke="#2b2724" stroke-width="1.2"/>
+<path d="M400 330v5" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="400" y="349" text-anchor="middle">0.01</text>
+<path d="M469 330v5" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="469" y="349" text-anchor="middle">0.1</text>
+<path d="M538 330v5" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="538" y="349" text-anchor="middle">1</text>
+<path d="M606 330v5" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="606" y="349" text-anchor="middle">10</text>
+<path d="M675 330v5" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="675" y="349" text-anchor="middle">100</text>
+<path d="M395 330h5" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="391" y="334" text-anchor="end">0 %</text>
+<path d="M395 202h5" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="391" y="206" text-anchor="end">50 %</text>
+<path d="M395 75h5" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="391" y="79" text-anchor="end">100 %</text>
+<text x="537" y="370" text-anchor="middle">GABA concentration / K (logarithmic)</text>
+<text x="356" y="48">chloride conductance, share of maximum</text>
+<path d="M400 327L407 327L414 326L421 325L428 324L434 322L441 320L448 318L455 315L462 311L469 307L476 301L482 295L489 288L496 279L503 269L510 257L517 245L524 231L531 217L538 202L544 188L551 174L558 160L565 148L572 136L579 126L586 117L592 110L599 104L606 98L613 94L620 90L627 87L634 85L641 83L648 81L654 80L661 79L668 78L675 78" fill="none" stroke="#2b2724" stroke-width="2.4"/>
+<path d="M400 323L407 321L414 318L421 316L428 312L434 308L441 303L448 297L455 289L462 281L469 271L476 260L482 248L489 235L496 220L503 206L510 191L517 177L524 163L531 150L538 139L544 128L551 119L558 112L565 105L572 99L579 95L586 91L592 88L599 85L606 83L613 82L620 80L627 79L634 78L641 78L648 77L654 77L661 76L668 76L675 76" fill="none" stroke="#8C3B2E" stroke-width="2.4" stroke-dasharray="8 4"/>
+<path d="M400 199L407 198L414 197L421 195L428 194L434 191L441 189L448 186L455 182L462 178L469 173L476 168L482 161L489 155L496 148L503 140L510 133L517 126L524 119L531 113L538 107L544 102L551 97L558 93L565 90L572 87L579 85L586 83L592 81L599 80L606 79L613 78L620 78L627 77L634 77L641 76L648 76L654 76L661 76L668 76L675 75" fill="none" stroke="#2F5D7C" stroke-width="2.4" stroke-dasharray="2 4"/>
+<text x="408" y="110" fill="#2F5D7C">barbiturate, high</text>
+<text x="408" y="125" fill="#2F5D7C">concentration</text>
+<text x="406" y="226" fill="#8C3B2E">with benzo-</text>
+<text x="406" y="241" fill="#8C3B2E">diazepine</text>
+<text x="560" y="262">GABA alone</text>
+</svg>

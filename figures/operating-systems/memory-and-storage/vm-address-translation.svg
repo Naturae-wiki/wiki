@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" width="720" height="340" font-family="sans-serif">
+<path d="M150 75 L295 75" fill="none" stroke="#2F5D7C" stroke-width="1.5"/>
+<path d="M385 75 L530 305" fill="none" stroke="#2F5D7C" stroke-width="1.5"/>
+<path d="M150 123 L295 123" fill="none" stroke="#2F5D7C" stroke-width="1.5"/>
+<path d="M385 123 L530 150" fill="none" stroke="#2F5D7C" stroke-width="1.5"/>
+<path d="M150 220 L295 220" fill="none" stroke="#8C3B2E" stroke-width="1.5"/>
+<path d="M385 220 L530 57" fill="none" stroke="#8C3B2E" stroke-width="1.5"/>
+<path d="M150 268 L295 268" fill="none" stroke="#8C3B2E" stroke-width="1.5"/>
+<path d="M385 268 L530 212" fill="none" stroke="#8C3B2E" stroke-width="1.5"/>
+<rect x="530" y="44" width="110" height="27" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="530" y="75" width="110" height="27" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="530" y="106" width="110" height="27" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="530" y="137" width="110" height="27" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="530" y="168" width="110" height="27" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="530" y="199" width="110" height="27" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="530" y="230" width="110" height="27" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="530" y="261" width="110" height="27" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="530" y="292" width="110" height="27" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="60" y="60" width="90" height="30" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="295" y="60" width="90" height="30" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M295 75 L286.7 71.5 L286.7 78.5 Z" fill="#2F5D7C"/>
+<path d="M530 305 L528.5 296.1 L522.6 299.9 Z" fill="#2F5D7C"/>
+<rect x="60" y="108" width="90" height="30" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="295" y="108" width="90" height="30" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M295 123 L286.7 119.5 L286.7 126.5 Z" fill="#2F5D7C"/>
+<path d="M530 150 L522.5 145 L521.2 151.9 Z" fill="#2F5D7C"/>
+<rect x="60" y="205" width="90" height="30" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="295" y="205" width="90" height="30" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M295 220 L286.7 216.5 L286.7 223.5 Z" fill="#8C3B2E"/>
+<path d="M530 57 L521.9 60.9 L527.1 65.5 Z" fill="#8C3B2E"/>
+<rect x="60" y="253" width="90" height="30" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="295" y="253" width="90" height="30" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M295 268 L286.7 264.5 L286.7 271.5 Z" fill="#8C3B2E"/>
+<path d="M530 212 L521 211.7 L523.5 218.3 Z" fill="#8C3B2E"/>
+<text x="105" y="26.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">virtual pages</text>
+<text x="340" y="26.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">guest frames</text>
+<text x="585" y="26.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">real frames</text>
+<text x="585" y="62" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">frame 1</text>
+<text x="650" y="61.5" font-size="13" fill="#2b2724">VM 2</text>
+<text x="585" y="93" font-size="13" fill="#2b2724" text-anchor="middle">frame 2</text>
+<text x="585" y="124" font-size="13" fill="#2b2724" text-anchor="middle">frame 3</text>
+<text x="585" y="155.1" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">frame 4</text>
+<text x="650" y="154.6" font-size="13" fill="#2b2724">VM 1</text>
+<text x="585" y="186.1" font-size="13" fill="#2b2724" text-anchor="middle">frame 5</text>
+<text x="585" y="217.1" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">frame 6</text>
+<text x="650" y="216.6" font-size="13" fill="#2b2724">VM 2</text>
+<text x="585" y="248.1" font-size="13" fill="#2b2724" text-anchor="middle">frame 7</text>
+<text x="585" y="279.1" font-size="13" fill="#2b2724" text-anchor="middle">frame 8</text>
+<text x="585" y="310.1" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">frame 9</text>
+<text x="650" y="309.6" font-size="13" fill="#2b2724">VM 1</text>
+<text x="14" y="102.9" font-size="14" fill="#2b2724" font-weight="bold">VM 1</text>
+<text x="105" y="79.5" font-size="13" fill="#2b2724" text-anchor="middle">page 5</text>
+<text x="340" y="79.5" font-size="13" fill="#2b2724" text-anchor="middle">frame 2</text>
+<text x="105" y="127.5" font-size="13" fill="#2b2724" text-anchor="middle">page 6</text>
+<text x="340" y="127.5" font-size="13" fill="#2b2724" text-anchor="middle">frame 7</text>
+<text x="14" y="247.9" font-size="14" fill="#2b2724" font-weight="bold">VM 2</text>
+<text x="105" y="224.6" font-size="13" fill="#2b2724" text-anchor="middle">page 5</text>
+<text x="340" y="224.6" font-size="13" fill="#2b2724" text-anchor="middle">frame 2</text>
+<text x="105" y="272.6" font-size="13" fill="#2b2724" text-anchor="middle">page 6</text>
+<text x="340" y="272.6" font-size="13" fill="#2b2724" text-anchor="middle">frame 3</text>
+<text x="222" y="174.6" font-size="13" fill="#2b2724" text-anchor="middle">guest's page tables</text>
+<text x="457" y="336.6" font-size="13" fill="#2b2724" text-anchor="middle">hypervisor's mapping</text>
+</svg>

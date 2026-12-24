@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480" font-family="sans-serif">
+<path d="M60 140 L396 140" fill="none" stroke="#2b2724" stroke-width="2"/>
+<path d="M396 140 L300 268" fill="none" stroke="#8C3B2E" stroke-width="2"/>
+<path d="M252 332 L156 460" fill="none" stroke="#8C3B2E" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M396 140 L324.3 385.8" fill="none" stroke="#5B7F3A" stroke-width="2"/>
+<path d="M396 140 L312.8 202.4" fill="none" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="460" cy="92" r="80" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="276" cy="300" r="40.0" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="60" cy="140" r="5" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M396 140 L387.7 136.5 L387.7 143.5 Z" fill="#2b2724"/>
+<path d="M300 268 L307.8 263.5 L302.2 259.3 Z" fill="#8C3B2E"/>
+<circle cx="156" cy="460" r="8" fill="#f0e3cc" stroke="#8C3B2E" stroke-width="1.5"/>
+<path d="M324.3 385.8 L330 378.8 L323.3 376.8 Z" fill="#5B7F3A"/>
+<path d="M312.8 202.4 L321.5 200.2 L317.3 194.6 Z" fill="#2F5D7C"/>
+<text x="60" y="126.9" font-size="14" fill="#2b2724" text-anchor="middle">eye</text>
+<text x="220" y="130.9" font-size="14" fill="#2b2724" text-anchor="middle">eye ray, t = 4.2</text>
+<text x="140" y="464.9" font-size="14" fill="#2b2724" text-anchor="end">lamp</text>
+<text x="302" y="244.9" font-size="14" fill="#8C3B2E" text-anchor="end">shadow ray</text>
+<text x="226" y="304.9" font-size="14" fill="#2b2724" text-anchor="end">blocker</text>
+<text x="349.8" y="344.6" font-size="14" fill="#5B7F3A">mirror ray</text>
+<text x="300.8" y="207.3" font-size="14" fill="#2F5D7C" text-anchor="middle">n</text>
+<text x="466" y="96.9" font-size="14" fill="#2b2724" text-anchor="middle">sphere</text>
+</svg>

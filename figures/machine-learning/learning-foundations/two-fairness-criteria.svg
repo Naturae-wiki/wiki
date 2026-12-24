@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 330" width="700" height="330" font-family="sans-serif">
+<rect x="105" y="62" width="160" height="32" fill="#dfe8d5" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="265" y="62" width="40" height="32" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="305" y="62" width="40" height="32" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="345" y="62" width="160" height="32" fill="#e9e5df" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="105" y="107" width="64" height="32" fill="#dfe8d5" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="169" y="107" width="16" height="32" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="185" y="107" width="16" height="32" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="201" y="107" width="304" height="32" fill="#e9e5df" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="105" y="192" width="160" height="32" fill="#dfe8d5" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="265" y="192" width="40" height="32" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="305" y="192" width="40" height="32" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="345" y="192" width="160" height="32" fill="#e9e5df" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="105" y="237" width="64" height="32" fill="#dfe8d5" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="169" y="237" width="64" height="32" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="233" y="237" width="16" height="32" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="249" y="237" width="256" height="32" fill="#e9e5df" stroke="#2b2724" stroke-width="1.5"/>
+<text x="20" y="46.9" font-size="14" fill="#2b2724" font-weight="bold">Equal precision</text>
+<text x="38" y="82.5" font-size="13" fill="#2b2724">group A</text>
+<text x="185" y="82.2" font-size="12" fill="#2b2724" text-anchor="middle">TP 40</text>
+<text x="285" y="82.2" font-size="12" fill="#2b2724" text-anchor="middle">FP 10</text>
+<text x="325" y="82.2" font-size="12" fill="#2b2724" text-anchor="middle">FN 10</text>
+<text x="425" y="82.2" font-size="12" fill="#2b2724" text-anchor="middle">TN 40</text>
+<text x="515" y="75.2" font-size="12" fill="#2b2724">precision 40/50 = 0.80</text>
+<text x="515" y="91.2" font-size="12" fill="#2b2724">FPR 10/50 = 0.20</text>
+<text x="38" y="127.5" font-size="13" fill="#2b2724">group B</text>
+<text x="137" y="127.2" font-size="12" fill="#2b2724" text-anchor="middle">TP 16</text>
+<text x="177" y="127.2" font-size="12" fill="#2b2724" text-anchor="middle">4</text>
+<text x="193" y="127.2" font-size="12" fill="#2b2724" text-anchor="middle">4</text>
+<text x="353" y="127.2" font-size="12" fill="#2b2724" text-anchor="middle">TN 76</text>
+<text x="515" y="120.2" font-size="12" fill="#2b2724">precision 16/20 = 0.80</text>
+<text x="515" y="136.2" font-size="12" fill="#2b2724">FPR 4/80 = 0.05</text>
+<text x="20" y="176.9" font-size="14" fill="#2b2724" font-weight="bold">Equal error rates</text>
+<text x="38" y="212.6" font-size="13" fill="#2b2724">group A</text>
+<text x="185" y="212.2" font-size="12" fill="#2b2724" text-anchor="middle">TP 40</text>
+<text x="285" y="212.2" font-size="12" fill="#2b2724" text-anchor="middle">FP 10</text>
+<text x="325" y="212.2" font-size="12" fill="#2b2724" text-anchor="middle">FN 10</text>
+<text x="425" y="212.2" font-size="12" fill="#2b2724" text-anchor="middle">TN 40</text>
+<text x="515" y="205.2" font-size="12" fill="#2b2724">precision 40/50 = 0.80</text>
+<text x="515" y="221.2" font-size="12" fill="#2b2724">FPR 10/50 = 0.20</text>
+<text x="38" y="257.6" font-size="13" fill="#2b2724">group B</text>
+<text x="137" y="257.2" font-size="12" fill="#2b2724" text-anchor="middle">TP 16</text>
+<text x="201" y="257.2" font-size="12" fill="#2b2724" text-anchor="middle">FP 16</text>
+<text x="241" y="257.2" font-size="12" fill="#2b2724" text-anchor="middle">4</text>
+<text x="377" y="257.2" font-size="12" fill="#2b2724" text-anchor="middle">TN 64</text>
+<text x="515" y="250.2" font-size="12" fill="#2b2724">precision 16/32 = 0.50</text>
+<text x="515" y="266.2" font-size="12" fill="#2b2724">FPR 16/80 = 0.20</text>
+<text x="20" y="304.6" font-size="13" fill="#2b2724">Order in each bar: TP, FP (both selected), then FN, TN (both refused). TPR is 0.80 in every row.</text>
+</svg>

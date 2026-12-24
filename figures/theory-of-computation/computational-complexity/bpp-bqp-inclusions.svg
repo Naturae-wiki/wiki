@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 370" width="680" height="370" font-family="sans-serif">
+<path d="M320 335 L320 260" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M320 260 L460 200" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M320 260 L180 160" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M460 200 L460 110" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M460 110 L320 40" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M180 160 L320 40" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="282" y="24" width="76" height="32" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5" rx="6"/>
+<rect x="142" y="144" width="76" height="32" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5" rx="6"/>
+<rect x="422" y="94" width="76" height="32" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5" rx="6"/>
+<rect x="422" y="184" width="76" height="32" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5" rx="6"/>
+<rect x="282" y="244" width="76" height="32" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5" rx="6"/>
+<rect x="282" y="319" width="76" height="32" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5" rx="6"/>
+<text x="320" y="44.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">PSPACE</text>
+<text x="368" y="44.5" font-size="13" fill="#8a837c">polynomial memory</text>
+<text x="180" y="164.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">NP</text>
+<text x="132" y="164.6" font-size="13" fill="#8a837c" text-anchor="end">short certificates</text>
+<text x="460" y="114.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">BQP</text>
+<text x="508" y="114.5" font-size="13" fill="#8a837c">qubits, error at most 1/3</text>
+<text x="460" y="204.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">BPP</text>
+<text x="508" y="204.6" font-size="13" fill="#8a837c">coins, error at most 1/3</text>
+<text x="320" y="264.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">RP</text>
+<text x="368" y="264.6" font-size="13" fill="#8a837c">coins, one-sided error</text>
+<text x="320" y="339.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">P</text>
+<text x="368" y="339.6" font-size="13" fill="#8a837c">no coins</text>
+</svg>

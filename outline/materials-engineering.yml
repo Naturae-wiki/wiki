@@ -1,0 +1,106 @@
+area: materials-engineering
+title: "Materials engineering"
+sections:
+  - id: materials-engineering/mechanical-behaviour
+    title: "Mechanical behaviour of materials"
+    pages:
+      - id: materials-engineering/mechanical-behaviour/classes-of-engineering-materials
+        title: "Classes of engineering materials"
+        summary: "Metals, ceramics, polymers and composites: how bonding and structure explain their typical stiffness, strength, density and conductivity."
+        prerequisites: [general-chemistry/chemical-bonding/covalent-bonding-and-lewis-structures, general-chemistry/chemical-bonding/metallic-bonding]
+      - id: materials-engineering/mechanical-behaviour/tensile-test
+        title: "Tensile test"
+        summary: "The stress-strain curve of a metal: elastic modulus, yield strength, necking, ductility, and engineering against true stress."
+        prerequisites: [materials-engineering/mechanical-behaviour/classes-of-engineering-materials, continuum-mechanics/stress-and-constitutive-laws/elastic-moduli]
+      - id: materials-engineering/mechanical-behaviour/hardness-testing
+        title: "Hardness testing"
+        summary: "Brinell, Vickers and Rockwell indentation, what they measure and how hardness relates to strength."
+        prerequisites: [materials-engineering/mechanical-behaviour/tensile-test]
+      - id: materials-engineering/mechanical-behaviour/impact-toughness
+        title: "Impact toughness and brittle transition"
+        summary: "Energy absorbed in a Charpy test, the ductile-to-brittle transition of steels, and brittle failures of ships."
+        prerequisites: [materials-engineering/mechanical-behaviour/tensile-test, continuum-mechanics/stress-and-constitutive-laws/fracture-mechanics]
+      - id: materials-engineering/mechanical-behaviour/fatigue-of-materials
+        title: "Fatigue of materials"
+        summary: "Failure under repeated loads: S-N curves, mean stress, Miner's rule and crack growth by the Paris law."
+        prerequisites: [materials-engineering/mechanical-behaviour/tensile-test, continuum-mechanics/stress-and-constitutive-laws/fracture-mechanics]
+      - id: materials-engineering/mechanical-behaviour/creep-of-materials
+        title: "Creep"
+        summary: "Slow deformation at high temperature: its three stages, stress and temperature dependence, and predicting life with the Larson-Miller parameter."
+        prerequisites: [materials-engineering/mechanical-behaviour/tensile-test, materials-engineering/microstructure-and-metals/solid-state-diffusion]
+      - id: materials-engineering/mechanical-behaviour/materials-selection
+        title: "Materials selection"
+        summary: "Material indices and property charts that pick the lightest, cheapest or stiffest material for a function."
+        prerequisites: [materials-engineering/mechanical-behaviour/classes-of-engineering-materials, materials-engineering/mechanical-behaviour/tensile-test]
+      - id: materials-engineering/mechanical-behaviour/nondestructive-testing
+        title: "Non-destructive testing"
+        summary: "Finding cracks with ultrasound, X-rays, eddy currents, dyes and magnetic particles, and the probability of detection."
+        prerequisites: [materials-engineering/mechanical-behaviour/fatigue-of-materials, acoustics/acoustics/ultrasound]
+
+  - id: materials-engineering/microstructure-and-metals
+    title: "Microstructure and metals"
+    pages:
+      - id: materials-engineering/microstructure-and-metals/solid-state-diffusion
+        title: "Diffusion in solids"
+        summary: "Fick's laws, vacancy and interstitial diffusion, the Arrhenius coefficient, and the depth of a carburised layer."
+        prerequisites: [condensed-matter-physics/crystal-structure/crystal-defects, differential-equations/partial-differential-equations/heat-equation]
+      - id: materials-engineering/microstructure-and-metals/strengthening-of-metals
+        title: "Strengthening of metals"
+        summary: "Grain refinement, solid solution, work hardening and precipitates: four ways to block dislocations."
+        prerequisites: [materials-engineering/mechanical-behaviour/tensile-test, continuum-mechanics/stress-and-constitutive-laws/dislocations]
+      - id: materials-engineering/microstructure-and-metals/phase-transformation-kinetics
+        title: "Kinetics of phase transformations"
+        summary: "Nucleation and growth, the Avrami equation, and why transformation is fastest at an intermediate temperature."
+        prerequisites: [materials-engineering/microstructure-and-metals/solid-state-diffusion, thermodynamics/thermodynamic-phase-transitions/phase-diagrams]
+      - id: materials-engineering/microstructure-and-metals/iron-carbon-phase-diagram
+        title: "Iron-carbon phase diagram"
+        summary: "Ferrite, austenite, cementite and pearlite, the eutectoid reaction, and phase fractions by the lever rule."
+        prerequisites: [thermodynamics/thermodynamic-phase-transitions/gibbs-phase-rule, thermodynamics/thermodynamic-phase-transitions/phase-diagrams]
+      - id: materials-engineering/microstructure-and-metals/heat-treatment-of-steel
+        title: "Heat treatment of steel"
+        summary: "Annealing, quenching and tempering, martensite and bainite, transformation diagrams and hardenability."
+        prerequisites: [materials-engineering/microstructure-and-metals/iron-carbon-phase-diagram, materials-engineering/microstructure-and-metals/phase-transformation-kinetics]
+      - id: materials-engineering/microstructure-and-metals/stainless-steels
+        title: "Alloy and stainless steels"
+        summary: "What chromium, nickel and other elements do in steel, the passive film, and the families of stainless steel."
+        prerequisites: [materials-engineering/microstructure-and-metals/heat-treatment-of-steel]
+      - id: materials-engineering/microstructure-and-metals/precipitation-hardening
+        title: "Aluminium alloys and precipitation hardening"
+        summary: "Solution treatment, quenching and ageing, and why an aluminium alloy reaches a peak strength and then softens."
+        prerequisites: [materials-engineering/microstructure-and-metals/strengthening-of-metals, materials-engineering/microstructure-and-metals/phase-transformation-kinetics]
+      - id: materials-engineering/microstructure-and-metals/titanium-alloys-and-superalloys
+        title: "Titanium alloys and superalloys"
+        summary: "Alloys for low weight and high temperature: alpha and beta titanium, and the gamma-prime structure of nickel turbine blades."
+        prerequisites: [materials-engineering/microstructure-and-metals/precipitation-hardening, materials-engineering/mechanical-behaviour/creep-of-materials]
+      - id: materials-engineering/microstructure-and-metals/corrosion-protection
+        title: "Corrosion protection"
+        summary: "Coatings, sacrificial anodes, impressed current, inhibitors and design against galvanic, pitting and stress corrosion."
+        prerequisites: [physical-chemistry/electrochemistry/corrosion]
+
+  - id: materials-engineering/ceramics-polymers-composites
+    title: "Ceramics, polymers and composites"
+    pages:
+      - id: materials-engineering/ceramics-polymers-composites/engineering-ceramics
+        title: "Engineering ceramics"
+        summary: "Sintering, brittleness and flaw size, Weibull statistics of strength, and toughening of zirconia."
+        prerequisites: [continuum-mechanics/stress-and-constitutive-laws/fracture-mechanics, materials-engineering/mechanical-behaviour/classes-of-engineering-materials]
+      - id: materials-engineering/ceramics-polymers-composites/engineering-polymers
+        title: "Engineering polymers"
+        summary: "Glass transition, crystallinity, thermoplastics, thermosets and elastomers, and how temperature and time change their stiffness."
+        prerequisites: [continuum-mechanics/stress-and-constitutive-laws/viscoelasticity, materials-engineering/mechanical-behaviour/classes-of-engineering-materials]
+      - id: materials-engineering/ceramics-polymers-composites/fibre-composites
+        title: "Fibre-reinforced composites"
+        summary: "Rule of mixtures along and across the fibres, load transfer from the matrix, critical length and failure."
+        prerequisites: [materials-engineering/mechanical-behaviour/classes-of-engineering-materials, materials-engineering/mechanical-behaviour/tensile-test]
+      - id: materials-engineering/ceramics-polymers-composites/composite-laminates
+        title: "Composite laminates"
+        summary: "Stacking plies at different angles, classical lamination theory, and why unsymmetric laminates warp."
+        prerequisites: [materials-engineering/ceramics-polymers-composites/fibre-composites, continuum-mechanics/stress-and-constitutive-laws/plate-bending]
+      - id: materials-engineering/ceramics-polymers-composites/concrete
+        title: "Concrete"
+        summary: "Cement hydration, the water-cement ratio, strength in compression and tension, curing, shrinkage and durability."
+        prerequisites: [materials-engineering/mechanical-behaviour/classes-of-engineering-materials, materials-engineering/mechanical-behaviour/tensile-test]
+      - id: materials-engineering/ceramics-polymers-composites/piezoelectric-and-shape-memory-materials
+        title: "Piezoelectric and shape-memory materials"
+        summary: "Solids that turn voltage into strain or recover their shape on heating, and how they work as sensors and actuators."
+        prerequisites: [materials-engineering/mechanical-behaviour/classes-of-engineering-materials, condensed-matter-physics/crystal-structure/crystal-lattices]

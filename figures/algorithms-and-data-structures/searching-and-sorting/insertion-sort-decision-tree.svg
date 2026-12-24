@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 362" width="760" height="362" font-family="sans-serif">
+<path d="M360 66 L190 116" fill="none" stroke="#2b2724" stroke-width="3"/>
+<path d="M170 162 L95 212" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M210 162 L285 212" fill="none" stroke="#2b2724" stroke-width="3"/>
+<path d="M265 258 L237.5 308" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M305 258 L332.5 308" fill="none" stroke="#2b2724" stroke-width="3"/>
+<path d="M400 66 L570 116" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M550 162 L475 212" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M590 162 L665 212" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M645 258 L617.5 308" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M685 258 L712.5 308" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="337" y="20" width="86" height="46" fill="#ffffff" stroke="#2b2724" stroke-width="3"/>
+<rect x="147" y="116" width="86" height="46" fill="#ffffff" stroke="#2b2724" stroke-width="3"/>
+<rect x="52" y="212" width="86" height="32" fill="#dfe8d5" stroke="#2b2724" stroke-width="1.5" rx="14"/>
+<rect x="242" y="212" width="86" height="46" fill="#ffffff" stroke="#2b2724" stroke-width="3"/>
+<rect x="194.5" y="308" width="86" height="32" fill="#dfe8d5" stroke="#2b2724" stroke-width="1.5" rx="14"/>
+<rect x="289.5" y="308" width="86" height="32" fill="#dfe8d5" stroke="#2b2724" stroke-width="3" rx="14"/>
+<rect x="527" y="116" width="86" height="46" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="432" y="212" width="86" height="32" fill="#dfe8d5" stroke="#2b2724" stroke-width="1.5" rx="14"/>
+<rect x="622" y="212" width="86" height="46" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="574.5" y="308" width="86" height="32" fill="#dfe8d5" stroke="#2b2724" stroke-width="1.5" rx="14"/>
+<rect x="669.5" y="308" width="86" height="32" fill="#dfe8d5" stroke="#2b2724" stroke-width="1.5" rx="14"/>
+<text x="380" y="39.4" font-size="13" fill="#2b2724" text-anchor="middle">y &lt; x ?</text>
+<text x="380" y="55.7" font-size="13" fill="#2b2724" text-anchor="middle">6 orders</text>
+<text x="261" y="89.5" font-size="13" fill="#2b2724" text-anchor="end">no</text>
+<text x="190" y="135.4" font-size="13" fill="#2b2724" text-anchor="middle">z &lt; y ?</text>
+<text x="190" y="151.7" font-size="13" fill="#2b2724" text-anchor="middle">3 orders</text>
+<text x="118.5" y="185.6" font-size="13" fill="#2b2724" text-anchor="end">no</text>
+<text x="95" y="232.6" font-size="13" fill="#2b2724" text-anchor="middle">x &lt; y &lt; z</text>
+<text x="261.5" y="185.6" font-size="13" fill="#2b2724">yes</text>
+<text x="285" y="231.4" font-size="13" fill="#2b2724" text-anchor="middle">z &lt; x ?</text>
+<text x="285" y="247.7" font-size="13" fill="#2b2724" text-anchor="middle">2 orders</text>
+<text x="237.2" y="281.6" font-size="13" fill="#2b2724" text-anchor="end">no</text>
+<text x="237.5" y="328.6" font-size="13" fill="#2b2724" text-anchor="middle">x &lt; z &lt; y</text>
+<text x="332.8" y="281.6" font-size="13" fill="#2b2724">yes</text>
+<text x="332.5" y="328.6" font-size="13" fill="#2b2724" text-anchor="middle">z &lt; x &lt; y</text>
+<text x="499" y="89.5" font-size="13" fill="#2b2724">yes</text>
+<text x="570" y="135.4" font-size="13" fill="#2b2724" text-anchor="middle">z &lt; x ?</text>
+<text x="570" y="151.7" font-size="13" fill="#2b2724" text-anchor="middle">3 orders</text>
+<text x="498.5" y="185.6" font-size="13" fill="#2b2724" text-anchor="end">no</text>
+<text x="475" y="232.6" font-size="13" fill="#2b2724" text-anchor="middle">y &lt; x &lt; z</text>
+<text x="641.5" y="185.6" font-size="13" fill="#2b2724">yes</text>
+<text x="665" y="231.4" font-size="13" fill="#2b2724" text-anchor="middle">z &lt; y ?</text>
+<text x="665" y="247.7" font-size="13" fill="#2b2724" text-anchor="middle">2 orders</text>
+<text x="617.2" y="281.6" font-size="13" fill="#2b2724" text-anchor="end">no</text>
+<text x="617.5" y="328.6" font-size="13" fill="#2b2724" text-anchor="middle">y &lt; z &lt; x</text>
+<text x="712.8" y="281.6" font-size="13" fill="#2b2724">yes</text>
+<text x="712.5" y="328.6" font-size="13" fill="#2b2724" text-anchor="middle">z &lt; y &lt; x</text>
+<text x="20" y="47.2" font-size="12" fill="#2b2724">after 0 comparisons</text>
+<text x="20" y="143.2" font-size="12" fill="#2b2724">1</text>
+<text x="20" y="239.2" font-size="12" fill="#2b2724">2</text>
+<text x="20" y="335.2" font-size="12" fill="#2b2724">3</text>
+</svg>

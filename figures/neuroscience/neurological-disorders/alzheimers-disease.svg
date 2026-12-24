@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 360" width="680" height="360" font-family="DejaVu Sans, Verdana, sans-serif" font-size="11" fill="#2b2724" stroke-linejoin="round" stroke-linecap="round">
+<text x="10" y="18" text-anchor="start" fill="#2b2724" font-weight="bold" font-size="12">Two deposits, two places</text>
+<path d="M70 150C40 130 40 100 30 70M70 150C80 120 85 100 95 75" fill="none" stroke="#2b2724" stroke-width="8"/>
+<path d="M70 150C40 130 40 100 30 70M70 150C80 120 85 100 95 75" fill="none" stroke="#f4efe6" stroke-width="5.5"/>
+<path d="M92 176H292" stroke="#2b2724" stroke-width="10"/><path d="M92 176H292" stroke="#f4efe6" stroke-width="7.5"/>
+<circle cx="70" cy="176" r="34" fill="#f4efe6" stroke="#2b2724" stroke-width="1.3"/>
+<circle cx="62" cy="166" r="11" fill="#fff" stroke="#2b2724"/>
+<path d="M58 192C66 180 74 200 82 186M62 198C72 188 80 202 90 188M80 178C88 170 92 184 98 176" fill="none" stroke="#8C3B2E" stroke-width="2.4"/>
+<path d="M130 177C140 172 146 181 156 176M170 177C180 172 186 181 196 176" fill="none" stroke="#8C3B2E" stroke-width="2.2"/>
+<path d="M286 164Q304 176 286 188Z" fill="#f4efe6" stroke="#2b2724" stroke-width="1.3"/>
+<path d="M304 160V192" fill="none" stroke="#2b2724" stroke-width="4"/>
+<path d="M306 176H322" fill="none" stroke="#2b2724" stroke-width="6"/>
+<path d="M224 92L251 92" fill="none" stroke="#B07A2A" stroke-width="2.4"/>
+<path d="M224 92L248 104" fill="none" stroke="#B07A2A" stroke-width="2.4"/>
+<path d="M224 92L241 113" fill="none" stroke="#B07A2A" stroke-width="2.4"/>
+<path d="M224 92L230 118" fill="none" stroke="#B07A2A" stroke-width="2.4"/>
+<path d="M224 92L218 118" fill="none" stroke="#B07A2A" stroke-width="2.4"/>
+<path d="M224 92L207 113" fill="none" stroke="#B07A2A" stroke-width="2.4"/>
+<path d="M224 92L200 104" fill="none" stroke="#B07A2A" stroke-width="2.4"/>
+<path d="M224 92L197 92" fill="none" stroke="#B07A2A" stroke-width="2.4"/>
+<path d="M224 92L200 80" fill="none" stroke="#B07A2A" stroke-width="2.4"/>
+<path d="M224 92L207 71" fill="none" stroke="#B07A2A" stroke-width="2.4"/>
+<path d="M224 92L218 66" fill="none" stroke="#B07A2A" stroke-width="2.4"/>
+<path d="M224 92L230 66" fill="none" stroke="#B07A2A" stroke-width="2.4"/>
+<path d="M224 92L241 71" fill="none" stroke="#B07A2A" stroke-width="2.4"/>
+<path d="M224 92L248 80" fill="none" stroke="#B07A2A" stroke-width="2.4"/>
+<circle cx="224" cy="92" r="11" fill="#B07A2A"/>
+<circle cx="262" cy="118" r="2.6" fill="#B07A2A"/>
+<circle cx="272" cy="134" r="2.6" fill="#B07A2A"/>
+<circle cx="254" cy="138" r="2.6" fill="#B07A2A"/>
+<circle cx="268" cy="150" r="2.6" fill="#B07A2A"/>
+<circle cx="284" cy="142" r="2.6" fill="#B07A2A"/>
+<text x="224" y="40" text-anchor="middle" fill="#B07A2A">plaque of amyloid-β,</text>
+<text x="224" y="54" text-anchor="middle" fill="#B07A2A">outside the cells</text>
+<text x="292" y="112" text-anchor="middle" fill="#B07A2A">oligomers</text>
+<text x="70" y="236" text-anchor="middle" fill="#8C3B2E">tangle of tau,</text>
+<text x="70" y="250" text-anchor="middle" fill="#8C3B2E">inside the cell</text>
+<path d="M70 224V202" fill="none" stroke="#8C3B2E" stroke-width="1"/>
+<text x="178" y="206" text-anchor="middle" fill="#8C3B2E">tau also in the axon</text>
+<text x="304" y="216" text-anchor="middle" fill="#2b2724">synapse:</text>
+<text x="304" y="230" text-anchor="middle" fill="#2b2724">lost first</text>
+<text x="10" y="290" text-anchor="start" fill="#2b2724" font-weight="bold">Order in the amyloid hypothesis:</text>
+<text x="10" y="306" text-anchor="start" fill="#2b2724">more amyloid-β → tau altered, synapses disturbed</text>
+<text x="10" y="322" text-anchor="start" fill="#2b2724">→ synapses lost, later cells → memory fails</text>
+<text x="370" y="18" text-anchor="start" fill="#2b2724" font-weight="bold" font-size="12">Toy model: production and clearance</text>
+<text x="370" y="40" text-anchor="start" fill="#2b2724">steady level of amyloid-β (1 = normal at 50)</text>
+<path d="M400 80V300H600" fill="none" stroke="#2b2724" stroke-width="1.2"/>
+<path d="M396 300H400" fill="none" stroke="#2b2724" stroke-width="1.2"/>
+<text x="392" y="304" text-anchor="end" fill="#2b2724">0</text>
+<path d="M396 212H400" fill="none" stroke="#2b2724" stroke-width="1.2"/>
+<text x="392" y="216" text-anchor="end" fill="#2b2724">1</text>
+<path d="M396 124H400" fill="none" stroke="#2b2724" stroke-width="1.2"/>
+<text x="392" y="128" text-anchor="end" fill="#2b2724">2</text>
+<path d="M400 300V304" fill="none" stroke="#2b2724" stroke-width="1.2"/>
+<text x="400" y="318" text-anchor="middle" fill="#2b2724">50</text>
+<path d="M450 300V304" fill="none" stroke="#2b2724" stroke-width="1.2"/>
+<text x="450" y="318" text-anchor="middle" fill="#2b2724">60</text>
+<path d="M500 300V304" fill="none" stroke="#2b2724" stroke-width="1.2"/>
+<text x="500" y="318" text-anchor="middle" fill="#2b2724">70</text>
+<path d="M550 300V304" fill="none" stroke="#2b2724" stroke-width="1.2"/>
+<text x="550" y="318" text-anchor="middle" fill="#2b2724">80</text>
+<path d="M600 300V304" fill="none" stroke="#2b2724" stroke-width="1.2"/>
+<text x="600" y="318" text-anchor="middle" fill="#2b2724">90</text>
+<text x="500" y="336" text-anchor="middle" fill="#2b2724">age (years)</text>
+<path d="M400 186H600" fill="none" stroke="#2b2724" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="404" y="181" text-anchor="start" fill="#2b2724">deposits form</text>
+<path d="M400 168L420 162L440 157L460 150L480 143L500 135L520 126L540 117L560 106L580 94L600 80" fill="none" stroke="#8C3B2E" stroke-width="2.4"/>
+<text x="606" y="84" text-anchor="start" fill="#8C3B2E">1.5 ×</text>
+<path d="M400 212L420 208L440 204L460 200L480 195L500 190L520 184L540 178L560 171L580 162L600 153" fill="none" stroke="#2F5D7C" stroke-width="2.4" stroke-dasharray="9 4"/>
+<text x="606" y="157" text-anchor="start" fill="#2F5D7C">1 ×</text>
+<path d="M400 247L420 245L440 243L460 240L480 237L500 234L520 231L540 227L560 222L580 218L600 212" fill="none" stroke="#5B7F3A" stroke-width="2.4" stroke-dasharray="2 4"/>
+<text x="606" y="216" text-anchor="start" fill="#5B7F3A">0.6 ×</text>
+<text x="606" y="68" text-anchor="start" fill="#2b2724">production</text>
+<circle cx="515" cy="186" r="4" fill="#fff" stroke="#2F5D7C" stroke-width="2"/>
+<text x="519" y="204" text-anchor="start" fill="#2F5D7C">age 73</text>
+</svg>

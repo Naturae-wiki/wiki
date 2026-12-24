@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" width="800" height="340" font-family="sans-serif">
+<path d="M138 176 Q112.5 210 87 244" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M150 180 Q150 210 150 240" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M162 176 Q187.5 210 213 244" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M379.6 68.2 Q275 110 170.4 151.8" fill="none" stroke="#2b2724" stroke-width="4"/>
+<path d="M388 176 Q362.5 210 337 244" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M400 180 Q400 210 400 240" fill="none" stroke="#8a837c" stroke-width="1.5" stroke-dasharray="4 4"/>
+<path d="M412 176 Q437.5 210 463 244" fill="none" stroke="#8a837c" stroke-width="1.5" stroke-dasharray="4 4"/>
+<path d="M400 82 Q400 110 400 138" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M638 176 Q612.5 210 587 244" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M650 180 Q650 210 650 240" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M662 176 Q687.5 210 713 244" fill="none" stroke="#8a837c" stroke-width="1.5" stroke-dasharray="4 4"/>
+<path d="M420.4 68.2 Q525 110 629.6 151.8" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="58" y="243" width="34" height="34" fill="#e9e5df" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="133" y="243" width="34" height="34" fill="#e9e5df" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="208" y="243" width="34" height="34" fill="#e9e5df" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="150" cy="160" r="22" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="308" y="243" width="34" height="34" fill="#e9e5df" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="383" y="243" width="34" height="34" fill="none" stroke="#8a837c" stroke-width="1.5" stroke-dasharray="4 4"/>
+<rect x="458" y="243" width="34" height="34" fill="none" stroke="#8a837c" stroke-width="1.5" stroke-dasharray="4 4"/>
+<circle cx="400" cy="160" r="22" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="558" y="243" width="34" height="34" fill="#e9e5df" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="633" y="243" width="34" height="34" fill="#e9e5df" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="708" y="243" width="34" height="34" fill="none" stroke="#8a837c" stroke-width="1.5" stroke-dasharray="4 4"/>
+<circle cx="650" cy="160" r="22" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="400" cy="60" r="22" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<text x="75" y="264.9" font-size="14" fill="#2b2724" text-anchor="middle">5</text>
+<text x="75" y="296.2" font-size="12" fill="#2b2724" text-anchor="middle">visit 1</text>
+<text x="150" y="264.9" font-size="14" fill="#2b2724" text-anchor="middle">8</text>
+<text x="150" y="296.2" font-size="12" fill="#2b2724" text-anchor="middle">visit 2</text>
+<text x="225" y="264.9" font-size="14" fill="#2b2724" text-anchor="middle">6</text>
+<text x="225" y="296.2" font-size="12" fill="#2b2724" text-anchor="middle">visit 3</text>
+<text x="150" y="164.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">5</text>
+<text x="116" y="161.2" font-size="15" fill="#2b2724" text-anchor="end" font-weight="bold">A</text>
+<text x="325" y="264.9" font-size="14" fill="#2b2724" text-anchor="middle">3</text>
+<text x="325" y="296.2" font-size="12" fill="#2b2724" text-anchor="middle">visit 4</text>
+<text x="400" y="264.9" font-size="14" fill="#8a837c" text-anchor="middle">7</text>
+<text x="400" y="296.2" font-size="12" fill="#6b645d" text-anchor="middle">skipped</text>
+<text x="475" y="264.9" font-size="14" fill="#8a837c" text-anchor="middle">9</text>
+<text x="475" y="296.2" font-size="12" fill="#6b645d" text-anchor="middle">skipped</text>
+<text x="400" y="164.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">≤3</text>
+<text x="366" y="161.2" font-size="15" fill="#2b2724" text-anchor="end" font-weight="bold">B</text>
+<text x="575" y="264.9" font-size="14" fill="#2b2724" text-anchor="middle">6</text>
+<text x="575" y="296.2" font-size="12" fill="#2b2724" text-anchor="middle">visit 5</text>
+<text x="650" y="264.9" font-size="14" fill="#2b2724" text-anchor="middle">4</text>
+<text x="650" y="296.2" font-size="12" fill="#2b2724" text-anchor="middle">visit 6</text>
+<text x="725" y="264.9" font-size="14" fill="#8a837c" text-anchor="middle">2</text>
+<text x="725" y="296.2" font-size="12" fill="#6b645d" text-anchor="middle">skipped</text>
+<text x="650" y="164.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">≤4</text>
+<text x="616" y="161.2" font-size="15" fill="#2b2724" text-anchor="end" font-weight="bold">C</text>
+<text x="400" y="64.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">5</text>
+<text x="440" y="54.5" font-size="13" fill="#2F5D7C">MAX to move</text>
+<text x="780" y="164.6" font-size="13" fill="#B07A2A" text-anchor="end">MIN to move</text>
+<text x="400" y="326.6" font-size="13" fill="#2b2724" text-anchor="middle">values of the final positions for MAX</text>
+</svg>
