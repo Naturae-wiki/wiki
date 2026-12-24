@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 460" width="760" height="460" font-family="sans-serif">
+<path d="M245 40 L245 64" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M245 98 L245 128" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M231.9 157.1 Q209 173 186.1 188.9" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M163.7 211 Q155 223 146.3 235" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M182.3 211 Q191 223 199.7 235" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M258.1 157.1 Q281 173 303.9 188.9" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M307.7 211 Q299 223 290.3 235" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M326.3 211 Q335 223 343.7 235" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M345 198 L440 198" fill="none" stroke="#2b2724" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M229 148 L80 148 L80 282" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M180 380 L294 380" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M460 380 L574 380" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="140" y="8" width="210" height="32" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="140" y="66" width="52" height="32" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="200" y="66" width="25" height="32" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="233" y="66" width="25" height="32" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="266" y="66" width="25" height="32" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="299" y="66" width="25" height="32" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="332" y="66" width="25" height="32" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="365" y="66" width="25" height="32" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="398" y="66" width="25" height="32" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="431" y="66" width="25" height="32" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M245 64 L248.5 55.7 L241.5 55.7 Z" fill="#2b2724"/>
+<path d="M245 128 L248.5 119.7 L241.5 119.7 Z" fill="#2b2724"/>
+<circle cx="137" cy="248" r="16" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="209" cy="248" r="16" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="173" cy="198" r="16" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="281" cy="248" r="16" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="353" cy="248" r="16" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="317" cy="198" r="16" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="245" cy="148" r="16" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M440 198 L431.7 194.5 L431.7 201.5 Z" fill="#2b2724"/>
+<rect x="442" y="180" width="200" height="36" fill="none" stroke="#2b2724" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M80 282 L83.5 273.7 L76.5 273.7 Z" fill="#2b2724"/>
+<rect x="16" y="312" width="164" height="136" fill="#e9e5df" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="296" y="312" width="164" height="136" fill="#e9e5df" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="576" y="312" width="168" height="136" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M294 380 L285.7 376.5 L285.7 383.5 Z" fill="#2b2724"/>
+<path d="M574 380 L565.7 376.5 L565.7 383.5 Z" fill="#2b2724"/>
+<text x="16" y="28.9" font-size="14" fill="#2b2724" font-weight="bold">Source text</text>
+<text x="245" y="28.9" font-size="14" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">area = w * h + 2 * 3</text>
+<text x="16" y="86.9" font-size="14" fill="#2b2724" font-weight="bold">Tokens</text>
+<text x="166" y="86.9" font-size="14" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">area</text>
+<text x="212.5" y="86.9" font-size="14" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">=</text>
+<text x="245.5" y="86.9" font-size="14" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">w</text>
+<text x="278.5" y="86.9" font-size="14" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">*</text>
+<text x="311.5" y="86.9" font-size="14" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">h</text>
+<text x="344.5" y="86.9" font-size="14" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">+</text>
+<text x="377.5" y="86.9" font-size="14" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">2</text>
+<text x="410.5" y="86.9" font-size="14" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">*</text>
+<text x="443.5" y="86.9" font-size="14" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">3</text>
+<text x="257" y="56.2" font-size="12" fill="#2b2724">lexical analysis</text>
+<text x="257" y="116.2" font-size="12" fill="#2b2724">parsing, then semantic analysis</text>
+<text x="16" y="154.9" font-size="14" fill="#2b2724" font-weight="bold">Tree</text>
+<text x="137" y="252.9" font-size="14" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">w</text>
+<text x="209" y="252.9" font-size="14" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">h</text>
+<text x="173" y="202.9" font-size="14" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">*</text>
+<text x="281" y="252.9" font-size="14" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">2</text>
+<text x="353" y="252.9" font-size="14" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">3</text>
+<text x="317" y="202.9" font-size="14" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">*</text>
+<text x="245" y="152.9" font-size="14" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">+</text>
+<text x="392" y="188.2" font-size="12" fill="#2b2724" text-anchor="middle">interpreter</text>
+<text x="542" y="202.6" font-size="13" fill="#2b2724" text-anchor="middle">value 26 for w = 4, h = 5</text>
+<text x="152" y="140.2" font-size="12" fill="#2b2724" text-anchor="middle">intermediate code</text>
+<text x="98" y="302.6" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">Stack code</text>
+<text x="30" y="330.6" font-size="13" fill="#2b2724" font-family="monospace" xml:space="preserve">push w</text>
+<text x="30" y="348.6" font-size="13" fill="#2b2724" font-family="monospace" xml:space="preserve">push h</text>
+<text x="30" y="366.6" font-size="13" fill="#2b2724" font-family="monospace" xml:space="preserve">*</text>
+<text x="30" y="384.6" font-size="13" fill="#2b2724" font-family="monospace" xml:space="preserve">push 2</text>
+<text x="30" y="402.6" font-size="13" fill="#2b2724" font-family="monospace" xml:space="preserve">push 3</text>
+<text x="30" y="420.6" font-size="13" fill="#2b2724" font-family="monospace" xml:space="preserve">*</text>
+<text x="30" y="438.6" font-size="13" fill="#2b2724" font-family="monospace" xml:space="preserve">+</text>
+<text x="378" y="302.6" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">Optimised</text>
+<text x="310" y="330.6" font-size="13" fill="#2b2724" font-family="monospace" xml:space="preserve">push w</text>
+<text x="310" y="348.6" font-size="13" fill="#2b2724" font-family="monospace" xml:space="preserve">push h</text>
+<text x="310" y="366.6" font-size="13" fill="#2b2724" font-family="monospace" xml:space="preserve">*</text>
+<text x="310" y="384.6" font-size="13" fill="#2b2724" font-family="monospace" xml:space="preserve">push 6</text>
+<text x="310" y="402.6" font-size="13" fill="#2b2724" font-family="monospace" xml:space="preserve">+</text>
+<text x="660" y="302.6" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">RISC-V</text>
+<text x="590" y="330.6" font-size="13" fill="#2b2724" font-family="monospace" xml:space="preserve">mul  a0, a0, a1</text>
+<text x="590" y="348.6" font-size="13" fill="#2b2724" font-family="monospace" xml:space="preserve">addi a0, a0, 6</text>
+<text x="237" y="370.2" font-size="12" fill="#2b2724" text-anchor="middle">2 * 3 = 6</text>
+<text x="517" y="370.2" font-size="12" fill="#2b2724" text-anchor="middle">registers</text>
+</svg>
