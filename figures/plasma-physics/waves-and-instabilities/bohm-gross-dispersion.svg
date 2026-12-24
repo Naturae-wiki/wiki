@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<rect x="165" y="24" width="245" height="226" fill="#B07A2A" fill-opacity="0.15"/>
+<path d="M60 24V250H410" fill="none" stroke="#2b2724"/>
+<path d="M60 250v4" stroke="#2b2724"/><text x="60" y="267" text-anchor="middle">0.0</text>
+<path d="M130 250v4" stroke="#2b2724"/><text x="130" y="267" text-anchor="middle">0.2</text>
+<path d="M200 250v4" stroke="#2b2724"/><text x="200" y="267" text-anchor="middle">0.4</text>
+<path d="M270 250v4" stroke="#2b2724"/><text x="270" y="267" text-anchor="middle">0.6</text>
+<path d="M340 250v4" stroke="#2b2724"/><text x="340" y="267" text-anchor="middle">0.8</text>
+<path d="M410 250v4" stroke="#2b2724"/><text x="410" y="267" text-anchor="middle">1.0</text>
+<path d="M60 250h-4" stroke="#2b2724"/><text x="53" y="254" text-anchor="end">0.0</text>
+<path d="M60 194h-4" stroke="#2b2724"/><text x="53" y="198" text-anchor="end">0.5</text>
+<path d="M60 137h-4" stroke="#2b2724"/><text x="53" y="141" text-anchor="end">1.0</text>
+<path d="M60 80h-4" stroke="#2b2724"/><text x="53" y="84" text-anchor="end">1.5</text>
+<path d="M60 24h-4" stroke="#2b2724"/><text x="53" y="28" text-anchor="end">2.0</text>
+<text x="235" y="290" text-anchor="middle">wavenumber k λ_D</text>
+<text transform="translate(18 137) rotate(-90)" text-anchor="middle">frequency ω / ω_pe</text>
+<polyline points="60,137 67,137 74,137 81,137 88,137 95,137 102,137 109,137 116,137 123,137 130,137 137,137 144,137 151,137 158,137 165,137 172,137 179,137 186,137 193,137 200,137 207,137 214,137 221,137 228,137 235,137 242,137 249,137 256,137 263,137 270,137 277,137 284,137 291,137 298,137 305,137 312,137 319,137 326,137 333,137 340,137 347,137 354,137 361,137 368,137 375,137 382,137 389,137 396,137 403,137 410,137" fill="none" stroke="#2F5D7C" stroke-width="2" stroke-dasharray="7 4"/>
+<polyline points="60,250 67,246 74,242 81,238 88,234 95,230 102,227 109,223 116,219 123,215 130,211 137,207 144,203 151,199 158,195 165,191 172,187 179,183 186,180 193,176 200,172 207,168 214,164 221,160 228,156 235,152 242,148 249,144 256,140 263,136 270,133 277,129 284,125 291,121 298,117 305,113 312,109 319,105 326,101 333,97 340,93 347,90 354,86 361,82 368,78 375,74 382,70 389,66 396,62 403,58 410,54" fill="none" stroke="#5B7F3A" stroke-width="2" stroke-dasharray="2 4"/>
+<polyline points="60,137 67,137 74,137 81,136 88,136 95,135 102,135 109,134 116,133 123,132 130,130 137,129 144,128 151,126 158,124 165,123 172,121 179,119 186,117 193,115 200,113 207,110 214,108 221,106 228,103 235,101 242,98 249,95 256,93 263,90 270,87 277,84 284,81 291,78 298,75 305,72 312,69 319,66 326,63 333,60 340,57 347,54 354,51 361,47 368,44 375,41 382,37 389,34 396,31 403,27 410,24" fill="none" stroke="#8C3B2E" stroke-width="2"/>
+<circle cx="86" cy="136" r="5" fill="#2b2724"/>
+<rect x="186" y="110" width="10" height="10" fill="#2b2724"/>
+<text x="291" y="194" text-anchor="middle" fill="#B07A2A">strong Landau damping</text>
+<text x="291" y="210" text-anchor="middle" fill="#B07A2A">(fluid result unreliable)</text>
+<path d="M430 50h28" stroke="#8C3B2E" stroke-width="2"/><text x="466" y="54">Bohm–Gross:</text><text x="430" y="71">ω² = ω_pe²(1 + 3k²λ_D²)</text>
+<path d="M430 94h28" stroke="#2F5D7C" stroke-width="2" stroke-dasharray="7 4"/><text x="466" y="98">cold plasma:</text><text x="430" y="115">ω = ω_pe</text>
+<path d="M430 138h28" stroke="#5B7F3A" stroke-width="2" stroke-dasharray="2 4"/><text x="466" y="142">asymptote:</text><text x="430" y="159">ω = √3 k v_th</text>
+<text x="430" y="188">glow discharge,</text><text x="430" y="204">λ_D = 0.12 mm:</text>
+<circle cx="438" cy="222" r="5" fill="#2b2724"/>
+<text x="452" y="226">λ = 1 cm, kλ_D = 0.075</text>
+<rect x="433" y="239" width="10" height="10" fill="#2b2724"/>
+<text x="452" y="248">λ = 2 mm, kλ_D = 0.376</text>
+</svg>
