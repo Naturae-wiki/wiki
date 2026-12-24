@@ -43,10 +43,10 @@ for two components and for any number. Every $x_i$ lies between $0$ and $1$, so 
 
 **Equal amounts.** Mixing $1\unit{mol}$ of N₂ with $1\unit{mol}$ of O₂ doubles the volume of each: $\Delta S = 2R\ln2 = 11.5\unit{J/K}$.
 
-**Dry air** from its components, with mole fractions $0.781$ of N₂, $0.210$ of O₂ and $0.009$ of Ar. Per mole of air the terms $-Rx_i\ln x_i$ are $1.60$, $2.72$ and $0.36\unit{J/K}$, in total
+**Dry air** from its components, with mole fractions $0.781$ of N₂, $0.210$ of O₂ and $0.009$ of Ar. Per mole of air the terms $-Rx_i\ln x_i$ are $1.61$, $2.72$ and $0.35\unit{J/K}$, in total
 
 $$
-\Delta S = 4.69\unit{J/K} .
+\Delta S = 4.68\unit{J/K} .
 $$
 
 At $298.15\unit{K}$ the product $T\,\Delta S$ is $1.40\unit{kJ}$ per mole of air. Argon, less than $1\,\%$ of the molecules, provides $8\,\%$ of the entropy.

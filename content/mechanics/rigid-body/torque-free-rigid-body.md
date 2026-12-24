@@ -77,7 +77,7 @@ Hence a free body moves as if its inertia ellipsoid **rolled without slipping on
 
 If $I_1 = I_2$ the ellipsoid is one of revolution. Both curves become circles, and the motion is regular. Seen from the body, $\vec\omega$ goes around the symmetry axis at the rate $\Omega = \omega_3(I_3 - I_1)/I_1$. Seen from space, the symmetry axis goes around $\vec L$ at the rate $L/I_1$, derived in [symmetric top](symmetric-top.md).
 
-**Example: a wobbling plate.** For a thin disc $I_3 = 2I_1$. If the wobble is small, $L\approx I_3\omega_3$, and the axis goes around at $L/I_1\approx2\omega_3$. A plate thrown with a slight wobble at $3$ turns per second wobbles $6$ times per second. The Earth, slightly flattened, shows a much slower effect, the Chandler wobble of about $433$ days; a perfectly rigid Earth would give about $305$.
+**Example: a wobbling plate.** For a thin disc $I_3 = 2I_1$. If the wobble is small, $L\approx I_3\omega_3$, and the axis goes around at $L/I_1\approx2\omega_3$. A plate thrown with a slight wobble at $3$ turns per second wobbles $6$ times per second. The slow rate $\Omega$, seen from the body, is the one observed on the Earth, which is only slightly flattened: a perfectly rigid Earth would give a period of about $305$ days, and the real one shows the Chandler wobble, of about $433$ days.
 
 ## Worked example: a satellite that would not stay on its axis
 

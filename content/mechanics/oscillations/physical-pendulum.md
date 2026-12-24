@@ -15,7 +15,7 @@ status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []
 ---
-A simple pendulum is a point on a string, and its length is obvious. A swinging signboard, a baseball bat held by the handle or a leg in walking has its mass spread out: which length sets its period? A **physical pendulum** is any rigid body that swings under gravity about a fixed horizontal axis not passing through its center of mass. The picture to keep is that such a body behaves exactly like *some* simple pendulum, whose length is not the distance to the center of mass but always a little more, because the body must also turn as it swings. This page finds that length and shows a surprising symmetry of it, once used to measure gravity with great precision.
+A simple pendulum is a point on a string, and its length is obvious. A swinging signboard, a baseball bat held by the handle or a leg in walking has its mass spread out: which length sets its period? A **physical pendulum** is any rigid body that swings under gravity about a fixed horizontal axis not passing through its center of mass. The picture to keep is that such a body behaves exactly like *some* simple pendulum, whose length is not the distance to the center of mass but always more, because the body must also turn as it swings. This page finds that length and shows a surprising symmetry of it, once used to measure gravity with great precision.
 
 ## Equation of motion
 

@@ -81,7 +81,7 @@ curve([(px(START + 1.5 + t - 3), row(t) - 19 * y(START + 1.5 + t - 3, t)) for t 
 for t in range(7):
     xc = START + 1.5 + t - 3
     out.append(f'<circle cx="{px(xc):.1f}" cy="{row(t) - 19 * y(xc, t):.1f}" r="4" fill="{GREEN}"/>')
-text(X0 - 30, 22, f'time / {it("T")}')
+text(X0 - 30, 22, f'time / {it("P")}')
 text(px(START + 0.5 * -0.6) + 8, 26, f'centre of the group: speed {sub("v", "g")} = {sub("v", "p")}/2', RED)
 text(px(9.4), 222, f'one crest: speed {sub("v", "p")}', GREEN, "end")
 arrow(560, 378, 620, 378)

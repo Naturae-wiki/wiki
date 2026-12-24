@@ -71,7 +71,7 @@ The logarithm means that equal *ratios* of pressure give equal steps of $\mu$. A
 
 ![Left: chemical potential of an ideal gas at 298 K against pressure, relative to its value at 1 bar. Every doubling of the pressure (dashed steps) raises it by the same 1.72 kJ/mol (arrows). Right: a nitrogen column at 290 K. With height the gas term (solid) falls exactly as much as the gravitational energy (dashed) rises, so their sum (dotted) is uniform.](../../../figures/thermodynamics/open-and-chemical-systems/chemical-potential-gas-and-height.svg)
 
-**Worked example: argon.** The entropy of argon at $298.15\unit{K}$ and $1\unit{bar}$ is $s = 154.8\unit{J/(mol\,K)}$ ([entropy of an ideal gas](../second-law/entropy-of-an-ideal-gas.md)). Counting energy from atoms at rest, $U/N = \frac32RT = 3.72\unit{kJ/mol}$ and $pV/N = RT = 2.48\unit{kJ/mol}$. Then
+**Worked example: argon.** The entropy of argon at $298.15\unit{K}$ and $1\unit{bar}$ is $s = 154.85\unit{J/(mol\,K)}$ ([entropy of an ideal gas](../second-law/entropy-of-an-ideal-gas.md)). Counting energy from atoms at rest, $U/N = \frac32RT = 3.72\unit{kJ/mol}$ and $pV/N = RT = 2.48\unit{kJ/mol}$. Then
 
 $$
 \mu = \frac{U + pV - TS}{N} = 3.72 + 2.48 - 46.17 = -39.97\unit{kJ/mol} ,
@@ -87,7 +87,7 @@ $$
 RT\ln\frac{p(h)}{p_0} + Mgh = 0 \quad\Longrightarrow\quad p(h) = p_0\,e^{-Mgh/(RT)} ,
 $$
 
-the **barometric formula**. For nitrogen, $M = 0.0280\unit{kg/mol}$, at $290\unit{K}$, the height over which the pressure falls by a factor $e$ is $RT/(Mg) = 2411/0.2748 = 8.8\times10^3\unit{m}$. At $5\unit{km}$ the gravitational energy is $1.37\unit{kJ/mol}$, the gas term is $-1.37\unit{kJ/mol}$, and $p/p_0 = 0.57$. The right panel shows the balance. The real atmosphere is colder higher up, so this is only a model of it.
+the **barometric formula**. For nitrogen, $M = 0.0280\unit{kg/mol}$, at $290\unit{K}$, the height over which the pressure falls by a factor $e$ is $RT/(Mg) = 2411/0.2747 = 8.8\times10^3\unit{m}$. At $5\unit{km}$ the gravitational energy is $1.37\unit{kJ/mol}$, the gas term is $-1.37\unit{kJ/mol}$, and $p/p_0 = 0.57$. The right panel shows the balance. The real atmosphere is colder higher up, so this is only a model of it.
 
 **Check.** The same result follows from hydrostatics: $\dd p/\dd h = -\rho g$ with density $\rho = pM/(RT)$ has this exponential as its solution.
 

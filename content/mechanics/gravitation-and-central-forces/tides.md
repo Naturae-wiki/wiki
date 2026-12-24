@@ -66,7 +66,7 @@ $$
 \Phi = -\frac{GM}{d^3}\left(x^2 - \frac{y^2 + z^2}{2}\right) = -\frac{GMR^2}{d^3}\,\frac{3\cos^2\psi - 1}{2} ,
 $$
 
-where the last form holds on the surface of the Earth, of radius $R$, and $\psi$ is the angle from the direction of the Moon. Suppose that the Earth is rigid and covered by a deep ocean that always has time to settle. Its surface is then level in the total field: raising the water by $h$ costs $gh$ per unit mass, and $gh + \Phi$ must be the same everywhere. With $g = GM_\oplus/R^2$, where $M_\oplus$ is the mass of the Earth,
+where the last form holds on the surface of the Earth, of radius $R$, and $\psi$ is the angle from the direction of the Moon. Suppose that the Earth is rigid and covered by a deep ocean that always has time to settle, and ignore the small pull of the displaced water itself. Its surface is then level in the total field: raising the water by $h$ costs $gh$ per unit mass, and $gh + \Phi$ must be the same everywhere. With $g = GM_\oplus/R^2$, where $M_\oplus$ is the mass of the Earth,
 
 $$
 h(\psi) = \frac{M}{M_\oplus}\left(\frac Rd\right)^3R\;\frac{3\cos^2\psi - 1}{2} .
@@ -92,7 +92,7 @@ The equilibrium tide explains the rhythm but not the size of real tides. The bul
 
 **Friction.** The Earth turns faster than the Moon orbits, and friction delays the response, so the bulges are carried slightly ahead of the Moon. The Moon pulls back on them and slows the rotation. By itself this would lengthen the day by about $2.4\unit{ms}$ per century. The observed value over the last 2,700 years is about $1.7\unit{ms}$, because the Earth is also changing shape after the last ice age. By [conservation of angular momentum](../angular-momentum/conservation-of-angular-momentum.md) the Moon gains what the Earth loses, and it recedes by $3.8\unit{cm}$ per year. The Earth's tides on the Moon, much stronger, have already slowed its rotation until it always shows us the same face.
 
-**Roche limit.** Close to a planet of mass $M$, radius $R$ and density $\rho_M$, tides can pull a moon apart. For a loose stone on the surface of a small moon of mass $m$, radius $r$ and density $\rho_m$, the moon's gravity $Gm/r^2$ balances the tidal pull $2GMr/d^3$ at $d = r\,(2M/m)^{1/3}$. Writing the masses as density times volume,
+**Roche limit.** Close to a planet of mass $M$, radius $R$ and density $\rho_M$, tides can pull a moon apart. For a loose stone on the surface of a small moon of mass $m$, radius $r$ and density $\rho_m$, and leaving out the moon's own rotation, the moon's gravity $Gm/r^2$ balances the tidal pull $2GMr/d^3$ at $d = r\,(2M/m)^{1/3}$. Writing the masses as density times volume,
 
 $$
 d = R\left(\frac{2\rho_M}{\rho_m}\right)^{1/3} \approx 1.26\,R\left(\frac{\rho_M}{\rho_m}\right)^{1/3} .

@@ -39,7 +39,7 @@ $$
 \vec g\cdot\dd\vec A = -\frac{GM}{r^2}\cos\alpha\cdot\frac{r^2\,\dd\Omega}{\cos\alpha} = -GM\,\dd\Omega .
 $$
 
-A mass inside sees the surface in every direction, and the solid angles add up to $4\pi$. For a mass *outside*, a cone that enters the surface must also leave it. The two crossings contribute $+GM\,\dd\Omega$ and $-GM\,\dd\Omega$, and cancel. Finally, fields of many masses add, and so do their fluxes: the law holds for any distribution of mass.
+A mass inside sees the surface in every direction, and the solid angles add up to $4\pi$. (On a dented surface a cone may leave, re-enter and leave again; the extra crossings cancel in pairs.) For a mass *outside*, a cone that enters the surface must also leave it. The two crossings contribute $+GM\,\dd\Omega$ and $-GM\,\dd\Omega$, and cancel. Finally, fields of many masses add, and so do their fluxes: the law holds for any distribution of mass.
 
 ![Left: a cone from the mass M inside a closed surface crosses it once; a cone from the mass M′ outside crosses it twice, with opposite contributions. Right: field strength against distance from the Earth's centre. The solid curve uses the enclosed mass of a layered Earth and peaks at the edge of the dense core; the dashed line is a uniform sphere of the same mass. Outside they coincide.](../../../figures/mechanics/gravitation-and-central-forces/gauss-gravity-flux-and-earth.svg)
 

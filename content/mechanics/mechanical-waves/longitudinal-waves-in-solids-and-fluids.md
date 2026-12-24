@@ -96,7 +96,7 @@ $$
 v = \sqrt{\frac{1.40\times8.314\times293.15}{0.02896}} = 343\unit{m/s} .
 $$
 
-Newton's formula would give $290\unit{m/s}$. Near room temperature the speed grows by about $0.59\unit{m/s}$ per degree. In helium, with $\gamma = 5/3$ and $M = 0.0040\unit{kg/mol}$, it is $1007\unit{m/s}$, almost three times as much. Breathing helium raises the resonances of the vocal tract, not the frequency of the vocal folds, and this changes the colour of the voice.
+Newton's formula would give $290\unit{m/s}$. Near room temperature the speed grows by about $0.59\unit{m/s}$ per degree. In helium, with $\gamma = 5/3$ and $M = 0.0040\unit{kg/mol}$, it is $1008\unit{m/s}$, almost three times as much. Breathing helium raises the resonances of the vocal tract, not the frequency of the vocal folds, and this changes the colour of the voice.
 
 **Steel and water.** For a steel rod with $Y = 2.0\times10^{11}\unit{Pa}$ and $\rho = 7850\unit{kg/m^3}$, $v = 5050\unit{m/s}$. For water with $B = 2.19\times10^9\unit{Pa}$ and $\rho = 998\unit{kg/m^3}$, $v = 1480\unit{m/s}$. Both are denser than air by far, but stiffer by a much larger factor.
 

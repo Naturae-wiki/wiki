@@ -33,7 +33,7 @@ If the law depends explicitly on time, $\dot{\vec x} = \vec f(\vec x,t)$, the st
 
 ## Trajectories never cross
 
-If $\vec f$ is continuously differentiable, the Picard–Lindelöf theorem guarantees exactly one solution through each initial state, at least for a short time. **Two different trajectories therefore cannot meet**: a shared point would be one state with two futures. A trajectory cannot cross itself either. If it returns to an earlier point it must repeat what it did before, so it is a closed curve and the motion is periodic.
+If $\vec f$ is continuously differentiable, the Picard–Lindelöf theorem guarantees exactly one solution through each initial state, at least for a short time. **Two different trajectories therefore cannot meet**: a shared point would be one state with two futures. A trajectory cannot cross itself either. If it returns to an earlier point it must repeat what it did before, so (unless it is a point at rest) it is a closed curve and the motion is periodic.
 
 The map $\varphi_t$ that sends each state to the state a time $t$ later is the **flow**. It satisfies $\varphi_0 = \text{identity}$ and $\varphi_{t+s} = \varphi_t\circ\varphi_s$: waiting $s$ and then $t$ is the same as waiting $t+s$.
 

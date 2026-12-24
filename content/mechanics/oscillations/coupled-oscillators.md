@@ -9,7 +9,7 @@ status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []
 ---
-Hang two equal pendulums from the same slack string and set one swinging. Its swings slowly die away, while the other, untouched, begins to move. After a while the first is at rest and the second has all the motion; then the exchange runs backwards. Nothing pushes the second pendulum except the faint tug of the first through the string. Two oscillators that influence each other are **coupled**, and even a weak coupling, given time, moves all the energy from one to the other. The simplest model is two equal masses joined by a spring, and it already shows the two ideas that matter: the exchange of energy, and the existence of special motions in which nothing is exchanged.
+Hang two equal pendulums from the same slack string and set one swinging. Its swings slowly die away, while the other, untouched, begins to move. After a while the first is at rest and the second has all the motion; then the exchange runs backwards. Nothing pushes the second pendulum except the faint tug of the first through the string. Two oscillators that influence each other are **coupled**, and between equal ones even a weak coupling, given time, moves all the energy from one to the other. The simplest model is two equal masses joined by a spring, and it already shows the two ideas that matter: the exchange of energy, and the existence of special motions in which nothing is exchanged.
 
 ## Two masses and three springs
 
@@ -89,7 +89,7 @@ If instead both masses are pulled $3\unit{cm}$ to the same side and released, th
 
 ## When the oscillators differ
 
-Full transfer needs *equal* oscillators. Give the wall springs different stiffnesses $k_1$ and $k_2$. The modes are then no longer the simple sum and difference: each is mostly the motion of one mass. For weak coupling the largest fraction of the energy that reaches the second mass is
+Full transfer needs *equal* oscillators. Give the wall springs different stiffnesses $k_1$ and $k_2$. The modes are then no longer the simple sum and difference: each favours one of the masses, the more strongly the larger the mismatch. For weak coupling the largest fraction of the energy that reaches the second mass is
 
 $$
 \frac{E_{2,\text{max}}}{E} \approx \frac{(2\kappa)^2}{(2\kappa)^2 + (k_1 - k_2)^2} .

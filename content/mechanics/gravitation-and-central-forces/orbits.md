@@ -89,7 +89,7 @@ First $a = GM_\oplus/v_\infty^2 = 24\,910\unit{km}$. For a hyperbola $r_\text{mi
 
 - **No angular momentum.** As $L \to 0$ with fixed negative energy, $e \to 1$ and $p \to 0$: the ellipse shrinks to a segment, and the body falls straight in. So $e = 1$ does not always mean a parabola.
 - **Two comparable masses.** The relative position follows the same conic, with $m$ replaced by the [reduced mass](reduced-mass.md) and $M$ by the total mass.
-- **Other influences.** Other planets, a body that is not a sphere, air drag and relativity all disturb the conic slowly. Three comparable masses have no such simple orbits: see the [three-body problem](three-body-problem.md).
+- **Other influences.** Other planets, a body that is not a sphere, air drag and relativity all disturb the conic slowly. Three comparable masses have, in general, no such simple orbits: see the [three-body problem](three-body-problem.md).
 
 ## Common mistakes
 

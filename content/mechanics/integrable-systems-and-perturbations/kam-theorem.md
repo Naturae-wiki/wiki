@@ -9,47 +9,86 @@ status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []
 ---
+Will the planets keep their orderly paths for ever, or will their small mutual tugs eventually add up and wreck the system? Mathematicians met this question through a series that refused to converge. The Kolmogorov–Arnold–Moser (KAM) theorem gave the first general answer: **if an integrable system is disturbed weakly enough, most of its regular motions survive for all time**, only slightly bent. The ones that survive are those whose frequencies are "irrational enough". The picture to keep in mind is a sponge: solid matter almost everywhere, yet pierced by a hole at every rational frequency ratio, with the holes shrinking quickly as the fractions get more complicated.
 
-The Kolmogorov–Arnold–Moser (KAM) theorem answers the question left open by [canonical perturbation theory](canonical-perturbation-theory.md): when an integrable Hamiltonian system is perturbed slightly, does regular motion on invariant tori survive? The answer is yes for most tori, namely those whose frequencies are far enough from every [resonance](resonances-in-hamiltonian-systems.md). Kolmogorov announced the result in 1954; Arnold gave a proof for analytic systems in 1963 and Moser one for area-preserving maps of finite smoothness in 1962. The proof is long and is not given here.
+Kolmogorov announced the result in 1954. Moser proved a version for area-preserving maps in 1962 and Arnold one for analytic Hamiltonians in 1963. The full proof is long; this page states the theorem, explains the condition on the frequencies and sketches why the proof works.
 
-## Diophantine frequencies
+## Irrational enough: the Diophantine condition
 
-A frequency vector $\vec\omega\in\mathbb{R}^n$ is **Diophantine** with constants $\gamma > 0$ and $\tau > 0$ if
-
-$$
-|\vec k\cdot\vec\omega| \ge \frac{\gamma}{|\vec k|^\tau} \qquad \text{for every } \vec k\in\mathbb{Z}^n\setminus\{0\},
-$$
-
-where $|\vec k| = \sum_i|k_i|$. Such a vector is badly approximated by resonant ones: the small divisors $\vec k\cdot\vec\omega$ of perturbation theory are bounded below by a power of $|\vec k|$. For $\tau > n-1$ the Diophantine vectors with some $\gamma > 0$ form a set of full measure; the vectors in a bounded region that fail the condition for a fixed $\gamma$ occupy a measure of order $\gamma$. For fixed $(\gamma,\tau)$, however, the Diophantine vectors form a Cantor-like set: closed, of positive measure once $\gamma$ is small enough, but with empty interior, because a small neighbourhood of every resonant plane $\vec k\cdot\vec\omega = 0$ is excluded.
-
-## Statement
-
-Let $D\subset\mathbb{R}^n$ be open and bounded, $n\ge 2$, and let
+Let $\vec\omega = (\omega_1,\dots,\omega_n)$ be the frequencies of an unperturbed torus. [Resonances](resonances-in-hamiltonian-systems.md) sit where $\vec k\cdot\vec\omega = 0$ for some non-zero vector $\vec k$ of integers, and perturbation theory divides by $\vec k\cdot\vec\omega$. Merely avoiding zero is not enough, because these divisors can come arbitrarily close to it. We need them not to shrink too fast. The vector $\vec\omega$ is **Diophantine** with constants $\gamma>0$ and $\tau>0$ if
 
 $$
-H(\vec J,\vec\theta) = H_0(\vec J) + \varepsilon H_1(\vec J,\vec\theta)
+|\vec k\cdot\vec\omega| \ge \frac{\gamma}{|\vec k|^\tau}\qquad\text{for every integer vector } \vec k\ne0, \qquad |\vec k| = \sum_i|k_i| .
 $$
 
-be real-analytic on a complex neighbourhood of $\bar D\times\mathbb{T}^n$, where $(\vec J,\vec\theta)$ are [action-angle variables](../hamiltonian-mechanics/action-angle-variables.md) and $\mathbb{T}^n$ is the $n$-torus of angles. Assume **Kolmogorov non-degeneracy**:
+Here $\gamma$ has the units of a frequency and $\tau$ is a pure number. The Fourier coefficients of an analytic perturbation decrease exponentially with $|\vec k|$, so they beat a divisor that falls only as a power.
+
+**Do such frequencies exist?** Take $n = 2$, $\vec\omega = (1,\alpha)$ with $\alpha$ between $0$ and $1$, and write the condition as $|\alpha - p/q|\ge\gamma/q^{\tau+1}$ for every fraction $p/q$. Around each fraction we cut out a strip of length $2\gamma/q^{\tau+1}$. There are at most $q$ fractions with denominator $q$ (counting the half-strips at the two ends as one), so the total length removed is at most
 
 $$
-\det\left(\frac{\partial^2 H_0}{\partial J_i\,\partial J_j}\right) \ne 0 \quad\text{on } D,
+\sum_{q=1}^\infty q\cdot\frac{2\gamma}{q^{\tau+1}} = 2\gamma\sum_{q=1}^\infty\frac1{q^\tau},
 $$
 
-so that $\vec J\mapsto\vec\omega(\vec J) = \partial H_0/\partial\vec J$ is a local diffeomorphism. Fix $\tau > n-1$ and $\gamma > 0$. Then there is $\varepsilon_0 > 0$, depending on $H_0$, $H_1$, $\tau$ and $\gamma$, such that for $|\varepsilon| < \varepsilon_0$:
+which is finite for $\tau>1$ and tends to zero with $\gamma$. A strip has been cut around every rational number, yet for small $\gamma$ most of the interval is still there. For $\tau = 1.5$ the sum is $2.61$, so $\gamma = 0.01$ removes less than $5.3\%$. For general $n$ the same argument works when $\tau>n-1$. What remains is a closed set of positive measure that contains no interval at all, since every interval contains rational numbers.
 
-1. every unperturbed torus $\vec J = \vec J_0$ whose frequency $\vec\omega(\vec J_0)$ is $(\gamma,\tau)$-Diophantine, and lies at distance at least $\gamma$ from the boundary of $\vec\omega(D)$, persists as an invariant torus of $H$, analytic and $O(\varepsilon)$-close to the original;
-2. the motion on the surviving torus is quasi-periodic with the **same** frequency vector $\vec\omega(\vec J_0)$;
-3. the union of the surviving tori has positive measure, and the measure of its complement in $D\times\mathbb{T}^n$ tends to zero as $\varepsilon\to 0$; standard estimates give a complement of order $\sqrt{\varepsilon}$ when $\gamma$ is chosen proportional to $\sqrt\varepsilon$.
+![Left: the ratios between 0 and 1 that remain (dark) when a strip of half-width $0.1/q^{2.5}$ is cut out around every fraction with denominator up to 1, 2, 3, 5, 10 and 40, with the share that is left. The inverse golden mean, 0.618 (dashed), is never cut. Right: the size of $q|q\alpha - p|$ for the best fractions. For the golden mean (dots) it settles near $1/\sqrt5$ (dotted line); for $\pi - 3$ (squares) the fractions 1/7 and 16/113 fit far better.](../../../figures/mechanics/integrable-systems-and-perturbations/diophantine-gaps.svg)
 
-A variant due to Arnold replaces Kolmogorov non-degeneracy by **iso-energetic non-degeneracy**, the non-vanishing of the bordered determinant $\det\begin{pmatrix}\partial^2 H_0/\partial\vec J^2 & \vec\omega\\ \vec\omega^{\mathsf T} & 0\end{pmatrix}$; it yields surviving tori on each energy surface, with fixed frequency ratios. Analyticity can be weakened to finite but sufficiently high differentiability. Some non-degeneracy condition is essential: for the linear Hamiltonian $H_0 = \vec\omega\cdot\vec J$ the frequencies cannot be tuned by moving in action space, and the theorem in this form does not apply.
+## Statement of the theorem
 
-## Why it works, in outline
+Let $H(\vec J,\vec\theta) = H_0(\vec J) + \varepsilon H_1(\vec J,\vec\theta)$, where $(\vec J,\vec\theta)$ are [action-angle variables](../hamiltonian-mechanics/action-angle-variables.md) of $n\ge2$ degrees of freedom, $\vec J$ lies in a bounded open region $D$, and $\varepsilon$ is dimensionless. Assume that $H$ is real-analytic, and that $H_0$ satisfies **Kolmogorov's non-degeneracy condition**
 
-The proof replaces a single perturbation series by a Newton-type iteration. At each step a canonical transformation removes the angle dependence to the current order on a smaller complex domain; the small divisors cost a factor of order $|\vec k|^\tau/\gamma$, but the error is squared at every step, so the iteration converges superexponentially and wins over the divisors. Only Diophantine tori are kept along the way, which is why the result holds on a Cantor set rather than on an open set.
+$$
+\det\left(\frac{\partial^2H_0}{\partial J_i\,\partial J_j}\right)\ne0\quad\text{on } D,
+$$
 
-## Worked example and consequences
+so that the frequencies $\vec\omega(\vec J) = \partial H_0/\partial\vec J$ really change from torus to torus. For simplicity, let $\vec J\mapsto\vec\omega$ be one-to-one on $D$.
 
-For $n = 2$ take $\vec\omega = (1, \alpha)$ with $\alpha = (\sqrt5 - 1)/2 \approx 0.618034$, the inverse golden mean. Its best rational approximations are ratios of Fibonacci numbers, and $|q\alpha - p|$ stays close to $1/(\sqrt5\,q)$: for $p/q = 5/8$, $|8\alpha - 5| = 0.0557$ and $0.0557\times 8 = 0.446\approx 1/\sqrt5$. A direct search over all $|k_1|, |k_2|\le 300$ gives $\min|\vec k\cdot\vec\omega|\,|\vec k| = 0.618$, attained at $\vec k = (0,1)$; since $|q\alpha - p|\,q$ tends to $1/\sqrt5$ for the Fibonacci approximants, larger $\vec k$ do no better, and the condition holds with $\gamma = 0.618$ and $\tau = 1$; since $|\vec k|\ge 1$, it then holds with the same $\gamma$ for every $\tau > 1$. By contrast $\vec\omega = (1, 1/2)$ gives $\vec k\cdot\vec\omega = 0$ for $\vec k = (1,-2)$: that torus is resonant and is generically broken.
+**Theorem (KAM).** Fix $\tau>n-1$ and $\gamma>0$. There is an $\varepsilon_0>0$, depending on $H_0$, $H_1$, $\gamma$ and $\tau$, such that for $|\varepsilon|<\varepsilon_0$:
 
-For $n = 2$ the surviving two-dimensional tori divide each three-dimensional energy surface, so an orbit trapped between two of them stays trapped forever: KAM gives perpetual stability of the actions. For $n\ge 3$ the tori no longer separate the energy surface, and orbits may drift slowly through the resonance web (Arnold diffusion). The thresholds $\varepsilon_0$ produced by the original proofs are many orders of magnitude smaller than the perturbations of real systems such as the Solar System; computer-assisted proofs have narrowed the gap for some model problems, including the [standard map](../nonlinear-dynamics-and-chaos/standard-map.md).
+1. every torus of $H_0$ whose frequency vector is Diophantine with constants $\gamma$, $\tau$, and not too close to the edge of the region, continues to an invariant torus of $H$, slightly deformed;
+2. the motion on the deformed torus is quasi-periodic with the **same** frequencies;
+3. the part of phase space not covered by these tori has a measure of order $\gamma$. Since $\gamma$ may be taken smaller as $\varepsilon$ decreases, roughly as $\sqrt\varepsilon$, the uncovered part shrinks to zero as $\varepsilon\to0$, at a rate of order $\sqrt\varepsilon$.
+
+The rate $\sqrt\varepsilon$ is also the width of a resonant island, which is no coincidence: the islands occupy the gaps between surviving tori.
+
+Non-degeneracy cannot simply be dropped. If $H_0 = \vec\omega\cdot\vec J$, as for harmonic oscillators, all tori share the same frequencies. A perturbation can shift them all, and there is no neighbouring torus with the right frequency to take over. A variant due to Arnold requires that the *ratios* of the frequencies change along each energy surface; this gives surviving tori on every energy surface.
+
+## Why the proof works
+
+[Canonical perturbation theory](canonical-perturbation-theory.md) removes the perturbation one power of $\varepsilon$ at a time, and the small divisors accumulate faster than the powers can compensate. Kolmogorov's idea has two parts.
+
+- **Fix the frequency, not the action.** At each step the torus is allowed to move slightly in action space so that its frequency stays equal to the chosen Diophantine vector. The divisors are then the same at every step and always under control. Non-degeneracy is what makes this adjustment possible.
+- **Use Newton's method.** Each step is taken around the torus found so far, so the error is roughly squared: $\varepsilon$, $\varepsilon^2$, $\varepsilon^4$, $\varepsilon^8$. The divisors cost a factor that grows from step to step, say $C^m$ at step $m$.
+
+A small calculation shows who wins. With $\varepsilon_{m+1} = C^m\varepsilon_m^2$, $C = 10$ and $\varepsilon_0 = 10^{-3}$, the errors are $10^{-3}$, $10^{-6}$, $10^{-11}$, $10^{-20}$: the squaring overwhelms the growing factor. If $\varepsilon_0$ is too large, the same recursion runs away, which is why the theorem needs a threshold.
+
+## Worked example: the golden torus
+
+Take $\vec\omega = (1,\alpha)$ in some unit of frequency, with $\alpha = (\sqrt5-1)/2 = 0.618034$, the inverse golden mean. We show that it is Diophantine with $\tau = 1$ and find $\gamma$. Let $\alpha' = -(\sqrt5+1)/2 = -1.618$. Then $\alpha+\alpha' = -1$ and $\alpha\alpha' = -1$, so for integers $k_1,k_2$
+
+$$
+(k_1 + k_2\alpha)(k_1 + k_2\alpha') = k_1^2 - k_1k_2 - k_2^2 .
+$$
+
+The right-hand side is an integer. It is not zero unless $k_1 = k_2 = 0$, because $\alpha$ and $\alpha'$ are irrational, so its size is at least $1$. Since $|k_1+k_2\alpha'|\le1.618\,|\vec k|$,
+
+$$
+|k_1+k_2\alpha| \ge \frac{1}{1.618\,|\vec k|} = \frac{0.618}{|\vec k|} .
+$$
+
+So $\gamma = 0.618$, and the bound is reached at $\vec k = (0,1)$. For comparison, the best fractions for $\alpha$ are ratios of Fibonacci numbers: $5/8$ gives $|8\alpha-5| = 0.0557$, and $8\times0.0557 = 0.446$, close to $1/\sqrt5 = 0.447$. The number $\pi-3$ is approximated far better: $16/113$ gives $113\times|113(\pi-3)-16| = 0.0034$. In this sense the golden mean is the hardest number to approximate. In the [standard map](../nonlinear-dynamics-and-chaos/standard-map.md) the last invariant curve to break has, according to all numerical evidence, a golden-mean frequency ratio. By contrast $\vec\omega = (1,\tfrac12)$ has $\vec k\cdot\vec\omega = 0$ for $\vec k = (1,-2)$, and its torus is generically destroyed by any perturbation, however weak.
+
+## What it means for stability
+
+With $n = 2$ (and Arnold's condition) the energy surface has three dimensions and each torus has two, so a torus separates inside from outside as a tyre tube separates the air from the street. An orbit that starts between two surviving tori stays between them for ever, even if it is chaotic. With $n\ge3$ this fails: an $n$-dimensional torus in a surface of $2n-1$ dimensions is no more a barrier than a closed loop of string is in a room. Orbits outside the tori may then drift slowly along the web of resonances, a process called *Arnold diffusion*.
+
+## Common mistakes
+
+- **"All tori survive a small perturbation."** Resonant ones are generically destroyed at once, and they are dense.
+- **"Orbits off the tori are chaotic."** They may lie on regular islands. KAM says nothing about them.
+- **"KAM proves the Solar System stable."** The thresholds $\varepsilon_0$ of the original proofs are far smaller than the real planetary perturbations, and planetary motion has more than two degrees of freedom. Computer-assisted proofs do reach realistic values in some model problems.
+- **Looking for a border.** In any region, however small, surviving tori and gaps are interleaved.
+
+## Connections
+
+The theorem completes the story begun with [integrable systems](integrable-systems.md) and [resonances](resonances-in-hamiltonian-systems.md). What happens in the gaps is the subject of [Hamiltonian chaos](../nonlinear-dynamics-and-chaos/hamiltonian-chaos.md).

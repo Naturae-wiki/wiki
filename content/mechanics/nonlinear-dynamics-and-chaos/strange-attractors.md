@@ -9,37 +9,83 @@ status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []
 ---
-
-In a dissipative system, phase-space volume shrinks and trajectories settle onto an attractor. Fixed points and [limit cycles](limit-cycles.md) are simple attractors with regular motion on them. A strange attractor is one on which the motion is chaotic: nearby trajectories on it separate exponentially while the set as a whole keeps drawing in trajectories from its surroundings.
+Friction makes a system forget. A pendulum in air ends up hanging still, and a clock settles into its tick, whatever the start. One might expect every dissipative system to finish in some such dull state. Some do not: they settle, but onto a set on which the motion itself never becomes regular. A **strange attractor draws in all trajectories from its surroundings, yet drives them apart along itself**, and it has fine structure at every scale. The picture is a baker working dough: roll it out, fold it over, roll it out again. Two raisins that start side by side are soon far apart, but the dough never leaves the table.
 
 ## Attractors
 
-For a flow $\varphi_t$ or a map in phase space, an **attractor** is a closed, bounded set $\mathcal{A}$ that is invariant ($\varphi_t(\mathcal{A}) = \mathcal{A}$), attracts all trajectories starting in some open neighbourhood $U$ (its basin contains $U$), and is minimal, in the sense that no proper subset has the same properties. Definitions in the literature differ in details, for example in how "minimal" is made precise. An attractor is called **strange** if it has a fractal structure, and **chaotic** if the motion on it has a positive largest [Lyapunov exponent](lyapunov-exponents.md) $\lambda_1$; in the physics literature the two words are often used together, since most known examples have both properties, but there are strange non-chaotic attractors in quasi-periodically forced systems.
+Let $\varphi_t$ be the flow, the rule that carries a state forward by a time $t$ (or by $t$ steps for a map). An **attractor** is a closed, bounded set $\mathcal A$ in [phase space](phase-space.md) that
 
-## Stretching, folding and contraction
+- is **invariant**: $\varphi_t(\mathcal A) = \mathcal A$;
+- **attracts**: all states in some open region around it approach it as $t\to\infty$. The set of all states that do so is its **basin**;
+- is **minimal**: no smaller part of it has the same two properties.
 
-How can a bounded set have exponential separation while volumes shrink? The Lyapunov spectrum answers: if $\lambda_1 > 0$ but the sum of all exponents, the average phase-space divergence, is negative, the flow stretches in one direction and compresses more strongly in another. To stay bounded, stretched regions must also fold back on themselves. Repeating stretch-and-fold indefinitely produces a set that, in cross-section, looks like a Cantor set of layers: a [fractal](fractals.md). For flows the Poincaré–Bendixson theorem forbids this in two dimensions, so a chaotic attractor needs at least three phase-space dimensions; for invertible maps two are enough, and for non-invertible maps one suffices.
+Authors differ on details, notably on how to phrase the last point. A stable [fixed point](fixed-points.md), a stable [limit cycle](limit-cycles.md) and a torus are attractors with regular motion on them.
 
-## Two standard examples
+An attractor is called **chaotic** if the motion on it has a positive largest [Lyapunov exponent](lyapunov-exponents.md), $\lambda_1 > 0$, and **strange** if it is a [fractal](fractals.md). The first word concerns the motion, the second the geometry. Most known examples are both, and physicists often use the words as synonyms, but strange attractors that are not chaotic do occur in systems driven at two incommensurate frequencies.
 
-**Lorenz attractor.** Lorenz derived the system
+## Stretching and folding
+
+There seems to be a contradiction: volumes shrink, but distances grow. The Lyapunov spectrum $\lambda_1\ge\lambda_2\ge\dots$ resolves it. The sum of all exponents is the average rate of change of the logarithm of a volume. It can be negative while $\lambda_1$ is positive, if the flow stretches in one direction and squeezes harder in another. A small ball becomes a long, thin ribbon.
+
+A ribbon that keeps lengthening cannot fit in a bounded region unless it folds. Each round of stretching and folding doubles, roughly, the number of layers while squeezing each of them thinner. After infinitely many rounds a cut across the layers is a Cantor set: gaps between bundles of layers, smaller gaps inside each bundle, and so on. So the fractal structure is not an accident; it is the record of all past folds.
+
+This needs room. In a flow one exponent is always zero, for displacements along the trajectory. One positive and one negative are needed besides, so a chaotic attractor of a flow requires at least **three dimensions**. Trajectories in the plane cannot cross, and the Poincaré–Bendixson theorem excludes chaos there. For an invertible map two dimensions suffice, and for a map that is not invertible, such as the [logistic map](logistic-map.md), one.
+
+## The Hénon map
+
+The simplest example with visible layers was proposed by Michel Hénon in 1976:
 
 $$
-\dot x = \sigma(y - x),\qquad \dot y = x(\rho - z) - y,\qquad \dot z = xy - \beta z
+x_{n+1} = 1 - ax_n^2 + y_n, \qquad y_{n+1} = bx_n, \qquad a = 1.4,\quad b = 0.3 .
 $$
 
-as a three-mode truncation of convection in a fluid layer heated from below, with $\sigma$ the Prandtl number, $\rho$ a scaled Rayleigh number and $\beta$ a geometric factor. Its divergence is the constant $-(\sigma + 1 + \beta)$, so every volume shrinks by $e^{-(\sigma+1+\beta)}$ per unit time. For $\sigma = 10$, $\beta = 8/3$ and $\rho = 28$ trajectories switch irregularly between two lobes around the unstable fixed points $(\pm\sqrt{\beta(\rho - 1)}, \pm\sqrt{\beta(\rho - 1)}, \rho - 1)$, that is $(\pm 8.49, \pm 8.49, 27)$. That this numerically observed object is a genuine strange attractor was proved by Tucker in 2002 with a computer-assisted argument; the proof is not reproduced here.
-
-**Hénon map.** The map $x_{n+1} = 1 - a x_n^2 + y_n$, $y_{n+1} = b x_n$, with $a = 1.4$ and $b = 0.3$, has Jacobian determinant $-b$ everywhere, so it contracts areas by the factor $0.3$ at each step. Its attractor looks like a curve folded into a horseshoe, but magnification reveals bands made of thinner bands, without end. For these parameter values it is known numerically, but has not been proved, that the attractor is strange rather than a long periodic orbit; Benedicks and Carleson proved the existence of strange attractors for a positive-measure set of parameters with small $b$.
-
-## Kaplan–Yorke dimension: worked example
-
-The Lyapunov spectrum gives an estimate of the attractor's dimension. Let $j$ be the largest integer for which $\lambda_1 + \dots + \lambda_j\ge 0$. The Kaplan–Yorke dimension is
+The quadratic term bends the plane, the factor $b$ squeezes it. Small areas are multiplied by the modulus of the Jacobian determinant,
 
 $$
-D_\text{KY} = j + \frac{\lambda_1 + \dots + \lambda_j}{|\lambda_{j+1}|}.
+\det\begin{pmatrix}-2ax & 1\\ b & 0\end{pmatrix} = -b ,
 $$
 
-Kaplan and Yorke conjectured that it equals the information dimension for typical attractors; this is a conjecture, proved only in special cases. For the Lorenz attractor, with spectrum $(0.906,\ 0,\ -14.572)$, $j = 2$ and $D_\text{KY} = 2 + 0.906/14.572 = 2.062$: the attractor is only slightly thicker than a surface. For the Hénon map the largest exponent is about $\lambda_1 = 0.419$ per iteration, and since the exponents must add up to $\ln|\det| = \ln 0.3 = -1.204$, $\lambda_2 = -1.204 - 0.419 = -1.623$. Then $j = 1$ and $D_\text{KY} = 1 + 0.419/1.623 = 1.258$, close to the box-counting dimension of about $1.26$ measured directly. **Limiting case:** for a stable limit cycle the spectrum is $(0, \text{negative},\dots)$, so $j = 1$ and $D_\text{KY} = 1$, the dimension of a curve.
+so every step reduces areas to $30\,\%$, everywhere in the plane.
 
-Strange attractors have been reconstructed from measured time series of convection experiments, chemical oscillators, driven damped pendulums and lasers, using time-delay embeddings of a single observed variable.
+![The Hénon attractor at three magnifications. Each red box is enlarged in the next panel. What looks like a few lines turns out to be bundles of lines, and near the fixed point the same pattern of bands returns in every enlargement.](../../../figures/mechanics/nonlinear-dynamics-and-chaos/henon-attractor-zoom.svg)
+
+**Fixed point.** Putting $x_{n+1} = x_n = x$ and $y = bx$ gives $ax^2 + (1 - b)x - 1 = 0$, with the solution
+
+$$
+x^* = \frac{-(1 - b) + \sqrt{(1 - b)^2 + 4a}}{2a} = 0.6314, \qquad y^* = 0.1894 .
+$$
+
+The eigenvalues of the Jacobian there are $-1.924$ and $0.156$, with product $-0.3$ as required. One direction is stretched and the other squeezed, so this is a saddle, and it lies on the attractor. The figure repeats itself around this point because each squeeze maps the pattern of layers onto a smaller copy.
+
+It has not been proved that the attractor at exactly $a = 1.4$, $b = 0.3$ is not an extremely long stable cycle. Benedicks and Carleson proved in 1991 that strange attractors exist for many parameter values, a set of positive measure with $b$ small.
+
+## Worked example: dimension from the exponents
+
+Kaplan and Yorke proposed a way to estimate the dimension of an attractor from its spectrum. Let $j$ be the largest number for which $\lambda_1 + \dots + \lambda_j\ge0$. A $j$-dimensional piece does not shrink, a $(j+1)$-dimensional one does. Interpolating between them,
+
+$$
+D_\text{KY} = j + \frac{\lambda_1 + \dots + \lambda_j}{|\lambda_{j+1}|} .
+$$
+
+They conjectured that for typical attractors this equals the information dimension. The conjecture is proved only in special cases.
+
+**Hénon.** Averaging the stretching over $10^6$ iterations gives $\lambda_1 = 0.419$ per step. The sum must be $\ln0.3 = -1.204$, so $\lambda_2 = -1.623$. Then $\lambda_1\ge0$ but $\lambda_1 + \lambda_2 < 0$, hence $j = 1$ and $D_\text{KY} = 1 + 0.419/1.623 = 1.26$: more than a line, much less than a surface.
+
+**Lorenz.** The [Lorenz system](lorenz-system.md) has the spectrum $(0.906,\ 0,\ -14.572)$. Here $j = 2$ and $D_\text{KY} = 2 + 0.906/14.572 = 2.06$. The squeezing is so strong that the attractor looks like a surface, and the layers are hard to see.
+
+**Prediction.** On the Hénon attractor an error grows by $e^{0.419} = 1.52$ per step on average. Starting from $10^{-10}$ it reaches the size of the attractor, of order $1$, after about $23.0/0.419 = 55$ steps.
+
+**Limiting case.** A stable limit cycle has the spectrum $(0, \text{negative},\dots)$, so $j = 1$ and $D_\text{KY} = 1$, the dimension of a curve.
+
+## Recognising one in practice
+
+An experiment often gives a single quantity $s(t)$. By a theorem of Takens, the vectors $\big(s(t), s(t - \tau), \dots, s(t - (m-1)\tau)\big)$, built from the signal and its past with a delay $\tau$, generically reproduce the geometry of the attractor if $m$ is more than twice its dimension. Exponents and dimensions can then be estimated from data. Strange attractors have been identified in this way in convection cells, chemical reactions, lasers and driven pendulums. Noise blurs the smallest layers, so in practice the fractal structure is seen only over a limited range of scales.
+
+## Common mistakes and connections
+
+- **"Attracting means that neighbours come together."** Trajectories approach the *set*. Two of them on it move apart.
+- **"Any fractal in phase space is an attractor."** Boundaries between basins can be fractal too, and they repel.
+- **Looking for one in a conservative system.** By [Liouville's theorem](../hamiltonian-mechanics/liouvilles-theorem.md) volumes are preserved, so there are no attractors at all. Chaos there takes another form: see [Hamiltonian chaos](hamiltonian-chaos.md).
+- **Trusting a plot alone.** A long transient or a very long cycle can look strange. A positive exponent that converges is better evidence.
+
+This page builds on [Lyapunov exponents](lyapunov-exponents.md). The [Lorenz system](lorenz-system.md) and the [Duffing oscillator](duffing-oscillator.md) are its main examples in flows, [Poincaré sections](poincare-sections.md) make the layers visible, and [fractals](fractals.md) explains how their dimension is measured.

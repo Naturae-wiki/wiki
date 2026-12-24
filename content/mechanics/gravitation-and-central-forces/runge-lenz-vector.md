@@ -97,7 +97,7 @@ $$
 \vec e = (1.134,\ -0.413) - (1,\ 0) = (0.134,\ -0.413) .
 $$
 
-Its length is $e = 0.434$, and it points $72^\circ$ below the $x$-axis: the perigee lies $72^\circ$ behind the satellite. **Check:** the [orbit equation](orbit-equation.md) page solves the same problem with initial conditions and finds the same numbers. The vector needs one line, which is why software for spaceflight computes orbits this way.
+Its length is $e = 0.434$, and it points $72^\circ$ below the $x$-axis: the perigee lies $72^\circ$ behind the satellite. Its distance, $6327\unit{km}$, is below the ground, so this body will hit the Earth before completing a turn. **Check:** the [orbit equation](orbit-equation.md) page solves the same problem with initial conditions and finds the same numbers. The vector needs one line, which is why software for spaceflight computes orbits this way.
 
 ## When the axis turns
 

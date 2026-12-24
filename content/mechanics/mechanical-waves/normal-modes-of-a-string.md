@@ -100,7 +100,7 @@ $$
 
 Plucked at the middle instead, the string has $a_1 = 2.43\unit{mm}$, $a_2 = 0$ and $a_3 = -0.27\unit{mm}$.
 
-**Where the energy goes.** Mode $n$ stores the energy $E_n = \frac14\mu L\omega_n^2a_n^2$. Since $\omega_n^2 \propto n^2$, high harmonics hold more energy than their small amplitudes suggest. For the pluck at $L/5$ the fundamental has $44\,\%$ of the total and the second harmonic $29\,\%$; for the pluck at the middle the fundamental has $81\,\%$. The energies add with no cross terms, because the modes do not exchange energy.
+**Where the energy goes.** Mode $n$ stores the energy $E_n = \frac14\mu L\omega_n^2a_n^2$. Since $\omega_n^2 \propto n^2$, high harmonics hold more energy than their small amplitudes suggest. For the pluck at $L/5$ the fundamental has $44\,\%$ of the total and the second harmonic $29\,\%$; for the pluck at the middle the fundamental has $81\,\%$. The energies add with no cross terms, because the products of different modes integrate to zero along the string.
 
 ## Limits and common mistakes
 

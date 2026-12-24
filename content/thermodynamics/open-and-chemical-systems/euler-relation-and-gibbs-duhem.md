@@ -53,7 +53,7 @@ $$
 
 for the [Gibbs free energy](../thermodynamic-potentials/gibbs-free-energy.md) $G$ and the [grand potential](grand-potential.md) $\Omega$.
 
-**Numerical check.** One mole of argon at $298.15\unit{K}$ and $1\unit{bar}$ has $S = 154.8\unit{J/K}$ and, counting energy from atoms at rest, $\mu = -39.97\unit{kJ/mol}$. So $TS - pV + \mu N = 46.17 - 2.48 - 39.97 = 3.72\unit{kJ}$, which is $\frac32RT$, the energy of a monatomic gas.
+**Numerical check.** One mole of argon at $298.15\unit{K}$ and $1\unit{bar}$ has $S = 154.85\unit{J/K}$ and, counting energy from atoms at rest, $\mu = -39.97\unit{kJ/mol}$. So $TS - pV + \mu N = 46.17 - 2.48 - 39.97 = 3.72\unit{kJ}$, which is $\frac32RT$, the energy of a monatomic gas.
 
 ## The Gibbs–Duhem equation
 
@@ -114,7 +114,7 @@ Chemists use this in reverse as a test: when both vapour pressures have been mea
 ## Limits and common mistakes
 
 - **Small systems and surfaces.** Two droplets joined into one do not have twice the surface. A term $\gamma A$ (surface tension times area) must be added to the Euler relation when the surface matters.
-- **Long-range forces.** The energy of a star grows faster than its mass, because every part attracts every other. Such systems are not extensive, and neither equation holds.
+- **Long-range forces.** At a given density, the gravitational energy of a star grows in size faster than its mass, because every part attracts every other. Such systems are not extensive, and neither equation holds.
 - **Inhomogeneous systems.** The equations apply to each homogeneous phase, not to a whole vessel with several phases or a tall column in a gravitational field.
 - **Reading $\dd U = T\,\dd S - p\,\dd V + \mu\,\dd N$ as if $T$, $p$ and $\mu$ were constant.** The relation is always valid for small changes. $U = TS - pV + \mu N$ follows from extensivity, not from treating the coefficients as constants.
 - **Looking for a potential $U - TS + pV - \mu N$** with $T$, $p$ and $\mu$ as variables. It is identically zero, which is just the Gibbs–Duhem equation in another form.

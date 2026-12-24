@@ -56,7 +56,7 @@ Suppose an engine K takes heat $Q$ from the hot reservoir and turns all of it in
 
 The only effect is the transfer of $Q_c$ from cold to hot, which breaks the Clausius statement. With both halves proved, the two statements stand or fall together.
 
-**A shorter route.** For this half the refrigerator is not even needed. Let K draw its heat $Q$ from the *cold* reservoir and spend the work $W = Q$ on turning a paddle or rubbing a brake in contact with the hot one. Friction converts all the work into heat for the hot reservoir. The net effect is again heat $Q$ carried from cold to hot, with nothing else changed.
+**A shorter route.** For this half the refrigerator is not even needed. Whatever reservoir K draws its heat $Q$ from, choose a hotter body as the second one, so that K works on the *cold* side of the pair. Spend the work $W = Q$ on turning a paddle or rubbing a brake in contact with the hotter body. Friction converts all the work into heat for that body. The net effect is again heat $Q$ carried from cold to hot, with nothing else changed.
 
 ## Worked example with numbers
 
