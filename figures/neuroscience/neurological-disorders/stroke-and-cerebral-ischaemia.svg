@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 350" width="680" height="350" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<text x="190" y="18" text-anchor="middle" font-weight="bold">oxygen use when flow falls</text>
+<rect x="56" y="40" width="60" height="240" fill="#e3c4bd"/>
+<rect x="116" y="40" width="60" height="240" fill="#f0dfc0"/>
+<rect x="176" y="40" width="192" height="240" fill="#e9efe2"/>
+<text x="86" y="56" text-anchor="middle" font-size="11">core</text>
+<text x="146" y="72" text-anchor="middle" font-size="11">penumbra</text>
+<text x="278" y="56" text-anchor="middle" font-size="11">signals work</text>
+<path d="M56 40V280H368" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<path d="M56 280v5" fill="none" stroke="#2b2724" stroke-width="1.4" />
+<text x="56" y="298" text-anchor="middle" font-size="11">0</text>
+<path d="M116 280v5" fill="none" stroke="#2b2724" stroke-width="1.4" />
+<text x="116" y="298" text-anchor="middle" font-size="11">10</text>
+<path d="M176 280v5" fill="none" stroke="#2b2724" stroke-width="1.4" />
+<text x="176" y="298" text-anchor="middle" font-size="11">20</text>
+<path d="M236 280v5" fill="none" stroke="#2b2724" stroke-width="1.4" />
+<text x="236" y="298" text-anchor="middle" font-size="11">30</text>
+<path d="M296 280v5" fill="none" stroke="#2b2724" stroke-width="1.4" />
+<text x="296" y="298" text-anchor="middle" font-size="11">40</text>
+<path d="M356 280v5" fill="none" stroke="#2b2724" stroke-width="1.4" />
+<text x="356" y="298" text-anchor="middle" font-size="11">50</text>
+<path d="M56 280h-5" fill="none" stroke="#2b2724" stroke-width="1.4" />
+<text x="47" y="284" text-anchor="end" font-size="11">0</text>
+<path d="M56 220h-5" fill="none" stroke="#2b2724" stroke-width="1.4" />
+<text x="47" y="224" text-anchor="end" font-size="11">1</text>
+<path d="M56 160h-5" fill="none" stroke="#2b2724" stroke-width="1.4" />
+<text x="47" y="164" text-anchor="end" font-size="11">2</text>
+<path d="M56 100h-5" fill="none" stroke="#2b2724" stroke-width="1.4" />
+<text x="47" y="104" text-anchor="end" font-size="11">3</text>
+<path d="M56 280L168 100H368" fill="none" stroke="#2F5D7C" stroke-width="3" />
+<path d="M168 100V280" fill="none" stroke="#2b2724" stroke-width="1.2" stroke-dasharray="4 3"/>
+<circle cx="356" cy="100" r="5" fill="#2F5D7C"/>
+<text x="352" y="120" text-anchor="middle" font-size="11">normal</text>
+<text x="178" y="170" text-anchor="start" font-size="11">supply just meets</text>
+<text x="178" y="184" text-anchor="start" font-size="11">need at 19</text>
+<text x="190" y="318" text-anchor="middle" font-size="11">blood flow (mL per 100 g per min)</text>
+<text x="0" y="0" text-anchor="middle" font-size="11" transform="translate(18 160) rotate(-90)">oxygen used (mL per 100 g per min)</text>
+<text x="520" y="18" text-anchor="middle" font-weight="bold">which artery feeds what</text>
+<clipPath id="c"><path d="M392 104C390 62 432 34 494 34C560 34 606 62 610 104C611 124 596 134 576 132C556 150 500 154 462 146C446 142 440 134 436 126C416 126 394 122 392 104Z"/></clipPath>
+<g transform="translate(0 0) scale(1 1)"><g clip-path="url(#c)"><path d="M392 104C390 62 432 34 494 34C560 34 606 62 610 104C611 124 596 134 576 132C556 150 500 154 462 146C446 142 440 134 436 126C416 126 394 122 392 104Z" fill="#ecd0c9"/><path d="M380 110L402 98C408 66 446 50 494 48C536 48 562 56 578 66L590 20H380Z" fill="#cddbe5" stroke="#2b2724" stroke-width="1" stroke-dasharray="4 3"/><path d="M620 40L578 66C572 90 568 110 540 132C510 140 480 138 450 140L440 170H620Z" fill="#d9e4cb" stroke="#2b2724" stroke-width="1" stroke-dasharray="4 3"/></g><path d="M392 104C390 62 432 34 494 34C560 34 606 62 610 104C611 124 596 134 576 132C556 150 500 154 462 146C446 142 440 134 436 126C416 126 394 122 392 104Z" fill="none" stroke="#2b2724" stroke-width="2"/></g>
+<path d="M494 34C490 60 482 84 470 102" fill="none" stroke="#2b2724" stroke-width="1.4" />
+<path d="M436 126C460 112 500 108 540 92" fill="none" stroke="#2b2724" stroke-width="1.8" />
+<text x="522" y="84" text-anchor="middle" font-weight="bold">middle</text>
+<text x="446" y="84" text-anchor="middle" font-size="11">face</text>
+<text x="592" y="40" text-anchor="start" font-size="11">anterior</text>
+<path d="M589 38L556 52" fill="none" stroke="#2b2724" stroke-width="1" />
+<text x="584" y="104" text-anchor="middle" font-size="11">post.</text>
+<text x="382" y="58" text-anchor="start" font-size="11">front</text>
+<text x="500" y="172" text-anchor="middle" font-size="11">left hemisphere from the side</text>
+<g transform="translate(1002 160) scale(-1 1)"><g clip-path="url(#c)"><path d="M392 104C390 62 432 34 494 34C560 34 606 62 610 104C611 124 596 134 576 132C556 150 500 154 462 146C446 142 440 134 436 126C416 126 394 122 392 104Z" fill="#cddbe5"/><path d="M620 60L560 50L552 86C530 74 480 68 456 96L432 122L430 170H620Z" fill="#d9e4cb" stroke="#2b2724" stroke-width="1" stroke-dasharray="4 3"/><path d="M436 118L462 126L458 150H430Z" fill="#ecd0c9" stroke="#2b2724" stroke-width="1" stroke-dasharray="4 3"/></g><path d="M392 104C390 62 432 34 494 34C560 34 606 62 610 104C611 124 596 134 576 132C556 150 500 154 462 146C446 142 440 134 436 126C416 126 394 122 392 104Z" fill="none" stroke="#2b2724" stroke-width="2"/></g>
+<path d="M438 262C444 234 480 224 510 228C540 232 554 246 552 262C540 250 520 244 500 244C470 244 456 252 452 266Z" fill="white" stroke="#2b2724" stroke-width="1.2" />
+<text x="530" y="216" text-anchor="middle" font-weight="bold">anterior</text>
+<text x="500" y="268" text-anchor="middle" font-size="11">posterior</text>
+<text x="622" y="220" text-anchor="start" font-size="11">front</text>
+<text x="500" y="332" text-anchor="middle" font-size="11">the same hemisphere from the midline</text>
+</svg>

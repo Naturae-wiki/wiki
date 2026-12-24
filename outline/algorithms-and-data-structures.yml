@@ -1,0 +1,194 @@
+area: algorithms-and-data-structures
+title: "Algorithms and data structures"
+sections:
+  - id: algorithms-and-data-structures/foundations
+    title: "Foundations"
+    pages:
+      - id: algorithms-and-data-structures/foundations/algorithms
+        title: "Algorithms"
+        summary: "Finite, unambiguous procedures that turn an input into an output, how they are described and what makes one correct."
+        prerequisites: []
+      - id: algorithms-and-data-structures/foundations/asymptotic-notation
+        title: "Asymptotic notation"
+        summary: "Comparing growth rates with big O, big Omega and big Theta, which ignore constants and small inputs."
+        prerequisites: [algorithms-and-data-structures/foundations/algorithms]
+      - id: algorithms-and-data-structures/foundations/analysis-of-algorithms
+        title: "Analysis of algorithms"
+        summary: "Counting steps and memory as functions of input size, in the worst, average and best case."
+        prerequisites: [algorithms-and-data-structures/foundations/asymptotic-notation]
+      - id: algorithms-and-data-structures/foundations/loop-invariants-and-correctness
+        title: "Loop invariants and correctness"
+        summary: "Proving that a program does what it should, with a property kept by every iteration and a measure that must decrease."
+        prerequisites: [algorithms-and-data-structures/foundations/algorithms, discrete-mathematics/logic-and-proof/mathematical-induction]
+      - id: algorithms-and-data-structures/foundations/recursion
+        title: "Recursion"
+        summary: "Solving a problem through smaller instances of itself, with a base case, a call stack and a cost given by a recurrence."
+        prerequisites: [algorithms-and-data-structures/foundations/algorithms, discrete-mathematics/logic-and-proof/mathematical-induction]
+      - id: algorithms-and-data-structures/foundations/divide-and-conquer-and-the-master-theorem
+        title: "Divide and conquer and the master theorem"
+        summary: "Splitting a problem into parts, solving them and combining, with the theorem that gives the running time of the recurrence."
+        prerequisites: [algorithms-and-data-structures/foundations/recursion, algorithms-and-data-structures/foundations/analysis-of-algorithms, discrete-mathematics/combinatorics/recurrence-relations]
+      - id: algorithms-and-data-structures/foundations/amortised-analysis
+        title: "Amortised analysis"
+        summary: "Averaging the cost of an operation over a sequence, by aggregate, accounting and potential arguments."
+        prerequisites: [algorithms-and-data-structures/data-structures/dynamic-arrays]
+  - id: algorithms-and-data-structures/data-structures
+    title: "Data structures"
+    pages:
+      - id: algorithms-and-data-structures/data-structures/arrays-and-linked-lists
+        title: "Arrays and linked lists"
+        summary: "The two basic ways to store a sequence, contiguous or chained, and what each makes cheap or expensive."
+        prerequisites: [algorithms-and-data-structures/foundations/analysis-of-algorithms]
+      - id: algorithms-and-data-structures/data-structures/dynamic-arrays
+        title: "Dynamic arrays"
+        summary: "Arrays that grow by copying into larger storage, so that appending costs constant time on average over a sequence."
+        prerequisites: [algorithms-and-data-structures/data-structures/arrays-and-linked-lists]
+      - id: algorithms-and-data-structures/data-structures/stacks-and-queues
+        title: "Stacks and queues"
+        summary: "Sequences with restricted access, last in first out or first in first out, and their implementations."
+        prerequisites: [algorithms-and-data-structures/data-structures/arrays-and-linked-lists]
+      - id: algorithms-and-data-structures/data-structures/hash-tables
+        title: "Hash tables"
+        summary: "Finding a key in expected constant time by computing its position, with chaining and open addressing for collisions."
+        prerequisites: [algorithms-and-data-structures/data-structures/dynamic-arrays, probability-and-statistics/probability/random-variables]
+      - id: algorithms-and-data-structures/data-structures/binary-search-trees
+        title: "Binary search trees"
+        summary: "Trees that keep keys in order, with search, insertion and deletion costing time proportional to the height."
+        prerequisites: [algorithms-and-data-structures/data-structures/arrays-and-linked-lists, algorithms-and-data-structures/foundations/recursion, discrete-mathematics/graph-theory/trees]
+      - id: algorithms-and-data-structures/data-structures/balanced-search-trees
+        title: "Balanced search trees"
+        summary: "AVL and red-black trees, which use rotations to keep the height logarithmic after every update."
+        prerequisites: [algorithms-and-data-structures/data-structures/binary-search-trees]
+      - id: algorithms-and-data-structures/data-structures/heaps-and-priority-queues
+        title: "Heaps and priority queues"
+        summary: "An array read as a tree whose parents beat their children, giving the smallest element fast."
+        prerequisites: [algorithms-and-data-structures/data-structures/arrays-and-linked-lists, discrete-mathematics/graph-theory/trees]
+      - id: algorithms-and-data-structures/data-structures/b-trees
+        title: "B-trees"
+        summary: "Balanced search trees with many keys per node, designed for storage read in blocks."
+        prerequisites: [algorithms-and-data-structures/data-structures/balanced-search-trees]
+      - id: algorithms-and-data-structures/data-structures/tries
+        title: "Tries"
+        summary: "Trees that store strings by their shared prefixes, with search time set by the length of the key."
+        prerequisites: [discrete-mathematics/graph-theory/trees, algorithms-and-data-structures/data-structures/hash-tables]
+      - id: algorithms-and-data-structures/data-structures/union-find
+        title: "Union-find"
+        summary: "Keeping track of disjoint sets with union by rank and path compression, at almost constant amortised cost."
+        prerequisites: [discrete-mathematics/graph-theory/trees, algorithms-and-data-structures/foundations/amortised-analysis]
+      - id: algorithms-and-data-structures/data-structures/bloom-filters
+        title: "Bloom filters"
+        summary: "A compact set that may give false positives but no false negatives, and how to choose its size."
+        prerequisites: [algorithms-and-data-structures/data-structures/hash-tables]
+  - id: algorithms-and-data-structures/searching-and-sorting
+    title: "Searching and sorting"
+    pages:
+      - id: algorithms-and-data-structures/searching-and-sorting/binary-search
+        title: "Binary search"
+        summary: "Finding a value in a sorted array by halving the range, in logarithmic time, and the errors that are easy to make."
+        prerequisites: [algorithms-and-data-structures/foundations/loop-invariants-and-correctness, algorithms-and-data-structures/foundations/analysis-of-algorithms]
+      - id: algorithms-and-data-structures/searching-and-sorting/elementary-sorting-algorithms
+        title: "Elementary sorting algorithms"
+        summary: "Insertion, selection and bubble sort, quadratic in the worst case but simple, stable or in place."
+        prerequisites: [algorithms-and-data-structures/foundations/loop-invariants-and-correctness, algorithms-and-data-structures/foundations/analysis-of-algorithms]
+      - id: algorithms-and-data-structures/searching-and-sorting/merge-sort
+        title: "Merge sort"
+        summary: "Sorting by halves and merging, in time proportional to n log n for every input."
+        prerequisites: [algorithms-and-data-structures/foundations/divide-and-conquer-and-the-master-theorem, algorithms-and-data-structures/searching-and-sorting/elementary-sorting-algorithms]
+      - id: algorithms-and-data-structures/searching-and-sorting/quicksort
+        title: "Quicksort"
+        summary: "Sorting by partitioning around a pivot, fast on average, with a random pivot to avoid bad inputs."
+        prerequisites: [algorithms-and-data-structures/foundations/divide-and-conquer-and-the-master-theorem, algorithms-and-data-structures/searching-and-sorting/elementary-sorting-algorithms, probability-and-statistics/probability/random-variables]
+      - id: algorithms-and-data-structures/searching-and-sorting/heapsort
+        title: "Heapsort"
+        summary: "Sorting in place with a heap, in time proportional to n log n even in the worst case."
+        prerequisites: [algorithms-and-data-structures/data-structures/heaps-and-priority-queues, algorithms-and-data-structures/searching-and-sorting/elementary-sorting-algorithms]
+      - id: algorithms-and-data-structures/searching-and-sorting/lower-bound-for-comparison-sorting
+        title: "Lower bound for comparison sorting"
+        summary: "Why no sort that only compares elements can beat about n log n comparisons, shown with decision trees."
+        prerequisites: [algorithms-and-data-structures/searching-and-sorting/merge-sort, discrete-mathematics/combinatorics/permutations-and-combinations, discrete-mathematics/graph-theory/trees]
+      - id: algorithms-and-data-structures/searching-and-sorting/counting-sort-and-radix-sort
+        title: "Counting sort and radix sort"
+        summary: "Sorting integers in linear time by using their digits instead of comparisons."
+        prerequisites: [algorithms-and-data-structures/searching-and-sorting/lower-bound-for-comparison-sorting]
+      - id: algorithms-and-data-structures/searching-and-sorting/order-statistics-and-selection
+        title: "Order statistics and selection"
+        summary: "Finding the k-th smallest element, or the median, in linear time without sorting."
+        prerequisites: [algorithms-and-data-structures/searching-and-sorting/quicksort]
+  - id: algorithms-and-data-structures/graph-algorithms
+    title: "Graph algorithms"
+    pages:
+      - id: algorithms-and-data-structures/graph-algorithms/breadth-first-search
+        title: "Breadth-first search"
+        summary: "Exploring a graph in layers with a queue, which finds paths with the fewest edges."
+        prerequisites: [discrete-mathematics/graph-theory/graphs, algorithms-and-data-structures/data-structures/stacks-and-queues]
+      - id: algorithms-and-data-structures/graph-algorithms/depth-first-search
+        title: "Depth-first search"
+        summary: "Exploring a graph by going as deep as possible, with the discovery and finishing times that reveal its structure."
+        prerequisites: [discrete-mathematics/graph-theory/graphs, algorithms-and-data-structures/data-structures/stacks-and-queues, algorithms-and-data-structures/foundations/recursion]
+      - id: algorithms-and-data-structures/graph-algorithms/topological-sorting
+        title: "Topological sorting"
+        summary: "Ordering the vertices of a directed acyclic graph so that every edge points forward."
+        prerequisites: [algorithms-and-data-structures/graph-algorithms/depth-first-search]
+      - id: algorithms-and-data-structures/graph-algorithms/strongly-connected-components
+        title: "Strongly connected components"
+        summary: "Splitting a directed graph into maximal parts whose vertices all reach each other, in linear time."
+        prerequisites: [algorithms-and-data-structures/graph-algorithms/topological-sorting]
+      - id: algorithms-and-data-structures/graph-algorithms/dijkstra-algorithm
+        title: "Dijkstra's algorithm"
+        summary: "Shortest paths from one source with non-negative weights, settling the closest vertex first."
+        prerequisites: [algorithms-and-data-structures/graph-algorithms/breadth-first-search, algorithms-and-data-structures/data-structures/heaps-and-priority-queues]
+      - id: algorithms-and-data-structures/graph-algorithms/bellman-ford-algorithm
+        title: "Bellman-Ford algorithm"
+        summary: "Shortest paths with negative weights by repeated relaxation, and the detection of negative cycles."
+        prerequisites: [algorithms-and-data-structures/graph-algorithms/dijkstra-algorithm]
+      - id: algorithms-and-data-structures/graph-algorithms/floyd-warshall-algorithm
+        title: "Floyd-Warshall algorithm"
+        summary: "Shortest paths between all pairs of vertices by allowing one more intermediate vertex at a time."
+        prerequisites: [algorithms-and-data-structures/graph-algorithms/bellman-ford-algorithm, algorithms-and-data-structures/design-techniques/dynamic-programming]
+      - id: algorithms-and-data-structures/graph-algorithms/minimum-spanning-trees
+        title: "Minimum spanning trees"
+        summary: "The cheapest set of edges connecting all vertices, with the cut property and the algorithms of Kruskal and Prim."
+        prerequisites: [algorithms-and-data-structures/design-techniques/greedy-algorithms, algorithms-and-data-structures/data-structures/union-find, algorithms-and-data-structures/data-structures/heaps-and-priority-queues, discrete-mathematics/graph-theory/graphs]
+      - id: algorithms-and-data-structures/graph-algorithms/maximum-flow
+        title: "Maximum flow and minimum cut"
+        summary: "The most that can be sent through a network of capacities, equal to its narrowest cut, found by augmenting paths."
+        prerequisites: [algorithms-and-data-structures/graph-algorithms/breadth-first-search]
+      - id: algorithms-and-data-structures/graph-algorithms/a-star-search
+        title: "A* search"
+        summary: "Shortest path search guided by an estimate of the remaining distance, exact when the estimate never exceeds it."
+        prerequisites: [algorithms-and-data-structures/graph-algorithms/dijkstra-algorithm]
+  - id: algorithms-and-data-structures/design-techniques
+    title: "Design techniques"
+    pages:
+      - id: algorithms-and-data-structures/design-techniques/greedy-algorithms
+        title: "Greedy algorithms"
+        summary: "Building a solution from locally best choices, and the exchange argument that shows when this is optimal."
+        prerequisites: [algorithms-and-data-structures/searching-and-sorting/elementary-sorting-algorithms]
+      - id: algorithms-and-data-structures/design-techniques/dynamic-programming
+        title: "Dynamic programming"
+        summary: "Solving each overlapping subproblem once and storing the answer, illustrated by the knapsack problem."
+        prerequisites: [algorithms-and-data-structures/foundations/recursion, algorithms-and-data-structures/foundations/analysis-of-algorithms]
+      - id: algorithms-and-data-structures/design-techniques/edit-distance-and-sequence-alignment
+        title: "Edit distance and sequence alignment"
+        summary: "The fewest edits that turn one string into another, found with a dynamic programming table."
+        prerequisites: [algorithms-and-data-structures/design-techniques/dynamic-programming]
+      - id: algorithms-and-data-structures/design-techniques/backtracking-and-branch-and-bound
+        title: "Backtracking and branch and bound"
+        summary: "Searching a tree of partial solutions and cutting the branches that cannot succeed or cannot improve."
+        prerequisites: [algorithms-and-data-structures/graph-algorithms/depth-first-search]
+      - id: algorithms-and-data-structures/design-techniques/randomised-algorithms
+        title: "Randomised algorithms"
+        summary: "Algorithms that toss coins, either always right and usually fast or always fast and usually right."
+        prerequisites: [algorithms-and-data-structures/searching-and-sorting/quicksort]
+      - id: algorithms-and-data-structures/design-techniques/approximation-algorithms
+        title: "Approximation algorithms"
+        summary: "Fast algorithms for hard problems with a guaranteed ratio to the optimum."
+        prerequisites: [theory-of-computation/computational-complexity/np-completeness, algorithms-and-data-structures/design-techniques/greedy-algorithms]
+      - id: algorithms-and-data-structures/design-techniques/string-matching
+        title: "String matching"
+        summary: "Finding a pattern in a text in linear time, with the Knuth-Morris-Pratt and Rabin-Karp algorithms."
+        prerequisites: [algorithms-and-data-structures/data-structures/hash-tables, algorithms-and-data-structures/foundations/loop-invariants-and-correctness]
+      - id: algorithms-and-data-structures/design-techniques/linear-programming
+        title: "Linear programming"
+        summary: "Optimising a linear objective under linear constraints, the geometry of its solutions, the simplex method and duality."
+        prerequisites: [algorithms-and-data-structures/foundations/algorithms, algebra/linear-algebra/linear-operators]

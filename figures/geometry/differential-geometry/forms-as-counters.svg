@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 670 290" width="670" height="290" font-family="DejaVu Sans, Verdana, sans-serif" fill="none" stroke-linejoin="round">
+<path d="M24.4 235.0L293.0 235.0" stroke="#2b2724" stroke-width="1" fill="none"/>
+<path d="M300.0 235.0L293.0 232.1L293.0 237.9z" stroke="#2b2724" stroke-width="0.5" fill="#2b2724"/>
+<path d="M40.0 250.6L40.0 44.4" stroke="#2b2724" stroke-width="1" fill="none"/>
+<path d="M40.0 37.4L37.1 44.4L42.9 44.4z" stroke="#2b2724" stroke-width="0.5" fill="#2b2724"/>
+<text x="298.0" y="252.0" text-anchor="middle" font-size="14" fill="#2b2724"><tspan font-style="italic">x</tspan></text>
+<text x="28.0" y="45.4" text-anchor="middle" font-size="14" fill="#2b2724"><tspan font-style="italic">y</tspan></text>
+<text x="12.0" y="18.0" text-anchor="start" font-size="13" fill="#2b2724">(a) 1-form α = d<tspan font-style="italic">x</tspan> + 2 d<tspan font-style="italic">y</tspan></text>
+<path d="M40.0 209.0L92.0 235.0" stroke="#2F5D7C" stroke-width="1.2" fill="none" stroke-dasharray="5 3"/>
+<text x="33.0" y="205.0" text-anchor="middle" font-size="12" fill="#2F5D7C">1</text>
+<path d="M40.0 183.0L144.0 235.0" stroke="#2F5D7C" stroke-width="1.2" fill="none" stroke-dasharray="5 3"/>
+<text x="33.0" y="179.0" text-anchor="middle" font-size="12" fill="#2F5D7C">2</text>
+<path d="M40.0 157.0L196.0 235.0" stroke="#2F5D7C" stroke-width="1.2" fill="none" stroke-dasharray="5 3"/>
+<text x="33.0" y="153.0" text-anchor="middle" font-size="12" fill="#2F5D7C">3</text>
+<path d="M40.0 131.0L227.2 224.6" stroke="#2F5D7C" stroke-width="1.2" fill="none" stroke-dasharray="5 3"/>
+<text x="33.0" y="127.0" text-anchor="middle" font-size="12" fill="#2F5D7C">4</text>
+<path d="M40.0 105.0L227.2 198.6" stroke="#2F5D7C" stroke-width="1.2" fill="none" stroke-dasharray="5 3"/>
+<text x="33.0" y="101.0" text-anchor="middle" font-size="12" fill="#2F5D7C">5</text>
+<path d="M40.0 79.0L227.2 172.6" stroke="#2F5D7C" stroke-width="1.2" fill="none" stroke-dasharray="5 3"/>
+<text x="33.0" y="75.0" text-anchor="middle" font-size="12" fill="#2F5D7C">6</text>
+<path d="M40.0 235.0L185.6 186.5" stroke="#8C3B2E" stroke-width="2.8" fill="none"/>
+<path d="M196.0 183.0L184.1 182.1L187.0 190.9z" stroke="#8C3B2E" stroke-width="0.5" fill="#8C3B2E"/>
+<circle cx="71.2" cy="224.6" r="3" fill="#8C3B2E" stroke="#8C3B2E"/>
+<circle cx="102.4" cy="214.2" r="3" fill="#8C3B2E" stroke="#8C3B2E"/>
+<circle cx="133.6" cy="203.8" r="3" fill="#8C3B2E" stroke="#8C3B2E"/>
+<circle cx="164.8" cy="193.4" r="3" fill="#8C3B2E" stroke="#8C3B2E"/>
+<circle cx="196.0" cy="183.0" r="3" fill="#8C3B2E" stroke="#8C3B2E"/>
+<text x="235.0" y="187.0" text-anchor="start" font-size="13" fill="#8C3B2E"><tspan font-style="italic">V</tspan> = (3, 1)</text>
+<text x="149.2" y="275.0" text-anchor="middle" font-size="13" fill="#8C3B2E">α(<tspan font-style="italic">V</tspan>) = 3 + 2·1 = 5 lines crossed</text>
+<path d="M369.4 235.0L632.8 235.0" stroke="#2b2724" stroke-width="1" fill="none"/>
+<path d="M639.8 235.0L632.8 232.1L632.8 237.9z" stroke="#2b2724" stroke-width="0.5" fill="#2b2724"/>
+<path d="M385.0 250.6L385.0 44.4" stroke="#2b2724" stroke-width="1" fill="none"/>
+<path d="M385.0 37.4L382.1 44.4L387.9 44.4z" stroke="#2b2724" stroke-width="0.5" fill="#2b2724"/>
+<text x="637.8" y="252.0" text-anchor="middle" font-size="14" fill="#2b2724"><tspan font-style="italic">x</tspan></text>
+<text x="373.0" y="45.4" text-anchor="middle" font-size="14" fill="#2b2724"><tspan font-style="italic">y</tspan></text>
+<text x="357.0" y="18.0" text-anchor="start" font-size="13" fill="#2b2724">(b) 2-form d<tspan font-style="italic">x</tspan> ∧ d<tspan font-style="italic">y</tspan></text>
+<path d="M385.0 235.0L541.0 183.0L593.0 79.0L437.0 131.0z" stroke="#2b2724" stroke-width="1" fill="#B07A2A" stroke-dasharray="4 3" fill-opacity="0.25"/>
+<path d="M385.0 235.0L530.6 186.5" stroke="#8C3B2E" stroke-width="2.8" fill="none"/>
+<path d="M541.0 183.0L529.1 182.1L532.0 190.9z" stroke="#8C3B2E" stroke-width="0.5" fill="#8C3B2E"/>
+<path d="M385.0 235.0L432.1 140.8" stroke="#5B7F3A" stroke-width="2.8" fill="none" stroke-dasharray="8 3"/>
+<path d="M437.0 131.0L427.9 138.8L436.2 142.9z" stroke="#5B7F3A" stroke-width="0.5" fill="#5B7F3A"/>
+<text x="549.0" y="189.0" text-anchor="start" font-size="13" fill="#8C3B2E"><tspan font-style="italic">V</tspan> = (3, 1)</text>
+<text x="390.2" y="110.2" text-anchor="start" font-size="13" fill="#5B7F3A"><tspan font-style="italic">W</tspan> = (1, 2)</text>
+<text x="489.0" y="161.2" text-anchor="middle" font-size="13" fill="#2b2724">area 5</text>
+<path d="M420.6 219.1L419.6 217.0L418.5 214.9L417.2 213.0L415.8 211.1L414.3 209.3L412.7 207.6L411.0 206.0L409.2 204.5" stroke="#2b2724" stroke-width="1.4" fill="none"/>
+<path d="M411.0 206.0L411.6 206.4" stroke="#2b2724" stroke-width="1.4" fill="none"/>
+<path d="M406.1 202.2L409.9 208.8L413.4 204.1z" stroke="#2b2724" stroke-width="0.5" fill="#2b2724"/>
+<text x="494.2" y="275.0" text-anchor="middle" font-size="13" fill="#2b2724">3·2 − 1·1 = +5;  exchanged: −5</text>
+</svg>

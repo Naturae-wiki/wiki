@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 300" width="660" height="300" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724" stroke-linejoin="round">
+<polyline points="64.0,34.0 64.0,250.0 310.0,250.0" fill="none" stroke="#2b2724" stroke-width="1"/>
+<polyline points="64.0,250.0 64.0,254.0" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="64.0" y="267.0" fill="#2b2724" text-anchor="middle">0</text>
+<polyline points="113.2,250.0 113.2,254.0" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="113.2" y="267.0" fill="#2b2724" text-anchor="middle">20</text>
+<polyline points="162.4,250.0 162.4,254.0" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="162.4" y="267.0" fill="#2b2724" text-anchor="middle">40</text>
+<polyline points="211.6,250.0 211.6,254.0" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="211.6" y="267.0" fill="#2b2724" text-anchor="middle">60</text>
+<polyline points="260.8,250.0 260.8,254.0" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="260.8" y="267.0" fill="#2b2724" text-anchor="middle">80</text>
+<polyline points="310.0,250.0 310.0,254.0" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="310.0" y="267.0" fill="#2b2724" text-anchor="middle">100</text>
+<polyline points="60.0,250.0 64.0,250.0" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="57.0" y="254.0" fill="#2b2724" text-anchor="end">−120</text>
+<polyline points="60.0,196.0 64.0,196.0" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="57.0" y="200.0" fill="#2b2724" text-anchor="end">−80</text>
+<polyline points="60.0,142.0 64.0,142.0" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="57.0" y="146.0" fill="#2b2724" text-anchor="end">−40</text>
+<polyline points="60.0,88.0 64.0,88.0" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="57.0" y="92.0" fill="#2b2724" text-anchor="end">0</text>
+<polyline points="60.0,34.0 64.0,34.0" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="57.0" y="38.0" fill="#2b2724" text-anchor="end">40</text>
+<text x="187.0" y="287.0" fill="#2b2724" text-anchor="middle">amount in the vessel <tspan font-style="italic">N</tspan> (mmol)</text>
+<text transform="translate(19 142) rotate(-90)" text-anchor="middle"><tspan font-style="italic">F</tspan>(<tspan font-style="italic">N</tspan>) − <tspan font-style="italic">μN</tspan> (J)</text>
+<polyline points="64.0,88.0 67.5,108.9 71.0,123.0 74.5,134.7 78.1,144.7 81.6,153.5 85.1,161.4 88.6,168.4 92.1,174.8 95.6,180.5 99.1,185.7 102.7,190.5 106.2,194.8 109.7,198.7 113.2,202.2 116.7,205.4 120.2,208.2 123.7,210.8 127.3,213.0 130.8,215.0 134.3,216.8 137.8,218.3 141.3,219.6 144.8,220.7 148.3,221.5 151.9,222.2 155.4,222.6 158.9,222.9 162.4,223.0 165.9,222.9 169.4,222.7 172.9,222.3 176.5,221.7 180.0,221.0 183.5,220.2 187.0,219.2 190.5,218.0 194.0,216.8 197.5,215.4 201.1,213.9 204.6,212.2 208.1,210.5 211.6,208.6 215.1,206.6 218.6,204.5 222.1,202.3 225.7,199.9 229.2,197.5 232.7,195.0 236.2,192.3 239.7,189.6 243.2,186.8 246.7,183.9 250.3,180.9 253.8,177.7 257.3,174.6 260.8,171.3 264.3,167.9 267.8,164.5 271.3,160.9 274.9,157.3 278.4,153.6 281.9,149.8 285.4,146.0 288.9,142.1 292.4,138.1 295.9,134.0 299.5,129.8 303.0,125.6 306.5,121.3 310.0,117.0" fill="none" stroke="#2F5D7C" stroke-width="2"/>
+<polyline points="64.0,223.0 162.6,223.0" fill="none" stroke="#2b2724" stroke-width="1.2" stroke-dasharray="3 3"/>
+<circle cx="162.6" cy="223.0" r="4.5" fill="#8C3B2E"/>
+<text x="154.6" y="243.0" fill="#8C3B2E" text-anchor="start">minimum: Ω = −<tspan font-style="italic">pV</tspan></text>
+<polyline points="93.5,125.8 120.5,182.5" fill="none" stroke="#5B7F3A" stroke-width="1.6"/><polygon points="123.0,187.9 117.1,182.6 122.7,179.9" fill="#5B7F3A"/>
+<polyline points="290.3,79.9 251.3,152.9" fill="none" stroke="#5B7F3A" stroke-width="1.6"/><polygon points="248.5,158.2 249.2,150.2 254.7,153.2" fill="#5B7F3A"/>
+<text x="114.3" y="133.9" fill="#5B7F3A" text-anchor="start">gas enters</text>
+<text x="253.4" y="101.5" fill="#5B7F3A" text-anchor="end">gas leaves</text>
+<text x="187.0" y="18.0" fill="#2b2724" text-anchor="middle">reservoir at 300 K, 1 bar</text>
+<polyline points="408.0,34.0 408.0,250.0 646.0,250.0" fill="none" stroke="#2b2724" stroke-width="1"/>
+<polyline points="408.0,250.0 408.0,254.0" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="408.0" y="267.0" fill="#2b2724" text-anchor="middle">−3</text>
+<polyline points="467.5,250.0 467.5,254.0" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="467.5" y="267.0" fill="#2b2724" text-anchor="middle">−2</text>
+<polyline points="527.0,250.0 527.0,254.0" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="527.0" y="267.0" fill="#2b2724" text-anchor="middle">−1</text>
+<polyline points="586.5,250.0 586.5,254.0" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="586.5" y="267.0" fill="#2b2724" text-anchor="middle">0</text>
+<polyline points="646.0,250.0 646.0,254.0" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="646.0" y="267.0" fill="#2b2724" text-anchor="middle">1</text>
+<polyline points="404.0,228.4 408.0,228.4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="401.0" y="232.4" fill="#2b2724" text-anchor="end">−250</text>
+<polyline points="404.0,192.4 408.0,192.4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="401.0" y="196.4" fill="#2b2724" text-anchor="end">−200</text>
+<polyline points="404.0,156.4 408.0,156.4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="401.0" y="160.4" fill="#2b2724" text-anchor="end">−150</text>
+<polyline points="404.0,120.4 408.0,120.4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="401.0" y="124.4" fill="#2b2724" text-anchor="end">−100</text>
+<polyline points="404.0,84.4 408.0,84.4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="401.0" y="88.4" fill="#2b2724" text-anchor="end">−50</text>
+<polyline points="404.0,48.4 408.0,48.4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="401.0" y="52.4" fill="#2b2724" text-anchor="end">0</text>
+<text x="527.0" y="287.0" fill="#2b2724" text-anchor="middle">(<tspan font-style="italic">μ</tspan> − <tspan font-style="italic">μ</tspan>(1 bar)) / <tspan font-style="italic">RT</tspan></text>
+<text transform="translate(363 142) rotate(-90)" text-anchor="middle">Ω (J)</text>
+<polyline points="408.0,52.0 412.8,52.3 417.5,52.6 422.3,53.0 427.0,53.3 431.8,53.7 436.6,54.2 441.3,54.7 446.1,55.2 450.8,55.8 455.6,56.4 460.4,57.0 465.1,57.8 469.9,58.5 474.6,59.4 479.4,60.3 484.2,61.3 488.9,62.4 493.7,63.5 498.4,64.8 503.2,66.2 508.0,67.6 512.7,69.2 517.5,71.0 522.2,72.9 527.0,74.9 531.8,77.1 536.5,79.5 541.3,82.1 546.0,84.9 550.8,87.9 555.6,91.2 560.3,94.8 565.1,98.6 569.8,102.8 574.6,107.3 579.4,112.3 584.1,117.6 588.9,123.3 593.6,129.6 598.4,136.3 603.2,143.7 607.9,151.6 612.7,160.2 617.4,169.5 622.2,179.6 627.0,190.5 631.7,202.4 636.5,215.2 641.2,229.1 646.0,244.1" fill="none" stroke="#2F5D7C" stroke-width="2"/>
+<polyline points="527.0,48.4 646.0,192.4" fill="none" stroke="#8C3B2E" stroke-width="1.6" stroke-dasharray="7 4"/>
+<circle cx="586.5" cy="120.4" r="4.5" fill="#8C3B2E"/>
+<text x="576.5" y="136.4" fill="#8C3B2E" text-anchor="end">slope −<tspan font-style="italic">N</tspan></text>
+<text x="413.9" y="93.0" fill="#2b2724" text-anchor="start">low pressure:</text>
+<text x="413.9" y="108.0" fill="#2b2724" text-anchor="start">few particles</text>
+<text x="607.3" y="215.4" fill="#2b2724" text-anchor="end">high pressure:</text>
+<text x="607.3" y="230.4" fill="#2b2724" text-anchor="end">many particles</text>
+<text x="527.0" y="18.0" fill="#2b2724" text-anchor="middle">changing the reservoir</text>
+</svg>

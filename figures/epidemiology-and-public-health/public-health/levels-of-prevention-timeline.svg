@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" width="680" height="400" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<text x="20" y="22" text-anchor="start" fill="#2b2724" font-weight="bold">Course of a disease over time</text>
+<rect x="20" y="80" width="160" height="32" fill="#2b2724" fill-opacity="0.12" stroke="#2b2724"/>
+<text x="100" y="100" text-anchor="middle" fill="#2b2724">no risk factor</text>
+<rect x="180" y="80" width="160" height="32" fill="#5B7F3A" fill-opacity="0.12" stroke="#5B7F3A"/>
+<text x="260" y="100" text-anchor="middle" fill="#2b2724">at risk, no disease</text>
+<rect x="340" y="80" width="160" height="32" fill="#B07A2A" fill-opacity="0.12" stroke="#B07A2A"/>
+<text x="420" y="100" text-anchor="middle" fill="#2b2724">disease, no symptoms</text>
+<rect x="500" y="80" width="160" height="32" fill="#8C3B2E" fill-opacity="0.12" stroke="#8C3B2E"/>
+<text x="580" y="100" text-anchor="middle" fill="#2b2724">symptoms</text>
+<path d="M180 58V120" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="180" y="50" text-anchor="middle" fill="#2b2724">exposure</text>
+<path d="M340 58V120" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="340" y="50" text-anchor="middle" fill="#2b2724">onset</text>
+<path d="M500 58V120" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="500" y="50" text-anchor="middle" fill="#2b2724">usual diagnosis</text>
+<path d="M100 138V118M95 124L100 117L105 124" fill="none" stroke="#2b2724" stroke-width="2"/>
+<text x="100" y="155" text-anchor="middle" fill="#2b2724" font-weight="bold">PRIMORDIAL</text>
+<text x="100" y="171" text-anchor="middle" fill="#2b2724">keep risk factors away</text>
+<path d="M260 138V118M255 124L260 117L265 124" fill="none" stroke="#5B7F3A" stroke-width="2"/>
+<text x="260" y="155" text-anchor="middle" fill="#5B7F3A" font-weight="bold">PRIMARY</text>
+<text x="260" y="171" text-anchor="middle" fill="#2b2724">prevent onset</text>
+<path d="M420 138V118M415 124L420 117L425 124" fill="none" stroke="#B07A2A" stroke-width="2"/>
+<text x="420" y="155" text-anchor="middle" fill="#B07A2A" font-weight="bold">SECONDARY</text>
+<text x="420" y="171" text-anchor="middle" fill="#2b2724">find and treat early</text>
+<path d="M580 138V118M575 124L580 117L585 124" fill="none" stroke="#8C3B2E" stroke-width="2"/>
+<text x="580" y="155" text-anchor="middle" fill="#8C3B2E" font-weight="bold">TERTIARY</text>
+<text x="580" y="171" text-anchor="middle" fill="#2b2724">limit the harm</text>
+<text x="20" y="212" text-anchor="start" fill="#2b2724" font-weight="bold">Invented population of 100 000: cases (outline) and deaths (filled)</text>
+<text x="260" y="243" text-anchor="end" fill="#2b2724">no programme</text>
+<rect x="270" y="228" width="300" height="22" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="270" y="228" width="126" height="22" fill="#2b2724" fill-opacity="0.75"/>
+<text x="578" y="243" text-anchor="start" fill="#2b2724">2000, 840</text>
+<text x="260" y="276" text-anchor="end" fill="#2b2724">primary: risk 2 % to 1.5 %</text>
+<rect x="270" y="261" width="225" height="22" fill="none" stroke="#5B7F3A" stroke-width="1.5"/>
+<rect x="270" y="261" width="94" height="22" fill="#5B7F3A" fill-opacity="0.75"/>
+<text x="503" y="276" text-anchor="start" fill="#2b2724">1500, 630</text>
+<text x="260" y="309" text-anchor="end" fill="#2b2724">secondary: found early 20 % to 60 %</text>
+<rect x="270" y="294" width="300" height="22" fill="none" stroke="#B07A2A" stroke-width="1.5"/>
+<rect x="270" y="294" width="78" height="22" fill="#B07A2A" fill-opacity="0.75"/>
+<text x="578" y="309" text-anchor="start" fill="#2b2724">2000, 520</text>
+<text x="260" y="342" text-anchor="end" fill="#2b2724">tertiary: late fatality 50 % to 40 %</text>
+<rect x="270" y="327" width="300" height="22" fill="none" stroke="#8C3B2E" stroke-width="1.5"/>
+<rect x="270" y="327" width="102" height="22" fill="#8C3B2E" fill-opacity="0.75"/>
+<text x="578" y="342" text-anchor="start" fill="#2b2724">2000, 680</text>
+<text x="260" y="375" text-anchor="end" fill="#2b2724">all three together</text>
+<rect x="270" y="360" width="225" height="22" fill="none" stroke="#2F5D7C" stroke-width="1.5"/>
+<rect x="270" y="360" width="50" height="22" fill="#2F5D7C" fill-opacity="0.75"/>
+<text x="503" y="375" text-anchor="start" fill="#2b2724">1500, 330</text>
+</svg>

@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 474" width="680" height="474" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724" stroke-linejoin="round">
+<text x="12" y="20" font-weight="bold" font-size="13">One naive cell, four main fates</text>
+<text x="150" y="42" font-style="italic">steering cytokines</text>
+<text x="292" y="42" font-style="italic">factor</text>
+<text x="366" y="42" font-style="italic">products</text>
+<text x="520" y="42" font-style="italic">main task</text>
+<circle cx="58" cy="146" r="34" fill="white" stroke="#2b2724" stroke-width="2"/>
+<text x="58" y="143" text-anchor="middle">naive</text>
+<text x="58" y="158" text-anchor="middle">CD4</text>
+<path d="M87 121L144 72" fill="none" stroke="#2F5D7C" stroke-width="1.6"/>
+<path d="M144 72L282 72" fill="none" stroke="#2F5D7C" stroke-width="1.8"/>
+<path d="M282 72L275 75L275 69Z" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1"/>
+<text x="150" y="66">IL-12, IFN-γ</text>
+<circle cx="312" cy="72" r="23" fill="#d3e0ea" stroke="#2F5D7C" stroke-width="2"/>
+<text x="312" y="71" text-anchor="middle" font-weight="bold">Th1</text>
+<text x="312" y="84" text-anchor="middle" font-size="11">T-bet</text>
+<text x="366" y="76">IFN-γ</text>
+<text x="520" y="76">microbes inside cells</text>
+<path d="M95 136L144 122" fill="none" stroke="#B07A2A" stroke-width="1.6"/>
+<path d="M144 122L282 122" fill="none" stroke="#B07A2A" stroke-width="1.8"/>
+<path d="M282 122L275 125L275 119Z" fill="#B07A2A" stroke="#B07A2A" stroke-width="1"/>
+<text x="150" y="116">IL-4</text>
+<circle cx="312" cy="122" r="23" fill="#eadfc8" stroke="#B07A2A" stroke-width="2"/>
+<text x="312" y="121" text-anchor="middle" font-weight="bold">Th2</text>
+<text x="312" y="134" text-anchor="middle" font-size="11">GATA3</text>
+<text x="366" y="126">IL-4, IL-5, IL-13</text>
+<text x="520" y="126">worms; allergy</text>
+<path d="M94 157L144 172" fill="none" stroke="#8C3B2E" stroke-width="1.6"/>
+<path d="M144 172L282 172" fill="none" stroke="#8C3B2E" stroke-width="1.8"/>
+<path d="M282 172L275 175L275 169Z" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1"/>
+<text x="150" y="166">IL-6, IL-23, TGF-β</text>
+<circle cx="312" cy="172" r="23" fill="#f2dcd7" stroke="#8C3B2E" stroke-width="2"/>
+<text x="312" y="171" text-anchor="middle" font-weight="bold">Th17</text>
+<text x="312" y="184" text-anchor="middle" font-size="11">RORγt</text>
+<text x="366" y="176">IL-17, IL-22</text>
+<text x="520" y="176">bacteria, fungi outside</text>
+<path d="M86 171L144 222" fill="none" stroke="#5B7F3A" stroke-width="1.6"/>
+<path d="M144 222L282 222" fill="none" stroke="#5B7F3A" stroke-width="1.8"/>
+<path d="M282 222L275 225L275 219Z" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1"/>
+<text x="150" y="216">IL-6, IL-21</text>
+<circle cx="312" cy="222" r="23" fill="#dfe8d3" stroke="#5B7F3A" stroke-width="2"/>
+<text x="312" y="221" text-anchor="middle" font-weight="bold">Tfh</text>
+<text x="312" y="234" text-anchor="middle" font-size="11">Bcl6</text>
+<text x="366" y="226">IL-21, CD40L</text>
+<text x="520" y="226">helps B cells</text>
+<text x="12" y="272" font-weight="bold" font-size="13">A small bias decides, and is remembered</text>
+<rect x="40" y="300" width="130" height="130" rx="0" fill="#f1efec" stroke="none" stroke-width="0"/>
+<path d="M40 300V430H300" fill="none" stroke="#2b2724" stroke-width="1.2"/>
+<path d="M36 430H40" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="33" y="434" text-anchor="end" font-size="11">0</text>
+<path d="M36 378H40" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="33" y="382" text-anchor="end" font-size="11">1</text>
+<path d="M36 326H40" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="33" y="330" text-anchor="end" font-size="11">2</text>
+<path d="M40 430V434" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="40" y="446" text-anchor="middle" font-size="11">0</text>
+<path d="M105 430V434" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="105" y="446" text-anchor="middle" font-size="11">10</text>
+<path d="M170 430V434" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="170" y="446" text-anchor="middle" font-size="11">20</text>
+<path d="M235 430V434" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="235" y="446" text-anchor="middle" font-size="11">30</text>
+<path d="M300 430V434" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="300" y="446" text-anchor="middle" font-size="11">40</text>
+<text x="170" y="463" text-anchor="middle">time (lifetimes of a factor)</text>
+<path d="M40 425L43 386L46 372L50 364L53 354L56 343L60 334L63 327L66 323L69 320L72 318L76 317L79 317L82 316L86 316L89 316L92 316L95 316L98 316L102 316L105 316L108 316L112 316L115 316L118 316L121 316L124 316L128 316L131 316L134 316L138 316L141 316L144 316L147 316L150 316L154 316L157 316L160 316L164 316L167 316L170 316L173 320L176 322L180 324L183 325L186 325L190 326L193 326L196 326L199 326L202 326L206 326L209 326L212 326L216 326L219 326L222 326L225 326L228 326L232 326L235 326L238 326L242 326L245 326L248 326L251 326L254 326L258 326L261 326L264 326L268 326L271 326L274 326L277 326L280 326L284 326L287 326L290 326L294 326L297 326L300 326" fill="none" stroke="#2F5D7C" stroke-width="2.2"/>
+<path d="M40 425L43 391L46 386L50 390L53 397L56 404L60 411L63 415L66 419L69 421L72 423L76 424L79 425L82 425L86 425L89 425L92 426L95 426L98 426L102 426L105 426L108 426L112 426L115 426L118 426L121 426L124 426L128 426L131 426L134 426L138 426L141 426L144 426L147 426L150 426L154 426L157 426L160 426L164 426L167 426L170 426L173 426L176 425L180 425L183 425L186 424L190 424L193 424L196 424L199 424L202 424L206 424L209 424L212 424L216 424L219 424L222 424L225 424L228 424L232 424L235 424L238 424L242 424L245 424L248 424L251 424L254 424L258 424L261 424L264 424L268 424L271 424L274 424L277 424L280 424L284 424L287 424L290 424L294 424L297 424L300 424" fill="none" stroke="#8C3B2E" stroke-width="2.2" stroke-dasharray="6 4"/>
+<text x="46" y="293">drives 2.2 and 2.0</text>
+<text x="178" y="293">both 2.0</text>
+<text x="200" y="344" fill="#2F5D7C">factor A</text>
+<text x="200" y="412" fill="#8C3B2E">factor B</text>
+<text x="362" y="272" font-weight="bold" font-size="13">Overturning it takes a strong drive</text>
+<path d="M392 300V430H652" fill="none" stroke="#2b2724" stroke-width="1.2"/>
+<path d="M388 430H392" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="385" y="434" text-anchor="end" font-size="11">0</text>
+<path d="M388 378H392" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="385" y="382" text-anchor="end" font-size="11">1</text>
+<path d="M388 326H392" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="385" y="330" text-anchor="end" font-size="11">2</text>
+<path d="M392 430V434" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="392" y="446" text-anchor="middle" font-size="11">0</text>
+<path d="M522 430V434" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="522" y="446" text-anchor="middle" font-size="11">10</text>
+<path d="M652 430V434" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="652" y="446" text-anchor="middle" font-size="11">20</text>
+<text x="522" y="463" text-anchor="middle">time (lifetimes of a factor)</text>
+<path d="M392 326L395 326L398 326L402 326L405 326L408 326L412 326L415 327L418 327L421 327L424 327L428 327L431 327L434 327L438 327L441 327L444 327L447 328L450 328L454 328L457 328L460 328L464 328L467 328L470 328L473 328L476 328L480 328L483 328L486 328L490 328L493 328L496 328L499 328L502 328L506 328L509 328L512 328L516 328L519 328L522 328L525 328L528 328L532 328L535 328L538 328L542 328L545 328L548 328L551 328L554 328L558 328L561 328L564 328L568 328L571 328L574 328L577 328L580 328L584 328L587 328L590 328L594 328L597 328L600 328L603 328L606 328L610 328L613 328L616 328L620 328L623 328L626 328L629 328L632 328L636 328L639 328L642 328L646 328L649 328L652 328" fill="none" stroke="#2F5D7C" stroke-width="2.2"/>
+<path d="M392 326L395 326L398 326L402 326L405 326L408 327L412 327L415 327L418 328L421 328L424 329L428 329L431 330L434 330L438 331L441 331L444 332L447 332L450 333L454 334L457 334L460 335L464 336L467 337L470 338L473 339L476 340L480 342L483 344L486 346L490 350L493 354L496 360L499 369L502 379L506 389L509 398L512 405L516 411L519 415L522 418L525 421L528 423L532 424L535 426L538 427L542 427L545 428L548 428L551 429L554 429L558 429L561 429L564 430L568 430L571 430L574 430L577 430L580 430L584 430L587 430L590 430L594 430L597 430L600 430L603 430L606 430L610 430L613 430L616 430L620 430L623 430L626 430L629 430L632 430L636 430L639 430L642 430L646 430L649 430L652 430" fill="none" stroke="#B07A2A" stroke-width="2.2" stroke-dasharray="6 4"/>
+<text x="510" y="346" fill="#2F5D7C">A, if B is driven at 6</text>
+<text x="524" y="392" fill="#B07A2A">A, if B is driven at 8</text>
+</svg>

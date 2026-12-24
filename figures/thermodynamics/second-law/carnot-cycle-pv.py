@@ -19,9 +19,10 @@ v = np.linspace(V4, V3, 50); ax.plot(v, Tc / v, color=BLUE, label=r"isotherm $T_
 v = np.linspace(V1, V4, 50); ax.plot(v, Th * V1 ** (g - 1) / v**g, color=INK)
 for (x, y), lab in zip([(V1, Th / V1), (V2, Th / V2), (V3, Tc / V3), (V4, Tc / V4)], "1234"):
     ax.plot(x, y, "o", color=INK, ms=4)
-    ax.text(x + 0.1, y + 0.05, lab)
+    dx, dy = (-0.18, -0.12) if lab == "4" else (0.1, 0.05)
+    ax.text(x + dx, y + dy, lab)
 ax.text(1.4, 1.2, "$Q_h$ in", color=RED)
-ax.text(3.3, 0.42, "$Q_c$ out", color=BLUE)
+ax.text(3.3, 0.14, "$Q_c$ out", color=BLUE)
 ax.set(xlabel="$V$", ylabel="$p$", xticks=[], yticks=[])
 ax.legend()
 save(fig)

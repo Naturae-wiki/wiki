@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 320" width="660" height="320" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724" stroke-linejoin="round">
+<path d="M25.0 40H150.0V280H25.0Z" fill="#2F5D7C" stroke="none" stroke-width="0" fill-opacity="0.08"/>
+<path d="M25.0 160.0H262.5l-7 -4m7 4l-7 4M150.0 280V36l-4 7m4 -7l4 7" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="262.5" y="177.0" text-anchor="end" fill="#2b2724">Re s</text>
+<text x="159.0" y="44.0" text-anchor="start" fill="#2b2724">Im <tspan font-style="italic">s</tspan></text>
+<text x="87.5" y="296.0" text-anchor="middle" fill="#2b2724">decay</text>
+<text x="206.2" y="296.0" text-anchor="middle" fill="#2b2724">growth</text>
+<text x="150.0" y="18.0" text-anchor="middle" fill="#2b2724">poles of F(s)</text>
+<path d="M45.0 155.0l10 10m0 -10l-10 10" fill="none" stroke="#2F5D7C" stroke-width="2.5"/>
+<text x="60.0" y="153.0" text-anchor="start" fill="#2F5D7C" font-weight="bold">A</text>
+<path d="M107.5 65.0l10 10m0 -10l-10 10" fill="none" stroke="#5B7F3A" stroke-width="2.5"/>
+<text x="122.5" y="63.0" text-anchor="start" fill="#5B7F3A" font-weight="bold">B</text>
+<path d="M107.5 245.0l10 10m0 -10l-10 10" fill="none" stroke="#5B7F3A" stroke-width="2.5"/>
+<text x="122.5" y="243.0" text-anchor="start" fill="#5B7F3A" font-weight="bold">B</text>
+<path d="M145.0 101.0l10 10m0 -10l-10 10" fill="none" stroke="#B07A2A" stroke-width="2.5"/>
+<text x="160.0" y="99.0" text-anchor="start" fill="#B07A2A" font-weight="bold">C</text>
+<path d="M145.0 209.0l10 10m0 -10l-10 10" fill="none" stroke="#B07A2A" stroke-width="2.5"/>
+<text x="160.0" y="207.0" text-anchor="start" fill="#B07A2A" font-weight="bold">C</text>
+<path d="M176.2 155.0l10 10m0 -10l-10 10" fill="none" stroke="#8C3B2E" stroke-width="2.5"/>
+<text x="191.2" y="153.0" text-anchor="start" fill="#8C3B2E" font-weight="bold">D</text>
+<text x="478.0" y="18.0" text-anchor="middle" fill="#2b2724">f(t)</text>
+<path d="M330 84H636l-6 -3m6 3l-6 3M330 88V50" fill="none" stroke="#2b2724" stroke-width="1"/>
+<path d="M330.0 56.0L339.8 63.7L349.6 69.2L359.4 73.3L369.2 76.2L379.0 78.3L388.8 79.9L398.6 81.0L408.4 81.8L418.2 82.4L428.0 82.9L437.8 83.2L447.6 83.4L457.4 83.6L467.2 83.7L477.0 83.8L486.8 83.8L496.6 83.9L506.4 83.9L516.2 83.9L526.0 84.0L535.8 84.0L545.6 84.0L555.4 84.0L565.2 84.0L575.0 84.0L584.8 84.0L594.6 84.0L604.4 84.0L614.2 84.0L624.0 84.0" fill="none" stroke="#2F5D7C" stroke-width="2"/>
+<text x="318.0" y="88.0" text-anchor="end" fill="#2F5D7C" font-weight="bold">A</text>
+<path d="M330 134H636l-6 -3m6 3l-6 3M330 162V100" fill="none" stroke="#2b2724" stroke-width="1"/>
+<path d="M330.0 106.0L334.1 108.8L338.2 114.1L342.2 121.0L346.3 128.6L350.4 136.1L354.5 142.6L358.6 147.6L362.7 150.7L366.8 151.7L370.8 150.7L374.9 148.0L379.0 144.0L383.1 139.4L387.2 134.6L391.2 130.2L395.3 126.7L399.4 124.2L403.5 123.1L407.6 123.2L411.7 124.4L415.8 126.6L419.8 129.4L423.9 132.3L428.0 135.2L432.1 137.7L436.2 139.5L440.2 140.6L444.3 140.9L448.4 140.4L452.5 139.2L456.6 137.7L460.7 135.8L464.8 134.0L468.8 132.3L472.9 131.0L477.0 130.1L481.1 129.7L485.2 129.8L489.2 130.4L493.3 131.3L497.4 132.4L501.5 133.5L505.6 134.6L509.7 135.6L513.8 136.2L517.8 136.6L521.9 136.7L526.0 136.4L530.1 136.0L534.2 135.3L538.2 134.6L542.3 133.9L546.4 133.3L550.5 132.8L554.6 132.4L558.7 132.3L562.8 132.4L566.8 132.6L570.9 133.0L575.0 133.4L579.1 133.9L583.2 134.3L587.2 134.7L591.3 134.9L595.4 135.0L599.5 135.0L603.6 134.9L607.7 134.7L611.8 134.5L615.8 134.2L619.9 133.9L624.0 133.7" fill="none" stroke="#5B7F3A" stroke-width="2"/>
+<text x="318.0" y="138.0" text-anchor="end" fill="#5B7F3A" font-weight="bold">B</text>
+<path d="M330 206H636l-6 -3m6 3l-6 3M330 234V172" fill="none" stroke="#2b2724" stroke-width="1"/>
+<path d="M330.0 178.0L334.1 178.6L338.2 180.2L342.2 182.9L346.3 186.5L350.4 190.9L354.5 195.9L358.6 201.2L362.7 206.8L366.8 212.4L370.8 217.7L374.9 222.5L379.0 226.6L383.1 230.0L387.2 232.4L391.2 233.7L395.3 234.0L399.4 233.1L403.5 231.1L407.6 228.1L411.7 224.3L415.8 219.7L419.8 214.6L423.9 209.1L428.0 203.6L432.1 198.1L436.2 192.9L440.2 188.2L444.3 184.3L448.4 181.2L452.5 179.1L456.6 178.1L460.7 178.2L464.8 179.4L468.8 181.7L472.9 184.9L477.0 189.0L481.1 193.7L485.2 199.0L489.2 204.5L493.3 210.1L497.4 215.5L501.5 220.5L505.6 225.0L509.7 228.7L513.8 231.5L517.8 233.3L521.9 234.0L526.0 233.6L530.1 232.1L534.2 229.5L538.2 226.0L542.3 221.7L546.4 216.8L550.5 211.4L554.6 205.9L558.7 200.3L562.8 195.0L566.8 190.1L570.9 185.8L575.0 182.4L579.1 179.9L583.2 178.4L587.2 178.0L591.3 178.8L595.4 180.6L599.5 183.4L603.6 187.2L607.7 191.7L611.8 196.7L615.8 202.2L619.9 207.8L624.0 213.3" fill="none" stroke="#B07A2A" stroke-width="2"/>
+<text x="318.0" y="210.0" text-anchor="end" fill="#B07A2A" font-weight="bold">C</text>
+<path d="M330 278H636l-6 -3m6 3l-6 3M330 282V244" fill="none" stroke="#2b2724" stroke-width="1"/>
+<path d="M330.0 275.6L339.8 275.3L349.6 275.1L359.4 274.8L369.2 274.4L379.0 274.0L388.8 273.6L398.6 273.2L408.4 272.7L418.2 272.1L428.0 271.5L437.8 270.8L447.6 270.0L457.4 269.2L467.2 268.3L477.0 267.2L486.8 266.1L496.6 264.9L506.4 263.5L516.2 262.0L526.0 260.3L535.8 258.4L545.6 256.3L555.4 254.1L565.2 251.5L575.0 248.8L584.8 245.7L594.6 242.3L604.4 238.5L614.2 234.4L624.0 229.8" fill="none" stroke="#8C3B2E" stroke-width="2"/>
+<text x="318.0" y="282.0" text-anchor="end" fill="#8C3B2E" font-weight="bold">D</text>
+<text x="636.0" y="297.0" text-anchor="end" fill="#2b2724">time t</text>
+<text x="470.0" y="66.0" text-anchor="start" fill="#2b2724">real, negative: pure decay</text>
+<text x="425.0" y="114.0" text-anchor="start" fill="#2b2724">pair, Re &lt; 0: damped oscillation</text>
+<text x="400.0" y="172.0" text-anchor="start" fill="#2b2724">pair on the axis: steady oscillation</text>
+<text x="400.0" y="252.0" text-anchor="start" fill="#2b2724">real, positive: growth</text>
+</svg>

@@ -1,0 +1,198 @@
+area: physical-chemistry
+title: "Physical chemistry"
+sections:
+  - id: physical-chemistry/chemical-kinetics
+    title: "Chemical kinetics"
+    pages:
+      - id: physical-chemistry/chemical-kinetics/rate-of-reaction
+        title: "Rate of reaction"
+        summary: "The rate of a reaction defined from the change of concentrations and the stoichiometric numbers, average and instantaneous rates, and how they are measured."
+        prerequisites: [general-chemistry/chemical-reactions/chemical-equations, general-chemistry/chemical-reactions/concentration-and-dilution]
+      - id: physical-chemistry/chemical-kinetics/rate-laws-and-reaction-order
+        title: "Rate laws and reaction order"
+        summary: "How the rate depends on concentrations, the rate constant and its units, and finding orders by initial rates and isolation."
+        prerequisites: [physical-chemistry/chemical-kinetics/rate-of-reaction]
+      - id: physical-chemistry/chemical-kinetics/integrated-rate-laws
+        title: "Integrated rate laws"
+        summary: "Concentration against time for zero-, first- and second-order reactions, half-lives, and the linear plots used to recognise the order."
+        prerequisites: [physical-chemistry/chemical-kinetics/rate-laws-and-reaction-order]
+      - id: physical-chemistry/chemical-kinetics/arrhenius-equation
+        title: "Arrhenius equation"
+        summary: "The exponential dependence of rate constants on temperature, activation energy and pre-exponential factor, and how they are found from data."
+        prerequisites: [physical-chemistry/chemical-kinetics/rate-laws-and-reaction-order]
+      - id: physical-chemistry/chemical-kinetics/elementary-reactions-and-mechanisms
+        title: "Elementary reactions and mechanisms"
+        summary: "Elementary steps and molecularity, how a sequence of steps gives an overall reaction, intermediates, and the rate-determining step."
+        prerequisites: [physical-chemistry/chemical-kinetics/rate-laws-and-reaction-order]
+      - id: physical-chemistry/chemical-kinetics/steady-state-approximation
+        title: "Steady-state and pre-equilibrium approximations"
+        summary: "Two ways to derive the rate law of a mechanism with reactive intermediates, with their conditions of validity."
+        prerequisites: [physical-chemistry/chemical-kinetics/elementary-reactions-and-mechanisms, physical-chemistry/chemical-kinetics/integrated-rate-laws]
+      - id: physical-chemistry/chemical-kinetics/reversible-reactions-and-relaxation-methods
+        title: "Reversible reactions and relaxation methods"
+        summary: "The approach to equilibrium of opposing reactions, detailed balance between rate and equilibrium constants, and temperature-jump measurements of fast reactions."
+        prerequisites: [physical-chemistry/chemical-kinetics/integrated-rate-laws, general-chemistry/equilibrium-acids-and-bases/reaction-quotient-and-equilibrium-composition]
+      - id: physical-chemistry/chemical-kinetics/collision-theory
+        title: "Collision theory of reaction rates"
+        summary: "Bimolecular gas reactions as sufficiently energetic collisions with a suitable orientation, and the rate constant that follows from the kinetic theory of gases."
+        prerequisites: [physical-chemistry/chemical-kinetics/arrhenius-equation, physical-chemistry/chemical-kinetics/elementary-reactions-and-mechanisms, thermodynamics/kinetic-theory-of-gases/distribution-of-molecular-speeds]
+      - id: physical-chemistry/chemical-kinetics/transition-state-theory
+        title: "Transition state theory"
+        summary: "The activated complex in quasi-equilibrium with the reactants, the Eyring equation, and enthalpy and entropy of activation."
+        prerequisites: [physical-chemistry/chemical-kinetics/arrhenius-equation, physical-chemistry/chemical-kinetics/elementary-reactions-and-mechanisms, general-chemistry/thermochemistry/gibbs-energy-of-reaction]
+      - id: physical-chemistry/chemical-kinetics/kinetic-isotope-effect
+        title: "Kinetic isotope effect"
+        summary: "Why replacing hydrogen by deuterium slows the breaking of a bond, from zero-point energies, and what this reveals about mechanisms."
+        prerequisites: [physical-chemistry/chemical-kinetics/transition-state-theory]
+      - id: physical-chemistry/chemical-kinetics/unimolecular-reactions
+        title: "Unimolecular reactions"
+        summary: "How isolated molecules gain the energy to react by collisions, the Lindemann-Hinshelwood mechanism and the fall-off of the rate constant at low pressure."
+        prerequisites: [physical-chemistry/chemical-kinetics/steady-state-approximation]
+      - id: physical-chemistry/chemical-kinetics/chain-reactions
+        title: "Chain reactions"
+        summary: "Initiation, propagation, branching and termination by radicals, the rate law of hydrogen and bromine, and the origin of explosion limits."
+        prerequisites: [physical-chemistry/chemical-kinetics/steady-state-approximation]
+      - id: physical-chemistry/chemical-kinetics/diffusion-controlled-reactions
+        title: "Diffusion-controlled reactions"
+        summary: "The upper limit to the rate of reactions in solution set by the encounter of reactants, and the Smoluchowski rate constant."
+        prerequisites: [physical-chemistry/chemical-kinetics/elementary-reactions-and-mechanisms]
+      - id: physical-chemistry/chemical-kinetics/oscillating-reactions
+        title: "Oscillating reactions"
+        summary: "Autocatalysis and feedback in reactions far from equilibrium, the Lotka-Volterra and Brusselator models and the Belousov-Zhabotinsky reaction."
+        prerequisites: [physical-chemistry/chemical-kinetics/steady-state-approximation]
+      - id: physical-chemistry/chemical-kinetics/catalysis
+        title: "Catalysis"
+        summary: "How a catalyst opens a path with a lower barrier without changing the equilibrium, with catalytic cycles, turnover and acid-base catalysis."
+        prerequisites: [physical-chemistry/chemical-kinetics/transition-state-theory]
+
+  - id: physical-chemistry/electrochemistry
+    title: "Electrochemistry"
+    pages:
+      - id: physical-chemistry/electrochemistry/galvanic-cells
+        title: "Galvanic cells"
+        summary: "How separating the two halves of a redox reaction makes electrons flow through a circuit, with electrodes, salt bridge and cell notation."
+        prerequisites: [general-chemistry/chemical-reactions/redox-reactions]
+      - id: physical-chemistry/electrochemistry/standard-electrode-potentials
+        title: "Standard electrode potentials"
+        summary: "Half-cell potentials measured against the standard hydrogen electrode, and how they predict cell voltages and the direction of redox reactions."
+        prerequisites: [physical-chemistry/electrochemistry/galvanic-cells]
+      - id: physical-chemistry/electrochemistry/nernst-equation
+        title: "Nernst equation"
+        summary: "The dependence of a cell voltage on composition and temperature, and its link with Gibbs energies and equilibrium constants."
+        prerequisites: [physical-chemistry/electrochemistry/standard-electrode-potentials, general-chemistry/thermochemistry/gibbs-energy-of-reaction, general-chemistry/equilibrium-acids-and-bases/reaction-quotient-and-equilibrium-composition]
+      - id: physical-chemistry/electrochemistry/electrolysis
+        title: "Electrolysis and Faraday's laws"
+        summary: "Driving a reaction with an external voltage, competing electrode reactions, and the proportionality between charge and amount of product."
+        prerequisites: [physical-chemistry/electrochemistry/standard-electrode-potentials, general-chemistry/chemical-reactions/stoichiometry]
+      - id: physical-chemistry/electrochemistry/ionic-conductivity
+        title: "Conductivity of electrolyte solutions"
+        summary: "Molar conductivity, ionic mobilities and Kohlrausch's law, and what conductivity tells about weak electrolytes and ion transport."
+        prerequisites: [general-chemistry/chemical-reactions/electrolytes-in-solution]
+      - id: physical-chemistry/electrochemistry/activity-and-ionic-strength
+        title: "Activity and ionic strength"
+        summary: "Effective concentrations that keep equilibrium expressions exact in real solutions, activity coefficients and the ionic strength."
+        prerequisites: [general-chemistry/chemical-reactions/electrolytes-in-solution, thermodynamics/open-and-chemical-systems/solutions]
+      - id: physical-chemistry/electrochemistry/debye-huckel-theory
+        title: "Debye-Hückel theory"
+        summary: "The ionic atmosphere around each ion in a dilute electrolyte and the limiting law for activity coefficients that follows from it."
+        prerequisites: [physical-chemistry/electrochemistry/activity-and-ionic-strength]
+      - id: physical-chemistry/electrochemistry/electrical-double-layer
+        title: "Electrical double layer"
+        summary: "The layers of charge at the interface between an electrode or particle and a solution, in the Helmholtz, Gouy-Chapman and Stern models."
+        prerequisites: [physical-chemistry/electrochemistry/debye-huckel-theory]
+      - id: physical-chemistry/electrochemistry/electrode-kinetics
+        title: "Electrode kinetics and overpotential"
+        summary: "The current through an electrode as a function of overpotential, exchange current density, and the Butler-Volmer and Tafel equations."
+        prerequisites: [physical-chemistry/electrochemistry/nernst-equation, physical-chemistry/chemical-kinetics/transition-state-theory]
+      - id: physical-chemistry/electrochemistry/batteries
+        title: "Batteries"
+        summary: "How primary and rechargeable cells store energy, with lead-acid and lithium-ion chemistry, capacity, specific energy and causes of ageing."
+        prerequisites: [physical-chemistry/electrochemistry/nernst-equation]
+      - id: physical-chemistry/electrochemistry/fuel-cells
+        title: "Fuel cells"
+        summary: "Cells fed continuously with fuel and oxidant, the hydrogen-oxygen cell, its ideal efficiency and the losses at real currents."
+        prerequisites: [physical-chemistry/electrochemistry/electrode-kinetics]
+      - id: physical-chemistry/electrochemistry/corrosion
+        title: "Corrosion"
+        summary: "Metal loss as a short-circuited galvanic cell, the rusting of iron, passivation, and protection by coatings and sacrificial anodes."
+        prerequisites: [physical-chemistry/electrochemistry/nernst-equation]
+
+  - id: physical-chemistry/mixtures-and-interfaces
+    title: "Mixtures and interfaces"
+    pages:
+      - id: physical-chemistry/mixtures-and-interfaces/liquid-vapour-diagrams-and-distillation
+        title: "Liquid-vapour diagrams and distillation"
+        summary: "Pressure- and temperature-composition diagrams of binary mixtures, the lever rule, fractional distillation and azeotropes."
+        prerequisites: [thermodynamics/open-and-chemical-systems/solutions, thermodynamics/thermodynamic-phase-transitions/gibbs-phase-rule]
+      - id: physical-chemistry/mixtures-and-interfaces/solid-liquid-phase-diagrams
+        title: "Solid-liquid phase diagrams"
+        summary: "Eutectics, solid solutions and compound formation in binary systems, read from temperature-composition diagrams and cooling curves."
+        prerequisites: [physical-chemistry/mixtures-and-interfaces/liquid-vapour-diagrams-and-distillation]
+      - id: physical-chemistry/mixtures-and-interfaces/regular-solutions
+        title: "Regular solutions"
+        summary: "A mean-field model of non-ideal mixtures with an enthalpy of mixing, which predicts activity coefficients and separation into two phases."
+        prerequisites: [thermodynamics/open-and-chemical-systems/solutions, thermodynamics/open-and-chemical-systems/entropy-of-mixing]
+      - id: physical-chemistry/mixtures-and-interfaces/adsorption-isotherms
+        title: "Adsorption isotherms"
+        summary: "Physical and chemical adsorption on solid surfaces, the Langmuir isotherm derived from kinetics, and the BET model for surface areas."
+        prerequisites: [physical-chemistry/chemical-kinetics/rate-laws-and-reaction-order, general-chemistry/chemical-bonding/intermolecular-forces]
+      - id: physical-chemistry/mixtures-and-interfaces/heterogeneous-catalysis
+        title: "Heterogeneous catalysis"
+        summary: "Reactions on solid surfaces, the Langmuir-Hinshelwood and Eley-Rideal mechanisms, and the volcano-shaped dependence on binding strength."
+        prerequisites: [physical-chemistry/mixtures-and-interfaces/adsorption-isotherms, physical-chemistry/chemical-kinetics/catalysis]
+      - id: physical-chemistry/mixtures-and-interfaces/surfactants-and-micelles
+        title: "Surfactants and micelles"
+        summary: "Molecules with a polar and a nonpolar end, their adsorption at interfaces, the critical micelle concentration and how detergents work."
+        prerequisites: [general-chemistry/chemical-bonding/intermolecular-forces, general-chemistry/chemical-bonding/hydrogen-bonding]
+
+  - id: physical-chemistry/photochemistry
+    title: "Photochemistry"
+    pages:
+      - id: physical-chemistry/photochemistry/photochemical-laws-and-quantum-yield
+        title: "Photochemical laws and quantum yield"
+        summary: "Only absorbed light can cause a photochemical change, one photon excites one molecule, and the quantum yield counts what follows."
+        prerequisites: [physical-chemistry/chemical-kinetics/rate-of-reaction]
+      - id: physical-chemistry/photochemistry/fluorescence-and-phosphorescence
+        title: "Fluorescence and phosphorescence"
+        summary: "The fates of an excited molecule in a Jablonski diagram, with internal conversion, intersystem crossing, lifetimes and the Stokes shift."
+        prerequisites: [physical-chemistry/photochemistry/photochemical-laws-and-quantum-yield, general-chemistry/atoms-and-amounts/valence-electrons-and-electron-configurations]
+      - id: physical-chemistry/photochemistry/excited-state-quenching
+        title: "Excited-state quenching"
+        summary: "How collisions shorten the lifetime of excited molecules, the Stern-Volmer equation, and static against dynamic quenching."
+        prerequisites: [physical-chemistry/photochemistry/fluorescence-and-phosphorescence, physical-chemistry/chemical-kinetics/integrated-rate-laws]
+      - id: physical-chemistry/photochemistry/resonance-energy-transfer
+        title: "Resonance energy transfer"
+        summary: "Transfer of excitation between a donor and an acceptor without a photon, Förster's inverse sixth-power law, and its use as a molecular ruler."
+        prerequisites: [physical-chemistry/photochemistry/fluorescence-and-phosphorescence]
+      - id: physical-chemistry/photochemistry/marcus-theory
+        title: "Marcus theory of electron transfer"
+        summary: "The rate of electron transfer from the reorganisation energy and the driving force, and the inverted region."
+        prerequisites: [physical-chemistry/chemical-kinetics/transition-state-theory, general-chemistry/chemical-reactions/redox-reactions]
+
+  - id: physical-chemistry/quantum-chemistry
+    title: "Quantum chemistry"
+    pages:
+      - id: physical-chemistry/quantum-chemistry/huckel-method
+        title: "Hückel method"
+        summary: "A simple molecular orbital model of conjugated pi systems as a matrix eigenvalue problem, applied to ethene, butadiene and benzene."
+        prerequisites: [general-chemistry/chemical-bonding/valence-bond-theory-and-hybridisation, atomic-molecular-optical-physics/molecules/lcao-and-chemical-bonding, algebra/linear-algebra/eigenvalues-and-eigenvectors]
+      - id: physical-chemistry/quantum-chemistry/molecular-symmetry-in-chemistry
+        title: "Molecular symmetry in chemistry"
+        summary: "Finding the point group of a molecule, and using character tables to combine orbitals and to classify vibrations as infrared or Raman active."
+        prerequisites: [general-chemistry/chemical-bonding/vsepr-theory, algebra/group-theory/point-groups-and-space-groups, algebra/group-theory/character-theory]
+      - id: physical-chemistry/quantum-chemistry/roothaan-equations-and-basis-sets
+        title: "Roothaan equations and basis sets"
+        summary: "The Hartree-Fock method for molecules written as a matrix problem in a finite basis, with Slater and Gaussian functions."
+        prerequisites: [physical-chemistry/quantum-chemistry/huckel-method, atomic-molecular-optical-physics/many-electron-atoms/hartree-fock-method]
+      - id: physical-chemistry/quantum-chemistry/electron-correlation-methods
+        title: "Electron correlation methods"
+        summary: "What a single determinant misses, and the configuration interaction, perturbation and coupled-cluster methods that recover it."
+        prerequisites: [physical-chemistry/quantum-chemistry/roothaan-equations-and-basis-sets]
+      - id: physical-chemistry/quantum-chemistry/potential-energy-surfaces
+        title: "Potential energy surfaces and reaction coordinates"
+        summary: "Minima, saddle points and reaction paths on the energy surface of the nuclei, and their link with structures and activation barriers."
+        prerequisites: [physical-chemistry/chemical-kinetics/arrhenius-equation, atomic-molecular-optical-physics/molecules/born-oppenheimer-approximation]
+      - id: physical-chemistry/quantum-chemistry/equilibrium-constants-from-partition-functions
+        title: "Equilibrium constants from partition functions"
+        summary: "How translational, rotational, vibrational and electronic partition functions of the molecules give the equilibrium constant of a gas reaction."
+        prerequisites: [general-chemistry/thermochemistry/gibbs-energy-of-reaction, statistical-mechanics/canonical-and-grand-canonical-ensembles/partition-function]

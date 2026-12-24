@@ -71,7 +71,7 @@ $$
 \dd I = -n\sigma\, I\,\dd x \quad\Longrightarrow\quad I(x) = I_0\,e^{-n\sigma x}, \qquad \mu = n\sigma .
 $$
 
-This is the same reasoning that gives the [mean free path](../../thermodynamics/kinetic-theory-of-gases/mean-free-path-of-gas-molecules.md) $1/(n\sigma)$ of gas molecules, and the same mathematics as the *radioactive decay law*, with depth playing the role of time. Because the different processes are independent, their cross sections add:
+This is the same reasoning that gives the [mean free path](../../thermodynamics/kinetic-theory-of-gases/mean-free-path-of-gas-molecules.md) $1/(n\sigma)$ of gas molecules, and the same mathematics as the [radioactive decay law](../decays/radioactive-decay-law.md), with depth playing the role of time. Because the different processes are independent, their cross sections add:
 
 $$
 \sigma = \sigma_\text{pe} + \sigma_\text{C} + \sigma_\text{pair} + \sigma_\text{coh},
@@ -119,4 +119,4 @@ At $100\unit{keV}$, the picture changes. Lead has $\mu/\rho = 5.55\unit{cm^2/g}$
 
 ## Connections
 
-The page builds on the idea of a cross section and the exponential law shared with the decay law and the mean free path. The attenuated energy is what [dosimetry](../../medical-physics/medical-physics/radiation-dosimetry.md) follows into kerma and absorbed dose. Later pages use it: *radiation protection* relies on half-value layers for shielding, *X-ray imaging and CT* builds images from differences in $\mu$ between tissues, and *Compton scattering* and *pair production* treat each process in detail. Charged particles behave differently, losing energy continuously, as described by *stopping power*.
+The page builds on the idea of a cross section and the exponential law shared with the decay law and the mean free path. The attenuated energy is what [dosimetry](../../medical-physics/medical-physics/radiation-dosimetry.md) follows into kerma and absorbed dose. Later pages use it: [radiation protection](../../medical-physics/medical-physics/radiation-protection.md) relies on half-value layers for shielding, *X-ray imaging and CT* builds images from differences in $\mu$ between tissues, and *Compton scattering* and *pair production* treat each process in detail. Charged particles behave differently, losing energy continuously, as described by *stopping power*.

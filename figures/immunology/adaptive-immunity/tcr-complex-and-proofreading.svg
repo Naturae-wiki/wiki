@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 430" width="680" height="430" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724" stroke-linejoin="round">
+<text x="12" y="20" font-weight="bold" font-size="13">The contact between two cells</text>
+<rect x="12" y="128" width="340" height="9" rx="0" fill="#d3e0ea" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="16" y="48" fill="#2F5D7C">T cell, inside</text>
+<rect x="12" y="330" width="340" height="9" rx="0" fill="#eadfc8" stroke="#B07A2A" stroke-width="1.5"/>
+<text x="16" y="356" fill="#B07A2A">dendritic cell, inside</text>
+<path d="M162 142V112" fill="none" stroke="#2F5D7C" stroke-width="3"/>
+<rect x="150" y="144" width="24" height="34" rx="5" fill="#d3e0ea" stroke="#2F5D7C" stroke-width="1.8"/>
+<text x="162" y="166" text-anchor="middle">Cα</text>
+<rect x="150" y="180" width="24" height="34" rx="5" fill="#d3e0ea" stroke="#2F5D7C" stroke-width="1.8"/>
+<text x="162" y="202" text-anchor="middle">Vα</text>
+<path d="M190 142V112" fill="none" stroke="#2F5D7C" stroke-width="3"/>
+<rect x="178" y="144" width="24" height="34" rx="5" fill="#d3e0ea" stroke="#2F5D7C" stroke-width="1.8"/>
+<text x="190" y="166" text-anchor="middle">Cβ</text>
+<rect x="178" y="180" width="24" height="34" rx="5" fill="#d3e0ea" stroke="#2F5D7C" stroke-width="1.8"/>
+<text x="190" y="202" text-anchor="middle">Vβ</text>
+<path d="M108 146V86" fill="none" stroke="#5B7F3A" stroke-width="3"/>
+<circle cx="108" cy="154" r="8" fill="#dfe8d3" stroke="#5B7F3A" stroke-width="1.8"/>
+<circle cx="108" cy="96" r="4" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1"/>
+<path d="M126 146V86" fill="none" stroke="#5B7F3A" stroke-width="3"/>
+<circle cx="126" cy="154" r="8" fill="#dfe8d3" stroke="#5B7F3A" stroke-width="1.8"/>
+<circle cx="126" cy="96" r="4" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1"/>
+<path d="M222 146V86" fill="none" stroke="#5B7F3A" stroke-width="3"/>
+<circle cx="222" cy="154" r="8" fill="#dfe8d3" stroke="#5B7F3A" stroke-width="1.8"/>
+<circle cx="222" cy="96" r="4" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1"/>
+<path d="M240 146V86" fill="none" stroke="#5B7F3A" stroke-width="3"/>
+<circle cx="240" cy="154" r="8" fill="#dfe8d3" stroke="#5B7F3A" stroke-width="1.8"/>
+<circle cx="240" cy="96" r="4" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1"/>
+<path d="M164 138V52" fill="none" stroke="#2b2724" stroke-width="2.5"/>
+<circle cx="164" cy="58" r="4" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1"/>
+<circle cx="164" cy="74" r="4" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1"/>
+<circle cx="164" cy="90" r="4" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1"/>
+<path d="M188 138V52" fill="none" stroke="#2b2724" stroke-width="2.5"/>
+<circle cx="188" cy="58" r="4" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1"/>
+<circle cx="188" cy="74" r="4" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1"/>
+<circle cx="188" cy="90" r="4" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1"/>
+<text x="117" y="182" text-anchor="middle" fill="#5B7F3A">CD3</text>
+<text x="231" y="182" text-anchor="middle" fill="#5B7F3A">CD3</text>
+<text x="200" y="48">ζ ζ</text>
+<text x="200" y="78" fill="#8C3B2E">red dots: ITAMs</text>
+<path d="M164 232q2 14 24 14t24 -14" fill="none" stroke="#B07A2A" stroke-width="3" transform="translate(-12 0)"/>
+<rect x="154" y="246" width="44" height="66" rx="5" fill="#eadfc8" stroke="#B07A2A" stroke-width="1.8"/>
+<path d="M176 312V346" fill="none" stroke="#B07A2A" stroke-width="3"/>
+<path d="M164 230h24" fill="none" stroke="#8C3B2E" stroke-width="5"/>
+<text x="176" y="284" text-anchor="middle">MHC</text>
+<text x="146" y="234" text-anchor="end" fill="#8C3B2E">peptide</text>
+<path d="M60 112V240q0 34 40 34h50" fill="none" stroke="#2F5D7C" stroke-width="4"/>
+<text x="52" y="218" text-anchor="end" fill="#2F5D7C">CD4</text>
+<text x="52" y="233" text-anchor="end" fill="#2F5D7C">or CD8</text>
+<path d="M300 112V216" fill="none" stroke="#2F5D7C" stroke-width="4"/>
+<path d="M292 216h16" fill="none" stroke="#2F5D7C" stroke-width="5"/>
+<path d="M300 346V228" fill="none" stroke="#B07A2A" stroke-width="4"/>
+<path d="M292 226h16" fill="none" stroke="#B07A2A" stroke-width="5"/>
+<text x="310" y="176" fill="#2F5D7C">CD28</text>
+<text x="310" y="290" fill="#B07A2A">CD80</text>
+<text x="310" y="305" fill="#B07A2A">CD86</text>
+<text x="176" y="388" text-anchor="middle">signal 1: what is it?</text>
+<text x="300" y="388" text-anchor="middle">signal 2:</text>
+<text x="300" y="403" text-anchor="middle">danger?</text>
+<text x="388" y="20" font-weight="bold" font-size="13">Chance of completing N steps</text>
+<path d="M424 60V330H664" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M419 330h5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="416" y="334" text-anchor="end">0</text>
+<path d="M419 195h5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="416" y="199" text-anchor="end">0.5</text>
+<path d="M419 60h5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="416" y="64" text-anchor="end">1</text>
+<path d="M424 330v5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="424" y="349" text-anchor="middle">0.1</text>
+<path d="M504 330v5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="504" y="349" text-anchor="middle">1</text>
+<path d="M584 330v5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="584" y="349" text-anchor="middle">10</text>
+<path d="M664 330v5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="664" y="349" text-anchor="middle">100</text>
+<text x="544" y="370" text-anchor="middle">mean binding time, seconds</text>
+<text x="544" y="386" text-anchor="middle">(each step takes 1 s on average)</text>
+<path d="M424 305L428 303L432 300L436 297L440 293L444 289L448 285L452 281L456 276L460 271L464 265L468 259L472 253L476 247L480 240L484 233L488 226L492 218L496 210L500 203L504 195L508 187L512 180L516 172L520 164L524 157L528 150L532 143L536 137L540 131L544 125L548 119L552 114L556 109L560 105L564 101L568 97L572 93L576 90L580 87L584 85L588 82L592 80L596 78L600 76L604 74L608 73L612 72L616 70L620 69L624 68L628 67L632 67L636 66L640 65L644 65L648 64L652 64L656 63L660 63L664 63" fill="none" stroke="#B07A2A" stroke-width="2.2" stroke-dasharray="3 3"/>
+<path d="M424 330L428 330L432 330L436 329L440 329L444 329L448 329L452 328L456 328L460 327L464 326L468 325L472 324L476 322L480 320L484 317L488 314L492 311L496 307L500 302L504 296L508 290L512 283L516 276L520 268L524 259L528 250L532 241L536 231L540 221L544 212L548 202L552 192L556 183L560 174L564 165L568 156L572 148L576 141L580 134L584 127L588 121L592 115L596 110L600 105L604 101L608 97L612 93L616 90L620 87L624 84L628 82L632 79L636 77L640 76L644 74L648 72L652 71L656 70L660 69L664 68" fill="none" stroke="#2F5D7C" stroke-width="2.2"/>
+<path d="M424 330L428 330L432 330L436 330L440 330L444 330L448 330L452 330L456 330L460 330L464 330L468 330L472 330L476 330L480 330L484 330L488 330L492 330L496 330L500 330L504 330L508 330L512 329L516 329L520 328L524 327L528 325L532 323L536 321L540 317L544 313L548 307L552 301L556 294L560 286L564 277L568 268L572 258L576 248L580 237L584 226L588 215L592 204L596 194L600 184L604 174L608 164L612 156L616 147L620 139L624 132L628 126L632 119L636 114L640 108L644 104L648 99L652 95L656 92L660 89L664 86" fill="none" stroke="#8C3B2E" stroke-width="2.2" stroke-dasharray="8 4"/>
+<circle cx="424" cy="330" r="4" fill="white" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="504" cy="296" r="4" fill="white" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="584" cy="127" r="4" fill="white" stroke="#2F5D7C" stroke-width="2"/>
+<text x="488" y="166" text-anchor="end" fill="#B07A2A">N = 1</text>
+<text x="507" y="266" text-anchor="end" fill="#2F5D7C">N = 3</text>
+<text x="604" y="250" fill="#8C3B2E">N = 10</text>
+</svg>

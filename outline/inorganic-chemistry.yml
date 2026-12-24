@@ -1,0 +1,170 @@
+area: inorganic-chemistry
+title: "Inorganic chemistry"
+sections:
+  - id: inorganic-chemistry/main-group-elements
+    title: "Main-group elements"
+    pages:
+      - id: inorganic-chemistry/main-group-elements/chemistry-of-hydrogen
+        title: "Chemistry of hydrogen"
+        summary: "The position of hydrogen in the periodic table, its isotopes, the ionic, covalent and metallic hydrides, and its production and uses."
+        prerequisites: [general-chemistry/chemical-reactions/redox-reactions, general-chemistry/chemical-bonding/covalent-bonding-and-lewis-structures]
+      - id: inorganic-chemistry/main-group-elements/alkali-metals
+        title: "Alkali metals"
+        summary: "The group 1 elements, their low ionisation energies and strong reducing power, reactions with water and oxygen, flame colours and main compounds."
+        prerequisites: [general-chemistry/chemical-reactions/redox-reactions, general-chemistry/chemical-bonding/ionic-bonding]
+      - id: inorganic-chemistry/main-group-elements/alkaline-earth-metals
+        title: "Alkaline earth metals"
+        summary: "The group 2 elements, their dications, trends in solubility and thermal stability of their salts, and the special behaviour of beryllium."
+        prerequisites: [inorganic-chemistry/main-group-elements/alkali-metals]
+      - id: inorganic-chemistry/main-group-elements/boron-group
+        title: "Boron group"
+        summary: "Electron-deficient boron compounds and three-centre bonds, the amphoteric chemistry of aluminium, and the inert-pair effect down group 13."
+        prerequisites: [general-chemistry/equilibrium-acids-and-bases/lewis-acids-and-bases, general-chemistry/atoms-and-amounts/periodic-trends]
+      - id: inorganic-chemistry/main-group-elements/carbon-group
+        title: "Carbon group"
+        summary: "From nonmetallic carbon to metallic lead, catenation, oxides and halides of group 14, and the growing stability of the oxidation state +2."
+        prerequisites: [general-chemistry/chemical-reactions/redox-reactions, general-chemistry/chemical-bonding/covalent-bonding-and-lewis-structures]
+      - id: inorganic-chemistry/main-group-elements/nitrogen-group
+        title: "Nitrogen group"
+        summary: "The inertness of dinitrogen, the oxidation states of nitrogen and phosphorus, their oxides and oxoacids, and trends down group 15."
+        prerequisites: [general-chemistry/chemical-reactions/redox-reactions, general-chemistry/chemical-bonding/formal-charge-and-resonance]
+      - id: inorganic-chemistry/main-group-elements/oxygen-group
+        title: "Oxygen group"
+        summary: "Dioxygen, ozone and peroxides, acidic and basic oxides, and the chemistry of sulfur, its oxides and oxoacids."
+        prerequisites: [general-chemistry/chemical-reactions/redox-reactions, general-chemistry/chemical-bonding/formal-charge-and-resonance]
+      - id: inorganic-chemistry/main-group-elements/halogens
+        title: "Halogens"
+        summary: "The group 17 elements as oxidising agents, halide ions and hydrogen halides, oxoacids and disproportionation in water."
+        prerequisites: [general-chemistry/chemical-reactions/redox-reactions, general-chemistry/equilibrium-acids-and-bases/acid-strength-and-molecular-structure]
+      - id: inorganic-chemistry/main-group-elements/noble-gases
+        title: "Noble gases"
+        summary: "Why closed shells make the group 18 elements unreactive, the compounds of xenon, and the sources and uses of the gases."
+        prerequisites: [general-chemistry/chemical-bonding/vsepr-theory, general-chemistry/atoms-and-amounts/periodic-trends]
+
+  - id: inorganic-chemistry/solid-state-chemistry
+    title: "Solid-state chemistry"
+    pages:
+      - id: inorganic-chemistry/solid-state-chemistry/lattice-energy-and-born-haber-cycle
+        title: "Lattice energy and the Born-Haber cycle"
+        summary: "The energy of an ionic crystal from the Madelung sum and short-range repulsion, compared with the value from a thermochemical cycle."
+        prerequisites: [general-chemistry/chemical-bonding/ionic-bonding, general-chemistry/thermochemistry/hess-law-and-enthalpies-of-formation]
+      - id: inorganic-chemistry/solid-state-chemistry/ionic-crystal-structures
+        title: "Ionic crystal structures"
+        summary: "The rock salt, caesium chloride, zinc blende and fluorite structures, coordination numbers, and the radius-ratio rule with its limits."
+        prerequisites: [general-chemistry/chemical-bonding/ionic-bonding, condensed-matter-physics/crystal-structure/crystal-lattices]
+      - id: inorganic-chemistry/solid-state-chemistry/allotropes-of-carbon
+        title: "Allotropes of carbon"
+        summary: "Diamond, graphite, fullerenes, nanotubes and graphene, whose different bonding gives very different properties."
+        prerequisites: [general-chemistry/chemical-bonding/valence-bond-theory-and-hybridisation, inorganic-chemistry/main-group-elements/carbon-group]
+      - id: inorganic-chemistry/solid-state-chemistry/silicates-and-glass
+        title: "Silicates and glass"
+        summary: "Silicon-oxygen tetrahedra joined into chains, sheets and frameworks, and the disordered network of glass with its modifiers."
+        prerequisites: [inorganic-chemistry/main-group-elements/carbon-group]
+      - id: inorganic-chemistry/solid-state-chemistry/zeolites-and-metal-organic-frameworks
+        title: "Zeolites and metal-organic frameworks"
+        summary: "Crystalline solids with pores of molecular size, how they are built, and their use in ion exchange, separation, storage and catalysis."
+        prerequisites: [inorganic-chemistry/solid-state-chemistry/silicates-and-glass, physical-chemistry/mixtures-and-interfaces/adsorption-isotherms]
+      - id: inorganic-chemistry/solid-state-chemistry/extraction-of-metals
+        title: "Extraction of metals and Ellingham diagrams"
+        summary: "Which reducing agent can free a metal from its oxide at a given temperature, read from Gibbs energies, with iron and aluminium as examples."
+        prerequisites: [general-chemistry/thermochemistry/gibbs-energy-of-reaction, physical-chemistry/electrochemistry/electrolysis]
+
+  - id: inorganic-chemistry/coordination-chemistry
+    title: "Coordination chemistry"
+    pages:
+      - id: inorganic-chemistry/coordination-chemistry/coordination-compounds
+        title: "Coordination compounds"
+        summary: "Metal ions surrounded by ligands, coordination number and geometry, denticity, and how to name complexes and count their charges."
+        prerequisites: [general-chemistry/equilibrium-acids-and-bases/lewis-acids-and-bases, general-chemistry/chemical-reactions/oxidation-numbers]
+      - id: inorganic-chemistry/coordination-chemistry/isomerism-in-complexes
+        title: "Isomerism in complexes"
+        summary: "Structural, geometrical and optical isomers of square planar and octahedral complexes, and how Werner used them to prove their geometry."
+        prerequisites: [inorganic-chemistry/coordination-chemistry/coordination-compounds]
+      - id: inorganic-chemistry/coordination-chemistry/crystal-field-theory
+        title: "Crystal field theory"
+        summary: "How ligands split the d orbitals of a metal ion, high-spin and low-spin configurations, and the crystal field stabilisation energy."
+        prerequisites: [inorganic-chemistry/coordination-chemistry/coordination-compounds, general-chemistry/atoms-and-amounts/valence-electrons-and-electron-configurations]
+      - id: inorganic-chemistry/coordination-chemistry/ligand-field-theory
+        title: "Ligand field theory"
+        summary: "Molecular orbitals of octahedral complexes, sigma donors, pi donors and pi acceptors, and the origin of the spectrochemical series."
+        prerequisites: [inorganic-chemistry/coordination-chemistry/crystal-field-theory, general-chemistry/chemical-bonding/molecular-orbitals-of-diatomic-molecules]
+      - id: inorganic-chemistry/coordination-chemistry/colour-of-complexes
+        title: "Colour and electronic spectra of complexes"
+        summary: "The d-d and charge-transfer transitions that colour complexes, their selection rules and intensities, and the splitting read from a spectrum."
+        prerequisites: [inorganic-chemistry/coordination-chemistry/crystal-field-theory, analytical-chemistry/spectroscopic-analysis/beer-lambert-law]
+      - id: inorganic-chemistry/coordination-chemistry/magnetism-of-complexes
+        title: "Magnetism of complexes"
+        summary: "Spin-only magnetic moments, counting unpaired electrons from measured susceptibilities, orbital contributions and spin crossover."
+        prerequisites: [inorganic-chemistry/coordination-chemistry/crystal-field-theory]
+      - id: inorganic-chemistry/coordination-chemistry/jahn-teller-effect
+        title: "Jahn-Teller effect"
+        summary: "Why complexes with degenerate electron configurations distort, with copper(II) as the main example."
+        prerequisites: [inorganic-chemistry/coordination-chemistry/crystal-field-theory]
+      - id: inorganic-chemistry/coordination-chemistry/stability-of-complexes
+        title: "Stability constants and the chelate effect"
+        summary: "Stepwise and overall formation constants, the Irving-Williams series, and the entropy gain that makes chelates more stable."
+        prerequisites: [inorganic-chemistry/coordination-chemistry/coordination-compounds, general-chemistry/equilibrium-acids-and-bases/reaction-quotient-and-equilibrium-composition, general-chemistry/thermochemistry/gibbs-energy-of-reaction]
+      - id: inorganic-chemistry/coordination-chemistry/hard-and-soft-acids-and-bases
+        title: "Hard and soft acids and bases"
+        summary: "Small, weakly polarisable ions prefer partners like themselves, a rule that explains the stability of complexes and the forms of ores."
+        prerequisites: [general-chemistry/equilibrium-acids-and-bases/lewis-acids-and-bases, inorganic-chemistry/coordination-chemistry/coordination-compounds]
+      - id: inorganic-chemistry/coordination-chemistry/ligand-substitution-reactions
+        title: "Ligand substitution reactions"
+        summary: "Associative and dissociative mechanisms, labile and inert complexes, and the trans effect in square planar complexes."
+        prerequisites: [inorganic-chemistry/coordination-chemistry/crystal-field-theory, physical-chemistry/chemical-kinetics/elementary-reactions-and-mechanisms]
+
+  - id: inorganic-chemistry/transition-metals-and-organometallics
+    title: "Transition metals and organometallic chemistry"
+    pages:
+      - id: inorganic-chemistry/transition-metals-and-organometallics/transition-metals
+        title: "Transition metals"
+        summary: "The d-block elements, their variable oxidation states, trends across the series, and typical compounds of iron, copper, chromium and manganese."
+        prerequisites: [general-chemistry/chemical-reactions/redox-reactions, general-chemistry/atoms-and-amounts/valence-electrons-and-electron-configurations]
+      - id: inorganic-chemistry/transition-metals-and-organometallics/lanthanides-and-actinides
+        title: "Lanthanides and actinides"
+        summary: "The f-block elements, the lanthanide contraction and its effects, the separation of rare earths and the oxidation states of the actinides."
+        prerequisites: [inorganic-chemistry/transition-metals-and-organometallics/transition-metals]
+      - id: inorganic-chemistry/transition-metals-and-organometallics/latimer-frost-and-pourbaix-diagrams
+        title: "Latimer, Frost and Pourbaix diagrams"
+        summary: "Three ways to summarise the redox chemistry of an element, showing which oxidation states disproportionate and what is stable at each pH."
+        prerequisites: [physical-chemistry/electrochemistry/nernst-equation, inorganic-chemistry/transition-metals-and-organometallics/transition-metals]
+      - id: inorganic-chemistry/transition-metals-and-organometallics/eighteen-electron-rule
+        title: "Eighteen-electron rule"
+        summary: "Counting valence electrons in organometallic compounds by the ionic and covalent methods, why eighteen is favoured and when it fails."
+        prerequisites: [inorganic-chemistry/coordination-chemistry/ligand-field-theory]
+      - id: inorganic-chemistry/transition-metals-and-organometallics/metal-carbonyls
+        title: "Metal carbonyls"
+        summary: "Bonding of carbon monoxide to metals by sigma donation and pi back-donation, seen in the C-O stretching frequency, and polynuclear carbonyls."
+        prerequisites: [inorganic-chemistry/transition-metals-and-organometallics/eighteen-electron-rule]
+      - id: inorganic-chemistry/transition-metals-and-organometallics/metallocenes
+        title: "Metallocenes"
+        summary: "Ferrocene and related sandwich compounds, their structure, bonding, electron counts and redox behaviour."
+        prerequisites: [inorganic-chemistry/transition-metals-and-organometallics/eighteen-electron-rule]
+      - id: inorganic-chemistry/transition-metals-and-organometallics/organometallic-reactions
+        title: "Reactions of organometallic complexes"
+        summary: "Oxidative addition, reductive elimination, migratory insertion and beta-hydride elimination, the steps of most catalytic cycles."
+        prerequisites: [inorganic-chemistry/transition-metals-and-organometallics/eighteen-electron-rule]
+      - id: inorganic-chemistry/transition-metals-and-organometallics/organometallic-catalysis
+        title: "Homogeneous catalysis by metal complexes"
+        summary: "Catalytic cycles for alkene hydrogenation, hydroformylation and olefin metathesis, built from the elementary organometallic steps."
+        prerequisites: [inorganic-chemistry/transition-metals-and-organometallics/organometallic-reactions, physical-chemistry/chemical-kinetics/catalysis]
+      - id: inorganic-chemistry/transition-metals-and-organometallics/metals-in-biology
+        title: "Metals in biology"
+        summary: "Why cells use iron, copper, zinc and other metals, with oxygen transport by haem, electron-transfer proteins and zinc enzymes as examples."
+        prerequisites: [inorganic-chemistry/coordination-chemistry/crystal-field-theory, inorganic-chemistry/coordination-chemistry/stability-of-complexes]
+
+  - id: inorganic-chemistry/industrial-inorganic-chemistry
+    title: "Industrial inorganic chemistry"
+    pages:
+      - id: inorganic-chemistry/industrial-inorganic-chemistry/ammonia-synthesis
+        title: "Ammonia synthesis"
+        summary: "The Haber-Bosch process as a compromise between equilibrium and rate, with its iron catalyst, its energy use and its role in agriculture."
+        prerequisites: [general-chemistry/equilibrium-acids-and-bases/le-chateliers-principle, physical-chemistry/mixtures-and-interfaces/heterogeneous-catalysis]
+      - id: inorganic-chemistry/industrial-inorganic-chemistry/sulfuric-acid-and-the-contact-process
+        title: "Sulfuric acid and the contact process"
+        summary: "The catalytic oxidation of sulfur dioxide as an equilibrium problem, its staged converters, and the properties and uses of the acid."
+        prerequisites: [general-chemistry/equilibrium-acids-and-bases/le-chateliers-principle, inorganic-chemistry/main-group-elements/oxygen-group, physical-chemistry/mixtures-and-interfaces/heterogeneous-catalysis]
+      - id: inorganic-chemistry/industrial-inorganic-chemistry/chlor-alkali-process
+        title: "Chlor-alkali process"
+        summary: "The electrolysis of brine into chlorine, hydrogen and sodium hydroxide, why chlorine forms instead of oxygen, and the membrane cell."
+        prerequisites: [physical-chemistry/electrochemistry/electrolysis, inorganic-chemistry/main-group-elements/halogens]

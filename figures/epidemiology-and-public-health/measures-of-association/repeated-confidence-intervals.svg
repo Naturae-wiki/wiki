@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 452" width="680" height="452" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724" stroke-linejoin="round">
+<text x="20" y="24" font-weight="bold" font-size="13">Twenty studies of one population: estimate and 95 % confidence interval</text>
+<path d="M90 58V404" fill="none" stroke="#2b2724" stroke-width="0.5" stroke-dasharray="3 3"/>
+<text x="90" y="420" text-anchor="middle">0.5</text>
+<path d="M189 58V404" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="189" y="420" text-anchor="middle">1</text>
+<text x="289" y="420" text-anchor="middle">2</text>
+<path d="M421 58V404" fill="none" stroke="#2b2724" stroke-width="0.5" stroke-dasharray="3 3"/>
+<text x="421" y="420" text-anchor="middle">5</text>
+<path d="M520 58V404" fill="none" stroke="#2b2724" stroke-width="0.5" stroke-dasharray="3 3"/>
+<text x="520" y="420" text-anchor="middle">10</text>
+<path d="M289 58V404" fill="none" stroke="#5B7F3A" stroke-width="2.5"/>
+<text x="289" y="50" text-anchor="middle" fill="#5B7F3A" font-weight="bold">true value 2</text>
+<text x="183" y="50" text-anchor="end">no association</text>
+<text x="305" y="440" text-anchor="middle">risk ratio (logarithmic scale)</text>
+<text x="60" y="74" text-anchor="end">1</text>
+<path d="M185 70H344M185 66V74M344 66V74" fill="none" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="265" cy="70" r="4" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="60" y="91" text-anchor="end">2</text>
+<path d="M234 87H388M234 83V91M388 83V91" fill="none" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="311" cy="87" r="4" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="60" y="108" text-anchor="end">3</text>
+<path d="M296 104H535M296 100V108M535 100V108" fill="none" stroke="#8C3B2E" stroke-width="3"/>
+<rect x="411" y="99" width="10" height="10" fill="white" stroke="#8C3B2E" stroke-width="2.5"/>
+<text x="560" y="108" fill="#8C3B2E" font-weight="bold">misses 2</text>
+<text x="60" y="125" text-anchor="end">4</text>
+<path d="M213 121H365M213 117V125M365 117V125" fill="none" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="289" cy="121" r="4" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="60" y="142" text-anchor="end">5</text>
+<path d="M184 138H369M184 134V142M369 134V142" fill="none" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="276" cy="138" r="4" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="60" y="159" text-anchor="end">6</text>
+<path d="M232 155H393M232 151V159M393 151V159" fill="none" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="313" cy="155" r="4" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="60" y="176" text-anchor="end">7</text>
+<path d="M153 172H309M153 168V176M309 168V176" fill="none" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="231" cy="172" r="4" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="60" y="193" text-anchor="end">8</text>
+<path d="M172 189H323M172 185V193M323 185V193" fill="none" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="248" cy="189" r="4" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="60" y="210" text-anchor="end">9</text>
+<path d="M234 206H388M234 202V210M388 202V210" fill="none" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="311" cy="206" r="4" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="60" y="227" text-anchor="end">10</text>
+<path d="M244 223H417M244 219V227M417 219V227" fill="none" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="330" cy="223" r="4" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="60" y="244" text-anchor="end">11</text>
+<path d="M160 240H305M160 236V244M305 236V244" fill="none" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="233" cy="240" r="4" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="60" y="261" text-anchor="end">12</text>
+<path d="M180 257H346M180 253V261M346 253V261" fill="none" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="263" cy="257" r="4" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="60" y="278" text-anchor="end">13</text>
+<path d="M171 274H299M171 270V278M299 270V278" fill="none" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="235" cy="274" r="4" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="60" y="295" text-anchor="end">14</text>
+<path d="M166 291H329M166 287V295M329 287V295" fill="none" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="248" cy="291" r="4" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="60" y="312" text-anchor="end">15</text>
+<path d="M101 308H251M101 304V312M251 304V312" fill="none" stroke="#8C3B2E" stroke-width="3"/>
+<rect x="171" y="303" width="10" height="10" fill="white" stroke="#8C3B2E" stroke-width="2.5"/>
+<text x="560" y="312" fill="#8C3B2E" font-weight="bold">misses 2</text>
+<text x="60" y="329" text-anchor="end">16</text>
+<path d="M172 325H319M172 321V329M319 321V329" fill="none" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="245" cy="325" r="4" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="60" y="346" text-anchor="end">17</text>
+<path d="M240 342H406M240 338V346M406 338V346" fill="none" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="323" cy="342" r="4" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="60" y="363" text-anchor="end">18</text>
+<path d="M198 359H339M198 355V363M339 355V363" fill="none" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="269" cy="359" r="4" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="60" y="380" text-anchor="end">19</text>
+<path d="M235 376H402M235 372V380M402 372V380" fill="none" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="319" cy="376" r="4" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="60" y="397" text-anchor="end">20</text>
+<path d="M166 393H306M166 389V397M306 389V397" fill="none" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="236" cy="393" r="4" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+</svg>

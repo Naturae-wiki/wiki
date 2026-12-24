@@ -1,0 +1,198 @@
+area: general-chemistry
+title: "General chemistry"
+sections:
+  - id: general-chemistry/atoms-and-amounts
+    title: "Atoms, elements and amounts of substance"
+    pages:
+      - id: general-chemistry/atoms-and-amounts/atoms-elements-and-isotopes
+        title: "Atoms, elements and isotopes"
+        summary: "What an atom is made of, how the proton number defines an element, and how isotopes and ions of the same element differ."
+        prerequisites: []
+      - id: general-chemistry/atoms-and-amounts/relative-atomic-mass
+        title: "Relative atomic mass"
+        summary: "The unified atomic mass unit, isotopic abundances, and why the tabulated atomic mass of an element is an average over its natural isotopes."
+        prerequisites: [general-chemistry/atoms-and-amounts/atoms-elements-and-isotopes]
+      - id: general-chemistry/atoms-and-amounts/amount-of-substance-and-the-mole
+        title: "Amount of substance and the mole"
+        summary: "The mole as a fixed number of entities, the Avogadro constant and molar mass, which link weighed masses to numbers of atoms and molecules."
+        prerequisites: [general-chemistry/atoms-and-amounts/relative-atomic-mass]
+      - id: general-chemistry/atoms-and-amounts/chemical-formulas-and-nomenclature
+        title: "Chemical formulas and nomenclature"
+        summary: "How formulas encode composition, and the systematic names of ionic compounds, molecular compounds, acids and common polyatomic ions."
+        prerequisites: [general-chemistry/atoms-and-amounts/atoms-elements-and-isotopes]
+      - id: general-chemistry/atoms-and-amounts/empirical-and-molecular-formulas
+        title: "Empirical and molecular formulas"
+        summary: "From mass percentages or combustion data to the simplest ratio of atoms, and from the molar mass to the true molecular formula."
+        prerequisites: [general-chemistry/atoms-and-amounts/amount-of-substance-and-the-mole, general-chemistry/atoms-and-amounts/chemical-formulas-and-nomenclature]
+      - id: general-chemistry/atoms-and-amounts/valence-electrons-and-electron-configurations
+        title: "Valence electrons and electron configurations"
+        summary: "How to write the ground-state configuration of atoms and ions, tell core from valence electrons, and read both from the position in the periodic table."
+        prerequisites: [general-chemistry/atoms-and-amounts/atoms-elements-and-isotopes]
+      - id: general-chemistry/atoms-and-amounts/periodic-trends
+        title: "Periodic trends"
+        summary: "How atomic and ionic radii, ionisation energies and electron affinities vary across periods and down groups, explained by effective nuclear charge and shell number."
+        prerequisites: [general-chemistry/atoms-and-amounts/valence-electrons-and-electron-configurations]
+      - id: general-chemistry/atoms-and-amounts/electronegativity
+        title: "Electronegativity"
+        summary: "The tendency of a bonded atom to attract electrons, measured on the Pauling, Mulliken and Allred-Rochow scales, and the polarity of bonds that follows from it."
+        prerequisites: [general-chemistry/atoms-and-amounts/periodic-trends]
+
+  - id: general-chemistry/chemical-reactions
+    title: "Chemical reactions"
+    pages:
+      - id: general-chemistry/chemical-reactions/chemical-equations
+        title: "Chemical equations and balancing"
+        summary: "A chemical equation as a statement of the conservation of atoms and charge, and how to balance it by inspection or as a linear system."
+        prerequisites: [general-chemistry/atoms-and-amounts/chemical-formulas-and-nomenclature]
+      - id: general-chemistry/chemical-reactions/stoichiometry
+        title: "Stoichiometry and limiting reactants"
+        summary: "Mole ratios from a balanced equation, the limiting reactant, and theoretical and percentage yields."
+        prerequisites: [general-chemistry/chemical-reactions/chemical-equations, general-chemistry/atoms-and-amounts/amount-of-substance-and-the-mole]
+      - id: general-chemistry/chemical-reactions/concentration-and-dilution
+        title: "Concentration and dilution"
+        summary: "Molar concentration, molality, mass and mole fractions, how to convert between them and how to calculate dilutions."
+        prerequisites: [general-chemistry/atoms-and-amounts/amount-of-substance-and-the-mole]
+      - id: general-chemistry/chemical-reactions/gas-stoichiometry
+        title: "Gas mixtures and gas stoichiometry"
+        summary: "Molar volume, Dalton's law of partial pressures and mole fractions, and reaction calculations in which reactants or products are gases."
+        prerequisites: [general-chemistry/chemical-reactions/stoichiometry, thermodynamics/temperature-and-heat/ideal-gas-law]
+      - id: general-chemistry/chemical-reactions/electrolytes-in-solution
+        title: "Electrolytes in solution"
+        summary: "Why some solutes give ions in water, the difference between strong and weak electrolytes, ion hydration and electrical conduction by solutions."
+        prerequisites: [general-chemistry/chemical-reactions/concentration-and-dilution]
+      - id: general-chemistry/chemical-reactions/precipitation-reactions
+        title: "Precipitation reactions and net ionic equations"
+        summary: "Reactions between ions that form an insoluble solid, the general solubility trends, and the net ionic equation that shows what really changes."
+        prerequisites: [general-chemistry/chemical-reactions/electrolytes-in-solution, general-chemistry/chemical-reactions/chemical-equations]
+      - id: general-chemistry/chemical-reactions/oxidation-numbers
+        title: "Oxidation numbers"
+        summary: "A bookkeeping of electrons that assigns bonding electrons to the more electronegative atom, with its rules, its use in recognising redox reactions and its limits."
+        prerequisites: [general-chemistry/atoms-and-amounts/electronegativity, general-chemistry/atoms-and-amounts/chemical-formulas-and-nomenclature]
+      - id: general-chemistry/chemical-reactions/redox-reactions
+        title: "Oxidation-reduction reactions"
+        summary: "Reactions as transfers of electrons, oxidising and reducing agents, and balancing by half-reactions in acidic and basic solution."
+        prerequisites: [general-chemistry/chemical-reactions/oxidation-numbers, general-chemistry/chemical-reactions/chemical-equations, general-chemistry/chemical-reactions/electrolytes-in-solution]
+
+  - id: general-chemistry/chemical-bonding
+    title: "Chemical bonding and molecular structure"
+    pages:
+      - id: general-chemistry/chemical-bonding/ionic-bonding
+        title: "Ionic bonding"
+        summary: "The bond between ions of opposite charge, why it leads to extended crystals instead of molecules, and the properties of ionic compounds."
+        prerequisites: [general-chemistry/atoms-and-amounts/periodic-trends]
+      - id: general-chemistry/chemical-bonding/covalent-bonding-and-lewis-structures
+        title: "Covalent bonding and Lewis structures"
+        summary: "Shared electron pairs, the octet rule and its exceptions, and a step-by-step method for drawing Lewis structures."
+        prerequisites: [general-chemistry/atoms-and-amounts/electronegativity]
+      - id: general-chemistry/chemical-bonding/formal-charge-and-resonance
+        title: "Formal charge and resonance"
+        summary: "How formal charges rank alternative Lewis structures, and how several structures together describe delocalised electrons."
+        prerequisites: [general-chemistry/chemical-bonding/covalent-bonding-and-lewis-structures]
+      - id: general-chemistry/chemical-bonding/vsepr-theory
+        title: "VSEPR theory and molecular shape"
+        summary: "Predicting the shapes of molecules from the repulsion between electron pairs around a central atom, including the effect of lone pairs."
+        prerequisites: [general-chemistry/chemical-bonding/covalent-bonding-and-lewis-structures]
+      - id: general-chemistry/chemical-bonding/valence-bond-theory-and-hybridisation
+        title: "Valence bond theory and hybridisation"
+        summary: "Bonds as overlaps of atomic orbitals, sigma and pi bonds, and the sp, sp2 and sp3 hybrid orbitals that describe the geometry of simple molecules."
+        prerequisites: [general-chemistry/chemical-bonding/vsepr-theory]
+      - id: general-chemistry/chemical-bonding/molecular-polarity
+        title: "Molecular polarity"
+        summary: "How bond dipoles add as vectors to give the dipole moment of a molecule, and why symmetric molecules with polar bonds can be nonpolar."
+        prerequisites: [general-chemistry/chemical-bonding/vsepr-theory]
+      - id: general-chemistry/chemical-bonding/molecular-orbitals-of-diatomic-molecules
+        title: "Molecular orbitals of diatomic molecules"
+        summary: "Orbital energy diagrams for the diatomic molecules of the second period, bond order, and the paramagnetism of oxygen."
+        prerequisites: [general-chemistry/chemical-bonding/covalent-bonding-and-lewis-structures, atomic-molecular-optical-physics/molecules/lcao-and-chemical-bonding]
+      - id: general-chemistry/chemical-bonding/metallic-bonding
+        title: "Metallic bonding"
+        summary: "Delocalised valence electrons holding positive ion cores together, and how this explains conduction, ductility and trends in melting points."
+        prerequisites: [general-chemistry/atoms-and-amounts/periodic-trends]
+      - id: general-chemistry/chemical-bonding/intermolecular-forces
+        title: "Intermolecular forces"
+        summary: "Dipole-dipole, induction and dispersion interactions between molecules, their dependence on distance, and their effect on boiling points."
+        prerequisites: [general-chemistry/chemical-bonding/molecular-polarity]
+      - id: general-chemistry/chemical-bonding/hydrogen-bonding
+        title: "Hydrogen bonding"
+        summary: "The directional attraction between a hydrogen atom bound to an electronegative atom and a lone pair, and its consequences for water, ice and biomolecules."
+        prerequisites: [general-chemistry/chemical-bonding/intermolecular-forces]
+
+  - id: general-chemistry/thermochemistry
+    title: "Thermochemistry"
+    pages:
+      - id: general-chemistry/thermochemistry/reaction-enthalpy
+        title: "Reaction enthalpy"
+        summary: "The heat exchanged by a reaction at constant pressure, exothermic and endothermic reactions, standard states and thermochemical equations."
+        prerequisites: [general-chemistry/chemical-reactions/chemical-equations, thermodynamics/thermodynamic-potentials/enthalpy]
+      - id: general-chemistry/thermochemistry/hess-law-and-enthalpies-of-formation
+        title: "Hess's law and enthalpies of formation"
+        summary: "Enthalpy as a state function lets reaction enthalpies be added like equations, and tabulated from standard enthalpies of formation."
+        prerequisites: [general-chemistry/thermochemistry/reaction-enthalpy]
+      - id: general-chemistry/thermochemistry/bond-enthalpies
+        title: "Bond enthalpies"
+        summary: "The energy needed to break a bond in a gas-phase molecule, its relation to bond length and order, and estimates of reaction enthalpies from average values."
+        prerequisites: [general-chemistry/thermochemistry/hess-law-and-enthalpies-of-formation, general-chemistry/chemical-bonding/covalent-bonding-and-lewis-structures]
+      - id: general-chemistry/thermochemistry/reaction-calorimetry
+        title: "Reaction calorimetry"
+        summary: "Measuring the heat of a reaction with constant-pressure and bomb calorimeters, and the correction from internal energy to enthalpy."
+        prerequisites: [general-chemistry/thermochemistry/reaction-enthalpy, thermodynamics/temperature-and-heat/calorimetry]
+      - id: general-chemistry/thermochemistry/kirchhoffs-law-of-thermochemistry
+        title: "Kirchhoff's law of thermochemistry"
+        summary: "How a reaction enthalpy changes with temperature through the difference in heat capacity between products and reactants."
+        prerequisites: [general-chemistry/thermochemistry/hess-law-and-enthalpies-of-formation, thermodynamics/temperature-and-heat/heat-capacity]
+      - id: general-chemistry/thermochemistry/gibbs-energy-of-reaction
+        title: "Gibbs energy of reaction"
+        summary: "Standard molar entropies, the balance of enthalpy and entropy that decides the direction of a reaction, and standard Gibbs energies of formation."
+        prerequisites: [general-chemistry/thermochemistry/hess-law-and-enthalpies-of-formation, thermodynamics/thermodynamic-potentials/gibbs-free-energy]
+
+  - id: general-chemistry/equilibrium-acids-and-bases
+    title: "Chemical equilibrium, acids and bases"
+    pages:
+      - id: general-chemistry/equilibrium-acids-and-bases/reaction-quotient-and-equilibrium-composition
+        title: "Reaction quotient and equilibrium composition"
+        summary: "Comparing the reaction quotient with the equilibrium constant to find the direction of a reaction, and solving for the composition at equilibrium."
+        prerequisites: [general-chemistry/chemical-reactions/stoichiometry, thermodynamics/open-and-chemical-systems/chemical-equilibrium]
+      - id: general-chemistry/equilibrium-acids-and-bases/le-chateliers-principle
+        title: "Le Chatelier's principle"
+        summary: "How an equilibrium shifts when concentration, pressure or temperature changes, derived from the reaction quotient, and the cases where the verbal rule misleads."
+        prerequisites: [general-chemistry/equilibrium-acids-and-bases/reaction-quotient-and-equilibrium-composition]
+      - id: general-chemistry/equilibrium-acids-and-bases/bronsted-lowry-acids-and-bases
+        title: "Brønsted-Lowry acids and bases"
+        summary: "Acids as proton donors and bases as proton acceptors, conjugate pairs, amphiprotic species and the levelling effect of the solvent."
+        prerequisites: [general-chemistry/chemical-reactions/electrolytes-in-solution, general-chemistry/chemical-reactions/chemical-equations]
+      - id: general-chemistry/equilibrium-acids-and-bases/ph-and-autoionisation-of-water
+        title: "pH and the autoionisation of water"
+        summary: "The ion product of water and its temperature dependence, the definition of pH, and the pH of strong acids and bases."
+        prerequisites: [general-chemistry/equilibrium-acids-and-bases/bronsted-lowry-acids-and-bases, general-chemistry/equilibrium-acids-and-bases/reaction-quotient-and-equilibrium-composition]
+      - id: general-chemistry/equilibrium-acids-and-bases/weak-acids-and-bases
+        title: "Weak acids and bases"
+        summary: "Acid and base dissociation constants, the degree of dissociation, and the pH of solutions of weak acids and bases with the usual approximations."
+        prerequisites: [general-chemistry/equilibrium-acids-and-bases/ph-and-autoionisation-of-water]
+      - id: general-chemistry/equilibrium-acids-and-bases/polyprotic-acids
+        title: "Polyprotic acids"
+        summary: "Acids that lose protons in steps, their successive constants, and how the fraction of each species depends on pH."
+        prerequisites: [general-chemistry/equilibrium-acids-and-bases/weak-acids-and-bases]
+      - id: general-chemistry/equilibrium-acids-and-bases/acid-base-properties-of-salts
+        title: "Acid-base properties of salts"
+        summary: "Why solutions of salts can be acidic, neutral or basic, from the constants of the conjugate acids and bases of their ions."
+        prerequisites: [general-chemistry/equilibrium-acids-and-bases/weak-acids-and-bases]
+      - id: general-chemistry/equilibrium-acids-and-bases/buffer-solutions
+        title: "Buffer solutions"
+        summary: "Mixtures of a weak acid and its conjugate base that resist changes of pH, the Henderson-Hasselbalch equation and buffer capacity."
+        prerequisites: [general-chemistry/equilibrium-acids-and-bases/weak-acids-and-bases]
+      - id: general-chemistry/equilibrium-acids-and-bases/acid-base-titrations
+        title: "Acid-base titrations"
+        summary: "How pH changes as a base is added to an acid, the equivalence and half-equivalence points, and how to choose an indicator."
+        prerequisites: [general-chemistry/equilibrium-acids-and-bases/buffer-solutions, general-chemistry/chemical-reactions/stoichiometry]
+      - id: general-chemistry/equilibrium-acids-and-bases/acid-strength-and-molecular-structure
+        title: "Acid strength and molecular structure"
+        summary: "How bond strength, electronegativity, charge and delocalisation of the conjugate base set the strength of binary acids and oxoacids."
+        prerequisites: [general-chemistry/equilibrium-acids-and-bases/weak-acids-and-bases, general-chemistry/chemical-bonding/formal-charge-and-resonance]
+      - id: general-chemistry/equilibrium-acids-and-bases/lewis-acids-and-bases
+        title: "Lewis acids and bases"
+        summary: "Acids as electron-pair acceptors and bases as electron-pair donors, a definition that covers adducts, metal ions and reactions without protons."
+        prerequisites: [general-chemistry/equilibrium-acids-and-bases/bronsted-lowry-acids-and-bases, general-chemistry/chemical-bonding/covalent-bonding-and-lewis-structures]
+      - id: general-chemistry/equilibrium-acids-and-bases/solubility-equilibria
+        title: "Solubility equilibria"
+        summary: "The solubility product, the common-ion effect, the influence of pH and complex formation, and selective precipitation."
+        prerequisites: [general-chemistry/chemical-reactions/precipitation-reactions, general-chemistry/equilibrium-acids-and-bases/reaction-quotient-and-equilibrium-composition]

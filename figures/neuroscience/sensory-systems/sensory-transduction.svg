@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 390" width="680" height="390" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724" stroke-linejoin="round" stroke-linecap="round">
+<text x="208" y="18" text-anchor="middle" fill="#2b2724" font-weight="bold">One lasting touch, two receptors</text>
+<text x="40" y="44" text-anchor="start" fill="#2b2724">stimulus</text>
+<path d="M40 78H64V54H304V78H376" fill="none" stroke="#2b2724" stroke-width="2"/>
+<text x="94" y="106" text-anchor="start" fill="#2F5D7C">slowly adapting: receptor potential</text>
+<polyline points="40,180 42,180 45,180 47,180 50,180 52,180 54,180 57,180 59,180 62,180 64,180 64,116 66,117 69,118 71,119 74,120 76,121 78,122 81,123 83,123 86,124 88,125 90,126 93,127 95,127 98,128 100,129 102,129 105,130 107,130 110,131 112,132 114,132 117,133 119,133 122,134 124,134 126,135 129,135 131,135 134,136 136,136 138,137 141,137 143,137 146,138 148,138 150,138 153,139 155,139 158,139 160,140 162,140 165,140 167,140 170,141 172,141 174,141 177,141 179,142 182,142 184,142 186,142 189,142 191,143 194,143 196,143 198,143 201,143 203,143 206,144 208,144 210,144 213,144 215,144 218,144 220,144 222,144 225,145 227,145 230,145 232,145 234,145 237,145 239,145 242,145 244,145 246,145 249,146 251,146 254,146 256,146 258,146 261,146 263,146 266,146 268,146 270,146 273,146 275,146 278,146 280,146 282,146 285,147 287,147 290,147 292,147 294,147 297,147 299,147 302,147 304,147 304,180 306,180 309,180 311,180 314,180 316,180 318,180 321,180 323,180 326,180 328,180 330,180 333,180 335,180 338,180 340,180 342,180 345,180 347,180 350,180 352,180 354,180 357,180 359,180 362,180 364,180 366,180 369,180 371,180 374,180 376,180" fill="none" stroke="#2F5D7C" stroke-width="2"/>
+<path d="M40 156H376" stroke="#2b2724" stroke-dasharray="2 4"/>
+<path d="M70 210v-18M77 210v-18M85 210v-18M93 210v-18M102 210v-18M111 210v-18M121 210v-18M131 210v-18M142 210v-18M153 210v-18M165 210v-18M178 210v-18M191 210v-18M205 210v-18M219 210v-18M234 210v-18M249 210v-18M265 210v-18M281 210v-18M298 210v-18" stroke="#2F5D7C" stroke-width="2"/>
+<path d="M40 210H376" stroke="#2F5D7C"/>
+<text x="378" y="206" text-anchor="start" fill="#2F5D7C" font-size="11">spikes</text>
+<text x="94" y="236" text-anchor="start" fill="#8C3B2E">rapidly adapting: receptor potential</text>
+<polyline points="40,310 42,310 45,310 47,310 50,310 52,310 54,310 57,310 59,310 62,310 64,310 64,246 66,256 69,264 71,271 74,277 76,282 78,286 81,290 83,293 86,296 88,298 90,300 93,301 95,303 98,304 100,305 102,306 105,306 107,307 110,307 112,308 114,308 117,308 119,309 122,309 124,309 126,309 129,309 131,309 134,309 136,310 138,310 141,310 143,310 146,310 148,310 150,310 153,310 155,310 158,310 160,310 162,310 165,310 167,310 170,310 172,310 174,310 177,310 179,310 182,310 184,310 186,310 189,310 191,310 194,310 196,310 198,310 201,310 203,310 206,310 208,310 210,310 213,310 215,310 218,310 220,310 222,310 225,310 227,310 230,310 232,310 234,310 237,310 239,310 242,310 244,310 246,310 249,310 251,310 254,310 256,310 258,310 261,310 263,310 266,310 268,310 270,310 273,310 275,310 278,310 280,310 282,310 285,310 287,310 290,310 292,310 294,310 297,310 299,310 302,310 304,310 304,246 306,256 309,264 311,271 314,277 316,282 318,286 321,290 323,293 326,296 328,298 330,300 333,301 335,303 338,304 340,305 342,306 345,306 347,307 350,307 352,308 354,308 357,308 359,309 362,309 364,309 366,309 369,309 371,309 374,309 376,310" fill="none" stroke="#8C3B2E" stroke-width="2"/>
+<path d="M40 286H376" stroke="#2b2724" stroke-dasharray="2 4"/>
+<path d="M73 340v-18M313 340v-18" stroke="#8C3B2E" stroke-width="2"/>
+<path d="M40 340H376" stroke="#8C3B2E"/>
+<text x="378" y="336" text-anchor="start" fill="#8C3B2E" font-size="11">spikes</text>
+<text x="378" y="160" text-anchor="start" fill="#2b2724" font-size="11">threshold</text>
+<text x="378" y="290" text-anchor="start" fill="#2b2724" font-size="11">threshold</text>
+<path d="M40 356H100M40 352v8M100 352v8" stroke="#2b2724"/>
+<text x="108" y="360" text-anchor="start" fill="#2b2724">50 ms</text>
+<text x="570" y="18" text-anchor="middle" fill="#2b2724" font-weight="bold">Intensity becomes rate</text>
+<text x="445" y="60" text-anchor="start" fill="#2b2724">spikes per second</text>
+<path d="M495 75V310H665" fill="none" stroke="#2b2724"/>
+<path d="M495 310h-5" stroke="#2b2724"/>
+<text x="487" y="314" text-anchor="end" fill="#2b2724" font-size="11">0</text>
+<path d="M495 220h-5" stroke="#2b2724"/>
+<text x="487" y="224" text-anchor="end" fill="#2b2724" font-size="11">100</text>
+<path d="M495 130h-5" stroke="#2b2724"/>
+<text x="487" y="134" text-anchor="end" fill="#2b2724" font-size="11">200</text>
+<path d="M495 310v5" stroke="#2b2724"/>
+<text x="495" y="328" text-anchor="middle" fill="#2b2724" font-size="11">0</text>
+<path d="M551 310v5" stroke="#2b2724"/>
+<text x="551" y="328" text-anchor="middle" fill="#2b2724" font-size="11">20</text>
+<path d="M607 310v5" stroke="#2b2724"/>
+<text x="607" y="328" text-anchor="middle" fill="#2b2724" font-size="11">40</text>
+<path d="M663 310v5" stroke="#2b2724"/>
+<text x="663" y="328" text-anchor="middle" fill="#2b2724" font-size="11">60</text>
+<text x="575" y="348" text-anchor="middle" fill="#2b2724">steady receptor</text>
+<text x="575" y="364" text-anchor="middle" fill="#2b2724">potential (mV)</text>
+<polyline points="495,310 537,310 537,298 537,295 538,290 538,285 540,279 543,270 545,262 551,249 559,232 571,211 582,192 593,174 607,152 621,132 635,113 649,95 663,78" fill="none" stroke="#5B7F3A" stroke-width="2.5"/>
+<path d="M537 310V170" stroke="#2b2724" stroke-dasharray="2 4"/>
+<text x="537" y="162" text-anchor="middle" fill="#2b2724" font-size="11">threshold</text>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 540" width="680" height="540" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L8 4 L0 8 Z" fill="#2b2724"/></marker></defs>
+<rect width="680" height="540" fill="#fff"/>
+<text x="20" y="20" text-anchor="start" fill="#2b2724" font-weight="bold">42 L of water in a model adult (widths to scale)</text>
+<rect x="20" y="32" width="427" height="150" fill="#dbe6ec" stroke="#2F5D7C" stroke-width="1.4"/>
+<rect x="447" y="32" width="160" height="150" fill="#f3ead9" stroke="#B07A2A" stroke-width="1.4"/>
+<rect x="607" y="32" width="53" height="150" fill="#f1dcd7" stroke="#8C3B2E" stroke-width="1.4"/>
+<text x="233" y="54" text-anchor="middle" fill="#2F5D7C" font-weight="bold">Inside cells: 28 L</text>
+<text x="527" y="54" text-anchor="middle" fill="#B07A2A" font-weight="bold">Interstitial: 10.5 L</text>
+<text x="633" y="54" text-anchor="middle" fill="#8C3B2E" font-weight="bold">Plasma</text>
+<text x="633" y="70" text-anchor="middle" fill="#8C3B2E" font-weight="bold">3.5 L</text>
+<text x="233" y="98" text-anchor="middle" fill="#2b2724">K⁺ about 140 mmol/L</text>
+<text x="233" y="116" text-anchor="middle" fill="#2b2724">Na⁺ about 12 mmol/L</text>
+<text x="233" y="134" text-anchor="middle" fill="#2b2724">phosphates, proteins</text>
+<text x="527" y="98" text-anchor="middle" fill="#2b2724">Na⁺ about 145</text>
+<text x="527" y="116" text-anchor="middle" fill="#2b2724">K⁺ about 4</text>
+<text x="527" y="134" text-anchor="middle" fill="#2b2724">Cl⁻, HCO₃⁻</text>
+<text x="633" y="98" text-anchor="middle" fill="#2b2724">ions as</text>
+<text x="633" y="116" text-anchor="middle" fill="#2b2724">at left,</text>
+<text x="633" y="134" text-anchor="middle" fill="#2b2724">protein</text>
+<text x="233" y="170" text-anchor="middle" fill="#2b2724">290 mOsm/L</text>
+<text x="527" y="170" text-anchor="middle" fill="#2b2724">290 mOsm/L</text>
+<text x="453" y="199" text-anchor="end" fill="#2b2724">cell membrane: water crosses, ions hardly ↑</text>
+<text x="613" y="199" text-anchor="end" fill="#2b2724">wall: all but proteins ↑</text>
+<text x="20" y="230" text-anchor="start" fill="#2b2724" font-weight="bold">Gain or lose 3 L (dashed: before)</text>
+<text x="20" y="247" text-anchor="start" fill="#2b2724">Width of a box = volume, height = osmolarity (scale starts at 200 mOsm/L)</text>
+<rect x="24" y="319" width="168" height="51" fill="#dbe6ec" stroke="#2F5D7C" stroke-width="1.4"/>
+<rect x="192" y="319" width="84" height="51" fill="#f3ead9" stroke="#B07A2A" stroke-width="1.4"/>
+<rect x="35" y="305" width="235" height="65" fill="none" stroke="#2b2724" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="20" y="278" text-anchor="start" fill="#2b2724" font-weight="bold">Gain of pure water</text>
+<text x="114" y="332" text-anchor="middle" fill="#2F5D7C">cells 30 L</text>
+<text x="198" y="332" text-anchor="start" fill="#B07A2A">out 15 L</text>
+<text x="106" y="358" text-anchor="middle" fill="#2b2724">271 mOsm/L</text>
+<path d="M206 348H174" stroke="#2b2724" stroke-width="2" marker-end="url(#a)"/>
+<rect x="375" y="305" width="157" height="65" fill="#dbe6ec" stroke="#2F5D7C" stroke-width="1.4"/>
+<rect x="532" y="305" width="95" height="65" fill="#f3ead9" stroke="#B07A2A" stroke-width="1.4"/>
+<rect x="375" y="305" width="235" height="65" fill="none" stroke="#2b2724" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="360" y="278" text-anchor="start" fill="#2b2724" font-weight="bold">Gain of isotonic salt water</text>
+<text x="454" y="332" text-anchor="middle" fill="#2F5D7C">cells 28 L</text>
+<text x="538" y="332" text-anchor="start" fill="#B07A2A">out 17 L</text>
+<text x="446" y="358" text-anchor="middle" fill="#2b2724">290 mOsm/L</text>
+<rect x="46" y="419" width="146" height="81" fill="#dbe6ec" stroke="#2F5D7C" stroke-width="1.4"/>
+<rect x="192" y="419" width="73" height="81" fill="#f3ead9" stroke="#B07A2A" stroke-width="1.4"/>
+<rect x="35" y="435" width="235" height="65" fill="none" stroke="#2b2724" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="20" y="408" text-anchor="start" fill="#2b2724" font-weight="bold">Loss of pure water</text>
+<text x="114" y="462" text-anchor="middle" fill="#2F5D7C">cells 26 L</text>
+<text x="198" y="462" text-anchor="start" fill="#B07A2A">out 13 L</text>
+<text x="106" y="488" text-anchor="middle" fill="#2b2724">312 mOsm/L</text>
+<path d="M178 478H210" stroke="#2b2724" stroke-width="2" marker-end="url(#a)"/>
+<rect x="375" y="435" width="157" height="65" fill="#dbe6ec" stroke="#2F5D7C" stroke-width="1.4"/>
+<rect x="532" y="435" width="62" height="65" fill="#f3ead9" stroke="#B07A2A" stroke-width="1.4"/>
+<rect x="375" y="435" width="235" height="65" fill="none" stroke="#2b2724" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="360" y="408" text-anchor="start" fill="#2b2724" font-weight="bold">Loss of isotonic salt water</text>
+<text x="454" y="462" text-anchor="middle" fill="#2F5D7C">cells 28 L</text>
+<text x="538" y="462" text-anchor="start" fill="#B07A2A">out 11 L</text>
+<text x="446" y="488" text-anchor="middle" fill="#2b2724">290 mOsm/L</text>
+<text x="20" y="528" text-anchor="start" fill="#2b2724">Arrow: water crosses the cell membrane. With isotonic changes none crosses.</text>
+</svg>
