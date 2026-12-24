@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 370" width="660" height="370" font-family="sans-serif">
+<path d="M70 310 L70 54 L326 54 L582 310" fill="none" stroke="#8a837c" stroke-width="1.5"/>
+<path d="M70 182 L198 54 L454 182" fill="none" stroke="#2F5D7C" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M134 118 L326 118" fill="none" stroke="#B07A2A" stroke-width="1.5"/>
+<path d="M70 310 L70.2 297.4 L70.8 285.3 L71.9 273.5 L73.3 262.2 L75.2 251.3 L77.4 240.9 L80 230.9 L83 221.3 L86.4 212.1 L90.1 203.3 L94.2 195 L98.7 187.1 L103.4 179.7 L108.6 172.6 L114 166 L119.8 159.8 L125.8 154.1 L132.2 148.7 L138.9 143.8 L145.9 139.3 L153.1 135.3 L160.6 131.7 L168.4 128.5 L176.5 125.7 L184.8 123.3 L193.4 121.4 L202.2 119.9 L211.2 118.9 L220.5 118.2 L230 118 L239.7 118.2 L249.6 118.9 L259.7 119.9 L270 121.4 L280.5 123.3 L291.2 125.7 L302 128.5 L313 131.7 L324.2 135.3 L335.5 139.3 L346.9 143.8 L358.5 148.7 L370.2 154.1 L382.1 159.8 L394 166 L406.1 172.6 L418.2 179.7 L430.4 187.1 L442.8 195 L455.2 203.3 L467.7 212.1 L480.2 221.3 L492.8 230.9 L505.5 240.9 L518.1 251.3 L530.9 262.2 L543.6 273.5 L556.4 285.3 L569.2 297.4 L582 310" fill="none" stroke="#2b2724" stroke-width="3"/>
+<circle cx="70" cy="310" r="4.5" fill="#8a837c" stroke="#8a837c" stroke-width="1.5"/>
+<circle cx="70" cy="54" r="4.5" fill="#8a837c" stroke="#8a837c" stroke-width="1.5"/>
+<circle cx="326" cy="54" r="4.5" fill="#8a837c" stroke="#8a837c" stroke-width="1.5"/>
+<circle cx="582" cy="310" r="4.5" fill="#8a837c" stroke="#8a837c" stroke-width="1.5"/>
+<circle cx="70" cy="182" r="4.5" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="198" cy="54" r="4.5" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="454" cy="182" r="4.5" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="134" cy="118" r="4.5" fill="#B07A2A" stroke="#B07A2A" stroke-width="1.5"/>
+<circle cx="326" cy="118" r="4.5" fill="#B07A2A" stroke="#B07A2A" stroke-width="1.5"/>
+<circle cx="230" cy="118" r="6" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<text x="70" y="336.9" font-size="14" fill="#2b2724" text-anchor="middle">p₀ (0, 0)</text>
+<text x="70" y="38.9" font-size="14" fill="#2b2724" text-anchor="middle">p₁ (0, 4)</text>
+<text x="326" y="38.9" font-size="14" fill="#2b2724" text-anchor="middle">p₂ (4, 4)</text>
+<text x="582" y="336.9" font-size="14" fill="#2b2724" text-anchor="middle">p₃ (8, 0)</text>
+<text x="230" y="148.9" font-size="14" fill="#8C3B2E" text-anchor="middle">B(1/2) = (2.5, 3)</text>
+</svg>

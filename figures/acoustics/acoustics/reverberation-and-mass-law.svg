@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" width="680" height="330" font-family="DejaVu Sans, Verdana, sans-serif" font-size="13" fill="#2b2724">
+<path d="M62.0 44V268H322.0M408.0 44V268H663" fill="none" stroke="#2b2724"/>
+<text x="8" y="20" text-anchor="start" fill="#2b2724">(a) Decay after the source stops</text>
+<path d="M62 268v4" stroke="#2b2724"/><text x="62" y="287" text-anchor="middle" fill="#2b2724">0</text>
+<path d="M114 268v4" stroke="#2b2724"/><text x="114" y="287" text-anchor="middle" fill="#2b2724">1</text>
+<path d="M166 268v4" stroke="#2b2724"/><text x="166" y="287" text-anchor="middle" fill="#2b2724">2</text>
+<path d="M218 268v4" stroke="#2b2724"/><text x="218" y="287" text-anchor="middle" fill="#2b2724">3</text>
+<path d="M270 268v4" stroke="#2b2724"/><text x="270" y="287" text-anchor="middle" fill="#2b2724">4</text>
+<path d="M322 268v4" stroke="#2b2724"/><text x="322" y="287" text-anchor="middle" fill="#2b2724">5</text>
+<path d="M62.0 44.0h-4" stroke="#2b2724"/><text x="55" y="48" text-anchor="end" fill="#2b2724">0</text>
+<path d="M62.0 103.7h-4" stroke="#2b2724"/><text x="55" y="108" text-anchor="end" fill="#2b2724">−20</text>
+<path d="M62.0 163.5h-4" stroke="#2b2724"/><text x="55" y="167" text-anchor="end" fill="#2b2724">−40</text>
+<path d="M62.0 223.2h-4" stroke="#2b2724"/><text x="55" y="227" text-anchor="end" fill="#2b2724">−60</text>
+<text x="192" y="310" text-anchor="middle" fill="#2b2724">time (s)</text>
+<text x="0" y="0" text-anchor="middle" fill="#2b2724" transform="translate(18 156) rotate(-90)">sound level (dB)</text>
+<polyline points="62.0,44.0 322.0,236.4" fill="none" stroke="#2F5D7C" stroke-width="2.2"/>
+<circle cx="304.2" cy="223.2" r="5" fill="#2F5D7C"/>
+<polyline points="62.0,70.1 97.9,268.0" fill="none" stroke="#8C3B2E" stroke-width="2.2" stroke-dasharray="7 4"/>
+<circle cx="94.5" cy="249.3" r="5" fill="#8C3B2E"/>
+<text x="184" y="101" text-anchor="start" fill="#2F5D7C">hard ceiling, 4.7 s</text>
+<text x="111" y="247" text-anchor="start" fill="#8C3B2E">absorbing ceiling, 0.62 s</text>
+<text x="360" y="20" text-anchor="start" fill="#2b2724">(b) Mass law for a wall</text>
+<path d="M450.5 268v4" stroke="#2b2724"/><text x="450" y="287" text-anchor="middle" fill="#2b2724">125</text>
+<path d="M493.0 268v4" stroke="#2b2724"/><text x="493" y="287" text-anchor="middle" fill="#2b2724">250</text>
+<path d="M535.5 268v4" stroke="#2b2724"/><text x="536" y="287" text-anchor="middle" fill="#2b2724">500</text>
+<path d="M578.0 268v4" stroke="#2b2724"/><text x="578" y="287" text-anchor="middle" fill="#2b2724">1k</text>
+<path d="M620.5 268v4" stroke="#2b2724"/><text x="620" y="287" text-anchor="middle" fill="#2b2724">2k</text>
+<path d="M663.0 268v4" stroke="#2b2724"/><text x="663" y="287" text-anchor="middle" fill="#2b2724">4k</text>
+<path d="M408.0 268.0h-4" stroke="#2b2724"/><text x="401" y="272" text-anchor="end" fill="#2b2724">0</text>
+<path d="M408.0 212.0h-4" stroke="#2b2724"/><text x="401" y="216" text-anchor="end" fill="#2b2724">20</text>
+<path d="M408.0 156.0h-4" stroke="#2b2724"/><text x="401" y="160" text-anchor="end" fill="#2b2724">40</text>
+<path d="M408.0 100.0h-4" stroke="#2b2724"/><text x="401" y="104" text-anchor="end" fill="#2b2724">60</text>
+<path d="M408.0 44.0h-4" stroke="#2b2724"/><text x="401" y="48" text-anchor="end" fill="#2b2724">80</text>
+<text x="536" y="310" text-anchor="middle" fill="#2b2724">frequency (Hz)</text>
+<text x="0" y="0" text-anchor="middle" fill="#2b2724" transform="translate(366 156) rotate(-90)">transmission loss (dB)</text>
+<polyline points="408.0,152.8 418.6,148.6 429.2,144.4 439.9,140.2 450.5,135.9 461.1,131.7 471.8,127.5 482.4,123.3 493.0,119.1 503.6,114.9 514.2,110.7 524.9,106.4 535.5,102.2 546.1,98.0 556.8,93.8 567.4,89.6 578.0,85.4 588.6,81.2 599.2,76.9 609.9,72.7 620.5,68.5 631.1,64.3 641.8,60.1 652.4,55.9 663.0,51.7" fill="none" stroke="#2F5D7C" stroke-width="2.2"/>
+<polyline points="408.0,225.3 418.6,221.2 429.2,217.1 439.9,212.9 450.5,208.7 461.1,204.5 471.8,200.3 482.4,196.1 493.0,191.9 503.6,187.7 514.2,183.5 524.9,179.3 535.5,175.1 546.1,170.9 556.8,166.7 567.4,162.4 578.0,158.2 588.6,154.0 599.2,149.8 609.9,145.6 620.5,141.4 631.1,137.2 641.8,132.9 652.4,128.7 663.0,124.5" fill="none" stroke="#8C3B2E" stroke-width="2.2" stroke-dasharray="7 4"/>
+<text x="440" y="83" text-anchor="start" fill="#2F5D7C">240 kg/m²</text>
+<text x="572" y="190" text-anchor="start" fill="#8C3B2E">12 kg/m²</text>
+</svg>

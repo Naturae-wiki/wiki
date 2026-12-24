@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 362" width="590" height="362" font-family="sans-serif">
+<path d="M20 52 L530 52" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M20 308 L530 308" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="20" y="52" width="510" height="32" fill="#d5e1ea" stroke="none" stroke-width="0"/>
+<rect x="20" y="116" width="510" height="32" fill="#d5e1ea" stroke="none" stroke-width="0"/>
+<rect x="20" y="180" width="510" height="32" fill="#d5e1ea" stroke="none" stroke-width="0"/>
+<rect x="20" y="212" width="510" height="32" fill="#d5e1ea" stroke="none" stroke-width="0"/>
+<path d="M200 26 L200 308" stroke="#2b2724" stroke-width="1"/>
+<path d="M420 26 L420 308" stroke="#2b2724" stroke-width="1"/>
+<rect x="20" y="328" width="24" height="18" fill="#d5e1ea" stroke="none" stroke-width="0"/>
+<text x="310" y="19.6" font-size="13" fill="#2F5D7C" text-anchor="middle">premises</text>
+<text x="475" y="19.6" font-size="13" fill="#5B7F3A" text-anchor="middle">conclusion</text>
+<text x="50" y="41.6" font-size="16" fill="#2b2724" text-anchor="middle" font-weight="bold">p</text>
+<text x="110" y="41.6" font-size="16" fill="#2b2724" text-anchor="middle" font-weight="bold">q</text>
+<text x="170" y="41.6" font-size="16" fill="#2b2724" text-anchor="middle" font-weight="bold">r</text>
+<text x="255" y="41.6" font-size="16" fill="#2b2724" text-anchor="middle" font-weight="bold">p or q</text>
+<text x="365" y="41.6" font-size="16" fill="#2b2724" text-anchor="middle" font-weight="bold">p implies r</text>
+<text x="475" y="41.6" font-size="16" fill="#2b2724" text-anchor="middle" font-weight="bold">q or r</text>
+<text x="546" y="73.6" font-size="16" fill="#5B7F3A" text-anchor="middle">✓</text>
+<text x="50" y="73.2" font-size="15" fill="#2b2724" text-anchor="middle">T</text>
+<text x="110" y="73.2" font-size="15" fill="#2b2724" text-anchor="middle">T</text>
+<text x="170" y="73.2" font-size="15" fill="#2b2724" text-anchor="middle">T</text>
+<text x="255" y="73.2" font-size="15" fill="#2b2724" text-anchor="middle">T</text>
+<text x="365" y="73.2" font-size="15" fill="#2b2724" text-anchor="middle">T</text>
+<text x="475" y="73.2" font-size="15" fill="#2b2724" text-anchor="middle">T</text>
+<text x="50" y="105.2" font-size="15" fill="#2b2724" text-anchor="middle">T</text>
+<text x="110" y="105.2" font-size="15" fill="#2b2724" text-anchor="middle">T</text>
+<text x="170" y="105.2" font-size="15" fill="#8C3B2E" text-anchor="middle">F</text>
+<text x="255" y="105.2" font-size="15" fill="#2b2724" text-anchor="middle">T</text>
+<text x="365" y="105.2" font-size="15" fill="#8C3B2E" text-anchor="middle">F</text>
+<text x="475" y="105.2" font-size="15" fill="#2b2724" text-anchor="middle">T</text>
+<text x="546" y="137.6" font-size="16" fill="#5B7F3A" text-anchor="middle">✓</text>
+<text x="50" y="137.2" font-size="15" fill="#2b2724" text-anchor="middle">T</text>
+<text x="110" y="137.2" font-size="15" fill="#8C3B2E" text-anchor="middle">F</text>
+<text x="170" y="137.2" font-size="15" fill="#2b2724" text-anchor="middle">T</text>
+<text x="255" y="137.2" font-size="15" fill="#2b2724" text-anchor="middle">T</text>
+<text x="365" y="137.2" font-size="15" fill="#2b2724" text-anchor="middle">T</text>
+<text x="475" y="137.2" font-size="15" fill="#2b2724" text-anchor="middle">T</text>
+<text x="50" y="169.2" font-size="15" fill="#2b2724" text-anchor="middle">T</text>
+<text x="110" y="169.2" font-size="15" fill="#8C3B2E" text-anchor="middle">F</text>
+<text x="170" y="169.2" font-size="15" fill="#8C3B2E" text-anchor="middle">F</text>
+<text x="255" y="169.2" font-size="15" fill="#2b2724" text-anchor="middle">T</text>
+<text x="365" y="169.2" font-size="15" fill="#8C3B2E" text-anchor="middle">F</text>
+<text x="475" y="169.2" font-size="15" fill="#8C3B2E" text-anchor="middle">F</text>
+<text x="546" y="201.6" font-size="16" fill="#5B7F3A" text-anchor="middle">✓</text>
+<text x="50" y="201.2" font-size="15" fill="#8C3B2E" text-anchor="middle">F</text>
+<text x="110" y="201.2" font-size="15" fill="#2b2724" text-anchor="middle">T</text>
+<text x="170" y="201.2" font-size="15" fill="#2b2724" text-anchor="middle">T</text>
+<text x="255" y="201.2" font-size="15" fill="#2b2724" text-anchor="middle">T</text>
+<text x="365" y="201.2" font-size="15" fill="#2b2724" text-anchor="middle">T</text>
+<text x="475" y="201.2" font-size="15" fill="#2b2724" text-anchor="middle">T</text>
+<text x="546" y="233.6" font-size="16" fill="#5B7F3A" text-anchor="middle">✓</text>
+<text x="50" y="233.2" font-size="15" fill="#8C3B2E" text-anchor="middle">F</text>
+<text x="110" y="233.2" font-size="15" fill="#2b2724" text-anchor="middle">T</text>
+<text x="170" y="233.2" font-size="15" fill="#8C3B2E" text-anchor="middle">F</text>
+<text x="255" y="233.2" font-size="15" fill="#2b2724" text-anchor="middle">T</text>
+<text x="365" y="233.2" font-size="15" fill="#2b2724" text-anchor="middle">T</text>
+<text x="475" y="233.2" font-size="15" fill="#2b2724" text-anchor="middle">T</text>
+<text x="50" y="265.2" font-size="15" fill="#8C3B2E" text-anchor="middle">F</text>
+<text x="110" y="265.2" font-size="15" fill="#8C3B2E" text-anchor="middle">F</text>
+<text x="170" y="265.2" font-size="15" fill="#2b2724" text-anchor="middle">T</text>
+<text x="255" y="265.2" font-size="15" fill="#8C3B2E" text-anchor="middle">F</text>
+<text x="365" y="265.2" font-size="15" fill="#2b2724" text-anchor="middle">T</text>
+<text x="475" y="265.2" font-size="15" fill="#2b2724" text-anchor="middle">T</text>
+<text x="50" y="297.2" font-size="15" fill="#8C3B2E" text-anchor="middle">F</text>
+<text x="110" y="297.2" font-size="15" fill="#8C3B2E" text-anchor="middle">F</text>
+<text x="170" y="297.2" font-size="15" fill="#8C3B2E" text-anchor="middle">F</text>
+<text x="255" y="297.2" font-size="15" fill="#8C3B2E" text-anchor="middle">F</text>
+<text x="365" y="297.2" font-size="15" fill="#2b2724" text-anchor="middle">T</text>
+<text x="475" y="297.2" font-size="15" fill="#8C3B2E" text-anchor="middle">F</text>
+<text x="54" y="341.9" font-size="14" fill="#2b2724">✓ both premises true: the conclusion must be T here, and it is</text>
+</svg>

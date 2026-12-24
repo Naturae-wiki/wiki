@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 400" width="700" height="400" font-family="DejaVu Sans, Verdana, sans-serif" font-size="13" fill="#2b2724">
+<path d="M20 42H290" stroke="#2b2724" stroke-opacity="0.45"/>
+<path d="M20 174H290" stroke="#2b2724" stroke-opacity="0.45"/>
+<text x="24" y="35" fill="#2b2724" text-anchor="start">LOW pressure</text><text x="24" y="191" fill="#2b2724" text-anchor="start">HIGH pressure</text>
+<text x="290" y="35" fill="#2b2724" text-anchor="end">no friction</text>
+<path d="M120.0 108.0L216.0 108.0" stroke="#2b2724" stroke-width="3.4"/><polygon points="225.0,108.0 216.0,112.5 216.0,103.5" fill="#2b2724"/>
+<path d="M120.0 108.0L120.0 59.0" stroke="#8C3B2E" stroke-width="2.4"/><polygon points="120.0,50.0 124.5,59.0 115.5,59.0" fill="#8C3B2E"/>
+<path d="M120.0 108.0L120.0 157.0" stroke="#2F5D7C" stroke-width="2.4" stroke-dasharray="6 3"/><polygon points="120.0,166.0 115.5,157.0 124.5,157.0" fill="#2F5D7C"/>
+<circle cx="120" cy="108" r="4" fill="#2b2724"/>
+<text x="112" y="74" fill="#8C3B2E" text-anchor="end">pressure force</text>
+<text x="154" y="160" fill="#2F5D7C" text-anchor="start">Coriolis force</text>
+<text x="232" y="113" fill="#2b2724" text-anchor="start">wind</text>
+<path d="M20 222H290" stroke="#2b2724" stroke-opacity="0.45"/>
+<path d="M20 354H290" stroke="#2b2724" stroke-opacity="0.45"/>
+<text x="24" y="215" fill="#2b2724" text-anchor="start">LOW pressure</text><text x="24" y="371" fill="#2b2724" text-anchor="start">HIGH pressure</text>
+<text x="290" y="215" fill="#2b2724" text-anchor="end">with friction</text>
+<path d="M120.0 288.0L196.0 250.0" stroke="#2b2724" stroke-width="3.4"/><polygon points="204.0,246.0 198.0,254.0 193.9,246.0" fill="#2b2724"/>
+<path d="M120.0 288.0L120.0 239.0" stroke="#8C3B2E" stroke-width="2.4"/><polygon points="120.0,230.0 124.5,239.0 115.5,239.0" fill="#8C3B2E"/>
+<path d="M120.0 288.0L139.2 326.4" stroke="#2F5D7C" stroke-width="2.4" stroke-dasharray="6 3"/><polygon points="143.2,334.4 135.2,328.4 143.2,324.3" fill="#2F5D7C"/>
+<path d="M120.0 288.0L104.8 295.6" stroke="#8a5c17" stroke-width="2.4" stroke-dasharray="2 2"/><polygon points="96.8,299.6 102.8,291.6 106.9,299.6" fill="#8a5c17"/>
+<text x="88" y="314" fill="#8a5c17" text-anchor="end">drag</text>
+<circle cx="120" cy="288" r="4" fill="#2b2724"/>
+<text x="112" y="254" fill="#8C3B2E" text-anchor="end">pressure force</text>
+<text x="154" y="340" fill="#2F5D7C" text-anchor="start">Coriolis force</text>
+<text x="211" y="251" fill="#2b2724" text-anchor="start">wind</text>
+<g fill="none" stroke="#2b2724"><path d="M392 40V330H640"/>
+<path d="M392 330.0h-5M392 272.0h-5M392 214.0h-5M392 156.0h-5M392 98.0h-5M392 40.0h-5"/>
+<path d="M392 293.5L640 297.6" stroke="#2F5D7C" stroke-width="2"/>
+<path d="M392 293.5H640" stroke-dasharray="2 4" stroke-opacity="0.6"/>
+<path d="M392 249.8L640 258.9" stroke="#2F5D7C" stroke-width="2"/>
+<path d="M392 249.8H640" stroke-dasharray="2 4" stroke-opacity="0.6"/>
+<path d="M392 174.2L640 191.8" stroke="#2F5D7C" stroke-width="2"/>
+<path d="M392 174.2H640" stroke-dasharray="2 4" stroke-opacity="0.6"/>
+<path d="M392 59.3L640 90.0" stroke="#2F5D7C" stroke-width="2"/>
+<path d="M392 59.3H640" stroke-dasharray="2 4" stroke-opacity="0.6"/>
+</g>
+<circle cx="516.0" cy="295.5" r="4.5" fill="#fff" stroke="#8C3B2E" stroke-width="2"/><circle cx="516.0" cy="295.5" r="2" fill="#8C3B2E"/>
+<text x="645" y="303" fill="#2F5D7C" text-anchor="start">850</text>
+<text x="534" y="284" fill="#8C3B2E" text-anchor="start">5 m/s</text>
+<circle cx="516.0" cy="254.3" r="6.3" fill="#fff" stroke="#8C3B2E" stroke-width="2"/><circle cx="516.0" cy="254.3" r="2" fill="#8C3B2E"/>
+<text x="645" y="264" fill="#2F5D7C" text-anchor="start">700</text>
+<text x="534" y="242" fill="#8C3B2E" text-anchor="start">10 m/s</text>
+<circle cx="516.0" cy="183.0" r="9.4" fill="#fff" stroke="#8C3B2E" stroke-width="2"/><circle cx="516.0" cy="183.0" r="2" fill="#8C3B2E"/>
+<text x="645" y="197" fill="#2F5D7C" text-anchor="start">500</text>
+<text x="534" y="171" fill="#8C3B2E" text-anchor="start">19 m/s</text>
+<circle cx="516.0" cy="74.6" r="14.1" fill="#fff" stroke="#8C3B2E" stroke-width="2"/><circle cx="516.0" cy="74.6" r="2" fill="#8C3B2E"/>
+<text x="645" y="95" fill="#2F5D7C" text-anchor="start">300</text>
+<text x="534" y="53" fill="#8C3B2E" text-anchor="start">34 m/s</text>
+<text x="645" y="65" fill="#2F5D7C" text-anchor="start">hPa</text>
+<text x="383" y="335" fill="#2b2724" text-anchor="end">0</text>
+<text x="383" y="277" fill="#2b2724" text-anchor="end">2</text>
+<text x="383" y="219" fill="#2b2724" text-anchor="end">4</text>
+<text x="383" y="161" fill="#2b2724" text-anchor="end">6</text>
+<text x="383" y="103" fill="#2b2724" text-anchor="end">8</text>
+<text x="383" y="45" fill="#2b2724" text-anchor="end">10</text>
+<text transform="translate(358 185) rotate(-90)" text-anchor="middle">height (km)</text>
+<text x="392" y="350" fill="#2b2724" text-anchor="start">south, warm</text><text x="640" y="350" fill="#2b2724" text-anchor="end">north, cold</text>
+<text x="516" y="370" fill="#2b2724" text-anchor="middle">3000 km</text>
+<text x="516" y="26" fill="#8C3B2E" text-anchor="middle">circled dot: wind towards you</text>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" font-family="sans-serif">
+<path d="M230 40 L230 115" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M230 115 L230 190" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M230 190 L120 275" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M230 190 L340 275" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M340 275 L230 360" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M340 275 L450 360" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="200" y="24" width="60" height="32" fill="#ffffff" stroke="#2b2724" stroke-width="1.5" rx="8"/>
+<rect x="200" y="99" width="60" height="32" fill="#ffffff" stroke="#2b2724" stroke-width="1.5" rx="8"/>
+<rect x="200" y="174" width="60" height="32" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5" rx="8"/>
+<rect x="90" y="259" width="60" height="32" fill="#ffffff" stroke="#2b2724" stroke-width="1.5" rx="8"/>
+<rect x="310" y="259" width="60" height="32" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5" rx="8"/>
+<rect x="200" y="344" width="60" height="32" fill="#ffffff" stroke="#2b2724" stroke-width="1.5" rx="8"/>
+<rect x="420" y="344" width="60" height="32" fill="#ffffff" stroke="#2b2724" stroke-width="1.5" rx="8"/>
+<text x="230" y="44.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">λf</text>
+<text x="268" y="35.9" font-size="14" fill="#8C3B2E">a → b → d</text>
+<text x="268" y="54.9" font-size="14" fill="#5B7F3A" font-weight="bold">(b → b) → b → b</text>
+<text x="230" y="119.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">λx</text>
+<text x="268" y="110.9" font-size="14" fill="#8C3B2E">b → d</text>
+<text x="268" y="129.9" font-size="14" fill="#5B7F3A" font-weight="bold">b → b</text>
+<text x="230" y="194.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">call 2</text>
+<text x="268" y="185.9" font-size="14" fill="#8C3B2E">d</text>
+<text x="268" y="204.9" font-size="14" fill="#5B7F3A" font-weight="bold">b</text>
+<text x="120" y="279.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">f</text>
+<text x="82" y="270.9" font-size="14" fill="#8C3B2E" text-anchor="end">a</text>
+<text x="82" y="289.9" font-size="14" fill="#5B7F3A" text-anchor="end" font-weight="bold">b → b</text>
+<text x="340" y="279.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">call 1</text>
+<text x="378" y="270.9" font-size="14" fill="#8C3B2E">c</text>
+<text x="378" y="289.9" font-size="14" fill="#5B7F3A" font-weight="bold">b</text>
+<text x="230" y="364.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">f</text>
+<text x="192" y="355.9" font-size="14" fill="#8C3B2E" text-anchor="end">a</text>
+<text x="192" y="374.9" font-size="14" fill="#5B7F3A" text-anchor="end" font-weight="bold">b → b</text>
+<text x="450" y="364.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">x</text>
+<text x="488" y="355.9" font-size="14" fill="#8C3B2E">b</text>
+<text x="488" y="374.9" font-size="14" fill="#5B7F3A" font-weight="bold">b</text>
+<text x="545" y="44.9" font-size="14" fill="#2b2724" font-weight="bold">at each node</text>
+<text x="545" y="66.5" font-size="13" fill="#8C3B2E">upper line: type given at first</text>
+<text x="545" y="86.5" font-size="13" fill="#5B7F3A" font-weight="bold">lower line, bold: after solving</text>
+<text x="545" y="129.9" font-size="14" fill="#2b2724" font-weight="bold">equations</text>
+<text x="545" y="154.9" font-size="14" fill="#2b2724">call 1:   a = b → c</text>
+<text x="545" y="177.9" font-size="14" fill="#2b2724">call 2:   a = c → d</text>
+<text x="545" y="219.9" font-size="14" fill="#2b2724" font-weight="bold">solution</text>
+<text x="545" y="244.9" font-size="14" fill="#2b2724">a = b → b</text>
+<text x="545" y="267.9" font-size="14" fill="#2b2724">c = b</text>
+<text x="545" y="290.9" font-size="14" fill="#2b2724">d = b</text>
+</svg>

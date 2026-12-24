@@ -91,6 +91,25 @@ Medicine pages explain how the body, disease and drugs work. They are not medica
 - **Electrochemistry:** electrode potentials are reduction potentials against the standard hydrogen electrode, and $E_\text{cell} = E_\text{cathode} - E_\text{anode}$.
 - **Safety:** explain principles, structures and mechanisms. No preparation procedures for toxic, explosive or controlled substances.
 
+## Engineering
+
+- **Imaginary unit:** `\mathrm{j}` in circuits, signals and control pages, because $i$ is a current there. Say so once on the page.
+- **Transforms:** Laplace variable $s = \sigma + \mathrm{j}\omega$, one-sided transform; angular frequency $\omega$ in $\mathrm{rad/s}$, frequency $f$ in $\mathrm{Hz}$. State whether a spectrum is one-sided or two-sided.
+- **Alternating quantities** are root-mean-square values unless the page says peak. Gains in decibels are $20\log_{10}$ of an amplitude ratio and $10\log_{10}$ of a power ratio.
+- **Stresses:** tension is positive, in $\mathrm{MPa}$ ($1\ \mathrm{MPa} = 1\ \mathrm{N/mm^2}$). In soil mechanics compression is positive, and the page says so.
+- **Heat and work:** heat given to a system and work done by it are positive.
+- **Codes and standards:** explain the principle and name the standard if useful. Do not present a page as a design rule: values from codes are examples and vary by country and edition.
+- **Safety:** explain how hazards arise and how protection works. No instructions for working on live circuits or for making weapons.
+
+## Biology
+
+- **Names of organisms:** the scientific name in italics, genus with a capital, in full at first mention (*Drosophila melanogaster*, then *D. melanogaster*), with the common name when there is one. Groups above the genus are not in italics.
+- **Genes and proteins:** gene symbols in italics (*bicoid*), proteins upright (Bicoid). Alleles in formulas as `$A$`, `$a$`, with frequencies $p$ and $q$.
+- **Ages:** `Ma` and `Ga` for dates in millions and billions of years before present, `Myr` for durations.
+- **Evolution:** no goals and no ladder: living species are not "more evolved" than one another, and traits do not arise "in order to" do something.
+- **Uncertainty:** where biologists disagree (origin of life, branches of the tree, causes of extinctions) the page says so and gives the main positions.
+- **Safety:** principles and mechanisms only, no laboratory protocols.
+
 ## Figures
 
 - Generated from code in `figures/` (see `figures/README.md`), never hand-drawn or downloaded from the web. One exception: Medicine pages may use an image from an open source, under the rules in [figures/README.md](figures/README.md#images-from-open-sources-medicine).

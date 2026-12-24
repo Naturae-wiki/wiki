@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" width="800" height="300" font-family="sans-serif">
+<path d="M105 115 L345 115" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M455 115 L695 115" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M695 210 L455 210" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M345 210 L105 210" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="10" y="60" width="90" height="180" fill="#dfe8d5" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="350" y="60" width="100" height="180" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="700" y="60" width="90" height="180" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M345 115 L336.7 111.5 L336.7 118.5 Z" fill="#2b2724"/>
+<path d="M695 115 L686.7 111.5 L686.7 118.5 Z" fill="#2b2724"/>
+<path d="M455 210 L463.3 213.5 L463.3 206.5 Z" fill="#2b2724"/>
+<path d="M105 210 L113.3 213.5 L113.3 206.5 Z" fill="#2b2724"/>
+<text x="55" y="146.2" font-size="14" fill="#2b2724" text-anchor="middle">laptop</text>
+<text x="55" y="163.7" font-size="14" fill="#2b2724" text-anchor="middle">.1.11</text>
+<text x="400" y="146.2" font-size="14" fill="#2b2724" text-anchor="middle">router</text>
+<text x="400" y="163.7" font-size="14" fill="#2b2724" text-anchor="middle">with table</text>
+<text x="745" y="154.9" font-size="14" fill="#2b2724" text-anchor="middle">server</text>
+<text x="225" y="28.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">home network</text>
+<text x="575" y="28.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">Internet</text>
+<text x="120" y="79.5" font-size="13" fill="#2b2724" font-family="monospace" xml:space="preserve">from 192.168.1.11:50000</text>
+<text x="120" y="99.5" font-size="13" fill="#2b2724" font-family="monospace" xml:space="preserve">to   198.51.100.7:443</text>
+<text x="470" y="79.5" font-size="13" fill="#8C3B2E" font-weight="bold" font-family="monospace" xml:space="preserve">from 203.0.113.5:50001</text>
+<text x="470" y="99.5" font-size="13" fill="#2b2724" font-family="monospace" xml:space="preserve">to   198.51.100.7:443</text>
+<text x="470" y="174.6" font-size="13" fill="#2b2724" font-family="monospace" xml:space="preserve">from 198.51.100.7:443</text>
+<text x="470" y="194.6" font-size="13" fill="#2b2724" font-family="monospace" xml:space="preserve">to   203.0.113.5:50001</text>
+<text x="120" y="174.6" font-size="13" fill="#2b2724" font-family="monospace" xml:space="preserve">from 198.51.100.7:443</text>
+<text x="120" y="194.6" font-size="13" fill="#8C3B2E" font-weight="bold" font-family="monospace" xml:space="preserve">to   192.168.1.11:50000</text>
+<text x="400" y="279.6" font-size="13" fill="#2b2724" text-anchor="middle">Bold: the endpoint that the router has just rewritten.</text>
+</svg>

@@ -107,7 +107,7 @@ $$
 \frac{\Gamma(K\to\mu\nu)}{\Gamma(\pi\to\mu\nu)}=\frac{|V_{us}|^2}{|V_{ud}|^2}\,\frac{f_K^2}{f_\pi^2}\,\frac{m_K(1-m_\mu^2/m_K^2)^2}{m_\pi(1-m_\mu^2/m_\pi^2)^2} .
 $$
 
-The measured ratio is $1.3367$. With $m_K=493.68$, $m_\pi=139.57$ and $m_\mu=105.66\unit{MeV}$ the mass factor is $17.67$. Hence $|V_{us}|f_K/|V_{ud}|f_\pi=\sqrt{1.3367/17.67}=0.2750$. The ratio of decay constants, $1.185\pm0.010$, comes from numerical calculations of the strong interaction. The result is $|V_{us}/V_{ud}|=0.232$, or $0.233$ after a small electromagnetic correction. If two generations were enough, this would be $\tan\theta_C$, with $\theta_C=13.1°$.
+The measured ratio is $1.3367$. With $m_K=493.68$, $m_\pi=139.57$ and $m_\mu=105.66\unit{MeV}$ the mass factor is $17.67$. Hence $|V_{us}|f_K/|V_{ud}|f_\pi=\sqrt{1.3367/17.67}=0.2750$. The ratio of decay constants, $1.185\pm0.011$, comes from numerical calculations of the strong interaction. The result is $|V_{us}/V_{ud}|=0.232$, or $0.233$ after a small electromagnetic correction. If two generations were enough, this would be $\tan\theta_C$, with $\theta_C=13.1°$.
 
 ## Worked example 2: is the first row complete?
 

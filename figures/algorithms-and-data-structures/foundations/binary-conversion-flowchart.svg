@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 350" width="700" height="350" font-family="sans-serif">
+<path d="M150 54 L150 84" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M150 84 L210 119 L150 154 L90 119 L150 84" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M150 154 L150 188" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M150 228 L150 256" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M150 290 L150 318 L24 318 L24 119 L90 119" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M210 119 L264 119" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="65" y="14" width="170" height="40" fill="#e9e5df" stroke="#2b2724" stroke-width="1.5" rx="14"/>
+<path d="M150 84 L153.5 75.7 L146.5 75.7 Z" fill="#2b2724"/>
+<path d="M150 188 L153.5 179.7 L146.5 179.7 Z" fill="#2b2724"/>
+<rect x="55" y="188" width="190" height="40" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M150 256 L153.5 247.7 L146.5 247.7 Z" fill="#2b2724"/>
+<rect x="55" y="256" width="190" height="34" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M90 119 L81.7 115.5 L81.7 122.5 Z" fill="#2b2724"/>
+<path d="M264 119 L255.7 115.5 L255.7 122.5 Z" fill="#2b2724"/>
+<rect x="264" y="99" width="84" height="40" fill="#e9e5df" stroke="#2b2724" stroke-width="1.5" rx="14"/>
+<rect x="380" y="96" width="50" height="36" fill="#ffffff" stroke="#2b2724" stroke-width="0.8"/>
+<rect x="430" y="96" width="50" height="36" fill="#ffffff" stroke="#2b2724" stroke-width="0.8"/>
+<rect x="480" y="96" width="68" height="36" fill="#ffffff" stroke="#2b2724" stroke-width="0.8"/>
+<rect x="548" y="96" width="68" height="36" fill="#ffffff" stroke="#2b2724" stroke-width="0.8"/>
+<rect x="616" y="96" width="70" height="36" fill="#ffffff" stroke="#2b2724" stroke-width="0.8"/>
+<rect x="380" y="132" width="50" height="36" fill="#ffffff" stroke="#2b2724" stroke-width="0.8"/>
+<rect x="430" y="132" width="50" height="36" fill="#ffffff" stroke="#2b2724" stroke-width="0.8"/>
+<rect x="480" y="132" width="68" height="36" fill="#ffffff" stroke="#2b2724" stroke-width="0.8"/>
+<rect x="548" y="132" width="68" height="36" fill="#ffffff" stroke="#2b2724" stroke-width="0.8"/>
+<rect x="616" y="132" width="70" height="36" fill="#ffffff" stroke="#2b2724" stroke-width="0.8"/>
+<rect x="380" y="168" width="50" height="36" fill="#ffffff" stroke="#2b2724" stroke-width="0.8"/>
+<rect x="430" y="168" width="50" height="36" fill="#ffffff" stroke="#2b2724" stroke-width="0.8"/>
+<rect x="480" y="168" width="68" height="36" fill="#ffffff" stroke="#2b2724" stroke-width="0.8"/>
+<rect x="548" y="168" width="68" height="36" fill="#ffffff" stroke="#2b2724" stroke-width="0.8"/>
+<rect x="616" y="168" width="70" height="36" fill="#ffffff" stroke="#2b2724" stroke-width="0.8"/>
+<rect x="380" y="204" width="50" height="36" fill="#ffffff" stroke="#2b2724" stroke-width="0.8"/>
+<rect x="430" y="204" width="50" height="36" fill="#ffffff" stroke="#2b2724" stroke-width="0.8"/>
+<rect x="480" y="204" width="68" height="36" fill="#ffffff" stroke="#2b2724" stroke-width="0.8"/>
+<rect x="548" y="204" width="68" height="36" fill="#ffffff" stroke="#2b2724" stroke-width="0.8"/>
+<rect x="616" y="204" width="70" height="36" fill="#ffffff" stroke="#2b2724" stroke-width="0.8"/>
+<rect x="380" y="240" width="50" height="36" fill="#e9e5df" stroke="#2b2724" stroke-width="0.8"/>
+<rect x="430" y="240" width="50" height="36" fill="#e9e5df" stroke="#2b2724" stroke-width="0.8"/>
+<rect x="480" y="240" width="68" height="36" fill="#e9e5df" stroke="#2b2724" stroke-width="0.8"/>
+<rect x="548" y="240" width="68" height="36" fill="#e9e5df" stroke="#2b2724" stroke-width="0.8"/>
+<rect x="616" y="240" width="70" height="36" fill="#e9e5df" stroke="#2b2724" stroke-width="0.8"/>
+<text x="150" y="30.4" font-size="13" fill="#2b2724" text-anchor="middle">input n</text>
+<text x="150" y="46.7" font-size="13" fill="#2b2724" text-anchor="middle">digits = empty</text>
+<text x="150" y="123.9" font-size="14" fill="#2b2724" text-anchor="middle">n &gt; 0 ?</text>
+<text x="160" y="174.6" font-size="13" fill="#2b2724">yes</text>
+<text x="150" y="204.4" font-size="13" fill="#2b2724" text-anchor="middle">put n mod 2</text>
+<text x="150" y="220.7" font-size="13" fill="#2b2724" text-anchor="middle">in front of digits</text>
+<text x="150" y="277.6" font-size="13" fill="#2b2724" text-anchor="middle">n = floor(n / 2)</text>
+<text x="235" y="111.5" font-size="13" fill="#2b2724" text-anchor="middle">no</text>
+<text x="306" y="115.4" font-size="13" fill="#2b2724" text-anchor="middle">output</text>
+<text x="306" y="131.7" font-size="13" fill="#2b2724" text-anchor="middle">digits</text>
+<text x="405" y="84.5" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">test</text>
+<text x="455" y="84.5" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">n</text>
+<text x="514" y="84.5" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">n &gt; 0 ?</text>
+<text x="582" y="84.5" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">digit</text>
+<text x="651" y="84.5" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">digits</text>
+<text x="405" y="118.9" font-size="14" fill="#2b2724" text-anchor="middle">1</text>
+<text x="455" y="118.9" font-size="14" fill="#2b2724" text-anchor="middle">13</text>
+<text x="514" y="118.9" font-size="14" fill="#2b2724" text-anchor="middle">yes</text>
+<text x="582" y="118.9" font-size="14" fill="#2b2724" text-anchor="middle">1</text>
+<text x="651" y="118.9" font-size="14" fill="#2b2724" text-anchor="middle">1</text>
+<text x="405" y="154.9" font-size="14" fill="#2b2724" text-anchor="middle">2</text>
+<text x="455" y="154.9" font-size="14" fill="#2b2724" text-anchor="middle">6</text>
+<text x="514" y="154.9" font-size="14" fill="#2b2724" text-anchor="middle">yes</text>
+<text x="582" y="154.9" font-size="14" fill="#2b2724" text-anchor="middle">0</text>
+<text x="651" y="154.9" font-size="14" fill="#2b2724" text-anchor="middle">01</text>
+<text x="405" y="190.9" font-size="14" fill="#2b2724" text-anchor="middle">3</text>
+<text x="455" y="190.9" font-size="14" fill="#2b2724" text-anchor="middle">3</text>
+<text x="514" y="190.9" font-size="14" fill="#2b2724" text-anchor="middle">yes</text>
+<text x="582" y="190.9" font-size="14" fill="#2b2724" text-anchor="middle">1</text>
+<text x="651" y="190.9" font-size="14" fill="#2b2724" text-anchor="middle">101</text>
+<text x="405" y="226.9" font-size="14" fill="#2b2724" text-anchor="middle">4</text>
+<text x="455" y="226.9" font-size="14" fill="#2b2724" text-anchor="middle">1</text>
+<text x="514" y="226.9" font-size="14" fill="#2b2724" text-anchor="middle">yes</text>
+<text x="582" y="226.9" font-size="14" fill="#2b2724" text-anchor="middle">1</text>
+<text x="651" y="226.9" font-size="14" fill="#2b2724" text-anchor="middle">1101</text>
+<text x="405" y="262.9" font-size="14" fill="#2b2724" text-anchor="middle">5</text>
+<text x="455" y="262.9" font-size="14" fill="#2b2724" text-anchor="middle">0</text>
+<text x="514" y="262.9" font-size="14" fill="#2b2724" text-anchor="middle">no</text>
+<text x="651" y="262.9" font-size="14" fill="#2b2724" text-anchor="middle">1101</text>
+</svg>

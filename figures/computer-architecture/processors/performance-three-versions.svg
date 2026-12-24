@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" width="760" height="330" font-family="sans-serif">
+<path d="M150 30 L150 270 L650 270" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M150 270 L150 275" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M275 270 L275 275" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M400 270 L400 275" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M525 270 L525 275" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M650 270 L650 275" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="150" y="50" width="187.6" height="42" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="337.6" y="50" width="187.5" height="42" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="525.1" y="50" width="125" height="42" fill="#dfe8d5" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="150" y="126" width="150.1" height="42" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="300.1" y="126" width="200" height="42" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="500.1" y="126" width="100" height="42" fill="#dfe8d5" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="150" y="202" width="93.8" height="42" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="243.8" y="202" width="187.5" height="42" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="431.3" y="202" width="31.2" height="42" fill="#dfe8d5" stroke="#2b2724" stroke-width="1.5"/>
+<text x="150" y="289.2" font-size="12" fill="#2b2724" text-anchor="middle">0</text>
+<text x="275" y="289.2" font-size="12" fill="#2b2724" text-anchor="middle">1</text>
+<text x="400" y="289.2" font-size="12" fill="#2b2724" text-anchor="middle">2</text>
+<text x="525" y="289.2" font-size="12" fill="#2b2724" text-anchor="middle">3</text>
+<text x="650" y="289.2" font-size="12" fill="#2b2724" text-anchor="middle">4</text>
+<text x="400" y="308.6" font-size="13" fill="#2b2724" text-anchor="middle">time (µs)</text>
+<text x="138" y="66.9" font-size="14" fill="#2b2724" text-anchor="end" font-weight="bold">original</text>
+<text x="138" y="85.2" font-size="12" fill="#2b2724" text-anchor="end">2 GHz</text>
+<text x="243.8" y="67.5" font-size="13" fill="#2b2724" text-anchor="middle">arithmetic</text>
+<text x="243.8" y="84.2" font-size="12" fill="#2b2724" text-anchor="middle">1.50 µs</text>
+<text x="431.3" y="67.5" font-size="13" fill="#2b2724" text-anchor="middle">loads</text>
+<text x="431.3" y="84.2" font-size="12" fill="#2b2724" text-anchor="middle">1.50 µs</text>
+<text x="587.6" y="67.5" font-size="13" fill="#2b2724" text-anchor="middle">branches</text>
+<text x="587.6" y="84.2" font-size="12" fill="#2b2724" text-anchor="middle">1.00 µs</text>
+<text x="660.1" y="66.9" font-size="14" fill="#2b2724" font-weight="bold">4.00 µs</text>
+<text x="660.1" y="85.2" font-size="12" fill="#2b2724">CPI 1.60</text>
+<text x="138" y="142.9" font-size="14" fill="#2b2724" text-anchor="end" font-weight="bold">faster clock</text>
+<text x="138" y="161.2" font-size="12" fill="#2b2724" text-anchor="end">2.5 GHz</text>
+<text x="225" y="143.6" font-size="13" fill="#2b2724" text-anchor="middle">arithmetic</text>
+<text x="225" y="160.2" font-size="12" fill="#2b2724" text-anchor="middle">1.20 µs</text>
+<text x="400.1" y="143.6" font-size="13" fill="#2b2724" text-anchor="middle">loads</text>
+<text x="400.1" y="160.2" font-size="12" fill="#2b2724" text-anchor="middle">1.60 µs</text>
+<text x="550" y="143.6" font-size="13" fill="#2b2724" text-anchor="middle">branches</text>
+<text x="550" y="160.2" font-size="12" fill="#2b2724" text-anchor="middle">0.80 µs</text>
+<text x="610" y="142.9" font-size="14" fill="#2b2724" font-weight="bold">3.60 µs</text>
+<text x="610" y="161.2" font-size="12" fill="#2b2724">CPI 1.80</text>
+<text x="138" y="218.9" font-size="14" fill="#2b2724" text-anchor="end" font-weight="bold">unrolled loop</text>
+<text x="138" y="237.2" font-size="12" fill="#2b2724" text-anchor="end">2 GHz</text>
+<text x="196.9" y="219.6" font-size="13" fill="#2b2724" text-anchor="middle">arithmetic</text>
+<text x="196.9" y="236.2" font-size="12" fill="#2b2724" text-anchor="middle">0.75 µs</text>
+<text x="337.6" y="219.6" font-size="13" fill="#2b2724" text-anchor="middle">loads</text>
+<text x="337.6" y="236.2" font-size="12" fill="#2b2724" text-anchor="middle">1.50 µs</text>
+<text x="446.9" y="227.2" font-size="12" fill="#2b2724" text-anchor="middle">0.25</text>
+<text x="472.6" y="218.9" font-size="14" fill="#2b2724" font-weight="bold">2.50 µs</text>
+<text x="472.6" y="237.2" font-size="12" fill="#2b2724">CPI 1.82</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" width="760" height="330" font-family="sans-serif">
+<path d="M378 82 L468 82" fill="none" stroke="#2F5D7C" stroke-width="1.5"/>
+<path d="M217.5 195 L217.5 268 L468 268" fill="none" stroke="#8C3B2E" stroke-width="1.5" stroke-dasharray="7 4"/>
+<rect x="60" y="60" width="105" height="44" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="165" y="60" width="105" height="44" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="270" y="60" width="105" height="44" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="60" y="104" width="105" height="44" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="165" y="104" width="105" height="44" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="270" y="104" width="105" height="44" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="60" y="148" width="105" height="44" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="165" y="148" width="105" height="44" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="270" y="148" width="105" height="44" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="165" y="57" width="105" height="138" fill="none" stroke="#8C3B2E" stroke-width="3" stroke-dasharray="7 4"/>
+<rect x="57" y="60" width="321" height="44" fill="none" stroke="#2F5D7C" stroke-width="3"/>
+<rect x="470" y="42" width="210" height="58" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M468 82 L459.7 78.5 L459.7 85.5 Z" fill="#2F5D7C"/>
+<rect x="470" y="228" width="210" height="82" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M468 268 L459.7 264.5 L459.7 271.5 Z" fill="#8C3B2E"/>
+<text x="112.5" y="46.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">notes</text>
+<text x="217.5" y="46.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">report</text>
+<text x="322.5" y="46.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">payroll</text>
+<text x="34" y="86.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">ada</text>
+<text x="112.5" y="86.5" font-size="13" fill="#2b2724" text-anchor="middle">read, write</text>
+<text x="217.5" y="86.5" font-size="13" fill="#2b2724" text-anchor="middle">read</text>
+<text x="322.5" y="86.5" font-size="13" fill="#2b2724" text-anchor="middle">–</text>
+<text x="34" y="130.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">bo</text>
+<text x="112.5" y="130.6" font-size="13" fill="#2b2724" text-anchor="middle">read</text>
+<text x="217.5" y="130.6" font-size="13" fill="#2b2724" text-anchor="middle">read, write</text>
+<text x="322.5" y="130.6" font-size="13" fill="#2b2724" text-anchor="middle">–</text>
+<text x="34" y="174.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">cy</text>
+<text x="112.5" y="174.6" font-size="13" fill="#2b2724" text-anchor="middle">–</text>
+<text x="217.5" y="174.6" font-size="13" fill="#2b2724" text-anchor="middle">read</text>
+<text x="322.5" y="174.6" font-size="13" fill="#2b2724" text-anchor="middle">read, write</text>
+<text x="470" y="30.9" font-size="14" fill="#2b2724" font-weight="bold">Row: capabilities of ada (solid)</text>
+<text x="575" y="67.2" font-size="14" fill="#2b2724" text-anchor="middle">notes: read, write</text>
+<text x="575" y="84.7" font-size="14" fill="#2b2724" text-anchor="middle">report: read</text>
+<text x="470" y="216.9" font-size="14" fill="#2b2724" font-weight="bold">Column: ACL of report (dashed)</text>
+<text x="575" y="256.4" font-size="14" fill="#2b2724" text-anchor="middle">ada: read</text>
+<text x="575" y="273.9" font-size="14" fill="#2b2724" text-anchor="middle">bo: read, write</text>
+<text x="575" y="291.4" font-size="14" fill="#2b2724" text-anchor="middle">cy: read</text>
+</svg>

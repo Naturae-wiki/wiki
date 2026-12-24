@@ -61,6 +61,42 @@ sections:
     summary: The space of linear functionals on a vector space, underlying bras, covectors and one-forms.
     prerequisites:
     - algebra/linear-algebra/linear-operators
+  - id: algebra/linear-algebra/systems-of-linear-equations
+    title: "Systems of linear equations"
+    summary: "Gaussian elimination, pivots and free variables, and the three cases of none, one or infinitely many solutions."
+    prerequisites: []
+  - id: algebra/linear-algebra/matrices
+    title: "Matrices"
+    summary: "Arrays of numbers that represent linear maps, their product as composition, transpose and inverse."
+    prerequisites: [algebra/linear-algebra/systems-of-linear-equations]
+  - id: algebra/linear-algebra/determinants
+    title: "Determinants"
+    summary: "The signed volume factor of a square matrix, its computation, and why it vanishes exactly when the matrix is not invertible."
+    prerequisites: [algebra/linear-algebra/matrices]
+  - id: algebra/linear-algebra/rank-and-nullity
+    title: "Rank and nullity"
+    summary: "The dimensions of the image and kernel of a linear map and the theorem that adds them to that of the domain."
+    prerequisites: [algebra/linear-algebra/matrices, algebra/linear-algebra/linear-operators]
+  - id: algebra/linear-algebra/change-of-basis
+    title: "Change of basis"
+    summary: "How the coordinates of a vector and the matrix of a map change with the basis, and what similar matrices share."
+    prerequisites: [algebra/linear-algebra/matrices, algebra/linear-algebra/linear-operators]
+  - id: algebra/linear-algebra/gram-schmidt-process
+    title: "Gram-Schmidt process"
+    summary: "Turning any basis into an orthonormal one, orthogonal projections and the QR factorisation."
+    prerequisites: [algebra/linear-algebra/inner-product, algebra/linear-algebra/matrices]
+  - id: algebra/linear-algebra/singular-value-decomposition
+    title: "Singular value decomposition"
+    summary: "Every matrix is a rotation, a stretch along axes and another rotation, with the best low-rank approximations."
+    prerequisites: [algebra/linear-algebra/spectral-theorem, algebra/linear-algebra/rank-and-nullity]
+  - id: algebra/linear-algebra/cayley-hamilton-theorem
+    title: "Cayley-Hamilton theorem and minimal polynomial"
+    summary: "A matrix satisfies its own characteristic equation, and the smallest polynomial that annihilates it decides diagonalisability."
+    prerequisites: [algebra/linear-algebra/diagonalization, algebra/linear-algebra/determinants]
+  - id: algebra/linear-algebra/jordan-normal-form
+    title: "Jordan normal form"
+    summary: "The simplest matrix of an operator that cannot be diagonalised, built from chains of generalised eigenvectors."
+    prerequisites: [algebra/linear-algebra/cayley-hamilton-theorem, algebra/linear-algebra/rank-and-nullity]
 - id: algebra/group-theory
   title: Group theory
   from: MAT.12

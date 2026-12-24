@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 400" width="780" height="400" font-family="sans-serif">
+<path d="M290 42 L290 320" fill="none" stroke="#d5e1ea" stroke-width="170"/>
+<path d="M90 104 L90 312" fill="none" stroke="#8a837c" stroke-width="1.5"/>
+<path d="M290 104 L290 312" fill="none" stroke="#8a837c" stroke-width="1.5"/>
+<path d="M190 42 L190 320" fill="none" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M680 42 L680 320" fill="none" stroke="#d5e1ea" stroke-width="170"/>
+<path d="M480 104 L480 312" fill="none" stroke="#8a837c" stroke-width="1.5"/>
+<path d="M680 104 L680 312" fill="none" stroke="#8a837c" stroke-width="1.5"/>
+<path d="M580 42 L580 320" fill="none" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M528 148 L568 176" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M90 312 L93.5 303.7 L86.5 303.7 Z" fill="#8a837c"/>
+<rect x="52" y="74" width="76" height="28" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M290 312 L293.5 303.7 L286.5 303.7 Z" fill="#8a837c"/>
+<rect x="252" y="74" width="76" height="28" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="242" y="226" width="96" height="28" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="242" y="272" width="96" height="28" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M480 312 L483.5 303.7 L476.5 303.7 Z" fill="#8a837c"/>
+<rect x="442" y="74" width="76" height="28" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M680 312 L683.5 303.7 L676.5 303.7 Z" fill="#8a837c"/>
+<rect x="642" y="74" width="76" height="28" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="432" y="126" width="96" height="28" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M568 176 L563.2 168.4 L559.2 174.1 Z" fill="#2b2724"/>
+<rect x="432" y="182" width="96" height="28" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="632" y="226" width="96" height="28" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="632" y="272" width="96" height="28" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<text x="190" y="23.2" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">1. nothing is written</text>
+<text x="90" y="62.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">group 1</text>
+<text x="90" y="92.5" font-size="13" fill="#2b2724" text-anchor="middle">holds v0</text>
+<text x="290" y="62.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">group 2</text>
+<text x="290" y="92.5" font-size="13" fill="#2b2724" text-anchor="middle">holds v0</text>
+<text x="190" y="340.6" font-size="13" fill="#8C3B2E" text-anchor="middle">partition</text>
+<text x="290" y="244.6" font-size="13" fill="#2b2724" text-anchor="middle">read</text>
+<text x="290" y="290.6" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">answer: v0</text>
+<text x="190" y="370.9" font-size="14" fill="#5B7F3A" text-anchor="middle" font-weight="bold">correct: v0 is the latest value</text>
+<text x="580" y="23.2" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">2. v1 is written first</text>
+<text x="480" y="62.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">group 1</text>
+<text x="480" y="92.5" font-size="13" fill="#2b2724" text-anchor="middle">holds v0</text>
+<text x="680" y="62.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">group 2</text>
+<text x="680" y="92.5" font-size="13" fill="#2b2724" text-anchor="middle">holds v0</text>
+<text x="580" y="340.6" font-size="13" fill="#8C3B2E" text-anchor="middle">partition</text>
+<text x="480" y="144.6" font-size="13" fill="#2b2724" text-anchor="middle">write(v1)</text>
+<text x="573" y="190" font-size="20" fill="#8C3B2E" text-anchor="middle" font-weight="bold">×</text>
+<text x="480" y="200.6" font-size="13" fill="#2b2724" text-anchor="middle">answer: done</text>
+<text x="680" y="244.6" font-size="13" fill="#2b2724" text-anchor="middle">read</text>
+<text x="680" y="290.6" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">answer: v0</text>
+<text x="580" y="370.9" font-size="14" fill="#8C3B2E" text-anchor="middle" font-weight="bold">wrong: v1 was already written</text>
+<text x="390" y="394.6" font-size="13" fill="#2b2724" text-anchor="middle">The shaded events are the same in both executions.</text>
+</svg>

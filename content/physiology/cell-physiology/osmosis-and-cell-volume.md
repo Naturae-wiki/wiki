@@ -18,7 +18,7 @@ references:
     author: "G. S. Baturina, L. E. Katkova, C. P. Schmitt, E. I. Solenov, S. G. Zarogiannis"
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8533553/"
     license: "CC-BY-4.0"
-    note: "Regulatory volume increase and decrease and the osmolytes involved; entry of urea into shrunken cells restores their volume."
+    note: "Regulatory volume increase and decrease and the osmolytes involved; entry of urea into shrunken kidney duct cells restores their volume."
   - title: "Evidence for P-Glycoprotein Involvement in Cell Volume Regulation Using Coulter Sizing in Flow Cytometry"
     author: "J. Pasquier, D. Rioult, N. Abu-Kaoud, J. Hoarau-Véchot, M. Marin, F. Le Foll"
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4519844/"

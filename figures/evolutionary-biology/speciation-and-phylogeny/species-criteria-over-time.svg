@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="440" viewBox="0 0 660 440" font-family="Helvetica, Arial, sans-serif">
+<text x="20" y="24" font-size="13" fill="#2b2724" text-anchor="start" font-weight="bold">Probability that both samples pass</text>
+<line x1="175" y1="262" x2="625" y2="262" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="175" y1="262" x2="175" y2="47" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="170" y1="262" x2="175" y2="262" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="165" y="266" font-size="13" fill="#2b2724" text-anchor="end">0</text>
+<line x1="170" y1="154.5" x2="175" y2="154.5" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="165" y="158.5" font-size="13" fill="#2b2724" text-anchor="end">0.5</text>
+<line x1="170" y1="47" x2="175" y2="47" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="165" y="51" font-size="13" fill="#2b2724" text-anchor="end">1</text>
+<line x1="175" y1="154.5" x2="625" y2="154.5" stroke="#2b2724" stroke-width="0.8" stroke-linecap="round" stroke-dasharray="3 4"/>
+<path d="M175,262L180,262L185,258.5L190,238.1L195,202.3L200,164.2L205,131.4L210,106.2L215,87.8L220,74.8L225,65.9L230,59.8L235,55.6L240,52.8L245,50.9L250,49.6L255,48.8L260,48.2L265,47.8L270,47.5L275,47.4L280,47.2L285,47.2L290,47.1L295,47.1L300,47L305,47L310,47L315,47L320,47L325,47L330,47L335,47L340,47L345,47L350,47L355,47L360,47L365,47L370,47L375,47L380,47L385,47L390,47L395,47L400,47L405,47L410,47L415,47L420,47L425,47L430,47L435,47L440,47L445,47L450,47L455,47L460,47L465,47L470,47L475,47L480,47L485,47L490,47L495,47L500,47L505,47L510,47L515,47L520,47L525,47L530,47L535,47L540,47L545,47L550,47L555,47L560,47L565,47L570,47L575,47L580,47L585,47L590,47L595,47L600,47L605,47L610,47L615,47L620,47L625,47" fill="none" stroke="#8C3B2E" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M175,262L180,262L185,262L190,262L195,262L200,261.9L205,261.5L210,260.4L215,258.5L220,255.3L225,250.8L230,245.1L235,238.1L240,230.1L245,221.3L250,212L255,202.3L260,192.6L265,182.9L270,173.4L275,164.2L280,155.3L285,146.9L290,138.9L295,131.4L300,124.4L305,117.9L310,111.8L315,106.2L320,101L325,96.2L330,91.8L335,87.8L340,84.1L345,80.7L350,77.7L355,74.8L360,72.3L365,70L370,67.8L375,65.9L380,64.1L385,62.5L390,61.1L395,59.8L400,58.6L405,57.5L410,56.5L415,55.6L420,54.8L425,54.1L430,53.4L435,52.8L440,52.2L445,51.7L450,51.3L455,50.9L460,50.5L465,50.2L470,49.9L475,49.6L480,49.4L485,49.1L490,48.9L495,48.8L500,48.6L505,48.4L510,48.3L515,48.2L520,48.1L525,48L530,47.9L535,47.8L540,47.7L545,47.6L550,47.6L555,47.5L560,47.5L565,47.4L570,47.4L575,47.4L580,47.3L585,47.3L590,47.3L595,47.2L600,47.2L605,47.2L610,47.2L615,47.2L620,47.1L625,47.1" fill="none" stroke="#2F5D7C" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="8 4"/>
+<path d="M175,262L180,262L185,262L190,262L195,262L200,262L205,262L210,262L215,262L220,262L225,262L230,262L235,262L240,262L245,262L250,262L255,262L260,262L265,262L270,262L275,262L280,262L285,262L290,262L295,262L300,262L305,261.9L310,261.8L315,261.7L320,261.3L325,260.8L330,260L335,258.8L340,257.1L345,254.9L350,252.1L355,248.6L360,244.4L365,239.5L370,234L375,227.8L380,221.1L385,214L390,206.5L395,198.8L400,190.8L405,182.8L410,174.9L415,166.9L420,159.2L425,151.7L430,144.4L435,137.4L440,130.7L445,124.3L450,118.4L455,112.7L460,107.4L465,102.5L470,97.9L475,93.6L480,89.6L485,85.9L490,82.5L495,79.4L500,76.6L505,73.9L510,71.5L515,69.3L520,67.3L525,65.4L530,63.7L535,62.2L540,60.8L545,59.5L550,58.4L555,57.3L560,56.4L565,55.5L570,54.7L575,54L580,53.3L585,52.7L590,52.2L595,51.7L600,51.3L605,50.9L610,50.5L615,50.2L620,49.9L625,49.6" fill="none" stroke="#5B7F3A" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="2 4"/>
+<text x="227.5" y="39" font-size="13" fill="#8C3B2E" text-anchor="start">mitochondrial DNA</text>
+<text x="300" y="141.6" font-size="13" fill="#2F5D7C" text-anchor="start">one nuclear gene</text>
+<text x="462.5" y="128.7" font-size="13" fill="#5B7F3A" text-anchor="start">20 nuclear genes, all</text>
+<text x="165" y="315" font-size="13" fill="#8C3B2E" text-anchor="end">mitochondrial DNA</text>
+<rect x="175" y="300" width="26.4" height="21" rx="0" fill="#e9e2d3" stroke="#2b2724" stroke-width="1"/>
+<rect x="201.4" y="300" width="423.6" height="21" rx="0" fill="none" stroke="#8C3B2E" stroke-width="1.6"/>
+<text x="413.2" y="315" font-size="13" fill="#8C3B2E" text-anchor="middle">two species</text>
+<text x="165" y="345" font-size="13" fill="#2F5D7C" text-anchor="end">one nuclear gene</text>
+<rect x="175" y="330" width="105.5" height="21" rx="0" fill="#e9e2d3" stroke="#2b2724" stroke-width="1"/>
+<rect x="280.5" y="330" width="344.5" height="21" rx="0" fill="none" stroke="#2F5D7C" stroke-width="1.6"/>
+<text x="227.7" y="345" font-size="13" fill="#2b2724" text-anchor="middle">one species</text>
+<text x="452.7" y="345" font-size="13" fill="#2F5D7C" text-anchor="middle">two species</text>
+<text x="165" y="375" font-size="13" fill="#5B7F3A" text-anchor="end">20 nuclear genes, all</text>
+<rect x="175" y="360" width="248.1" height="21" rx="0" fill="#e9e2d3" stroke="#2b2724" stroke-width="1"/>
+<rect x="423.1" y="360" width="201.9" height="21" rx="0" fill="none" stroke="#5B7F3A" stroke-width="1.6"/>
+<text x="299" y="375" font-size="13" fill="#2b2724" text-anchor="middle">one species</text>
+<text x="524" y="375" font-size="13" fill="#5B7F3A" text-anchor="middle">two species</text>
+<line x1="175" y1="390" x2="175" y2="395" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="175" y="410" font-size="13" fill="#2b2724" text-anchor="middle">0</text>
+<line x1="225" y1="390" x2="225" y2="395" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="225" y="410" font-size="13" fill="#2b2724" text-anchor="middle">1</text>
+<line x1="275" y1="390" x2="275" y2="395" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="275" y="410" font-size="13" fill="#2b2724" text-anchor="middle">2</text>
+<line x1="325" y1="390" x2="325" y2="395" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="325" y="410" font-size="13" fill="#2b2724" text-anchor="middle">3</text>
+<line x1="375" y1="390" x2="375" y2="395" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="375" y="410" font-size="13" fill="#2b2724" text-anchor="middle">4</text>
+<line x1="425" y1="390" x2="425" y2="395" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="425" y="410" font-size="13" fill="#2b2724" text-anchor="middle">5</text>
+<line x1="475" y1="390" x2="475" y2="395" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="475" y="410" font-size="13" fill="#2b2724" text-anchor="middle">6</text>
+<line x1="525" y1="390" x2="525" y2="395" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="525" y="410" font-size="13" fill="#2b2724" text-anchor="middle">7</text>
+<line x1="575" y1="390" x2="575" y2="395" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="575" y="410" font-size="13" fill="#2b2724" text-anchor="middle">8</text>
+<line x1="625" y1="390" x2="625" y2="395" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="625" y="410" font-size="13" fill="#2b2724" text-anchor="middle">9</text>
+<line x1="175" y1="390" x2="625" y2="390" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="400" y="431" font-size="13" fill="#2b2724" text-anchor="middle">time since the populations separated (units of 2N generations)</text>
+</svg>

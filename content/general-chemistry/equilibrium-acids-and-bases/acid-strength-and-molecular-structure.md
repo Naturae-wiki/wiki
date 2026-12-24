@@ -120,7 +120,7 @@ $$
 
 ## Check of the rule
 
-The right panel of the figure compares the rule with measured constants. For $n=0$ the values lie between $7.5$ and $9.3$, for $n=1$ between $1.3$ (phosphorous acid, not plotted) and $3.3$, and acids with $n=2$, such as nitric and sulfuric acid, are strong. The rule is good to about one or two units, a factor of ten to a hundred in $K_\mathrm a$.
+The right panel of the figure compares the rule with measured constants. For the plotted acids with $n=0$ the values lie between $7.5$ and $9.3$ (hypoiodous acid, $\mathrm{HOI}$, is further off, at about $10.5$), for $n=1$ between $1.3$ (phosphorous acid, not plotted) and $3.3$, and acids with $n=2$, such as nitric and sulfuric acid, are strong. The rule is usually good to about one or two units, a factor of ten to a hundred in $K_\mathrm a$.
 
 Carbonic acid seems to fail: with $n=1$ it should have $\mathrm pK_\mathrm a\approx3$, and the tabulated value is $6.37$. The reason is that the table counts all dissolved carbon dioxide as acid, while only a small part of it is present as $\mathrm{CO(OH)_2}$. The constant of sulfurous acid is of the same kind: it counts dissolved $\mathrm{SO_2}$, the main species, so its agreement with the rule is partly fortuitous.
 

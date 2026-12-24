@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="440" viewBox="0 0 660 440" font-family="Helvetica, Arial, sans-serif">
+<text x="12" y="22" font-size="13" fill="#2b2724" text-anchor="start" font-weight="bold">CYTOPLASM: RanGTP scarce</text>
+<text x="12" y="428" font-size="13" fill="#2b2724" text-anchor="start" font-weight="bold">NUCLEUS: RanGTP abundant</text>
+<text x="180" y="50" font-size="14" fill="#2F5D7C" text-anchor="middle" font-weight="bold">Import cycle</text>
+<text x="495" y="50" font-size="14" fill="#8C3B2E" text-anchor="middle" font-weight="bold">Export cycle</text>
+<rect x="-10" y="205" width="86" height="26" rx="12" fill="#e8dfcc" stroke="#2b2724" stroke-width="2"/>
+<rect x="124" y="205" width="112" height="26" rx="12" fill="#e8dfcc" stroke="#2b2724" stroke-width="2"/>
+<rect x="284" y="205" width="112" height="26" rx="12" fill="#e8dfcc" stroke="#2b2724" stroke-width="2"/>
+<rect x="444" y="205" width="102" height="26" rx="12" fill="#e8dfcc" stroke="#2b2724" stroke-width="2"/>
+<rect x="594" y="205" width="76" height="26" rx="12" fill="#e8dfcc" stroke="#2b2724" stroke-width="2"/>
+<text x="180" y="222" font-size="13" fill="#2b2724" text-anchor="middle">envelope</text>
+<text x="340" y="222" font-size="13" fill="#2b2724" text-anchor="middle">envelope</text>
+<rect x="48" y="103.5" width="104" height="43" rx="6" fill="#ffffff" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="100" y="121.5" font-size="13" fill="#2b2724" text-anchor="middle">importin</text>
+<text x="100" y="138.5" font-size="13" fill="#2b2724" text-anchor="middle">+ NLS cargo</text>
+<rect x="208" y="103.5" width="104" height="43" rx="6" fill="#ffffff" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="260" y="121.5" font-size="13" fill="#2b2724" text-anchor="middle">importin</text>
+<text x="260" y="138.5" font-size="13" fill="#2b2724" text-anchor="middle">+ RanGTP</text>
+<rect x="48" y="288.5" width="104" height="43" rx="6" fill="#ffffff" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="100" y="306.5" font-size="13" fill="#2b2724" text-anchor="middle">importin</text>
+<text x="100" y="323.5" font-size="13" fill="#2b2724" text-anchor="middle">+ NLS cargo</text>
+<rect x="208" y="288.5" width="104" height="43" rx="6" fill="#ffffff" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="260" y="306.5" font-size="13" fill="#2b2724" text-anchor="middle">importin</text>
+<text x="260" y="323.5" font-size="13" fill="#2b2724" text-anchor="middle">+ RanGTP</text>
+<line x1="100" y1="150" x2="100" y2="278" stroke="#2F5D7C" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="100,284 103.6,276 96.4,276" fill="#2F5D7C"/>
+<line x1="260" y1="284" x2="260" y2="156" stroke="#2F5D7C" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="260,150 256.4,158 263.6,158" fill="#2F5D7C"/>
+<line x1="154" y1="310" x2="200" y2="310" stroke="#2F5D7C" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="206,310 198,306.4 198,313.6" fill="#2F5D7C"/>
+<line x1="206" y1="125" x2="160" y2="125" stroke="#2F5D7C" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="154,125 162,128.6 162,121.4" fill="#2F5D7C"/>
+<text x="180" y="352" font-size="13" fill="#2b2724" text-anchor="middle">RanGTP binds, cargo is released</text>
+<text x="180" y="92" font-size="13" fill="#2b2724" text-anchor="middle">RanGAP: GTP hydrolysed, Ran leaves</text>
+<rect x="359" y="103.5" width="122" height="43" rx="6" fill="#ffffff" stroke="#8C3B2E" stroke-width="1.5"/>
+<text x="420" y="121.5" font-size="13" fill="#2b2724" text-anchor="middle">exportin + NES</text>
+<text x="420" y="138.5" font-size="13" fill="#2b2724" text-anchor="middle">cargo + RanGTP</text>
+<rect x="359" y="288.5" width="122" height="43" rx="6" fill="#ffffff" stroke="#8C3B2E" stroke-width="1.5"/>
+<text x="420" y="306.5" font-size="13" fill="#2b2724" text-anchor="middle">exportin + NES</text>
+<text x="420" y="323.5" font-size="13" fill="#2b2724" text-anchor="middle">cargo + RanGTP</text>
+<rect x="540" y="103.5" width="90" height="43" rx="6" fill="#ffffff" stroke="#8C3B2E" stroke-width="1.5"/>
+<text x="585" y="121.5" font-size="13" fill="#2b2724" text-anchor="middle">exportin</text>
+<text x="585" y="138.5" font-size="13" fill="#2b2724" text-anchor="middle">alone</text>
+<rect x="540" y="288.5" width="90" height="43" rx="6" fill="#ffffff" stroke="#8C3B2E" stroke-width="1.5"/>
+<text x="585" y="306.5" font-size="13" fill="#2b2724" text-anchor="middle">exportin</text>
+<text x="585" y="323.5" font-size="13" fill="#2b2724" text-anchor="middle">alone</text>
+<line x1="420" y1="284" x2="420" y2="156" stroke="#8C3B2E" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="420,150 416.4,158 423.6,158" fill="#8C3B2E"/>
+<line x1="570" y1="150" x2="570" y2="278" stroke="#8C3B2E" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="570,284 573.6,276 566.4,276" fill="#8C3B2E"/>
+<line x1="483" y1="125" x2="532" y2="125" stroke="#8C3B2E" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="538,125 530,121.4 530,128.6" fill="#8C3B2E"/>
+<line x1="538" y1="310" x2="489" y2="310" stroke="#8C3B2E" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="483,310 491,313.6 491,306.4" fill="#8C3B2E"/>
+<text x="500" y="352" font-size="13" fill="#2b2724" text-anchor="middle">cargo and RanGTP bind together</text>
+<text x="500" y="92" font-size="13" fill="#2b2724" text-anchor="middle">RanGAP: GTP hydrolysed, all released</text>
+<rect x="140" y="370" width="380" height="32" rx="6" fill="#eef2e6" stroke="#5B7F3A" stroke-width="1.5"/>
+<text x="330" y="391" font-size="13" fill="#2b2724" text-anchor="middle">RCC1 on chromatin: RanGDP + GTP → RanGTP + GDP</text>
+</svg>

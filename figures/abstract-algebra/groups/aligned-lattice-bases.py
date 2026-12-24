@@ -1,0 +1,28 @@
+import sys
+from pathlib import Path
+sys.path.insert(0, str(next(p for p in Path(__file__).resolve().parents if p.name == "figures")))
+from naturae import plt, np, INK, RED, BLUE, GREEN, OCHRE, arrow, bare, save
+
+# K = <(2,4), (6,8)> = <2 f1, 4 f2> with f1 = (1,2), f2 = (0,1)
+fig, ax = plt.subplots(figsize=(5, 6))
+xs, ys = range(-1, 5), range(-1, 10)
+Z = np.array([(x, y) for x in xs for y in ys])
+A = np.array([[2, 4], [6, 8]])
+coef = Z @ np.linalg.inv(A)
+inK = np.all(np.abs(coef - np.round(coef)) < 1e-9, axis=1)
+f1, f2 = np.array([1, 2]), np.array([0, 1])
+cell = np.array([(0, 0), 2 * f1, 2 * f1 + 4 * f2, 4 * f2])
+ax.fill(*cell.T, fc=OCHRE, alpha=0.18)
+ax.plot(*np.vstack([cell, cell[:1]]).T, color=OCHRE, lw=1.2)
+ax.scatter(*Z[~inK].T, s=9, color=INK, zorder=3)
+ax.scatter(*Z[inK].T, s=70, color=BLUE, zorder=3)
+reps = np.array([a * f1 + b * f2 for a in range(2) for b in range(4)])
+ax.scatter(*reps.T, s=130, facecolors="none", edgecolors=RED, lw=1.3, zorder=4)
+arrow(ax, (0, 0), f1, color=GREEN)
+arrow(ax, (0, 0), f2, color=GREEN)
+ax.text(0.68, 0.8, "$f_1$", color=GREEN)
+ax.text(-0.45, 0.5, "$f_2$", color=GREEN)
+ax.text(2.15, 3.45, "$2f_1$", color=BLUE)
+ax.text(-0.8, 4.15, "$4f_2$", color=BLUE)
+bare(ax)
+save(fig)
