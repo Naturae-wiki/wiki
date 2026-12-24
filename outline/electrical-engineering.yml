@@ -1,0 +1,162 @@
+area: electrical-engineering
+title: "Electrical and electronic engineering"
+sections:
+  - id: electrical-engineering/circuit-analysis
+    title: "Circuit analysis"
+    pages:
+      - id: electrical-engineering/circuit-analysis/nodal-and-mesh-analysis
+        title: "Nodal and mesh analysis"
+        summary: "Two systematic ways to turn any linear circuit into a small set of equations, and the matrix form that circuit simulators solve."
+        prerequisites: [electromagnetism/circuits/kirchhoffs-laws, algebra/linear-algebra/linear-operators]
+      - id: electrical-engineering/circuit-analysis/laplace-circuit-analysis
+        title: "Circuits in the Laplace domain"
+        summary: "Replacing inductors and capacitors by impedances in s, with their initial conditions as sources, to find transients and transfer functions by algebra."
+        prerequisites: [electrical-engineering/circuit-analysis/nodal-and-mesh-analysis, electromagnetism/circuits/impedance, analysis/fourier-analysis-and-transforms/laplace-transform]
+      - id: electrical-engineering/circuit-analysis/three-phase-circuits
+        title: "Three-phase circuits"
+        summary: "Balanced three-phase voltages, star and delta connections, line and phase quantities, and why the total power is constant in time."
+        prerequisites: [electromagnetism/circuits/phasors, electromagnetism/circuits/ac-power]
+      - id: electrical-engineering/circuit-analysis/power-factor-correction
+        title: "Power factor correction"
+        summary: "Reactive current and the losses it causes in the supply, and how to size the capacitor that brings the power factor of a load close to one."
+        prerequisites: [electromagnetism/circuits/ac-power]
+
+  - id: electrical-engineering/analog-electronics
+    title: "Analogue electronics"
+    pages:
+      - id: electrical-engineering/analog-electronics/rectifiers-and-smoothing
+        title: "Rectifiers and smoothing"
+        summary: "Half-wave and bridge rectifiers, the reservoir capacitor, ripple voltage, and the peak currents that diodes must carry."
+        prerequisites: [electromagnetism/electronics/diodes, electromagnetism/circuits/rc-and-rl-circuits]
+      - id: electrical-engineering/analog-electronics/transistor-biasing
+        title: "Transistor biasing"
+        summary: "How a load line and a bias network set the quiescent point of a bipolar or field-effect transistor and keep it stable against spread and temperature."
+        prerequisites: [electromagnetism/electronics/transistors, electromagnetism/circuits/network-theorems]
+      - id: electrical-engineering/analog-electronics/small-signal-models
+        title: "Small-signal transistor models"
+        summary: "Linearising a transistor around its operating point: transconductance, input and output resistance, and the hybrid-pi equivalent circuit."
+        prerequisites: [electrical-engineering/analog-electronics/transistor-biasing]
+      - id: electrical-engineering/analog-electronics/single-stage-amplifiers
+        title: "Single-stage amplifiers"
+        summary: "Voltage gain, input and output resistance of the common-emitter, common-collector and common-base stages and of their field-effect counterparts."
+        prerequisites: [electrical-engineering/analog-electronics/small-signal-models]
+      - id: electrical-engineering/analog-electronics/differential-amplifiers
+        title: "Differential amplifiers and current mirrors"
+        summary: "The matched transistor pair that amplifies a difference and rejects what is common, biased and loaded by current mirrors."
+        prerequisites: [electrical-engineering/analog-electronics/single-stage-amplifiers]
+      - id: electrical-engineering/analog-electronics/amplifier-frequency-response
+        title: "Frequency response of amplifiers"
+        summary: "Coupling and parasitic capacitances, the Miller effect, bandwidth, and the constant gain-bandwidth product of a one-pole amplifier."
+        prerequisites: [electrical-engineering/analog-electronics/single-stage-amplifiers, signals-and-systems/linear-systems/bode-plots]
+      - id: electrical-engineering/analog-electronics/feedback-amplifiers
+        title: "Negative feedback in amplifiers"
+        summary: "How feedback trades gain for accuracy, bandwidth and better input and output resistance, and when it makes an amplifier unstable."
+        prerequisites: [electromagnetism/electronics/operational-amplifiers, electrical-engineering/analog-electronics/amplifier-frequency-response]
+      - id: electrical-engineering/analog-electronics/active-filters
+        title: "Active filters"
+        summary: "Sallen-Key and state-variable sections built on operational amplifiers, and Butterworth and Chebyshev responses assembled from them."
+        prerequisites: [electromagnetism/electronics/operational-amplifiers, electromagnetism/circuits/electric-filters, signals-and-systems/linear-systems/poles-and-zeros]
+      - id: electrical-engineering/analog-electronics/electronic-oscillators
+        title: "Electronic oscillators"
+        summary: "The Barkhausen condition, Wien-bridge, Colpitts and quartz crystal oscillators, and how nonlinearity sets the amplitude."
+        prerequisites: [electrical-engineering/analog-electronics/feedback-amplifiers, electromagnetism/circuits/circuit-resonance]
+      - id: electrical-engineering/analog-electronics/phase-locked-loops
+        title: "Phase-locked loops"
+        summary: "A feedback loop that makes an oscillator follow the phase of a reference: its linear model, loop filter, lock and use in frequency synthesis."
+        prerequisites: [electrical-engineering/analog-electronics/electronic-oscillators, control-engineering/classical-control/feedback-control-systems]
+
+  - id: electrical-engineering/integrated-and-embedded-electronics
+    title: "Integrated and embedded electronics"
+    pages:
+      - id: electrical-engineering/integrated-and-embedded-electronics/cmos-logic-gates
+        title: "CMOS logic gates"
+        summary: "Complementary transistor pairs as switches, the inverter transfer curve and noise margins, switching delay, and static and dynamic power."
+        prerequisites: [electromagnetism/electronics/transistors, electromagnetism/electronics/digital-electronics]
+      - id: electrical-engineering/integrated-and-embedded-electronics/integrated-circuit-fabrication
+        title: "Integrated circuit fabrication"
+        summary: "How oxidation, photolithography, etching, doping and metal deposition build a chip layer by layer, and how defects set the yield."
+        prerequisites: [condensed-matter-physics/semiconductors/doping, electrical-engineering/integrated-and-embedded-electronics/cmos-logic-gates]
+      - id: electrical-engineering/integrated-and-embedded-electronics/microcontrollers
+        title: "Microcontrollers and embedded systems"
+        summary: "Processor, memory, timers, converters and serial buses on one chip, interrupts, and how a program meets real-time deadlines."
+        prerequisites: [computer-architecture/processors/von-neumann-architecture, electromagnetism/electronics/adc-and-dac]
+      - id: electrical-engineering/integrated-and-embedded-electronics/electromagnetic-compatibility
+        title: "Electromagnetic compatibility"
+        summary: "How circuits disturb each other by conduction, capacitive and inductive coupling and radiation, and how layout, filtering and shielding limit it."
+        prerequisites: [electromagnetism/induction/self-and-mutual-inductance, electromagnetism/electrostatics-in-vacuum/capacitance, electromagnetism/circuits/electric-filters]
+
+  - id: electrical-engineering/power-electronics
+    title: "Power electronics"
+    pages:
+      - id: electrical-engineering/power-electronics/power-semiconductor-switches
+        title: "Power semiconductor switches"
+        summary: "Diodes, MOSFETs, IGBTs and thyristors used as switches: conduction and switching losses, safe operating area and wide-bandgap devices."
+        prerequisites: [electromagnetism/electronics/transistors, electromagnetism/electronics/diodes]
+      - id: electrical-engineering/power-electronics/buck-converter
+        title: "Buck converter"
+        summary: "The step-down switching converter: volt-second balance, inductor ripple, output ripple and the limit of continuous conduction."
+        prerequisites: [electrical-engineering/power-electronics/power-semiconductor-switches, electromagnetism/circuits/rc-and-rl-circuits]
+      - id: electrical-engineering/power-electronics/boost-and-buck-boost-converters
+        title: "Boost and buck-boost converters"
+        summary: "Switching converters that raise or invert a voltage, their ideal conversion ratios, and how parasitic resistance limits the gain."
+        prerequisites: [electrical-engineering/power-electronics/buck-converter]
+      - id: electrical-engineering/power-electronics/isolated-dc-dc-converters
+        title: "Isolated DC-DC converters"
+        summary: "Flyback, forward and bridge converters, in which a high-frequency transformer isolates the load and sets the voltage ratio."
+        prerequisites: [electrical-engineering/power-electronics/boost-and-buck-boost-converters, electrical-engineering/electrical-machines/power-transformers]
+      - id: electrical-engineering/power-electronics/inverters-and-pulse-width-modulation
+        title: "Inverters and pulse-width modulation"
+        summary: "Turning direct into alternating voltage with a switching bridge, sinusoidal pulse-width modulation, and the harmonics it leaves."
+        prerequisites: [electrical-engineering/power-electronics/power-semiconductor-switches, analysis/fourier-analysis-and-transforms/fourier-series]
+
+  - id: electrical-engineering/electrical-machines
+    title: "Electrical machines"
+    pages:
+      - id: electrical-engineering/electrical-machines/magnetic-circuits
+        title: "Magnetic circuits"
+        summary: "Magnetomotive force and reluctance, the effect of an air gap, saturation, and hysteresis and eddy-current losses in iron cores."
+        prerequisites: [electromagnetism/magnetostatics/amperes-law, electromagnetism/fields-in-matter/ferromagnetism]
+      - id: electrical-engineering/electrical-machines/power-transformers
+        title: "Power transformers"
+        summary: "From the ideal transformer to its equivalent circuit, with open-circuit and short-circuit tests, voltage regulation and efficiency."
+        prerequisites: [electrical-engineering/electrical-machines/magnetic-circuits, electromagnetism/induction/self-and-mutual-inductance, electromagnetism/circuits/impedance]
+      - id: electrical-engineering/electrical-machines/dc-motors
+        title: "DC motors"
+        summary: "Back electromotive force and torque constant, the linear speed-torque line, starting current, efficiency and speed control of direct-current motors."
+        prerequisites: [electromagnetism/magnetostatics/magnetic-torque, electromagnetism/induction/faradays-law]
+      - id: electrical-engineering/electrical-machines/synchronous-machines
+        title: "Synchronous machines"
+        summary: "The rotating magnetic field, the synchronous reactance and power angle, and how generators exchange active and reactive power with the grid."
+        prerequisites: [electrical-engineering/circuit-analysis/three-phase-circuits, electrical-engineering/electrical-machines/magnetic-circuits]
+      - id: electrical-engineering/electrical-machines/induction-motors
+        title: "Induction motors"
+        summary: "Slip, the per-phase equivalent circuit, the torque-speed curve and its maximum, and starting and speed control of the induction motor."
+        prerequisites: [electrical-engineering/circuit-analysis/three-phase-circuits, electrical-engineering/electrical-machines/power-transformers]
+      - id: electrical-engineering/electrical-machines/brushless-and-stepper-motors
+        title: "Brushless and stepper motors"
+        summary: "Permanent-magnet motors commutated by electronics, field-oriented control in outline, and stepper motors that move by fixed angles."
+        prerequisites: [electrical-engineering/electrical-machines/dc-motors, electrical-engineering/electrical-machines/synchronous-machines, electrical-engineering/power-electronics/inverters-and-pulse-width-modulation]
+
+  - id: electrical-engineering/power-systems
+    title: "Electric power systems"
+    pages:
+      - id: electrical-engineering/power-systems/power-transmission-lines
+        title: "Overhead lines and cables"
+        summary: "Why power is sent at high voltage, line resistance, inductance and capacitance, voltage drop, and when direct current is the better choice."
+        prerequisites: [electrical-engineering/circuit-analysis/three-phase-circuits, electromagnetism/electromagnetic-waves/transmission-lines]
+      - id: electrical-engineering/power-systems/power-flow-analysis
+        title: "Power flow analysis"
+        summary: "The nonlinear equations that link voltages and powers at the nodes of a grid, per-unit quantities, and their solution by Newton's method."
+        prerequisites: [electrical-engineering/power-systems/power-transmission-lines, electrical-engineering/circuit-analysis/nodal-and-mesh-analysis, numerical-analysis/core-algorithms/root-finding]
+      - id: electrical-engineering/power-systems/faults-and-protection
+        title: "Faults and protection"
+        summary: "Short-circuit currents, symmetrical components for unbalanced faults, and the relays, breakers and fuses that isolate a fault."
+        prerequisites: [electrical-engineering/power-systems/power-flow-analysis, electrical-engineering/electrical-machines/synchronous-machines]
+      - id: electrical-engineering/power-systems/grid-frequency-control
+        title: "Grid frequency control"
+        summary: "How the balance of generation and load sets the frequency, the inertia of rotating machines, and primary and secondary control."
+        prerequisites: [electrical-engineering/electrical-machines/synchronous-machines, control-engineering/classical-control/feedback-control-systems]
+      - id: electrical-engineering/power-systems/electrical-safety-and-earthing
+        title: "Electrical safety and earthing"
+        summary: "What current through the body depends on, earthing systems, protective conductors, and how fuses and residual-current devices disconnect a fault."
+        prerequisites: [electromagnetism/circuits/kirchhoffs-laws, electromagnetism/electric-current/ohms-law]
