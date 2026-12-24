@@ -11,7 +11,7 @@ from naturae import plt, np, INK, RED, BLUE, GREEN, OCHRE, arrow, bare, save  # 
 R, a, b = 8.314, 0.137, 3.87e-5
 fig, ax = plt.subplots(figsize=(5.5, 3.4))
 for T, col in [(150, BLUE), (200, GREEN), (300, OCHRE), (600, RED)]:
-    v = np.logspace(np.log10(b * 1.6), -1.5, 600)
+    v = np.logspace(np.log10(b * 1.2), -1.5, 600)
     p = R * T / (v - b) - a / v**2
     ok = (p > 0) & (p < 4e7) & (np.gradient(p, v) < 0)
     ax.plot(p[ok] / 1e6, (p * v / (R * T))[ok], color=col, label=f"{T} K")

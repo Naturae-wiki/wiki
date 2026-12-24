@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 500" width="680" height="500" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<text x="165" y="18" text-anchor="middle" font-weight="bold">membrane as a circuit</text>
+<text x="165" y="38" text-anchor="middle" >inside, potential V</text>
+<text x="165" y="228" text-anchor="middle" >outside</text>
+<path d="M40 48H300M40 212H300" fill="none" stroke="#2b2724" stroke-width="2" />
+<path d="M50 48V122M50 136V212M36 122H64M36 136H64" fill="none" stroke="#2b2724" stroke-width="2" />
+<text x="74" y="134" text-anchor="start" >C</text>
+<path d="M125 48V70M125 118V152M125 162V212" fill="none" stroke="#8C3B2E" stroke-width="2" />
+<rect x="117" y="70" width="16" height="48" fill="white" stroke="#8C3B2E" stroke-width="2"/>
+<path d="M105 112L143 78M134 80L143 78L140 87" fill="none" stroke="#8C3B2E" stroke-width="1.6" />
+<path d="M111 152H139" fill="none" stroke="#8C3B2E" stroke-width="2" />
+<path d="M118 162H132" fill="none" stroke="#8C3B2E" stroke-width="4" />
+<text x="139" y="104" text-anchor="start" fill="#8C3B2E">g<tspan dy="4" font-size="11">Na</tspan></text>
+<text x="142" y="162" text-anchor="start" fill="#8C3B2E">E<tspan dy="4" font-size="11">Na</tspan></text>
+<path d="M205 48V70M205 118V152M205 162V212" fill="none" stroke="#2F5D7C" stroke-width="2" />
+<rect x="197" y="70" width="16" height="48" fill="white" stroke="#2F5D7C" stroke-width="2"/>
+<path d="M185 112L223 78M214 80L223 78L220 87" fill="none" stroke="#2F5D7C" stroke-width="1.6" />
+<path d="M191 162H219" fill="none" stroke="#2F5D7C" stroke-width="2" />
+<path d="M198 152H212" fill="none" stroke="#2F5D7C" stroke-width="4" />
+<text x="219" y="104" text-anchor="start" fill="#2F5D7C">g<tspan dy="4" font-size="11">K</tspan></text>
+<text x="222" y="162" text-anchor="start" fill="#2F5D7C">E<tspan dy="4" font-size="11">K</tspan></text>
+<path d="M285 48V70M285 118V152M285 162V212" fill="none" stroke="#2b2724" stroke-width="2" />
+<rect x="277" y="70" width="16" height="48" fill="white" stroke="#2b2724" stroke-width="2"/>
+<path d="M271 162H299" fill="none" stroke="#2b2724" stroke-width="2" />
+<path d="M278 152H292" fill="none" stroke="#2b2724" stroke-width="4" />
+<text x="299" y="98" text-anchor="start" fill="#2b2724">g<tspan dy="4" font-size="11">L</tspan></text>
+<text x="302" y="162" text-anchor="start" fill="#2b2724">E<tspan dy="4" font-size="11">L</tspan></text>
+<path d="M410 36V205H660" fill="none" stroke="#2b2724" stroke-width="1.4" />
+<path d="M410 205v5" fill="none" stroke="#2b2724" stroke-width="1.4" />
+<text x="410" y="223" text-anchor="middle" >−100</text>
+<path d="M472 205v5" fill="none" stroke="#2b2724" stroke-width="1.4" />
+<text x="472" y="223" text-anchor="middle" >−65</text>
+<path d="M517 205v5" fill="none" stroke="#2b2724" stroke-width="1.4" />
+<text x="517" y="223" text-anchor="middle" >−40</text>
+<path d="M589 205v5" fill="none" stroke="#2b2724" stroke-width="1.4" />
+<text x="589" y="223" text-anchor="middle" >0</text>
+<path d="M660 205v5" fill="none" stroke="#2b2724" stroke-width="1.4" />
+<text x="660" y="223" text-anchor="middle" >40</text>
+<path d="M410 205h-5" fill="none" stroke="#2b2724" stroke-width="1.4" />
+<text x="402" y="209" text-anchor="end" >0</text>
+<path d="M410 120h-5" fill="none" stroke="#2b2724" stroke-width="1.4" />
+<text x="402" y="124" text-anchor="end" >0.5</text>
+<path d="M410 36h-5" fill="none" stroke="#2b2724" stroke-width="1.4" />
+<text x="402" y="40" text-anchor="end" >1</text>
+<text x="535" y="239" text-anchor="middle" >voltage V (mV)</text>
+<text x="535" y="24" text-anchor="middle" font-weight="bold">steady value of each gate</text>
+<path d="M410 205L417 205L424 205L431 205L439 204L446 204L453 203L460 201L467 199L474 195L481 189L489 181L496 169L503 155L510 138L517 120L524 103L531 88L539 75L546 65L553 57L560 51L567 47L574 44L581 42L589 40L596 39L603 38L610 38L617 37L624 37L631 37L639 37L646 36L653 36L660 36" fill="none" stroke="#8C3B2E" stroke-width="2.4" />
+<path d="M410 37L417 37L424 38L431 40L439 43L446 48L453 56L460 69L467 87L474 110L481 134L489 156L496 173L503 184L510 192L517 196L524 199L531 201L539 202L546 203L553 203L560 204L567 204L574 204L581 204L589 205L596 205L603 205L610 205L617 205L624 205L631 205L639 205L646 205L653 205L660 205" fill="none" stroke="#B07A2A" stroke-width="2.4" stroke-dasharray="3 3"/>
+<path d="M410 201L417 199L424 196L431 193L439 189L446 183L453 176L460 168L467 159L474 149L481 138L489 127L496 117L503 107L510 98L517 90L524 83L531 77L539 72L546 68L553 64L560 61L567 58L574 55L581 53L589 51L596 50L603 48L610 47L617 46L624 45L631 44L639 44L646 43L653 42L660 42" fill="none" stroke="#2F5D7C" stroke-width="2.4" stroke-dasharray="9 4"/>
+<path d="M472 205V36" fill="none" stroke="#2b2724" stroke-width="1" stroke-dasharray="1 4"/>
+<text x="476" y="50" text-anchor="start" font-size="11">rest</text>
+<text x="428" y="64" text-anchor="middle" fill="#B07A2A" font-size="15">h</text>
+<text x="448" y="160" text-anchor="middle" fill="#2F5D7C" font-size="15">n</text>
+<text x="551" y="118" text-anchor="middle" fill="#8C3B2E" font-size="15">m</text>
+<path d="M50 290V450H300" fill="none" stroke="#2b2724" stroke-width="1.4" />
+<path d="M50 450v5" fill="none" stroke="#2b2724" stroke-width="1.4" />
+<text x="50" y="468" text-anchor="middle" >−100</text>
+<path d="M112 450v5" fill="none" stroke="#2b2724" stroke-width="1.4" />
+<text x="112" y="468" text-anchor="middle" >−65</text>
+<path d="M157 450v5" fill="none" stroke="#2b2724" stroke-width="1.4" />
+<text x="157" y="468" text-anchor="middle" >−40</text>
+<path d="M229 450v5" fill="none" stroke="#2b2724" stroke-width="1.4" />
+<text x="229" y="468" text-anchor="middle" >0</text>
+<path d="M300 450v5" fill="none" stroke="#2b2724" stroke-width="1.4" />
+<text x="300" y="468" text-anchor="middle" >40</text>
+<path d="M50 450h-5" fill="none" stroke="#2b2724" stroke-width="1.4" />
+<text x="42" y="454" text-anchor="end" >0</text>
+<path d="M50 370h-5" fill="none" stroke="#2b2724" stroke-width="1.4" />
+<text x="42" y="374" text-anchor="end" >5</text>
+<path d="M50 290h-5" fill="none" stroke="#2b2724" stroke-width="1.4" />
+<text x="42" y="294" text-anchor="end" >10</text>
+<text x="175" y="484" text-anchor="middle" >voltage V (mV)</text>
+<text x="175" y="278" text-anchor="middle" font-weight="bold">time constant (ms)</text>
+<path d="M50 449L57 449L64 449L71 449L79 449L86 448L93 448L100 447L107 447L114 446L121 445L129 444L136 443L143 443L150 442L157 442L164 442L171 442L179 443L186 443L193 444L200 444L207 445L214 445L221 446L229 446L236 446L243 447L250 447L257 447L264 447L271 448L279 448L286 448L293 448L300 448" fill="none" stroke="#8C3B2E" stroke-width="2.4" />
+<path d="M50 410L57 402L64 391L71 379L79 365L86 349L93 334L100 320L107 313L114 315L121 327L129 346L136 366L143 384L150 399L157 410L164 417L171 423L179 426L186 429L193 431L200 432L207 432L214 433L221 433L229 434L236 434L243 434L250 434L257 434L264 434L271 434L279 434L286 434L293 434L300 434" fill="none" stroke="#B07A2A" stroke-width="2.4" stroke-dasharray="3 3"/>
+<path d="M50 369L57 366L64 363L71 361L79 359L86 358L93 357L100 358L107 360L114 364L121 368L129 373L136 378L143 383L150 389L157 394L164 398L171 403L179 407L186 410L193 413L200 416L207 418L214 420L221 422L229 424L236 425L243 427L250 428L257 429L264 430L271 431L279 432L286 432L293 433L300 434" fill="none" stroke="#2F5D7C" stroke-width="2.4" stroke-dasharray="9 4"/>
+<text x="139" y="318" text-anchor="start" fill="#B07A2A">h, sodium shuts</text>
+<text x="189" y="398" text-anchor="start" fill="#2F5D7C">n, potassium opens</text>
+<text x="59" y="434" text-anchor="start" fill="#8C3B2E">m, sodium opens</text>
+<path d="M410 290V450H660" fill="none" stroke="#2b2724" stroke-width="1.4" />
+<path d="M435 450v5" fill="none" stroke="#2b2724" stroke-width="1.4" />
+<text x="435" y="468" text-anchor="middle" >0</text>
+<path d="M485 450v5" fill="none" stroke="#2b2724" stroke-width="1.4" />
+<text x="485" y="468" text-anchor="middle" >2</text>
+<path d="M535 450v5" fill="none" stroke="#2b2724" stroke-width="1.4" />
+<text x="535" y="468" text-anchor="middle" >4</text>
+<path d="M585 450v5" fill="none" stroke="#2b2724" stroke-width="1.4" />
+<text x="585" y="468" text-anchor="middle" >6</text>
+<path d="M635 450v5" fill="none" stroke="#2b2724" stroke-width="1.4" />
+<text x="635" y="468" text-anchor="middle" >8</text>
+<path d="M410 450h-5" fill="none" stroke="#2b2724" stroke-width="1.4" />
+<text x="402" y="454" text-anchor="end" >0</text>
+<path d="M410 404h-5" fill="none" stroke="#2b2724" stroke-width="1.4" />
+<text x="402" y="408" text-anchor="end" >10</text>
+<path d="M410 359h-5" fill="none" stroke="#2b2724" stroke-width="1.4" />
+<text x="402" y="363" text-anchor="end" >20</text>
+<path d="M410 313h-5" fill="none" stroke="#2b2724" stroke-width="1.4" />
+<text x="402" y="317" text-anchor="end" >30</text>
+<text x="535" y="484" text-anchor="middle" >time after the step (ms)</text>
+<text x="535" y="278" text-anchor="middle" font-weight="bold">clamp: step from −65 to 0 mV</text>
+<path d="M410 450L435 450L435 450L438 435L440 399L442 362L445 336L448 322L450 317L452 319L455 324L458 331L460 340L462 348L465 357L472 379L480 396L488 410L495 419L502 427L510 432L518 436L525 440L532 442L540 444L548 445L555 446L562 446L570 447L578 447L585 448L592 448L600 448L608 448L615 448L622 448L630 448L638 448L645 449L652 449L660 449" fill="none" stroke="#8C3B2E" stroke-width="2.4" />
+<path d="M410 448L435 448L435 448L438 447L440 446L442 445L445 444L448 442L450 440L452 438L455 435L458 433L460 430L462 428L465 425L472 417L480 408L488 400L495 392L502 385L510 378L518 372L525 367L532 363L540 359L548 356L555 353L562 350L570 348L578 347L585 345L592 344L600 343L608 342L615 341L622 341L630 340L638 340L645 340L652 339L660 339" fill="none" stroke="#2F5D7C" stroke-width="2.4" stroke-dasharray="9 4"/>
+<text x="468" y="316" text-anchor="start" fill="#8C3B2E">sodium: rises, then</text>
+<text x="475" y="332" text-anchor="start" fill="#8C3B2E">falls by itself</text>
+<text x="535" y="376" text-anchor="start" fill="#2F5D7C">potassium: late,</text>
+<text x="535" y="392" text-anchor="start" fill="#2F5D7C">stays on</text>
+<text transform="translate(372 370) rotate(-90)" text-anchor="middle">conductance (mS/cm²)</text>
+</svg>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" width="760" height="340" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724" stroke-linecap="round" stroke-linejoin="round"><defs>
+<marker id="k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2b2724"/></marker>
+<marker id="r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8C3B2E"/></marker>
+<marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5B7F3A"/></marker>
+</defs>
+<rect x="10" y="140" width="480" height="50" fill="#B07A2A" fill-opacity="0.28" stroke="#B07A2A"/>
+<text x="14" y="62" >OUTSIDE</text>
+<text x="14" y="252" >INSIDE</text>
+<text x="50" y="18" text-anchor="middle" font-weight="bold">simple</text>
+<text x="50" y="34" text-anchor="middle" font-weight="bold">diffusion</text>
+<text x="140" y="18" text-anchor="middle" font-weight="bold">channel</text>
+<text x="140" y="34" text-anchor="middle" font-weight="bold"></text>
+<text x="225" y="18" text-anchor="middle" font-weight="bold">carrier</text>
+<text x="225" y="34" text-anchor="middle" font-weight="bold"></text>
+<text x="325" y="18" text-anchor="middle" font-weight="bold">sodium</text>
+<text x="325" y="34" text-anchor="middle" font-weight="bold">pump</text>
+<text x="440" y="18" text-anchor="middle" font-weight="bold">symporter</text>
+<text x="440" y="34" text-anchor="middle" font-weight="bold">(SGLT1)</text>
+<path d="M50 100V222" fill="none" stroke="#5B7F3A" stroke-width="2.2" stroke-dasharray="" marker-end="url(#g)"/>
+<text x="50" y="92" text-anchor="middle">O₂</text>
+<path d="M122 134h12v62h-12zM146 134h12v62h-12z" fill="white" stroke="#2F5D7C" stroke-width="2"/>
+<path d="M140 100V222" fill="none" stroke="#5B7F3A" stroke-width="2.2" stroke-dasharray="" marker-end="url(#g)"/>
+<text x="140" y="92" text-anchor="middle">ions</text>
+<path d="M200 134L218 176H232L250 134V196H200Z" fill="white" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="225" cy="165" r="6" fill="#2b2724"/>
+<path d="M225 100V152" fill="none" stroke="#5B7F3A" stroke-width="2.2" stroke-dasharray="" marker-end="url(#g)"/>
+<path d="M225 200V222" fill="none" stroke="#5B7F3A" stroke-width="2.2" stroke-dasharray="" marker-end="url(#g)"/>
+<text x="225" y="92" text-anchor="middle">glucose</text>
+<rect x="292" y="132" width="66" height="66" rx="12" fill="white" stroke="#8C3B2E" stroke-width="2"/>
+<path d="M308 222V106" fill="none" stroke="#8C3B2E" stroke-width="2.2" stroke-dasharray="" marker-end="url(#r)"/>
+<path d="M342 106V222" fill="none" stroke="#8C3B2E" stroke-width="2.2" stroke-dasharray="" marker-end="url(#r)"/>
+<text x="306" y="92" text-anchor="middle">3 Na⁺</text>
+<text x="346" y="242" text-anchor="middle">2 K⁺</text>
+<text x="325" y="266" text-anchor="middle" fill="#8C3B2E">ATP → ADP + phosphate</text>
+<rect x="407" y="132" width="66" height="66" rx="12" fill="white" stroke="#2F5D7C" stroke-width="2"/>
+<path d="M423 106V222" fill="none" stroke="#5B7F3A" stroke-width="2.2" stroke-dasharray="" marker-end="url(#g)"/>
+<path d="M457 106V222" fill="none" stroke="#8C3B2E" stroke-width="2.2" stroke-dasharray="" marker-end="url(#r)"/>
+<text x="418" y="92" text-anchor="middle">2 Na⁺</text>
+<text x="466" y="92" text-anchor="middle">glucose</text>
+<text x="440" y="242" text-anchor="middle">both enter</text>
+<path d="M20 300H52" fill="none" stroke="#5B7F3A" stroke-width="2.2" stroke-dasharray="" marker-end="url(#g)"/>
+<text x="60" y="304" >downhill, no energy needed</text>
+<path d="M262 300H294" fill="none" stroke="#8C3B2E" stroke-width="2.2" stroke-dasharray="" marker-end="url(#r)"/>
+<text x="302" y="304" >uphill, energy needed</text>
+<text x="650" y="20" text-anchor="middle" font-weight="bold">Flux into an empty cell</text>
+<path d="M555 45V265H745M555 265v5M650 265v5M745 265v5M555 265h-5M555 169h-5M555 74h-5" fill="none" stroke="#2b2724"/>
+<text x="555" y="284" text-anchor="middle">0</text>
+<text x="650" y="284" text-anchor="middle">25</text>
+<text x="745" y="284" text-anchor="middle">50</text>
+<text x="546" y="269" text-anchor="end">0</text>
+<text x="546" y="173" text-anchor="end">0.5</text>
+<text x="546" y="78" text-anchor="end">1</text>
+<text x="650" y="304" text-anchor="middle">outside concentration (mmol/L)</text>
+<text x="0" y="0" text-anchor="middle" transform="translate(519 155) rotate(-90)">flux / maximum of carrier</text>
+<path d="M555 74H745" stroke="#2F5D7C" stroke-dasharray="2 4"/>
+<path d="M555 169H574V265" fill="none" stroke="#2F5D7C" stroke-dasharray="2 4"/>
+<polyline points="555,265 559,233 563,210 566,193 570,180 574,169 578,161 582,153 585,147 589,142 593,137 597,133 601,130 604,127 608,124 612,122 616,119 620,117 623,115 627,114 631,112 635,110 639,109 642,108 646,107 650,106 654,105 658,104 661,103 665,102 669,101 673,100 677,100 680,99 684,98 688,98 692,97 696,96 699,96 703,95 707,95 711,94 715,94 718,94 722,93 726,93 730,92 734,92 737,92 741,91 745,91" fill="none" stroke="#2F5D7C" stroke-width="2.4"/>
+<path d="M555 265L745 55" stroke="#5B7F3A" stroke-width="2.4" stroke-dasharray="7 4"/>
+<text x="580" y="257" >K</text>
+<text x="604" y="97" fill="#2F5D7C" text-anchor="end">carrier</text>
+<text x="646" y="194" fill="#5B7F3A">simple diffusion</text>
+</svg>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 330" width="660" height="330" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" stroke-linejoin="round">
+<path fill-opacity="0.3" d="M204.0 158.0L250.7 209.7L255.0 202.2L258.8 194.1L261.9 185.5L264.1 176.6L265.5 167.3L266.0 158.0L265.5 148.7L264.1 139.4L261.9 130.5L258.8 121.9L255.0 113.8L250.7 106.3Z" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.2"/>
+<path fill-opacity="0.3" d="M204.0 158.0L120.1 52.3L115.2 53.1L110.5 54.1L105.9 55.3L101.5 56.5L97.1 57.9L92.9 59.4L88.8 61.0L84.9 62.7L81.0 64.5L77.3 66.4L73.7 68.4L70.2 70.4Z" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1.2"/>
+<path fill-opacity="0.3" d="M204.0 158.0L19.9 139.3L19.3 142.4L18.8 145.5L18.5 148.6L18.2 151.8L18.1 154.9L18.0 158.0L18.1 161.1L18.2 164.2L18.5 167.4L18.8 170.5L19.3 173.6L19.9 176.7Z" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.2"/>
+<ellipse cx="142" cy="158" rx="124" ry="107.4" fill="none" stroke="#2b2724" stroke-width="1.8"/>
+<path d="M18.0 158.0L266.0 158.0" fill="none" stroke="#2b2724" stroke-width="0.8" stroke-dasharray="2 4"/>
+<circle cx="250.7" cy="209.7" r="3" fill="#2b2724"/>
+<circle cx="250.7" cy="106.3" r="3" fill="#2b2724"/>
+<circle cx="179.7" cy="55.7" r="3" fill="#2b2724"/>
+<circle cx="114.3" cy="53.3" r="3" fill="#2b2724"/>
+<circle cx="66.2" cy="73.0" r="3" fill="#2b2724"/>
+<circle cx="35.1" cy="103.5" r="3" fill="#2b2724"/>
+<circle cx="19.9" cy="139.3" r="3" fill="#2b2724"/>
+<circle cx="19.9" cy="176.7" r="3" fill="#2b2724"/>
+<circle cx="35.1" cy="212.5" r="3" fill="#2b2724"/>
+<circle cx="66.2" cy="243.0" r="3" fill="#2b2724"/>
+<circle cx="114.3" cy="262.7" r="3" fill="#2b2724"/>
+<circle cx="179.7" cy="260.3" r="3" fill="#2b2724"/>
+<circle cx="204.0" cy="158" r="8" fill="#B07A2A" stroke="#2b2724"/>
+<text x="202.0" y="182.0" fill="#2b2724" text-anchor="middle">Sun</text>
+<text x="259.8" y="260.0" fill="#8C3B2E" text-anchor="middle">perihelion</text>
+<text x="32.9" y="59.2" fill="#2F5D7C" text-anchor="middle">aphelion</text>
+<path d="M18.0 279.4L142.0 279.4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<path d="M18.0 274.4L18.0 284.4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<path d="M142.0 274.4L142.0 284.4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="80.0" y="294.4" fill="#2b2724" text-anchor="middle">semi-major axis <tspan font-style="italic">a</tspan></text>
+<text x="142.0" y="20.0" fill="#2b2724" text-anchor="middle">shaded sectors: equal areas, equal times</text>
+<path d="M372.1 16.0L372.1 278.0L645.9 278.0" fill="none" stroke="#2b2724" stroke-width="1"/>
+<path d="M392.2 278.0L392.2 283.0" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="392.2" y="297.0" fill="#2b2724" text-anchor="middle">0.3</text>
+<path d="M451.9 278.0L451.9 283.0" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="451.9" y="297.0" fill="#2b2724" text-anchor="middle">1</text>
+<path d="M506.4 278.0L506.4 283.0" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="506.4" y="297.0" fill="#2b2724" text-anchor="middle">3</text>
+<path d="M566.1 278.0L566.1 283.0" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="566.1" y="297.0" fill="#2b2724" text-anchor="middle">10</text>
+<path d="M620.6 278.0L620.6 283.0" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="620.6" y="297.0" fill="#2b2724" text-anchor="middle">30</text>
+<path d="M372.1 278.0L367.1 278.0" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="364.1" y="282.0" fill="#2b2724" text-anchor="end">0.1</text>
+<path d="M372.1 205.2L367.1 205.2" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="364.1" y="209.2" fill="#2b2724" text-anchor="end">1</text>
+<path d="M372.1 132.4L367.1 132.4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="364.1" y="136.4" fill="#2b2724" text-anchor="end">10</text>
+<path d="M372.1 59.7L367.1 59.7" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="364.1" y="63.7" fill="#2b2724" text-anchor="end">100</text>
+<path d="M383.2 270.9L640.7 24.7" fill="none" stroke="#2F5D7C" stroke-width="1.8"/>
+<circle cx="404.9" cy="250.2" r="4.5" fill="#8C3B2E"/>
+<text x="413.9" y="260.2" fill="#2b2724" text-anchor="start">Mercury</text>
+<circle cx="435.9" cy="220.6" r="4.5" fill="#8C3B2E"/>
+<text x="444.9" y="230.6" fill="#2b2724" text-anchor="start">Venus</text>
+<circle cx="451.9" cy="205.2" r="4.5" fill="#8C3B2E"/>
+<text x="460.9" y="215.2" fill="#2b2724" text-anchor="start">Earth</text>
+<circle cx="472.8" cy="185.3" r="4.5" fill="#8C3B2E"/>
+<text x="481.8" y="195.3" fill="#2b2724" text-anchor="start">Mars</text>
+<circle cx="533.7" cy="127.0" r="4.5" fill="#8C3B2E"/>
+<text x="542.7" y="137.0" fill="#2b2724" text-anchor="start">Jupiter</text>
+<circle cx="563.7" cy="98.3" r="4.5" fill="#8C3B2E"/>
+<text x="572.7" y="108.3" fill="#2b2724" text-anchor="start">Saturn</text>
+<circle cx="598.4" cy="65.2" r="4.5" fill="#8C3B2E"/>
+<text x="607.4" y="75.2" fill="#2b2724" text-anchor="start">Uranus</text>
+<circle cx="620.7" cy="43.9" r="4.5" fill="#8C3B2E"/>
+<text x="611.7" y="42.9" fill="#2b2724" text-anchor="end">Neptune</text>
+<text x="499.3" y="90.2" fill="#2F5D7C" text-anchor="end"><tspan font-style="italic">T</tspan> = <tspan font-style="italic">a</tspan><tspan dy="-5" font-size="11">3/2</tspan></text>
+<text x="509.0" y="318.0" fill="#2b2724" text-anchor="middle">semi-major axis <tspan font-style="italic">a</tspan> (AU)</text>
+<text transform="translate(328 147) rotate(-90)" text-anchor="middle" fill="#2b2724">period <tspan font-style="italic">T</tspan> (years)</text>
+</svg>

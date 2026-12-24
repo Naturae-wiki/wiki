@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 440" width="680" height="440" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724" stroke-linejoin="round">
+<text x="12" y="20" font-weight="bold" font-size="13">The contact, in section</text>
+<rect x="12" y="40" width="330" height="128" rx="26" fill="#d3e0ea" stroke="#2F5D7C" stroke-width="2"/>
+<text x="26" y="62" fill="#2F5D7C">cytotoxic T cell</text>
+<rect x="12" y="200" width="330" height="206" rx="26" fill="#eadfc8" stroke="#B07A2A" stroke-width="2"/>
+<text x="26" y="396" fill="#B07A2A">infected cell</text>
+<path d="M56 154V178M64 154V178" fill="none" stroke="#2F5D7C" stroke-width="3"/>
+<path d="M52 212V194Q52 188 60 188Q68 188 68 194V212" fill="none" stroke="#B07A2A" stroke-width="3"/>
+<circle cx="60" cy="184" r="4" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1"/>
+<text x="26" y="146">TCR, CD8</text>
+<text x="26" y="228">MHC I with</text>
+<text x="26" y="242">peptide</text>
+<circle cx="150" cy="92" r="12" fill="white" stroke="#8C3B2E" stroke-width="1.8"/>
+<circle cx="146" cy="89" r="2" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="0.5"/>
+<circle cx="154" cy="90" r="2" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="0.5"/>
+<circle cx="150" cy="97" r="2" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="0.5"/>
+<circle cx="196" cy="84" r="12" fill="white" stroke="#8C3B2E" stroke-width="1.8"/>
+<circle cx="192" cy="81" r="2" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="0.5"/>
+<circle cx="200" cy="82" r="2" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="0.5"/>
+<circle cx="196" cy="89" r="2" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="0.5"/>
+<circle cx="178" cy="126" r="12" fill="white" stroke="#8C3B2E" stroke-width="1.8"/>
+<circle cx="174" cy="123" r="2" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="0.5"/>
+<circle cx="182" cy="124" r="2" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="0.5"/>
+<circle cx="178" cy="131" r="2" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="0.5"/>
+<text x="216" y="88">granules</text>
+<path d="M178 141L178 162" fill="none" stroke="#8C3B2E" stroke-width="1.8"/>
+<path d="M178 162L175 155L181 155Z" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1"/>
+<circle cx="166" cy="178" r="2" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="0.5"/>
+<circle cx="178" cy="182" r="2" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="0.5"/>
+<circle cx="190" cy="178" r="2" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="0.5"/>
+<circle cx="172" cy="188" r="2" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="0.5"/>
+<circle cx="185" cy="189" r="2" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="0.5"/>
+<rect x="168" y="196" width="20" height="9" rx="0" fill="white" stroke="none" stroke-width="0"/>
+<path d="M168 192V212M188 192V212" fill="none" stroke="#8C3B2E" stroke-width="4"/>
+<text x="200" y="192" fill="#8C3B2E">perforin pore</text>
+<path d="M178 212L178 242" fill="none" stroke="#8C3B2E" stroke-width="1.8"/>
+<path d="M178 242L175 235L181 235Z" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1"/>
+<text x="178" y="258" text-anchor="middle" fill="#8C3B2E" font-weight="bold">granzyme B</text>
+<path d="M154 264L128 288" fill="none" stroke="#8C3B2E" stroke-width="1.8"/>
+<path d="M128 288L131 281L136 286Z" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1"/>
+<path d="M202 264L222 288" fill="none" stroke="#8C3B2E" stroke-width="1.8"/>
+<path d="M222 288L215 285L220 280Z" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1"/>
+<text x="112" y="302" text-anchor="middle">caspase 3</text>
+<text x="226" y="302" text-anchor="middle">mitochondrion</text>
+<path d="M210 308L188 338" fill="none" stroke="#2b2724" stroke-width="1.8"/>
+<path d="M188 338L189 330L195 334Z" fill="#2b2724" stroke="#2b2724" stroke-width="1"/>
+<path d="M122 308L156 338" fill="none" stroke="#2b2724" stroke-width="1.8"/>
+<path d="M156 338L148 336L153 331Z" fill="#2b2724" stroke="#2b2724" stroke-width="1"/>
+<text x="172" y="356" text-anchor="middle" font-weight="bold" font-size="14">apoptosis</text>
+<path d="M300 156V180" fill="none" stroke="#2F5D7C" stroke-width="3"/>
+<path d="M292 178H308" fill="none" stroke="#2F5D7C" stroke-width="3"/>
+<path d="M300 186V218M292 186H308" fill="none" stroke="#5B7F3A" stroke-width="3"/>
+<text x="286" y="148" fill="#2F5D7C">FasL</text>
+<text x="290" y="222" text-anchor="end" fill="#5B7F3A">Fas</text>
+<path d="M300 222L300 252" fill="none" stroke="#5B7F3A" stroke-width="1.8"/>
+<path d="M300 252L297 245L303 245Z" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1"/>
+<text x="296" y="268" text-anchor="middle" fill="#5B7F3A">caspase 8</text>
+<path d="M306 276V350H222" fill="none" stroke="#5B7F3A" stroke-width="1.8"/>
+<path d="M230 350L216 350" fill="none" stroke="#5B7F3A" stroke-width="1.8"/>
+<path d="M216 350L223 347L223 353Z" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1"/>
+<text x="368" y="20" font-weight="bold" font-size="13">Damage: hits against repair</text>
+<text x="368" y="42">one hit = 1; damage halves every 57 min</text>
+<path d="M400 110V400H664" fill="none" stroke="#2b2724" stroke-width="1.2"/>
+<text x="392" y="404" text-anchor="end" font-size="11">0</text>
+<path d="M396 400H400" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="392" y="324" text-anchor="end" font-size="11">1</text>
+<path d="M396 320H400" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="392" y="244" text-anchor="end" font-size="11">2</text>
+<path d="M396 240H400" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="392" y="164" text-anchor="end" font-size="11">3</text>
+<path d="M396 160H400" fill="none" stroke="#2b2724" stroke-width="1"/>
+<path d="M400 400V404" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="400" y="417" text-anchor="middle" font-size="11">0</text>
+<path d="M465 400V404" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="465" y="417" text-anchor="middle" font-size="11">60</text>
+<path d="M530 400V404" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="530" y="417" text-anchor="middle" font-size="11">120</text>
+<path d="M595 400V404" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="595" y="417" text-anchor="middle" font-size="11">180</text>
+<path d="M660 400V404" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="660" y="417" text-anchor="middle" font-size="11">240</text>
+<text x="530" y="434" text-anchor="middle">time (min)</text>
+<path d="M400 224H662" fill="none" stroke="#2b2724" stroke-width="1.2" stroke-dasharray="3 4"/>
+<text x="662" y="217" text-anchor="end">limit for death (invented)</text>
+<path d="M400 400L400 400L400 320L405 324L410 328L415 332L420 336L420 336L420 256L424 263L429 271L434 278L439 284L439 284L439 204" fill="none" stroke="#8C3B2E" stroke-width="2.2"/>
+<path d="M400 400L400 400L400 320L416 333L432 344L449 354L465 361L465 361L465 281L481 301L498 318L514 331L530 343L530 343L530 263L546 286L562 305L579 321L595 334L595 334L595 254L611 278L628 299L644 315L660 330" fill="none" stroke="#2F5D7C" stroke-width="2" stroke-dasharray="7 3"/>
+<path d="M434 199L444 209M434 209L444 199" fill="none" stroke="#8C3B2E" stroke-width="2.5"/>
+<text x="413" y="182" fill="#8C3B2E">every 18 min: dies at hit 3</text>
+<text x="664" y="382" text-anchor="end" fill="#2F5D7C">every 60 min: survives</text>
+</svg>

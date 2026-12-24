@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 350" width="680" height="350" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724" stroke-linejoin="round">
+<text x="20" y="24" font-weight="bold" font-size="13">Logarithmic scale: cells per mL</text>
+<path d="M60 300h400" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="54" y="304" text-anchor="end">10³</text>
+<path d="M60 262h400" fill="none" stroke="#2b2724" stroke-width="0.4" stroke-dasharray="3 3"/>
+<text x="54" y="266" text-anchor="end">10⁴</text>
+<path d="M60 224h400" fill="none" stroke="#2b2724" stroke-width="0.4" stroke-dasharray="3 3"/>
+<text x="54" y="228" text-anchor="end">10⁵</text>
+<path d="M60 186h400" fill="none" stroke="#2b2724" stroke-width="0.4" stroke-dasharray="3 3"/>
+<text x="54" y="190" text-anchor="end">10⁶</text>
+<path d="M60 148h400" fill="none" stroke="#2b2724" stroke-width="0.4" stroke-dasharray="3 3"/>
+<text x="54" y="152" text-anchor="end">10⁷</text>
+<path d="M60 110h400" fill="none" stroke="#2b2724" stroke-width="0.4" stroke-dasharray="3 3"/>
+<text x="54" y="114" text-anchor="end">10⁸</text>
+<path d="M60 72h400" fill="none" stroke="#2b2724" stroke-width="0.4" stroke-dasharray="3 3"/>
+<text x="54" y="76" text-anchor="end">10⁹</text>
+<text x="60" y="318" text-anchor="middle">0</text>
+<text x="140" y="318" text-anchor="middle">8</text>
+<text x="220" y="318" text-anchor="middle">16</text>
+<text x="300" y="318" text-anchor="middle">24</text>
+<text x="380" y="318" text-anchor="middle">32</text>
+<text x="460" y="318" text-anchor="middle">40</text>
+<text x="260" y="338" text-anchor="middle">time (hours)</text>
+<path d="M80 48V300" fill="none" stroke="#2b2724" stroke-width="1"/>
+<path d="M163 48V300" fill="none" stroke="#2b2724" stroke-width="1"/>
+<path d="M300 48V300" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="70" y="44" text-anchor="middle" font-size="11">lag</text>
+<text x="122" y="44" text-anchor="middle" font-size="11">exponential</text>
+<text x="230" y="44" text-anchor="middle" font-size="11">stationary</text>
+<text x="380" y="44" text-anchor="middle" font-size="11">death</text>
+<path d="M60 262L80 262L163 72L300 72L460 164" fill="none" stroke="#2F5D7C" stroke-width="3"/>
+<path d="M300 72L460 72" fill="none" stroke="#B07A2A" stroke-width="2.5" stroke-dasharray="7 4"/>
+<text x="448" y="88" text-anchor="end" fill="#B07A2A" font-weight="bold">total</text>
+<text x="350" y="132" text-anchor="end" fill="#2F5D7C" font-weight="bold">viable</text>
+<text x="500" y="24" font-weight="bold" font-size="13">Linear scale</text>
+<path d="M510 50V200h150" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M510 200L514 200L517 200L520 200L524 200L528 200L531 200L534 200L538 200L542 200L545 200L548 200L552 200L556 200L559 200L562 200L566 200L570 200L573 200L576 200L580 200L584 200L587 200L590 200L594 200L598 199L601 199L604 199L608 199L612 198L615 197L618 196L622 194L626 192L629 189L632 184L636 177L640 168L643 154L646 135L650 108L654 70L654 60" fill="none" stroke="#2F5D7C" stroke-width="3"/>
+<text x="510" y="217" text-anchor="middle">0</text>
+<text x="580" y="217" text-anchor="middle">5</text>
+<text x="650" y="217" text-anchor="middle">10</text>
+<text x="585" y="236" text-anchor="middle">time (hours)</text>
+<text x="500" y="262" font-size="11">same culture, first 10 h:</text>
+<text x="500" y="278" font-size="11">nothing seems to happen</text>
+<text x="500" y="294" font-size="11">until about 8 h, yet the</text>
+<text x="500" y="310" font-size="11">cells have been doubling</text>
+<text x="500" y="326" font-size="11">since hour 2</text>
+</svg>

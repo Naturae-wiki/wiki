@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 366" width="680" height="366" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#2b2724"/></marker><marker id="r" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#8C3B2E"/></marker><marker id="b" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#2F5D7C"/></marker><marker id="g" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#5B7F3A"/></marker></defs>
+<rect width="680" height="366" fill="#fff"/>
+<text x="20" y="24" text-anchor="start" fill="#2b2724" font-weight="bold">Three levels, one loop</text>
+<rect x="70" y="42" width="170" height="44" rx="7" fill="#fff" stroke="#5B7F3A" stroke-width="2"/>
+<text x="155" y="60" text-anchor="middle" fill="#2b2724" font-weight="bold">Hypothalamus</text>
+<text x="155" y="76" text-anchor="middle" fill="#2b2724" >nerve cells</text>
+<rect x="70" y="146" width="170" height="44" rx="7" fill="#fff" stroke="#2F5D7C" stroke-width="2"/>
+<text x="155" y="164" text-anchor="middle" fill="#2b2724" font-weight="bold">Anterior pituitary</text>
+<text x="155" y="180" text-anchor="middle" fill="#2b2724" >gland cells</text>
+<rect x="70" y="250" width="170" height="44" rx="7" fill="#fff" stroke="#B07A2A" stroke-width="2"/>
+<text x="155" y="268" text-anchor="middle" fill="#2b2724" font-weight="bold">Target gland</text>
+<text x="155" y="284" text-anchor="middle" fill="#2b2724" >thyroid, cortex, gonad</text>
+<path d="M155 86 V143" fill="none" stroke="#5B7F3A" stroke-width="2" marker-end="url(#g)" />
+<text x="148" y="112" text-anchor="end" fill="#2b2724" >releasing hormone,</text>
+<text x="148" y="127" text-anchor="end" fill="#2b2724" >portal vessels</text>
+<path d="M155 190 V247" fill="none" stroke="#2F5D7C" stroke-width="2" marker-end="url(#b)" />
+<text x="148" y="216" text-anchor="end" fill="#2b2724" >tropic hormone,</text>
+<text x="148" y="231" text-anchor="end" fill="#2b2724" >general blood</text>
+<path d="M155 294 V338" fill="none" stroke="#2b2724" stroke-width="2" marker-end="url(#a)" />
+<text x="155" y="354" text-anchor="middle" fill="#2b2724" >gland hormone, to its target cells</text>
+<path d="M155 314 H286 V64" fill="none" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="6 4"/>
+<path d="M286 64 H243" fill="none" stroke="#8C3B2E" stroke-width="2" marker-end="url(#r)" stroke-dasharray="6 4"/>
+<path d="M286 168 H243" fill="none" stroke="#8C3B2E" stroke-width="2" marker-end="url(#r)" stroke-dasharray="6 4"/>
+<text x="257" y="57" text-anchor="start" fill="#8C3B2E" font-weight="bold" font-size="16">&#8722;</text>
+<text x="257" y="161" text-anchor="start" fill="#8C3B2E" font-weight="bold" font-size="16">&#8722;</text>
+<text x="278" y="250" text-anchor="middle" fill="#8C3B2E" transform="rotate(-90 278 250)" dy="-4">feedback</text>
+<text x="330" y="24" text-anchor="start" fill="#2b2724" font-weight="bold">Where the loop settles (model)</text>
+<path d="M370 320 H668" fill="none" stroke="#2b2724" stroke-width="1.5" marker-end="url(#a)" />
+<path d="M370 320 V44" fill="none" stroke="#2b2724" stroke-width="1.5" marker-end="url(#a)" />
+<path d="M430 320 v5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="430" y="338" text-anchor="middle" fill="#2b2724" >0.5</text>
+<path d="M370 265 h-5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="362" y="269" text-anchor="end" fill="#2b2724" >0.5</text>
+<path d="M490 320 v5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="490" y="338" text-anchor="middle" fill="#2b2724" >1</text>
+<path d="M370 210 h-5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="362" y="214" text-anchor="end" fill="#2b2724" >1</text>
+<path d="M610 320 v5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="610" y="338" text-anchor="middle" fill="#2b2724" >2</text>
+<path d="M370 100 h-5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="362" y="104" text-anchor="end" fill="#2b2724" >2</text>
+<text x="668" y="356" text-anchor="end" fill="#2b2724" >gland hormone T (normal = 1)</text>
+<text x="330" y="42" text-anchor="start" fill="#2b2724" >tropic hormone P</text>
+<path d="M422 64 L426 86 L431 104 L436 120 L441 134 L446 145 L450 156 L455 165 L460 173 L465 181 L470 187 L474 194 L479 199 L484 204 L489 209 L494 213 L498 217 L503 221 L508 224 L513 228 L518 231 L522 233 L527 236 L532 239 L537 241 L542 243 L546 245 L551 247 L556 249 L561 251 L566 253 L570 254 L575 256 L580 257 L585 259 L590 260 L594 261 L599 262 L604 264 L609 265 L614 266 L618 267 L623 268 L628 269 L633 270 L638 271 L642 272 L647 272 L652 273" fill="none" stroke="#2F5D7C" stroke-width="2" />
+<path d="M383 70 L388 137 L393 175 L398 200 L402 218 L407 231 L412 241 L417 249 L422 256 L426 261 L431 266 L436 270 L441 273 L446 276 L450 279 L455 281 L460 283 L465 285 L470 287 L474 288 L479 290 L484 291 L489 292 L494 293 L498 294 L503 295 L508 296 L513 297 L518 298 L522 298 L527 299 L532 300 L537 300 L542 301 L546 301 L551 302 L556 302 L561 303 L566 303 L570 304 L575 304 L580 304 L585 305 L590 305 L594 305 L599 306 L604 306 L609 306 L614 306 L618 307 L623 307 L628 307 L633 307 L638 308 L642 308 L647 308 L652 308" fill="none" stroke="#2F5D7C" stroke-width="2" stroke-dasharray="6 4"/>
+<path d="M370 320 L652 62" fill="none" stroke="#B07A2A" stroke-width="2" />
+<path d="M370 320 L440 62" fill="none" stroke="#B07A2A" stroke-width="2" stroke-dasharray="6 4"/>
+<circle cx="490" cy="210" r="9" fill="#fff" stroke="#8C3B2E" stroke-width="2"/>
+<text x="490" y="214" text-anchor="middle" fill="#8C3B2E" font-weight="bold">1</text>
+<circle cx="430" cy="100" r="9" fill="#fff" stroke="#8C3B2E" stroke-width="2"/>
+<text x="430" y="104" text-anchor="middle" fill="#8C3B2E" font-weight="bold">2</text>
+<circle cx="430" cy="265" r="9" fill="#fff" stroke="#8C3B2E" stroke-width="2"/>
+<text x="430" y="269" text-anchor="middle" fill="#8C3B2E" font-weight="bold">3</text>
+<circle cx="610" cy="265" r="9" fill="#fff" stroke="#8C3B2E" stroke-width="2"/>
+<text x="610" y="269" text-anchor="middle" fill="#8C3B2E" font-weight="bold">4</text>
+<text x="464" y="66" text-anchor="start" fill="#8C3B2E" >1 normal</text>
+<text x="464" y="83" text-anchor="start" fill="#8C3B2E" >2 gland fails</text>
+<text x="464" y="100" text-anchor="start" fill="#8C3B2E" >3 pituitary fails</text>
+<text x="464" y="117" text-anchor="start" fill="#8C3B2E" >4 hormone added</text>
+<text x="652" y="290" text-anchor="end" fill="#2F5D7C" >pituitary</text>
+<text x="588" y="146" text-anchor="start" fill="#B07A2A" >gland</text>
+</svg>

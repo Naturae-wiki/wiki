@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" width="680" height="300" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724" stroke-linejoin="round">
+<text x="20" y="24" font-weight="bold" font-size="13">Size of the DNA molecules</text>
+<path d="M53 40V250" fill="none" stroke="#2b2724" stroke-width="0.5" stroke-dasharray="3 3"/>
+<text x="53" y="268" text-anchor="middle">1 kb</text>
+<path d="M111 40V250" fill="none" stroke="#2b2724" stroke-width="0.5" stroke-dasharray="3 3"/>
+<text x="111" y="268" text-anchor="middle">10 kb</text>
+<path d="M169 40V250" fill="none" stroke="#2b2724" stroke-width="0.5" stroke-dasharray="3 3"/>
+<text x="169" y="268" text-anchor="middle">100 kb</text>
+<path d="M227 40V250" fill="none" stroke="#2b2724" stroke-width="0.5" stroke-dasharray="3 3"/>
+<text x="227" y="268" text-anchor="middle">1 Mb</text>
+<path d="M285 40V250" fill="none" stroke="#2b2724" stroke-width="0.5" stroke-dasharray="3 3"/>
+<text x="285" y="268" text-anchor="middle">10 Mb</text>
+<text x="165" y="288" text-anchor="middle">base pairs (logarithmic scale)</text>
+<rect x="46" y="66" width="205" height="22" fill="white" stroke="#B07A2A" stroke-width="2.5"/>
+<text x="46" y="59" fill="#B07A2A" font-weight="bold">plasmids</text>
+<rect x="172" y="160" width="123" height="22" fill="white" stroke="#2F5D7C" stroke-width="2.5"/>
+<text x="295" y="153" text-anchor="end" fill="#2F5D7C" font-weight="bold">whole genomes</text>
+<path d="M163 66v34" fill="none" stroke="#8C3B2E" stroke-width="3"/>
+<text x="163" y="116" text-anchor="middle" fill="#8C3B2E">mean of 4602 plasmids, 80 kb</text>
+<path d="M265 160v34" fill="none" stroke="#8C3B2E" stroke-width="3"/>
+<text x="277" y="210" text-anchor="end" fill="#8C3B2E">E. coli, 4.6 Mb</text>
+<text x="370" y="24" font-weight="bold" font-size="13">Cells that still carry the plasmid</text>
+<path d="M400 250h250" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="394" y="254" text-anchor="end">0 %</text>
+<path d="M400 200h250" fill="none" stroke="#2b2724" stroke-width="0.5" stroke-dasharray="3 3"/>
+<text x="394" y="204" text-anchor="end">25 %</text>
+<path d="M400 150h250" fill="none" stroke="#2b2724" stroke-width="0.5" stroke-dasharray="3 3"/>
+<text x="394" y="154" text-anchor="end">50 %</text>
+<path d="M400 100h250" fill="none" stroke="#2b2724" stroke-width="0.5" stroke-dasharray="3 3"/>
+<text x="394" y="104" text-anchor="end">75 %</text>
+<path d="M400 50h250" fill="none" stroke="#2b2724" stroke-width="0.5" stroke-dasharray="3 3"/>
+<text x="394" y="54" text-anchor="end">100 %</text>
+<text x="400" y="268" text-anchor="middle">0</text>
+<text x="450" y="268" text-anchor="middle">10</text>
+<text x="500" y="268" text-anchor="middle">20</text>
+<text x="550" y="268" text-anchor="middle">30</text>
+<text x="600" y="268" text-anchor="middle">40</text>
+<text x="650" y="268" text-anchor="middle">50</text>
+<text x="525" y="288" text-anchor="middle">generations of the population</text>
+<path d="M400 50L410 138L420 187L430 214L440 230L450 239L460 244L470 246L480 248L490 249L500 249L510 250L520 250L530 250L540 250L550 250L560 250L570 250L580 250L590 250L600 250L610 250L620 250L630 250L640 250L650 250" fill="none" stroke="#8C3B2E" stroke-width="2.5" stroke-dasharray="2 4"/>
+<text x="450" y="236" fill="#8C3B2E" font-weight="bold">2 copies</text>
+<path d="M400 50L410 74L420 96L430 114L440 131L450 145L460 158L470 169L480 179L490 187L500 195L510 202L520 208L530 213L540 217L550 221L560 225L570 228L580 230L590 233L600 235L610 237L620 238L630 240L640 241L650 242" fill="none" stroke="#B07A2A" stroke-width="2.5" stroke-dasharray="8 4"/>
+<text x="494" y="166" fill="#B07A2A" font-weight="bold">4 copies</text>
+<path d="M400 50L410 56L420 62L430 68L440 74L450 79L460 84L470 90L480 95L490 99L500 104L510 109L520 113L530 117L540 121L550 125L560 129L570 133L580 137L590 140L600 143L610 147L620 150L630 153L640 156L650 159" fill="none" stroke="#2F5D7C" stroke-width="2.5" stroke-dasharray="10 3 2 3"/>
+<text x="585" y="122" fill="#2F5D7C" font-weight="bold">6 copies</text>
+<path d="M400 50L410 50L420 51L430 51L440 52L450 52L460 52L470 53L480 53L490 53L500 54L510 54L520 55L530 55L540 55L550 56L560 56L570 57L580 57L590 57L600 58L610 58L620 58L630 59L640 59L650 60" fill="none" stroke="#5B7F3A" stroke-width="2.5"/>
+<text x="560" y="72" fill="#5B7F3A" font-weight="bold">10 copies</text>
+</svg>

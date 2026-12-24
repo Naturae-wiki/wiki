@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" width="720" height="430" font-family="DejaVu Sans, Verdana, sans-serif" fill="#2b2724" stroke-linejoin="round" stroke-linecap="round">
+<text x="130" y="20" text-anchor="middle" font-size="14" font-weight="bold">Artery</text>
+<text x="590" y="20" text-anchor="middle" font-size="14" font-weight="bold">Vein</text>
+<ellipse cx="130" cy="122" rx="88" ry="88" fill="#f1e6d2" fill-opacity="1" stroke="#2b2724" stroke-width="1.2"/>
+<ellipse cx="130" cy="122" rx="74" ry="74" fill="#dcb9b0" fill-opacity="1" stroke="#8C3B2E" stroke-width="1.6"/>
+<ellipse cx="130" cy="122" rx="66" ry="66" fill="none" fill-opacity="1" stroke="#8C3B2E" stroke-width="1" stroke-dasharray="12 5"/>
+<ellipse cx="130" cy="122" rx="58" ry="58" fill="none" fill-opacity="1" stroke="#8C3B2E" stroke-width="1" stroke-dasharray="12 5"/>
+<ellipse cx="130" cy="122" rx="50" ry="50" fill="none" fill-opacity="1" stroke="#8C3B2E" stroke-width="1" stroke-dasharray="12 5"/>
+<path d="M174 122L170 127L172 133L167 137L168 144L162 146L161 153L154 154L152 160L145 159L141 164L135 162L130 166L125 162L119 164L115 159L108 160L106 154L99 153L98 146L92 144L93 137L88 133L90 127L86 122L90 117L88 111L93 107L92 100L98 98L99 91L106 90L108 84L115 85L119 80L125 82L130 78L135 82L141 80L145 85L152 84L154 90L161 91L162 98L168 100L167 107L172 111L170 117Z" fill="none" stroke="#2b2724" stroke-width="1.6"/>
+<ellipse cx="130" cy="122" rx="37" ry="37" fill="#fff" fill-opacity="1" stroke="#2F5D7C" stroke-width="3"/>
+<ellipse cx="590" cy="122" rx="104" ry="80" fill="#f1e6d2" fill-opacity="1" stroke="#2b2724" stroke-width="1.2"/>
+<ellipse cx="590" cy="122" rx="82" ry="59" fill="#dcb9b0" fill-opacity="1" stroke="#8C3B2E" stroke-width="1.6"/>
+<ellipse cx="590" cy="122" rx="77" ry="54" fill="none" fill-opacity="1" stroke="#8C3B2E" stroke-width="1" stroke-dasharray="12 5"/>
+<ellipse cx="590" cy="122" rx="72" ry="49" fill="#fff" fill-opacity="1" stroke="#2F5D7C" stroke-width="3"/>
+<text x="130" y="126" text-anchor="middle" font-size="12">lumen</text>
+<text x="590" y="126" text-anchor="middle" font-size="12">lumen</text>
+<text x="360" y="52" text-anchor="middle" font-size="12">adventitia</text>
+<path d="M308 48L188 64" fill="none" stroke="#2b2724" stroke-width="1.2"/>
+<path d="M412 48L512 78" fill="none" stroke="#2b2724" stroke-width="1.2"/>
+<text x="360" y="92" text-anchor="middle" font-size="12">media</text>
+<path d="M330 88L192 106" fill="none" stroke="#2b2724" stroke-width="1.2"/>
+<path d="M390 88L514 104" fill="none" stroke="#2b2724" stroke-width="1.2"/>
+<text x="360" y="132" text-anchor="middle" font-size="12">internal elastic lamina</text>
+<path d="M286 128L174 126" fill="none" stroke="#2b2724" stroke-width="1.2"/>
+<text x="360" y="172" text-anchor="middle" font-size="12">intima (endothelium)</text>
+<path d="M290 168L164 140" fill="none" stroke="#2b2724" stroke-width="1.2"/>
+<path d="M432 168L530 150" fill="none" stroke="#2b2724" stroke-width="1.2"/>
+<text x="130" y="228" text-anchor="middle" font-size="11">thick media, round lumen</text>
+<text x="590" y="228" text-anchor="middle" font-size="11">thin media, wide lumen that flattens</text>
+<path d="M20 244H700" fill="none" stroke="#2b2724" stroke-width="0.8" stroke-dasharray="3 4"/>
+<text x="20" y="264" text-anchor="start" font-size="13" font-weight="bold">Capillaries: one layer of endothelium on a basement membrane</text>
+<path d="M160 335A40 40 0 0 1 80 335" fill="none" stroke="#2F5D7C" stroke-width="5"/>
+<path d="M80 333A40 40 0 0 1 160 333" fill="none" stroke="#2F5D7C" stroke-width="5"/>
+<circle cx="120" cy="334" r="47" fill="none" stroke="#B07A2A" stroke-width="2"/>
+<ellipse cx="120" cy="299" rx="11" ry="5" fill="#2F5D7C"/>
+<text x="120" y="400" text-anchor="middle" font-size="12" font-weight="bold">continuous</text>
+<text x="120" y="414" text-anchor="middle" font-size="11">muscle, lung, skin, brain</text>
+<text x="120" y="427" text-anchor="middle" font-size="11" font-style="italic">junctions sealed</text>
+<path d="M400 337A40 40 0 0 1 397 349" fill="none" stroke="#2F5D7C" stroke-width="5"/>
+<path d="M395 354A40 40 0 0 1 387 364" fill="none" stroke="#2F5D7C" stroke-width="5"/>
+<path d="M383 367A40 40 0 0 1 371 372" fill="none" stroke="#2F5D7C" stroke-width="5"/>
+<path d="M366 373A40 40 0 0 1 354 373" fill="none" stroke="#2F5D7C" stroke-width="5"/>
+<path d="M349 372A40 40 0 0 1 337 367" fill="none" stroke="#2F5D7C" stroke-width="5"/>
+<path d="M333 364A40 40 0 0 1 325 354" fill="none" stroke="#2F5D7C" stroke-width="5"/>
+<path d="M323 349A40 40 0 0 1 320 337" fill="none" stroke="#2F5D7C" stroke-width="5"/>
+<path d="M320 331A40 40 0 0 1 323 319" fill="none" stroke="#2F5D7C" stroke-width="5"/>
+<path d="M325 314A40 40 0 0 1 333 304" fill="none" stroke="#2F5D7C" stroke-width="5"/>
+<path d="M337 301A40 40 0 0 1 349 296" fill="none" stroke="#2F5D7C" stroke-width="5"/>
+<path d="M354 295A40 40 0 0 1 366 295" fill="none" stroke="#2F5D7C" stroke-width="5"/>
+<path d="M371 296A40 40 0 0 1 383 301" fill="none" stroke="#2F5D7C" stroke-width="5"/>
+<path d="M387 304A40 40 0 0 1 395 314" fill="none" stroke="#2F5D7C" stroke-width="5"/>
+<path d="M397 319A40 40 0 0 1 400 331" fill="none" stroke="#2F5D7C" stroke-width="5"/>
+<circle cx="360" cy="334" r="47" fill="none" stroke="#B07A2A" stroke-width="2"/>
+<ellipse cx="360" cy="299" rx="11" ry="5" fill="#2F5D7C"/>
+<text x="360" y="400" text-anchor="middle" font-size="12" font-weight="bold">fenestrated</text>
+<text x="360" y="414" text-anchor="middle" font-size="11">endocrine glands, glomerulus</text>
+<text x="360" y="427" text-anchor="middle" font-size="11" font-style="italic">small pores through the cells</text>
+<path d="M643 342A44 44 0 0 1 628 368" fill="none" stroke="#2F5D7C" stroke-width="5"/>
+<path d="M615 375A44 44 0 0 1 585 375" fill="none" stroke="#2F5D7C" stroke-width="5"/>
+<path d="M572 368A44 44 0 0 1 557 342" fill="none" stroke="#2F5D7C" stroke-width="5"/>
+<path d="M557 326A44 44 0 0 1 572 300" fill="none" stroke="#2F5D7C" stroke-width="5"/>
+<path d="M585 293A44 44 0 0 1 615 293" fill="none" stroke="#2F5D7C" stroke-width="5"/>
+<path d="M628 300A44 44 0 0 1 643 326" fill="none" stroke="#2F5D7C" stroke-width="5"/>
+<path d="M649 349A51 51 0 0 1 637 369" fill="none" stroke="#B07A2A" stroke-width="2"/>
+<path d="M611 384A51 51 0 0 1 589 384" fill="none" stroke="#B07A2A" stroke-width="2"/>
+<path d="M563 369A51 51 0 0 1 551 349" fill="none" stroke="#B07A2A" stroke-width="2"/>
+<path d="M551 319A51 51 0 0 1 563 299" fill="none" stroke="#B07A2A" stroke-width="2"/>
+<path d="M589 284A51 51 0 0 1 611 284" fill="none" stroke="#B07A2A" stroke-width="2"/>
+<path d="M637 299A51 51 0 0 1 649 319" fill="none" stroke="#B07A2A" stroke-width="2"/>
+<ellipse cx="600" cy="295" rx="11" ry="5" fill="#2F5D7C"/>
+<text x="600" y="400" text-anchor="middle" font-size="12" font-weight="bold">discontinuous (sinusoid)</text>
+<text x="600" y="414" text-anchor="middle" font-size="11">liver, spleen, bone marrow</text>
+<text x="600" y="427" text-anchor="middle" font-size="11" font-style="italic">large gaps, broken membrane</text>
+<text x="200" y="304" text-anchor="start" font-size="11">endothelium</text>
+<path d="M196 302L160 318" fill="none" stroke="#2F5D7C" stroke-width="1.2"/>
+<text x="184" y="376" text-anchor="start" font-size="11">basement membrane</text>
+<path d="M182 370L164 350" fill="none" stroke="#B07A2A" stroke-width="1.2"/>
+</svg>

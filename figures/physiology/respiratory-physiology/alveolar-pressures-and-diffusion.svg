@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 350" width="680" height="350" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<path d="M55 50V290H320M55 290v4M99 290v4M143 290v4M188 290v4M232 290v4M276 290v4M320 290v4M55 290h-4M55 250h-4M55 210h-4M55 170h-4M55 130h-4M55 90h-4M55 50h-4" fill="none" stroke="#2b2724"/>
+<text x="55" y="308" text-anchor="middle">0</text>
+<text x="99" y="308" text-anchor="middle">2</text>
+<text x="143" y="308" text-anchor="middle">4</text>
+<text x="188" y="308" text-anchor="middle">6</text>
+<text x="232" y="308" text-anchor="middle">8</text>
+<text x="276" y="308" text-anchor="middle">10</text>
+<text x="320" y="308" text-anchor="middle">12</text>
+<text x="47" y="294" text-anchor="end">0</text>
+<text x="47" y="254" text-anchor="end">25</text>
+<text x="47" y="214" text-anchor="end">50</text>
+<text x="47" y="174" text-anchor="end">75</text>
+<text x="47" y="134" text-anchor="end">100</text>
+<text x="47" y="94" text-anchor="end">125</text>
+<text x="47" y="54" text-anchor="end">150</text>
+<text x="187" y="330" text-anchor="middle">alveolar ventilation / (L/min)</text>
+<polyline points="88,271 94,239 99,216 105,197 110,183 116,171 121,161 127,152 132,145 138,139 143,133 149,128 154,124 160,120 165,117 171,113 176,111 182,108 188,106 193,103 199,101 204,99 210,98 215,96 221,95 226,93 232,92 237,91 243,89 248,88 254,87 259,86 265,85 270,84 276,84 281,83 287,82 292,81 298,80 303,80 309,79 314,79 320,78" fill="none" stroke="#8C3B2E" stroke-width="2.5"/>
+<polyline points="88,106 94,132 99,152 105,167 110,180 116,190 121,198 127,205 132,211 138,216 143,221 149,225 154,229 160,232 165,235 171,237 176,240 182,242 188,244 193,246 199,248 204,249 210,251 215,252 221,253 226,254 232,255 237,257 243,258 248,258 254,259 259,260 265,261 270,262 276,262 281,263 287,264 292,264 298,265 303,265 309,266 314,266 320,267" fill="none" stroke="#2F5D7C" stroke-width="2.5" stroke-dasharray="7 4"/>
+<path d="M148 290V50" stroke="#2b2724" stroke-dasharray="2 4"/>
+<circle cx="148" cy="129" r="4" fill="#8C3B2E"/>
+<circle cx="148" cy="224" r="4" fill="#2F5D7C"/>
+<text x="188" y="22" text-anchor="middle" font-weight="bold">ventilation sets the pressures</text>
+<text x="154" y="66" text-anchor="start" font-size="11">rest, 4.2</text>
+<text x="315" y="117" text-anchor="end" fill="#8C3B2E">oxygen</text>
+<text x="315" y="245" text-anchor="end" fill="#2F5D7C">carbon dioxide</text>
+<text transform="translate(14 170) rotate(-90)" text-anchor="middle">alveolar pressure / mmHg</text>
+<path d="M405 50V290H660M405 290v4M490 290v4M575 290v4M660 290v4M405 290h-4M405 250h-4M405 210h-4M405 170h-4M405 130h-4M405 90h-4M405 50h-4" fill="none" stroke="#2b2724"/>
+<text x="405" y="308" text-anchor="middle">0</text>
+<text x="490" y="308" text-anchor="middle">0.3</text>
+<text x="575" y="308" text-anchor="middle">0.6</text>
+<text x="660" y="308" text-anchor="middle">0.9</text>
+<text x="397" y="294" text-anchor="end">0</text>
+<text x="397" y="254" text-anchor="end">20</text>
+<text x="397" y="214" text-anchor="end">40</text>
+<text x="397" y="174" text-anchor="end">60</text>
+<text x="397" y="134" text-anchor="end">80</text>
+<text x="397" y="94" text-anchor="end">100</text>
+<text x="397" y="54" text-anchor="end">120</text>
+<text x="532" y="330" text-anchor="middle">time in the capillary / s</text>
+<text x="532" y="22" text-anchor="middle" font-weight="bold">oxygen in capillary blood</text>
+<polyline points="405,210 414,202 422,193 430,181 439,167 448,151 456,132 464,115 473,103 482,96 490,93 498,91 507,90 516,90 524,90 532,90 541,90 550,90 558,90 566,90 575,90 584,90 592,90 600,90 609,90 618,90 626,90 634,90 643,90 652,90 660,90" fill="none" stroke="#8C3B2E" stroke-width="2.5"/>
+<polyline points="405,210 414,208 422,206 430,204 439,202 448,200 456,198 464,196 473,193 482,191 490,188 498,186 507,183 516,180 524,177 532,173 541,170 550,166 558,162 566,158 575,154 584,150 592,146 600,141 609,137 618,132 626,128 634,124 643,120 652,116 660,113" fill="none" stroke="#B07A2A" stroke-width="2.5" stroke-dasharray="7 4"/>
+<polyline points="405,226 414,225 422,223 430,222 439,220 448,219 456,218 464,216 473,215 482,214 490,212 498,211 507,210 516,209 524,207 532,206 541,205 550,204 558,203 566,202 575,201 584,200 592,200 600,199 609,198 618,197 626,197 634,196 643,196 652,195 660,195" fill="none" stroke="#2F5D7C" stroke-width="2.5" stroke-dasharray="2 4"/>
+<path d="M405 90H660" stroke="#2b2724" stroke-width=".7" stroke-dasharray="1 3"/>
+<path d="M405 190H660" stroke="#2b2724" stroke-width=".7" stroke-dasharray="1 3"/>
+<text x="500" y="82" text-anchor="start" fill="#8C3B2E">normal wall</text>
+<text x="655" y="182" text-anchor="end" fill="#B07A2A">diffusion slowed</text>
+<text x="655" y="226" text-anchor="end" fill="#2F5D7C">thin air, 50 mmHg</text>
+<text transform="translate(366 170) rotate(-90)" text-anchor="middle">oxygen pressure / mmHg</text>
+</svg>

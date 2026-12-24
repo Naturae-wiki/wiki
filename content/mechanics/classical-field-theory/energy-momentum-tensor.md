@@ -9,45 +9,113 @@ status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []
 ---
+Sunlight warms the ground, and it also pushes on it, very gently. The light therefore carries both energy and momentum, and both are spread through space and on the move. To describe them we need four densities, one for energy and three for the components of momentum. Each of the four can flow in three directions, which makes twelve fluxes. The **energy-momentum tensor**, or stress-energy tensor, is the $4\times4$ table that holds these sixteen numbers at each point. Its rows and columns are not independent bookkeeping: under a change of inertial frame they mix, so energy density in one frame is partly pressure in another.
 
-A field carries energy and momentum spread through space, and these flow from place to place. The energy-momentum tensor (also called the stress-energy tensor) packs the four densities and their twelve flux components into one object $T^{\mu\nu}$, whose divergence vanishes when energy and momentum are conserved.
+## Reading the components
 
-## Canonical definition and conservation
+The coordinates are $x^\mu = (ct, x, y, z)$ and the metric is $\eta = \operatorname{diag}(1,-1,-1,-1)$. In $T^{\mu\nu}$ the first index says *density or flux*, the second says *of what*. All components have the dimensions of an energy density, $\mathrm{J/m^3} = \mathrm{Pa}$:
 
-Let fields $\phi_a$ on spacetime, with coordinates $x^\mu = (ct, \vec x)$ and $\partial_\mu = \partial/\partial x^\mu$, be governed by a [Lagrangian density](lagrangian-density.md) $\mathcal{L}(\phi_a, \partial_\mu\phi_a)$ that has **no explicit dependence on $x$**. The canonical energy-momentum tensor is
+- $T^{00} = u$ is the energy density.
+- $c\,T^{i0} = S^i$ is the energy flux in direction $i$: energy per unit area and time, in $\mathrm{W/m^2}$.
+- $T^{0i}/c = g^i$ is the density of momentum component $i$, in $\mathrm{kg\,m^{-2}\,s^{-1}}$.
+- $T^{ij}$ is the flux in direction $i$ of momentum component $j$. A flux of momentum through a surface is a force per unit area, so this block is the **stress**: pressures on the diagonal, shear stresses off it.
+
+![(a) The sixteen components: the first index chooses the row (density or flux through a surface facing $x$, $y$ or $z$), the second the column (energy or a momentum component). (b) The stress of a uniform electric field between charged plates. The surrounding field pulls on a block along the field lines and pushes on it across them.](../../../figures/mechanics/classical-field-theory/energy-momentum-components.svg)
+
+Conservation of all four quantities is one equation, $\partial_\mu T^{\mu\nu} = 0$. For $\nu = 0$, multiplied by $c$, it reads
+
+$$
+\partial_tu + \nabla\cdot\vec S = 0 ,
+$$
+
+the balance of energy. For $\nu = i$ it is the same balance for momentum. Integrated over a volume that contains the whole field, each gives a constant total.
+
+Many books call $T^{0i}$ the energy flux and $T^{i0}$ the momentum density. When the tensor is symmetric the two readings agree, and $\vec g = \vec S/c^2$: a flow of energy always carries momentum.
+
+## The canonical tensor
+
+Let fields $\phi_a$ have a [Lagrangian density](lagrangian-density.md) $\mathcal{L}(\phi_a, \partial_\mu\phi_a)$ with **no explicit dependence on $x$**. The **canonical energy-momentum tensor** is
 
 $$
 T^\mu{}_\nu = \frac{\partial\mathcal{L}}{\partial(\partial_\mu\phi_a)}\,\partial_\nu\phi_a - \delta^\mu{}_\nu\,\mathcal{L},
 $$
 
-with a sum over $a$ and $\delta^\mu{}_\nu$ the Kronecker delta. To check conservation, compute $\partial_\nu\mathcal{L}$ by the chain rule and use the field equations $\partial\mathcal{L}/\partial\phi_a = \partial_\mu\big(\partial\mathcal{L}/\partial(\partial_\mu\phi_a)\big)$:
+with a sum over $a$ and $\delta^\mu{}_\nu$ the Kronecker delta; the lower index is raised with $\eta$. To see that it is conserved, differentiate $\mathcal{L}$ along $x^\nu$:
 
 $$
-\partial_\nu\mathcal{L} = \partial_\mu\!\left(\frac{\partial\mathcal{L}}{\partial(\partial_\mu\phi_a)}\right)\partial_\nu\phi_a + \frac{\partial\mathcal{L}}{\partial(\partial_\mu\phi_a)}\,\partial_\mu\partial_\nu\phi_a = \partial_\mu\!\left(\frac{\partial\mathcal{L}}{\partial(\partial_\mu\phi_a)}\partial_\nu\phi_a\right),
+\partial_\nu\mathcal{L} = \frac{\partial\mathcal{L}}{\partial\phi_a}\,\partial_\nu\phi_a + \frac{\partial\mathcal{L}}{\partial(\partial_\mu\phi_a)}\,\partial_\mu\partial_\nu\phi_a .
 $$
 
-hence $\partial_\mu T^\mu{}_\nu = 0$ on every solution. If $\mathcal{L}$ depends explicitly on $x^\nu$, the right-hand side acquires $-\partial\mathcal{L}/\partial x^\nu$ and the corresponding component is not conserved: an external, position-dependent background can exchange energy or momentum with the field. The result is the field version of energy conservation for time-independent Lagrangians and is a special case of [Noether's theorem for fields](noethers-theorem-for-fields.md), applied to spacetime translations.
-
-## Physical meaning of the components
-
-With the index raised by the metric, $T^{\mu\nu}$ has the following interpretation in SI units (all components have the dimensions of an energy density, $\mathrm{J/m^3} = \mathrm{Pa}$):
-
-- $T^{00}$ is the energy density, equal to the Hamiltonian density $\mathcal{H}$;
-- $c\,T^{0i}$ is the energy flux (energy per unit area per unit time) in direction $i$, and $T^{i0}/c$ is the density of momentum component $i$;
-- $T^{ij}$ is the flux of momentum component $i$ in direction $j$, the stress, with pressure on the diagonal.
-
-The $\nu = 0$ component of $\partial_\mu T^{\mu\nu} = 0$ reads $\partial_t T^{00} + \nabla\cdot(c\,\vec T^{0}) = 0$, a continuity equation for energy, and integrating over a volume whose boundary the fields do not reach shows that the total energy $\int T^{00}\,\dd^3x$ is constant. The spatial components give the conservation of total momentum in the same way.
-
-## Symmetrisation
-
-The canonical tensor need not be symmetric, and for the electromagnetic field it is not even gauge invariant. Since only its divergence matters, one may add a term $\partial_\lambda B^{\lambda\mu\nu}$ with $B^{\lambda\mu\nu} = -B^{\mu\lambda\nu}$: its divergence $\partial_\mu\partial_\lambda B^{\lambda\mu\nu}$ vanishes identically, and for fields that fall off fast enough it leaves the total energy and momentum unchanged. The Belinfante–Rosenfeld construction chooses $B$ from the spin content of the fields so that the result is symmetric. A symmetric tensor is needed for angular momentum $M^{\lambda\mu\nu} = x^\mu T^{\lambda\nu} - x^\nu T^{\lambda\mu}$ to be conserved, and it is the tensor that appears as the source in general relativity, where it is obtained as $T_{\mu\nu} = \frac{2}{\sqrt{-g}}\frac{\delta S_\text{matter}}{\delta g^{\mu\nu}}$, with $g$ the determinant of the metric. For the Maxwell field this gives $T^{00} = \tfrac12(\varepsilon_0E^2 + B^2/\mu_0)$ and $c\,T^{0i}$ equal to the Poynting vector $\vec E\times\vec B/\mu_0$. A perfect fluid of energy density $\rho c^2$, pressure $p$ and four-velocity $u^\mu$ has $T^{\mu\nu} = (\rho + p/c^2)u^\mu u^\nu - p\,\eta^{\mu\nu}$, with the metric $\eta = \operatorname{diag}(1,-1,-1,-1)$.
-
-## Worked example: energy flow on a string
-
-For a string with tension $T$ and linear density $\mu$, $\mathcal{L} = \tfrac12\mu u_t^2 - \tfrac12 T u_x^2$, where $u(x,t)$ is the displacement and subscripts denote partial derivatives. The canonical tensor in coordinates $(t, x)$ gives the energy density and energy flux
+The field equations replace $\partial\mathcal{L}/\partial\phi_a$ by $\partial_\mu\big(\partial\mathcal{L}/\partial(\partial_\mu\phi_a)\big)$. The right side is then the derivative of a product:
 
 $$
-\mathcal{E} = \tfrac12\mu u_t^2 + \tfrac12 T u_x^2, \qquad S = -T u_t u_x,
+\partial_\nu\mathcal{L} = \partial_\mu\!\left(\frac{\partial\mathcal{L}}{\partial(\partial_\mu\phi_a)}\,\partial_\nu\phi_a\right).
 $$
 
-which satisfy $\partial_t\mathcal{E} + \partial_x S = 0$ by the wave equation. For a wave $u = f(x - vt)$ with $v = \sqrt{T/\mu}$, $u_t = -vf'$ and $u_x = f'$, so $\mathcal{E} = \tfrac12\mu v^2f'^2 + \tfrac12 Tf'^2 = Tf'^2$ and $S = Tvf'^2 = v\mathcal{E}$: energy moves with the wave. For $u = A\sin(kx - \omega t)$ with $T = 100\unit{N}$, $\mu = 0.01\unit{kg/m}$, $A = 1\unit{mm}$ and wavelength $0.5\unit{m}$ ($k = 12.57\unit{m^{-1}}$), the average energy per unit length is $\langle\mathcal{E}\rangle = \tfrac12 TA^2k^2 = 7.90\times 10^{-3}\unit{J/m}$, and the transmitted power is $v\langle\mathcal{E}\rangle = 100\unit{m/s}\times 7.90\times10^{-3}\unit{J/m} = 0.790\unit{W}$. This agrees with the elementary formula $\tfrac12\mu\omega^2A^2v$ for $\omega = vk$.
+Since $\partial_\nu\mathcal{L} = \partial_\mu(\delta^\mu{}_\nu\mathcal{L})$, moving everything to one side gives $\partial_\mu T^\mu{}_\nu = 0$. This is [Noether's theorem for fields](noethers-theorem-for-fields.md) applied to translations. If $\mathcal{L}$ depends explicitly on $x^\nu$, the same steps give $\partial_\mu T^\mu{}_\nu = -\partial\mathcal{L}/\partial x^\nu$ (derivative at fixed fields): a background that varies in time or space exchanges energy or momentum with the field.
+
+**Scalar field.** For $\mathcal{L} = \tfrac12\partial_\mu\phi\,\partial^\mu\phi - \tfrac12m^2\phi^2$, in natural units,
+
+$$
+T^{\mu\nu} = \partial^\mu\phi\,\partial^\nu\phi - \eta^{\mu\nu}\mathcal{L}, \qquad T^{00} = \tfrac12(\partial_t\phi)^2 + \tfrac12|\nabla\phi|^2 + \tfrac12m^2\phi^2 .
+$$
+
+The energy density is a sum of squares, and the momentum density is $T^{0i} = -\partial_t\phi\,\partial_i\phi$.
+
+## Making it symmetric
+
+For the electromagnetic field, $\mathcal{L} = -\frac{1}{4\mu_0}F_{\mu\nu}F^{\mu\nu}$, the definition gives
+
+$$
+T^{\mu\nu}_\text{can} = -\frac{1}{\mu_0}F^{\mu\lambda}\,\partial^\nu A_\lambda + \frac{1}{4\mu_0}\eta^{\mu\nu}F_{\alpha\beta}F^{\alpha\beta} .
+$$
+
+It contains the bare potential, so it is neither symmetric nor gauge invariant. The cure is to add $\frac{1}{\mu_0}F^{\mu\lambda}\partial_\lambda A^\nu$. Without charges $\partial_\lambda F^{\mu\lambda} = 0$, so the added term equals $\frac{1}{\mu_0}\partial_\lambda(F^{\mu\lambda}A^\nu)$. Its divergence $\partial_\mu\partial_\lambda(\dots)$ vanishes because $F^{\mu\lambda}$ is antisymmetric, and for localized fields it does not change the total energy or momentum. As $\partial^\nu A_\lambda - \partial_\lambda A^\nu = F^\nu{}_\lambda$, the result is
+
+$$
+T^{\mu\nu} = \frac{1}{\mu_0}\left(F^{\mu\lambda}F_\lambda{}^\nu + \tfrac14\eta^{\mu\nu}F_{\alpha\beta}F^{\alpha\beta}\right),
+$$
+
+with $u = \tfrac12\varepsilon_0|\vec E|^2 + |\vec B|^2/2\mu_0$ and $\vec S = \vec E\times\vec B/\mu_0$, the Poynting vector. The general recipe is the *Belinfante–Rosenfeld* construction. Symmetry matters for angular momentum: with $M^{\lambda\mu\nu} = x^\mu T^{\lambda\nu} - x^\nu T^{\lambda\mu}$,
+
+$$
+\partial_\lambda M^{\lambda\mu\nu} = T^{\mu\nu} - T^{\nu\mu},
+$$
+
+which vanishes only for a symmetric tensor.
+
+When charges are present, the field alone does not conserve energy. For $\nu = 0$ the divergence becomes $\partial_\mu T^{\mu0} = -\vec E\cdot\vec J/c$, the rate at which the field does work on the charges. The sum of the tensors of field and matter is still conserved.
+
+## Worked examples
+
+**Sunlight.** Above the atmosphere sunlight brings $S = 1361\unit{W/m^2}$. For a plane wave along $x$ all the energy moves at $c$, so $u = S/c = 4.54\times10^{-6}\unit{J/m^3}$ and $g = S/c^2 = 1.51\times10^{-14}\unit{kg\,m^{-2}\,s^{-1}}$. That momentum also moves at $c$, and what crosses a unit area in one second is the content of a column of length $c\times1\unit{s}$, so its flux is $T^{11} = gc = 4.54\times10^{-6}\unit{Pa}$. The averaged tensor has four equal entries, $T^{00} = T^{01} = T^{10} = T^{11} = 4.54\unit{\mu Pa}$, and zeros elsewhere. A black sail of $100\unit{m^2}$ facing the Sun feels a force of $0.45\unit{mN}$, and a perfect mirror twice that. The trace $\eta_{\mu\nu}T^{\mu\nu} = T^{00} - T^{11}$ is zero, as it is for every electromagnetic field.
+
+**The field between plates.** For $\vec E$ along $x$ and $\vec B = 0$ the formula gives $T^{11} = -\tfrac12\varepsilon_0E^2$ and $T^{22} = T^{33} = +\tfrac12\varepsilon_0E^2$: tension along the lines, pressure across them, as in panel (b). At $E = 10^6\unit{V/m}$ this is $4.43\unit{Pa}$, which is the attraction per unit area between the plates of a capacitor.
+
+**A string.** With tension $T$ (now a force), mass per length $\mu$ and displacement $u(x, t)$, the canonical tensor in the coordinates $(t, x)$ has $T^t{}_t = \tfrac12\mu(\partial_tu)^2 + \tfrac12T(\partial_xu)^2$ and $T^x{}_t = -T\,\partial_tu\,\partial_xu$. These are the energy density and the power found by elementary means in [energy transport by waves](../mechanical-waves/energy-transport-by-waves.md). For $T = 100\unit{N}$, $\mu = 0.01\unit{kg/m}$, amplitude $1\unit{mm}$ and wavelength $0.5\unit{m}$, the wave number is $k = 12.57\unit{m^{-1}}$. The mean energy density is $\tfrac12TA^2k^2 = 7.90\times10^{-3}\unit{J/m}$, and at $v = 100\unit{m/s}$ the mean power is $0.790\unit{W}$.
+
+## Matter and gravity
+
+A perfect fluid, one with no viscosity or heat conduction, has
+
+$$
+T^{\mu\nu} = \left(\rho + \frac{p}{c^2}\right)U^\mu U^\nu - p\,\eta^{\mu\nu},
+$$
+
+where $\rho c^2$ is the energy density and $p$ the pressure measured in its rest frame, and $U^\mu$ is its four-velocity. **Check:** at rest $U^\mu = (c, 0, 0, 0)$, and the tensor is $\operatorname{diag}(\rho c^2, p, p, p)$.
+
+In general relativity this tensor is the source of the [curvature](../../geometry/differential-geometry/curvature.md) of spacetime. There it is defined by the response of the matter action to the metric,
+
+$$
+T_{\mu\nu} = \frac{2}{\sqrt{-g}}\,\frac{\delta S_\text{matter}}{\delta g^{\mu\nu}},
+$$
+
+for this signature and $c = 1$, with $g$ the determinant of the metric. It is symmetric from the start. Pressure gravitates as well as mass, which matters in the expansion of the universe described by the [FLRW metric](../../cosmology/homogeneous-universe/flrw-metric.md).
+
+## Common mistakes
+
+- **Mixing signatures.** With $\operatorname{diag}(-1,1,1,1)$ the fluid formula has $+p\,g^{\mu\nu}$, and the metric definition has a minus sign.
+- **Lowering one index without care.** $T^0{}_0 = T^{00}$, but $T^i{}_j = -T^{ij}$.
+- **Expecting $T^{ii}$ to be positive.** A diagonal stress is a pressure when positive and a tension when negative.
+- **Taking the local energy density as unique.** Different tensors can give the same totals. Gravity, which responds to $T^{\mu\nu}$ at each point, selects one.
+- **Conserving the wrong total.** $\partial_\mu T^{\mu\nu} = 0$ holds for the complete system, not for a part that is being pushed.

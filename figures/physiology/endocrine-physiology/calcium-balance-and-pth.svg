@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 346" width="680" height="346" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#2b2724"/></marker><marker id="r" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#8C3B2E"/></marker><marker id="b" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#2F5D7C"/></marker><marker id="g" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#5B7F3A"/></marker></defs>
+<rect width="680" height="346" fill="#fff"/>
+<text x="16" y="22" text-anchor="start" fill="#2b2724" font-weight="bold">Calcium moved in a day (mmol, adult in balance)</text>
+<rect x="150" y="130" width="130" height="62" rx="7" fill="#f4f1ea" stroke="#2b2724" stroke-width="2"/>
+<text x="215" y="149" text-anchor="middle" fill="#2b2724" font-weight="bold">Body fluid</text>
+<text x="215" y="165" text-anchor="middle" fill="#2b2724" >outside cells:</text>
+<text x="215" y="181" text-anchor="middle" fill="#2b2724" >about 22</text>
+<rect x="16" y="138" width="84" height="46" rx="7" fill="#fff" stroke="#5B7F3A" stroke-width="2"/>
+<text x="58" y="157" text-anchor="middle" fill="#2b2724" font-weight="bold">Gut</text>
+<text x="58" y="173" text-anchor="middle" fill="#2b2724" >eaten: 25</text>
+<rect x="150" y="42" width="130" height="40" rx="7" fill="#fff" stroke="#B07A2A" stroke-width="2"/>
+<text x="215" y="58" text-anchor="middle" fill="#2b2724" font-weight="bold">Bone</text>
+<text x="215" y="74" text-anchor="middle" fill="#2b2724" >about 25 000</text>
+<rect x="150" y="256" width="130" height="40" rx="7" fill="#fff" stroke="#2F5D7C" stroke-width="2"/>
+<text x="215" y="272" text-anchor="middle" fill="#2b2724" font-weight="bold">Kidney</text>
+<text x="215" y="288" text-anchor="middle" fill="#2b2724" >filters 250</text>
+<path d="M100 154 H147" fill="none" stroke="#5B7F3A" stroke-width="2" marker-end="url(#g)" />
+<text x="124" y="146" text-anchor="middle" fill="#2b2724" font-weight="bold">+5</text>
+<path d="M190 82 V127" fill="none" stroke="#2b2724" stroke-width="2" marker-end="url(#a)" />
+<text x="184" y="109" text-anchor="end" fill="#2b2724" font-weight="bold">5&#8211;10</text>
+<path d="M240 127 V85" fill="none" stroke="#2b2724" stroke-width="2" marker-end="url(#a)" />
+<text x="246" y="109" text-anchor="start" fill="#2b2724" font-weight="bold">5&#8211;10</text>
+<path d="M190 192 V253" fill="none" stroke="#2F5D7C" stroke-width="2" marker-end="url(#b)" />
+<text x="184" y="226" text-anchor="end" fill="#2b2724" font-weight="bold">250</text>
+<path d="M240 256 V195" fill="none" stroke="#2F5D7C" stroke-width="2" marker-end="url(#b)" />
+<text x="246" y="226" text-anchor="start" fill="#2b2724" font-weight="bold">245</text>
+<path d="M58 184 V312" fill="none" stroke="#2b2724" stroke-width="2" marker-end="url(#a)" />
+<text x="58" y="328" text-anchor="middle" fill="#2b2724" >stool 20</text>
+<path d="M215 296 V312" fill="none" stroke="#2b2724" stroke-width="2" marker-end="url(#a)" />
+<text x="215" y="328" text-anchor="middle" fill="#2b2724" >urine 5</text>
+<text x="16" y="104" text-anchor="start" fill="#5B7F3A" font-weight="bold">calcitriol &#8593;</text>
+<text x="16" y="119" text-anchor="start" fill="#5B7F3A" font-size="11">absorption</text>
+<text x="143" y="56" text-anchor="end" fill="#8C3B2E" font-weight="bold">PTH &#8593;</text>
+<text x="143" y="71" text-anchor="end" fill="#8C3B2E" font-size="11">release</text>
+<text x="290" y="226" text-anchor="start" fill="#8C3B2E" font-weight="bold">PTH &#8593;</text>
+<text x="290" y="241" text-anchor="start" fill="#8C3B2E" font-size="11">return</text>
+<text x="372" y="22" text-anchor="start" fill="#2b2724" font-weight="bold">PTH against calcium (model)</text>
+<text x="372" y="42" text-anchor="start" fill="#2b2724" >PTH, % of maximum</text>
+<rect x="534" y="80" width="76" height="220" fill="#5B7F3A" opacity="0.18"/>
+<text x="572" y="74" text-anchor="middle" fill="#5B7F3A" font-size="11">usual range</text>
+<path d="M420 300 H672" fill="none" stroke="#2b2724" stroke-width="1.5" marker-end="url(#a)" />
+<path d="M420 300 V52" fill="none" stroke="#2b2724" stroke-width="1.5" marker-end="url(#a)" />
+<path d="M420 300 v5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="420" y="318" text-anchor="middle" fill="#2b2724" >0.8</text>
+<path d="M496 300 v5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="496" y="318" text-anchor="middle" fill="#2b2724" >1.0</text>
+<path d="M572 300 v5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="572" y="318" text-anchor="middle" fill="#2b2724" >1.2</text>
+<path d="M648 300 v5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="648" y="318" text-anchor="middle" fill="#2b2724" >1.4</text>
+<path d="M420 300 h-5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="412" y="304" text-anchor="end" fill="#2b2724" >0</text>
+<path d="M420 190 h-5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="412" y="194" text-anchor="end" fill="#2b2724" >50</text>
+<path d="M420 80 h-5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="412" y="84" text-anchor="end" fill="#2b2724" >100</text>
+<text x="664" y="338" text-anchor="end" fill="#2b2724" >ionised calcium, mmol/L</text>
+<path d="M420 84 L428 85 L435 87 L443 90 L450 95 L458 100 L466 107 L473 115 L481 126 L488 138 L496 151 L504 166 L511 182 L519 198 L526 213 L534 227 L542 239 L549 250 L557 260 L564 267 L572 274 L580 279 L587 283 L595 287 L602 289 L610 291 L618 293 L625 294 L633 296 L640 296 L648 297 L656 298" fill="none" stroke="#8C3B2E" stroke-width="2.5" />
+<circle cx="534" cy="227" r="5" fill="#8C3B2E"/>
+<text x="543" y="222" text-anchor="start" fill="#8C3B2E" font-weight="bold">33 %</text>
+<circle cx="572" cy="274" r="5" fill="#8C3B2E"/>
+<text x="581" y="269" text-anchor="start" fill="#8C3B2E" font-weight="bold">12 %</text>
+</svg>
