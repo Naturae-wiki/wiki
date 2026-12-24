@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="370" viewBox="0 0 660 370" font-family="Helvetica, Arial, sans-serif">
+<text x="207" y="24" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">Product made from a given activity</text>
+<line x1="62" y1="300" x2="352" y2="300" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="62" y1="300" x2="62" y2="57" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="62" y="318" font-size="13" fill="#2b2724" text-anchor="middle">0</text>
+<text x="54" y="305" font-size="13" fill="#2b2724" text-anchor="end">0</text>
+<text x="207" y="318" font-size="13" fill="#2b2724" text-anchor="middle">0.5</text>
+<text x="54" y="187.5" font-size="13" fill="#2b2724" text-anchor="end">0.5</text>
+<text x="352" y="318" font-size="13" fill="#2b2724" text-anchor="middle">1</text>
+<text x="54" y="70" font-size="13" fill="#2b2724" text-anchor="end">1</text>
+<text x="62" y="336" font-size="14" fill="#2b2724" text-anchor="middle" font-style="italic">aa</text>
+<text x="207" y="336" font-size="14" fill="#2b2724" text-anchor="middle" font-style="italic">Aa</text>
+<text x="352" y="336" font-size="14" fill="#2b2724" text-anchor="middle" font-style="italic">AA</text>
+<text x="207" y="360" font-size="13" fill="#2b2724" text-anchor="middle">activity x (wild type = 1)</text>
+<text x="22" y="46" font-size="13" fill="#2b2724" text-anchor="start">flux y</text>
+<line x1="207" y1="300" x2="207" y2="65" stroke="#2b2724" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 4"/>
+<path d="M62,300L66.1,245.2L70.3,210.3L74.4,186.1L78.6,168.4L82.7,154.9L86.9,144.2L91,135.5L95.1,128.3L99.3,122.3L103.4,117.2L107.6,112.8L111.7,109L115.9,105.6L120,102.6L124.1,99.9L128.3,97.5L132.4,95.4L136.6,93.4L140.7,91.6L144.9,90L149,88.5L153.1,87.1L157.3,85.8L161.4,84.7L165.6,83.6L169.7,82.5L173.9,81.6L178,80.7L182.1,79.8L186.3,79L190.4,78.3L194.6,77.6L198.7,76.9L202.9,76.3L207,75.7L211.1,75.1L215.3,74.6L219.4,74.1L223.6,73.6L227.7,73.1L231.9,72.7L236,72.2L240.1,71.8L244.3,71.4L248.4,71.1L252.6,70.7L256.7,70.4L260.9,70L265,69.7L269.1,69.4L273.3,69.1L277.4,68.8L281.6,68.5L285.7,68.3L289.9,68L294,67.8L298.1,67.5L302.3,67.3L306.4,67.1L310.6,66.9L314.7,66.6L318.9,66.4L323,66.2L327.1,66L331.3,65.9L335.4,65.7L339.6,65.5L343.7,65.3L347.9,65.2L352,65" fill="none" stroke="#2F5D7C" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="207" cy="75.7" r="4.5" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<line x1="220" y1="220" x2="246" y2="220" stroke="#2F5D7C" stroke-width="2.2" stroke-linecap="round"/>
+<text x="253" y="225" font-size="13" fill="#2F5D7C" text-anchor="start">k = 0.05</text>
+<text x="352" y="225" font-size="13" fill="#2F5D7C" text-anchor="end">0.95</text>
+<path d="M62,300L66.1,290.2L70.3,280.9L74.4,272.2L78.6,263.8L82.7,255.9L86.9,248.4L91,241.2L95.1,234.4L99.3,227.9L103.4,221.7L107.6,215.7L111.7,210L115.9,204.5L120,199.3L124.1,194.2L128.3,189.4L132.4,184.8L136.6,180.3L140.7,176L144.9,171.8L149,167.8L153.1,163.9L157.3,160.2L161.4,156.6L165.6,153.1L169.7,149.8L173.9,146.5L178,143.3L182.1,140.3L186.3,137.3L190.4,134.4L194.6,131.6L198.7,128.9L202.9,126.3L207,123.8L211.1,121.3L215.3,118.9L219.4,116.5L223.6,114.2L227.7,112L231.9,109.8L236,107.7L240.1,105.7L244.3,103.7L248.4,101.7L252.6,99.8L256.7,98L260.9,96.1L265,94.4L269.1,92.6L273.3,91L277.4,89.3L281.6,87.7L285.7,86.1L289.9,84.6L294,83.1L298.1,81.6L302.3,80.2L306.4,78.8L310.6,77.4L314.7,76L318.9,74.7L323,73.4L327.1,72.1L331.3,70.9L335.4,69.7L339.6,68.5L343.7,67.3L347.9,66.1L352,65" fill="none" stroke="#B07A2A" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="8 4"/>
+<circle cx="207" cy="123.8" r="4.5" fill="#B07A2A" stroke="#B07A2A" stroke-width="1.5"/>
+<line x1="220" y1="242" x2="246" y2="242" stroke="#B07A2A" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="8 4"/>
+<text x="253" y="247" font-size="13" fill="#B07A2A" text-anchor="start">k = 0.5</text>
+<text x="352" y="247" font-size="13" fill="#B07A2A" text-anchor="end">0.75</text>
+<path d="M62,300L66.1,296.3L70.3,292.6L74.4,289L78.6,285.3L82.7,281.7L86.9,278L91,274.4L95.1,270.8L99.3,267.2L103.4,263.6L107.6,260L111.7,256.4L115.9,252.9L120,249.3L124.1,245.8L128.3,242.2L132.4,238.7L136.6,235.2L140.7,231.7L144.9,228.2L149,224.7L153.1,221.2L157.3,217.8L161.4,214.3L165.6,210.9L169.7,207.4L173.9,204L178,200.6L182.1,197.2L186.3,193.8L190.4,190.4L194.6,187L198.7,183.6L202.9,180.3L207,176.9L211.1,173.6L215.3,170.2L219.4,166.9L223.6,163.6L227.7,160.3L231.9,157L236,153.7L240.1,150.4L244.3,147.1L248.4,143.9L252.6,140.6L256.7,137.4L260.9,134.1L265,130.9L269.1,127.7L273.3,124.5L277.4,121.3L281.6,118.1L285.7,114.9L289.9,111.7L294,108.5L298.1,105.4L302.3,102.2L306.4,99.1L310.6,95.9L314.7,92.8L318.9,89.7L323,86.6L327.1,83.5L331.3,80.4L335.4,77.3L339.6,74.2L343.7,71.1L347.9,68.1L352,65" fill="none" stroke="#8C3B2E" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="2 4"/>
+<circle cx="207" cy="176.9" r="4.5" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<line x1="220" y1="264" x2="246" y2="264" stroke="#8C3B2E" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="2 4"/>
+<text x="253" y="269" font-size="13" fill="#8C3B2E" text-anchor="start">k = 10</text>
+<text x="352" y="269" font-size="13" fill="#8C3B2E" text-anchor="end">0.52</text>
+<text x="352" y="203" font-size="13" fill="#2b2724" text-anchor="end">flux of Aa</text>
+<text x="530" y="24" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">Yellow × yellow mice</text>
+<text x="532" y="52" font-size="13" fill="#2b2724" text-anchor="middle">gametes of one parent</text>
+<text x="486" y="80" font-size="15" fill="#2b2724" text-anchor="middle">A<tspan font-size="10.8" dy="-5.7">y</tspan><tspan font-size="0.1" dy="5.7">​</tspan></text>
+<text x="422" y="143" font-size="15" fill="#2b2724" text-anchor="middle">A<tspan font-size="10.8" dy="-5.7">y</tspan><tspan font-size="0.1" dy="5.7">​</tspan></text>
+<text x="578" y="80" font-size="15" fill="#2b2724" text-anchor="middle">A</text>
+<text x="422" y="235" font-size="15" fill="#2b2724" text-anchor="middle">A</text>
+<rect x="440" y="92" width="92" height="92" rx="0" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<text x="486" y="124" font-size="15" fill="#2b2724" text-anchor="middle">A<tspan font-size="10.8" dy="-5.7">y</tspan><tspan font-size="0.1" dy="5.7">​</tspan>A<tspan font-size="10.8" dy="-5.7">y</tspan><tspan font-size="0.1" dy="5.7">​</tspan></text>
+<text x="486" y="148" font-size="13" fill="#2b2724" text-anchor="middle">dies</text>
+<text x="486" y="165" font-size="13" fill="#2b2724" text-anchor="middle">before birth</text>
+<line x1="440" y1="92" x2="458" y2="110" stroke="#8C3B2E" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="532" y1="92" x2="514" y2="110" stroke="#8C3B2E" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="532" y="92" width="92" height="92" rx="0" fill="#f0d99a" stroke="#2b2724" stroke-width="1.5"/>
+<text x="578" y="124" font-size="15" fill="#2b2724" text-anchor="middle">A<tspan font-size="10.8" dy="-5.7">y</tspan><tspan font-size="0.1" dy="5.7">​</tspan>A</text>
+<text x="578" y="148" font-size="13" fill="#2b2724" text-anchor="middle">yellow</text>
+<rect x="440" y="184" width="92" height="92" rx="0" fill="#f0d99a" stroke="#2b2724" stroke-width="1.5"/>
+<text x="486" y="216" font-size="15" fill="#2b2724" text-anchor="middle">A<tspan font-size="10.8" dy="-5.7">y</tspan><tspan font-size="0.1" dy="5.7">​</tspan>A</text>
+<text x="486" y="240" font-size="13" fill="#2b2724" text-anchor="middle">yellow</text>
+<rect x="532" y="184" width="92" height="92" rx="0" fill="#cfc6b8" stroke="#2b2724" stroke-width="1.5"/>
+<text x="578" y="216" font-size="15" fill="#2b2724" text-anchor="middle">AA</text>
+<text x="578" y="240" font-size="13" fill="#2b2724" text-anchor="middle">agouti</text>
+<text x="532" y="304" font-size="13" fill="#2b2724" text-anchor="middle">Conceived: 1 : 2 : 1</text>
+<text x="532" y="326" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">Born: 2 yellow : 1 agouti</text>
+</svg>
