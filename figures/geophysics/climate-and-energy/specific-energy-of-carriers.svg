@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 300" width="660" height="300" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<defs><pattern id="h" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 6L6 0" stroke="#2F5D7C" stroke-width="2"/></pattern><pattern id="d" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="2" fill="#5B7F3A"/></pattern><pattern id="v" width="5" height="6" patternUnits="userSpaceOnUse"><path d="M2 0V6" stroke="#8C3B2E" stroke-width="2"/></pattern></defs>
+<path d="M215 26V250M243 26V250M270 26V250M298 26V250M326 26V250M353 26V250M381 26V250M409 26V250M437 26V250M464 26V250M492 26V250M520 26V250M547 26V250M575 26V250" stroke="#2b2724" stroke-width="0.4" stroke-dasharray="2 4"/>
+<path d="M215 26V250H575" fill="none" stroke="#2b2724"/>
+<rect x="215" y="34" width="27" height="14" fill="#B07A2A" stroke="#B07A2A"/>
+<text x="207" y="40" text-anchor="end">water raised by 100 m</text>
+<text x="207" y="52" text-anchor="end" font-size="10" fill="#B07A2A">gravitational</text>
+<text x="248" y="45">981 J/kg</text>
+<rect x="215" y="61" width="89" height="14" fill="url(#h)" stroke="#2F5D7C"/>
+<text x="207" y="67" text-anchor="end">lead-acid battery</text>
+<text x="207" y="79" text-anchor="end" font-size="10" fill="#2F5D7C">electrochemical</text>
+<text x="310" y="72">170 kJ/kg</text>
+<rect x="215" y="88" width="109" height="14" fill="url(#h)" stroke="#2F5D7C"/>
+<rect x="313" y="88" width="11" height="14" fill="#2F5D7C"/>
+<text x="207" y="94" text-anchor="end">lithium-ion battery</text>
+<text x="207" y="106" text-anchor="end" font-size="10" fill="#2F5D7C">electrochemical</text>
+<text x="330" y="99">360–875 kJ/kg</text>
+<rect x="215" y="115" width="146" height="14" fill="url(#d)" stroke="#5B7F3A"/>
+<text x="207" y="121" text-anchor="end">wood</text>
+<text x="207" y="133" text-anchor="end" font-size="10" fill="#5B7F3A">chemical</text>
+<text x="367" y="126">18 MJ/kg</text>
+<rect x="215" y="142" width="157" height="14" fill="url(#d)" stroke="#5B7F3A"/>
+<text x="207" y="148" text-anchor="end">petrol</text>
+<text x="207" y="160" text-anchor="end" font-size="10" fill="#5B7F3A">chemical</text>
+<text x="378" y="153">46.4 MJ/kg</text>
+<rect x="215" y="169" width="170" height="14" fill="url(#d)" stroke="#5B7F3A"/>
+<rect x="383" y="169" width="2" height="14" fill="#5B7F3A"/>
+<text x="207" y="175" text-anchor="end">hydrogen</text>
+<text x="207" y="187" text-anchor="end" font-size="10" fill="#5B7F3A">chemical</text>
+<text x="391" y="180">120–142 MJ/kg</text>
+<rect x="215" y="196" width="330" height="14" fill="url(#v)" stroke="#8C3B2E"/>
+<text x="207" y="202" text-anchor="end">uranium, complete fission</text>
+<text x="207" y="214" text-anchor="end" font-size="10" fill="#8C3B2E">nuclear</text>
+<text x="551" y="207">80.6 TJ/kg</text>
+<rect x="215" y="223" width="347" height="14" fill="url(#v)" stroke="#8C3B2E"/>
+<text x="207" y="229" text-anchor="end">deuterium-tritium fusion</text>
+<text x="207" y="241" text-anchor="end" font-size="10" fill="#8C3B2E">nuclear</text>
+<text x="568" y="234">338 TJ/kg</text>
+<g text-anchor="middle">
+<text x="215" y="267">10²</text>
+<text x="270" y="267">10⁴</text>
+<text x="326" y="267">10⁶</text>
+<text x="381" y="267">10⁸</text>
+<text x="437" y="267">10¹⁰</text>
+<text x="492" y="267">10¹²</text>
+<text x="547" y="267">10¹⁴</text>
+<text x="395" y="288">specific energy (J/kg), logarithmic scale</text>
+</g>
+</svg>
