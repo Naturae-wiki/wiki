@@ -92,7 +92,7 @@ The isotropy result has two limits worth seeing. If the wedge is not shrunk, the
 - **Confusing pressure with force.** A large force on a large area can be a small pressure. Snowshoes and wide tyres work by spreading the force, not by reducing it.
 - **Mixing gauge and absolute pressure.** Formulas such as the ideal gas law need absolute pressure. Using a gauge reading there gives wrong answers, and a gauge reading of zero does not mean an empty container.
 - **Thinking pressure only pushes down.** At a given point the push is the same up, down and sideways; this is why a submerged box feels pressure on all its faces.
-- **Assuming pressure can never be negative.** Absolute pressure in a gas cannot fall below zero, but liquids can briefly sustain tension, a negative absolute pressure, as in the water columns of tall trees.
+- **Assuming pressure can never be negative.** Absolute pressure in a gas cannot fall below zero, but liquids can sustain tension, a negative absolute pressure, in a metastable state, as in the water columns of tall trees.
 
 ## Connections
 

@@ -118,7 +118,7 @@ $$
 
 and $S = -0.707 - 0.707 - 0.707 - 0.707 = -2.83$, that is $|S| = 2\sqrt2 > 2$. The quantum prediction violates the inequality.
 
-![The CHSH value for four coplanar directions, each at an angle θ from the previous one. Solid: the quantum prediction for the singlet state, which exceeds 2 for every angle between 0° and about 68° and peaks at 2√2 at 45°. Dashed: a local hidden-variable model in which each pair carries a shared hidden direction; it reaches the bound 2 but cannot enter the hatched region.](../../../figures/history-and-philosophy-of-physics/philosophy-of-physics/chsh-bell-violation.svg)
+![The CHSH value for four coplanar directions, each at an angle θ from the previous one. Solid: the quantum prediction for the singlet state, which exceeds 2 for every angle between 0° and about 68.5° and peaks at 2√2 at 45°. Dashed: a local hidden-variable model in which each pair carries a shared hidden direction; it reaches the bound 2 but cannot enter the hatched region.](../../../figures/history-and-philosophy-of-physics/philosophy-of-physics/chsh-bell-violation.svg)
 
 **Checks.** At $\delta = 0$ the correlation is $E = -1$: the results are always opposite, the perfect correlation of the EPR argument, and a local model reproduces it easily. The conflict appears only when intermediate angles are combined, as the figure shows. Secondly, whatever Bob's setting, each of Alice's results occurs with probability $\tfrac12$. Her statistics alone carry no trace of his choice, so the correlations cannot be used to send a signal, and no conflict with relativity arises at the level of what can be observed.
 

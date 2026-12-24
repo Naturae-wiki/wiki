@@ -28,7 +28,7 @@ A subspace $W\subset V$ is invariant if $\rho(g)W\subseteq W$ for all $g$. If a 
 
 ## Schur's lemma
 
-If $\rho_1$ and $\rho_2$ are irreps on spaces $V_1$, $V_2$ and a linear map $A:V_1\to V_2$ satisfies $A\rho_1(g)=\rho_2(g)A$ for all $g$, then either $A=0$ or $\rho_1$ and $\rho_2$ are equivalent and $A$ is invertible. For $V_1=V_2$ over the complex numbers, $A$ must be a multiple of the identity. As a consequence, a Hamiltonian that commutes with all $\rho(g)$ is a multiple of the identity within each irrep: all states of an irrep share the same energy. A related result, following from the orthogonality relations of [character theory](character-theory.md), is that the dimensions of the irreps of a finite group obey $\sum_ad_a^2=|G|$.
+If $\rho_1$ and $\rho_2$ are irreps on spaces $V_1$, $V_2$ and a linear map $A:V_1\to V_2$ satisfies $A\rho_1(g)=\rho_2(g)A$ for all $g$, then either $A=0$ or $\rho_1$ and $\rho_2$ are equivalent and $A$ is invertible. For $V_1=V_2$ over the complex numbers, $A$ must be a multiple of the identity. As a consequence, a Hamiltonian that commutes with all $\rho(g)$ is a multiple of the identity on each irrep that occurs only once: all its states share the same energy. If equivalent irreps occur several times, the Hamiltonian can mix the copies, but its levels still form complete multiplets. A related result, following from the orthogonality relations of [character theory](character-theory.md), is that the dimensions of the irreps of a finite group obey $\sum_ad_a^2=|G|$.
 
 ## Worked example
 
@@ -39,7 +39,7 @@ $$
 \rho(s)=\begin{pmatrix}1&0\\0&-1\end{pmatrix}.
 $$
 
-Rotation by $120^\circ$ three times gives rotation by $360^\circ$, so $\rho(r)^3=\mathbb 1$; also $\rho(s)^2=\mathbb 1$. For the relation $srs=r^{-1}$: $\rho(s)\rho(r)\rho(s)$ flips the sign of the off-diagonal entries, which gives the rotation by $-120^\circ$, i.e. $\rho(r)^{-1}$. This is a two-dimensional irrep: no line is invariant under both $\rho(r)$ and $\rho(s)$, since $\rho(r)$ has no real eigenvector. Together with the trivial representation and the sign representation ($r\mapsto1$, $s\mapsto-1$), the dimensions satisfy $1^2+1^2+2^2=6=|D_3|$.
+Rotation by $120^\circ$ three times gives rotation by $360^\circ$, so $\rho(r)^3=\mathbb 1$; also $\rho(s)^2=\mathbb 1$. For the relation $srs=r^{-1}$: $\rho(s)\rho(r)\rho(s)$ flips the sign of the off-diagonal entries, which gives the rotation by $-120^\circ$, i.e. $\rho(r)^{-1}$. This is a two-dimensional irrep: no line is invariant under both $\rho(r)$ and $\rho(s)$, even over the complex numbers, since the eigenvectors of $\rho(r)$ are $(1,\pm\mathrm i)$ and $\rho(s)$ exchanges them. Together with the trivial representation and the sign representation ($r\mapsto1$, $s\mapsto-1$), the dimensions satisfy $1^2+1^2+2^2=6=|D_3|$.
 
 ## Use
 

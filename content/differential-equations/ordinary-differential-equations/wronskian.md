@@ -10,7 +10,7 @@ generated_by: claude-sonnet-5-5
 reviews: []
 ---
 
-The Wronskian is a determinant built from solutions of a linear ODE and their derivatives. It tells whether a set of solutions is linearly independent, and it can be computed from the equation alone, without knowing the solutions. It is used throughout the theory of [second-order linear ODEs](second-order-linear-odes.md).
+The Wronskian is a determinant built from solutions of a linear ODE and their derivatives. It tells whether a set of solutions is linearly independent, and it can be computed, up to a constant factor, from the equation alone, without knowing the solutions. It is used throughout the theory of [second-order linear ODEs](second-order-linear-odes.md).
 
 ## Definition
 

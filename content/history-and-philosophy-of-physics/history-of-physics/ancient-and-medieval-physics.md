@@ -16,6 +16,11 @@ references:
     url: "https://en.wikipedia.org/wiki/Mean_speed_theorem"
     license: "CC-BY-SA-4.0"
     note: "Statement of the theorem, the Oxford calculators of Merton College, Oresme's geometric proof, credit usually given to Galileo."
+  - title: "Domingo de Soto"
+    author: "Wikipedia contributors"
+    url: "https://en.wikipedia.org/wiki/Domingo_de_Soto"
+    license: "CC-BY-SA-4.0"
+    note: "First to state, in 1551, that a body in free fall accelerates uniformly."
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []
@@ -79,7 +84,7 @@ The mean speed theorem passes two easy checks. As the time shrinks to zero the d
 - **Thinking the Middle Ages had no science.** Medieval scholars in the Islamic world and in Europe did careful, quantitative work, and several results were passed on to the seventeenth century.
 - **Believing medieval scholars thought the Earth was flat.** Educated people since antiquity knew it was a sphere.
 - **Treating impetus as momentum.** Impetus was a cause inside the body that kept it moving; momentum is a measure of motion that needs no cause to persist.
-- **Assuming the Merton scholars applied their theorem to falling bodies.** They treated it as a result about uniform change in general. Linking it to free fall was Galileo's step.
+- **Assuming the Merton scholars applied their theorem to falling bodies.** They treated it as a result about uniform change in general. The link to free fall came later: Domingo de Soto stated in 1551 that falling bodies accelerate uniformly, and Galileo tested the law by experiment.
 - **Dismissing Aristotle as careless.** His physics fits everyday experience in air and water, where friction stops things; its failure shows how hard it is to see past friction to the simpler laws beneath.
 
 ## Connections

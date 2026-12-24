@@ -10,7 +10,7 @@ generated_by: claude-sonnet-5-5
 reviews: []
 ---
 
-Near a point where a function fails to be holomorphic, a Taylor series cannot exist. A Laurent series, which allows negative powers, still does, and its negative-power part reveals the nature of the singularity.
+Near an isolated point where a function fails to be holomorphic, a Taylor series cannot exist. A Laurent series, which allows negative powers, still does, and its negative-power part reveals the nature of the singularity.
 
 ## The expansion
 
@@ -40,4 +40,4 @@ a simple pole with residue $-1$. For $|z| > 1$ the expansion is different: $f = 
 
 **Example 2.** $\dfrac{\sin z}{z^3} = \dfrac{1}{z^2} - \dfrac16 + \dfrac{z^2}{120} - \cdots$ is a pole of order $2$ with residue $0$. And $e^{1/z} = \sum_{n\ge0}\frac{1}{n!\,z^n}$ has infinitely many negative powers, so $z=0$ is an essential singularity with residue $1$.
 
-**Use in physics.** Poles of a Green's function or propagator give the energies and lifetimes of particles and resonances, and the order of a pole in a multipole expansion identifies a monopole, dipole or higher multipole term. Essential singularities appear in non-perturbative effects, for instance $e^{-1/g}$.
+**Use in physics.** Poles of a Green's function or propagator give the energies and lifetimes of particles and resonances, and in two-dimensional electrostatics the order of a pole of the complex field identifies its source: order $1$ a line charge, order $2$ a dipole, and so on. Essential singularities appear in non-perturbative effects, for instance $e^{-1/g}$.

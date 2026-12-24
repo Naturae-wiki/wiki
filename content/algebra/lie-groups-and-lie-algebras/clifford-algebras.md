@@ -20,7 +20,7 @@ $$
 e_ae_b+e_be_a=2g_{ab}\,\mathbb 1 .
 $$
 
-Distinct generators anticommute, and $e_a^2=g_{aa}$. A basis of the algebra is formed by the products $e_{a_1}e_{a_2}\cdots e_{a_k}$ with $a_1<\dots<a_k$, for $k=0,\dots,n$. The number of independent products is $\sum_k\binom nk=2^n$, so the algebra has dimension $2^n$. For a vector $\vec a=a^ae_a$ the defining relation gives the key property
+In every case $e_a^2=g_{aa}$, and distinct generators anticommute if the basis is orthogonal ($g_{ab}=0$ for $a\ne b$). A basis of the algebra is formed by the products $e_{a_1}e_{a_2}\cdots e_{a_k}$ with $a_1<\dots<a_k$, for $k=0,\dots,n$. The number of independent products is $\sum_k\binom nk=2^n$, so the algebra has dimension $2^n$. For a vector $\vec a=a^ae_a$ the defining relation gives the key property
 
 $$
 \vec a\,\vec a=g_{ab}a^aa^b\,\mathbb 1 ,
@@ -46,4 +46,4 @@ The smallest matrix representation has size $4\times4$, which is where the four 
 
 ## Spin group
 
-The products $\Sigma^{\mu\nu}=\tfrac{\mathrm i}{4}[\gamma^\mu,\gamma^\nu]$ satisfy the Lorentz algebra, so a spinor transforms as $\Psi\to\exp(-\tfrac{\mathrm i}{2}\omega_{\mu\nu}\Sigma^{\mu\nu})\Psi$. More generally, even products of Clifford generators generate the spin group, the double cover of the rotation group, in any dimension; this is why Clifford algebras are used to define spinors in curved space and in higher-dimensional theories such as supergravity.
+The products $\Sigma^{\mu\nu}=\tfrac{\mathrm i}{4}[\gamma^\mu,\gamma^\nu]$ satisfy the Lorentz algebra, so a spinor transforms as $\Psi\to\exp(-\tfrac{\mathrm i}{2}\omega_{\mu\nu}\Sigma^{\mu\nu})\Psi$. More generally, products of an even number of unit vectors form the spin group, the double cover of the rotation group, in any dimension; this is why Clifford algebras are used to define spinors in curved space and in higher-dimensional theories such as supergravity.
