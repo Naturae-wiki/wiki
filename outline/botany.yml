@@ -1,0 +1,102 @@
+area: botany
+title: "Botany"
+sections:
+  - id: botany/plant-structure
+    title: "Plant structure"
+    pages:
+      - id: botany/plant-structure/plant-cell-wall-and-vacuole
+        title: "Plant cell wall and vacuole"
+        summary: "The cellulose wall and the large vacuole of plant cells, the turgor pressure they create together, and how cells grow against the wall."
+        prerequisites: [microbiology/bacteria/prokaryotic-and-eukaryotic-cells, physiology/cell-physiology/osmosis-and-cell-volume]
+      - id: botany/plant-structure/plant-tissues
+        title: "Plant tissues"
+        summary: "Dermal, ground and vascular tissue, the cells that compose them, and the meristems that make them."
+        prerequisites: [botany/plant-structure/plant-cell-wall-and-vacuole]
+      - id: botany/plant-structure/roots
+        title: "Roots"
+        summary: "The zones of a growing root, its internal layers, and how water and minerals enter through the endodermis."
+        prerequisites: [botany/plant-structure/plant-tissues]
+      - id: botany/plant-structure/stems-and-secondary-growth
+        title: "Stems and secondary growth"
+        summary: "The arrangement of vascular bundles, the cambia that thicken a stem into wood and bark, and what tree rings record."
+        prerequisites: [botany/plant-structure/plant-tissues]
+      - id: botany/plant-structure/leaves
+        title: "Leaves"
+        summary: "How the layers of a leaf serve light capture and gas exchange, and how leaves adapt to dry, shaded and wet places."
+        prerequisites: [botany/plant-structure/plant-tissues]
+      - id: botany/plant-structure/flowers
+        title: "Flowers"
+        summary: "The parts of the flower, the ABC model of floral organ identity, and the ways flowers are arranged."
+        prerequisites: [botany/plant-structure/plant-tissues]
+
+  - id: botany/plant-physiology
+    title: "Plant physiology"
+    pages:
+      - id: botany/plant-physiology/water-potential
+        title: "Water potential"
+        summary: "One quantity that predicts where water moves in plants, from solute and pressure terms, with worked cells and tissues."
+        prerequisites: [botany/plant-structure/plant-cell-wall-and-vacuole]
+      - id: botany/plant-physiology/transpiration-and-cohesion-tension
+        title: "Transpiration and cohesion-tension"
+        summary: "How evaporation from leaves pulls water up the xylem of tall trees, the tensions involved, and cavitation."
+        prerequisites: [botany/plant-physiology/water-potential, botany/plant-structure/stems-and-secondary-growth]
+      - id: botany/plant-physiology/stomata
+        title: "Stomata"
+        summary: "The pores that trade water for carbon dioxide, how guard cells open and close them, and what they respond to."
+        prerequisites: [botany/plant-structure/leaves, botany/plant-physiology/water-potential]
+      - id: botany/plant-physiology/phloem-transport
+        title: "Phloem transport"
+        summary: "The pressure-flow mechanism that carries sugar from sources to sinks."
+        prerequisites: [botany/plant-physiology/water-potential, botany/plant-structure/stems-and-secondary-growth]
+      - id: botany/plant-physiology/c4-and-cam-photosynthesis
+        title: "C4 and CAM photosynthesis"
+        summary: "Two ways to concentrate carbon dioxide around rubisco, in space and in time, and where each one pays."
+        prerequisites: [botany/plant-physiology/stomata, biochemistry/metabolism/photosynthesis]
+      - id: botany/plant-physiology/plant-mineral-nutrition
+        title: "Plant mineral nutrition"
+        summary: "The elements plants need, how roots take them up, and the partnerships with fungi and nitrogen-fixing bacteria."
+        prerequisites: [botany/plant-structure/roots]
+      - id: botany/plant-physiology/plant-hormones
+        title: "Plant hormones"
+        summary: "Auxin, cytokinins, gibberellins, abscisic acid, ethylene and others: what each does and how they act together."
+        prerequisites: [botany/plant-structure/plant-tissues]
+      - id: botany/plant-physiology/tropisms
+        title: "Tropisms"
+        summary: "Growth toward light and with or against gravity, and the experiments that led from Darwin's coleoptiles to auxin."
+        prerequisites: [botany/plant-physiology/plant-hormones]
+      - id: botany/plant-physiology/photoperiodism
+        title: "Photoperiodism"
+        summary: "How plants measure the length of the night with phytochrome and a clock, and time their flowering."
+        prerequisites: [botany/plant-physiology/plant-hormones]
+
+  - id: botany/plant-reproduction-and-diversity
+    title: "Plant reproduction and diversity"
+    pages:
+      - id: botany/plant-reproduction-and-diversity/alternation-of-generations
+        title: "Alternation of generations"
+        summary: "The life cycle that swaps a haploid and a diploid plant body, and how the balance between the two shifted in evolution."
+        prerequisites: [cell-biology/cell-division/meiosis]
+      - id: botany/plant-reproduction-and-diversity/bryophytes
+        title: "Bryophytes"
+        summary: "Mosses, liverworts and hornworts: land plants with a dominant gametophyte, how they reproduce and live without wood."
+        prerequisites: [botany/plant-reproduction-and-diversity/alternation-of-generations]
+      - id: botany/plant-reproduction-and-diversity/ferns-and-lycophytes
+        title: "Ferns and lycophytes"
+        summary: "Vascular plants that spread by spores, their life cycle, and the forests of the Carboniferous."
+        prerequisites: [botany/plant-reproduction-and-diversity/alternation-of-generations, botany/plant-structure/plant-tissues]
+      - id: botany/plant-reproduction-and-diversity/gymnosperms
+        title: "Gymnosperms"
+        summary: "Conifers, cycads, ginkgo and gnetophytes: pollen, naked seeds and wood that suits cold and dry places."
+        prerequisites: [botany/plant-reproduction-and-diversity/ferns-and-lycophytes]
+      - id: botany/plant-reproduction-and-diversity/angiosperms
+        title: "Angiosperms"
+        summary: "Flowering plants: double fertilisation, seeds in fruits, the main groups, and why they became so diverse."
+        prerequisites: [botany/plant-reproduction-and-diversity/gymnosperms, botany/plant-structure/flowers]
+      - id: botany/plant-reproduction-and-diversity/pollination
+        title: "Pollination"
+        summary: "How pollen travels by wind, water and animals, how plants avoid pollinating themselves, and the traits that go with each way."
+        prerequisites: [botany/plant-structure/flowers]
+      - id: botany/plant-reproduction-and-diversity/seeds-and-germination
+        title: "Seeds and germination"
+        summary: "The parts of a seed, dormancy and what breaks it, dispersal, and the first steps of the seedling."
+        prerequisites: [botany/plant-structure/flowers, botany/plant-physiology/plant-hormones]

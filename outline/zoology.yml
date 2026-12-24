@@ -1,0 +1,122 @@
+area: zoology
+title: "Zoology"
+sections:
+  - id: zoology/animal-diversity
+    title: "Animal diversity"
+    pages:
+      - id: zoology/animal-diversity/animal-body-plans
+        title: "Animal body plans"
+        summary: "Symmetry, germ layers, body cavities and segmentation: the features used to compare animals, and how they map on the animal tree."
+        prerequisites: [evolutionary-biology/speciation-and-phylogeny/phylogenetic-trees, developmental-biology/early-development/gastrulation]
+      - id: zoology/animal-diversity/sponges-and-cnidarians
+        title: "Sponges and cnidarians"
+        summary: "Animals without organs or with only two cell layers: filter feeding in sponges, stinging cells, polyps, medusae and coral reefs."
+        prerequisites: [zoology/animal-diversity/animal-body-plans]
+      - id: zoology/animal-diversity/flatworms-and-annelids
+        title: "Flatworms and annelids"
+        summary: "Two very different ways to be a worm: a flat body without cavity, and a segmented one with a fluid skeleton."
+        prerequisites: [zoology/animal-diversity/animal-body-plans]
+      - id: zoology/animal-diversity/molluscs
+        title: "Molluscs"
+        summary: "One plan of foot, mantle and radula that became snails, clams and squids."
+        prerequisites: [zoology/animal-diversity/animal-body-plans]
+      - id: zoology/animal-diversity/nematodes
+        title: "Nematodes"
+        summary: "Roundworms with a pressurised body and a cuticle that is moulted, found almost everywhere, and the model species C. elegans."
+        prerequisites: [zoology/animal-diversity/animal-body-plans]
+      - id: zoology/animal-diversity/arthropods
+        title: "Arthropods"
+        summary: "Jointed legs, a moulted exoskeleton and specialised segments, in the largest phylum of animals."
+        prerequisites: [zoology/animal-diversity/animal-body-plans]
+      - id: zoology/animal-diversity/insects
+        title: "Insects"
+        summary: "The body, flight, tracheae and life cycles of the most species-rich class of animals."
+        prerequisites: [zoology/animal-diversity/arthropods]
+      - id: zoology/animal-diversity/echinoderms
+        title: "Echinoderms"
+        summary: "Sea stars, urchins and their kin: five-part symmetry, a water vascular system, and a close relation to vertebrates."
+        prerequisites: [zoology/animal-diversity/animal-body-plans]
+      - id: zoology/animal-diversity/chordates
+        title: "Chordates"
+        summary: "The notochord, dorsal nerve cord and other shared features, and the living relatives of vertebrates."
+        prerequisites: [zoology/animal-diversity/animal-body-plans]
+      - id: zoology/animal-diversity/fishes
+        title: "Fishes"
+        summary: "Jawless, cartilaginous and bony fishes: jaws, fins, gills and buoyancy."
+        prerequisites: [zoology/animal-diversity/chordates]
+      - id: zoology/animal-diversity/amphibians
+        title: "Amphibians"
+        summary: "The first four-limbed vertebrates and their living descendants, with a thin skin and a life cycle tied to water."
+        prerequisites: [zoology/animal-diversity/fishes]
+      - id: zoology/animal-diversity/reptiles
+        title: "Reptiles"
+        summary: "Scales, amniotic eggs and the main lineages of living reptiles, and why birds belong among them."
+        prerequisites: [zoology/animal-diversity/amphibians]
+      - id: zoology/animal-diversity/birds
+        title: "Birds"
+        summary: "Feathers, a light skeleton, one-way lungs and high metabolism: a body built for flight."
+        prerequisites: [zoology/animal-diversity/reptiles]
+      - id: zoology/animal-diversity/mammals
+        title: "Mammals"
+        summary: "Hair, milk and specialised teeth, and the three ways of reproducing: monotremes, marsupials and placentals."
+        prerequisites: [zoology/animal-diversity/reptiles]
+
+  - id: zoology/comparative-physiology
+    title: "Comparative physiology"
+    pages:
+      - id: zoology/comparative-physiology/allometry-and-metabolic-scaling
+        title: "Allometry and metabolic scaling"
+        summary: "How metabolic rate and other traits change with body mass, Kleiber's law, log-log plots and the debate on the exponent."
+        prerequisites: [physiology/homeostasis/energy-balance-and-metabolic-rate, cell-biology/organelles-and-compartments/cell-size-and-surface-to-volume-ratio]
+      - id: zoology/comparative-physiology/ectothermy-and-endothermy
+        title: "Ectothermy and endothermy"
+        summary: "Two strategies for body temperature, what each costs, torpor, and heat exchange between vessels."
+        prerequisites: [physiology/homeostasis/thermoregulation, zoology/comparative-physiology/allometry-and-metabolic-scaling]
+      - id: zoology/comparative-physiology/gas-exchange-in-animals
+        title: "Gas exchange in animals"
+        summary: "Skin, gills, tracheae and lungs compared, and why countercurrent flow extracts more oxygen from water."
+        prerequisites: [physiology/respiratory-physiology/mechanics-of-breathing, physiology/respiratory-physiology/alveolar-gas-exchange]
+      - id: zoology/comparative-physiology/circulation-in-animals
+        title: "Circulation in animals"
+        summary: "Open and closed systems, and hearts with two, three and four chambers."
+        prerequisites: [anatomy/cardiorespiratory-system/systemic-and-pulmonary-circulation]
+      - id: zoology/comparative-physiology/osmoregulation-in-animals
+        title: "Osmoregulation in animals"
+        summary: "How animals keep their salt and water in the sea, in fresh water and on dry land, and the nitrogen waste that suits each."
+        prerequisites: [physiology/cell-physiology/osmosis-and-cell-volume, physiology/renal-physiology/body-fluid-compartments]
+      - id: zoology/comparative-physiology/animal-locomotion
+        title: "Animal locomotion"
+        summary: "Swimming, flying, running and crawling: forces, gaits and the cost of transport against body size."
+        prerequisites: [zoology/comparative-physiology/allometry-and-metabolic-scaling]
+      - id: zoology/comparative-physiology/animal-senses
+        title: "Animal senses beyond our own"
+        summary: "Echolocation, electric and magnetic senses, ultraviolet and polarised vision, and what each is used for."
+        prerequisites: [neuroscience/sensory-systems/sensory-transduction]
+
+  - id: zoology/animal-behaviour
+    title: "Animal behaviour"
+    pages:
+      - id: zoology/animal-behaviour/proximate-and-ultimate-causes-of-behaviour
+        title: "Proximate and ultimate causes of behaviour"
+        summary: "Four different answers to why an animal does something: mechanism, development, function and evolution."
+        prerequisites: [evolutionary-biology/mechanisms-of-evolution/natural-selection]
+      - id: zoology/animal-behaviour/innate-and-learned-behaviour
+        title: "Innate and learned behaviour"
+        summary: "Reflexes, fixed action patterns, imprinting, conditioning and social learning, and why the two categories overlap."
+        prerequisites: [zoology/animal-behaviour/proximate-and-ultimate-causes-of-behaviour]
+      - id: zoology/animal-behaviour/animal-communication
+        title: "Animal communication"
+        summary: "Signals by sound, light, smell and movement, the honey bee dance, and what keeps signals honest."
+        prerequisites: [zoology/animal-behaviour/proximate-and-ultimate-causes-of-behaviour]
+      - id: zoology/animal-behaviour/animal-migration
+        title: "Animal migration"
+        summary: "Why animals travel, and how they find the way with the sun, the stars, the magnetic field and memory."
+        prerequisites: [zoology/animal-behaviour/proximate-and-ultimate-causes-of-behaviour, zoology/comparative-physiology/animal-senses]
+      - id: zoology/animal-behaviour/optimal-foraging
+        title: "Optimal foraging"
+        summary: "What to eat and when to leave a patch: the marginal value theorem and tests with real animals."
+        prerequisites: [zoology/animal-behaviour/proximate-and-ultimate-causes-of-behaviour]
+      - id: zoology/animal-behaviour/mating-systems-and-parental-care
+        title: "Mating systems and parental care"
+        summary: "Monogamy, polygyny and polyandry, who cares for the young, and why."
+        prerequisites: [evolutionary-biology/mechanisms-of-evolution/sexual-selection, zoology/animal-behaviour/proximate-and-ultimate-causes-of-behaviour]

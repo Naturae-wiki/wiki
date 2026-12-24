@@ -1,0 +1,69 @@
+area: functional-analysis
+title: Functional analysis
+sections:
+- id: functional-analysis/banach-spaces
+  title: "Banach spaces"
+  pages:
+  - id: functional-analysis/banach-spaces/normed-and-banach-spaces
+    title: "Normed and Banach spaces"
+    summary: "Vector spaces with a length and complete for it, and what changes in infinitely many dimensions."
+    prerequisites: [real-analysis/metric-spaces/complete-metric-spaces, algebra/linear-algebra/bases-and-dimension]
+  - id: functional-analysis/banach-spaces/bounded-linear-maps
+    title: "Bounded linear maps"
+    summary: "Linear maps between normed spaces, why bounded means continuous, and the operator norm."
+    prerequisites: [functional-analysis/banach-spaces/normed-and-banach-spaces, algebra/linear-algebra/linear-operators]
+  - id: functional-analysis/banach-spaces/hahn-banach-theorem
+    title: "Hahn-Banach theorem"
+    summary: "Extending linear functionals without increasing their norm, and separating convex sets by hyperplanes."
+    prerequisites: [functional-analysis/banach-spaces/bounded-linear-maps, mathematical-logic/set-theory/axiom-of-choice]
+  - id: functional-analysis/banach-spaces/open-mapping-and-closed-graph-theorems
+    title: "Open mapping and closed graph theorems"
+    summary: "Consequences of completeness: surjective bounded maps are open, and a closed graph forces continuity."
+    prerequisites: [functional-analysis/banach-spaces/bounded-linear-maps]
+  - id: functional-analysis/banach-spaces/uniform-boundedness-principle
+    title: "Uniform boundedness principle"
+    summary: "A family of operators bounded at each point is bounded in norm, with Fourier series that diverge as an application."
+    prerequisites: [functional-analysis/banach-spaces/bounded-linear-maps, analysis/fourier-analysis-and-transforms/fourier-series]
+  - id: functional-analysis/banach-spaces/dual-spaces-and-weak-convergence
+    title: "Dual spaces and weak convergence"
+    summary: "Continuous functionals, reflexive spaces, weak topologies and the compactness recovered with them."
+    prerequisites: [functional-analysis/banach-spaces/hahn-banach-theorem, algebra/linear-algebra/dual-spaces, topology/general-topology/compactness]
+- id: functional-analysis/operators
+  title: "Operators and function spaces"
+  pages:
+  - id: functional-analysis/operators/riesz-representation-theorem
+    title: "Riesz representation theorem"
+    summary: "Every continuous functional on a Hilbert space is an inner product, with projections, adjoints and the Lax-Milgram lemma."
+    prerequisites: [analysis/distributions-and-function-spaces/hilbert-spaces, functional-analysis/banach-spaces/bounded-linear-maps]
+  - id: functional-analysis/operators/compact-operators
+    title: "Compact operators"
+    summary: "Operators that behave almost like matrices, their spectrum, and the Fredholm alternative."
+    prerequisites: [functional-analysis/operators/riesz-representation-theorem, real-analysis/metric-spaces/arzela-ascoli-theorem]
+  - id: functional-analysis/operators/spectral-theorem-for-bounded-operators
+    title: "Spectral theorem for bounded self-adjoint operators"
+    summary: "Diagonalising an operator without eigenvectors, by functional calculus, projection-valued measures or multiplication."
+    prerequisites: [functional-analysis/operators/compact-operators, algebra/linear-algebra/spectral-theorem, real-analysis/measure-theory/lp-spaces]
+  - id: functional-analysis/operators/banach-algebras
+    title: "Banach algebras"
+    summary: "Algebras with a complete norm, the spectrum of an element, and Gelfand's picture of commutative ones as functions."
+    prerequisites: [functional-analysis/banach-spaces/dual-spaces-and-weak-convergence, abstract-algebra/rings/ideals-and-quotient-rings, analysis/complex-analysis/laurent-series]
+  - id: functional-analysis/operators/c-star-algebras
+    title: "C*-algebras"
+    summary: "Algebras of operators closed under the adjoint, states, and their representation on a Hilbert space."
+    prerequisites: [functional-analysis/operators/banach-algebras, functional-analysis/operators/spectral-theorem-for-bounded-operators]
+  - id: functional-analysis/operators/semigroups-of-operators
+    title: "Semigroups of operators"
+    summary: "Exponentials of unbounded operators that solve evolution equations such as heat flow, and the Hille-Yosida theorem."
+    prerequisites: [functional-analysis/banach-spaces/uniform-boundedness-principle, analysis/distributions-and-function-spaces/bounded-and-unbounded-operators]
+  - id: functional-analysis/operators/sobolev-spaces
+    title: "Sobolev spaces"
+    summary: "Functions whose weak derivatives are integrable, embedding theorems and the Poincaré inequality."
+    prerequisites: [real-analysis/measure-theory/lp-spaces, analysis/distributions-and-function-spaces/tempered-distributions]
+  - id: functional-analysis/operators/weak-solutions-of-pdes
+    title: "Weak solutions of partial differential equations"
+    summary: "Turning a boundary problem into an equation tested against functions, and existence with Lax-Milgram."
+    prerequisites: [functional-analysis/operators/sobolev-spaces, functional-analysis/operators/riesz-representation-theorem, differential-equations/partial-differential-equations/laplace-and-poisson-equations]
+  - id: functional-analysis/operators/wavelets
+    title: "Wavelets"
+    summary: "Bases of short oscillations at every scale and position, built from multiresolution analysis, with the Haar example."
+    prerequisites: [analysis/distributions-and-function-spaces/hilbert-spaces, analysis/fourier-analysis-and-transforms/fourier-transform]
