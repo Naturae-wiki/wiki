@@ -91,7 +91,7 @@ At $x=10$ the prefactor is $e^{-10}/10=4.540\times10^{-6}$ and the exact value i
 | 1 | 0.9 | $4.086\times10^{-6}$ | $2\times10^{-2}$ |
 | 2 | 0.92 | $4.177\times10^{-6}$ | $5\times10^{-3}$ |
 | 4 | 0.9164 | $4.160\times10^{-6}$ | $8\times10^{-4}$ |
-| 9 | 0.91545 | $4.156\times10^{-6}$ | $2\times10^{-4}$ |
+| 9 | 0.91546 | $4.156\times10^{-6}$ | $2\times10^{-4}$ |
 | 20 | 0.93194 | $4.231\times10^{-6}$ | $2\times10^{-2}$ |
 
 ![Relative error of the truncated series of the exponential integral against the last term kept, on a logarithmic scale, for x = 3 (squares), x = 6 (triangles) and x = 10 (circles). Each error falls to a minimum, marked by an arrow, close to N = x, and then grows without limit. A larger x gives a lower minimum.](../../../figures/analysis/variational-and-asymptotic-methods/exponential-integral-truncation.svg)

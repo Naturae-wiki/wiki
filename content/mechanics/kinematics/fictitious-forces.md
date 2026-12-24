@@ -53,7 +53,7 @@ The last one looks negligible, but over $10\unit{s}$ it moves the projectile sid
 
 A real force comes from another body, and by the third law that body feels an equal and opposite force. A fictitious force has no source and no such partner: ask "what exerts it?" and there is no answer. It also vanishes when the same motion is described in an inertial frame, which no change of description can do to a real force.
 
-All of them are proportional to the mass of the body, so on their own they give every body the same acceleration, whatever it is made of. Gravity shares this property, and that is the starting point of the [equivalence principle](../../relativity/foundations-of-general-relativity/equivalence-principle.md).
+All of them are proportional to the mass of the body, so on their own they give all bodies with the same position and velocity the same acceleration, whatever they are made of. Gravity shares this property, and that is the starting point of the [equivalence principle](../../relativity/foundations-of-general-relativity/equivalence-principle.md).
 
 "Fictitious" does not mean that the effects are imaginary. The passenger's bruise is real; in the inertial description it is caused by the seat in front, which was braking when the passenger met it.
 
@@ -101,4 +101,4 @@ The formula itself belongs to Newtonian mechanics: speeds must be far below that
 
 ## Connections
 
-The method turns dynamics into statics whenever a body is at rest in the moving frame. The [centrifugal force](centrifugal-force.md) explains effective gravity and the shape of the Earth, the [Coriolis force](coriolis-force.md) the winds, and the [Foucault pendulum](foucault-pendulum.md) shows the rotation of the ground directly. Both rotating terms together decide the balance at the [Lagrange points](../gravitation-and-central-forces/lagrange-points.md).
+The method turns dynamics into statics whenever a body is at rest in the moving frame. The [centrifugal force](centrifugal-force.md) explains effective gravity and the shape of the Earth, the [Coriolis force](coriolis-force.md) the winds, and the [Foucault pendulum](foucault-pendulum.md) shows the rotation of the ground directly. At the [Lagrange points](../gravitation-and-central-forces/lagrange-points.md) the centrifugal force balances the gravity of two bodies, and the Coriolis force decides whether the balance can be stable.

@@ -87,7 +87,7 @@ For equal momenta the lighter body has the larger kinetic energy.
 
 **Example.** A $60\unit{kg}$ person at rest on smooth ice throws a $2.0\unit{kg}$ ball horizontally, so that it leaves at $5.0\unit{m/s}$ relative to the ice. The total momentum was zero and stays zero: $0 = 2.0\times5.0 + 60\,v$, so $v = -0.167\unit{m/s}$. The two momenta are $+10$ and $-10\unit{kg\,m/s}$. The kinetic energies are $10^2/(2\times2.0) = 25\unit{J}$ for the ball and $10^2/(2\times60) = 0.83\unit{J}$ for the person. Momentum was conserved; mechanical energy was not, since $25.8\unit{J}$ came from the person's muscles.
 
-**Limit of a very heavy partner.** If the partner has mass $M \to \infty$, such as a wall fixed to the Earth, it can take up any momentum $p$ with speed $p/M \to 0$ and energy $p^2/2M \to 0$. A ball bouncing off a wall reverses its momentum while keeping its kinetic energy: the wall takes momentum and practically no energy.
+**Limit of a very heavy partner.** If the partner has mass $M \to \infty$, such as a wall fixed to the Earth, it can take up any momentum $p$ with speed $p/M \to 0$ and energy $p^2/2M \to 0$. A perfectly elastic ball bouncing straight off a wall reverses its momentum while keeping its kinetic energy: the wall takes momentum and practically no energy.
 
 ## Momentum in another frame
 

@@ -76,7 +76,7 @@ arrow(485, 238, 485, 196, RED)
 text(495, 222, "heat", RED, "start")
 out.append(f'<rect x="506" y="130" width="88" height="64" fill="{OCHRE}" fill-opacity=".25"/>'
            f'<rect x="506" y="162" width="88" height="32" fill="{OCHRE}" fill-opacity=".3"/>'
-           f'<path d="M506 80V194H594V80" fill="none" stroke="{INK}" stroke-width="2"/>'
+           f'<path d="M506 90V194H594V90" fill="none" stroke="{INK}" stroke-width="2"/>'
            f'<rect x="507" y="122" width="86" height="8" fill="{INK}"/>'
            f'<path d="M507 162H593" stroke="{INK}" stroke-dasharray="5 3"/>')
 arrow(550, 120, 550, 62, INK)

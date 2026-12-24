@@ -73,7 +73,7 @@ Each part of the source counts with the value it had at its own **retarded time*
 
 If a wave $\phi_\text{in}$ was already present before the source acted, it is added to this integral.
 
-![Left: an observer at the event P receives signals from the past light cone (shaded edge). A moving source crosses that cone once, at the retarded event (filled dot); the advanced solution would use the crossing with the future cone (open dot). Right: the signal at distance r from a flash. In three dimensions it is a single pulse, in two dimensions a pulse followed by a long tail, in one dimension a step that never goes away.](../../../figures/differential-equations/greens-functions/light-cone-and-wave-tails.svg)
+![Left: an observer at the event P receives signals from the past light cone (shaded edge). A source moving slower than the waves crosses that cone once, at the retarded event (filled dot); the advanced solution would use the crossing with the future cone (open dot). Right: the signal at distance r from a flash. In three dimensions it is a single pulse, in two dimensions a pulse followed by a long tail, in one dimension a step that never goes away.](../../../figures/differential-equations/greens-functions/light-cone-and-wave-tails.svg)
 
 ## Worked example: a small loudspeaker
 
@@ -105,7 +105,7 @@ $$
 G_\text{ret}^{(1)}=\int_{-\sqrt{c^2t^2-x^2}}^{\sqrt{c^2t^2-x^2}}\frac{c\,\dd y}{2\pi\sqrt{c^2t^2-x^2-y^2}}=\frac c2,\qquad ct>|x| ,
 $$
 
-a constant that never fades. All three functions vanish for $r>ct$: nothing outruns $c$. But only in three dimensions is the signal also gone once it has passed. That is why a clap in the open is heard as a clap.
+a constant that never fades. All three functions vanish for $r>ct$: nothing outruns $c$. But of the three cases, only in three dimensions is the signal also gone once it has passed. That is why a clap in the open is heard as a clap.
 
 ## Choosing the contour
 

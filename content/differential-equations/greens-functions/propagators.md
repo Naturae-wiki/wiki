@@ -10,7 +10,7 @@ generated_by: claude-sonnet-5-5
 reviews: []
 ---
 
-Open a bottle of perfume in a still room, and a moment later the scent has spread to every point nearby, a little here, less there. If you know how one tiny puff spreads, you know how any cloud spreads: cut the cloud into puffs, let each evolve, and add the results. The function that says how much arrives at $x$ at time $t$ from a puff at $x'$ at time $t'$ is the **propagator**. It is a [Green's function](greens-functions-for-differential-operators.md) for equations that describe evolution in time, and it turns the state now into the state later. This page defines it, derives it for diffusion, and shows how the same formula with one factor $i$ governs a free quantum particle.
+Open a bottle of perfume in a still room, and after a while the scent has spread to every point nearby, a little here, less there. If you know how one tiny puff spreads, you know how any cloud spreads: cut the cloud into puffs, let each evolve, and add the results. The function that says how much arrives at $x$ at time $t$ from a puff at $x'$ at time $t'$ is the **propagator**. It is a [Green's function](greens-functions-for-differential-operators.md) for equations that describe evolution in time, and it turns the state now into the state later. This page defines it, derives it for diffusion, and shows how the same formula with one factor $i$ governs a free quantum particle.
 
 ## Definition
 

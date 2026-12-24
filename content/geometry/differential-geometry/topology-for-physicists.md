@@ -74,7 +74,7 @@ $$
 
 For a closed orientable surface with $g$ handles, $\chi=2-2g$. It can also be found by cutting the surface into polygons and counting vertices, edges and faces. A cube gives $V-E+F=8-12+6=2$, the value of the sphere, into which the cube can be deformed.
 
-[Differential forms](differential-forms.md) see the same numbers: $b_k$ is the number of independent closed $k$-forms that are not exact. The angle form $\dd\varphi$ on the circle is the one behind $b_1=1$.
+[Differential forms](differential-forms.md) see the same numbers: $b_k$ is the number of independent closed $k$-forms when two forms that differ by an exact one count as the same. The angle form $\dd\varphi$ on the circle is the one behind $b_1=1$.
 
 ## Integers from curvature
 
@@ -97,9 +97,9 @@ A magnetic monopole has $F=\frac n2\sin\theta\,\dd\theta\wedge\dd\varphi$ on a s
 ## Common mistakes and limits
 
 - **"Topologically protected means indestructible."** A vortex can leave through the edge of the sample or annihilate with one of opposite winding. A Hall integer can change if the energy gap closes. The protection holds while the assumptions do.
-- **Confusing topological and dynamical conservation.** A winding number is constant for any continuous evolution, whatever the equations of motion. It does not come from a symmetry, unlike the charges of [Noether's theorem](../../mechanics/lagrangian-mechanics/noethers-theorem.md).
+- **Confusing topological and dynamical conservation.** A winding number is constant for any continuous evolution in which the field does not vanish on the loop, whatever the equations of motion. It does not come from a symmetry, unlike the charges of [Noether's theorem](../../mechanics/lagrangian-mechanics/noethers-theorem.md).
 - **Thinking that a non-zero homotopy group produces defects.** It says that they can exist and cannot decay smoothly. Whether they form depends on energy and history.
-- **Mixing the two kinds of angle.** The position angle $\varphi$ always grows by $2\pi$ around a loop. The phase $\alpha$ grows by $2\pi n$.
+- **Mixing the two kinds of angle.** The position angle $\varphi$ always grows by $2\pi$ once around the core. The phase $\alpha$ grows by $2\pi n$.
 
 ## Connections
 

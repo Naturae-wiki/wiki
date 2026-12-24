@@ -61,7 +61,7 @@ If the book slides off the shelf and lands on the table, the $19.6\unit{J}$ beco
 
 ## A zero at infinity
 
-For a force that weakens with distance, the natural zero is far away. Take the [gravitational force](../gravitation-and-central-forces/universal-gravitation.md) of a mass $M$ on a mass $m$ at distance $r$, whose radial component is $-GMm/r^2$, with $G$ the gravitational constant. Setting $U = 0$ at infinity,
+For a force that weakens fast enough with distance (faster than $1/r$), the natural zero is far away. Take the [gravitational force](../gravitation-and-central-forces/universal-gravitation.md) of a mass $M$ on a mass $m$ at distance $r$, whose radial component is $-GMm/r^2$, with $G$ the gravitational constant. Setting $U = 0$ at infinity,
 
 $$
 U(r) = -\int_\infty^r\left(-\frac{GMm}{r'^2}\right)\dd r' = GMm\left[-\frac1{r'}\right]_\infty^r = -\frac{GMm}{r} .

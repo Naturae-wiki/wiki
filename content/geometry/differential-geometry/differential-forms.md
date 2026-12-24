@@ -27,7 +27,7 @@ $$
 
 The differential of a function, $\dd f=\partial_\mu f\,\dd x^\mu$, is the first example: $\dd f(V)=V^\mu\partial_\mu f$ is the rate of change of $f$ along $V$.
 
-There is a good picture. Draw the lines on which a function takes whole-number values. Then $\dd f(V)$ counts the lines that the arrow $V$ crosses, with a sign for the direction. In panel (a) of the figure $\alpha=\dd x+2\,\dd y$ is the differential of $x+2y$, and the arrow $(3,1)$ crosses $3+2\cdot1=5$ lines. Stretching the plane distorts arrows and lines together, and the count stays the same.
+There is a good picture. Draw the lines on which a function takes whole-number values. Then $\dd f(V)$ counts the lines that the arrow $V$ crosses, with a sign for the direction (exactly if the function is linear, otherwise for lines drawn finely enough and short arrows). In panel (a) of the figure $\alpha=\dd x+2\,\dd y$ is the differential of $x+2y$, and the arrow $(3,1)$ crosses $3+2\cdot1=5$ lines. Stretching the plane distorts arrows and lines together, and the count stays the same.
 
 This makes the line integral natural. Along a curve $x^\mu(t)$ with tangent $\dot x^\mu$,
 

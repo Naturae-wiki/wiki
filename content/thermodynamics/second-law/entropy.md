@@ -110,7 +110,7 @@ $$
 
 For an isolated system $\delta Q = 0$, hence $\Delta S \ge 0$: the [principle of increase of entropy](principle-of-increase-of-entropy.md).
 
-The ice above shows it. Suppose that all the heat, $3009\unit{kJ}$, came from a hotplate at $500\unit{K}$. The plate loses $3009/500 = 6.017\unit{kJ/K}$ while the water gains $8.574\unit{kJ/K}$. The total rises by $2.56\unit{kJ/K}$, the mark of heat having crossed a large temperature gap.
+The ice above shows it. Suppose that all the heat, $3009\unit{kJ}$, came from a hotplate at $500\unit{K}$. The plate loses $3009/500 = 6.018\unit{kJ/K}$ while the water gains $8.574\unit{kJ/K}$. The total rises by $2.56\unit{kJ/K}$, the mark of heat having crossed a large temperature gap.
 
 For a closed system whose only work is $p\,\dd V$, put $\delta Q_\text{rev} = T\,\dd S$ into the first law. This gives the [fundamental thermodynamic relation](../thermodynamic-potentials/fundamental-thermodynamic-relation.md), $\dd U = T\,\dd S - p\,\dd V$, where only state variables appear.
 

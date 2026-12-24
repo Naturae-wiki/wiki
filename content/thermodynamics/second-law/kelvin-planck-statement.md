@@ -64,7 +64,7 @@ $$
 W_\text{cycle} \le 0 \quad \text{(one reservoir)}, \qquad W_\text{cycle} = 0 \quad \text{if reversible.}
 $$
 
-This has a useful consequence. Take a system from state $A$ to state $B$ while in contact with a single reservoir, by any process, doing work $W_{AB}$; then bring it back along a reversible path, on which it does work $-W_\text{rev}$, where $W_\text{rev}$ is the work of that path traversed from $A$ to $B$. The whole is a one-reservoir cycle, so $W_{AB} - W_\text{rev} \le 0$, or
+This has a useful consequence. Take a system from state $A$ to state $B$ while in contact with a single reservoir, by any process, doing work $W_{AB}$; then bring it back along a reversible path that uses the same reservoir, on which it does work $-W_\text{rev}$, where $W_\text{rev}$ is the work of that path traversed from $A$ to $B$. The whole is a one-reservoir cycle, so $W_{AB} - W_\text{rev} \le 0$, or
 
 $$
 W_{AB} \le W_\text{rev} .

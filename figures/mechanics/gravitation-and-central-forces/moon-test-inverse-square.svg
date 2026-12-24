@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 380" width="660" height="380" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" stroke-linejoin="round">
+<path d="M76.0 20.0L76.0 326.0L616.0 326.0" fill="none" stroke="#2b2724" stroke-width="1"/>
+<path d="M76.0 326.0L76.0 331.0" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="76.0" y="345.0" fill="#2b2724" text-anchor="middle">1</text>
+<path d="M157.3 326.0L157.3 331.0" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="157.3" y="345.0" fill="#2b2724" text-anchor="middle">2</text>
+<path d="M264.7 326.0L264.7 331.0" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="264.7" y="345.0" fill="#2b2724" text-anchor="middle">5</text>
+<path d="M346.0 326.0L346.0 331.0" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="346.0" y="345.0" fill="#2b2724" text-anchor="middle">10</text>
+<path d="M427.3 326.0L427.3 331.0" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="427.3" y="345.0" fill="#2b2724" text-anchor="middle">20</text>
+<path d="M534.7 326.0L534.7 331.0" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="534.7" y="345.0" fill="#2b2724" text-anchor="middle">50</text>
+<path d="M616.0 326.0L616.0 331.0" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="616.0" y="345.0" fill="#2b2724" text-anchor="middle">100</text>
+<path d="M76.0 326.0L71.0 326.0" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="68.0" y="330.0" fill="#2b2724" text-anchor="end">10⁻⁵</text>
+<path d="M76.0 277.4L71.0 277.4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="68.0" y="281.4" fill="#2b2724" text-anchor="end">10⁻⁴</text>
+<path d="M76.0 228.9L71.0 228.9" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="68.0" y="232.9" fill="#2b2724" text-anchor="end">10⁻³</text>
+<path d="M76.0 180.3L71.0 180.3" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="68.0" y="184.3" fill="#2b2724" text-anchor="end">10⁻²</text>
+<path d="M76.0 131.7L71.0 131.7" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="68.0" y="135.7" fill="#2b2724" text-anchor="end">10⁻¹</text>
+<path d="M76.0 83.1L71.0 83.1" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="68.0" y="87.1" fill="#2b2724" text-anchor="end">10⁰</text>
+<path d="M76.0 34.6L71.0 34.6" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="68.0" y="38.6" fill="#2b2724" text-anchor="end">10¹</text>
+<text x="346.0" y="368.0" fill="#2b2724" text-anchor="middle">distance from the Earth's centre, <tspan font-style="italic">r</tspan> / <tspan font-style="italic">R</tspan></text>
+<text transform="translate(20 180) rotate(-90)" text-anchor="middle" fill="#2b2724">acceleration (m/s²)</text>
+<path d="M76.0 35.0L616.0 132.1" fill="none" stroke="#5B7F3A" stroke-width="2" stroke-dasharray="3 4"/>
+<path d="M76.0 35.0L616.0 229.3" fill="none" stroke="#2F5D7C" stroke-width="2"/>
+<path d="M76.0 35.0L616.0 326.4" fill="none" stroke="#B07A2A" stroke-width="2" stroke-dasharray="9 5"/>
+<text x="401.1" y="80.2" fill="#5B7F3A" text-anchor="start">if the pull fell as 1/<tspan font-style="italic">r</tspan></text>
+<text x="414.9" y="144.3" fill="#2F5D7C" text-anchor="start">1/<tspan font-style="italic">r</tspan>²</text>
+<text x="297.3" y="198.6" fill="#B07A2A" text-anchor="end">if it fell as 1/<tspan font-style="italic">r</tspan>³</text>
+<circle cx="76.0" cy="35.0" r="5.5" fill="#8C3B2E"/>
+<circle cx="297.6" cy="114.7" r="5.5" fill="#8C3B2E"/>
+<circle cx="556.8" cy="207.7" r="5.5" fill="#8C3B2E"/>
+<text x="90.0" y="29.0" fill="#8C3B2E" text-anchor="start">falling apple, 9.81</text>
+<text x="307.6" y="112.7" fill="#8C3B2E" text-anchor="start">geostationary, 0.224</text>
+<text x="544.7" y="219.7" fill="#8C3B2E" text-anchor="end">Moon, 0.00272</text>
+</svg>

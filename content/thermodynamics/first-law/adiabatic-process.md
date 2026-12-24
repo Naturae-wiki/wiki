@@ -128,7 +128,7 @@ All three have $\Delta U = -W$, but only the first follows $pV^\gamma = \text{co
 
 - **Limiting case.** As $\gamma \to 1$ the heat capacity becomes infinite, $T_2 \to T_1$, and $pV^\gamma = \text{const}$ turns into Boyle's law.
 - **Dimensions.** $\gamma$ is a pure number, so in $T_2/T_1 = (V_1/V_2)^{\gamma - 1}$ both sides are pure numbers too. The constant in $pV^\gamma = \text{const}$, by contrast, has odd units that depend on $\gamma$; in practice, always work with ratios.
-- **Constant $\gamma$ is an approximation.** For air $\gamma$ drops from $1.40$ at room temperature to about $1.37$ at $1000^\circ\mathrm{C}$, so the diesel figure is slightly too high even before heat losses.
+- **Constant $\gamma$ is an approximation.** For air $\gamma$ drops from $1.40$ at room temperature to about $1.32$ at $1000^\circ\mathrm{C}$, so the diesel figure is some $60\unit{K}$ too high even before heat losses.
 - **"Adiabatic means constant temperature."** The opposite is usual: with no heat to compensate, work changes the temperature.
 - **Using Celsius in $TV^{\gamma - 1}$.** The law needs absolute temperatures.
 - **Applying Poisson's law to a sudden expansion.** Check first that the process is reversible.

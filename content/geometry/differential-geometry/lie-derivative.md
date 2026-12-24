@@ -100,7 +100,7 @@ So $\xi_\mu u^\mu$ is constant. In the plane geodesics are straight lines, and t
 ## Common mistakes
 
 - **Confusing it with the covariant derivative.** $\nabla_VT$ at a point depends only on the value of $V$ there. $\mathcal L_VT$ depends also on the derivatives of $V$, because the neighbouring flow lines decide how the grid deforms. For a function $f$, $\mathcal L_{fV}W=f\mathcal L_VW-W(f)\,V$, with an extra term.
-- **Reading $\mathcal L_VT=0$ as "constant components".** That is true only in coordinates in which $V$ is itself a coordinate field, $V=\partial_1$. There $\mathcal L_VT=\partial_1T$, component by component.
+- **Reading $\mathcal L_VT=0$ as "constant components".** In general that is true only in coordinates in which $V$ is itself a coordinate field, $V=\partial_1$. There $\mathcal L_VT=\partial_1T$, component by component.
 - **Mistaking a coordinate change for a physical one.** Under $x^\mu\to x^\mu+\varepsilon\xi^\mu$, with $\varepsilon$ small, the components of every tensor field change, at a fixed coordinate value, by $-\varepsilon\mathcal L_\xi T$. In general relativity such changes of the metric describe the same geometry.
 
 ## Connections

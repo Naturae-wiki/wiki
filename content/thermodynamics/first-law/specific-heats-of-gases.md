@@ -85,7 +85,7 @@ Since $C_V$ is positive, $\gamma$ is always greater than $1$. The more ways a mo
 | water vapour | about $3R$ | about $4R$ | about $1.33$ |
 | carbon dioxide | about $3.5R$ | about $4.5R$ | about $1.29$ |
 
-The simple fractions come from the [equipartition of energy](../kinetic-theory-of-gases/equipartition-of-energy.md), which assigns $\frac12R$ to each quadratic term in the energy of a molecule: three for flight, and two more for the rotation of a diatomic molecule. Carbon dioxide does not give a round number, because its vibrations are only partly active at room temperature. As a gas gets hotter, vibrations take up more energy and $\gamma$ falls. For dry air it is $1.400$ at $20^\circ\mathrm{C}$ but $1.365$ at $1000^\circ\mathrm{C}$.
+The simple fractions come from the [equipartition of energy](../kinetic-theory-of-gases/equipartition-of-energy.md), which assigns $\frac12R$ to each quadratic term in the energy of a molecule: three for flight, and two more for the rotation of a diatomic molecule. Carbon dioxide does not give a round number, because its vibrations are only partly active at room temperature. As a gas gets hotter, vibrations take up more energy and $\gamma$ falls. For dry air it is $1.40$ at $20^\circ\mathrm{C}$ but about $1.32$ at $1000^\circ\mathrm{C}$.
 
 ## Worked example: warming the air in a cylinder
 
@@ -104,7 +104,7 @@ $$
 \gamma = \frac{Mv^2}{RT} = \frac{0.028965\times343.2^2}{8.314\times293.15} = 1.40 .
 $$
 
-In 1842 Mayer turned the reasoning around. Heat was then measured in calories and work in mechanical units, with no agreed exchange rate. Warming $1\unit{g}$ of air by $1\unit{K}$ takes, in modern values, $0.240\unit{cal}$ at constant pressure and $0.240/1.40 = 0.171\unit{cal}$ at constant volume. The difference, $0.0686\unit{cal}$, must be the expansion work, which is $R/M = 0.287\unit{J}$ for that gram. So $1\unit{cal} = 0.287/0.0686 = 4.19\unit{J}$. With the less accurate data of his day Mayer found about $3.6\unit{J}$, one of the first values of the mechanical equivalent of heat.
+In 1842 Mayer turned the reasoning around. Heat was then measured in calories and work in mechanical units, with no agreed exchange rate. Warming $1\unit{g}$ of air by $1\unit{K}$ takes, in modern values, $0.240\unit{cal}$ at constant pressure and $0.240/1.40 = 0.171\unit{cal}$ at constant volume. The difference, $0.0686\unit{cal}$, must be the expansion work, which is $R/M = 0.287\unit{J}$ for that gram. So $1\unit{cal} = 0.287/0.0686 = 4.18\unit{J}$. With the less accurate data of his day Mayer found about $3.6\unit{J}$, one of the first values of the mechanical equivalent of heat.
 
 ## Limits of the model
 

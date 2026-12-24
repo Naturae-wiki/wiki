@@ -36,7 +36,7 @@ $$
 Q_h = Q_c + W .
 $$
 
-The forbidden device is the one with $W = 0$ and $Q_h = Q_c > 0$. If only heat and work are exchanged, the statement therefore reads: whenever $Q_c > 0$, then $W > 0$. The work does not vanish. It arrives in the hot body as extra heat, which is why the back of a refrigerator warms the kitchen by more than the food was cooled.
+The forbidden device is the one with $W = 0$ and $Q_h = Q_c > 0$. If only heat and work are exchanged, the statement therefore reads: whenever $Q_c > 0$, then $W > 0$. (A device that even gave out work, $W < 0$, is excluded too: friction could turn that work into heat for the hot body, and the forbidden transfer would be all that is left.) The work does not vanish. It arrives in the hot body as extra heat, which is why the back of a refrigerator warms the kitchen by more than the food was cooled.
 
 ## Three ways to move heat
 

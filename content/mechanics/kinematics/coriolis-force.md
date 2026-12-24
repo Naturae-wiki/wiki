@@ -83,7 +83,7 @@ $$
 
 The body lands to the **east**. For $h = 100\unit{m}$ at the equator, $t = 4.52\unit{s}$ and $x = 2.2\unit{cm}$.
 
-The inertial frame confirms it. The top of the tower moves east faster than its foot, so the body arrives ahead. In detail, about the Earth's axis the angular momentum $mr^2\dot\theta$ is conserved, so when the body has dropped by $s = \tfrac12gt^2$ from radius $r$ its angular velocity has grown by the factor $1 + 2s/r$. Relative to the ground it moves east at $2\omega s = \omega gt^2$, whose integral is $\tfrac13\omega gt^3$, as before.
+The inertial frame confirms it. The top of the tower moves east faster than its foot, so the body arrives ahead. In detail, take a tower on the equator. About the Earth's axis the angular momentum $mr^2\dot\theta$ is conserved, so when the body has dropped by $s = \tfrac12gt^2$ from radius $r$ its angular velocity has grown by the factor $1 + 2s/r$. Relative to the ground it moves east at $2\omega s = \omega gt^2$, whose integral is $\tfrac13\omega gt^3$, as before with $\cos\lambda = 1$.
 
 ## When does it matter?
 

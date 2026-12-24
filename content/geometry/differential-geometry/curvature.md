@@ -23,7 +23,7 @@ Keeping a vector parallel along a path is the job of a [connection](connections-
 
 ![(a) Transport around one eighth of a sphere, N to A to B and back. The vector (solid arrows) is never turned relative to the surface, yet it returns at $90^\circ$ to its start (dashed arrow). (b) On the plane the same procedure returns the vector unchanged. The angle of rotation equals the excess of the angle sum over $180^\circ$.](../../../figures/geometry/differential-geometry/parallel-transport-octant.svg)
 
-The angle of rotation grows with the area enclosed. On a surface, the **Gaussian curvature** $K$ at a point is the rotation angle per unit area for a small loop around it:
+The angle of rotation grows with the area enclosed. On a surface, the **Gaussian curvature** $K$ at a point is the rotation angle per unit area for a small loop around it, counted positive when the vector turns in the sense in which the loop is traversed:
 
 $$
 K=\lim_{\text{area}\to0}\frac{\text{rotation angle}}{\text{area}} .

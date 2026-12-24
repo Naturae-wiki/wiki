@@ -60,7 +60,7 @@ as the first law requires for a cycle.
 
 ## Efficiency
 
-The two logarithms turn out to be equal. On a reversible adiabat $TV^{\gamma-1}$ is constant, where $\gamma = C_p/C_V$. For steps 2 and 4,
+The two logarithms turn out to be equal. On a reversible adiabat of a gas with constant heat capacities $TV^{\gamma-1}$ is constant, where $\gamma = C_p/C_V$ (the final result holds without this restriction). For steps 2 and 4,
 
 $$
 T_hV_2^{\gamma-1} = T_cV_3^{\gamma-1}, \qquad T_hV_1^{\gamma-1} = T_cV_4^{\gamma-1} .
@@ -94,7 +94,7 @@ Take $1\unit{mol}$ of a monatomic gas, with $C_V = \tfrac32R$ and $\gamma = \tfr
 - **Heat in.** $Q_h = 8.314\times600\times\ln2 = 3458\unit{J}$.
 - **Heat out.** $Q_c = 8.314\times300\times\ln2 = 1729\unit{J}$.
 - **Net work.** $W = 3458 - 1729 = 1729\unit{J}$, so $\eta = 1729/3458 = 0.50$, equal to $1 - 300/600$.
-- **Adiabatic work.** $\tfrac32\times8.314\times300 = 3741\unit{J}$, given out in step 2 and taken back in step 4. It is more than twice the net work, so in a real machine even modest friction in these two strokes would eat up most of the gain.
+- **Adiabatic work.** $\tfrac32\times8.314\times300 = 3741\unit{J}$, given out in step 2 and taken back in step 4. It is more than twice the net work, so in a real machine even modest friction in these two strokes would eat up a large part of the gain.
 
 For a more practical case, take steam at $550^\circ\mathrm{C}$ ($823\unit{K}$) and cooling water at $30^\circ\mathrm{C}$ ($303\unit{K}$): $\eta_\text{C} = 1 - 303/823 = 63\,\%$. Real steam plants reach about $40\,\%$.
 

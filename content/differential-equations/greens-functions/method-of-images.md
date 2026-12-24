@@ -31,7 +31,7 @@ which satisfies Laplace's equation everywhere except at $\vec r_0$. Two facts ma
 - **Images do not disturb the equation.** A charge placed *outside* $V$ adds a term with zero Laplacian inside $V$. The Poisson equation with the real charges still holds there.
 - **The solution is unique.** By the [uniqueness theorem](../../electromagnetism/boundary-value-problems/uniqueness-theorems.md), only one potential satisfies the equation in $V$ and the values on $S$. If the images produce the right boundary values, the potential found is the true one, however it was guessed.
 
-In the language of [Green's functions](greens-functions-for-boundary-value-problems.md), $G=G_0+G_\text{image}$. The first term is the free-space function $1/(4\pi|\vec r-\vec r'|)$. The second has zero Laplacian in $V$ and corrects the boundary values.
+In the language of [Green's functions](greens-functions-for-boundary-value-problems.md), $G=G_0+G_\text{image}$, here with the sign convention $-\nabla^2G=\delta^3(\vec r-\vec r')$. The first term is the free-space function $1/(4\pi|\vec r-\vec r'|)$. The second has zero Laplacian in $V$ and corrects the boundary values.
 
 ## Grounded plane
 

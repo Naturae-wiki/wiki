@@ -38,7 +38,7 @@ $$
 \frac{\dd}{\dd x}F_{y'}=F_{y'x}+F_{y'y}\,y'+F_{y'y'}\,y'' ,
 $$
 
-with subscripts for partial derivatives. The equation is therefore in general a second-order ordinary differential equation, and the two end values fix its two constants. **Dimensions:** both terms have the units of $F$ divided by those of $y$, since dividing by $y'$ and then by $x$ is the same as dividing by $y$.
+with subscripts for partial derivatives. The equation is therefore in general a second-order ordinary differential equation, and the two end values normally fix its two constants. **Dimensions:** both terms have the units of $F$ divided by those of $y$, since dividing by $y'$ and then by $x$ is the same as dividing by $y$.
 
 ## Derivation
 

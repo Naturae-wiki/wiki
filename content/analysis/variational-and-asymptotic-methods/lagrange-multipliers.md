@@ -90,7 +90,7 @@ Other distributions with the same mean have lower entropy: $(0.6,0.2,0.2)$ gives
 
 ## Constraints on functionals
 
-The idea carries over to the [Euler-Lagrange equation](euler-lagrange-equation.md). To make $J[y]=\int F\,\dd x$ stationary while $K[y]=\int G\,\dd x=\ell$ is held fixed, apply the equation to $F-\lambda G$ and choose $\lambda$ at the end so that $K=\ell$. The multiplier is a single number, because $K$ is a single condition. A condition imposed at every point, such as $g(x,y,z)=0$ along a curve, needs a multiplier function $\lambda(x)$.
+The idea carries over to the [Euler-Lagrange equation](euler-lagrange-equation.md). To make $J[y]=\int F\,\dd x$ stationary while $K[y]=\int G\,\dd x=\ell$ is held fixed, apply the equation to $F-\lambda G$ and choose $\lambda$ at the end so that $K=\ell$. As with $\nabla g\ne0$, this assumes that the solution does not itself make $K$ stationary. The multiplier is a single number, because $K$ is a single condition. A condition imposed at every point, such as $g(x,y,z)=0$ along a curve, needs a multiplier function $\lambda(x)$.
 
 **Example.** A rope of length $\ell=3\unit{m}$ joins two points of a straight wall $a=2\unit{m}$ apart. Which shape $y(x)$ encloses the most area? Here $F=y$ and $G=\sqrt{1+y'^2}$, and the equation reads
 

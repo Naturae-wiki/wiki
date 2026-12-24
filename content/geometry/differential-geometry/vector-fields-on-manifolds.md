@@ -85,7 +85,7 @@ evaluated at the start. The terms in $s$, $t$, $s^2$ and $t^2$ alone cancel. The
 
 **Worked check.** Take $V=\partial_x$ and $W=x\,\partial_y$. The formula gives $[V,W]^x=0$ and $[V,W]^y=\partial_x(x)=1$, that is $[V,W]=\partial_y$. In panel (b), start at $(1,0)$ with $s=1$ and $t=0.5$. The four steps lead to $(2,0)$, then $(2,\,0.5\cdot2)=(2,1)$, then $(1,1)$, then $(1,\,1-0.5\cdot1)=(1,0.5)$. The gap is $(0,0.5)=st\,\partial_y$, exactly as predicted.
 
-In the opposite case, $[V,W]=0$ everywhere, the two flows commute. If in addition $V$ and $W$ are linearly independent, then near each point they can be used together as coordinate directions, $V=\partial_1$ and $W=\partial_2$. Coordinate fields always commute, since $\partial_1\partial_2=\partial_2\partial_1$.
+In the opposite case, $[V,W]=0$ everywhere, the two flows commute, at least for small parameters. If in addition $V$ and $W$ are linearly independent, then near each point they can be used together as coordinate directions, $V=\partial_1$ and $W=\partial_2$. Coordinate fields always commute, since $\partial_1\partial_2=\partial_2\partial_1$.
 
 ## Example: rotations in space
 

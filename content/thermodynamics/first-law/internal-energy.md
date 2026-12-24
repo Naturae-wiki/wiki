@@ -96,7 +96,7 @@ An ideal gas has no forces between molecules, hence no such potential energy, an
 
 - **"The body contains heat."** It contains internal energy. Heat and work are transfers, and exist only while a process is going on.
 - **"Same temperature means same internal energy."** True for a fixed amount of an ideal gas, false for real substances, as boiling shows.
-- **"Internal energy includes the motion of the whole body."** It does not. A thrown ball gains internal energy only when it hits something and its ordered motion becomes disordered.
+- **"Internal energy includes the motion of the whole body."** It does not. A thrown ball gains internal energy only when an impact or the drag of the air turns ordered motion into disordered motion.
 - **Using $\Delta U = nC_V\,\Delta T$ for anything.** It holds for every process of an ideal gas with constant $C_V$, but for other substances only at constant volume.
 
 ## Connections
