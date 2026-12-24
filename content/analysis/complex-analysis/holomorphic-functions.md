@@ -28,6 +28,10 @@ The usual rules hold: sums, products, quotients (where the denominator is nonzer
 
 The polynomial $f(z) = z^2$ is entire, with $f'(z) = 2z$. At $z_0 = 1 + i$, $f'(z_0) = 2 + 2i$. The function $1/z$ is holomorphic everywhere except $z = 0$, with derivative $-1/z^2$. At $z = i$, $f' = -1/i^2 = 1$.
 
+The figure shows what the complex derivative does geometrically for $f(z) = z^2$. The lines $x = \text{const}$ and $y = \text{const}$ of a square grid are carried to two families of parabolas, $u = x^2 - y^2$, $v = 2xy$, which still cross at right angles. At $z_0 = 1 + i$ a small real step and a small imaginary step are both multiplied by the same number $f'(z_0) = 2 + 2i$: each is stretched by $|f'(z_0)| = 2\sqrt2 \approx 2.83$ and turned by $\arg f'(z_0) = 45^\circ$. That every direction is treated alike is exactly the direction independence in the definition.
+
+![The map w = z² carries a square grid to orthogonal parabolas; at z₀ = 1 + i a real and an imaginary step are both stretched by 2√2 and turned by 45°, the action of f′(z₀) = 2 + 2i](../../../figures/analysis/complex-analysis/square-map-conformal-grid.svg)
+
 By contrast, $f(z) = \bar z = x - iy$ is nowhere holomorphic. Taking $h$ real gives difference quotient $+1$, while taking $h = i\,\epsilon$ imaginary gives $\overline{i\epsilon}/(i\epsilon) = -1$. The two directions disagree, so no limit exists. Similarly $|z|^2$ is differentiable only at $z=0$, and so is not holomorphic anywhere, since holomorphy requires an open neighborhood.
 
 The direction-independence condition can be written as two real equations, the [Cauchy-Riemann equations](cauchy-riemann-equations.md).
