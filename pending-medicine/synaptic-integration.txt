@@ -1,0 +1,5 @@
+Sources opened: Li et al. 2014 (PLoS Comput Biol, CC BY 4.0), Manita et al. 2017 (CC BY 4.0), Wikipedia "Chemical synapse" (CC BY-SA).
+All formulas derived on the page (weighted average, geometric series, cable equation in the steady state). All numbers recomputed by script: 11.7, 20.0, 11.7 with shunt, 9.2 with E_i = -76; 2.7 and 5.5 nS; 6.3 and 18.1 mV; 7th and 8th peaks 14.9 and 15.6 mV; 6.2 ms; lambda 0.82 mm; 69 %.
+Assumed, stated as illustrative: 10 nS, 200 pF, tau 20 ms, a = 4 mV (large for a single synapse, stands for a group), d, R_m, R_i. No source opened for these cell parameters. They are mutually consistent (R_m C_m = tau with 0.01 F/m2).
+The temporal model adds EPSPs linearly and lets each rise instantly; the page says it neglects sublinearity.
+Not verified in a dedicated source: the on-path/off-path statement for shunts (follows qualitatively from cable theory) and the greater loss of brief EPSPs (same).

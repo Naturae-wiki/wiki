@@ -1,0 +1,6 @@
+Sources opened: Wikipedia "Chemical synapse" (CC BY-SA), Mochida 2021 (CC BY 4.0, full text via PubMed Central).
+Computed by script: binomial probabilities (also in the figure), failures, SD, diffusion time L^2/2D.
+Assumed and labelled as such: n=5, p=0.3/0.6, q=0.2 mV; D=3e-10 m2/s for transmitter in the cleft (order-of-magnitude choice, no source opened; conclusion holds for D ten times smaller).
+Calcium 1.2 mmol/L outside and 100 nmol/L inside are the values already used in the wiki's receptors-and-second-messengers page.
+Not verified against a dedicated source: "low initial p tends to facilitate, high p to depress" and "without external calcium almost nothing is released" are textbook statements; "electrical synapses generally cannot change sign" likewise. Gap junction delay left qualitative.
+The freezing data (18 % vs 2 %) come from cultured mouse hippocampal neurons, as reported in the Mochida review, not from the original paper.

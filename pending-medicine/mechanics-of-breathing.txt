@@ -1,0 +1,6 @@
+Sources: the three listed. Consulted, licence not confirmed, not listed: PMC1297597 (respiratory mechanics review: series compliances, FRC in emphysema/fibrosis, flow limitation; "normal" compliance on a ventilator above 50-100 mL/cmH2O).
+Assumed textbook round values, NOT found in a source this session: C_L = C_w = 0.2 L/cmH2O, pleural -5 cmH2O at rest, R = 2 cmH2O s/L, water at 37 C 0.070 N/m, 15 breaths/min. FRC 2.7 L lies in the 2.5-3 L of the lower-tract page.
+Derived by script: C_rs 0.1; tau 0.2 s; 14.3 cmH2O; 0.0245 N/m; elastic work 1.25, resistive 0.39 cmH2O L (sinusoidal flow, pi^2/8 R V^2/T); 0.16 J; 0.04 W. Figure: equation of motion integrated numerically (peak flow 0.49 L/s, alveolar -0.97/+1.6, pleural -7.8). The pressure-volume curves are schematic in shape, with slope 0.2 at FRC.
+Not separately sourced: breathing patterns with stiff lungs or narrow airways; vertical gradient of pleural pressure.
+No value of the real minimum surface tension is given, only the bound derived from recoil.
+Rauseo's patients were anaesthetised with one lung ventilated: used for the definition only.

@@ -1,0 +1,6 @@
+Sources opened: CDC Principles Lesson 6 s.2 (public domain); Greenland 2016 (CC BY), full text; STROBE (CC BY), full text.
+Real data: beef 53/81 v 4/35, CDC RR 5.7 (2.2-14.6); grocery store A 25,2 / 28,26, CDC OR 11.6 (2.3-78.7). My log-scale formulas give 2.25-14.6 and 2.50-53.9. The difference in the second is stated; the CDC page does not name its method, so the text only says "another method".
+Derived: both standard errors by the delta method.
+p = 0.0003 is the normal two-sided value for z = 3.65; CDC reports p < 0.001 from chi-squared.
+Figure: 20 simulated studies, true risks 0.30 and 0.15, 100 per group, Python random seed 1, first run kept. 2 intervals miss 2, 11 include 1. Exact coverage 95.5 % is summed over all outcomes (tables with a zero cell counted as misses).
+Not verified: nothing known outstanding.

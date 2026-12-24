@@ -1,0 +1,6 @@
+Sources: the five listed. Heart sounds checked in PMC12611515 (CC BY-NC, so not listed).
+Figure: own lumped model (time-varying elastance for atrium and ventricle, diode valves, two-element artery). Its parameters were fitted by random search to targets: EDV 138, ESV 48 (Warriner), IVCT 40, ET 290, IVRT 85-90 ms (Biering-Sorensen), aortic 120/78, atrial 4-11 and end-diastolic 7-8 mmHg. The pressure targets are textbook-type assumptions, not sourced this session. Output: EDV 138.6, ESV 47.9, EF 0.654, work 9560 mmHg mL = 1.27 J, atrial kick 22.5 mL = 25 % of SV.
+Derived: 418 and 382 ms; 82 ms at 120/min; 1.2 J; 1.5 W; ESV from elastance 47.8 mL.
+Warriner's healthy group is small (2 loops, 20 people): the page says "few healthy hearts". Emax 2.23 measured, 2.50 in their model.
+Not separately sourced: shortening of systole at high rate; atrial share depending on age and rate; right side nearly simultaneous.
+IVRT 107 for age 60+ is the mean of 106 (women) and 109 (men).

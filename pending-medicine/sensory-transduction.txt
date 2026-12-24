@@ -1,0 +1,5 @@
+Sources opened: Wikipedia "Mechanoreceptor" (CC BY-SA); Cobo et al. 2020, Qiu & Mueller 2018, Michalakis et al. 2018 (all CC BY 4.0, full text via PubMed Central).
+Derived and computed by script: firing-rate formula of a leaky integrator with reset, table (0, 67, 126, 258 per second), spike times in the figure (20 for the slow unit, 2 for the rapid one), high-pass gain 0.013 at 1 Hz and 0.95 at 250 Hz.
+Assumed and labelled: threshold 15 mV, tau 10 ms, refractory time 1 ms, receptor potentials 40/20 mV, decay times 60 and 12 ms (figure), tau_a = 2 ms. The filter explains only the low-frequency cut; it does not predict why sensitivity falls again above the optimum.
+In the rapid unit the off response is drawn as a positive receptor potential (response to the size of any change), a simplification.
+Not verified in a dedicated source: the pressure phosphene, pattern coding in taste and smell, and the statement on amplification in photoreceptors ("each stage can multiply"), all textbook. The identity of human Ruffini endings is disputed; the page says so.
