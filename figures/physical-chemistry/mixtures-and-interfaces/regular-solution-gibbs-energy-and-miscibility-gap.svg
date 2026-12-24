@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="392" viewBox="0 0 660 392" font-family="Helvetica, Arial, sans-serif">
+<rect x="52" y="50" width="263" height="285" rx="0" fill="none" stroke="#2b2724" stroke-width="1.4"/>
+<line x1="52" y1="335" x2="52" y2="340" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="52" y="355" font-size="13" fill="#2b2724" text-anchor="middle">0</text>
+<line x1="104.6" y1="335" x2="104.6" y2="340" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="104.6" y="355" font-size="13" fill="#2b2724" text-anchor="middle">0.2</text>
+<line x1="157.2" y1="335" x2="157.2" y2="340" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="157.2" y="355" font-size="13" fill="#2b2724" text-anchor="middle">0.4</text>
+<line x1="209.8" y1="335" x2="209.8" y2="340" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="209.8" y="355" font-size="13" fill="#2b2724" text-anchor="middle">0.6</text>
+<line x1="262.4" y1="335" x2="262.4" y2="340" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="262.4" y="355" font-size="13" fill="#2b2724" text-anchor="middle">0.8</text>
+<line x1="315" y1="335" x2="315" y2="340" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="315" y="355" font-size="13" fill="#2b2724" text-anchor="middle">1</text>
+<line x1="47" y1="281.6" x2="52" y2="281.6" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="43" y="286.6" font-size="13" fill="#2b2724" text-anchor="end">−0.6</text>
+<line x1="47" y1="210.3" x2="52" y2="210.3" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="43" y="215.3" font-size="13" fill="#2b2724" text-anchor="end">−0.4</text>
+<line x1="47" y1="139.1" x2="52" y2="139.1" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="43" y="144.1" font-size="13" fill="#2b2724" text-anchor="end">−0.2</text>
+<line x1="47" y1="67.8" x2="52" y2="67.8" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="43" y="72.8" font-size="13" fill="#2b2724" text-anchor="end">0</text>
+<text x="183.5" y="377" font-size="14" fill="#2b2724" text-anchor="middle">mole fraction x</text>
+<text x="183.5" y="24" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">Gibbs energy of mixing / RT</text>
+<path d="M52,67.8L52.8,75.1L54.1,84.4L55.9,95.6L58.6,109.5L62.5,127.6L67.8,148.7L73,167.1L78.3,183.6L83.6,198.5L88.8,212.1L94.1,224.4L99.3,235.7L104.6,246.1L109.9,255.5L115.1,264.1L120.4,272L125.6,279.1L130.9,285.4L136.2,291.1L141.4,296.2L146.7,300.6L151.9,304.4L157.2,307.6L162.5,310.2L167.7,312.2L173,313.6L178.2,314.5L183.5,314.7L188.8,314.5L194,313.6L199.3,312.2L204.5,310.2L209.8,307.6L215.1,304.4L220.3,300.6L225.6,296.2L230.8,291.1L236.1,285.4L241.4,279.1L246.6,272L251.9,264.1L257.1,255.5L262.4,246.1L267.7,235.7L272.9,224.4L278.2,212.1L283.4,198.5L288.7,183.6L294,167.1L299.2,148.7L304.5,127.6L308.4,109.5L311.1,95.6L312.9,84.4L314.2,75.1L315,67.8" fill="none" stroke="#5B7F3A" stroke-width="2.3" stroke-linejoin="round" stroke-dasharray="2 4"/>
+<text x="183.5" y="303.7" font-size="13" fill="#5B7F3A" text-anchor="middle" font-weight="bold">β = 0</text>
+<path d="M52,67.8L52.8,74L54.1,81.6L55.9,90.3L58.6,100.8L62.5,114L67.8,128.6L73,140.9L78.3,151.6L83.6,160.9L88.8,169.2L94.1,176.6L99.3,183.2L104.6,189.1L109.9,194.4L115.1,199.2L120.4,203.4L125.6,207.2L130.9,210.6L136.2,213.6L141.4,216.2L146.7,218.5L151.9,220.5L157.2,222.1L162.5,223.4L167.7,224.4L173,225.1L178.2,225.5L183.5,225.7L188.8,225.5L194,225.1L199.3,224.4L204.5,223.4L209.8,222.1L215.1,220.5L220.3,218.5L225.6,216.2L230.8,213.6L236.1,210.6L241.4,207.2L246.6,203.4L251.9,199.2L257.1,194.4L262.4,189.1L267.7,183.2L272.9,176.6L278.2,169.2L283.4,160.9L288.7,151.6L294,140.9L299.2,128.6L304.5,114L308.4,100.8L311.1,90.3L312.9,81.6L314.2,74L315,67.8" fill="none" stroke="#B07A2A" stroke-width="2.3" stroke-linejoin="round" stroke-dasharray="9 3 2 3"/>
+<text x="183.5" y="216" font-size="13" fill="#B07A2A" text-anchor="middle" font-weight="bold">β = 1</text>
+<path d="M52,67.8L52.8,73L54.1,78.8L55.9,85L58.6,92.1L62.5,100.3L67.8,108.5L73,114.7L78.3,119.5L83.6,123.3L88.8,126.3L94.1,128.7L99.3,130.6L104.6,132.1L109.9,133.3L115.1,134.2L120.4,134.9L125.6,135.4L130.9,135.8L136.2,136.1L141.4,136.3L146.7,136.4L151.9,136.5L157.2,136.6L162.5,136.6L167.7,136.6L173,136.6L178.2,136.6L183.5,136.6L188.8,136.6L194,136.6L199.3,136.6L204.5,136.6L209.8,136.6L215.1,136.5L220.3,136.4L225.6,136.3L230.8,136.1L236.1,135.8L241.4,135.4L246.6,134.9L251.9,134.2L257.1,133.3L262.4,132.1L267.7,130.6L272.9,128.7L278.2,126.3L283.4,123.3L288.7,119.5L294,114.7L299.2,108.5L304.5,100.3L308.4,92.1L311.1,85L312.9,78.8L314.2,73L315,67.8" fill="none" stroke="#2F5D7C" stroke-width="2.3" stroke-linejoin="round" stroke-dasharray="8 4"/>
+<text x="183.5" y="127.3" font-size="13" fill="#2F5D7C" text-anchor="middle" font-weight="bold">β = 2</text>
+<path d="M52,67.8L52.8,72.4L54.1,77.3L55.9,82.4L58.6,87.8L62.5,93.4L67.8,98.4L73,101.6L78.3,103.5L83.6,104.5L88.8,104.8L94.1,104.7L99.3,104.3L104.6,103.6L109.9,102.7L115.1,101.7L120.4,100.6L125.6,99.5L130.9,98.4L136.2,97.3L141.4,96.3L146.7,95.4L151.9,94.6L157.2,93.8L162.5,93.2L167.7,92.7L173,92.4L178.2,92.2L183.5,92.1L188.8,92.2L194,92.4L199.3,92.7L204.5,93.2L209.8,93.8L215.1,94.6L220.3,95.4L225.6,96.3L230.8,97.3L236.1,98.4L241.4,99.5L246.6,100.6L251.9,101.7L257.1,102.7L262.4,103.6L267.7,104.3L272.9,104.7L278.2,104.8L283.4,104.5L288.7,103.5L294,101.6L299.2,98.4L304.5,93.4L308.4,87.8L311.1,82.4L312.9,77.3L314.2,72.4L315,67.8" fill="none" stroke="#8C3B2E" stroke-width="2.3" stroke-linejoin="round"/>
+<text x="183.5" y="82.1" font-size="13" fill="#8C3B2E" text-anchor="middle" font-weight="bold">β = 2.5</text>
+<line x1="90.1" y1="104.9" x2="276.9" y2="104.9" stroke="#2b2724" stroke-width="1.4" stroke-linecap="round"/>
+<circle cx="90.1" cy="104.9" r="4.5" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="276.9" cy="104.9" r="4.5" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="382" y="50" width="263" height="285" rx="0" fill="none" stroke="#2b2724" stroke-width="1.4"/>
+<line x1="382" y1="335" x2="382" y2="340" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="382" y="355" font-size="13" fill="#2b2724" text-anchor="middle">0</text>
+<line x1="434.6" y1="335" x2="434.6" y2="340" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="434.6" y="355" font-size="13" fill="#2b2724" text-anchor="middle">0.2</text>
+<line x1="487.2" y1="335" x2="487.2" y2="340" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="487.2" y="355" font-size="13" fill="#2b2724" text-anchor="middle">0.4</text>
+<line x1="539.8" y1="335" x2="539.8" y2="340" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="539.8" y="355" font-size="13" fill="#2b2724" text-anchor="middle">0.6</text>
+<line x1="592.4" y1="335" x2="592.4" y2="340" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="592.4" y="355" font-size="13" fill="#2b2724" text-anchor="middle">0.8</text>
+<line x1="645" y1="335" x2="645" y2="340" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="645" y="355" font-size="13" fill="#2b2724" text-anchor="middle">1</text>
+<line x1="377" y1="335" x2="382" y2="335" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="373" y="340" font-size="13" fill="#2b2724" text-anchor="end">0.4</text>
+<line x1="377" y1="263.8" x2="382" y2="263.8" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="373" y="268.8" font-size="13" fill="#2b2724" text-anchor="end">0.6</text>
+<line x1="377" y1="192.5" x2="382" y2="192.5" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="373" y="197.5" font-size="13" fill="#2b2724" text-anchor="end">0.8</text>
+<line x1="377" y1="121.2" x2="382" y2="121.2" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="373" y="126.2" font-size="13" fill="#2b2724" text-anchor="end">1</text>
+<line x1="377" y1="50" x2="382" y2="50" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="373" y="55" font-size="13" fill="#2b2724" text-anchor="end">1.2</text>
+<text x="513.5" y="377" font-size="14" fill="#2b2724" text-anchor="middle">mole fraction x</text>
+<text x="513.5" y="24" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">Miscibility gap, T / T<tspan font-size="10.1" dy="3.9">c</tspan><tspan font-size="0.1" dy="-3.9">​</tspan></text>
+<path d="M383.9,335L387.7,298.9L391.4,276.6L395.2,259.6L398.9,245.5L402.7,233.5L406.5,222.9L410.2,213.4L414,204.8L417.7,197L421.5,189.9L425.3,183.3L429,177.3L432.8,171.7L436.5,166.5L440.3,161.7L444.1,157.3L447.8,153.1L451.6,149.3L455.4,145.8L459.1,142.6L462.9,139.6L466.6,136.9L470.4,134.4L474.2,132.1L477.9,130.1L481.7,128.3L485.4,126.7L489.2,125.3L493,124.2L496.7,123.2L500.5,122.4L504.2,121.8L508,121.5L513.5,121.2L519,121.5L522.8,121.8L526.5,122.4L530.3,123.2L534,124.2L537.8,125.3L541.6,126.7L545.3,128.3L549.1,130.1L552.8,132.1L556.6,134.4L560.4,136.9L564.1,139.6L567.9,142.6L571.6,145.8L575.4,149.3L579.2,153.1L582.9,157.3L586.7,161.7L590.5,166.5L594.2,171.7L598,177.3L601.7,183.3L605.5,189.9L609.3,197L613,204.8L616.8,213.4L620.5,222.9L624.3,233.5L628.1,245.5L631.8,259.6L635.6,276.6L639.3,298.9L643.1,335" fill="none" stroke="#2F5D7C" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M411.6,335L415.7,318.2L419.8,302.2L423.9,286.8L427.9,272.1L432,258.1L436.1,244.7L440.2,232.1L444.2,220.1L448.3,208.8L452.4,198.2L456.5,188.3L460.5,179L464.6,170.5L468.7,162.6L472.8,155.5L476.8,149L480.9,143.1L485,138L489.1,133.6L493.1,129.8L497.2,126.7L501.3,124.3L505.4,122.6L509.4,121.6L513.5,121.2L517.6,121.6L521.6,122.6L525.7,124.3L529.8,126.7L533.9,129.8L537.9,133.6L542,138L546.1,143.1L550.2,149L554.2,155.5L558.3,162.6L562.4,170.5L566.5,179L570.5,188.3L574.6,198.2L578.7,208.8L582.8,220.1L586.8,232.1L590.9,244.7L595,258.1L599.1,272.1L603.1,286.8L607.2,302.2L611.3,318.2L615.4,335" fill="none" stroke="#8C3B2E" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="8 4"/>
+<circle cx="513.5" cy="121.2" r="5" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<text x="513.5" y="107" font-size="13" fill="#2b2724" text-anchor="middle">critical point</text>
+<text x="513.5" y="74.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">one phase</text>
+<text x="513.5" y="242.4" font-size="14" fill="#8C3B2E" text-anchor="middle" font-weight="bold">unstable</text>
+<text x="513.5" y="292.2" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">two phases</text>
+<line x1="426.7" y1="130.2" x2="447.8" y2="181.8" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<text x="424.1" y="124.8" font-size="13" fill="#2b2724" text-anchor="middle">metastable</text>
+</svg>

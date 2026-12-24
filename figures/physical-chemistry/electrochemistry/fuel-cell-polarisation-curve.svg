@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="400" viewBox="0 0 660 400" font-family="Helvetica, Arial, sans-serif">
+<rect x="30" y="130" width="40" height="180" rx="0" fill="#e9eef2" stroke="#2b2724" stroke-width="1.2"/>
+<rect x="70" y="130" width="42" height="180" rx="0" fill="#8f959b" stroke="#2b2724" stroke-width="1.2"/>
+<rect x="112" y="130" width="46" height="180" rx="0" fill="#f3e3c3" stroke="#2b2724" stroke-width="1.2"/>
+<rect x="158" y="130" width="42" height="180" rx="0" fill="#8f959b" stroke="#2b2724" stroke-width="1.2"/>
+<rect x="200" y="130" width="40" height="180" rx="0" fill="#e9eef2" stroke="#2b2724" stroke-width="1.2"/>
+<path d="M91,130L91,66L110,66" fill="none" stroke="#2b2724" stroke-width="2" stroke-linejoin="round"/>
+<path d="M160,66L179,66L179,130" fill="none" stroke="#2b2724" stroke-width="2" stroke-linejoin="round"/>
+<rect x="110" y="48" width="50" height="36" rx="4" fill="#ffffff" stroke="#2b2724" stroke-width="2"/>
+<text x="135" y="71" font-size="14" fill="#2b2724" text-anchor="middle">load</text>
+<line x1="78" y1="118" x2="78" y2="84" stroke="#8C3B2E" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="78,78 74.4,86 81.6,86" fill="#8C3B2E"/>
+<text x="62" y="104" font-size="14" fill="#8C3B2E" text-anchor="middle">e<tspan font-size="10.1" dy="-5.3">−</tspan><tspan font-size="0.1" dy="5.3">​</tspan></text>
+<line x1="192" y1="78" x2="192" y2="112" stroke="#8C3B2E" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="192,118 195.6,110 188.4,110" fill="#8C3B2E"/>
+<text x="211" y="104" font-size="14" fill="#8C3B2E" text-anchor="middle">e<tspan font-size="10.1" dy="-5.3">−</tspan><tspan font-size="0.1" dy="5.3">​</tspan></text>
+<text x="50" y="104" font-size="14" fill="#2b2724" text-anchor="end">H<tspan font-size="10.1" dy="3.9">2</tspan><tspan font-size="0.1" dy="-3.9">​</tspan></text>
+<line x1="40" y1="112" x2="40" y2="148" stroke="#2F5D7C" stroke-width="2" stroke-linecap="round"/>
+<polygon points="40,154 43.6,146 36.4,146" fill="#2F5D7C"/>
+<text x="240" y="104" font-size="14" fill="#2b2724" text-anchor="middle">air</text>
+<line x1="230" y1="112" x2="230" y2="148" stroke="#2F5D7C" stroke-width="2" stroke-linecap="round"/>
+<polygon points="230,154 233.6,146 226.4,146" fill="#2F5D7C"/>
+<line x1="116" y1="175" x2="148" y2="175" stroke="#B07A2A" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="154,175 146,171.4 146,178.6" fill="#B07A2A"/>
+<line x1="116" y1="225" x2="148" y2="225" stroke="#B07A2A" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="154,225 146,221.4 146,228.6" fill="#B07A2A"/>
+<line x1="116" y1="275" x2="148" y2="275" stroke="#B07A2A" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="154,275 146,271.4 146,278.6" fill="#B07A2A"/>
+<text x="135" y="206" font-size="14" fill="#2b2724" text-anchor="middle">H<tspan font-size="10.1" dy="-5.3">+</tspan><tspan font-size="0.1" dy="5.3">​</tspan></text>
+<line x1="230" y1="280" x2="230" y2="326" stroke="#2F5D7C" stroke-width="2" stroke-linecap="round"/>
+<polygon points="230,332 233.6,324 226.4,324" fill="#2F5D7C"/>
+<text x="226" y="348" font-size="14" fill="#2b2724" text-anchor="middle">H<tspan font-size="10.1" dy="3.9">2</tspan><tspan font-size="0.1" dy="-3.9">​</tspan>O, N<tspan font-size="10.1" dy="3.9">2</tspan><tspan font-size="0.1" dy="-3.9">​</tspan></text>
+<text x="135" y="374" font-size="13" fill="#2b2724" text-anchor="middle">membrane between two porous</text>
+<text x="135" y="391" font-size="13" fill="#2b2724" text-anchor="middle">electrodes with catalyst</text>
+<text x="91" y="328" font-size="13" fill="#2b2724" text-anchor="middle">anode</text>
+<text x="172" y="328" font-size="13" fill="#2b2724" text-anchor="middle">cathode</text>
+<path d="M330,40L330,340L640,340" fill="none" stroke="#2b2724" stroke-width="1.5" stroke-linejoin="round"/>
+<line x1="330" y1="340" x2="330" y2="345" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="330" y="360" font-size="13" fill="#2b2724" text-anchor="middle">0</text>
+<line x1="407.5" y1="340" x2="407.5" y2="345" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="407.5" y="360" font-size="13" fill="#2b2724" text-anchor="middle">0.5</text>
+<line x1="485" y1="340" x2="485" y2="345" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="485" y="360" font-size="13" fill="#2b2724" text-anchor="middle">1</text>
+<line x1="562.5" y1="340" x2="562.5" y2="345" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="562.5" y="360" font-size="13" fill="#2b2724" text-anchor="middle">1.5</text>
+<line x1="640" y1="340" x2="640" y2="345" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="640" y="360" font-size="13" fill="#2b2724" text-anchor="middle">2</text>
+<line x1="325" y1="340" x2="330" y2="340" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="321" y="345" font-size="13" fill="#2b2724" text-anchor="end">0</text>
+<line x1="325" y1="247.7" x2="330" y2="247.7" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="321" y="252.7" font-size="13" fill="#2b2724" text-anchor="end">0.4</text>
+<line x1="325" y1="155.4" x2="330" y2="155.4" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="321" y="160.4" font-size="13" fill="#2b2724" text-anchor="end">0.8</text>
+<line x1="325" y1="63.1" x2="330" y2="63.1" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="321" y="68.1" font-size="13" fill="#2b2724" text-anchor="end">1.2</text>
+<text x="485" y="382" font-size="14" fill="#2b2724" text-anchor="middle">current density j, A/cm<tspan font-size="10.1" dy="-5.3">2</tspan><tspan font-size="0.1" dy="5.3">​</tspan></text>
+<text x="338" y="36" font-size="14" fill="#2b2724" text-anchor="start">cell voltage, V</text>
+<path d="M330,70L330.8,70L331.6,70L332.3,70L333.1,70L333.9,70L334.6,70L335.4,70L336.2,70L337,70L337.8,70L344.3,70L350.8,70L357.4,70L363.9,70L370.5,70L377,70L383.6,70L390.1,70L396.6,70L403.2,70L409.7,70L416.3,70L422.8,70L429.4,70L435.9,70L442.5,70L449,70L455.6,70L462.1,70L468.6,70L475.2,70L481.7,70L488.3,70L494.8,70L501.4,70L507.9,70L514.5,70L521,70L527.5,70L534.1,70L540.6,70L547.2,70L553.7,70L560.3,70L566.8,70L573.3,70L579.9,70L586.4,70L593,70L599.5,70L606.1,70L612.6,70L619.2,70L625.7,70L632.2,70L634.6,70L636.9,70L638.5,70L639.2,70L639.2,171.8L638.5,171.8L636.9,171.7L634.6,171.7L632.2,171.6L625.7,171.5L619.2,171.3L612.6,171.1L606.1,171L599.5,170.8L593,170.6L586.4,170.5L579.9,170.3L573.3,170.1L566.8,169.9L560.3,169.7L553.7,169.5L547.2,169.3L540.6,169.1L534.1,168.9L527.5,168.6L521,168.4L514.5,168.2L507.9,167.9L501.4,167.6L494.8,167.4L488.3,167.1L481.7,166.8L475.2,166.5L468.6,166.2L462.1,165.8L455.6,165.5L449,165.1L442.5,164.7L435.9,164.3L429.4,163.8L422.8,163.3L416.3,162.8L409.7,162.3L403.2,161.7L396.6,161L390.1,160.3L383.6,159.5L377,158.6L370.5,157.6L363.9,156.3L357.4,154.8L350.8,152.9L344.3,150.4L337.8,146.2L337,145.5L336.2,144.7L335.4,143.8L334.6,142.8L333.9,141.6L333.1,140.1L332.3,138.3L331.6,135.9L330.8,132.1L330,123.3Z" fill="#ecd9d3" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<path d="M330,123.3L330.8,132.1L331.6,135.9L332.3,138.3L333.1,140.1L333.9,141.6L334.6,142.8L335.4,143.8L336.2,144.7L337,145.5L337.8,146.2L344.3,150.4L350.8,152.9L357.4,154.8L363.9,156.3L370.5,157.6L377,158.6L383.6,159.5L390.1,160.3L396.6,161L403.2,161.7L409.7,162.3L416.3,162.8L422.8,163.3L429.4,163.8L435.9,164.3L442.5,164.7L449,165.1L455.6,165.5L462.1,165.8L468.6,166.2L475.2,166.5L481.7,166.8L488.3,167.1L494.8,167.4L501.4,167.6L507.9,167.9L514.5,168.2L521,168.4L527.5,168.6L534.1,168.9L540.6,169.1L547.2,169.3L553.7,169.5L560.3,169.7L566.8,169.9L573.3,170.1L579.9,170.3L586.4,170.5L593,170.6L599.5,170.8L606.1,171L612.6,171.1L619.2,171.3L625.7,171.5L632.2,171.6L634.6,171.7L636.9,171.7L638.5,171.8L639.2,171.8L639.2,217.8L638.5,217.7L636.9,217.4L634.6,217L632.2,216.6L625.7,215.5L619.2,214.4L612.6,213.2L606.1,212.1L599.5,210.9L593,209.8L586.4,208.6L579.9,207.5L573.3,206.3L566.8,205.2L560.3,204L553.7,202.8L547.2,201.6L540.6,200.4L534.1,199.2L527.5,198L521,196.8L514.5,195.6L507.9,194.4L501.4,193.2L494.8,191.9L488.3,190.6L481.7,189.4L475.2,188.1L468.6,186.8L462.1,185.5L455.6,184.2L449,182.8L442.5,181.4L435.9,180L429.4,178.6L422.8,177.2L416.3,175.7L409.7,174.2L403.2,172.6L396.6,171L390.1,169.3L383.6,167.5L377,165.6L370.5,163.6L363.9,161.4L357.4,158.9L350.8,156.1L344.3,152.5L337.8,147.3L337,146.5L336.2,145.6L335.4,144.6L334.6,143.5L333.9,142.2L333.1,140.6L332.3,138.7L331.6,136.1L330.8,132.2L330,123.3Z" fill="#f1e4c8" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<path d="M330,123.3L330.8,132.2L331.6,136.1L332.3,138.7L333.1,140.6L333.9,142.2L334.6,143.5L335.4,144.6L336.2,145.6L337,146.5L337.8,147.3L344.3,152.5L350.8,156.1L357.4,158.9L363.9,161.4L370.5,163.6L377,165.6L383.6,167.5L390.1,169.3L396.6,171L403.2,172.6L409.7,174.2L416.3,175.7L422.8,177.2L429.4,178.6L435.9,180L442.5,181.4L449,182.8L455.6,184.2L462.1,185.5L468.6,186.8L475.2,188.1L481.7,189.4L488.3,190.6L494.8,191.9L501.4,193.2L507.9,194.4L514.5,195.6L521,196.8L527.5,198L534.1,199.2L540.6,200.4L547.2,201.6L553.7,202.8L560.3,204L566.8,205.2L573.3,206.3L579.9,207.5L586.4,208.6L593,209.8L599.5,210.9L606.1,212.1L612.6,213.2L619.2,214.4L625.7,215.5L632.2,216.6L634.6,217L636.9,217.4L638.5,217.7L639.2,217.8L639.2,259.3L638.5,254.4L636.9,249.3L634.6,245L632.2,242.2L625.7,236.8L619.2,233L612.6,230L606.1,227.4L599.5,225L593,222.9L586.4,220.8L579.9,218.8L573.3,217L566.8,215.2L560.3,213.4L553.7,211.7L547.2,210L540.6,208.3L534.1,206.7L527.5,205.1L521,203.5L514.5,201.9L507.9,200.3L501.4,198.7L494.8,197.2L488.3,195.6L481.7,194L475.2,192.5L468.6,190.9L462.1,189.3L455.6,187.7L449,186.2L442.5,184.6L435.9,182.9L429.4,181.3L422.8,179.6L416.3,177.9L409.7,176.2L403.2,174.5L396.6,172.6L390.1,170.8L383.6,168.8L377,166.7L370.5,164.6L363.9,162.2L357.4,159.6L350.8,156.5L344.3,152.8L337.8,147.5L337,146.7L336.2,145.7L335.4,144.7L334.6,143.6L333.9,142.2L333.1,140.7L332.3,138.7L331.6,136.2L330.8,132.2L330,123.3Z" fill="#dbe4ea" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<line x1="330" y1="70" x2="640" y2="70" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="6 4"/>
+<path d="M330,123.3L330.8,132.2L331.6,136.2L332.3,138.7L333.1,140.7L333.9,142.2L334.6,143.6L335.4,144.7L336.2,145.7L337,146.7L337.8,147.5L344.3,152.8L350.8,156.5L357.4,159.6L363.9,162.2L370.5,164.6L377,166.7L383.6,168.8L390.1,170.8L396.6,172.6L403.2,174.5L409.7,176.2L416.3,177.9L422.8,179.6L429.4,181.3L435.9,182.9L442.5,184.6L449,186.2L455.6,187.7L462.1,189.3L468.6,190.9L475.2,192.5L481.7,194L488.3,195.6L494.8,197.2L501.4,198.7L507.9,200.3L514.5,201.9L521,203.5L527.5,205.1L534.1,206.7L540.6,208.3L547.2,210L553.7,211.7L560.3,213.4L566.8,215.2L573.3,217L579.9,218.8L586.4,220.8L593,222.9L599.5,225L606.1,227.4L612.6,230L619.2,233L625.7,236.8L632.2,242.2L634.6,245L636.9,249.3L638.5,254.4L639.2,259.3" fill="none" stroke="#2F5D7C" stroke-width="2.6" stroke-linejoin="round"/>
+<text x="640" y="63" font-size="13" fill="#2b2724" text-anchor="end">equilibrium voltage, 1.17 V</text>
+<text x="485" y="120.8" font-size="14" fill="#8C3B2E" text-anchor="middle">activation</text>
+<text x="554.8" y="196.2" font-size="13" fill="#B07A2A" text-anchor="middle">ohmic</text>
+<text x="554.8" y="256.9" font-size="13" fill="#2F5D7C" text-anchor="middle">transport</text>
+<line x1="593.5" y1="247.7" x2="614.5" y2="222.3" stroke="#2F5D7C" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="618.3,217.7 610.4,221.6 616,226.2" fill="#2F5D7C"/>
+<circle cx="485" cy="194.8" r="4" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<text x="481.9" y="216.8" font-size="13" fill="#2b2724" text-anchor="end">0.63 V</text>
+</svg>

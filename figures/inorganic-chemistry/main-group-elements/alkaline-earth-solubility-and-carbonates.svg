@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="380" viewBox="0 0 660 380" font-family="Helvetica, Arial, sans-serif">
+<text x="195" y="22" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">Solubility s / (mol/L)</text>
+<line x1="62" y1="50" x2="350" y2="50" stroke="#ddd6ca" stroke-width="0.8" stroke-linecap="round"/>
+<text x="56" y="54.5" font-size="13" fill="#2b2724" text-anchor="end">1</text>
+<line x1="62" y1="102" x2="350" y2="102" stroke="#ddd6ca" stroke-width="0.8" stroke-linecap="round"/>
+<text x="56" y="106.5" font-size="13" fill="#2b2724" text-anchor="end">10<tspan font-size="9.4" dy="-4.9">−1</tspan><tspan font-size="0.1" dy="4.9">​</tspan></text>
+<line x1="62" y1="154" x2="350" y2="154" stroke="#ddd6ca" stroke-width="0.8" stroke-linecap="round"/>
+<text x="56" y="158.5" font-size="13" fill="#2b2724" text-anchor="end">10<tspan font-size="9.4" dy="-4.9">−2</tspan><tspan font-size="0.1" dy="4.9">​</tspan></text>
+<line x1="62" y1="206" x2="350" y2="206" stroke="#ddd6ca" stroke-width="0.8" stroke-linecap="round"/>
+<text x="56" y="210.5" font-size="13" fill="#2b2724" text-anchor="end">10<tspan font-size="9.4" dy="-4.9">−3</tspan><tspan font-size="0.1" dy="4.9">​</tspan></text>
+<line x1="62" y1="258" x2="350" y2="258" stroke="#ddd6ca" stroke-width="0.8" stroke-linecap="round"/>
+<text x="56" y="262.5" font-size="13" fill="#2b2724" text-anchor="end">10<tspan font-size="9.4" dy="-4.9">−4</tspan><tspan font-size="0.1" dy="4.9">​</tspan></text>
+<line x1="62" y1="310" x2="350" y2="310" stroke="#ddd6ca" stroke-width="0.8" stroke-linecap="round"/>
+<text x="56" y="314.5" font-size="13" fill="#2b2724" text-anchor="end">10<tspan font-size="9.4" dy="-4.9">−5</tspan><tspan font-size="0.1" dy="4.9">​</tspan></text>
+<path d="M95,252L173,162.5L251,121L329,100.3" fill="none" stroke="#2F5D7C" stroke-width="2.3" stroke-linejoin="round"/>
+<path d="M173,159.6L251,218.9L329,309.7" fill="none" stroke="#8C3B2E" stroke-width="2.3" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<circle cx="95" cy="252" r="4.2" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="173" cy="162.5" r="4.2" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="251" cy="121" r="4.2" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="329" cy="100.3" r="4.2" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<rect x="169" y="155.6" width="8" height="8" rx="0" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<rect x="247" y="214.9" width="8" height="8" rx="0" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<rect x="325" y="305.7" width="8" height="8" rx="0" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<text x="248" y="86.3" font-size="13" fill="#2F5D7C" text-anchor="middle">hydroxides M(OH)<tspan font-size="9.4" dy="3.6">2</tspan><tspan font-size="0.1" dy="-3.6">​</tspan></text>
+<text x="180" y="280.8" font-size="13" fill="#8C3B2E" text-anchor="middle">sulfates MSO<tspan font-size="9.4" dy="3.6">4</tspan><tspan font-size="0.1" dy="-3.6">​</tspan></text>
+<text x="95" y="345" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">Mg</text>
+<text x="173" y="345" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">Ca</text>
+<text x="251" y="345" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">Sr</text>
+<text x="329" y="345" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">Ba</text>
+<text x="205" y="370" font-size="13" fill="#2b2724" text-anchor="middle">MgSO<tspan font-size="9.4" dy="3.6">4</tspan><tspan font-size="0.1" dy="-3.6">​</tspan> is off the scale: very soluble</text>
+<line x1="372" y1="20" x2="372" y2="365" stroke="#c9c0b3" stroke-width="1" stroke-linecap="round"/>
+<text x="520" y="22" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">MCO<tspan font-size="10.1" dy="3.9">3</tspan><tspan font-size="0.1" dy="-3.9">​</tspan> → MO: lattice gain</text>
+<text x="520" y="42" font-size="13" fill="#2b2724" text-anchor="middle">electrostatic model, kJ/mol</text>
+<rect x="392" y="82" width="48" height="240" rx="0" fill="#e3e6d6" stroke="#2b2724" stroke-width="1.5"/>
+<text x="416" y="74" font-size="13" fill="#2b2724" text-anchor="middle">727</text>
+<text x="416" y="345" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">Mg</text>
+<rect x="458" y="131.2" width="48" height="190.8" rx="0" fill="#e3e6d6" stroke="#2b2724" stroke-width="1.5"/>
+<text x="482" y="123.2" font-size="13" fill="#2b2724" text-anchor="middle">578</text>
+<text x="482" y="345" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">Ca</text>
+<rect x="524" y="155.3" width="48" height="166.7" rx="0" fill="#e3e6d6" stroke="#2b2724" stroke-width="1.5"/>
+<text x="548" y="147.3" font-size="13" fill="#2b2724" text-anchor="middle">505</text>
+<text x="548" y="345" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">Sr</text>
+<rect x="590" y="174" width="48" height="148" rx="0" fill="#e3e6d6" stroke="#2b2724" stroke-width="1.5"/>
+<text x="614" y="166" font-size="13" fill="#2b2724" text-anchor="middle">448</text>
+<text x="614" y="345" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">Ba</text>
+<line x1="384" y1="322" x2="652" y2="322" stroke="#2b2724" stroke-width="1.4" stroke-linecap="round"/>
+<text x="520" y="370" font-size="13" fill="#2b2724" text-anchor="middle">less gain = harder to decompose</text>
+</svg>
