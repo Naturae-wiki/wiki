@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" width="800" height="340" font-family="sans-serif">
+<path d="M175 96 L144 96" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M336 96 L305 96" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M497 96 L466 96" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M658 96 L627 96" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M336 246 L239 246 L239 144" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="14" y="50" width="128" height="92" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="175" y="50" width="128" height="92" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M144 96 L152.3 99.5 L152.3 92.5 Z" fill="#2b2724"/>
+<rect x="336" y="50" width="128" height="92" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M305 96 L313.3 99.5 L313.3 92.5 Z" fill="#2b2724"/>
+<rect x="497" y="50" width="128" height="92" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M466 96 L474.3 99.5 L474.3 92.5 Z" fill="#2b2724"/>
+<rect x="658" y="50" width="128" height="92" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M627 96 L635.3 99.5 L635.3 92.5 Z" fill="#2b2724"/>
+<rect x="336" y="200" width="128" height="92" fill="#ffffff" stroke="#2b2724" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M239 144 L235.5 152.3 L242.5 152.3 Z" fill="#2b2724"/>
+<text x="22" y="74.5" font-size="13" fill="#2b2724" font-family="monospace" xml:space="preserve">hash 0007e21</text>
+<text x="22" y="100.5" font-size="13" fill="#2b2724" font-family="monospace" xml:space="preserve">prev 0000000</text>
+<text x="22" y="126.5" font-size="13" fill="#2b2724" font-family="monospace" xml:space="preserve">nonce 3699</text>
+<text x="78" y="40.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">block 1</text>
+<text x="183" y="74.5" font-size="13" fill="#2b2724" font-family="monospace" xml:space="preserve">hash 0007aee</text>
+<text x="183" y="100.5" font-size="13" fill="#2b2724" font-family="monospace" xml:space="preserve">prev 0007e21</text>
+<text x="183" y="126.5" font-size="13" fill="#2b2724" font-family="monospace" xml:space="preserve">nonce 2191</text>
+<text x="239" y="40.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">block 2</text>
+<text x="344" y="74.5" font-size="13" fill="#2b2724" font-family="monospace" xml:space="preserve">hash 0007662</text>
+<text x="344" y="100.5" font-size="13" fill="#2b2724" font-family="monospace" xml:space="preserve">prev 0007aee</text>
+<text x="344" y="126.5" font-size="13" fill="#2b2724" font-family="monospace" xml:space="preserve">nonce 3627</text>
+<text x="400" y="40.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">block 3a</text>
+<text x="505" y="74.5" font-size="13" fill="#2b2724" font-family="monospace" xml:space="preserve">hash 00000a8</text>
+<text x="505" y="100.5" font-size="13" fill="#2b2724" font-family="monospace" xml:space="preserve">prev 0007662</text>
+<text x="505" y="126.5" font-size="13" fill="#2b2724" font-family="monospace" xml:space="preserve">nonce 9863</text>
+<text x="561" y="40.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">block 4</text>
+<text x="666" y="74.5" font-size="13" fill="#2b2724" font-family="monospace" xml:space="preserve">hash 000157b</text>
+<text x="666" y="100.5" font-size="13" fill="#2b2724" font-family="monospace" xml:space="preserve">prev 00000a8</text>
+<text x="666" y="126.5" font-size="13" fill="#2b2724" font-family="monospace" xml:space="preserve">nonce 2890</text>
+<text x="722" y="40.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">block 5</text>
+<text x="344" y="224.6" font-size="13" fill="#2b2724" font-family="monospace" xml:space="preserve">hash 0004b31</text>
+<text x="344" y="250.6" font-size="13" fill="#2b2724" font-family="monospace" xml:space="preserve">prev 0007aee</text>
+<text x="344" y="276.6" font-size="13" fill="#2b2724" font-family="monospace" xml:space="preserve">nonce 899</text>
+<text x="400" y="312.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">block 3b, abandoned</text>
+<text x="642" y="250.6" font-size="13" fill="#8a837c" text-anchor="middle">each arrow points to the predecessor</text>
+</svg>

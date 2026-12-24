@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 340" width="680" height="340" font-family="sans-serif">
+<path d="M60 50 L60 260 L660 260" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M55 216.2 L60 216.2" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M55 172.5 L60 172.5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M55 128.8 L60 128.8" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M55 85 L60 85" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="78" y="85" width="46" height="175" fill="#d5e1ea" stroke="#2F5D7C" stroke-width="1.5"/>
+<rect x="152" y="167.1" width="46" height="92.9" fill="#d5e1ea" stroke="#2F5D7C" stroke-width="1.5"/>
+<rect x="226" y="204" width="46" height="56" fill="#d5e1ea" stroke="#2F5D7C" stroke-width="1.5"/>
+<rect x="300" y="225.3" width="46" height="34.7" fill="#d5e1ea" stroke="#2F5D7C" stroke-width="1.5"/>
+<rect x="374" y="238.2" width="46" height="21.8" fill="#d5e1ea" stroke="#2F5D7C" stroke-width="1.5"/>
+<rect x="448" y="246.2" width="46" height="13.8" fill="#d5e1ea" stroke="#2F5D7C" stroke-width="1.5"/>
+<rect x="522" y="251.2" width="46" height="8.8" fill="#d5e1ea" stroke="#2F5D7C" stroke-width="1.5"/>
+<rect x="596" y="254.4" width="46" height="5.6" fill="#d5e1ea" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="51" y="220.4" font-size="12" fill="#2b2724" text-anchor="end">0.25</text>
+<text x="51" y="176.7" font-size="12" fill="#2b2724" text-anchor="end">0.5</text>
+<text x="51" y="132.9" font-size="12" fill="#2b2724" text-anchor="end">0.75</text>
+<text x="51" y="89.2" font-size="12" fill="#2b2724" text-anchor="end">1</text>
+<text x="60" y="40.5" font-size="13" fill="#2b2724">bits about the source</text>
+<text x="101" y="78.9" font-size="14" fill="#2b2724" text-anchor="middle">1.000</text>
+<text x="101" y="280.9" font-size="14" fill="#2b2724" text-anchor="middle">X</text>
+<text x="101" y="302.9" font-size="14" fill="#2b2724" text-anchor="middle">0.000</text>
+<text x="175" y="161" font-size="14" fill="#2b2724" text-anchor="middle">0.531</text>
+<text x="175" y="280.9" font-size="14" fill="#2b2724" text-anchor="middle">copy 1</text>
+<text x="175" y="302.9" font-size="14" fill="#2b2724" text-anchor="middle">0.100</text>
+<text x="249" y="197.9" font-size="14" fill="#2b2724" text-anchor="middle">0.320</text>
+<text x="249" y="280.9" font-size="14" fill="#2b2724" text-anchor="middle">copy 2</text>
+<text x="249" y="302.9" font-size="14" fill="#2b2724" text-anchor="middle">0.180</text>
+<text x="323" y="219.2" font-size="14" fill="#2b2724" text-anchor="middle">0.198</text>
+<text x="323" y="280.9" font-size="14" fill="#2b2724" text-anchor="middle">copy 3</text>
+<text x="323" y="302.9" font-size="14" fill="#2b2724" text-anchor="middle">0.244</text>
+<text x="397" y="232.1" font-size="14" fill="#2b2724" text-anchor="middle">0.125</text>
+<text x="397" y="280.9" font-size="14" fill="#2b2724" text-anchor="middle">copy 4</text>
+<text x="397" y="302.9" font-size="14" fill="#2b2724" text-anchor="middle">0.295</text>
+<text x="471" y="240.1" font-size="14" fill="#2b2724" text-anchor="middle">0.079</text>
+<text x="471" y="280.9" font-size="14" fill="#2b2724" text-anchor="middle">copy 5</text>
+<text x="471" y="302.9" font-size="14" fill="#2b2724" text-anchor="middle">0.336</text>
+<text x="545" y="245.1" font-size="14" fill="#2b2724" text-anchor="middle">0.050</text>
+<text x="545" y="280.9" font-size="14" fill="#2b2724" text-anchor="middle">copy 6</text>
+<text x="545" y="302.9" font-size="14" fill="#2b2724" text-anchor="middle">0.369</text>
+<text x="619" y="248.3" font-size="14" fill="#2b2724" text-anchor="middle">0.032</text>
+<text x="619" y="280.9" font-size="14" fill="#2b2724" text-anchor="middle">copy 7</text>
+<text x="619" y="302.9" font-size="14" fill="#2b2724" text-anchor="middle">0.395</text>
+<text x="360" y="324.6" font-size="13" fill="#2b2724" text-anchor="middle">probability that the copy differs from X (bottom row)</text>
+</svg>

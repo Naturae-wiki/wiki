@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400" font-family="sans-serif">
+<path d="M234 30 L234 368" fill="none" stroke="#8a837c" stroke-width="2" stroke-dasharray="6 4"/>
+<path d="M50 340 L510 110" fill="none" stroke="#2F5D7C" stroke-width="2.5"/>
+<path d="M96 64 L464 110" fill="none" stroke="#2b2724" stroke-width="2.5"/>
+<path d="M188 156 L556 340" fill="none" stroke="#2F5D7C" stroke-width="2.5"/>
+<path d="M142 248 L234 202" fill="none" stroke="#8C3B2E" stroke-width="2.5" stroke-dasharray="7 4"/>
+<path d="M372 340 L418 294" fill="none" stroke="#2b2724" stroke-width="2.5"/>
+<circle cx="50" cy="340" r="3.5" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="510" cy="110" r="3.5" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="96" cy="64" r="3.5" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="464" cy="110" r="3.5" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="188" cy="156" r="3.5" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="556" cy="340" r="3.5" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="142" cy="248" r="3.5" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<circle cx="234" cy="202" r="3.5" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<circle cx="372" cy="340" r="3.5" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="418" cy="294" r="3.5" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="303" cy="213.5" r="7" fill="none" stroke="#8C3B2E" stroke-width="2"/>
+<rect x="590" y="76" width="110" height="32" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="590" y="108" width="110" height="32" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="590" y="140" width="110" height="32" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="590" y="172" width="110" height="32" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<text x="50" y="386.2" font-size="12" fill="#8a837c" text-anchor="middle">0</text>
+<text x="96" y="386.2" font-size="12" fill="#8a837c" text-anchor="middle">1</text>
+<text x="142" y="386.2" font-size="12" fill="#8a837c" text-anchor="middle">2</text>
+<text x="188" y="386.2" font-size="12" fill="#8a837c" text-anchor="middle">3</text>
+<text x="234" y="386.2" font-size="12" fill="#8a837c" text-anchor="middle">4</text>
+<text x="280" y="386.2" font-size="12" fill="#8a837c" text-anchor="middle">5</text>
+<text x="326" y="386.2" font-size="12" fill="#8a837c" text-anchor="middle">6</text>
+<text x="372" y="386.2" font-size="12" fill="#8a837c" text-anchor="middle">7</text>
+<text x="418" y="386.2" font-size="12" fill="#8a837c" text-anchor="middle">8</text>
+<text x="464" y="386.2" font-size="12" fill="#8a837c" text-anchor="middle">9</text>
+<text x="510" y="386.2" font-size="12" fill="#8a837c" text-anchor="middle">10</text>
+<text x="556" y="386.2" font-size="12" fill="#8a837c" text-anchor="middle">11</text>
+<text x="579" y="386.6" font-size="13" fill="#2b2724" text-anchor="middle" font-style="italic">x</text>
+<text x="234" y="21.6" font-size="13" fill="#2b2724" text-anchor="middle">sweep line, x = 4</text>
+<text x="36" y="345.2" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">A</text>
+<text x="82" y="69.2" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">B</text>
+<text x="188" y="145.2" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">C</text>
+<text x="128" y="253.2" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">D</text>
+<text x="358" y="345.2" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">E</text>
+<text x="326" y="218.1" font-size="13" fill="#2b2724">crossing (5.5, 2.75)</text>
+<text x="645" y="64.5" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">status at x = 4</text>
+<text x="645" y="96.5" font-size="13" fill="#2b2724" text-anchor="middle">B   5.625</text>
+<text x="645" y="128.6" font-size="13" fill="#2b2724" text-anchor="middle">C   3.5</text>
+<text x="645" y="160.6" font-size="13" fill="#2b2724" text-anchor="middle">D   3  ends</text>
+<text x="645" y="192.6" font-size="13" fill="#2b2724" text-anchor="middle">A   2</text>
+</svg>

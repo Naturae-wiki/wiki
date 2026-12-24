@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 370" width="760" height="370" font-family="sans-serif">
+<path d="M90 74 L714 74" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M90 42 L90 74" fill="none" stroke="#2b2724" stroke-width="2.5"/>
+<path d="M298 42 L298 74" fill="none" stroke="#2b2724" stroke-width="2.5"/>
+<path d="M506 42 L506 74" fill="none" stroke="#2b2724" stroke-width="2.5"/>
+<path d="M714 42 L714 74" fill="none" stroke="#2b2724" stroke-width="2.5"/>
+<path d="M90 120 L714 120" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M90 88 L90 120" fill="none" stroke="#2b2724" stroke-width="2.5"/>
+<path d="M402 88 L402 120" fill="none" stroke="#2b2724" stroke-width="2.5"/>
+<path d="M714 88 L714 120" fill="none" stroke="#2b2724" stroke-width="2.5"/>
+<path d="M90 259 L714 259" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M90 227 L90 259" fill="none" stroke="#2b2724" stroke-width="2.5"/>
+<path d="M298 227 L298 259" fill="none" stroke="#2b2724" stroke-width="2.5"/>
+<path d="M506 227 L506 259" fill="none" stroke="#2b2724" stroke-width="2.5"/>
+<path d="M714 227 L714 259" fill="none" stroke="#2b2724" stroke-width="2.5"/>
+<path d="M90 305 L714 305" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M90 273 L90 305" fill="none" stroke="#2b2724" stroke-width="2.5"/>
+<path d="M402 273 L402 305" fill="none" stroke="#2b2724" stroke-width="2.5"/>
+<path d="M714 273 L714 305" fill="none" stroke="#2b2724" stroke-width="2.5"/>
+<rect x="90" y="50" width="104" height="24" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="298" y="50" width="104" height="24" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="194" y="96" width="104" height="24" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="90" y="235" width="104" height="24" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="350" y="235" width="104" height="24" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="506" y="235" width="104" height="24" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="194" y="281" width="156" height="24" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="454" y="281" width="52" height="24" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="610" y="281" width="104" height="24" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<text x="16" y="24.9" font-size="14" fill="#2b2724" font-weight="bold">Rate-monotonic: the shorter period first</text>
+<text x="16" y="64.9" font-size="14" fill="#2b2724">task 1</text>
+<text x="16" y="110.9" font-size="14" fill="#2b2724">task 2</text>
+<text x="90" y="138.2" font-size="12" fill="#2b2724" text-anchor="middle">0</text>
+<text x="194" y="138.2" font-size="12" fill="#2b2724" text-anchor="middle">2</text>
+<text x="298" y="138.2" font-size="12" fill="#2b2724" text-anchor="middle">4</text>
+<text x="402" y="138.2" font-size="12" fill="#2b2724" text-anchor="middle">6</text>
+<text x="506" y="138.2" font-size="12" fill="#2b2724" text-anchor="middle">8</text>
+<text x="610" y="138.2" font-size="12" fill="#2b2724" text-anchor="middle">10</text>
+<text x="714" y="138.2" font-size="12" fill="#2b2724" text-anchor="middle">12</text>
+<text x="414" y="110.9" font-size="14" fill="#8C3B2E" font-weight="bold">deadline missed, 1 unit left to do</text>
+<text x="16" y="209.9" font-size="14" fill="#2b2724" font-weight="bold">Earliest deadline first</text>
+<text x="16" y="249.9" font-size="14" fill="#2b2724">task 1</text>
+<text x="16" y="295.9" font-size="14" fill="#2b2724">task 2</text>
+<text x="90" y="323.2" font-size="12" fill="#2b2724" text-anchor="middle">0</text>
+<text x="194" y="323.2" font-size="12" fill="#2b2724" text-anchor="middle">2</text>
+<text x="298" y="323.2" font-size="12" fill="#2b2724" text-anchor="middle">4</text>
+<text x="402" y="323.2" font-size="12" fill="#2b2724" text-anchor="middle">6</text>
+<text x="506" y="323.2" font-size="12" fill="#2b2724" text-anchor="middle">8</text>
+<text x="610" y="323.2" font-size="12" fill="#2b2724" text-anchor="middle">10</text>
+<text x="714" y="323.2" font-size="12" fill="#2b2724" text-anchor="middle">12</text>
+<text x="16" y="356.6" font-size="13" fill="#2b2724">Thick ticks mark the release of a job, which is also the deadline of the one before.</text>
+</svg>

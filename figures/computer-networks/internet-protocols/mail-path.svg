@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" width="800" height="300" font-family="sans-serif">
+<path d="M100 210 L200 210" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M330 210 L460 210" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M680 210 L590 210" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M300 180 L300 68" fill="none" stroke="#8a837c" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M490 180 L490 68" fill="none" stroke="#8a837c" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="10" y="180" width="90" height="60" fill="#dfe8d5" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="200" y="180" width="130" height="60" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="460" y="180" width="130" height="60" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="680" y="180" width="110" height="60" fill="#dfe8d5" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M200 210 L191.7 206.5 L191.7 213.5 Z" fill="#2b2724"/>
+<path d="M460 210 L451.7 206.5 L451.7 213.5 Z" fill="#2b2724"/>
+<path d="M590 210 L598.3 213.5 L598.3 206.5 Z" fill="#2b2724"/>
+<rect x="280" y="20" width="230" height="46" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M300 68 L296.5 76.3 L303.5 76.3 Z" fill="#8a837c"/>
+<path d="M490 68 L486.5 76.3 L493.5 76.3 Z" fill="#8a837c"/>
+<text x="55" y="206.2" font-size="14" fill="#2b2724" text-anchor="middle">Ada's</text>
+<text x="55" y="223.7" font-size="14" fill="#2b2724" text-anchor="middle">program</text>
+<text x="265" y="206.2" font-size="14" fill="#2b2724" text-anchor="middle">server of</text>
+<text x="265" y="223.7" font-size="14" fill="#2b2724" text-anchor="middle">example.org</text>
+<text x="525" y="206.2" font-size="14" fill="#2b2724" text-anchor="middle">mx1.example.com</text>
+<text x="525" y="223.7" font-size="14" fill="#2b2724" text-anchor="middle">with mailboxes</text>
+<text x="735" y="206.2" font-size="14" fill="#2b2724" text-anchor="middle">Bo's</text>
+<text x="735" y="223.7" font-size="14" fill="#2b2724" text-anchor="middle">program</text>
+<text x="150" y="258.6" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">1. submit</text>
+<text x="150" y="276.6" font-size="13" fill="#2b2724" text-anchor="middle">SMTP</text>
+<text x="395" y="258.6" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">2. transfer</text>
+<text x="395" y="276.6" font-size="13" fill="#2b2724" text-anchor="middle">SMTP</text>
+<text x="635" y="258.6" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">3. fetch</text>
+<text x="635" y="276.6" font-size="13" fill="#2b2724" text-anchor="middle">IMAP</text>
+<text x="395" y="47.9" font-size="14" fill="#2b2724" text-anchor="middle">domain name system</text>
+<text x="288" y="116.5" font-size="13" fill="#2b2724" text-anchor="end">MX records of</text>
+<text x="288" y="136.6" font-size="13" fill="#2b2724" text-anchor="end">example.com?</text>
+<text x="502" y="116.5" font-size="13" fill="#2b2724">SPF, DKIM and DMARC</text>
+<text x="502" y="136.6" font-size="13" fill="#2b2724">records of example.org?</text>
+</svg>

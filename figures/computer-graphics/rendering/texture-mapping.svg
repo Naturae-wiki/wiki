@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" width="640" height="260" font-family="sans-serif">
+<path d="M320 38 L320 212" fill="none" stroke="#8C3B2E" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="40" y="45" width="70" height="48" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="110" y="45" width="70" height="48" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="180" y="45" width="70" height="48" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="250" y="45" width="70" height="48" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="320" y="45" width="70" height="48" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="390" y="45" width="70" height="48" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="460" y="45" width="70" height="48" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="530" y="45" width="70" height="48" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="40" y="150" width="203.6" height="48" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="243.6" y="150" width="116.4" height="48" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="360" y="150" width="75.3" height="48" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="435.3" y="150" width="52.7" height="48" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="488" y="150" width="39" height="48" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="527" y="150" width="30" height="48" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="556.9" y="150" width="23.8" height="48" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="580.7" y="150" width="19.3" height="48" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<text x="40" y="33.9" font-size="14" fill="#2b2724" font-weight="bold">Interpolated on the screen (wrong)</text>
+<text x="75" y="73.5" font-size="13" fill="#2b2724" text-anchor="middle">1</text>
+<text x="145" y="73.5" font-size="13" fill="#2b2724" text-anchor="middle">2</text>
+<text x="215" y="73.5" font-size="13" fill="#2b2724" text-anchor="middle">3</text>
+<text x="285" y="73.5" font-size="13" fill="#2b2724" text-anchor="middle">4</text>
+<text x="355" y="73.5" font-size="13" fill="#2b2724" text-anchor="middle">5</text>
+<text x="425" y="73.5" font-size="13" fill="#2b2724" text-anchor="middle">6</text>
+<text x="495" y="73.5" font-size="13" fill="#2b2724" text-anchor="middle">7</text>
+<text x="565" y="73.5" font-size="13" fill="#2b2724" text-anchor="middle">8</text>
+<text x="40" y="138.9" font-size="14" fill="#2b2724" font-weight="bold">Perspective-correct</text>
+<text x="141.8" y="178.6" font-size="13" fill="#2b2724" text-anchor="middle">1</text>
+<text x="301.8" y="178.6" font-size="13" fill="#2b2724" text-anchor="middle">2</text>
+<text x="397.6" y="178.6" font-size="13" fill="#2b2724" text-anchor="middle">3</text>
+<text x="461.6" y="178.6" font-size="13" fill="#2b2724" text-anchor="middle">4</text>
+<text x="507.5" y="178.6" font-size="13" fill="#2b2724" text-anchor="middle">5</text>
+<text x="541.9" y="178.6" font-size="13" fill="#2b2724" text-anchor="middle">6</text>
+<text x="568.8" y="178.6" font-size="13" fill="#2b2724" text-anchor="middle">7</text>
+<text x="590.3" y="178.6" font-size="13" fill="#2b2724" text-anchor="middle">8</text>
+<text x="320" y="228.6" font-size="13" fill="#8C3B2E" text-anchor="middle">middle of the screen: u = 0.5 above, u = 0.2 below</text>
+<text x="40" y="250.6" font-size="13" fill="#2b2724">near end, z = 1</text>
+<text x="600" y="250.6" font-size="13" fill="#2b2724" text-anchor="end">far end, z = 4</text>
+</svg>

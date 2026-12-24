@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 320" width="700" height="320" font-family="DejaVu Sans, Verdana, sans-serif" font-size="13" fill="#2b2724">
+<path d="M20 232.9L40 224.2L60 216.6L80 210.0L100 204.4L120 199.8L140 196.1L160 193.3L180 191.3L200 190.2L220 190.0L240 190.7L260 192.2L280 194.6L300 197.8L320 202.0L340 207.1L340 254.0L320 248.3L300 243.7L280 240.1L260 237.4L240 235.7L220 235.0L200 235.3L180 236.5L160 238.6L140 241.8L120 245.9L100 251.1L80 257.3L60 264.6L40 273.2L20 283.0z" fill="#2F5D7C" fill-opacity=".16"/>
+<path d="M20 232.9L40 224.2L60 216.6L80 210.0L100 204.4L120 199.8L140 196.1L160 193.3L180 191.3L200 190.2L220 190.0L240 190.7L260 192.2L280 194.6L300 197.8L320 202.0L340 207.1" fill="none" stroke="#2F5D7C" stroke-width="1.4" stroke-dasharray="5 4"/>
+<path d="M20 283.0L40 273.2L60 264.6L80 257.3L100 251.1L120 245.9L140 241.8L160 238.6L180 236.5L200 235.3L220 235.0L240 235.7L260 237.4L280 240.1L300 243.7L320 248.3L340 254.0" fill="none" stroke="#2b2724" stroke-width="2.4" />
+<path d="M215.0 80.0L215.0 222.0" fill="none" stroke="#2b2724" stroke-width="2.4" />
+<polygon points="215.0,230.0 219.1,220.9 210.9,220.9" fill="#2b2724"/>
+<path d="M20.0 229.0L199.0 229.0" fill="none" stroke="#8C3B2E" stroke-width="2.4" stroke-dasharray="8 4"/>
+<polygon points="207.0,229.0 197.9,224.9 197.9,233.1" fill="#8C3B2E"/>
+<circle cx="215" cy="231" r="4" fill="#2b2724"/>
+<text x="215" y="68" text-anchor="middle" fill="#2b2724">Sun overhead</text>
+<text x="20" y="181" text-anchor="start" fill="#8C3B2E">low Sun:</text>
+<text x="20" y="198" text-anchor="start" fill="#8C3B2E">long path</text>
+<text x="265" y="221" text-anchor="middle" fill="#2F5D7C">air</text>
+<text x="215" y="265" text-anchor="middle" fill="#2b2724">ground</text>
+<text x="180" y="20" text-anchor="middle" fill="#2b2724">two paths through the air</text>
+<path d="M420 50V262H675M420.0 262v5M505.0 262v5M590.0 262v5M675.0 262v5M420 262.0h-5M420 209.0h-5M420 156.0h-5M420 103.0h-5M420 50.0h-5" fill="none" stroke="#2b2724" stroke-width="1.4" />
+<text x="420" y="282" text-anchor="middle" fill="#2b2724">400</text>
+<text x="505" y="282" text-anchor="middle" fill="#2b2724">500</text>
+<text x="590" y="282" text-anchor="middle" fill="#2b2724">600</text>
+<text x="675" y="282" text-anchor="middle" fill="#2b2724">700</text>
+<text x="411" y="267" text-anchor="end" fill="#2b2724">0</text>
+<text x="411" y="161" text-anchor="end" fill="#2b2724">0.5</text>
+<text x="411" y="55" text-anchor="end" fill="#2b2724">1</text>
+<path d="M420.0 110.0L428.5 105.2L437.0 100.8L445.5 96.8L454.0 93.1L462.5 89.8L471.0 86.7L479.5 84.0L488.0 81.4L496.5 79.1L505.0 77.0L513.5 75.1L522.0 73.3L530.5 71.7L539.0 70.2L547.5 68.8L556.0 67.6L564.5 66.4L573.0 65.4L581.5 64.4L590.0 63.5L598.5 62.7L607.0 61.9L615.5 61.2L624.0 60.5L632.5 59.9L641.0 59.3L649.5 58.8L658.0 58.3L666.5 57.8L675.0 57.4" fill="none" stroke="#2b2724" stroke-width="2.6" />
+<path d="M420.0 262.0L428.5 262.0L437.0 262.0L445.5 262.0L454.0 262.0L462.5 261.9L471.0 261.8L479.5 261.7L488.0 261.5L496.5 261.2L505.0 260.8L513.5 260.2L522.0 259.5L530.5 258.5L539.0 257.3L547.5 255.8L556.0 254.1L564.5 252.1L573.0 249.9L581.5 247.3L590.0 244.6L598.5 241.5L607.0 238.3L615.5 234.9L624.0 231.2L632.5 227.4L641.0 223.5L649.5 219.5L658.0 215.4L666.5 211.2L675.0 207.0" fill="none" stroke="#8C3B2E" stroke-width="2.6" stroke-dasharray="8 4"/>
+<text x="556" y="92" text-anchor="middle" fill="#2b2724">Sun overhead</text>
+<text x="564" y="215" text-anchor="middle" fill="#8C3B2E">Sun on the horizon</text>
+<text x="548" y="304" text-anchor="middle" fill="#2b2724">wavelength (nm)</text>
+<text x="548" y="20" text-anchor="middle" fill="#2b2724">share of the light not scattered</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 340" width="780" height="340" font-family="sans-serif">
+<path d="M20 82 L440 82" fill="none" stroke="#8a837c" stroke-width="1" stroke-dasharray="5 4"/>
+<path d="M60 130 L60 250" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M436 150 L505 184" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M436 236 L505 200" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="205" y="30" width="76" height="36" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="205" y="130" width="76" height="36" fill="#dfe8d5" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="281" y="130" width="76" height="36" fill="#dfe8d5" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="357" y="130" width="76" height="36" fill="#dfe8d5" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="205" y="220" width="76" height="36" fill="#e9e5df" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="281" y="220" width="76" height="36" fill="#e9e5df" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="357" y="220" width="76" height="36" fill="#dfe8d5" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M60 250 L63.5 241.7 L56.5 241.7 Z" fill="#2b2724"/>
+<path d="M505 184 L499.1 177.2 L496 183.5 Z" fill="#2b2724"/>
+<path d="M505 200 L496 200.7 L499.3 206.9 Z" fill="#2b2724"/>
+<rect x="512" y="174" width="76" height="36" fill="#dfe8d5" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="588" y="174" width="76" height="36" fill="#dfe8d5" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="664" y="174" width="76" height="36" fill="#dfe8d5" stroke="#2b2724" stroke-width="1.5"/>
+<text x="20" y="44.5" font-size="13" fill="#8a837c">in memory</text>
+<text x="20" y="112.5" font-size="13" fill="#8a837c">on storage</text>
+<text x="190" y="52.9" font-size="14" fill="#2b2724" text-anchor="end" font-weight="bold">memtable</text>
+<text x="243" y="52.9" font-size="14" fill="#2b2724" text-anchor="middle">f = 2</text>
+<text x="190" y="152.9" font-size="14" fill="#2b2724" text-anchor="end" font-weight="bold">run 2</text>
+<text x="243" y="152.9" font-size="14" fill="#2b2724" text-anchor="middle">a = 2</text>
+<text x="319" y="152.9" font-size="14" fill="#2b2724" text-anchor="middle">c = 1</text>
+<text x="395" y="152.9" font-size="14" fill="#2b2724" text-anchor="middle">d: gone</text>
+<text x="319" y="186.6" font-size="13" fill="#2b2724" text-anchor="middle">replaced in a newer run: nothing</text>
+<text x="190" y="242.9" font-size="14" fill="#2b2724" text-anchor="end" font-weight="bold">run 1</text>
+<text x="243" y="242.9" font-size="14" fill="#2b2724" text-anchor="middle">a = 1</text>
+<text x="319" y="242.9" font-size="14" fill="#2b2724" text-anchor="middle">d = 1</text>
+<text x="395" y="242.9" font-size="14" fill="#2b2724" text-anchor="middle">f = 1</text>
+<text x="319" y="276.6" font-size="13" fill="#2b2724" text-anchor="middle">replaced in a newer run: a = 1, d = 1</text>
+<text x="60" y="274.6" font-size="13" fill="#2b2724" text-anchor="middle">search order</text>
+<text x="626" y="160.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">after compaction</text>
+<text x="550" y="196.9" font-size="14" fill="#2b2724" text-anchor="middle">a = 2</text>
+<text x="626" y="196.9" font-size="14" fill="#2b2724" text-anchor="middle">c = 1</text>
+<text x="702" y="196.9" font-size="14" fill="#2b2724" text-anchor="middle">f = 1</text>
+<text x="626" y="234.6" font-size="13" fill="#2b2724" text-anchor="middle">d and its tombstone are gone</text>
+<text x="390" y="324.6" font-size="13" fill="#2b2724" text-anchor="middle">writes: d = 1, a = 1, f = 1, a = 2, c = 1, delete d, f = 2</text>
+</svg>

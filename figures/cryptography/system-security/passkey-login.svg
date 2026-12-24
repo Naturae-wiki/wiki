@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" font-family="sans-serif">
+<path d="M110 58 L110 390" fill="none" stroke="#8a837c" stroke-width="1.5" stroke-dasharray="4 4"/>
+<path d="M380 58 L380 390" fill="none" stroke="#8a837c" stroke-width="1.5" stroke-dasharray="4 4"/>
+<path d="M650 58 L650 390" fill="none" stroke="#8a837c" stroke-width="1.5" stroke-dasharray="4 4"/>
+<path d="M646 96 L384 96" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M376 146 L114 146" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M114 248 L376 248" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M384 290 L646 290" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="25" y="12" width="170" height="46" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="295" y="12" width="170" height="46" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="565" y="12" width="170" height="46" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M384 96 L392.3 99.5 L392.3 92.5 Z" fill="#2b2724"/>
+<path d="M114 146 L122.3 149.5 L122.3 142.5 Z" fill="#2b2724"/>
+<rect x="20" y="166" width="180" height="44" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M376 248 L367.7 244.5 L367.7 251.5 Z" fill="#2b2724"/>
+<path d="M646 290 L637.7 286.5 L637.7 293.5 Z" fill="#2b2724"/>
+<rect x="555" y="308" width="190" height="74" fill="#dfe8d5" stroke="#2b2724" stroke-width="1.5"/>
+<text x="110" y="31.4" font-size="13" fill="#2b2724" text-anchor="middle">Authenticator</text>
+<text x="110" y="47.7" font-size="13" fill="#2b2724" text-anchor="middle">holds private key</text>
+<text x="380" y="31.4" font-size="13" fill="#2b2724" text-anchor="middle">Browser</text>
+<text x="380" y="47.7" font-size="13" fill="#2b2724" text-anchor="middle">knows the real origin</text>
+<text x="650" y="31.4" font-size="13" fill="#2b2724" text-anchor="middle">Server</text>
+<text x="650" y="47.7" font-size="13" fill="#2b2724" text-anchor="middle">holds public key</text>
+<text x="515" y="86.5" font-size="13" fill="#2b2724" text-anchor="middle">1. fresh random challenge</text>
+<text x="245" y="136.6" font-size="13" fill="#2b2724" text-anchor="middle">2. site identity, hash of client data</text>
+<text x="110" y="184.4" font-size="13" fill="#2b2724" text-anchor="middle">3. user unlocks with</text>
+<text x="110" y="200.7" font-size="13" fill="#2b2724" text-anchor="middle">fingerprint, face or PIN</text>
+<text x="245" y="238.6" font-size="13" fill="#2b2724" text-anchor="middle">4. signature, its own data</text>
+<text x="515" y="280.6" font-size="13" fill="#2b2724" text-anchor="middle">5. the same, plus client data</text>
+<text x="650" y="333.3" font-size="13" fill="#2b2724" text-anchor="middle">6. check challenge,</text>
+<text x="650" y="349.6" font-size="13" fill="#2b2724" text-anchor="middle">origin, site, flags</text>
+<text x="650" y="365.8" font-size="13" fill="#2b2724" text-anchor="middle">and signature</text>
+</svg>

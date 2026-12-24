@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 450" width="720" height="450" font-family="sans-serif">
+<path d="M90 46 L90 420" fill="none" stroke="#8a837c" stroke-width="1" stroke-dasharray="4 4"/>
+<path d="M270 46 L270 420" fill="none" stroke="#8a837c" stroke-width="1" stroke-dasharray="4 4"/>
+<path d="M450 46 L450 420" fill="none" stroke="#8a837c" stroke-width="1" stroke-dasharray="4 4"/>
+<path d="M630 46 L630 420" fill="none" stroke="#8a837c" stroke-width="1" stroke-dasharray="4 4"/>
+<path d="M630 80 L454 80" fill="none" stroke="#2F5D7C" stroke-width="1.5" stroke-dasharray="6 3"/>
+<path d="M450 114 L274 114" fill="none" stroke="#2F5D7C" stroke-width="1.5" stroke-dasharray="6 3"/>
+<path d="M270 148 L94 148" fill="none" stroke="#2F5D7C" stroke-width="1.5" stroke-dasharray="6 3"/>
+<path d="M90 182 L266 182" fill="none" stroke="#8C3B2E" stroke-width="1.5"/>
+<path d="M270 216 L446 216" fill="none" stroke="#8C3B2E" stroke-width="1.5"/>
+<path d="M450 250 L274 250" fill="none" stroke="#2F5D7C" stroke-width="1.5" stroke-dasharray="6 3"/>
+<path d="M270 284 L94 284" fill="none" stroke="#2F5D7C" stroke-width="1.5" stroke-dasharray="6 3"/>
+<path d="M90 318 L266 318" fill="none" stroke="#8C3B2E" stroke-width="1.5"/>
+<path d="M270 352 L446 352" fill="none" stroke="#8C3B2E" stroke-width="1.5"/>
+<path d="M450 386 L626 386" fill="none" stroke="#8C3B2E" stroke-width="1.5"/>
+<rect x="40" y="16" width="100" height="30" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="220" y="16" width="100" height="30" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="400" y="16" width="100" height="30" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="580" y="16" width="100" height="30" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M454 80 L462.3 83.5 L462.3 76.5 Z" fill="#2F5D7C"/>
+<path d="M274 114 L282.3 117.5 L282.3 110.5 Z" fill="#2F5D7C"/>
+<path d="M94 148 L102.3 151.5 L102.3 144.5 Z" fill="#2F5D7C"/>
+<path d="M266 182 L257.7 178.5 L257.7 185.5 Z" fill="#8C3B2E"/>
+<path d="M446 216 L437.7 212.5 L437.7 219.5 Z" fill="#8C3B2E"/>
+<path d="M274 250 L282.3 253.5 L282.3 246.5 Z" fill="#2F5D7C"/>
+<path d="M94 284 L102.3 287.5 L102.3 280.5 Z" fill="#2F5D7C"/>
+<path d="M266 318 L257.7 314.5 L257.7 321.5 Z" fill="#8C3B2E"/>
+<path d="M446 352 L437.7 348.5 L437.7 355.5 Z" fill="#8C3B2E"/>
+<path d="M626 386 L617.7 382.5 L617.7 389.5 Z" fill="#8C3B2E"/>
+<text x="90" y="35.9" font-size="14" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">naturals</text>
+<text x="270" y="35.9" font-size="14" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">squares</text>
+<text x="450" y="35.9" font-size="14" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">even</text>
+<text x="630" y="35.9" font-size="14" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">caller</text>
+<text x="540" y="74.5" font-size="13" fill="#2F5D7C" text-anchor="middle">next</text>
+<text x="360" y="108.5" font-size="13" fill="#2F5D7C" text-anchor="middle">next</text>
+<text x="180" y="142.6" font-size="13" fill="#2F5D7C" text-anchor="middle">next</text>
+<text x="180" y="176.6" font-size="13" fill="#8C3B2E" text-anchor="middle">yield 1</text>
+<text x="360" y="210.6" font-size="13" fill="#8C3B2E" text-anchor="middle">yield 1</text>
+<text x="462" y="220.6" font-size="13" fill="#2b2724">1 is odd: ask again</text>
+<text x="360" y="244.6" font-size="13" fill="#2F5D7C" text-anchor="middle">next</text>
+<text x="180" y="278.6" font-size="13" fill="#2F5D7C" text-anchor="middle">next</text>
+<text x="180" y="312.6" font-size="13" fill="#8C3B2E" text-anchor="middle">yield 2</text>
+<text x="360" y="346.6" font-size="13" fill="#8C3B2E" text-anchor="middle">yield 4</text>
+<text x="540" y="380.6" font-size="13" fill="#8C3B2E" text-anchor="middle">yield 4</text>
+<text x="360" y="440.6" font-size="13" fill="#8a837c" text-anchor="middle">dashed arrow: request; solid arrow: value returned at a yield</text>
+</svg>

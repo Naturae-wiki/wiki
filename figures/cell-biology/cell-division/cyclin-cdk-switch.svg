@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="500" viewBox="0 0 660 500" font-family="Helvetica, Arial, sans-serif">
+<rect x="100" y="40" width="190" height="26" rx="0" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="195" y="58" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">G1</text>
+<rect x="290" y="40" width="150" height="26" rx="0" fill="#eee7da" stroke="#2b2724" stroke-width="1.5"/>
+<text x="365" y="58" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">S</text>
+<rect x="440" y="40" width="100" height="26" rx="0" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="490" y="58" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">G2</text>
+<rect x="540" y="40" width="100" height="26" rx="0" fill="#eee7da" stroke="#2b2724" stroke-width="1.5"/>
+<text x="590" y="58" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">M</text>
+<text x="12" y="93" font-size="13" fill="#B07A2A" text-anchor="start" font-weight="bold">D–Cdk4/6</text>
+<rect x="130" y="80" width="200" height="17" rx="6" fill="#B07A2A" stroke="#B07A2A" stroke-width="1.5"/>
+<text x="12" y="117" font-size="13" fill="#5B7F3A" text-anchor="start" font-weight="bold">E–Cdk2</text>
+<rect x="245" y="104" width="85" height="17" rx="6" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1.5"/>
+<text x="12" y="141" font-size="13" fill="#2F5D7C" text-anchor="start" font-weight="bold">A–Cdk2/1</text>
+<rect x="300" y="128" width="260" height="17" rx="6" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="12" y="165" font-size="13" fill="#8C3B2E" text-anchor="start" font-weight="bold">B–Cdk1</text>
+<rect x="535" y="152" width="65" height="17" rx="6" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<text x="258" y="18" font-size="13" fill="#8C3B2E" text-anchor="middle">G1 checkpoint</text>
+<line x1="258" y1="23" x2="258" y2="32" stroke="#8C3B2E" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="258,38 261.6,30 254.4,30" fill="#8C3B2E"/>
+<text x="532" y="18" font-size="13" fill="#8C3B2E" text-anchor="middle">G2/M</text>
+<line x1="532" y1="23" x2="532" y2="32" stroke="#8C3B2E" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="532,38 535.6,30 528.4,30" fill="#8C3B2E"/>
+<text x="597" y="18" font-size="13" fill="#8C3B2E" text-anchor="middle">spindle</text>
+<line x1="597" y1="23" x2="597" y2="32" stroke="#8C3B2E" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="597,38 600.6,30 593.4,30" fill="#8C3B2E"/>
+<line x1="40" y1="455" x2="310" y2="455" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="40" y1="455" x2="40" y2="235" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="40" y1="455" x2="40" y2="459" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="40" y="474" font-size="13" fill="#2b2724" text-anchor="middle">0</text>
+<line x1="117.1" y1="455" x2="117.1" y2="459" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="117.1" y="474" font-size="13" fill="#2b2724" text-anchor="middle">40</text>
+<line x1="194.3" y1="455" x2="194.3" y2="459" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="194.3" y="474" font-size="13" fill="#2b2724" text-anchor="middle">80</text>
+<line x1="271.4" y1="455" x2="271.4" y2="459" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="271.4" y="474" font-size="13" fill="#2b2724" text-anchor="middle">120</text>
+<line x1="36" y1="455" x2="40" y2="455" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="32" y="459.5" font-size="13" fill="#2b2724" text-anchor="end">0</text>
+<line x1="36" y1="390.3" x2="40" y2="390.3" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="32" y="394.8" font-size="13" fill="#2b2724" text-anchor="end">1</text>
+<line x1="36" y1="325.6" x2="40" y2="325.6" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="32" y="330.1" font-size="13" fill="#2b2724" text-anchor="end">2</text>
+<line x1="36" y1="260.9" x2="40" y2="260.9" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="32" y="265.4" font-size="13" fill="#2b2724" text-anchor="end">3</text>
+<text x="175" y="206" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">Oscillation (model)</text>
+<path d="M40,454.9L45.8,435.7L51.6,416.7L57.4,398L63.1,379.6L68.9,361.4L74.7,343.6L80.5,326L86.3,308.9L92.1,292.5L97.9,288.5L103.6,382L109.4,395.4L115.2,388.2L121,374.7L126.8,358.8L132.6,341.9L138.4,324.8L144.1,307.8L149.9,291.5L155.7,293.1L161.5,384.2L167.3,395.3L173.1,387.5L178.9,373.8L184.6,357.8L190.4,340.9L196.2,323.7L202,306.8L207.8,290.6L213.6,298.8L219.4,386L225.1,395.1L230.9,386.8L236.7,372.9L242.5,356.8L248.3,339.9L254.1,322.7L259.9,305.8L265.6,289.7L271.4,305.2L277.2,387.7L283,394.9L288.8,386.1L294.6,372L300.4,355.8L306.1,338.8" fill="none" stroke="#2F5D7C" stroke-width="2" stroke-linejoin="round" stroke-dasharray="7 4"/>
+<path d="M40,455L47.7,451L55.5,446.8L63.2,442.6L70.9,438.4L78.7,433.9L86.4,428.4L92.8,420.6L95.1,412.7L95.9,404.8L96.3,396.8L96.5,388.7L96.7,380.7L96.8,372.6L97,364.4L97.2,355.8L97.4,347.9L97.6,339.9L99.3,347.8L99.7,355.8L100,364L100.3,372.2L100.6,380L100.8,388.1L101.1,396.4L101.3,404.7L101.5,413.2L101.7,421.6L102,429.5L102.5,437.5L107.5,445.2L115.2,444.1L122.9,440.9L130.7,437L138.4,432.4L146.1,426.3L151.3,418.5L152.9,410.6L153.6,402.6L153.9,394.7L154.1,386.6L154.2,378.2L154.4,370L154.6,361.8L154.7,353.6L154.9,345.6L155.3,337.8L156.7,345.8L157.1,353.9L157.4,361.9L157.7,369.8L158,378L158.3,385.9L158.5,394L158.7,402.1L158.9,410.6L159.1,418.7L159.4,426.5L159.8,434.4L160.9,442.1L168.7,445.2L176.4,442.8L184.1,439.1L191.9,434.9L199.6,429.8L207.1,422L209.9,414.3L210.8,406.5L211.3,398.3L211.5,390.1L211.7,381.5L211.9,373.4L212,365.2L212.2,357.4L212.4,349.2L212.6,341.1L214.4,349L214.7,356.8L215.1,364.6L215.4,372.8L215.6,380.8L215.9,388.9L216.1,397.4L216.3,405.7L216.5,414.2L216.8,422.4L217.1,430.5L217.7,438.4L225.4,445.3L233.1,443.1L240.9,439.5L248.6,435.4L256.3,430.4L264.1,422.8L267.3,415L268.3,407.1L268.7,399L269,391.1L269.2,382.7L269.3,374.8L269.5,366.5L269.7,358.6L269.8,350.1L270.1,342.1L271.9,350L272.3,358L272.6,366L272.9,373.8L273.2,381.8L273.4,390.1L273.6,397.9L273.9,406.3L274.1,414.7L274.3,422.8L274.6,430.8L275.2,438.6L282.9,445.3L290.7,443.1L298.4,439.5L306.1,435.3" fill="none" stroke="#8C3B2E" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="175" y="491" font-size="13" fill="#2b2724" text-anchor="middle">time (min)</text>
+<line x1="50" y1="232" x2="76" y2="232" stroke="#2F5D7C" stroke-width="2" stroke-linecap="round" stroke-dasharray="7 4"/>
+<text x="81" y="236" font-size="13" fill="#2F5D7C" text-anchor="start">total cyclin B–Cdk1</text>
+<line x1="222" y1="232" x2="246" y2="232" stroke="#8C3B2E" stroke-width="2.2" stroke-linecap="round"/>
+<text x="251" y="236" font-size="13" fill="#8C3B2E" text-anchor="start">active</text>
+<line x1="385" y1="455" x2="645" y2="455" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="385" y1="455" x2="385" y2="235" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="385" y1="455" x2="385" y2="459" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="385" y="474" font-size="13" fill="#2b2724" text-anchor="middle">0</text>
+<line x1="442.8" y1="455" x2="442.8" y2="459" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="442.8" y="474" font-size="13" fill="#2b2724" text-anchor="middle">1</text>
+<line x1="500.6" y1="455" x2="500.6" y2="459" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="500.6" y="474" font-size="13" fill="#2b2724" text-anchor="middle">2</text>
+<line x1="558.3" y1="455" x2="558.3" y2="459" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="558.3" y="474" font-size="13" fill="#2b2724" text-anchor="middle">3</text>
+<line x1="616.1" y1="455" x2="616.1" y2="459" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="616.1" y="474" font-size="13" fill="#2b2724" text-anchor="middle">4</text>
+<line x1="381" y1="455" x2="385" y2="455" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="377" y="459.5" font-size="13" fill="#2b2724" text-anchor="end">0</text>
+<line x1="381" y1="390.3" x2="385" y2="390.3" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="377" y="394.8" font-size="13" fill="#2b2724" text-anchor="end">1</text>
+<line x1="381" y1="325.6" x2="385" y2="325.6" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="377" y="330.1" font-size="13" fill="#2b2724" text-anchor="end">2</text>
+<line x1="381" y1="260.9" x2="385" y2="260.9" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="377" y="265.4" font-size="13" fill="#2b2724" text-anchor="end">3</text>
+<text x="515" y="206" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">Two thresholds</text>
+<text x="515" y="491" font-size="13" fill="#2b2724" text-anchor="middle">total cyclin B–Cdk1</text>
+<text x="352" y="345" font-size="13" fill="#8C3B2E" text-anchor="middle">active</text>
+<path d="M385,455L413.7,452.1L442.5,449.1L471.1,446.2L499.4,443.3L527.1,440.4L553.5,437.4L577.8,434.5L599.1,431.6L616.4,428.7L629,425.7L636.5,422.8L638.9,419.9" fill="none" stroke="#a39a8c" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M638.9,419.9L637.6,417.6L634,415.4L628.6,413.1L621.8,410.9L614.3,408.6L606.3,406.3L598.3,404.1L590.4,401.8L583,399.6L576,397.3L569.7,395.1L563.9,392.8L558.9,390.5L554.4,388.3L550.5,386L547.2,383.8L544.5,381.5L542.2,379.3L540.4,377L538.9,374.7L537.9,372.5L537.2,370.2L536.8,368L536.6,365.7" fill="none" stroke="#a39a8c" stroke-width="2" stroke-linejoin="round" stroke-dasharray="3 4"/>
+<path d="M536.6,365.7L537.3,360.3L539.1,354.8L541.9,349.4L545.3,343.9L549.3,338.5L553.8,333L558.6,327.6L563.8,322.1L569.2,316.7L574.7,311.2L580.5,305.8L586.4,300.4L592.4,294.9L598.5,289.5L604.7,284L611,278.6L617.3,273.1L623.7,267.7L630.2,262.2L636.6,256.8L643.1,251.3" fill="none" stroke="#a39a8c" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M385,455L401.5,451.9L417.9,448.9L434.3,445.8L450.5,442.7L466.3,439.6L481.3,436.6L495,433.5L506.8,430.4L516.2,427.3L522.9,424.3L526.8,421.2L528,418.1" fill="none" stroke="#2b2724" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M528,418.1L527.7,416.5L526.9,414.9L525.6,413.2L524,411.6L522.1,410L520.1,408.4L517.9,406.7L515.7,405.1L513.6,403.5L511.5,401.9L509.5,400.2L507.6,398.6L505.9,397L504.4,395.3L503,393.7L501.7,392.1L500.7,390.5L499.8,388.8L499,387.2L498.4,385.6L498,384L497.7,382.3L497.5,380.7L497.4,379.1" fill="none" stroke="#2b2724" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="3 4"/>
+<path d="M497.4,379.1L498.1,373.1L500.1,367.1L503,361.1L506.6,355.1L510.8,349.1L515.4,343.1L520.4,337.1L525.6,331.1L531,325.1L536.6,319.1L542.3,313L548.1,307L554.1,301L560.1,295L566.1,289L572.2,283L578.4,277L584.5,271L590.8,265L597,259L603.3,253L609.5,247L615.8,241L622.1,235" fill="none" stroke="#2b2724" stroke-width="2.4" stroke-linejoin="round"/>
+<line x1="528" y1="414.1" x2="528" y2="338.4" stroke="#8C3B2E" stroke-width="2" stroke-linecap="round"/>
+<polygon points="528,332.4 524.4,340.4 531.6,340.4" fill="#8C3B2E"/>
+<line x1="497.4" y1="383.1" x2="497.4" y2="422.9" stroke="#2F5D7C" stroke-width="2" stroke-linecap="round"/>
+<polygon points="497.4,428.9 501,420.9 493.8,420.9" fill="#2F5D7C"/>
+<text x="522" y="376.1" font-size="13" fill="#8C3B2E" text-anchor="end">on</text>
+<text x="490.4" y="403.2" font-size="13" fill="#2F5D7C" text-anchor="end">off</text>
+<text x="645" y="370.9" font-size="13" fill="#6f675c" text-anchor="end">Cdc25 halved</text>
+</svg>

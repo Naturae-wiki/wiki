@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" width="760" height="440" font-family="sans-serif">
+<path d="M290 200 L350 200" fill="none" stroke="#2b2724" stroke-width="3"/>
+<path d="M680 104 L700 104 L700 132 L684 132" fill="none" stroke="#2F5D7C" stroke-width="1.5"/>
+<path d="M680 76 L740 76 L740 328 L684 328" fill="none" stroke="#8C3B2E" stroke-width="1.5" stroke-dasharray="5 3"/>
+<path d="M680 160 L726 160 L726 328 L684 328" fill="none" stroke="#8C3B2E" stroke-width="1.5" stroke-dasharray="5 3"/>
+<path d="M680 188 L712 188 L712 328 L684 328" fill="none" stroke="#8C3B2E" stroke-width="1.5" stroke-dasharray="5 3"/>
+<rect x="20" y="34" width="250" height="28" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="20" y="62" width="250" height="28" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="20" y="90" width="250" height="28" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="20" y="214" width="250" height="28" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="20" y="242" width="250" height="28" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="20" y="270" width="250" height="28" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="20" y="314" width="250" height="28" fill="#dfe8d5" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M350 200 L341.7 196.5 L341.7 203.5 Z" fill="#2b2724"/>
+<rect x="450" y="34" width="230" height="28" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="450" y="62" width="230" height="28" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="450" y="90" width="230" height="28" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="450" y="118" width="230" height="28" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="450" y="146" width="230" height="28" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="450" y="174" width="230" height="28" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="450" y="314" width="230" height="28" fill="#dfe8d5" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M684 132 L692.3 135.5 L692.3 128.5 Z" fill="#2F5D7C"/>
+<path d="M684 328 L692.3 331.5 L692.3 324.5 Z" fill="#8C3B2E"/>
+<path d="M684 328 L692.3 331.5 L692.3 324.5 Z" fill="#8C3B2E"/>
+<path d="M684 328 L692.3 331.5 L692.3 324.5 Z" fill="#8C3B2E"/>
+<text x="20" y="24.9" font-size="14" fill="#2b2724" font-weight="bold">main.o</text>
+<text x="260" y="24.2" font-size="12" fill="#8C3B2E" text-anchor="end">gap</text>
+<text x="30" y="52.5" font-size="13" fill="#2b2724">0: main</text>
+<text x="260" y="52.5" font-size="13" fill="#8C3B2E" text-anchor="end" font-family="monospace" xml:space="preserve"></text>
+<text x="30" y="80.5" font-size="13" fill="#2b2724">counter = 5</text>
+<text x="260" y="80.5" font-size="13" fill="#8C3B2E" text-anchor="end" font-family="monospace" xml:space="preserve">00 00 00 00</text>
+<text x="30" y="108.5" font-size="13" fill="#2b2724">call add</text>
+<text x="260" y="108.5" font-size="13" fill="#8C3B2E" text-anchor="end" font-family="monospace" xml:space="preserve">00 00 00 00</text>
+<text x="20" y="138.6" font-size="13" fill="#2b2724" font-style="italic">needs: counter, add</text>
+<text x="20" y="204.9" font-size="14" fill="#2b2724" font-weight="bold">util.o</text>
+<text x="30" y="232.6" font-size="13" fill="#2b2724">0: add</text>
+<text x="260" y="232.6" font-size="13" fill="#8C3B2E" text-anchor="end" font-family="monospace" xml:space="preserve"></text>
+<text x="30" y="260.6" font-size="13" fill="#2b2724">load counter</text>
+<text x="260" y="260.6" font-size="13" fill="#8C3B2E" text-anchor="end" font-family="monospace" xml:space="preserve">00 00 00 00</text>
+<text x="30" y="288.6" font-size="13" fill="#2b2724">store counter</text>
+<text x="260" y="288.6" font-size="13" fill="#8C3B2E" text-anchor="end" font-family="monospace" xml:space="preserve">00 00 00 00</text>
+<text x="30" y="332.6" font-size="13" fill="#2b2724">0: counter = 1</text>
+<text x="260" y="332.6" font-size="13" fill="#8C3B2E" text-anchor="end" font-family="monospace" xml:space="preserve"></text>
+<text x="20" y="362.6" font-size="13" fill="#2b2724" font-style="italic">defines: add, counter</text>
+<text x="320" y="184.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">link</text>
+<text x="450" y="24.9" font-size="14" fill="#2b2724" font-weight="bold">executable</text>
+<text x="460" y="52.5" font-size="13" fill="#2b2724">main</text>
+<text x="670" y="52.5" font-size="13" fill="#8C3B2E" text-anchor="end" font-family="monospace" xml:space="preserve"></text>
+<text x="460" y="80.5" font-size="13" fill="#2b2724">counter = 5</text>
+<text x="670" y="80.5" font-size="13" fill="#8C3B2E" text-anchor="end" font-family="monospace" xml:space="preserve">0x2ff2</text>
+<text x="460" y="108.5" font-size="13" fill="#2b2724">call add</text>
+<text x="670" y="108.5" font-size="13" fill="#8C3B2E" text-anchor="end" font-family="monospace" xml:space="preserve">0x5</text>
+<text x="460" y="136.6" font-size="13" fill="#2b2724">add</text>
+<text x="670" y="136.6" font-size="13" fill="#8C3B2E" text-anchor="end" font-family="monospace" xml:space="preserve"></text>
+<text x="460" y="164.6" font-size="13" fill="#2b2724">load counter</text>
+<text x="670" y="164.6" font-size="13" fill="#8C3B2E" text-anchor="end" font-family="monospace" xml:space="preserve">0x2fdb</text>
+<text x="460" y="192.6" font-size="13" fill="#2b2724">store counter</text>
+<text x="670" y="192.6" font-size="13" fill="#8C3B2E" text-anchor="end" font-family="monospace" xml:space="preserve">0x2fd5</text>
+<text x="460" y="332.6" font-size="13" fill="#2b2724">counter = 1</text>
+<text x="670" y="332.6" font-size="13" fill="#8C3B2E" text-anchor="end" font-family="monospace" xml:space="preserve"></text>
+<text x="442" y="52.5" font-size="13" fill="#2b2724" text-anchor="end" font-family="monospace" xml:space="preserve">0x401000</text>
+<text x="442" y="136.6" font-size="13" fill="#2b2724" text-anchor="end" font-family="monospace" xml:space="preserve">0x40101d</text>
+<text x="442" y="332.6" font-size="13" fill="#2b2724" text-anchor="end" font-family="monospace" xml:space="preserve">0x404000</text>
+<text x="565" y="262.6" font-size="13" fill="#2b2724" text-anchor="middle" font-style="italic">unused addresses</text>
+<text x="20" y="404.6" font-size="13" fill="#2b2724">Solid arrow: distance within the code. Dashed arrows: distance from code to data.</text>
+</svg>

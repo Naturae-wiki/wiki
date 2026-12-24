@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 310" width="660" height="310" font-family="sans-serif">
+<path d="M515 88 L525 88 L525 160 L515 160" fill="none" stroke="#8C3B2E" stroke-width="1.5"/>
+<rect x="100" y="48" width="50" height="32" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="190" y="48" width="36" height="32" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="100" y="88" width="50" height="32" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="190" y="88" width="36" height="32" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="226" y="88" width="36" height="32" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="262" y="88" width="36" height="32" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="100" y="128" width="50" height="32" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="190" y="128" width="36" height="32" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="226" y="128" width="36" height="32" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="262" y="128" width="36" height="32" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="298" y="128" width="36" height="32" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="334" y="128" width="36" height="32" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="100" y="168" width="50" height="32" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="190" y="168" width="36" height="32" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="226" y="168" width="36" height="32" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="262" y="168" width="36" height="32" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="298" y="168" width="36" height="32" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="334" y="168" width="36" height="32" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="370" y="168" width="36" height="32" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="100" y="208" width="50" height="32" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="190" y="208" width="36" height="32" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="226" y="208" width="36" height="32" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="100" y="248" width="50" height="32" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="190" y="248" width="36" height="32" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="226" y="248" width="36" height="32" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="262" y="248" width="36" height="32" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="298" y="248" width="36" height="32" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<text x="50" y="29.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">row j</text>
+<text x="125" y="29.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">A[j]</text>
+<text x="298" y="29.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">suffix from A[j]</text>
+<text x="455" y="29.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">shared, L[j]</text>
+<text x="50" y="68.9" font-size="14" fill="#2b2724" text-anchor="middle">0</text>
+<text x="125" y="68.9" font-size="14" fill="#2b2724" text-anchor="middle">5</text>
+<text x="208" y="69.6" font-size="16" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">a</text>
+<text x="455" y="68.9" font-size="14" fill="#2b2724" text-anchor="middle">–</text>
+<text x="50" y="108.9" font-size="14" fill="#2b2724" text-anchor="middle">1</text>
+<text x="125" y="108.9" font-size="14" fill="#2b2724" text-anchor="middle">3</text>
+<text x="208" y="109.6" font-size="16" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">a</text>
+<text x="244" y="109.6" font-size="16" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">n</text>
+<text x="280" y="109.6" font-size="16" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">a</text>
+<text x="455" y="108.9" font-size="14" fill="#2b2724" text-anchor="middle">1</text>
+<text x="50" y="148.9" font-size="14" fill="#2b2724" text-anchor="middle">2</text>
+<text x="125" y="148.9" font-size="14" fill="#2b2724" text-anchor="middle">1</text>
+<text x="208" y="149.6" font-size="16" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">a</text>
+<text x="244" y="149.6" font-size="16" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">n</text>
+<text x="280" y="149.6" font-size="16" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">a</text>
+<text x="316" y="149.6" font-size="16" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">n</text>
+<text x="352" y="149.6" font-size="16" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">a</text>
+<text x="455" y="148.9" font-size="14" fill="#2b2724" text-anchor="middle">3</text>
+<text x="50" y="188.9" font-size="14" fill="#2b2724" text-anchor="middle">3</text>
+<text x="125" y="188.9" font-size="14" fill="#2b2724" text-anchor="middle">0</text>
+<text x="208" y="189.6" font-size="16" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">b</text>
+<text x="244" y="189.6" font-size="16" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">a</text>
+<text x="280" y="189.6" font-size="16" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">n</text>
+<text x="316" y="189.6" font-size="16" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">a</text>
+<text x="352" y="189.6" font-size="16" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">n</text>
+<text x="388" y="189.6" font-size="16" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">a</text>
+<text x="455" y="188.9" font-size="14" fill="#2b2724" text-anchor="middle">0</text>
+<text x="50" y="228.9" font-size="14" fill="#2b2724" text-anchor="middle">4</text>
+<text x="125" y="228.9" font-size="14" fill="#2b2724" text-anchor="middle">4</text>
+<text x="208" y="229.6" font-size="16" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">n</text>
+<text x="244" y="229.6" font-size="16" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">a</text>
+<text x="455" y="228.9" font-size="14" fill="#2b2724" text-anchor="middle">0</text>
+<text x="50" y="268.9" font-size="14" fill="#2b2724" text-anchor="middle">5</text>
+<text x="125" y="268.9" font-size="14" fill="#2b2724" text-anchor="middle">2</text>
+<text x="208" y="269.6" font-size="16" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">n</text>
+<text x="244" y="269.6" font-size="16" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">a</text>
+<text x="280" y="269.6" font-size="16" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">n</text>
+<text x="316" y="269.6" font-size="16" fill="#2b2724" text-anchor="middle" font-family="monospace" xml:space="preserve">a</text>
+<text x="455" y="268.9" font-size="14" fill="#2b2724" text-anchor="middle">2</text>
+<text x="535" y="119.5" font-size="13" fill="#8C3B2E">rows beginning</text>
+<text x="535" y="137.6" font-size="13" fill="#8C3B2E">with ana</text>
+</svg>

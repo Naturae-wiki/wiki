@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="380" viewBox="0 0 660 380" font-family="Helvetica, Arial, sans-serif">
+<text x="175" y="24" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">Production and loss, no signal</text>
+<line x1="55" y1="310" x2="306" y2="310" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="312,310 304,306.4 304,313.6" fill="#2b2724"/>
+<line x1="55" y1="310" x2="55" y2="51" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="55,45 51.4,53 58.6,53" fill="#2b2724"/>
+<path d="M55,310L58.1,309.8L61.1,309L64.2,307.9L67.2,306.2L70.3,304.2L73.4,301.7L76.4,298.8L79.5,295.6L82.6,292L85.6,288.2L88.7,284.1L91.8,279.8L94.8,275.3L97.9,270.6L100.9,265.9L104,261L107.1,256.1L110.1,251.1L113.2,246.1L116.2,241.2L119.3,236.2L122.4,231.4L125.4,226.5L128.5,221.8L131.6,217.1L134.6,212.6L137.7,208.1L140.8,203.8L143.8,199.5L146.9,195.4L149.9,191.4L153,187.5L156.1,183.7L159.1,180.1L162.2,176.6L165.2,173.1L168.3,169.8L171.4,166.7L174.4,163.6L177.5,160.6L180.6,157.7L183.6,155L186.7,152.3L189.8,149.8L192.8,147.3L195.9,144.9L198.9,142.6L202,140.4L205.1,138.2L208.1,136.2L211.2,134.2L214.2,132.3L217.3,130.5L220.4,128.7L223.4,127L226.5,125.3L229.6,123.7L232.6,122.2L235.7,120.7L238.8,119.3L241.8,117.9L244.9,116.5L247.9,115.2L251,114L254.1,112.8L257.1,111.6L260.2,110.5L263.2,109.4L266.3,108.4L269.4,107.3L272.4,106.4L275.5,105.4L278.6,104.5L281.6,103.6L284.7,102.7L287.8,101.9L290.8,101.1L293.9,100.3L296.9,99.5L300,98.8" fill="none" stroke="#2F5D7C" stroke-width="2.4" stroke-linejoin="round"/>
+<line x1="55" y1="310" x2="300" y2="65" stroke="#8C3B2E" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 4"/>
+<circle cx="55" cy="310" r="5.5" fill="#2b2724" stroke="#2b2724" stroke-width="1.8"/>
+<circle cx="104" cy="261" r="5.5" fill="#ffffff" stroke="#2b2724" stroke-width="1.8"/>
+<circle cx="251" cy="114" r="5.5" fill="#2b2724" stroke="#2b2724" stroke-width="1.8"/>
+<text x="55" y="330" font-size="13" fill="#2b2724" text-anchor="middle">0</text>
+<text x="104" y="330" font-size="13" fill="#2b2724" text-anchor="middle">0.5</text>
+<text x="153" y="330" font-size="13" fill="#2b2724" text-anchor="middle">1</text>
+<text x="251" y="330" font-size="13" fill="#2b2724" text-anchor="middle">2</text>
+<text x="180" y="352" font-size="13" fill="#2b2724" text-anchor="middle">protein concentration x</text>
+<text x="63" y="52" font-size="13" fill="#2b2724" text-anchor="start">rate</text>
+<text x="202" y="182.6" font-size="13" fill="#8C3B2E" text-anchor="start">loss</text>
+<text x="160.8" y="163" font-size="13" fill="#2F5D7C" text-anchor="end">production</text>
+<text x="64.8" y="226.7" font-size="13" fill="#2b2724" text-anchor="start">threshold</text>
+<line x1="96.2" y1="231.6" x2="102" y2="253.2" stroke="#2b2724" stroke-width="1" stroke-linecap="round"/>
+<text x="81.5" y="304.1" font-size="13" fill="#2b2724" text-anchor="start">off</text>
+<text x="253" y="137.5" font-size="13" fill="#2b2724" text-anchor="start">on</text>
+<text x="510" y="24" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">Short and long signal</text>
+<line x1="385" y1="310" x2="639" y2="310" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="645,310 637,306.4 637,313.6" fill="#2b2724"/>
+<line x1="385" y1="310" x2="385" y2="51" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="385,45 381.4,53 388.6,53" fill="#2b2724"/>
+<line x1="385" y1="261" x2="635" y2="261" stroke="#2b2724" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 4"/>
+<text x="632" y="255" font-size="13" fill="#2b2724" text-anchor="end">threshold</text>
+<path d="M385,310L388.5,304.6L392,300L395.5,295.8L399,291.8L402.5,288L406,284.1L409.5,280.2L413,276L416.5,271.4L420,266.4L423.5,267.1L427,267.8L430.5,268.7L434,269.6L437.5,270.6L441,271.7L444.5,272.9L448,274.3L451.5,275.7L455,277.3L458.5,279L462,280.8L465.5,282.7L469,284.6L472.5,286.6L476,288.7L479.5,290.7L483,292.7L486.5,294.7L490,296.5L493.5,298.2L497,299.8L500.5,301.3L504,302.5L507.5,303.7L511,304.7L514.5,305.5L518,306.3L521.5,306.9L525,307.4L528.5,307.9L532,308.2L535.5,308.5L539,308.8L542.5,309L546,309.2L549.5,309.3L553,309.4L556.5,309.5L560,309.6L563.5,309.7L567,309.8L570.5,309.8L574,309.8L577.5,309.9L581,309.9L584.5,309.9L588,309.9L591.5,309.9L595,309.9L598.5,310L602,310L605.5,310L609,310L612.5,310L616,310L619.5,310L623,310L626.5,310L630,310" fill="none" stroke="#B07A2A" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<path d="M385,310L388.5,304.6L392,300L395.5,295.8L399,291.8L402.5,288L406,284.1L409.5,280.2L413,276L416.5,271.4L420,266.4L423.5,260.9L427,254.6L430.5,247.5L434,239.5L437.5,230.5L441,220.7L444.5,210.1L448,199L451.5,187.8L455,176.6L458.5,171.5L462,166.7L465.5,162.1L469,157.8L472.5,153.7L476,149.9L479.5,146.5L483,143.3L486.5,140.3L490,137.6L493.5,135.2L497,133L500.5,131L504,129.2L507.5,127.6L511,126.1L514.5,124.8L518,123.6L521.5,122.6L525,121.6L528.5,120.8L532,120L535.5,119.4L539,118.8L542.5,118.2L546,117.8L549.5,117.3L553,117L556.5,116.6L560,116.3L563.5,116.1L567,115.8L570.5,115.6L574,115.5L577.5,115.3L581,115.1L584.5,115L588,114.9L591.5,114.8L595,114.7L598.5,114.6L602,114.6L605.5,114.5L609,114.4L612.5,114.4L616,114.3L619.5,114.3L623,114.3L626.5,114.2L630,114.2" fill="none" stroke="#2F5D7C" stroke-width="2.4" stroke-linejoin="round"/>
+<text x="476" y="167.9" font-size="13" fill="#2F5D7C" text-anchor="start">long signal: stays on</text>
+<text x="502.2" y="284.5" font-size="13" fill="#B07A2A" text-anchor="start">short signal: back to off</text>
+<line x1="385" y1="84.6" x2="420" y2="84.6" stroke="#B07A2A" stroke-width="5" stroke-linecap="round"/>
+<line x1="385" y1="72.8" x2="455" y2="72.8" stroke="#2F5D7C" stroke-width="5" stroke-linecap="round"/>
+<text x="463" y="82.6" font-size="13" fill="#2b2724" text-anchor="start">signal present</text>
+<text x="376" y="314" font-size="13" fill="#2b2724" text-anchor="end">0</text>
+<text x="376" y="216" font-size="13" fill="#2b2724" text-anchor="end">1</text>
+<text x="376" y="118" font-size="13" fill="#2b2724" text-anchor="end">2</text>
+<text x="385" y="330" font-size="13" fill="#2b2724" text-anchor="middle">0</text>
+<text x="420" y="330" font-size="13" fill="#2b2724" text-anchor="middle">2</text>
+<text x="455" y="330" font-size="13" fill="#2b2724" text-anchor="middle">4</text>
+<text x="525" y="330" font-size="13" fill="#2b2724" text-anchor="middle">8</text>
+<text x="595" y="330" font-size="13" fill="#2b2724" text-anchor="middle">12</text>
+<text x="505" y="352" font-size="13" fill="#2b2724" text-anchor="middle">time (in protein lifetimes)</text>
+<text x="393" y="60" font-size="13" fill="#2b2724" text-anchor="start">x</text>
+</svg>
