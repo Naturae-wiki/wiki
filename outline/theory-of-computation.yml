@@ -1,0 +1,88 @@
+area: theory-of-computation
+title: "Theory of computation"
+sections:
+  - id: theory-of-computation/automata-and-languages
+    title: "Automata and languages"
+    pages:
+      - id: theory-of-computation/automata-and-languages/formal-languages
+        title: "Formal languages"
+        summary: "Alphabets, strings and sets of strings, the objects that machines recognise and grammars generate."
+        prerequisites: [discrete-mathematics/logic-and-proof/sets-relations-and-functions]
+      - id: theory-of-computation/automata-and-languages/finite-automata
+        title: "Finite automata"
+        summary: "Machines with a fixed number of states that read a string once, deterministic or not, and why both kinds are equally strong."
+        prerequisites: [theory-of-computation/automata-and-languages/formal-languages]
+      - id: theory-of-computation/automata-and-languages/regular-expressions
+        title: "Regular expressions"
+        summary: "Patterns built from union, concatenation and repetition, which describe exactly the languages of finite automata."
+        prerequisites: [theory-of-computation/automata-and-languages/finite-automata]
+      - id: theory-of-computation/automata-and-languages/pumping-lemma
+        title: "Pumping lemma for regular languages"
+        summary: "A repetition property of every regular language, used to prove that some languages are not regular."
+        prerequisites: [theory-of-computation/automata-and-languages/finite-automata, discrete-mathematics/logic-and-proof/methods-of-proof]
+      - id: theory-of-computation/automata-and-languages/context-free-grammars
+        title: "Context-free grammars"
+        summary: "Rewriting rules that generate nested structure, with parse trees and ambiguity."
+        prerequisites: [theory-of-computation/automata-and-languages/formal-languages, discrete-mathematics/graph-theory/trees]
+      - id: theory-of-computation/automata-and-languages/pushdown-automata
+        title: "Pushdown automata"
+        summary: "Finite automata with a stack, which recognise exactly the context-free languages."
+        prerequisites: [theory-of-computation/automata-and-languages/context-free-grammars, theory-of-computation/automata-and-languages/finite-automata, algorithms-and-data-structures/data-structures/stacks-and-queues]
+      - id: theory-of-computation/automata-and-languages/chomsky-hierarchy
+        title: "Chomsky hierarchy"
+        summary: "Four nested classes of grammars and the machines that match them, from regular to recursively enumerable."
+        prerequisites: [theory-of-computation/automata-and-languages/pushdown-automata, theory-of-computation/computability/turing-machines]
+  - id: theory-of-computation/computability
+    title: "Computability"
+    pages:
+      - id: theory-of-computation/computability/turing-machines
+        title: "Turing machines"
+        summary: "A finite control with an unbounded tape, the standard mathematical model of what can be computed."
+        prerequisites: [theory-of-computation/automata-and-languages/finite-automata]
+      - id: theory-of-computation/computability/church-turing-thesis
+        title: "Church-Turing thesis"
+        summary: "The claim that every effective procedure can be carried out by a Turing machine, and the evidence for it."
+        prerequisites: [theory-of-computation/computability/turing-machines]
+      - id: theory-of-computation/computability/universal-turing-machine
+        title: "Universal Turing machine"
+        summary: "One machine that simulates any other from its description, the idea behind the stored program computer."
+        prerequisites: [theory-of-computation/computability/turing-machines]
+      - id: theory-of-computation/computability/halting-problem
+        title: "Halting problem"
+        summary: "No program can decide, for every program and input, whether it stops, proved by self-reference."
+        prerequisites: [theory-of-computation/computability/universal-turing-machine, discrete-mathematics/logic-and-proof/cardinality-and-countability]
+      - id: theory-of-computation/computability/reductions-and-undecidability
+        title: "Reductions and undecidability"
+        summary: "Transferring impossibility from one problem to another, up to Rice's theorem on properties of programs."
+        prerequisites: [theory-of-computation/computability/halting-problem]
+      - id: theory-of-computation/computability/lambda-calculus
+        title: "Lambda calculus"
+        summary: "Computation as function application and substitution, equal in power to Turing machines."
+        prerequisites: [theory-of-computation/computability/church-turing-thesis]
+  - id: theory-of-computation/computational-complexity
+    title: "Computational complexity"
+    pages:
+      - id: theory-of-computation/computational-complexity/time-and-space-complexity
+        title: "Time and space complexity"
+        summary: "Classes of problems by the time and memory a Turing machine needs, and the hierarchy theorems that separate them."
+        prerequisites: [theory-of-computation/computability/turing-machines, algorithms-and-data-structures/foundations/asymptotic-notation]
+      - id: theory-of-computation/computational-complexity/p-and-np
+        title: "P and NP"
+        summary: "Problems that can be solved in polynomial time, problems whose solutions can be checked in polynomial time, and the open question between them."
+        prerequisites: [theory-of-computation/computational-complexity/time-and-space-complexity]
+      - id: theory-of-computation/computational-complexity/np-completeness
+        title: "NP-completeness"
+        summary: "The hardest problems in NP, the Cook-Levin theorem and polynomial reductions between problems."
+        prerequisites: [theory-of-computation/computational-complexity/p-and-np, discrete-mathematics/logic-and-proof/propositional-logic, theory-of-computation/computability/reductions-and-undecidability]
+      - id: theory-of-computation/computational-complexity/satisfiability-problem
+        title: "Satisfiability problem"
+        summary: "Deciding whether a logical formula can be made true, the first NP-complete problem, and how solvers attack it."
+        prerequisites: [theory-of-computation/computational-complexity/np-completeness, algorithms-and-data-structures/design-techniques/backtracking-and-branch-and-bound]
+      - id: theory-of-computation/computational-complexity/polynomial-space
+        title: "Polynomial space"
+        summary: "Problems solvable with polynomial memory, quantified formulas and games, and Savitch's theorem."
+        prerequisites: [theory-of-computation/computational-complexity/np-completeness]
+      - id: theory-of-computation/computational-complexity/randomised-and-quantum-complexity-classes
+        title: "Randomised and quantum complexity classes"
+        summary: "What polynomial time gains from coin tosses and from qubits: the classes BPP and BQP and their known relations to P and NP."
+        prerequisites: [theory-of-computation/computational-complexity/p-and-np, algorithms-and-data-structures/design-techniques/randomised-algorithms, quantum-mechanics/quantum-information-and-computation/quantum-circuits]

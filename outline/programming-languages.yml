@@ -1,0 +1,61 @@
+area: programming-languages
+title: "Programming languages"
+sections:
+  - id: programming-languages/language-concepts
+    title: "Language concepts"
+    pages:
+      - id: programming-languages/language-concepts/programming-paradigms
+        title: "Programming paradigms"
+        summary: "Imperative, object-oriented, functional and logic programming, seen as ways of organising state and computation."
+        prerequisites: [algorithms-and-data-structures/foundations/algorithms]
+      - id: programming-languages/language-concepts/scope-and-binding
+        title: "Scope and binding"
+        summary: "Which declaration a name refers to, static and dynamic scope, and closures that remember their environment."
+        prerequisites: [programming-languages/language-concepts/programming-paradigms, algorithms-and-data-structures/foundations/recursion]
+      - id: programming-languages/language-concepts/parameter-passing-and-evaluation-strategies
+        title: "Parameter passing and evaluation strategies"
+        summary: "What a call hands to a function, by value, by reference or by sharing, and eager and lazy evaluation."
+        prerequisites: [programming-languages/language-concepts/scope-and-binding]
+      - id: programming-languages/language-concepts/type-systems
+        title: "Type systems"
+        summary: "Rules that classify values and rule out some errors before a program runs, static or dynamic."
+        prerequisites: [programming-languages/language-concepts/programming-paradigms]
+      - id: programming-languages/language-concepts/polymorphism
+        title: "Polymorphism"
+        summary: "One piece of code for many types: overloading, generics and subtyping with dynamic dispatch."
+        prerequisites: [programming-languages/language-concepts/type-systems]
+      - id: programming-languages/language-concepts/type-inference
+        title: "Type inference"
+        summary: "Working out types without annotations, by collecting equations and unifying them."
+        prerequisites: [programming-languages/language-concepts/polymorphism, theory-of-computation/computability/lambda-calculus]
+      - id: programming-languages/language-concepts/garbage-collection
+        title: "Garbage collection"
+        summary: "Reclaiming memory that a program can no longer reach, by reference counting or by tracing."
+        prerequisites: [operating-systems/memory-and-storage/memory-allocation, algorithms-and-data-structures/graph-algorithms/depth-first-search]
+  - id: programming-languages/compilers
+    title: "Compilers"
+    pages:
+      - id: programming-languages/compilers/compilers-and-interpreters
+        title: "Compilers and interpreters"
+        summary: "Translating a program before running it or executing it directly, and the stages of a compiler."
+        prerequisites: [programming-languages/language-concepts/programming-paradigms, computer-architecture/processors/instruction-sets-and-assembly-language]
+      - id: programming-languages/compilers/lexical-analysis
+        title: "Lexical analysis"
+        summary: "Cutting source text into tokens with regular expressions and finite automata."
+        prerequisites: [programming-languages/compilers/compilers-and-interpreters, theory-of-computation/automata-and-languages/regular-expressions]
+      - id: programming-languages/compilers/parsing
+        title: "Parsing"
+        summary: "Recovering the structure of a program from its tokens, with recursive descent and bottom-up methods."
+        prerequisites: [programming-languages/compilers/lexical-analysis, theory-of-computation/automata-and-languages/context-free-grammars]
+      - id: programming-languages/compilers/code-optimisation
+        title: "Code optimisation"
+        summary: "Transforming a program into a faster one that behaves the same, using intermediate code and data-flow analysis."
+        prerequisites: [programming-languages/compilers/parsing]
+      - id: programming-languages/compilers/register-allocation
+        title: "Register allocation"
+        summary: "Fitting many variables into few registers by colouring an interference graph."
+        prerequisites: [programming-languages/compilers/code-optimisation, discrete-mathematics/graph-theory/graph-colouring]
+      - id: programming-languages/compilers/operational-semantics-and-program-verification
+        title: "Operational semantics and Hoare logic"
+        summary: "Defining exactly what a program does with inference rules, and proving properties of it."
+        prerequisites: [algorithms-and-data-structures/foundations/loop-invariants-and-correctness, discrete-mathematics/logic-and-proof/predicate-logic, programming-languages/language-concepts/programming-paradigms]
