@@ -112,7 +112,7 @@ $$
 P_\text{loss} = I^2 R = \frac{P^2 R}{V^2}, \qquad \frac{P_\text{loss}}{P} = \frac{P R}{V^2}.
 $$
 
-The loss falls with the square of the voltage. For $P = 1000\unit{MW}$ and $R = 5\unit{\Omega}$, the fraction lost is $10^9 \times 5/(345\times10^3)^2 = 4.2\,\%$ at $345\unit{kV}$ and $0.85\,\%$ at $765\unit{kV}$, a factor $(765/345)^2 = 4.9$ smaller; these are the sizes of the losses quoted for real lines about $160\unit{km}$ long. Transformers make such voltages practical, and whole grids lose only about $5\,\%$ between power station and customer.
+The loss falls with the square of the voltage. For $P = 1000\unit{MW}$ and $R = 5\unit{\Omega}$, the fraction lost is $10^9 \times 5/(345\times10^3)^2 = 4.2\,\%$ at $345\unit{kV}$ and $0.85\,\%$ at $765\unit{kV}$, a factor $(765/345)^2 = 4.9$ smaller; these are the sizes of the losses quoted for real lines about $160\unit{km}$ long. Transformers make such voltages practical, and a whole national grid can lose as little as about $5\,\%$ between power station and customer, the figure for the United States.
 
 ## Common mistakes
 
