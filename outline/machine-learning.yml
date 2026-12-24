@@ -1,0 +1,115 @@
+area: machine-learning
+title: "Machine learning"
+sections:
+  - id: machine-learning/learning-foundations
+    title: "Learning foundations"
+    pages:
+      - id: machine-learning/learning-foundations/supervised-learning
+        title: "Supervised learning"
+        summary: "Learning a rule from labelled examples by minimising a loss, for regression and classification."
+        prerequisites: [probability-and-statistics/probability/random-variables]
+      - id: machine-learning/learning-foundations/overfitting-and-regularisation
+        title: "Overfitting and regularisation"
+        summary: "Why a model can fit its data and still predict badly, the bias and variance trade-off and penalties that help."
+        prerequisites: [machine-learning/classical-models/linear-regression]
+      - id: machine-learning/learning-foundations/model-evaluation-and-cross-validation
+        title: "Model evaluation and cross-validation"
+        summary: "Measuring performance on unseen data, with held-out sets, cross-validation, precision, recall and ROC curves."
+        prerequisites: [machine-learning/learning-foundations/supervised-learning]
+      - id: machine-learning/learning-foundations/gradient-descent
+        title: "Gradient descent"
+        summary: "Minimising a function by small steps downhill, the choice of the step, and the stochastic version used for large data."
+        prerequisites: [machine-learning/learning-foundations/supervised-learning, geometry/vector-and-tensor-calculus/gradient]
+  - id: machine-learning/classical-models
+    title: "Classical models"
+    pages:
+      - id: machine-learning/classical-models/linear-regression
+        title: "Linear regression"
+        summary: "Fitting a linear relation by least squares, from the normal equations to their geometry."
+        prerequisites: [machine-learning/learning-foundations/supervised-learning, algebra/linear-algebra/linear-operators, algebra/linear-algebra/inner-product]
+      - id: machine-learning/classical-models/logistic-regression
+        title: "Logistic regression"
+        summary: "Predicting the probability of a class with a linear model passed through a sigmoid."
+        prerequisites: [machine-learning/classical-models/linear-regression, machine-learning/learning-foundations/gradient-descent]
+      - id: machine-learning/classical-models/k-nearest-neighbours
+        title: "k-nearest neighbours"
+        summary: "Predicting from the closest known examples, and why this fails in many dimensions."
+        prerequisites: [machine-learning/learning-foundations/supervised-learning]
+      - id: machine-learning/classical-models/naive-bayes-classifier
+        title: "Naive Bayes classifier"
+        summary: "Classifying with Bayes' theorem and the assumption that features are independent within a class."
+        prerequisites: [machine-learning/learning-foundations/supervised-learning, probability-and-statistics/probability/probability-axioms]
+      - id: machine-learning/classical-models/decision-trees-and-random-forests
+        title: "Decision trees and random forests"
+        summary: "Splitting data by simple questions chosen to reduce impurity, and averaging many trees."
+        prerequisites: [machine-learning/learning-foundations/supervised-learning, information-theory/information-and-entropy/shannon-entropy, discrete-mathematics/graph-theory/trees]
+      - id: machine-learning/classical-models/support-vector-machines
+        title: "Support vector machines"
+        summary: "The separating line with the widest margin, and kernels that make it curved."
+        prerequisites: [machine-learning/classical-models/linear-regression, analysis/variational-and-asymptotic-methods/lagrange-multipliers]
+      - id: machine-learning/classical-models/k-means-clustering
+        title: "k-means clustering"
+        summary: "Grouping unlabelled points around centres by alternating assignment and averaging."
+        prerequisites: [machine-learning/learning-foundations/supervised-learning]
+      - id: machine-learning/classical-models/principal-component-analysis
+        title: "Principal component analysis"
+        summary: "The directions along which data vary most, from the eigenvectors of the covariance matrix."
+        prerequisites: [machine-learning/learning-foundations/supervised-learning, algebra/linear-algebra/spectral-theorem]
+  - id: machine-learning/neural-networks
+    title: "Neural networks"
+    pages:
+      - id: machine-learning/neural-networks/perceptron
+        title: "Perceptron"
+        summary: "A single artificial neuron, its learning rule and convergence theorem, and why it cannot learn exclusive or."
+        prerequisites: [machine-learning/learning-foundations/supervised-learning, algebra/linear-algebra/inner-product]
+      - id: machine-learning/neural-networks/multilayer-neural-networks
+        title: "Multilayer neural networks"
+        summary: "Layers of units with nonlinear activations, and what such networks can represent."
+        prerequisites: [machine-learning/neural-networks/perceptron, machine-learning/classical-models/logistic-regression]
+      - id: machine-learning/neural-networks/backpropagation
+        title: "Backpropagation"
+        summary: "Computing all the derivatives of a network's loss in one backward pass with the chain rule."
+        prerequisites: [machine-learning/neural-networks/multilayer-neural-networks, machine-learning/learning-foundations/gradient-descent]
+      - id: machine-learning/neural-networks/training-deep-networks
+        title: "Training deep networks"
+        summary: "Vanishing gradients, initialisation, normalisation, adaptive optimisers and dropout."
+        prerequisites: [machine-learning/neural-networks/backpropagation, machine-learning/learning-foundations/overfitting-and-regularisation]
+      - id: machine-learning/neural-networks/convolutional-neural-networks
+        title: "Convolutional neural networks"
+        summary: "Networks for images that slide small shared filters, with pooling and growing receptive fields."
+        prerequisites: [machine-learning/neural-networks/backpropagation, analysis/fourier-analysis-and-transforms/convolution]
+      - id: machine-learning/neural-networks/recurrent-neural-networks
+        title: "Recurrent neural networks"
+        summary: "Networks that carry a state along a sequence, their training through time and gated units."
+        prerequisites: [machine-learning/neural-networks/training-deep-networks]
+      - id: machine-learning/neural-networks/attention-and-transformers
+        title: "Attention and transformers"
+        summary: "Letting every element of a sequence look at the others with weighted averages, the architecture of modern language models."
+        prerequisites: [machine-learning/neural-networks/training-deep-networks]
+      - id: machine-learning/neural-networks/word-embeddings
+        title: "Word embeddings"
+        summary: "Representing words as vectors learned from their contexts, so that similar words lie close."
+        prerequisites: [machine-learning/classical-models/logistic-regression, algebra/linear-algebra/inner-product]
+      - id: machine-learning/neural-networks/language-models
+        title: "Language models"
+        summary: "Assigning probabilities to the next word, from counting n-grams to large transformers, and what the probabilities do not guarantee."
+        prerequisites: [machine-learning/neural-networks/attention-and-transformers, machine-learning/neural-networks/word-embeddings, information-theory/information-and-entropy/shannon-entropy]
+      - id: machine-learning/neural-networks/generative-models
+        title: "Generative models"
+        summary: "Learning to produce new samples, with autoencoders, adversarial networks and diffusion models."
+        prerequisites: [machine-learning/neural-networks/backpropagation, information-theory/information-and-entropy/relative-entropy]
+  - id: machine-learning/decisions-and-learning
+    title: "Decisions and learning"
+    pages:
+      - id: machine-learning/decisions-and-learning/markov-decision-processes
+        title: "Markov decision processes"
+        summary: "Choosing actions with uncertain results to maximise long-term reward, with the Bellman equation."
+        prerequisites: [probability-and-statistics/stochastic-processes/markov-chains, algorithms-and-data-structures/design-techniques/dynamic-programming]
+      - id: machine-learning/decisions-and-learning/reinforcement-learning
+        title: "Reinforcement learning"
+        summary: "Learning to act from rewards alone, balancing exploration and exploitation, with Q-learning."
+        prerequisites: [machine-learning/decisions-and-learning/markov-decision-processes]
+      - id: machine-learning/decisions-and-learning/game-tree-search
+        title: "Game tree search"
+        summary: "Playing two-player games by looking ahead, with minimax, alpha-beta pruning and Monte Carlo tree search."
+        prerequisites: [algorithms-and-data-structures/graph-algorithms/depth-first-search, algorithms-and-data-structures/design-techniques/randomised-algorithms]

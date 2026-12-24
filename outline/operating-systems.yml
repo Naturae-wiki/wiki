@@ -1,0 +1,64 @@
+area: operating-systems
+title: "Operating systems"
+sections:
+  - id: operating-systems/processes-and-scheduling
+    title: "Processes and scheduling"
+    pages:
+      - id: operating-systems/processes-and-scheduling/operating-system-kernel
+        title: "Operating system kernel"
+        summary: "The privileged program that shares the hardware among programs, with system calls and interrupts as its doors."
+        prerequisites: [computer-architecture/processors/von-neumann-architecture]
+      - id: operating-systems/processes-and-scheduling/processes
+        title: "Processes"
+        summary: "A running program with its own memory and state, how it is created, switched and ended."
+        prerequisites: [operating-systems/processes-and-scheduling/operating-system-kernel]
+      - id: operating-systems/processes-and-scheduling/threads
+        title: "Threads"
+        summary: "Several flows of execution in one process that share its memory, and what they cost and gain."
+        prerequisites: [operating-systems/processes-and-scheduling/processes]
+      - id: operating-systems/processes-and-scheduling/cpu-scheduling
+        title: "CPU scheduling"
+        summary: "Choosing which process runs next: first come, shortest job, round robin and priorities, compared by waiting and response time."
+        prerequisites: [operating-systems/processes-and-scheduling/processes, algorithms-and-data-structures/data-structures/stacks-and-queues]
+      - id: operating-systems/processes-and-scheduling/interprocess-communication
+        title: "Interprocess communication"
+        summary: "How isolated processes exchange data through pipes, messages and shared memory."
+        prerequisites: [operating-systems/processes-and-scheduling/processes]
+  - id: operating-systems/concurrency
+    title: "Concurrency"
+    pages:
+      - id: operating-systems/concurrency/race-conditions-and-mutual-exclusion
+        title: "Race conditions and mutual exclusion"
+        summary: "Results that depend on timing, critical sections and the locks that protect them."
+        prerequisites: [operating-systems/processes-and-scheduling/threads]
+      - id: operating-systems/concurrency/semaphores-and-monitors
+        title: "Semaphores and monitors"
+        summary: "Tools for waiting and signalling between threads, shown on the producer and consumer problem."
+        prerequisites: [operating-systems/concurrency/race-conditions-and-mutual-exclusion]
+      - id: operating-systems/concurrency/deadlock
+        title: "Deadlock"
+        summary: "Processes waiting for each other forever, the four conditions behind it, and prevention, avoidance and detection."
+        prerequisites: [operating-systems/concurrency/semaphores-and-monitors, discrete-mathematics/graph-theory/graphs]
+  - id: operating-systems/memory-and-storage
+    title: "Memory and storage"
+    pages:
+      - id: operating-systems/memory-and-storage/virtual-memory-and-paging
+        title: "Virtual memory and paging"
+        summary: "Giving each process its own address space, mapped to physical memory by page tables."
+        prerequisites: [operating-systems/processes-and-scheduling/processes, computer-architecture/memory-and-parallelism/memory-hierarchy, computer-architecture/digital-logic/binary-and-hexadecimal-numbers]
+      - id: operating-systems/memory-and-storage/page-replacement-algorithms
+        title: "Page replacement algorithms"
+        summary: "Choosing which page to evict when memory is full, from the optimal rule to LRU and its approximations."
+        prerequisites: [operating-systems/memory-and-storage/virtual-memory-and-paging]
+      - id: operating-systems/memory-and-storage/memory-allocation
+        title: "Dynamic memory allocation"
+        summary: "Serving requests of any size from the heap, with free lists, splitting and fragmentation."
+        prerequisites: [operating-systems/memory-and-storage/virtual-memory-and-paging, algorithms-and-data-structures/data-structures/arrays-and-linked-lists]
+      - id: operating-systems/memory-and-storage/file-systems
+        title: "File systems"
+        summary: "Organising blocks of storage into files and directories, with inodes, allocation and journaling."
+        prerequisites: [computer-architecture/memory-and-parallelism/storage-devices, operating-systems/processes-and-scheduling/operating-system-kernel]
+      - id: operating-systems/memory-and-storage/virtual-machines-and-containers
+        title: "Virtual machines and containers"
+        summary: "Sharing one computer among isolated systems, by simulating hardware or by isolating processes."
+        prerequisites: [operating-systems/memory-and-storage/virtual-memory-and-paging]

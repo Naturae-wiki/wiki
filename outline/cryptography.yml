@@ -1,0 +1,69 @@
+area: cryptography
+title: "Cryptography"
+sections:
+  - id: cryptography/symmetric-cryptography
+    title: "Symmetric cryptography"
+    pages:
+      - id: cryptography/symmetric-cryptography/security-goals-and-attack-models
+        title: "Security goals and attack models"
+        summary: "Confidentiality, integrity and authenticity, what an attacker is assumed to know, and why the design should be public."
+        prerequisites: []
+      - id: cryptography/symmetric-cryptography/perfect-secrecy-and-the-one-time-pad
+        title: "Perfect secrecy and the one-time pad"
+        summary: "The only kind of cipher safe against unlimited computation, and why its key must be as long as the message."
+        prerequisites: [cryptography/symmetric-cryptography/security-goals-and-attack-models, probability-and-statistics/probability/probability-axioms, discrete-mathematics/number-theory/modular-arithmetic]
+      - id: cryptography/symmetric-cryptography/pseudorandom-generators
+        title: "Pseudorandom generators"
+        summary: "Stretching a short random seed into a long sequence, and what separates cryptographic generators from statistical ones."
+        prerequisites: [cryptography/symmetric-cryptography/perfect-secrecy-and-the-one-time-pad]
+      - id: cryptography/symmetric-cryptography/block-ciphers-and-aes
+        title: "Block ciphers and AES"
+        summary: "Keyed permutations of fixed-size blocks, built from rounds of substitution and mixing as in AES."
+        prerequisites: [cryptography/symmetric-cryptography/perfect-secrecy-and-the-one-time-pad, discrete-mathematics/number-theory/finite-fields]
+      - id: cryptography/symmetric-cryptography/block-cipher-modes-of-operation
+        title: "Block cipher modes of operation"
+        summary: "Encrypting long messages with a block cipher, why ECB leaks patterns, and authenticated modes."
+        prerequisites: [cryptography/symmetric-cryptography/block-ciphers-and-aes]
+      - id: cryptography/symmetric-cryptography/cryptographic-hash-functions
+        title: "Cryptographic hash functions"
+        summary: "Short fingerprints of data for which collisions are infeasible to find, and the birthday bound."
+        prerequisites: [cryptography/symmetric-cryptography/security-goals-and-attack-models, discrete-mathematics/combinatorics/permutations-and-combinations]
+      - id: cryptography/symmetric-cryptography/message-authentication-codes
+        title: "Message authentication codes"
+        summary: "Tags computed with a secret key that show a message was not altered."
+        prerequisites: [cryptography/symmetric-cryptography/cryptographic-hash-functions]
+  - id: cryptography/public-key-cryptography
+    title: "Public-key cryptography"
+    pages:
+      - id: cryptography/public-key-cryptography/diffie-hellman-key-exchange
+        title: "Diffie-Hellman key exchange"
+        summary: "Agreeing on a secret over a public channel, relying on the hardness of discrete logarithms."
+        prerequisites: [cryptography/symmetric-cryptography/security-goals-and-attack-models, discrete-mathematics/number-theory/fermat-and-euler-theorems, algebra/group-theory/finite-groups]
+      - id: cryptography/public-key-cryptography/rsa-cryptosystem
+        title: "RSA cryptosystem"
+        summary: "Public-key encryption whose security relies on the difficulty of factoring, and why the textbook version is unsafe."
+        prerequisites: [discrete-mathematics/number-theory/fermat-and-euler-theorems, discrete-mathematics/number-theory/primality-testing, cryptography/symmetric-cryptography/security-goals-and-attack-models]
+      - id: cryptography/public-key-cryptography/elliptic-curve-cryptography
+        title: "Elliptic curve cryptography"
+        summary: "A group of points on a curve that gives the same security as RSA with shorter keys."
+        prerequisites: [cryptography/public-key-cryptography/diffie-hellman-key-exchange, discrete-mathematics/number-theory/finite-fields]
+      - id: cryptography/public-key-cryptography/digital-signatures
+        title: "Digital signatures"
+        summary: "Proving who signed a message with a private key that anyone can check with the public one."
+        prerequisites: [cryptography/public-key-cryptography/rsa-cryptosystem, cryptography/symmetric-cryptography/cryptographic-hash-functions]
+      - id: cryptography/public-key-cryptography/certificates-and-transport-layer-security
+        title: "Certificates and Transport Layer Security"
+        summary: "How a browser knows whom it talks to and sets up an encrypted connection."
+        prerequisites: [cryptography/public-key-cryptography/digital-signatures, cryptography/public-key-cryptography/diffie-hellman-key-exchange, cryptography/symmetric-cryptography/message-authentication-codes, computer-networks/internet-protocols/transmission-control-protocol]
+      - id: cryptography/public-key-cryptography/post-quantum-cryptography
+        title: "Post-quantum cryptography"
+        summary: "Public-key schemes meant to resist quantum computers, built on lattices, codes and hash functions."
+        prerequisites: [cryptography/public-key-cryptography/rsa-cryptosystem, cryptography/public-key-cryptography/elliptic-curve-cryptography]
+      - id: cryptography/public-key-cryptography/zero-knowledge-proofs
+        title: "Zero-knowledge proofs"
+        summary: "Convincing someone that a statement is true without revealing why."
+        prerequisites: [theory-of-computation/computational-complexity/p-and-np, cryptography/symmetric-cryptography/cryptographic-hash-functions, discrete-mathematics/graph-theory/graph-colouring]
+      - id: cryptography/public-key-cryptography/password-storage
+        title: "Password storage"
+        summary: "Keeping passwords so that a stolen database is of little use, with salts and slow hash functions."
+        prerequisites: [cryptography/symmetric-cryptography/cryptographic-hash-functions]

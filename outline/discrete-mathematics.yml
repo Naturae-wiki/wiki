@@ -1,0 +1,111 @@
+area: discrete-mathematics
+title: "Discrete mathematics"
+sections:
+  - id: discrete-mathematics/logic-and-proof
+    title: "Logic and proof"
+    pages:
+      - id: discrete-mathematics/logic-and-proof/propositional-logic
+        title: "Propositional logic"
+        summary: "Statements combined with and, or, not and implies, their truth tables, tautologies and logical equivalence."
+        prerequisites: []
+      - id: discrete-mathematics/logic-and-proof/predicate-logic
+        title: "Predicate logic"
+        summary: "Logic with variables, predicates and the quantifiers for all and there exists, and how to negate and nest them."
+        prerequisites: [discrete-mathematics/logic-and-proof/propositional-logic]
+      - id: discrete-mathematics/logic-and-proof/sets-relations-and-functions
+        title: "Sets, relations and functions"
+        summary: "Sets and their operations, relations with their properties, and functions that are injective, surjective or bijective."
+        prerequisites: [discrete-mathematics/logic-and-proof/propositional-logic]
+      - id: discrete-mathematics/logic-and-proof/equivalence-relations-and-partial-orders
+        title: "Equivalence relations and partial orders"
+        summary: "Relations that split a set into classes, relations that rank its elements, Hasse diagrams and well-founded orders."
+        prerequisites: [discrete-mathematics/logic-and-proof/sets-relations-and-functions]
+      - id: discrete-mathematics/logic-and-proof/methods-of-proof
+        title: "Methods of proof"
+        summary: "Direct proof, contraposition, contradiction and case analysis, and how to choose among them."
+        prerequisites: [discrete-mathematics/logic-and-proof/predicate-logic]
+      - id: discrete-mathematics/logic-and-proof/mathematical-induction
+        title: "Mathematical induction"
+        summary: "Proving a statement for every natural number, or for every recursively built object, from a base case and a step."
+        prerequisites: [discrete-mathematics/logic-and-proof/methods-of-proof]
+      - id: discrete-mathematics/logic-and-proof/cardinality-and-countability
+        title: "Cardinality and countability"
+        summary: "Comparing infinite sets by bijections, and Cantor's diagonal argument that the reals are uncountable."
+        prerequisites: [discrete-mathematics/logic-and-proof/sets-relations-and-functions, discrete-mathematics/logic-and-proof/methods-of-proof]
+      - id: discrete-mathematics/logic-and-proof/godel-incompleteness-theorems
+        title: "Gödel's incompleteness theorems"
+        summary: "A consistent, effectively axiomatised theory containing arithmetic leaves some arithmetic sentences undecided and cannot prove its own consistency."
+        prerequisites: [theory-of-computation/computability/halting-problem]
+  - id: discrete-mathematics/combinatorics
+    title: "Combinatorics"
+    pages:
+      - id: discrete-mathematics/combinatorics/permutations-and-combinations
+        title: "Permutations and combinations"
+        summary: "Counting ordered and unordered selections with the product rule, factorials and binomial coefficients."
+        prerequisites: [discrete-mathematics/logic-and-proof/sets-relations-and-functions]
+      - id: discrete-mathematics/combinatorics/inclusion-exclusion-and-pigeonhole
+        title: "Inclusion-exclusion and the pigeonhole principle"
+        summary: "Counting a union by correcting for overlaps, and the principle that more objects than boxes forces a shared box."
+        prerequisites: [discrete-mathematics/combinatorics/permutations-and-combinations]
+      - id: discrete-mathematics/combinatorics/recurrence-relations
+        title: "Recurrence relations"
+        summary: "Sequences defined from their earlier terms, and how to solve linear recurrences with constant coefficients."
+        prerequisites: [discrete-mathematics/logic-and-proof/mathematical-induction]
+      - id: discrete-mathematics/combinatorics/counting-with-generating-functions
+        title: "Counting with generating functions"
+        summary: "Encoding a sequence as the coefficients of a power series, to count objects and solve recurrences."
+        prerequisites: [discrete-mathematics/combinatorics/recurrence-relations, discrete-mathematics/combinatorics/permutations-and-combinations]
+  - id: discrete-mathematics/graph-theory
+    title: "Graph theory"
+    pages:
+      - id: discrete-mathematics/graph-theory/graphs
+        title: "Graphs"
+        summary: "Vertices joined by edges, directed or not, with degrees, paths, connectivity and the matrix and list representations."
+        prerequisites: [discrete-mathematics/logic-and-proof/sets-relations-and-functions]
+      - id: discrete-mathematics/graph-theory/trees
+        title: "Trees"
+        summary: "Connected graphs without cycles, their equivalent definitions, rooted and binary trees, and the link between height and size."
+        prerequisites: [discrete-mathematics/graph-theory/graphs, discrete-mathematics/logic-and-proof/mathematical-induction]
+      - id: discrete-mathematics/graph-theory/eulerian-and-hamiltonian-paths
+        title: "Eulerian and Hamiltonian paths"
+        summary: "Walks that use every edge once, settled by vertex degrees, and paths that visit every vertex once, with no such easy test."
+        prerequisites: [discrete-mathematics/graph-theory/graphs]
+      - id: discrete-mathematics/graph-theory/planar-graphs
+        title: "Planar graphs"
+        summary: "Graphs that can be drawn without crossings, Euler's formula and the limit it puts on the number of edges."
+        prerequisites: [discrete-mathematics/graph-theory/trees]
+      - id: discrete-mathematics/graph-theory/graph-colouring
+        title: "Graph colouring"
+        summary: "Assigning colours so that neighbours differ, the chromatic number, greedy colouring and bipartite graphs."
+        prerequisites: [discrete-mathematics/graph-theory/graphs]
+  - id: discrete-mathematics/number-theory
+    title: "Number theory"
+    pages:
+      - id: discrete-mathematics/number-theory/divisibility-and-prime-numbers
+        title: "Divisibility and prime numbers"
+        summary: "Divisors, primes, unique factorisation, the infinitude of primes and how densely they occur."
+        prerequisites: [discrete-mathematics/logic-and-proof/mathematical-induction]
+      - id: discrete-mathematics/number-theory/euclidean-algorithm
+        title: "Euclidean algorithm"
+        summary: "Finding the greatest common divisor by repeated remainders, with Bézout coefficients and the number of steps needed."
+        prerequisites: [discrete-mathematics/number-theory/divisibility-and-prime-numbers]
+      - id: discrete-mathematics/number-theory/modular-arithmetic
+        title: "Modular arithmetic"
+        summary: "Arithmetic on remainders, congruences, inverses and fast modular exponentiation."
+        prerequisites: [discrete-mathematics/number-theory/euclidean-algorithm, discrete-mathematics/logic-and-proof/equivalence-relations-and-partial-orders]
+      - id: discrete-mathematics/number-theory/fermat-and-euler-theorems
+        title: "Fermat's little theorem and Euler's theorem"
+        summary: "Powers modulo n repeat with a period that divides Euler's totient, the fact behind RSA."
+        prerequisites: [discrete-mathematics/number-theory/modular-arithmetic]
+      - id: discrete-mathematics/number-theory/chinese-remainder-theorem
+        title: "Chinese remainder theorem"
+        summary: "Remainders modulo coprime numbers determine a number modulo their product."
+        prerequisites: [discrete-mathematics/number-theory/modular-arithmetic]
+      - id: discrete-mathematics/number-theory/finite-fields
+        title: "Finite fields"
+        summary: "Fields with a prime power number of elements, built from polynomials modulo an irreducible one, used in codes and ciphers."
+        prerequisites: [discrete-mathematics/number-theory/modular-arithmetic, algebra/group-theory/finite-groups]
+      - id: discrete-mathematics/number-theory/primality-testing
+        title: "Primality testing"
+        summary: "Deciding whether a number is prime without factoring it, from trial division to the Miller-Rabin test."
+        prerequisites: [discrete-mathematics/number-theory/fermat-and-euler-theorems]
