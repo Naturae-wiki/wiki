@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 492" width="420" height="492" font-family="DejaVu Sans, Verdana, sans-serif" font-size="13" fill="#2b2724">
+<path d="M52 421V37M90 421V37M128 421V37M166 421V37M204 421V37M242 421V37M280 421V37M318 421V37M33 402H337M33 364H337M33 326H337M33 288H337M33 250H337M33 212H337M33 174H337M33 136H337M33 98H337M33 60H337" stroke="#ddd8d0" stroke-width="1"/>
+<path d="M33 250H337M90 421V37" stroke="#2b2724" stroke-width="1"/>
+<line x1="33" y1="307" x2="303" y2="37" stroke="#8a8580" stroke-width="1.5" stroke-dasharray="9 4 2 4"/>
+<text x="286" y="87" fill="#5a5550">λ = 5</text>
+<line x1="33" y1="136" x2="176" y2="421" stroke="#8a8580" stroke-width="1.5" stroke-dasharray="9 4 2 4"/>
+<text x="35" y="121" fill="#5a5550">λ = 2</text>
+<line x1="90" y1="250" x2="232" y2="179" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="6 3"/><polygon points="242,174 234,183 230,174" fill="#8C3B2E"/>
+<line x1="90" y1="250" x2="117" y2="250" stroke="#2F5D7C" stroke-width="2.5"/><polygon points="128,250 117,255 117,245" fill="#2F5D7C"/>
+<text x="132" y="266" fill="#2F5D7C" font-style="italic">e₁</text>
+<text x="248" y="178" fill="#8C3B2E" font-style="italic">Ae₁</text>
+<line x1="90" y1="250" x2="125" y2="146" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="6 3"/><polygon points="128,136 129,148 120,145" fill="#8C3B2E"/>
+<line x1="90" y1="250" x2="90" y2="223" stroke="#2F5D7C" stroke-width="2.5"/><polygon points="90,212 95,223 85,223" fill="#2F5D7C"/>
+<text x="68" y="212" fill="#2F5D7C" font-style="italic">e₂</text>
+<text x="114" y="128" fill="#8C3B2E" font-style="italic">Ae₂</text>
+<line x1="90" y1="250" x2="272" y2="68" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="6 3"/><polygon points="280,60 276,71 269,64" fill="#8C3B2E"/>
+<line x1="90" y1="250" x2="120" y2="220" stroke="#2F5D7C" stroke-width="2.5"/><polygon points="128,212 124,223 117,216" fill="#2F5D7C"/>
+<text x="134" y="210" fill="#2F5D7C" font-style="italic">v₁</text>
+<text x="286" y="54" fill="#8C3B2E" font-style="italic">Av₁ = 5v₁</text>
+<line x1="90" y1="250" x2="161" y2="392" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="6 3"/><polygon points="166,402 157,394 166,390" fill="#8C3B2E"/>
+<line x1="90" y1="250" x2="123" y2="316" stroke="#2F5D7C" stroke-width="2.5"/><polygon points="128,326 119,318 128,314" fill="#2F5D7C"/>
+<text x="136" y="330" fill="#2F5D7C" font-style="italic">v₂</text>
+<text x="174" y="408" fill="#8C3B2E" font-style="italic">Av₂ = 2v₂</text>
+<text x="166" y="266" text-anchor="middle" font-size="11">2</text>
+<text x="242" y="266" text-anchor="middle" font-size="11">4</text>
+<text x="318" y="266" text-anchor="middle" font-size="11">6</text>
+<text x="84" y="406" text-anchor="end" font-size="11">−4</text>
+<text x="84" y="330" text-anchor="end" font-size="11">−2</text>
+<text x="84" y="178" text-anchor="end" font-size="11">2</text>
+<text x="84" y="102" text-anchor="end" font-size="11">4</text>
+<line x1="200" y1="454" x2="236" y2="454" stroke="#2F5D7C" stroke-width="2.5"/><text x="244" y="458">vector v</text><line x1="200" y1="476" x2="236" y2="476" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="6 3"/><text x="244" y="480">its image Av</text><line x1="200" y1="432" x2="236" y2="432" stroke="#8a8580" stroke-width="1.5" stroke-dasharray="9 4 2 4"/><text x="244" y="436">eigenline</text>
+</svg>
