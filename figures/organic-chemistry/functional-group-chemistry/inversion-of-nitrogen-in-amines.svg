@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="470" viewBox="0 0 660 470" font-family="Helvetica, Arial, sans-serif">
+<line x1="80" y1="60" x2="80" y2="397" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="75" y1="385" x2="80" y2="385" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="70" y="390" font-size="13" fill="#2b2724" text-anchor="end">0</text>
+<line x1="75" y1="335" x2="80" y2="335" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="70" y="340" font-size="13" fill="#2b2724" text-anchor="end">10</text>
+<line x1="75" y1="285" x2="80" y2="285" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="70" y="290" font-size="13" fill="#2b2724" text-anchor="end">20</text>
+<line x1="75" y1="235" x2="80" y2="235" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="70" y="240" font-size="13" fill="#2b2724" text-anchor="end">30</text>
+<text x="28" y="290" font-size="14" fill="#2b2724" text-anchor="middle" transform="rotate(-90 28 290)">energy / kJ mol⁻¹</text>
+<path d="M103.6,199.3L109.1,228.8L114.6,255.1L120.1,278.5L125.5,299.1L131,317.1L136.5,332.6L142,345.8L147.4,356.8L152.9,365.8L158.4,372.8L163.9,378.2L169.3,381.9L174.8,384.1L180.3,385L185.8,384.6L191.2,383.1L196.7,380.6L202.2,377.2L207.7,372.9L213.1,368L218.6,362.5L224.1,356.5L229.6,350.1L235,343.4L240.5,336.4L246,329.3L251.4,322L256.9,314.8L262.4,307.6L267.9,300.6L273.3,293.7L278.8,287L284.3,280.6L289.8,274.6L295.2,268.9L300.7,263.7L306.2,258.9L311.7,254.6L317.1,250.8L322.6,247.5L328.1,244.8L333.6,242.7L339.1,241.2L344.5,240.3L350,240L355.5,240.3L361,241.2L366.4,242.7L371.9,244.8L377.4,247.5L382.8,250.8L388.3,254.6L393.8,258.9L399.3,263.7L404.8,268.9L410.2,274.6L415.7,280.6L421.2,287L426.6,293.7L432.1,300.6L437.6,307.6L443.1,314.8L448.6,322L454,329.3L459.5,336.4L465,343.4L470.4,350.1L475.9,356.5L481.4,362.5L486.9,368L492.4,372.9L497.8,377.2L503.3,380.6L508.8,383.1L514.2,384.6L519.7,385L525.2,384.1L530.7,381.9L536.2,378.2L541.6,372.8L547.1,365.8L552.6,356.8L558,345.8L563.5,332.6L569,317.1L574.5,299.1L580,278.5L585.4,255.1L590.9,228.8L596.4,199.3" fill="none" stroke="#2b2724" stroke-width="2.4" stroke-linejoin="round"/>
+<line x1="80" y1="385" x2="620" y2="385" stroke="#b9b0a3" stroke-width="1" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="350" y1="385" x2="350" y2="249" stroke="#8C3B2E" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="350,243 346.4,251 353.6,251" fill="#8C3B2E"/>
+<line x1="350" y1="254" x2="350" y2="379" stroke="#8C3B2E" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="350,385 353.6,377 346.4,377" fill="#8C3B2E"/>
+<text x="360" y="325" font-size="14" fill="#8C3B2E" text-anchor="start">about 29</text>
+<line x1="80" y1="397" x2="620" y2="397" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="181.2" y1="397" x2="181.2" y2="402" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="181.2" y="419" font-size="13" fill="#2b2724" text-anchor="middle">below the plane</text>
+<line x1="350" y1="397" x2="350" y2="402" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="350" y="419" font-size="13" fill="#2b2724" text-anchor="middle">in the plane</text>
+<line x1="518.8" y1="397" x2="518.8" y2="402" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="518.8" y="419" font-size="13" fill="#2b2724" text-anchor="middle">above the plane</text>
+<text x="350" y="447" font-size="14" fill="#2b2724" text-anchor="middle">position of N relative to the three carbon atoms bound to it</text>
+<ellipse cx="181.2" cy="286.0" rx="8" ry="14" fill="#dbe6ee" stroke="#2F5D7C" stroke-width="1.4"/>
+<circle cx="177.8" cy="288" r="2" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="0.5"/>
+<circle cx="184.8" cy="288" r="2" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="0.5"/>
+<line x1="172.7" y1="258.2" x2="153.7" y2="249.8" stroke="#2b2724" stroke-width="1.7" stroke-linecap="round"/>
+<polygon points="184.5,253.3 195.3,236.1 187.4,233.2" fill="#2b2724"/>
+<line x1="193.2" y1="257.5" x2="192.7" y2="256.2" stroke="#2b2724" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="196.7" y1="256.7" x2="195.6" y2="254.2" stroke="#2b2724" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="200.1" y1="255.9" x2="198.5" y2="252.1" stroke="#2b2724" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="203.6" y1="255.2" x2="201.4" y2="250.1" stroke="#2b2724" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="207.1" y1="254.4" x2="204.3" y2="248" stroke="#2b2724" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="210.5" y1="253.6" x2="207.2" y2="246" stroke="#2b2724" stroke-width="1.4" stroke-linecap="round"/>
+<text x="181.2" y="267.4" font-size="15" fill="#2b2724" text-anchor="middle">N</text>
+<text x="150.6" y="251.4" font-size="15" fill="#2b2724" text-anchor="end">R<tspan font-size="10.8" dy="-5.7">1</tspan><tspan font-size="0.1" dy="5.7">​</tspan></text>
+<text x="189.2" y="231.3" font-size="15" fill="#2b2724" text-anchor="start">R<tspan font-size="10.8" dy="-5.7">2</tspan><tspan font-size="0.1" dy="5.7">​</tspan></text>
+<text x="211.9" y="251.4" font-size="15" fill="#2b2724" text-anchor="start">R<tspan font-size="10.8" dy="-5.7">3</tspan><tspan font-size="0.1" dy="5.7">​</tspan></text>
+<ellipse cx="518.8" cy="258.0" rx="8" ry="14" fill="#dbe6ee" stroke="#2F5D7C" stroke-width="1.4"/>
+<circle cx="515.2" cy="256" r="2" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="0.5"/>
+<circle cx="522.2" cy="256" r="2" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="0.5"/>
+<line x1="510.2" y1="285.8" x2="491.2" y2="294.2" stroke="#2b2724" stroke-width="1.7" stroke-linecap="round"/>
+<polygon points="522,290.7 524.9,310.8 532.8,307.9" fill="#2b2724"/>
+<line x1="530.2" y1="287.8" x2="530.7" y2="286.5" stroke="#2b2724" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="533.1" y1="289.8" x2="534.2" y2="287.3" stroke="#2b2724" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="536" y1="291.9" x2="537.6" y2="288.1" stroke="#2b2724" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="538.9" y1="293.9" x2="541.1" y2="288.8" stroke="#2b2724" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="541.8" y1="296" x2="544.6" y2="289.6" stroke="#2b2724" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="544.7" y1="298" x2="548" y2="290.4" stroke="#2b2724" stroke-width="1.4" stroke-linecap="round"/>
+<text x="518.8" y="287.4" font-size="15" fill="#2b2724" text-anchor="middle">N</text>
+<text x="488" y="303.4" font-size="15" fill="#2b2724" text-anchor="end">R<tspan font-size="10.8" dy="-5.7">1</tspan><tspan font-size="0.1" dy="5.7">​</tspan></text>
+<text x="526.6" y="323.5" font-size="15" fill="#2b2724" text-anchor="start">R<tspan font-size="10.8" dy="-5.7">2</tspan><tspan font-size="0.1" dy="5.7">​</tspan></text>
+<text x="549.5" y="303.4" font-size="15" fill="#2b2724" text-anchor="start">R<tspan font-size="10.8" dy="-5.7">3</tspan><tspan font-size="0.1" dy="5.7">​</tspan></text>
+<ellipse cx="350.0" cy="98.0" rx="8" ry="14" fill="#dbe6ee" stroke="#2F5D7C" stroke-width="1.4"/>
+<circle cx="350" cy="96" r="2" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="0.5"/>
+<ellipse cx="350.0" cy="146.0" rx="8" ry="14" fill="#dbe6ee" stroke="#2F5D7C" stroke-width="1.4"/>
+<circle cx="350" cy="148" r="2" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="0.5"/>
+<line x1="340.7" y1="122" x2="315.6" y2="122" stroke="#2b2724" stroke-width="1.7" stroke-linecap="round"/>
+<polygon points="356.6,128.6 363.3,141.2 369.2,135.3" fill="#2b2724"/>
+<line x1="362.4" y1="118.4" x2="362" y2="117.1" stroke="#2b2724" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="366.1" y1="117.9" x2="365.1" y2="115.2" stroke="#2b2724" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="369.7" y1="117.3" x2="368.3" y2="113.4" stroke="#2b2724" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="373.3" y1="116.8" x2="371.5" y2="111.5" stroke="#2b2724" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="377" y1="116.3" x2="374.7" y2="109.7" stroke="#2b2724" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="380.6" y1="115.7" x2="377.8" y2="107.8" stroke="#2b2724" stroke-width="1.4" stroke-linecap="round"/>
+<text x="350" y="127.4" font-size="15" fill="#2b2724" text-anchor="middle">N</text>
+<text x="311.7" y="127.4" font-size="15" fill="#2b2724" text-anchor="end">R<tspan font-size="10.8" dy="-5.7">1</tspan><tspan font-size="0.1" dy="5.7">​</tspan></text>
+<text x="367.4" y="150.2" font-size="15" fill="#2b2724" text-anchor="start">R<tspan font-size="10.8" dy="-5.7">2</tspan><tspan font-size="0.1" dy="5.7">​</tspan></text>
+<text x="382.6" y="114.1" font-size="15" fill="#2b2724" text-anchor="start">R<tspan font-size="10.8" dy="-5.7">3</tspan><tspan font-size="0.1" dy="5.7">​</tspan></text>
+<text x="350" y="42" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">planar transition state, N sp<tspan font-size="10.1" dy="-5.3">2</tspan><tspan font-size="0.1" dy="5.3">​</tspan></text>
+<text x="350" y="62" font-size="13" fill="#2F5D7C" text-anchor="middle">one lone pair, half on each side</text>
+<text x="181.2" y="172" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">one form</text>
+<text x="518.8" y="172" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">its mirror image</text>
+</svg>
