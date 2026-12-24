@@ -48,6 +48,10 @@ A similar failure occurs for $(1 - \cos x)/x^2$ with $x = 10^{-8}$ in double pre
 
 An algorithm is called stable if its computed answer is the exact answer to a slightly perturbed problem. Unstable algorithms, such as forward recursion for quantities that decay, amplify rounding errors exponentially. Truncation error, from approximating a limit by a finite step, is a separate effect: the total error of a method like a finite difference has a minimum at an intermediate step size, where truncation error $\propto h$ equals rounding error $\propto \epsilon/h$.
 
+Both effects are measured in double precision in the figure. In panel (a) the forward difference $(e^{1+h}-e)/h$ approaches $e$ as $h$ shrinks, until the rounding error takes over below $h\approx10^{-8}$; the smallest relative error, about $2\times10^{-9}$, sits near $h=\sqrt{\epsilon}\approx1.5\times10^{-8}$. In panel (b) the naive $(1-\cos x)/x^2$ is still right at $x=10^{-5}$, wrong in its fourth digit at $x=10^{-7}$ and exactly $0$ from $x=10^{-8}$ down, while the rewritten form stays at $0.5$.
+
+![(a) Relative error of the forward difference of e^x at x = 1 against the step h, on logarithmic axes: the truncation error, about h/2, falls with h and the rounding error, about ε/h, grows, so the total is smallest near h = 1e-8. (b) (1 − cos x)/x² computed naively, with points, and as 2 sin²(x/2)/x²: the naive values scatter and then drop to 0 as x shrinks, the stable form stays at 0.5](../../../figures/numerical-analysis/core-algorithms/rounding-error-examples.svg)
+
 ## Use in physics
 
 Rounding error limits long simulations of planetary orbits and chaotic systems, determines how finely one can resolve nearly degenerate energy levels, and motivates stable formulas for special functions and for the roots of quadratics when $b^2 \gg 4ac$.
