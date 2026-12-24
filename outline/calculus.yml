@@ -1,0 +1,189 @@
+area: calculus
+title: Calculus
+sections:
+- id: calculus/functions-and-numbers
+  title: "Functions and numbers"
+  pages:
+  - id: calculus/functions-and-numbers/real-numbers
+    title: "Real numbers"
+    summary: "The complete ordered field behind calculus: rationals, irrationals, suprema and why the number line has no gaps."
+    prerequisites: []
+  - id: calculus/functions-and-numbers/functions-and-graphs
+    title: "Functions and graphs"
+    summary: "Rules that assign one output to each input, their domain, range, composition, inverse, and how graphs shift and stretch."
+    prerequisites: [calculus/functions-and-numbers/real-numbers]
+  - id: calculus/functions-and-numbers/polynomials-and-rational-functions
+    title: "Polynomials and rational functions"
+    summary: "Sums of powers and their quotients: roots, factors, long division, asymptotes and behaviour far from the origin."
+    prerequisites: [calculus/functions-and-numbers/functions-and-graphs]
+  - id: calculus/functions-and-numbers/exponential-and-logarithmic-functions
+    title: "Exponential and logarithmic functions"
+    summary: "Growth in proportion to size, the number e, and the logarithm as the inverse that turns products into sums."
+    prerequisites: [calculus/functions-and-numbers/functions-and-graphs]
+  - id: calculus/functions-and-numbers/trigonometric-functions
+    title: "Trigonometric functions"
+    summary: "Sine, cosine and tangent from the unit circle, with radians, periodicity and the addition formulas."
+    prerequisites: [calculus/functions-and-numbers/functions-and-graphs]
+  - id: calculus/functions-and-numbers/inverse-trigonometric-functions
+    title: "Inverse trigonometric functions"
+    summary: "Arcsine, arccosine and arctangent: restricting the domain to undo a periodic function, and picking the right branch."
+    prerequisites: [calculus/functions-and-numbers/trigonometric-functions]
+  - id: calculus/functions-and-numbers/hyperbolic-functions
+    title: "Hyperbolic functions"
+    summary: "Hyperbolic sine and cosine from the exponential, their identities, inverses and the shape of a hanging chain."
+    prerequisites: [calculus/functions-and-numbers/exponential-and-logarithmic-functions]
+  - id: calculus/functions-and-numbers/complex-numbers
+    title: "Complex numbers"
+    summary: "Numbers with a real and an imaginary part, their polar form, Euler's formula and the roots of unity."
+    prerequisites: [calculus/functions-and-numbers/trigonometric-functions, calculus/functions-and-numbers/exponential-and-logarithmic-functions]
+  - id: calculus/functions-and-numbers/inequalities
+    title: "Inequalities"
+    summary: "Triangle, Cauchy-Schwarz and mean inequalities, and how estimates replace exact values in proofs."
+    prerequisites: [calculus/functions-and-numbers/real-numbers]
+- id: calculus/limits-and-continuity
+  title: "Limits and continuity"
+  pages:
+  - id: calculus/limits-and-continuity/limits-of-sequences
+    title: "Limits of sequences"
+    summary: "What it means for a list of numbers to approach a value, monotone and Cauchy sequences, and Bolzano-Weierstrass."
+    prerequisites: [calculus/functions-and-numbers/real-numbers]
+  - id: calculus/limits-and-continuity/limits-of-functions
+    title: "Limits of functions"
+    summary: "The value a function approaches near a point, the epsilon-delta definition, one-sided limits and the squeeze theorem."
+    prerequisites: [calculus/limits-and-continuity/limits-of-sequences, calculus/functions-and-numbers/functions-and-graphs]
+  - id: calculus/limits-and-continuity/continuity
+    title: "Continuity"
+    summary: "Functions without jumps, kinds of discontinuity, and uniform continuity on closed intervals."
+    prerequisites: [calculus/limits-and-continuity/limits-of-functions]
+  - id: calculus/limits-and-continuity/intermediate-and-extreme-value-theorems
+    title: "Intermediate and extreme value theorems"
+    summary: "A continuous function on a closed interval takes every value in between and reaches a maximum and a minimum."
+    prerequisites: [calculus/limits-and-continuity/continuity]
+- id: calculus/derivatives
+  title: "Derivatives"
+  pages:
+  - id: calculus/derivatives/derivative
+    title: "Derivative"
+    summary: "The instantaneous rate of change as a limit of slopes, the tangent line and the best linear approximation."
+    prerequisites: [calculus/limits-and-continuity/limits-of-functions]
+  - id: calculus/derivatives/differentiation-rules
+    title: "Differentiation rules"
+    summary: "Sum, product, quotient and chain rules, proved from the definition and combined on real examples."
+    prerequisites: [calculus/derivatives/derivative]
+  - id: calculus/derivatives/derivatives-of-elementary-functions
+    title: "Derivatives of elementary functions"
+    summary: "The derivatives of powers, exponentials, logarithms and trigonometric functions and the limits they rest on."
+    prerequisites: [calculus/derivatives/differentiation-rules, calculus/functions-and-numbers/exponential-and-logarithmic-functions, calculus/functions-and-numbers/trigonometric-functions]
+  - id: calculus/derivatives/implicit-differentiation-and-related-rates
+    title: "Implicit differentiation and related rates"
+    summary: "Differentiating a relation without solving it, the derivative of an inverse, and quantities that change together."
+    prerequisites: [calculus/derivatives/derivatives-of-elementary-functions]
+  - id: calculus/derivatives/mean-value-theorem
+    title: "Mean value theorem"
+    summary: "Somewhere the instantaneous rate equals the average rate, the bridge from the derivative to the function."
+    prerequisites: [calculus/derivatives/derivative, calculus/limits-and-continuity/intermediate-and-extreme-value-theorems]
+  - id: calculus/derivatives/maxima-minima-and-curve-sketching
+    title: "Maxima, minima and curve sketching"
+    summary: "Using the signs of the first two derivatives to find extrema, concavity and inflection points and to solve optimisation problems."
+    prerequisites: [calculus/derivatives/mean-value-theorem, calculus/derivatives/derivatives-of-elementary-functions]
+  - id: calculus/derivatives/lhopitals-rule
+    title: "L'Hôpital's rule"
+    summary: "Limits of the form zero over zero or infinity over infinity from the ratio of derivatives, and when it fails."
+    prerequisites: [calculus/derivatives/mean-value-theorem, calculus/derivatives/derivatives-of-elementary-functions]
+  - id: calculus/derivatives/taylors-theorem
+    title: "Taylor's theorem"
+    summary: "Approximating a function near a point by a polynomial, with an explicit bound on the error."
+    prerequisites: [calculus/derivatives/mean-value-theorem, calculus/derivatives/derivatives-of-elementary-functions]
+- id: calculus/integrals
+  title: "Integrals"
+  pages:
+  - id: calculus/integrals/riemann-integral
+    title: "Riemann integral"
+    summary: "Area under a graph as the common limit of upper and lower sums, and which functions have one."
+    prerequisites: [calculus/limits-and-continuity/continuity]
+  - id: calculus/integrals/fundamental-theorem-of-calculus
+    title: "Fundamental theorem of calculus"
+    summary: "Differentiation and integration undo each other, so areas can be computed from antiderivatives."
+    prerequisites: [calculus/integrals/riemann-integral, calculus/derivatives/mean-value-theorem]
+  - id: calculus/integrals/integration-by-substitution
+    title: "Integration by substitution"
+    summary: "The chain rule read backwards: changing the variable of an integral together with its limits."
+    prerequisites: [calculus/integrals/fundamental-theorem-of-calculus, calculus/derivatives/derivatives-of-elementary-functions]
+  - id: calculus/integrals/integration-by-parts
+    title: "Integration by parts"
+    summary: "The product rule read backwards, moving a derivative from one factor to the other, with reduction formulas."
+    prerequisites: [calculus/integrals/fundamental-theorem-of-calculus, calculus/derivatives/derivatives-of-elementary-functions]
+  - id: calculus/integrals/integration-of-rational-functions
+    title: "Integration of rational functions"
+    summary: "Partial fractions, which reduce any quotient of polynomials to logarithms, arctangents and rational terms."
+    prerequisites: [calculus/integrals/integration-by-substitution, calculus/functions-and-numbers/polynomials-and-rational-functions, calculus/functions-and-numbers/inverse-trigonometric-functions]
+  - id: calculus/integrals/improper-integrals
+    title: "Improper integrals"
+    summary: "Integrals over infinite intervals or of unbounded functions, and tests for whether they converge."
+    prerequisites: [calculus/integrals/fundamental-theorem-of-calculus]
+  - id: calculus/integrals/areas-volumes-and-arc-length
+    title: "Areas, volumes and arc length"
+    summary: "Slicing a shape into thin pieces to get areas between curves, volumes of revolution and lengths of curves."
+    prerequisites: [calculus/integrals/fundamental-theorem-of-calculus]
+- id: calculus/series
+  title: "Sequences and series"
+  pages:
+  - id: calculus/series/infinite-series
+    title: "Infinite series"
+    summary: "Sums of infinitely many terms as limits of partial sums, with the geometric and harmonic series."
+    prerequisites: [calculus/limits-and-continuity/limits-of-sequences]
+  - id: calculus/series/convergence-tests
+    title: "Convergence tests"
+    summary: "Comparison, ratio, root, integral and alternating tests for deciding whether a series converges."
+    prerequisites: [calculus/series/infinite-series, calculus/integrals/improper-integrals]
+  - id: calculus/series/absolute-and-conditional-convergence
+    title: "Absolute and conditional convergence"
+    summary: "Why some convergent series can be rearranged freely and others can be rearranged to give any sum."
+    prerequisites: [calculus/series/convergence-tests]
+  - id: calculus/series/power-series
+    title: "Power series"
+    summary: "Series in powers of a variable, their radius of convergence, and differentiating them term by term."
+    prerequisites: [calculus/series/convergence-tests, calculus/derivatives/differentiation-rules]
+  - id: calculus/series/taylor-series
+    title: "Taylor series"
+    summary: "Writing a function as a power series built from its derivatives, and smooth functions for which this fails."
+    prerequisites: [calculus/series/power-series, calculus/derivatives/taylors-theorem]
+- id: calculus/multivariable-calculus
+  title: "Multivariable calculus"
+  pages:
+  - id: calculus/multivariable-calculus/functions-of-several-variables
+    title: "Functions of several variables"
+    summary: "Surfaces and level curves, and limits that must agree along every path."
+    prerequisites: [calculus/limits-and-continuity/continuity, geometry/vector-algebra/vector-components]
+  - id: calculus/multivariable-calculus/partial-derivatives
+    title: "Partial derivatives"
+    summary: "Rates of change with the other variables held fixed, and when mixed derivatives can be taken in either order."
+    prerequisites: [calculus/multivariable-calculus/functions-of-several-variables, calculus/derivatives/differentiation-rules]
+  - id: calculus/multivariable-calculus/total-derivative-and-jacobian
+    title: "Total derivative and Jacobian matrix"
+    summary: "The best linear approximation of a map between spaces, and the chain rule as a product of matrices."
+    prerequisites: [calculus/multivariable-calculus/partial-derivatives, algebra/linear-algebra/matrices]
+  - id: calculus/multivariable-calculus/extrema-of-functions-of-several-variables
+    title: "Extrema of functions of several variables"
+    summary: "Critical points classified by the Hessian matrix as minima, maxima or saddles."
+    prerequisites: [calculus/multivariable-calculus/partial-derivatives, algebra/linear-algebra/quadratic-forms, calculus/derivatives/taylors-theorem]
+  - id: calculus/multivariable-calculus/implicit-and-inverse-function-theorems
+    title: "Implicit and inverse function theorems"
+    summary: "When an equation can be solved locally for some of its variables, and when a map can be inverted near a point."
+    prerequisites: [calculus/multivariable-calculus/total-derivative-and-jacobian, algebra/linear-algebra/determinants]
+  - id: calculus/multivariable-calculus/multiple-integrals
+    title: "Multiple integrals"
+    summary: "Integrating over regions of the plane and of space by iterated single integrals, and swapping their order."
+    prerequisites: [calculus/integrals/fundamental-theorem-of-calculus, calculus/multivariable-calculus/functions-of-several-variables]
+  - id: calculus/multivariable-calculus/change-of-variables-in-multiple-integrals
+    title: "Change of variables in multiple integrals"
+    summary: "The Jacobian determinant as a local area factor, with polar, cylindrical and spherical coordinates."
+    prerequisites: [calculus/multivariable-calculus/multiple-integrals, calculus/multivariable-calculus/total-derivative-and-jacobian, algebra/linear-algebra/determinants]
+  - id: calculus/multivariable-calculus/line-integrals
+    title: "Line integrals"
+    summary: "Integrating a function or a vector field along a curve, and fields whose integral does not depend on the path."
+    prerequisites: [calculus/integrals/integration-by-substitution, calculus/multivariable-calculus/partial-derivatives, geometry/vector-algebra/dot-product]
+  - id: calculus/multivariable-calculus/surface-integrals
+    title: "Surface integrals"
+    summary: "Areas of curved surfaces and the flux of a vector field through them, by parametrisation."
+    prerequisites: [calculus/multivariable-calculus/multiple-integrals, calculus/multivariable-calculus/line-integrals, geometry/vector-algebra/cross-product]

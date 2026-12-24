@@ -1,0 +1,69 @@
+area: mathematical-logic
+title: Mathematical logic
+sections:
+- id: mathematical-logic/model-theory
+  title: "Proof and model theory"
+  pages:
+  - id: mathematical-logic/model-theory/first-order-structures
+    title: "First-order structures and theories"
+    summary: "Languages, the structures that interpret them, truth of a formula in a structure, and axioms with their models."
+    prerequisites: [discrete-mathematics/logic-and-proof/predicate-logic, discrete-mathematics/logic-and-proof/sets-relations-and-functions]
+  - id: mathematical-logic/model-theory/natural-deduction
+    title: "Natural deduction"
+    summary: "A formal system of proof with rules to introduce and eliminate each connective and quantifier."
+    prerequisites: [mathematical-logic/model-theory/first-order-structures]
+  - id: mathematical-logic/model-theory/completeness-theorem
+    title: "Gödel's completeness theorem"
+    summary: "Whatever is true in every model of the axioms can be proved from them, by building a model out of syntax."
+    prerequisites: [mathematical-logic/model-theory/natural-deduction]
+  - id: mathematical-logic/model-theory/compactness-theorem
+    title: "Compactness theorem"
+    summary: "If every finite part of a theory has a model so does the whole, with surprising models as a result."
+    prerequisites: [mathematical-logic/model-theory/completeness-theorem]
+  - id: mathematical-logic/model-theory/lowenheim-skolem-theorem
+    title: "Löwenheim-Skolem theorem"
+    summary: "Theories with an infinite model have models of many sizes, and Skolem's paradox of a countable set theory."
+    prerequisites: [mathematical-logic/model-theory/compactness-theorem, discrete-mathematics/logic-and-proof/cardinality-and-countability]
+  - id: mathematical-logic/model-theory/peano-arithmetic
+    title: "Peano arithmetic"
+    summary: "Axioms for the natural numbers, what they prove, and nonstandard models with infinite elements."
+    prerequisites: [mathematical-logic/model-theory/compactness-theorem, discrete-mathematics/logic-and-proof/mathematical-induction]
+  - id: mathematical-logic/model-theory/quantifier-elimination
+    title: "Quantifier elimination"
+    summary: "Theories in which every formula reduces to one without quantifiers, such as dense orders and the real field."
+    prerequisites: [mathematical-logic/model-theory/first-order-structures]
+  - id: mathematical-logic/model-theory/hyperreal-numbers
+    title: "Hyperreal numbers"
+    summary: "A number system with true infinitesimals, built with ultrafilters, and calculus done without limits."
+    prerequisites: [mathematical-logic/model-theory/compactness-theorem, calculus/derivatives/derivative]
+  - id: mathematical-logic/model-theory/intuitionistic-logic
+    title: "Intuitionistic logic"
+    summary: "Logic without the law of excluded middle, its meaning in terms of constructions, and Kripke models."
+    prerequisites: [mathematical-logic/model-theory/natural-deduction]
+- id: mathematical-logic/set-theory
+  title: "Set theory"
+  pages:
+  - id: mathematical-logic/set-theory/zermelo-fraenkel-set-theory
+    title: "Zermelo-Fraenkel set theory"
+    summary: "The axioms on which most mathematics is built, and how they avoid Russell's paradox."
+    prerequisites: [discrete-mathematics/logic-and-proof/predicate-logic, discrete-mathematics/logic-and-proof/sets-relations-and-functions]
+  - id: mathematical-logic/set-theory/construction-of-the-number-systems
+    title: "Construction of the number systems"
+    summary: "Building the naturals, integers, rationals and reals from sets, with Dedekind cuts and Cauchy sequences."
+    prerequisites: [mathematical-logic/set-theory/zermelo-fraenkel-set-theory, discrete-mathematics/logic-and-proof/equivalence-relations-and-partial-orders, calculus/functions-and-numbers/real-numbers]
+  - id: mathematical-logic/set-theory/ordinal-numbers
+    title: "Ordinal numbers"
+    summary: "Counting past infinity by order type, with their arithmetic and transfinite induction."
+    prerequisites: [mathematical-logic/set-theory/zermelo-fraenkel-set-theory, discrete-mathematics/logic-and-proof/mathematical-induction]
+  - id: mathematical-logic/set-theory/axiom-of-choice
+    title: "Axiom of choice"
+    summary: "Choosing an element from each of infinitely many sets, its equivalence with Zorn's lemma and well-ordering, and its strange consequences."
+    prerequisites: [mathematical-logic/set-theory/ordinal-numbers]
+  - id: mathematical-logic/set-theory/cardinal-numbers
+    title: "Cardinal numbers"
+    summary: "Sizes of infinite sets, the alephs, their arithmetic and cofinality."
+    prerequisites: [mathematical-logic/set-theory/axiom-of-choice, discrete-mathematics/logic-and-proof/cardinality-and-countability]
+  - id: mathematical-logic/set-theory/continuum-hypothesis
+    title: "Continuum hypothesis"
+    summary: "Whether a size lies between the integers and the reals, and why the usual axioms cannot decide it."
+    prerequisites: [mathematical-logic/set-theory/cardinal-numbers, mathematical-logic/model-theory/lowenheim-skolem-theorem]
