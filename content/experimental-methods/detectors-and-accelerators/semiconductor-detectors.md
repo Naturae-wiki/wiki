@@ -106,7 +106,7 @@ A pitch of $50\unit{\mu m}$ gives $14\unit{\mu m}$. Sharing of charge between ne
 
 ## Common mistakes
 
-- **Counting the charge twice.** $N$ pairs give a collected charge $Ne$, not $2Ne$. The electron and the hole of one pair together induce exactly one $e$ in the external circuit, each contributing the fraction of the voltage it falls through.
+- **Counting the charge twice.** $N$ pairs give a collected charge $Ne$, not $2Ne$. The electron and the hole of one pair together induce exactly one $e$ in the external circuit, each contributing the fraction of the plate's thickness that it crosses.
 - **Identifying $w$ with the band gap.** Using $1.12\unit{eV}$ for silicon would overestimate the signal by a factor of three.
 - **Expecting amplification.** In an ordinary silicon or germanium detector there is no gas-like multiplication, so low-noise electronics are essential. Avalanche photodiodes, which do multiply, are a separate design.
 - **Choosing silicon for gamma spectroscopy.** At $1\unit{MeV}$ the photoelectric effect in silicon is tiny because of its low atomic number. Silicon suits charged particles and soft X-rays; germanium suits gamma rays.

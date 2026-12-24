@@ -70,7 +70,7 @@ $$
 
 **Squeezed light with a mean field.** Displacing the squeezed vacuum by $\alpha$ moves the ellipse without deforming it. If the narrow axis points along the direction of $\alpha$, the amplitude is quiet and the phase is noisy; if it is perpendicular, the reverse.
 
-![Left: noise of four states in the plane of the two quadratures; dashed circles show the vacuum noise. A squeezed vacuum at the origin, a state with reduced amplitude noise and one with reduced phase noise, all with 6 decibels of squeezing. Right: noise of the measured quadrature relative to the vacuum, against its angle, for 10 decibels of squeezing. With a total efficiency of 0.9 (dashed) the minimum rises to about −7 decibels while the maximum hardly changes.](../../../figures/optics/quantum-optics/squeezed-noise-ellipses.svg)
+![Left: noise of three states in the plane of the two quadratures; dashed circles show the vacuum noise. A squeezed vacuum at the origin, a state with reduced amplitude noise and one with reduced phase noise, all with 6 decibels of squeezing. Right: noise of the measured quadrature relative to the vacuum, against its angle, for 10 decibels of squeezing. With a total efficiency of 0.9 (dashed) the minimum rises to about −7 decibels while the maximum hardly changes.](../../../figures/optics/quantum-optics/squeezed-noise-ellipses.svg)
 
 ## Photon statistics
 

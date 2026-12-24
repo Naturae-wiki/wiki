@@ -27,7 +27,7 @@ The theoretical form of the diagram plots
 
 The effective temperature is the one defined for [stellar atmospheres](stellar-atmospheres.md): the temperature of a blackbody that radiates the same flux as the star's surface.
 
-The reversed axis is a historical accident. Ejnar Hertzsprung in 1911 and Henry Norris Russell in 1913, independently, plotted absolute magnitude against spectral type or colour, not temperature. The spectral types O, B, A, F, G, K, M run from the hottest stars to the coolest. Observers still use such a version, the **colour–magnitude diagram**: absolute magnitude, brighter upwards, against a colour index such as $B-V$, bluer to the left. The conversion between the two versions uses model atmospheres.
+The reversed axis is a historical accident. Ejnar Hertzsprung in 1911 and Henry Norris Russell in 1913, independently, plotted magnitude against colour or spectral type, not temperature. (Hertzsprung used star clusters, whose members are all at nearly the same distance, so that apparent magnitudes were enough.) The spectral types O, B, A, F, G, K, M run from the hottest stars to the coolest. Observers still use such a version, the **colour–magnitude diagram**: absolute magnitude, brighter upwards, against a colour index such as $B-V$, bluer to the left. The conversion between the two versions uses model atmospheres.
 
 ## Lines of constant radius
 

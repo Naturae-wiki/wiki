@@ -36,7 +36,7 @@ With these signs the interval has a direct meaning:
 
 - $\dd s^2 < 0$, **timelike**: a clock can travel from one event to the other, and it ticks $\dd\tau = \sqrt{-\dd s^2}/c$;
 - $\dd s^2 > 0$, **spacelike**: a freely falling observer for whom the events are simultaneous measures the distance $\sqrt{\dd s^2}$;
-- $\dd s^2 = 0$, **lightlike**: only light in vacuum can connect them.
+- $\dd s^2 = 0$, **lightlike**: only something that moves at the speed $c$, such as light in vacuum, can connect them.
 
 The time shown by a clock moving along a worldline $x^\mu(\lambda)$, with $\lambda$ any parameter that increases along it, is the sum of the small pieces:
 

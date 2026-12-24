@@ -17,7 +17,7 @@ reviews: []
 ---
 Some transparent materials give off a faint flash of light when a fast charged particle crosses them. The flash is called a **scintillation**, and the material a **scintillator**. In the early days of nuclear physics people counted these flashes by eye, sitting in the dark with a microscope. In 1944 Samuel Curran and W. R. Baker replaced the eye with the **photomultiplier**, a tube that turns even a single photon into a measurable pulse of current, and the scintillation counter became one of the most widely used radiation detectors.
 
-The idea is a chain of conversions, each roughly proportional to the previous one: energy deposited by the radiation, number of light photons, number of electrons released by a photodetector, charge at the output. The size of the final pulse therefore measures the energy deposited, and its start marks the time of arrival. Because scintillators are solids or liquids, a few centimetres can absorb gamma rays that would cross a gas detector unnoticed.
+The idea is a chain of conversions, each roughly proportional to the previous one: energy deposited by the radiation, number of light photons, number of electrons released by a photodetector, charge at the output. The size of the final pulse therefore measures the energy deposited, and its start marks the time of arrival. Because most scintillators are solids or liquids, a few centimetres can absorb gamma rays that would cross a gas detector unnoticed.
 
 ## Why some materials scintillate
 
@@ -54,7 +54,7 @@ $$
 
 with $e$ the [elementary charge](../../electromagnetism/electrostatics-in-vacuum/electric-charge.md).
 
-**Example.** A gamma ray of $662\unit{keV}$ from caesium-137 leaves all its energy in NaI(Tl). It makes $0.662\times38\,000 \approx 25\,000$ photons. With $\eta = 0.2$, $N_\text{pe} \approx 5000$. Ten dynodes with $\delta = 4$ give $G = 4^{10} \approx 1.05\times10^6$, so $Q \approx 5000\times1.05\times10^6\times1.6\times10^{-19}\unit{C} \approx 0.8\unit{nC}$. Since the light fades as $e^{-t/\tau}$, the peak current is about $Q/\tau = 0.8\unit{nC}/230\unit{ns} \approx 3.7\unit{mA}$, or $0.18\unit{V}$ across $50\unit{\Omega}$, easy to record without further amplification.
+**Example.** A gamma ray of $662\unit{keV}$ from caesium-137 leaves all its energy in NaI(Tl). It makes $0.662\times38\,000 \approx 25\,000$ photons. With $\eta = 0.2$, $N_\text{pe} \approx 5000$. Ten dynodes with $\delta = 4$ give $G = 4^{10} \approx 1.05\times10^6$, so $Q \approx 5000\times1.05\times10^6\times1.6\times10^{-19}\unit{C} \approx 0.84\unit{nC}$. Since the light fades as $e^{-t/\tau}$, the peak current is about $Q/\tau = 0.84\unit{nC}/230\unit{ns} \approx 3.7\unit{mA}$, or $0.18\unit{V}$ across $50\unit{\Omega}$, easy to record without further amplification.
 
 Semiconductor light sensors are now common alternatives. A silicon photomultiplier is an array of tiny photodiodes, each working like a Geiger counter for single photons. It is compact, and unlike the vacuum tube it works in a magnetic field.
 

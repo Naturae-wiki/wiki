@@ -135,7 +135,7 @@ It circles the Earth in $2\pi r/v_{\nabla B} = 5.3\times10^3\unit{s}$, about $88
 
 - **Dimensions.** $\mu\nabla B/(qB)$ is $\mathrm{(J/T)(T/m)/(C\,T)} = \mathrm{N/(C\,T)} = \mathrm{m/s}$.
 - **Uniform field.** For $\nabla B\to0$ and $R_c\to\infty$ both drifts vanish.
-- **Numerical orbit.** The orbits in the figure have $r_L/L=0.25$ for the ion, not really small. The computed ion drift is $0.112\,v_\perp$, against $0.125\,v_\perp$ from the formula: right to about $10\%$, even here.
+- **Numerical orbit.** The orbits in the figure have $r_L/L=0.25$ for the ion, not really small. Averaged over whole turns, the computed ion drift is $0.126\,v_\perp$, against $0.125\,v_\perp$ from the formula: right to about $1\%$, even here.
 - **Energy.** $\vec v_{\nabla B}$ and $\vec v_c$ come from a magnetic force, which does no work. They change the energy only if they carry the particle along an electric field.
 
 ## Common mistakes and limits

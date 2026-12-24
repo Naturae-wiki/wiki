@@ -149,4 +149,4 @@ With a true cosmological constant, matter thins out and $H$ tends to $H_0\sqrt{\
 
 ## Connections
 
-The page interprets the observations described in [accelerating expansion](accelerating-expansion.md). The densities enter the *Friedmann equations* and the *cosmological parameters*. The same equation of state, at an energy density larger by more than a hundred powers of ten, drove *inflationary expansion*.
+The page interprets the observations described in [accelerating expansion](accelerating-expansion.md). The densities enter the *Friedmann equations* and the *cosmological parameters*. Nearly the same equation of state, at an enormously larger energy density, is thought to have driven *inflationary expansion*.

@@ -101,7 +101,7 @@ provided light scattered twice does not come back into the beam.
 At $15\,^\circ\mathrm C$ and $101\,325\unit{Pa}$, $N = 2.55\times10^{25}\unit{m^{-3}}$ and $n - 1 = 2.79\times10^{-4}$ for green light. Then $\alpha/4\pi\varepsilon_0 = 1.74\times10^{-30}\unit{m^3}$, the cube of $0.12\unit{nm}$: the size of a molecule. At $500\unit{nm}$
 
 $$
-\sigma = \frac{32\pi^3\,(2.79\times10^{-4})^2}{3\,(2.55\times10^{25})^2\,(5.00\times10^{-7})^4}\unit{m^2} = 6.4\times10^{-31}\unit{m^2}
+\sigma = \frac{32\pi^3\,(2.79\times10^{-4})^2}{3\,(2.55\times10^{25})^2\,(5.00\times10^{-7})^4}\unit{m^2} = 6.3\times10^{-31}\unit{m^2}
 $$
 
 Light of this colour would travel $1/N\sigma = 62\unit{km}$ in sea-level air before weakening by a factor $e$. We neglect here that air molecules are not perfectly isotropic, which raises $\sigma$ by about $5\%$, and that $n$ depends slightly on $\lambda$.

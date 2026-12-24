@@ -10,13 +10,13 @@ references:
     author: Wikipedia contributors
     url: https://en.wikipedia.org/wiki/H_II_region
     license: CC-BY-SA-4.0
-    note: Checked sizes, densities, temperature near 10 000 K, H-alpha at 656.3 nm and the H-beta ratio, lifetime, the Orion Nebula (1610, 500 pc), Tarantula Nebula and Bowen's explanation of 500.7 nm.
+    note: Checked sizes, densities, temperature near 10 000 K, H-alpha at 656.3 nm and the H-beta ratio, lifetime, the Orion Nebula (1610), Tarantula Nebula and Bowen's explanation of 500.7 nm.
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
 ---
 
-A newborn massive star is so hot that much of its light is ultraviolet, energetic enough to tear hydrogen atoms apart. The gas around it becomes a glowing bubble of protons and electrons, with a sharp edge beyond which hydrogen is almost untouched. This bubble is an **HII region**, written "H two": astronomers call neutral hydrogen HI and ionized hydrogen HII. The Orion Nebula, about $500\unit{pc}$ away, is the best known. The picture to keep in mind is a bucket with a hole in it. Photons pour in and ionize; electrons and protons keep finding each other and recombining. The bubble grows until the losses, summed over its whole volume, use up every ionizing photon the star supplies.
+A newborn massive star is so hot that much of its light is ultraviolet, energetic enough to tear hydrogen atoms apart. The gas around it becomes a glowing bubble of protons and electrons, with a sharp edge beyond which hydrogen is almost untouched. This bubble is an **HII region**, written "H two": astronomers call neutral hydrogen HI and ionized hydrogen HII. The Orion Nebula, about $400\unit{pc}$ away, is the best known. The picture to keep in mind is a bucket with a hole in it. Photons pour in and ionize; electrons and protons keep finding each other and recombining. The bubble grows until the losses, summed over its whole volume, use up every ionizing photon the star supplies.
 
 ## Ionization and recombination
 
@@ -78,7 +78,7 @@ $$
 
 for $Q = 10^{49}\unit{s^{-1}}$. Astronomers use this relation to estimate the rate at which whole galaxies form massive stars.
 
-The temperature is set by a thermostat. Each ionization leaves an electron with the energy the photon had above $13.6\unit{eV}$, here $5\unit{eV}$ on average. Collisions share it through the gas and spend it exciting ions of oxygen and nitrogen, whose forbidden lines carry the energy away. Exciting the $500.7\unit{nm}$ line of $\mathrm{O^{2+}}$ costs $2.5\unit{eV}$, equivalent to $29\,000\unit K$, so the cooling contains the factor $e^{-29\,000\unit K/T}$. It is $3.4$ times larger at $10\,000$ than at $7000\unit K$. This steepness holds nearly all HII regions between about $7000$ and $12\,000\unit K$, whatever the brightness of the star. Gas poor in oxygen cools badly and is hotter.
+The temperature is set by a thermostat. Each ionization leaves an electron with the energy the photon had above $13.6\unit{eV}$, here $5\unit{eV}$ on average. Collisions share it through the gas and spend it exciting ions of oxygen and nitrogen, whose forbidden lines carry the energy away. Exciting the $500.7\unit{nm}$ line of $\mathrm{O^{2+}}$ costs $2.5\unit{eV}$, equivalent to $29\,000\unit K$, so the cooling contains the factor $e^{-29\,000\unit K/T}$. It is $3.5$ times larger at $10\,000$ than at $7000\unit K$. This steepness holds nearly all HII regions between about $7000$ and $12\,000\unit K$, whatever the brightness of the star. Gas poor in oxygen cools badly and is hotter.
 
 ## Expansion
 

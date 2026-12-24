@@ -72,7 +72,7 @@ $$
 P_K = \frac{(1-\rho)\,\rho^K}{1-\rho^{K+1}} .
 $$
 
-With a single place, $K=1$, this is $\rho/(1+\rho)$, the same as the non-extending dead time. At $\rho=0.5$ the loss is $33\%$ for $K=1$, $3.2\%$ for $K=4$ and $0.2\%$ for $K=8$. A few buffers remove nearly all the dead time without making the readout faster. But no buffer helps if $\rho>1$: then the average rate itself exceeds what the readout can digest.
+With a single place, $K=1$, this is $\rho/(1+\rho)$, the same as the non-extending dead time. At $\rho=0.5$ the loss is $33\%$ for $K=1$, $3.2\%$ for $K=4$ and $0.2\%$ for $K=8$. A few buffers remove nearly all the dead time without making the readout faster. But if $\rho>1$ no buffer, however large, brings the loss below $1-1/\rho$: then the average rate itself exceeds what the readout can digest.
 
 ## Several levels
 

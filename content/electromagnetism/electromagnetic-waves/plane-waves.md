@@ -51,7 +51,7 @@ This is the [wave equation](../../differential-equations/partial-differential-eq
 
 Let the fields depend only on $z$ and $t$.
 
-**The components along $z$ do not wave.** The divergence equations reduce to $\partial E_z/\partial z = 0$ and $\partial B_z/\partial z = 0$. The $z$ component of a curl contains only derivatives with respect to $x$ and $y$, which vanish, so the curl equations give $\partial E_z/\partial t = 0$ and $\partial B_z/\partial t = 0$. Both components are constant in space and time: a static uniform field, not part of any wave, which we set to zero. Electromagnetic waves in vacuum are **transverse**.
+**The components along $z$ do not wave.** The divergence equations reduce to $\partial E_z/\partial z = 0$ and $\partial B_z/\partial z = 0$. The $z$ component of a curl contains only derivatives with respect to $x$ and $y$, which vanish, so the curl equations give $\partial E_z/\partial t = 0$ and $\partial B_z/\partial t = 0$. Both components are constant in space and time: a static uniform field, not part of any wave, which we set to zero. Electromagnetic plane waves in vacuum are **transverse**.
 
 **The other components pair up.** The $y$ component of Faraday's law and the $x$ component of the Ampere-Maxwell law involve only $E_x$ and $B_y$:
 

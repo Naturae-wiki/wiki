@@ -130,7 +130,7 @@ One lens converges and the other diverges. For a converging doublet the convergi
 ## Checks
 
 - **Dimensions.** $h^3/f^2$ is a length. Every term of $W$ is $\mathrm{m^{-3}}\cdot\mathrm{m^4}$.
-- **Paraxial limit.** As $h$ and $y'$ tend to zero, every error vanishes faster than $h$ and $y'$ themselves.
+- **Paraxial limit.** As $h$ and $y'$ tend to zero, each of the five errors vanishes faster than $h$ and $y'$ themselves. Chromatic aberration does not: its blur falls only in proportion to $h$.
 - **Symmetric mirror.** If a stop is placed at the centre of curvature of a spherical mirror, every direction is equivalent to every other. There is no special axis, so coma and astigmatism vanish. The images lie on a sphere of radius $R/2$ about $C$: field curvature remains, and so does spherical aberration.
 - **One glass.** If $V_1 = V_2$, the doublet formulas give $f_1 = f_2 = 0$, lenses of infinite power: an achromat in contact needs two glasses.
 
