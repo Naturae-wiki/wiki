@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 410" width="680" height="410" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<rect x="412" y="30" width="238" height="240" fill="#2F5D7C" fill-opacity="0.08"/>
+<path d="M80 30V270H650" fill="none" stroke="#2b2724"/>
+<path d="M75 270H80" stroke="#2b2724"/>
+<text x="71" y="275" text-anchor="end">1</text>
+<path d="M75 190H80" stroke="#2b2724"/>
+<text x="63" y="195" text-anchor="end">10</text>
+<text x="64" y="189" font-size="11">3</text>
+<path d="M75 110H80" stroke="#2b2724"/>
+<text x="63" y="115" text-anchor="end">10</text>
+<text x="64" y="109" font-size="11">6</text>
+<path d="M75 30H80" stroke="#2b2724"/>
+<text x="63" y="35" text-anchor="end">10</text>
+<text x="64" y="29" font-size="11">9</text>
+<path d="M80 270v5" stroke="#2b2724"/>
+<text x="80" y="289" text-anchor="middle">0</text>
+<path d="M175 270v5" stroke="#2b2724"/>
+<text x="175" y="289" text-anchor="middle">2</text>
+<path d="M270 270v5" stroke="#2b2724"/>
+<text x="270" y="289" text-anchor="middle">4</text>
+<path d="M365 270v5" stroke="#2b2724"/>
+<text x="365" y="289" text-anchor="middle">6</text>
+<path d="M460 270v5" stroke="#2b2724"/>
+<text x="460" y="289" text-anchor="middle">8</text>
+<path d="M555 270v5" stroke="#2b2724"/>
+<text x="555" y="289" text-anchor="middle">10</text>
+<path d="M650 270v5" stroke="#2b2724"/>
+<text x="650" y="289" text-anchor="middle">12</text>
+<text x="365" y="306" text-anchor="middle">days after entry</text>
+<text transform="translate(28 150) rotate(-90)" text-anchor="middle">number of microbes</text>
+<polyline points="80,217 264,30" fill="none" stroke="#8C3B2E" stroke-width="2.4" stroke-dasharray="7 4"/>
+<polyline points="80,217 412,160 560,270" fill="none" stroke="#2F5D7C" stroke-width="2.4" stroke-dasharray="none"/>
+<polyline points="80,217 421,270" fill="none" stroke="#5B7F3A" stroke-width="2.4" stroke-dasharray="2 4"/>
+<text x="274" y="46" fill="#8C3B2E">no defence: doubles every 4 h</text>
+<text x="275" y="149" fill="#2F5D7C">innate killing slows growth</text>
+<text x="508" y="187" fill="#2F5D7C">adaptive response joins</text>
+<text x="104" y="262" fill="#5B7F3A">innate killing beats growth</text>
+<text x="80" y="335" font-weight="bold">Order in which the layers act (approximate, not to scale)</text>
+<rect x="80" y="349" width="150" height="50" rx="7" fill="#B07A2A" fill-opacity="0.13" stroke="#B07A2A" stroke-width="1.6"/>
+<text x="155" y="370" text-anchor="middle" font-weight="bold">Barriers</text>
+<text x="155" y="388" text-anchor="middle">always in place</text>
+<rect x="250" y="349" width="180" height="50" rx="7" fill="#5B7F3A" fill-opacity="0.13" stroke="#5B7F3A" stroke-width="1.6"/>
+<text x="340" y="370" text-anchor="middle" font-weight="bold">Innate response</text>
+<text x="340" y="388" text-anchor="middle">minutes to hours</text>
+<rect x="450" y="349" width="200" height="50" rx="7" fill="#2F5D7C" fill-opacity="0.13" stroke="#2F5D7C" stroke-width="1.6"/>
+<text x="550" y="370" text-anchor="middle" font-weight="bold">Adaptive response</text>
+<text x="550" y="388" text-anchor="middle">days; then memory</text>
+<path d="M232 374h10m-5 -4l5 4l-5 4" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M432 374h10m-5 -4l5 4l-5 4" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,4 @@
+Sources opened: Wikipedia "Positron emission tomography"; Vandenberghe 2016; Gavriilidis 2022; Bouchareb 2024. Read but not listed (licence not confirmed): Alqahtani 2023 doi 10.1016/j.jsps.2022.12.013 (99mTc 6.03 h, resolution PET 5-7 mm, SPECT 10-14 mm); Du & Jones 2023 doi 10.1186/s40658-022-00523-6 (0.0022 D term).
+Computed: mu of water from Klein-Nishina: 0.0958/cm at 511 keV; 0.151/cm at 140 keV is Compton only, so slightly low. Collimator 7.5 and 8.3 mm, g = 1.6e-4; ring 0.243, pair 0.155; TOF 75 mm; 2.7 mm; decay fractions.
+Assumed: collimator and ring dimensions, 0.8 detection probability, 3.5 mm intrinsic resolution.
+MLEM is motivated from the likelihood condition; convergence is not proved. FDG uptake in inflammation and the partial volume effect are standard facts not traced to a primary source.

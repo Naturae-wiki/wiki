@@ -1,0 +1,5 @@
+Sources: Wikipedia Thermoregulation; Morrison 2016 and Scheel 2022 (CC BY). PubMed abstracts used but not open, so not in references: Baker 2019 (doi 10.1080/23328940.2019.1632145: 2-4 million eccrine glands, cholinergic control, latent heat, heat acclimation); Charkoudian 2003 (10.4065/78.5.603: skin flow 6-8 L/min, active vasodilation 80-90 %); Haman & Blondin 2017 (10.1080/23328940.2017.1328999: shivering versus brown fat in adults).
+Derived and recomputed by script: zone limits, sweat rate 0.8 L/h, 8 K/h, figure curves.
+Assumed: 100 W at rest, conductances 5 and 14.3 W/K (invented so that the zone is 17-30 C, stated in text), 800 W exercise, 20 % efficiency, dry loss 100 W, specific heat 3.5 kJ/(kg K).
+Not checked in an opened source: babies and older people regulating less well, importance of brown fat in newborns, resting cardiac output below 6 L/min, behaviour as the most powerful effector. The critical wet-bulb value about 31 C comes from Wikipedia (a 2022 study in young healthy adults).
+No treatment or drug statements are made.

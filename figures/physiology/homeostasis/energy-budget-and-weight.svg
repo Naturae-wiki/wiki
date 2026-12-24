@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 350" width="680" height="350" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<text x="75" y="30" text-anchor="middle" font-weight="bold">whole day</text>
+<text x="230" y="30" text-anchor="middle" font-weight="bold">basal part, by organ</text>
+<rect x="20" y="132" width="46" height="168" fill="#2F5D7C" fill-opacity=".3" stroke="#2b2724"/>
+<text x="43" y="220" text-anchor="middle">70 %</text>
+<text x="72" y="220" text-anchor="start" font-size="11">basal</text>
+<rect x="20" y="84" width="46" height="48" fill="#5B7F3A" fill-opacity=".3" stroke="#2b2724"/>
+<text x="43" y="112" text-anchor="middle">20 %</text>
+<text x="72" y="112" text-anchor="start" font-size="11">activity</text>
+<rect x="20" y="60" width="46" height="24" fill="#B07A2A" fill-opacity=".3" stroke="#2b2724"/>
+<text x="43" y="76" text-anchor="middle">10 %</text>
+<text x="72" y="76" text-anchor="start" font-size="11">digestion</text>
+<rect x="180" y="235" width="46" height="65" fill="#8C3B2E" fill-opacity=".3" stroke="#2b2724"/>
+<text x="203" y="271" text-anchor="middle">27 %</text>
+<text x="232" y="271" text-anchor="start" font-size="11">liver</text>
+<rect x="180" y="189" width="46" height="46" fill="#2F5D7C" fill-opacity=".3" stroke="#2b2724"/>
+<text x="203" y="216" text-anchor="middle">19 %</text>
+<text x="232" y="216" text-anchor="start" font-size="11">brain</text>
+<rect x="180" y="146" width="46" height="43" fill="#5B7F3A" fill-opacity=".3" stroke="#2b2724"/>
+<text x="203" y="171" text-anchor="middle">18 %</text>
+<text x="232" y="171" text-anchor="start" font-size="11">muscle</text>
+<rect x="180" y="122" width="46" height="24" fill="#B07A2A" fill-opacity=".3" stroke="#2b2724"/>
+<text x="203" y="138" text-anchor="middle">10 %</text>
+<text x="232" y="138" text-anchor="start" font-size="11">kidneys</text>
+<rect x="180" y="105" width="46" height="17" fill="#8C3B2E" fill-opacity=".3" stroke="#2b2724"/>
+<text x="203" y="117" text-anchor="middle">7 %</text>
+<text x="232" y="117" text-anchor="start" font-size="11">heart</text>
+<rect x="180" y="59" width="46" height="46" fill="#999999" fill-opacity=".3" stroke="#2b2724"/>
+<text x="203" y="86" text-anchor="middle">19 %</text>
+<text x="232" y="86" text-anchor="start" font-size="11">other</text>
+<path d="M116 210L178 60M116 222L178 300" stroke="#2b2724" stroke-dasharray="3 3"/>
+<g fill="none" stroke="#2b2724"><path d="M385 60V300H660"/><path d="M385 300v4M440 300v4M495 300v4M550 300v4M605 300v4M660 300v4M385 300h-4M385 266h-4M385 231h-4M385 197h-4M385 163h-4M385 129h-4M385 94h-4M385 60h-4"/>
+<path d="M385 129H660" stroke-dasharray="2 4"/>
+<polyline points="385,300 396,265 407,236 418,214 429,196 440,182 451,171 462,162 473,155 484,150 495,145 506,142 517,139 528,137 539,135 550,134 561,133 572,132 583,131 594,131 605,130 616,130 627,130 638,129 649,129 660,129" stroke="#2F5D7C" stroke-width="2.5"/>
+<path d="M385 300L452 60" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="7 4"/></g>
+<text x="385" y="318" text-anchor="middle">0</text>
+<text x="440" y="318" text-anchor="middle">1</text>
+<text x="495" y="318" text-anchor="middle">2</text>
+<text x="550" y="318" text-anchor="middle">3</text>
+<text x="605" y="318" text-anchor="middle">4</text>
+<text x="660" y="318" text-anchor="middle">5</text>
+<text x="377" y="304" text-anchor="end">0</text>
+<text x="377" y="270" text-anchor="end">1</text>
+<text x="377" y="235" text-anchor="end">2</text>
+<text x="377" y="201" text-anchor="end">3</text>
+<text x="377" y="167" text-anchor="end">4</text>
+<text x="377" y="133" text-anchor="end">5</text>
+<text x="377" y="98" text-anchor="end">6</text>
+<text x="377" y="64" text-anchor="end">7</text>
+<text x="522" y="338" text-anchor="middle">years after the change in intake</text>
+<text transform="translate(356 180) rotate(-90)" text-anchor="middle">change in body mass / kg</text>
+<text x="520" y="30" text-anchor="middle" font-weight="bold">intake raised by 500 kJ/day</text>
+<text x="462" y="84" text-anchor="start" fill="#8C3B2E">static rule: no limit</text>
+<text x="517" y="173" text-anchor="start" fill="#2F5D7C">model: settles at 5 kg</text>
+</svg>

@@ -1,0 +1,4 @@
+Sources opened: Wikipedia ROC (WebFetch, formulas not visible in the extract); Colak et al. 2012 full text (CC BY 3.0), eqs 1-10. Also read, not listed because CC BY 2.0 is not in the schema: pROC paper, PMC3068975.
+Derived and checked numerically: AUC = P(X1>X0) (integral 0.92135 = Phi(sqrt 2)), slope = f1/f0, Youden at c = 1 (J 0.683), cost optimum c = 2.10 (grid search agrees), Se 0.461, FPR 0.018; PPV 5.1 % at p = 1 %. Ten-person AUC 0.78 by trapezoids and by pairs.
+Invented: ten values, cost ratios. Marker is that of the sensitivity page.
+Slope formula and cost formula are derived, not found in the listed sources. "Cut-off tuned on the same data does worse" is argued, not sourced.

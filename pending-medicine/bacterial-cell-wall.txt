@@ -1,0 +1,5 @@
+Sources opened: the four references, plus two not openly licensed and so not listed: Yao et al. 1999, J Bacteriol 181:6865 (abstract: E. coli sacculus 3 nm dry, doubling when hydrated; modulus 2.5e7 N/m^2; 12 % per atm; turgor 3-5 atm from Koch) and Hwang et al. 2018, BBA 1860:2566 (turgor estimates 0.3-5 atm; bilayer rupture near 90 mN/m in simulation; outer membrane shares load at low turgor).
+Conflict: Wikipedia gives 7-8 nm for gram-negative peptidoglycan, Yao about 6 nm hydrated; the text says "a few nanometres".
+Derived: Laplace stresses, 1.8e7 and 0.9e7 Pa, p*r = 0.11 N/m, 12 % axial strain with my assumed r = 0.35 um (the abstract states no radius, so the match is indicative).
+Not verified against an opened source: that intact outer membranes largely exclude vancomycin (inferred from Bohl & Aihara on lpxP mutants); osmotic protection of protoplasts; bursting under penicillin; endotoxin release on lysis or by shed membrane; direct cross-link in E. coli.
+Figure: original schematic.

@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" width="760" height="430" font-family="DejaVu Sans, Verdana, sans-serif" fill="#2b2724" stroke-linejoin="round" stroke-linecap="round">
+<text x="10" y="18" text-anchor="start" font-size="13" font-weight="bold">Chambers, valves and flow (front view, schematic)</text>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2b2724"/></marker></defs>
+<path d="M322 248C322 190 262 170 262 84L294 84C294 150 356 180 356 248Z" fill="#edd9d4" stroke="#8C3B2E" stroke-width="1.6"/>
+<path d="M145 238V150Q146 146 150 146H226Q230 146 230 150V238Z" fill="#2F5D7C" fill-opacity="0.22" stroke="#2b2724" stroke-width="4"/>
+<path d="M366 238V150Q367 146 371 146H446Q450 146 450 150V238Z" fill="#8C3B2E" fill-opacity="0.18" stroke="#2b2724" stroke-width="4"/>
+<path d="M138 242Q172 342 276 364Q330 424 388 414Q476 352 478 242Z" fill="#B07A2A" fill-opacity="0.4" stroke="#2b2724" stroke-width="1.4"/>
+<path d="M148 246H278L290 324Q292 354 272 345Q180 322 148 246Z" fill="#fff"/>
+<path d="M148 246H278L290 324Q292 354 272 345Q180 322 148 246Z" fill="#2F5D7C" fill-opacity="0.22" stroke="#2b2724" stroke-width="1.2"/>
+<path d="M320 246H450Q446 324 384 380Q344 392 332 324Z" fill="#fff"/>
+<path d="M320 246H450Q446 324 384 380Q344 392 332 324Z" fill="#8C3B2E" fill-opacity="0.18" stroke="#2b2724" stroke-width="1.2"/>
+<path d="M242 248C242 190 312 160 312 84L346 84C346 176 276 196 276 248Z" fill="#d5dfe6" stroke="#2F5D7C" stroke-width="1.6"/>
+<path d="M156 146V92H184V146" fill="#2F5D7C" fill-opacity="0.22" stroke="#2F5D7C" stroke-width="1.4"/>
+<path d="M145 200H104V226H145" fill="#2F5D7C" fill-opacity="0.22" stroke="#2F5D7C" stroke-width="1.4"/>
+<path d="M450 160H492V178H450" fill="#8C3B2E" fill-opacity="0.18" stroke="#8C3B2E" stroke-width="1.4"/>
+<path d="M450 192H492V210H450" fill="#8C3B2E" fill-opacity="0.18" stroke="#8C3B2E" stroke-width="1.4"/>
+<path d="M148 242L184 270M230 242L194 270" fill="none" stroke="#8C3B2E" stroke-width="3"/>
+<path d="M366 242L402 270M448 242L412 270" fill="none" stroke="#8C3B2E" stroke-width="3"/>
+<path d="M184 270L204 312M194 270L210 312M402 270L382 330M412 270L390 330" fill="none" stroke="#2b2724" stroke-width="1"/>
+<path d="M194 330Q206 296 220 336Z" fill="#B07A2A" fill-opacity="0.8" stroke="#2b2724" stroke-width="1"/>
+<path d="M377 376Q384 318 400 362Z" fill="#B07A2A" fill-opacity="0.8" stroke="#2b2724" stroke-width="1"/>
+<path d="M243 236Q252 246 259 236Q266 246 275 236M323 236Q332 246 339 236Q346 246 355 236" fill="none" stroke="#8C3B2E" stroke-width="3"/>
+<path d="M170 104V136" fill="none" stroke="#2b2724" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M108 213H140" fill="none" stroke="#2b2724" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M189 206V258" fill="none" stroke="#2b2724" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M259 300V262" fill="none" stroke="#2b2724" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M327 138V104" fill="none" stroke="#2b2724" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M488 169H456M488 201H456" fill="none" stroke="#2b2724" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M407 206V258" fill="none" stroke="#2b2724" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M339 300V262" fill="none" stroke="#2b2724" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M279 124V104" fill="none" stroke="#2b2724" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="187" y="184" text-anchor="middle" font-size="15" font-weight="bold">RA</text>
+<text x="408" y="184" text-anchor="middle" font-size="15" font-weight="bold">LA</text>
+<text x="232" y="292" text-anchor="middle" font-size="15" font-weight="bold">RV</text>
+<text x="356" y="318" text-anchor="middle" font-size="15" font-weight="bold">LV</text>
+<text x="248" y="74" text-anchor="middle" font-size="12">aorta</text>
+<text x="330" y="74" text-anchor="start" font-size="12">pulmonary trunk</text>
+<text x="150" y="74" text-anchor="middle" font-size="11">superior</text>
+<text x="150" y="87" text-anchor="middle" font-size="11">vena cava</text>
+<text x="54" y="210" text-anchor="middle" font-size="11">inferior</text>
+<text x="54" y="223" text-anchor="middle" font-size="11">vena cava</text>
+<text x="498" y="178" text-anchor="start" font-size="11">pulmonary</text>
+<text x="498" y="191" text-anchor="start" font-size="11">veins (4)</text>
+<text x="6" y="268" text-anchor="start" font-size="11">tricuspid valve</text>
+<path d="M98 264L164 256" fill="none" stroke="#2b2724" stroke-width="1.2"/>
+<text x="6" y="281" text-anchor="start" font-size="11">(3 cusps)</text>
+<text x="6" y="330" text-anchor="start" font-size="11">right ventricle:</text>
+<path d="M98 326L170 311" fill="none" stroke="#2b2724" stroke-width="1.2"/>
+<text x="6" y="343" text-anchor="start" font-size="11">thin wall</text>
+<text x="498" y="250" text-anchor="start" font-size="11">mitral valve</text>
+<path d="M494 246L434 252" fill="none" stroke="#2b2724" stroke-width="1.2"/>
+<text x="498" y="263" text-anchor="start" font-size="11">(2 cusps)</text>
+<text x="498" y="306" text-anchor="start" font-size="11">left ventricle:</text>
+<path d="M494 302L456 312" fill="none" stroke="#2b2724" stroke-width="1.2"/>
+<text x="498" y="319" text-anchor="start" font-size="11">thick wall</text>
+<text x="460" y="384" text-anchor="start" font-size="11">papillary muscle</text>
+<path d="M457 380L390 362" fill="none" stroke="#2b2724" stroke-width="1.2"/>
+<text x="460" y="397" text-anchor="start" font-size="11">and chordae</text>
+<text x="262" y="416" text-anchor="start" font-size="11">septum</text>
+<path d="M288 403L307 330" fill="none" stroke="#2b2724" stroke-width="1.2"/>
+<text x="194" y="104" text-anchor="start" font-size="11">pulmonary</text>
+<text x="194" y="117" text-anchor="start" font-size="11">valve</text>
+<text x="194" y="130" text-anchor="start" font-size="11">(3 cusps)</text>
+<text x="498" y="112" text-anchor="start" font-size="11">aortic valve</text>
+<text x="498" y="125" text-anchor="start" font-size="11">(3 cusps)</text>
+<path d="M238 134L250 236M494 108L358 132L350 236" fill="none" stroke="#2b2724" stroke-width="1.2"/>
+<text x="604" y="18" text-anchor="start" font-size="13" font-weight="bold">Layers of the wall</text>
+<rect x="606" y="40" width="24" height="40" fill="#8C3B2E" fill-opacity="0.18" stroke="#2b2724"/>
+<text x="638" y="64" text-anchor="start" font-size="11">chamber (blood)</text>
+<rect x="606" y="80" width="24" height="12" fill="#2b2724" fill-opacity="0.45" stroke="#2b2724"/>
+<text x="638" y="90" text-anchor="start" font-size="11">endocardium</text>
+<rect x="606" y="92" width="24" height="118" fill="#B07A2A" fill-opacity="0.45" stroke="#2b2724"/>
+<text x="638" y="155" text-anchor="start" font-size="11">myocardium</text>
+<rect x="606" y="210" width="24" height="32" fill="#5B7F3A" fill-opacity="0.5" stroke="#2b2724"/>
+<text x="638" y="224" text-anchor="start" font-size="11">epicardium</text>
+<rect x="606" y="242" width="24" height="26" fill="#2F5D7C" fill-opacity="0.12" stroke="#2b2724"/>
+<text x="638" y="259" text-anchor="start" font-size="11">pericardial cavity</text>
+<rect x="606" y="268" width="24" height="14" fill="#5B7F3A" fill-opacity="0.5" stroke="#2b2724"/>
+<text x="638" y="279" text-anchor="start" font-size="11">serous, parietal</text>
+<rect x="606" y="282" width="24" height="30" fill="#2b2724" fill-opacity="0.25" stroke="#2b2724"/>
+<text x="638" y="301" text-anchor="start" font-size="11">fibrous pericardium</text>
+<text x="638" y="237" text-anchor="start" font-size="11">(serous, visceral)</text>
+<text x="604" y="338" text-anchor="start" font-size="11">inside at the top,</text>
+<text x="604" y="352" text-anchor="start" font-size="11">outside at the bottom;</text>
+<text x="604" y="366" text-anchor="start" font-size="11">not to scale</text>
+<text x="604" y="392" text-anchor="start" font-size="11">R, L: the person's</text>
+<text x="604" y="406" text-anchor="start" font-size="11">right and left</text>
+<text x="604" y="420" text-anchor="start" font-size="11">A atrium, V ventricle</text>
+</svg>

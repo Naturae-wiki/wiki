@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 370" width="680" height="370" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<text x="165" y="20" text-anchor="middle" font-weight="bold">PET: two detectors define a line</text>
+<polygon points="292,182 310,180 310,210 292,208" fill="#2F5D7C" fill-opacity="0.2" stroke="#2b2724" stroke-width=".7"/>
+<polygon points="292,211 310,213 303,242 286,236" fill="#2F5D7C" fill-opacity="0.2" stroke="#2b2724" stroke-width=".7"/>
+<polygon points="285,239 302,245 290,271 274,262" fill="#2F5D7C" fill-opacity="0.2" stroke="#2b2724" stroke-width=".7"/>
+<polygon points="273,264 288,274 269,297 257,284" fill="#2F5D7C" fill-opacity="0.2" stroke="#2b2724" stroke-width=".7"/>
+<polygon points="254,287 267,299 244,318 234,303" fill="#2F5D7C" fill-opacity="0.2" stroke="#2b2724" stroke-width=".7"/>
+<polygon points="232,304 241,320 215,332 209,315" fill="#2F5D7C" fill-opacity="0.2" stroke="#2b2724" stroke-width=".7"/>
+<polygon points="206,316 212,333 183,340 181,322" fill="#2F5D7C" fill-opacity="0.2" stroke="#2b2724" stroke-width=".7"/>
+<polygon points="178,322 180,340 150,340 152,322" fill="#2F5D7C" fill-opacity="0.2" stroke="#2b2724" stroke-width=".7"/>
+<polygon points="149,322 147,340 118,333 124,316" fill="#2F5D7C" fill-opacity="0.2" stroke="#2b2724" stroke-width=".7"/>
+<polygon points="121,315 115,332 89,320 98,304" fill="#2F5D7C" fill-opacity="0.2" stroke="#2b2724" stroke-width=".7"/>
+<polygon points="96,303 86,318 63,299 76,287" fill="#2F5D7C" fill-opacity="0.2" stroke="#2b2724" stroke-width=".7"/>
+<polygon points="73,284 61,297 42,274 57,264" fill="#2F5D7C" fill-opacity="0.2" stroke="#2b2724" stroke-width=".7"/>
+<polygon points="56,262 40,271 28,245 45,239" fill="#2F5D7C" fill-opacity="0.2" stroke="#2b2724" stroke-width=".7"/>
+<polygon points="44,236 27,242 20,213 38,211" fill="#2F5D7C" fill-opacity="0.2" stroke="#2b2724" stroke-width=".7"/>
+<polygon points="38,208 20,210 20,180 38,182" fill="#2F5D7C" fill-opacity="0.2" stroke="#2b2724" stroke-width=".7"/>
+<polygon points="38,179 20,177 27,148 44,154" fill="#8C3B2E" fill-opacity="0.85" stroke="#2b2724" stroke-width=".7"/>
+<polygon points="45,151 28,145 40,119 56,128" fill="#2F5D7C" fill-opacity="0.2" stroke="#2b2724" stroke-width=".7"/>
+<polygon points="57,126 42,116 61,93 73,106" fill="#2F5D7C" fill-opacity="0.2" stroke="#2b2724" stroke-width=".7"/>
+<polygon points="76,103 63,91 86,72 96,87" fill="#2F5D7C" fill-opacity="0.2" stroke="#2b2724" stroke-width=".7"/>
+<polygon points="98,86 89,70 115,58 121,75" fill="#2F5D7C" fill-opacity="0.2" stroke="#2b2724" stroke-width=".7"/>
+<polygon points="124,74 118,57 147,50 149,68" fill="#2F5D7C" fill-opacity="0.2" stroke="#2b2724" stroke-width=".7"/>
+<polygon points="152,68 150,50 180,50 178,68" fill="#2F5D7C" fill-opacity="0.2" stroke="#2b2724" stroke-width=".7"/>
+<polygon points="181,68 183,50 212,57 206,74" fill="#2F5D7C" fill-opacity="0.2" stroke="#2b2724" stroke-width=".7"/>
+<polygon points="209,75 215,58 241,70 232,86" fill="#2F5D7C" fill-opacity="0.2" stroke="#2b2724" stroke-width=".7"/>
+<polygon points="234,87 244,72 267,91 254,103" fill="#2F5D7C" fill-opacity="0.2" stroke="#2b2724" stroke-width=".7"/>
+<polygon points="257,106 269,93 288,116 273,126" fill="#2F5D7C" fill-opacity="0.2" stroke="#2b2724" stroke-width=".7"/>
+<polygon points="274,128 290,119 302,145 285,151" fill="#2F5D7C" fill-opacity="0.2" stroke="#2b2724" stroke-width=".7"/>
+<polygon points="286,154 303,148 310,177 292,179" fill="#8C3B2E" fill-opacity="0.85" stroke="#2b2724" stroke-width=".7"/>
+<ellipse cx="165" cy="195" rx="88" ry="66" fill="#B07A2A" fill-opacity=".14" stroke="#B07A2A"/>
+<path d="M40 165L290 165" stroke="#8C3B2E" stroke-width="2"/>
+<circle cx="205" cy="165" r="5" fill="#8C3B2E"/>
+<path d="M87 174v8M205 174v8M87 178H205" stroke="#2b2724" fill="none"/>
+<text x="146" y="195" text-anchor="middle" font-style="italic">d₁</text>
+<path d="M205 174v8M243 174v8M205 178H243" stroke="#2b2724" fill="none"/>
+<text x="224" y="195" text-anchor="middle" font-style="italic">d₂</text>
+<text x="145" y="156" text-anchor="middle" fill="#8C3B2E" font-size="11">511 keV</text>
+<text x="238" y="156" text-anchor="middle" fill="#8C3B2E" font-size="11">511 keV</text>
+<text x="165" y="232" text-anchor="middle" fill="#B07A2A">body</text>
+<text x="165" y="362" text-anchor="middle">survival depends on d₁ + d₂ only</text>
+<path d="M340 10V360" stroke="#2b2724" stroke-width=".6"/>
+<text x="512" y="20" text-anchor="middle" font-weight="bold">SPECT: holes select a direction</text>
+<rect x="377" y="220" width="7" height="70" fill="#2b2724"/>
+<rect x="401" y="220" width="7" height="70" fill="#2b2724"/>
+<rect x="425" y="220" width="7" height="70" fill="#2b2724"/>
+<rect x="449" y="220" width="7" height="70" fill="#2b2724"/>
+<rect x="473" y="220" width="7" height="70" fill="#2b2724"/>
+<rect x="497" y="220" width="7" height="70" fill="#2b2724"/>
+<rect x="521" y="220" width="7" height="70" fill="#2b2724"/>
+<rect x="545" y="220" width="7" height="70" fill="#2b2724"/>
+<rect x="569" y="220" width="7" height="70" fill="#2b2724"/>
+<rect x="593" y="220" width="7" height="70" fill="#2b2724"/>
+<rect x="617" y="220" width="7" height="70" fill="#2b2724"/>
+<rect x="641" y="220" width="7" height="70" fill="#2b2724"/>
+<rect x="376" y="296" width="272" height="22" fill="#2F5D7C" fill-opacity=".3" stroke="#2F5D7C"/>
+<text x="512" y="311" text-anchor="middle" fill="#2b2724" font-size="11">NaI(Tl) crystal</text>
+<path d="M512 70L512 296" stroke="#8C3B2E" stroke-width="2"/>
+<path d="M512 70L612 233" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="5 4"/>
+<path d="M607 228l10 10m0 -10l-10 10" stroke="#8C3B2E" stroke-width="2"/>
+<path d="M512 70L450 234" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="5 4"/>
+<path d="M445 229l10 10m0 -10l-10 10" stroke="#8C3B2E" stroke-width="2"/>
+<circle cx="512" cy="70" r="5" fill="#8C3B2E"/>
+<text x="524" y="70" text-anchor="start" fill="#8C3B2E">source, 140 keV</text>
+<path d="M372 70h8M372 220h8M372 290h8M376 70V290" stroke="#2b2724" fill="none"/>
+<text x="368" y="145" text-anchor="end" font-style="italic">z</text>
+<text x="368" y="259" text-anchor="end" font-style="italic">l</text>
+<text x="512" y="340" text-anchor="middle">holes of width d, lead walls between them</text>
+<text x="512" y="362" text-anchor="middle">blur R = d (l + z) / l grows with z</text>
+</svg>

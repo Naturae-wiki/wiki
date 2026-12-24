@@ -1,0 +1,5 @@
+Sources: Xie 2019, Gardini 2018, Woody 2018 (all CC BY). PubMed abstracts used but not open, so not in references: Barstow 1994 (doi 10.1152/jappl.1994.77.5.2169: ATP -62.9 to -55.0 kJ/mol in calf muscle); Schnitzer & Block 1997 (10.1038/41111: one ATP per 8 nm step, about 100 steps per run); Visscher 1999 (10.1038/22146: stall depends on ATP); Carter & Cross 2006 (10.1016/j.ceb.2005.12.009: backsteps).
+Derived and recomputed by script: speed-load law (same result as eq. 5 of Xie, derived here in own steps), table, power peak 1593 pN nm/s (paper gives 388.5 kT/s, agrees), 16 % efficiency with 104 pN nm per ATP, diffusion and drag figures.
+Assumed: head as a 3 nm sphere, vesicle radius 0.25 um, water viscosity 1 mPa s, 1000 times that for cytoplasm on large cargo (order of magnitude, not sourced).
+Not checked in an opened source: ATP synthase as a rotary motor (one line), myosin II working in teams (standard).
+The fitted model is one of several for kinesin; energy bias from the neck linker is described in words only.

@@ -1,0 +1,4 @@
+Sources: Wikipedia Ion channel; two CC BY reviews/papers (full text). PubMed abstracts used but not open, so not in references: Doyle 1998 (doi 10.1126/science.280.5360.69: filter 12 angstrom long, two K+ in file); Noceti 1996 (10.1085/jgp.108.3.143: about 13 elementary charges for Shaker, by limiting slope).
+Derived and recomputed by script: Nernst potentials, diffusion limit, 10-90 % width, e-fold voltages, 51 kT, variance formula, whole worked example, figure curves.
+Assumed: ion concentrations; D = 2e-9 m2/s and capture radius 0.3 nm (order of magnitude only); 20 pS; cell radius 9 um; 0.01 F/m2.
+Not checked in an opened source: that the four sensors move separately before the gate opens, inactivation, curvature and rectification of open-channel currents (standard statements). The 1000:1 selectivity is only an arithmetic example. The left panel of the figure is schematic: two of four subunits, not to scale.

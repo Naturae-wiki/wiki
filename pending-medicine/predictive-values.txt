@@ -1,0 +1,6 @@
+Sources opened: Wikipedia "Positive and negative predictive values" (WebFetch, formulas not visible in the extract, so derived here); Brownstein & Chen 2021 full text (CC BY 4.0).
+All table values computed by script; PPV 66.7 % at 10 % and 88.5 % at 30 % for Se 0.90, Sp 0.95 agree with Brownstein & Chen.
+NOTE: that paper calls 1-PPV the "false positive rate"; the page deliberately does not and warns about it.
+Test and 10,000 people invented (same Se/Sp as the sensitivity page). Second-test value 0.77 assumes conditional independence, stated.
+Bowel cancer table: invented figures, written from memory of a common teaching example (not seen in a source here), arithmetic rechecked.
+Likelihood ratio is defined here because no outline page covers it.
