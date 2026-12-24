@@ -1,3 +1,0 @@
-Signature (-,+,+,+) as on the FLRW page (the symbols do not depend on it). Derived: symbols from free fall, metric formula from compatibility and symmetry, transformation law, removal at a point, contraction. Polar, weak-field and rocket symbols checked with sympy; g/c^2 in Python. Weak field assumes static, |Phi| << c^2; the potential terms in g_ij do not affect the two symbols quoted at first order (checked with sympy). No reference: the WebFetch quota was exhausted.
-
-Update: sources now opened and listed in references (earlier "no reference" remark is superseded); see each note for what was checked.
