@@ -10,7 +10,7 @@ generated_by: claude-sonnet-5-5
 reviews: []
 ---
 
-A finite group has a finite number of elements. Its structure can be written out completely in a multiplication table, and many groups of physical interest, such as the symmetry groups of molecules, are of this type.
+A finite group has a finite number of elements. Its structure can be written out completely in a multiplication table, and many groups of physical interest, such as the symmetry groups of non-linear molecules, are of this type.
 
 ## Cyclic groups
 
@@ -34,4 +34,4 @@ Two elements $g,h$ are conjugate if $h=kgk^{-1}$ for some $k$. Conjugacy splits 
 
 ## Classification and use
 
-Cayley's theorem states that every finite group of order $n$ is isomorphic to a subgroup of $S_n$. The finite simple groups, which have no proper normal subgroups, are classified: cyclic groups of prime order, alternating groups $A_n$ with $n\ge5$, groups of Lie type and $26$ sporadic groups. In physics, finite groups describe the point symmetries of molecules and crystals ([point groups](point-groups-and-space-groups.md)) and the exchange symmetry of identical particles. Their action on vector spaces, studied in [group representations](group-representations.md), explains the splitting of energy levels and the selection rules.
+Cayley's theorem states that every finite group of order $n$ is isomorphic to a subgroup of $S_n$. The finite simple groups, which have no normal subgroups other than $\{e\}$ and themselves, are classified: cyclic groups of prime order, alternating groups $A_n$ with $n\ge5$, groups of Lie type and $26$ sporadic groups. In physics, finite groups describe the point symmetries of molecules and crystals ([point groups](point-groups-and-space-groups.md)) and the exchange symmetry of identical particles. Their action on vector spaces, studied in [group representations](group-representations.md), explains the splitting of energy levels and the selection rules.

@@ -1,7 +1,7 @@
 """Born-Oppenheimer potential curve of H2 and the vibrational levels of H2 and D2 on it.
 
-The curve is a Morse potential V(r) = De (1 - exp(-a (r - re)))^2 with De = 4.744 eV,
-re = 0.741 angstrom (0.0741 nm) and a = 1.945 per angstrom (fitted to the H2 vibrational wavenumber
+The curve is a Morse potential V(r) = De (1 - exp(-a (r - re)))^2 with De = 4.748 eV,
+re = 0.741 angstrom (0.0741 nm) and a = 1.944 per angstrom (fitted to the H2 vibrational wavenumber
 4401 per cm). The levels are the Morse energies E_n = hw (n + 1/2) - [hw (n + 1/2)]^2 / (4 De),
 with hw = 0.546 eV for H2 and hw / sqrt(2) = 0.386 eV for D2: the same curve serves both
 isotopes, because the electronic problem does not depend on the nuclear masses.
@@ -18,7 +18,7 @@ W, H = 720, 340
 PX0, PX1, PY0, PY1 = 80, 640, 290, 30       # plot box, pixels
 R_MIN, R_MAX = 0.3, 3.0                      # bond length range, angstrom (labelled in nm)
 E_MIN, E_MAX = 0.0, 6.0                      # energy range, eV (zero at the well bottom)
-DE, RE, A = 4.744, 0.741, 1.945              # Morse parameters (eV, angstrom, 1/angstrom)
+DE, RE, A = 4.748, 0.741, 1.944              # Morse parameters (eV, angstrom, 1/angstrom)
 HW_H2 = 0.5457                               # vibrational quantum of H2, eV
 N_LEVELS = 4
 
@@ -92,7 +92,7 @@ for hw, colour, dash, name, side in ((HW_H2, RED, "", "H₂", "left"), (HW_H2 / 
 # Annotations: well depth and dissociation energies.
 xa = gx(2.2)
 parts += [seg(xa, gy(0), xa, gy(DE), OCHRE, 1.4), seg(xa - 5, gy(0), xa + 5, gy(0), OCHRE, 1.4),
-          text(xa + 8, gy(DE / 2), "Dₑ = 4.74 eV", OCHRE, 12, "start"),
+          text(xa + 8, gy(DE / 2), "Dₑ = 4.75 eV", OCHRE, 12, "start"),
           text(gx(2.2) + 8, gy(DE / 2) + 18, "(well depth)", OCHRE, 12, "start"),
           ]
 parts += [text(gx(0.9), gy(5.75), "H₂ levels: solid", RED, 12, "start"),

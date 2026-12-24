@@ -14,7 +14,7 @@ The matrices of a representation depend on the choice of basis, but their traces
 
 ## Definition and properties
 
-For a [representation](group-representations.md) $\rho$ of a finite group $G$, the character is
+For a [representation](group-representations.md) $\rho$ of a finite group $G$ on a complex vector space, the character is
 
 $$
 \chi(g)=\operatorname{tr}\rho(g).

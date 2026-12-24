@@ -20,7 +20,7 @@ $$
 -\frac{\dd}{\dd x}\!\left(p(x)\frac{\dd y}{\dd x}\right)+q(x)\,y=\lambda\,w(x)\,y
 $$
 
-with $p>0$ and $w>0$ on the interval, together with boundary conditions such as $y(a)=y(b)=0$ (Dirichlet), $y'(a)=y'(b)=0$ (Neumann), or periodic conditions. The function $w$ is the weight. Any equation $y''+Py'+Qy=-\lambda R\,y$ can be put in this form by the factor $p=\exp\int P\,\dd x$.
+with $p>0$ and $w>0$ on the interval, together with boundary conditions such as $y(a)=y(b)=0$ (Dirichlet), $y'(a)=y'(b)=0$ (Neumann), or periodic conditions. The function $w$ is the weight. Any equation $y''+Py'+Qy=-\lambda R\,y$ with $R>0$ can be put in this form by the factor $p=\exp\int P\,\dd x$.
 
 ## Self-adjointness and orthogonality
 
@@ -30,11 +30,11 @@ $$
 \int_a^b(u\,Lv-v\,Lu)\,\dd x=-\Big[p\,(uv'-vu')\Big]_a^b=0
 $$
 
-because Dirichlet, Neumann and periodic conditions all make the bracket vanish. Hence $L$ is self-adjoint. Consequently:
+because Dirichlet, Neumann and periodic conditions (the last with $p(a)=p(b)$) all make the bracket vanish. Hence $L$ is self-adjoint. Consequently:
 
 - the eigenvalues $\lambda_n$ are real;
 - eigenfunctions with different eigenvalues are orthogonal with respect to the weight: $\int_a^by_m\,y_n\,w\,\dd x=0$ for $m\neq n$, using the weighted [inner product](../../algebra/linear-algebra/inner-product.md);
-- the eigenvalues form an increasing sequence $\lambda_1<\lambda_2<\dots\to\infty$, and the eigenfunction $y_n$ has $n-1$ zeros inside the interval;
+- the eigenvalues form a sequence tending to $+\infty$; for conditions imposed separately at each end (Dirichlet, Neumann) they are all distinct, $\lambda_1<\lambda_2<\dots$, and the eigenfunction $y_n$ has $n-1$ zeros inside the interval, while periodic conditions allow two independent eigenfunctions with the same eigenvalue;
 - the eigenfunctions are complete: any reasonable function $f$ can be expanded as $f=\sum c_ny_n$ with $c_n=\int f\,y_n\,w\,\dd x\big/\int y_n^2\,w\,\dd x$.
 
 ## Example: the string

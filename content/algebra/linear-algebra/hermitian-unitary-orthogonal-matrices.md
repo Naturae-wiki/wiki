@@ -70,7 +70,7 @@ M_\theta=\begin{pmatrix}\cos\theta&\sin\theta\\ \sin\theta&-\cos\theta\end{pmatr
 $$
 $R_\theta$ is the rotation by $\theta$ met in *[linear operators](linear-operators.md)*; $M_\theta$ is the reflection in the line at angle $\theta/2$. The orthogonal matrices form the group $O(n)$, and the rotations ($\det=+1$) the subgroup $SO(n)$; the three-dimensional case is the *[SO(3) group](../lie-groups-and-lie-algebras/so3-group.md)*.
 
-![Left: a flag rotated by 30°, determinant +1. Right: the same flag reflected in the line at 30°, determinant −1. Both images stay on the circle through the top corner, but only the reflection turns the flag over](../../../figures/algebra/linear-algebra/rotation-and-reflection.svg)
+![Left: a flag rotated by 30°, determinant +1. Right: the same flag reflected in the line at 30°, determinant −1. Both images stay on the circle through the flag's outermost corner, but only the reflection turns the flag over](../../../figures/algebra/linear-algebra/rotation-and-reflection.svg)
 
 The figure shows the difference that the sign of the determinant makes. Both maps keep every point at its distance from the origin, so the images stay on the same circle; the rotation keeps the shape's handedness, while the reflection produces a mirror image that no rotation can undo.
 

@@ -20,7 +20,7 @@ $$
 X_k = \sum_{n=0}^{N-1} x_n\,e^{-2\pi i\,nk/N}, \qquad k = 0, \dots, N-1
 $$
 
-and the inverse is $x_n = \tfrac1N\sum_k X_k\,e^{2\pi i\,nk/N}$. It is the sampled version of the continuous Fourier transform. If samples are taken at spacing $\Delta t$ the frequency of component $k$ is $f_k = k/(N\Delta t)$, the resolution is $1/(N\Delta t)$, and frequencies above the Nyquist frequency $1/(2\Delta t)$ appear folded back (aliasing). Computing the sum directly needs $N$ complex multiplications for each of the $N$ outputs, so $O(N^2)$.
+and the inverse is $x_n = \tfrac1N\sum_k X_k\,e^{2\pi i\,nk/N}$. It is the sampled version of the continuous Fourier transform. If samples are taken at spacing $\Delta t$ the frequency of component $k$ is $f_k = k/(N\Delta t)$ for $k < N/2$, while components with $k > N/2$ represent the negative frequencies $(k-N)/(N\Delta t)$; the resolution is $1/(N\Delta t)$, and frequencies above the Nyquist frequency $1/(2\Delta t)$ appear folded back (aliasing). Computing the sum directly needs $N$ complex multiplications for each of the $N$ outputs, so $O(N^2)$.
 
 ## The Cooley-Tukey idea
 

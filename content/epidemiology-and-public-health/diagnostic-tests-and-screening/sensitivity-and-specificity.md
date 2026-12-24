@@ -92,7 +92,7 @@ These are estimates from a finite sample, so they carry uncertainty. A 95 % Wils
 
 **Limiting cases.** A "test" that calls everyone positive has $\text{FN} = \text{TN} = 0$, so $\text{Se} = 1$ and $\text{Sp} = 0$; one that calls everyone negative has $\text{Se} = 0$ and $\text{Sp} = 1$. Perfect sensitivity alone is therefore trivial to achieve, and a test has to be judged on both numbers together.
 
-**A useless test.** If the result is independent of the condition, as with a coin toss that comes up positive with probability $q$, then $P(T^+ \mid D^+) = P(T^+ \mid D^-) = q$, so $\text{Se} = q$ and $\text{Sp} = 1 - q$, giving $\text{Se} + \text{Sp} = 1$. A test carries information about the condition only when $\text{Se} + \text{Sp} > 1$, that is, when its true positive rate exceeds its false positive rate.
+**A useless test.** If the result is independent of the condition, as with a coin toss that comes up positive with probability $q$, then $P(T^+ \mid D^+) = P(T^+ \mid D^-) = q$, so $\text{Se} = q$ and $\text{Sp} = 1 - q$, giving $\text{Se} + \text{Sp} = 1$. A positive result points towards the condition only when $\text{Se} + \text{Sp} > 1$, that is, when the true positive rate exceeds the false positive rate; a sum below 1 means that the labels "positive" and "negative" are the wrong way round.
 
 **Totals.** In the example, $180 + 20 + 40 + 760 = 1000$, and the two columns, 200 and 800, are the denominators of the two proportions.
 

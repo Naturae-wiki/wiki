@@ -10,7 +10,7 @@ generated_by: claude-sonnet-5-5
 reviews: []
 ---
 
-Some linear ODEs of physical interest, such as Bessel's and Legendre's equations, have coefficients that blow up at a point. Near such a point an ordinary power series fails, but a generalised series with a non-integer starting power often works. This is the Frobenius method.
+Some linear ODEs of physical interest, such as Bessel's and Legendre's equations, have coefficients that blow up at a point. Near such a point an ordinary power series can fail to give all the solutions, but a generalised series, whose starting power need not be a positive integer or zero, often works. This is the Frobenius method.
 
 ## Regular singular points
 
@@ -42,6 +42,6 @@ $$
 
 gives the recurrence $a_{n+1}=-\dfrac{a_n}{(n+1+s)(2n+2s+1)}$. For $s=0$: $a_1=-a_0$, $a_2=-a_1/(2\cdot3)=a_0/6$, so $y_1=1-x+\tfrac{x^2}6-\dots$. For $s=\tfrac12$: $a_1=-a_0/(\tfrac32\cdot2)=-a_0/3$, so $y_2=\sqrt x\,(1-\tfrac x3+\dots)$. In closed form $y_1=\cos\sqrt{2x}$ and $y_2=\sin\sqrt{2x}$ up to normalisation.
 
-**Limiting case.** If $p_0=q_0=0$ (the singularity disappears), the indicial roots are $s=0$ and $s=1$, matching the ordinary power-series solutions starting at $a_0$ and $a_1x$.
+**Limiting case.** If the singularity disappears ($p$ and $q$ analytic at $0$), then $p_0=q_0=0$ and the indicial roots are $s=0$ and $s=1$, matching the ordinary power-series solutions starting at $a_0$ and $a_1x$.
 
 **Dimensional check.** The exponent $s$ is a pure number; the series variable $x$ must be made dimensionless by dividing by a length scale before expanding.

@@ -74,7 +74,7 @@ A silo $4\unit{m}$ in diameter is filled with grain of bulk density $800\unit{kg
 - **Decay length.** $\lambda=4/(4\times0.4\times0.5)=5.0\unit{m}$.
 - **Saturation pressure.** $\rho g\lambda=800\times9.81\times5.0=3.92\times10^4\unit{Pa}=39\unit{kPa}$.
 - **At $5\unit{m}$ depth.** $p=39.2\times(1-e^{-1})=24.8\unit{kPa}$, against $39.2\unit{kPa}$ for a liquid of the same density.
-- **At $20\unit{m}$ depth.** $p=39.2\times(1-e^{-4})=38.5\unit{kPa}$, while a liquid would give $\rho gz=157\unit{kPa}$, four times more. The other three quarters of the weight press on the walls through friction, which is why silo walls, and not their floors, must be designed for the load.
+- **At $20\unit{m}$ depth.** $p=39.2\times(1-e^{-4})=38.5\unit{kPa}$, while a liquid would give $\rho gz=157\unit{kPa}$, four times more. The other three quarters of the weight press on the walls through friction, which is why silo walls, and not only their floors, must be designed for the load.
 
 ## Jamming
 

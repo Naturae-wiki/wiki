@@ -54,4 +54,4 @@ Splitting the series into even and odd powers gives $\exp(\theta J) = \mathbb 1\
 
 ## Global structure
 
-The algebra fixes the group only locally. $\mathrm{SO}(3)$ and $\mathrm{SU}(2)$ have the same Lie algebra but differ globally, since $\mathrm{SU}(2)$ is a double cover of $\mathrm{SO}(3)$, see [SU(2)](su2-group.md). Compact groups have finite volume and all their representations are equivalent to unitary ones, a property that makes quantum symmetries well behaved; non-compact groups such as the Lorentz group have no nontrivial finite-dimensional unitary representations.
+The algebra fixes the group only locally. $\mathrm{SO}(3)$ and $\mathrm{SU}(2)$ have the same Lie algebra but differ globally, since $\mathrm{SU}(2)$ is a double cover of $\mathrm{SO}(3)$, see [SU(2)](su2-group.md). Compact groups have finite volume and all their representations are equivalent to unitary ones, a property that makes quantum symmetries well behaved; non-compact simple groups such as the Lorentz group have no nontrivial finite-dimensional unitary representations.

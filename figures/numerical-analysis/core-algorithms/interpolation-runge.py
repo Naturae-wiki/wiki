@@ -44,8 +44,9 @@ def py(y):
 equi = [-1 + 2 * k / N for k in range(N + 1)]
 cheb = [cos((2 * k + 1) * pi / (2 * N + 2)) for k in range(N + 1)]
 xs = [-1 + 2 * i / 240 for i in range(241)]
-err_e = max(abs(lagrange(equi, x) - f(x)) for x in xs)
-err_c = max(abs(lagrange(cheb, x) - f(x)) for x in xs)
+fine = [-1 + 2 * i / 4000 for i in range(4001)]     # the plotting grid is too coarse for the maximum
+err_e = max(abs(lagrange(equi, x) - f(x)) for x in fine)
+err_c = max(abs(lagrange(cheb, x) - f(x)) for x in fine)
 
 
 def line(g, color, width, dash=""):

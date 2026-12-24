@@ -91,7 +91,7 @@ The same reasoning, applied to clocks, says a clock higher in the potential runs
 
 ## Experimental status
 
-Torsion balances have tested the weak principle with steadily improving precision: Eötvös reached $\eta\sim10^{-9}$ in experiments from 1908, Roll, Krotkov and Dicke about $10^{-11}$ in 1964, Braginsky and Panov $10^{-12}$ in 1972, and later torsion-balance experiments a few parts in $10^{14}$. The MICROSCOPE satellite, comparing test masses of titanium alloy and platinum alloy in Earth orbit, reached the $10^{-15}$ level. Lunar laser ranging shows that the Earth and the Moon, whose gravitational self-energies differ, fall towards the Sun alike, a test of the strong principle. No violation has been found.
+Torsion balances have tested the weak principle with steadily improving precision: Eötvös reached $\eta\sim10^{-9}$ in experiments from 1908, Roll, Krotkov and Dicke about $10^{-11}$ in 1964, Braginsky and Panov $10^{-12}$ in 1972, and later torsion-balance experiments about $10^{-13}$. The MICROSCOPE satellite, comparing test masses of titanium alloy and platinum alloy in Earth orbit, reached the $10^{-15}$ level. Lunar laser ranging shows that the Earth and the Moon, whose gravitational self-energies differ, fall towards the Sun alike, a test of the strong principle. No violation has been found.
 
 ## Common mistakes
 
