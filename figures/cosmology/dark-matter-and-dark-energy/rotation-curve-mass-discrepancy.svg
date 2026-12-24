@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" width="680" height="300" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724" stroke-linejoin="round">
+<g fill="none" stroke="#2b2724">
+<path d="M56 30V250H318M56 250v4M122 250v4M187 250v4M252 250v4M318 250v4M56 250h-4M56 171h-4M56 93h-4"/>
+<path d="M408 30V250H664M408 250v4M472 250v4M536 250v4M600 250v4M664 250v4M408 250h-4M408 206h-4M408 162h-4M408 118h-4M408 74h-4M408 30h-4"/>
+<polyline points="89,77 203,77 318,77" stroke="#8C3B2E" stroke-width="2.5"/>
+<polyline points="58,200 65,154 72,136 80,128 87,125 94,124 101,126 109,128 116,131 123,135 130,138 137,141 145,145 152,148 159,151 166,154 174,157 181,159 188,161 195,164 202,166 210,168 217,170 224,171 231,173 239,174 246,176 253,177 260,179 267,180 275,181 282,182 289,183 296,184 304,185 311,186 318,187" stroke="#2F5D7C" stroke-width="2" stroke-dasharray="7 4"/>
+<polyline points="89,131 95,131 101,130 108,128 114,125 121,122 127,120 133,117 140,115 146,112 152,110 159,108 165,107 172,105 178,104 184,102 191,101 197,100 203,99 210,98 216,97 222,96 229,96 235,95 242,94 248,94 254,93 261,93 267,92 273,92 280,91 286,91 293,90 299,90 305,90 312,89 318,89" stroke="#5B7F3A" stroke-width="2" stroke-dasharray="2 4"/>
+<polyline points="440,225 552,139 664,52" stroke="#8C3B2E" stroke-width="2.5"/>
+<polyline points="408,250 415,249 422,246 429,242 436,238 444,235 451,233 458,231 465,229 472,228 479,227 486,226 493,225 500,225 508,225 515,224 522,224 529,224 536,224 543,224 550,224 557,224 564,224 572,224 579,224 586,224 593,224 600,224 607,224 614,224 621,224 628,224 636,224 643,224 650,224 657,224 664,224" stroke="#2F5D7C" stroke-width="2" stroke-dasharray="7 4"/>
+</g>
+<circle cx="110" cy="77" r="4" fill="#8C3B2E"/>
+<circle cx="460" cy="209" r="4" fill="#8C3B2E"/>
+<g text-anchor="middle">
+<text x="56" y="267">0</text>
+<text x="408" y="267">0</text>
+<text x="122" y="267">10</text>
+<text x="472" y="267">10</text>
+<text x="187" y="267">20</text>
+<text x="536" y="267">20</text>
+<text x="252" y="267">30</text>
+<text x="600" y="267">30</text>
+<text x="318" y="267">40</text>
+<text x="664" y="267">40</text>
+<text x="187" y="288">radius R (kpc)</text>
+<text x="536" y="288">radius R (kpc)</text>
+<text transform="translate(14 140) rotate(-90)">circular speed (km/s)</text>
+<text transform="translate(372 140) rotate(-90)">enclosed mass (10¹¹ solar masses)</text>
+</g>
+<g text-anchor="end">
+<text x="49" y="254">0</text>
+<text x="49" y="175">100</text>
+<text x="49" y="97">200</text>
+<text x="401" y="254">0</text>
+<text x="401" y="210">1</text>
+<text x="401" y="166">2</text>
+<text x="401" y="122">3</text>
+<text x="401" y="78">4</text>
+<text x="401" y="34">5</text>
+</g>
+<text x="148" y="68" fill="#8C3B2E">observed (flat)</text>
+<text x="96" y="68" fill="#8C3B2E" text-anchor="end">Sun</text>
+<text x="95" y="203" fill="#2F5D7C">visible matter only</text>
+<text x="194" y="118" fill="#5B7F3A">dark halo needed</text>
+<text x="530" y="170" fill="#8C3B2E">total, from</text>
+<text x="530" y="185" fill="#8C3B2E">the observed speed</text>
+<text x="536" y="215" fill="#2F5D7C">visible matter</text>
+</svg>
