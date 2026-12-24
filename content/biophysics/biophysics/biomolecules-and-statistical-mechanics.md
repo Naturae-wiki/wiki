@@ -4,6 +4,7 @@ title: "Biomolecules and their statistical mechanics"
 summary: "Statistical mechanics of DNA, RNA and proteins as polymers, including elasticity and thermal fluctuations."
 prerequisites: []
 tags: [biophysics, polymers, entropic-elasticity, worm-like-chain, persistence-length, dna]
+aliases: [biomolecole e meccanica statistica]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

@@ -4,6 +4,7 @@ title: "Ancient and medieval physics"
 summary: "Natural philosophy from Aristotle through Archimedes to the medieval impetus and Islamic and Latin traditions."
 prerequisites: []
 tags: [history-of-physics, aristotle, archimedes, impetus, mean-speed-theorem, natural-philosophy]
+aliases: [fisica antica e medievale]
 references:
   - title: "Theory of impetus"
     author: "Wikipedia contributors"

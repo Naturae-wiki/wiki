@@ -4,6 +4,7 @@ title: "Electric charge"
 summary: "A conserved, quantized property of matter that sources and responds to electromagnetic fields."
 prerequisites: []
 tags: [electromagnetism, electrostatics, electric-charge, conservation-laws, elementary-charge]
+aliases: [carica elettrica]
 references:
   - title: "Electric charge"
     author: "Wikipedia contributors"

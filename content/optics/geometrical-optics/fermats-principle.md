@@ -4,6 +4,7 @@ title: "Fermat's principle"
 summary: "Light follows paths of stationary optical path length between two points."
 prerequisites: []
 tags: [optics, geometrical-optics, fermats-principle, optical-path-length, variational-principle]
+aliases: [principio di Fermat]
 references:
   - title: "Fermat's principle"
     author: "Wikipedia contributors"
@@ -123,4 +124,4 @@ where $\theta$ is the angle of the ray with the vertical, the normal to the laye
 
 ## Connections
 
-This page needs no prerequisites; it uses the [calculus of variations](../../analysis/variational-and-asymptotic-methods/calculus-of-variations.md) and the [Euler–Lagrange equation](../../analysis/variational-and-asymptotic-methods/euler-lagrange-equation.md). Its closest relative in mechanics is the [principle of least action](../../mechanics/lagrangian-mechanics/principle-of-least-action.md), which describes particle paths in the same stationary way. The next page, *reflection and refraction*, builds on the two laws derived here and adds what Fermat's principle cannot give, such as how much light is reflected and how much transmitted.
+This page needs no prerequisites; it uses the [calculus of variations](../../analysis/variational-and-asymptotic-methods/calculus-of-variations.md) and the [Euler–Lagrange equation](../../analysis/variational-and-asymptotic-methods/euler-lagrange-equation.md). Its closest relative in mechanics is the [principle of least action](../../mechanics/lagrangian-mechanics/principle-of-least-action.md), which describes particle paths in the same stationary way. The next page, [reflection and refraction](reflection-and-refraction.md), builds on the two laws derived here and adds what Fermat's principle cannot give, such as how much light is reflected and how much transmitted.

@@ -4,6 +4,7 @@ title: "Earth's internal structure"
 summary: "The layered division of Earth into crust, mantle, outer core and inner core, inferred from geophysical data."
 prerequisites: []
 tags: [geophysics, solid-earth, earth-structure, seismology, density]
+aliases: [struttura interna della Terra]
 references:
   - title: "Internal structure of Earth"
     author: "Wikipedia contributors"

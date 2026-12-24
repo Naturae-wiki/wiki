@@ -4,6 +4,7 @@ title: "Nuclear size"
 summary: "Nuclear radii scale with the cube root of mass number, measured by electron scattering and hadronic probes."
 prerequisites: []
 tags: [nuclear-physics, nuclear-radius, electron-scattering, form-factor, nuclear-density]
+aliases: [dimensioni del nucleo, raggio nucleare]
 references:
   - title: "Atomic nucleus"
     author: "Wikipedia contributors"
