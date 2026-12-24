@@ -40,6 +40,10 @@ An equation written $M(x,y)\,\dd x+N(x,y)\,\dd y=0$ is exact if $\partial_yM=\pa
 
 **Example (integrating factor).** Solve $y'+2y=e^{-x}$ with $y(0)=1$. Here $\mu=e^{2x}$, and $(e^{2x}y)'=e^{x}$ gives $e^{2x}y=e^{x}+C$. The condition $y(0)=1$ gives $C=0$, so $y=e^{-x}$. Substitution confirms $-e^{-x}+2e^{-x}=e^{-x}$.
 
+Both examples are drawn below. In panel (a) each short segment has the slope that the equation $y'=e^{-x}-2y$ prescribes at its point; every solution $y=e^{-x}+Ce^{-2x}$ runs along the segments, and the initial condition picks out one curve. Panel (b) shows the cooling law for three starting temperatures.
+
+![(a) Direction field of y′ + 2y = e^(−x) with solution curves for several constants C; the solid curve is the solution with y(0) = 1, y = e^(−x). (b) Newton's law of cooling with k = 0.1 per minute in a room at 20 °C: every curve approaches the room temperature, and the drink starting at 90 °C is at about 45.8 °C after 10 minutes](../../../figures/differential-equations/ordinary-differential-equations/slope-field-and-cooling.svg)
+
 **Dimensional check.** In $\dot T=-k(T-T_s)$ the constant $k$ must have dimension $[T]^{-1}$ (time), which holds for $0.1\unit{min^{-1}}$.
 
 **Limiting case.** As $t\to\infty$, $T\to T_s$ whatever the initial temperature: the constant solution $T=T_s$ is the stable equilibrium. Higher-order extensions are in [second-order linear ODEs](second-order-linear-odes.md).
