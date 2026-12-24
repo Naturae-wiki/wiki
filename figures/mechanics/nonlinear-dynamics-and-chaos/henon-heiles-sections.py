@@ -1,7 +1,8 @@
 """Poincare sections of the Henon-Heiles system at the energies 1/12, 1/8 and 1/6.
 
 Each point is a crossing of the plane x = 0 with p_x > 0, drawn in the (y, p_y) plane; the outer
-line is the boundary of the region allowed by the energy. Regular orbits in blue, one chaotic
+line is the boundary of the region allowed by the energy. Regular orbits in blue (at 1/12 the one
+started at (-0.12, 0) is in fact in a very thin chaotic layer), one chaotic
 orbit per panel in red (larger dots). The integrator
 keeps the energy to better than 1e-5. The third panel is just below 1/6.
 

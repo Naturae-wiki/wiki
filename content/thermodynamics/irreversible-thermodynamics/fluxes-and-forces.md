@@ -9,7 +9,7 @@ status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []
 ---
-Heat flows down a temperature gradient, dissolved sugar spreads down a concentration gradient, and charge moves along an electric field. The laws of Fourier, Fick and Ohm were found separately, by experiment, yet they look alike: something flows, in proportion to something that pushes. Irreversible thermodynamics explains the likeness and corrects it. It names the flows **fluxes** and the pushes **forces**, tells us which push belongs to which flow, and adds what the separate laws miss: every push can drive *every* flow. The picture is a set of water wheels joined by gears. Turn one, and the others may turn too.
+Heat flows down a temperature gradient, dissolved sugar spreads down a concentration gradient, and charge moves along an electric field. The laws of Fourier, Fick and Ohm describe different phenomena, yet they look alike: something flows, in proportion to something that pushes. Irreversible thermodynamics explains the likeness and corrects it. It names the flows **fluxes** and the pushes **forces**, tells us which push belongs to which flow, and adds what the separate laws miss: a push can also drive flows *other than its own*. The picture is a set of water wheels joined by gears. Turn one, and the others may turn too.
 
 ## The bilinear form
 
@@ -107,7 +107,7 @@ $$
 w = w_f\left(1 - e^{-\mathcal A/RT}\right) \approx w_f\,\frac{\mathcal A}{RT} \quad\text{for } \mathcal A \ll RT ,
 $$
 
-where $w_f$ is the forward rate. At $300\unit{K}$, $RT = 2.5\unit{kJ/mol}$. At $\mathcal A = 0.1\,RT$ the linear law is $5\,\%$ too high; at $\mathcal A = RT$, $58\,\%$ too high, as the left-hand graph shows. Most reactions in a laboratory start with affinities of tens of $\mathrm{kJ/mol}$, far outside the linear regime.
+where $w_f$ is the forward rate. At $300\unit{K}$, $RT = 2.5\unit{kJ/mol}$. At $\mathcal A = 0.1\,RT$ the linear law is $5\,\%$ too high; at $\mathcal A = RT$, $58\,\%$ too high, as the left-hand graph shows. Most reactions in a laboratory start with affinities of tens of $\mathrm{kJ/mol}$ or more, far outside the linear regime.
 
 ## Common mistakes
 

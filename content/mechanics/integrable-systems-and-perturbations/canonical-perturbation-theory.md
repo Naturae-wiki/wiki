@@ -85,7 +85,7 @@ $$
 
 **Numbers.** Let $\omega_0 = 1\unit{s^{-1}}$, $\beta = 0.1\unit{m^{-2}\,s^{-2}}$ and $A = 1\unit{m}$. First order predicts $\omega' = 1.0375\unit{s^{-1}}$; the exact value, from the period integral, is $1.0367\unit{s^{-1}}$. The shift is right to about $2\%$.
 
-![Quartic oscillator with $\omega_0 = 1$ and $\beta = 0.1$. Left: along one exact orbit of amplitude 2 the old action (red, dashed) swings between 2.0 and 2.4, while the first-order new action (blue, solid) stays much closer to the exact value 2.236 (dotted). Right: exact frequency against action (solid), with first order (dashed) and second order (dotted). Second order is better at small action but bends away from the exact curve in its turn.](../../../figures/mechanics/integrable-systems-and-perturbations/quartic-oscillator-new-action.svg)
+![Quartic oscillator with $\omega_0 = 1$ and $\beta = 0.1$. Left: along one exact orbit of amplitude 2 the old action (red, dashed) swings between 2.0 and 2.4, while the first-order new action (blue, solid) stays much closer to the exact value 2.236 (dotted). Right: exact frequency against action (solid), with first order (dashed) and second order (dotted). Second order is the closer of the two over this range, but it too bends away from the exact curve as the action grows.](../../../figures/mechanics/integrable-systems-and-perturbations/quartic-oscillator-new-action.svg)
 
 The left panel shows the method at work for a larger amplitude, $A = 2\unit{m}$. The old action swings by $0.40\unit{m^2/s}$ (per unit mass) during a cycle; the new one, $J'$, solves $J = J' + \beta J'^2\left(\tfrac38 - \sin^4\theta\right)/\omega_0^3$ and swings by $0.13\unit{m^2/s}$. The remaining wobble is of order $\beta^2$.
 
@@ -100,7 +100,7 @@ The left panel shows the method at work for a larger amplitude, $A = 2\unit{m}$.
 
 - **Expanding the solution in time instead.** Writing $q = q_0(t) + \varepsilon q_1(t)$ with the unperturbed frequency produces terms that grow like $t\sin\omega_0t$. They are a frequency shift in disguise; here it is built into $H'$ from the start.
 - **Confusing $\vec J$ with $\vec J'$.** The original action still oscillates at first order. The conserved quantity is the corrected one.
-- **Trusting high orders blindly.** Adding terms improves the result only while the terms shrink, as the right panel shows.
+- **Trusting high orders blindly.** Adding terms improves the result only while the terms shrink. In the right panel the second-order error is ten times smaller than the first-order one at $J = 0.5$, but only a third smaller at $J = 4$.
 
 ## Connections
 

@@ -107,7 +107,7 @@ Two skaters glide on smooth ice in opposite directions, on parallel lines $1.0\u
 
 - **A falling cat** can land on its feet starting upside down with no rotation at all. Its total angular momentum stays zero. It bends and turns its front and rear halves so that their contributions cancel, and ends up with a new orientation, not with a spin.
 - **A helicopter's** engine drives the main rotor one way, and the reaction would turn the body the other way. The tail rotor pushes on the air, which supplies an external torque.
-- **A collapsing gas cloud** keeps its angular momentum as it shrinks, so it must turn faster and flattens into a disc, from which stars and planets form.
+- **A collapsing gas cloud** that keeps its angular momentum must turn faster as it shrinks, and flattens into a disc. To form a star, the gas at the centre has to pass most of its angular momentum outwards.
 
 ## Common mistakes
 

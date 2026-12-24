@@ -10,7 +10,7 @@ generated_by: claude-sonnet-5-5
 reviews: []
 ---
 
-Pull slowly on the string of a swinging pendulum, so that it gets shorter while it swings. The energy is not conserved, because your hand does work. The amplitude and the frequency change as well. Yet one combination of them hardly changes at all: the energy divided by the frequency. A quantity that stays almost constant while the system itself is slowly altered is an **adiabatic invariant**. For any oscillating system with one degree of freedom, it is the action variable. The picture to keep in mind is an orbit in phase space that slowly changes shape, like a soap film on a bending wire, while the area it encloses stays the same.
+Pull slowly on the string of a swinging pendulum, so that it gets shorter while it swings. The energy is not conserved, because your hand does work. The amplitude and the frequency change as well. Yet one combination of them hardly changes at all: the energy divided by the frequency. A quantity that stays almost constant while the system itself is slowly altered is an **adiabatic invariant**. For any oscillating system with one degree of freedom, it is the action variable. The picture to keep in mind is an orbit in phase space that slowly changes shape, like a drop of liquid held between two glass plates, while the area it encloses stays the same.
 
 ## Statement
 
@@ -20,7 +20,7 @@ $$
 J=\frac1{2\pi}\oint p\,\dd q ,
 $$
 
-the area inside the orbit of the frozen system divided by $2\pi$, in $\mathrm{J\,s}$. The change is **slow** if the parameter varies little in one period:
+the area inside the orbit of the frozen system divided by $2\pi$, in $\mathrm{J\,s}$. The change is **slow** if the parameter varies little in one period, and its rate of change $\dot\lambda$ varies little too. The first condition reads
 
 $$
 \epsilon=\frac{T\,|\dot\lambda|}{|\lambda|}\ll1 .
@@ -60,7 +60,7 @@ $$
 \dot J=-\dot\lambda\,\frac{\partial f}{\partial\theta} .
 $$
 
-The derivative of a periodic function has zero average, since $\int_0^{2\pi}(\partial f/\partial\theta)\,\dd\theta=f(2\pi)-f(0)=0$. So to first order in the slowness there is no drift. Turning "zero average" into a bound over long times is the task of averaging theory, which is not carried out here. If $\lambda(t)$ is smooth and all its derivatives vanish at both ends of the change, the net change of $J$ from start to finish is smaller than any power of $\epsilon$; for analytic changes it is typically exponentially small.
+The derivative of a periodic function has zero average, since $\int_0^{2\pi}(\partial f/\partial\theta)\,\dd\theta=f(2\pi)-f(0)=0$. So to first order in the slowness there is no drift. Turning "zero average" into a bound over long times is the task of averaging theory, which is not carried out here. If $\lambda(t)$ is smooth and all its derivatives vanish at both ends of the change, the net change of $J$ from start to finish is smaller than any power of $\epsilon$; for analytic changes that level off in the distant past and future it is typically exponentially small in $1/\epsilon$.
 
 [Liouville's theorem](liouvilles-theorem.md) gives a geometric view. A whole ring of systems started on one orbit, with all phases, encloses an area that is exactly conserved. If the change is slow, all of them see the same history on average, and the ring stays close to an orbit of the frozen system, which must then have the same area.
 
@@ -102,7 +102,7 @@ where $v_\perp$ is the speed perpendicular to the field. If $B$ changes little d
 - **Confusing this with an adiabatic process in thermodynamics.** There the word means *without heat exchange*; here it means *slow*. A [quasi-static process](../../thermodynamics/first-law/quasi-static-processes.md) is the closer relative.
 - **Expecting the energy to be conserved.** The outside agent does work.
 - **"Slow" in seconds.** Only the comparison with the period matters.
-- **Small but resonant changes.** A tiny periodic change of the parameter at twice the natural frequency keeps in step with $\cos2\theta$, the average no longer vanishes, and $J$ can grow without limit. This is [parametric resonance](../oscillations/parametric-resonance.md).
+- **Small but resonant changes.** A tiny periodic change of the parameter at twice the natural frequency has a small $\epsilon$, but its rate of change is not steady over a period. It keeps in step with $\cos2\theta$, the average no longer vanishes, and in a linear oscillator without friction $J$ can grow without limit. This is [parametric resonance](../oscillations/parametric-resonance.md).
 - **Crossing a separatrix.** There the period becomes infinite, no change is slow, and the invariance fails.
 - **Several degrees of freedom.** The result carries over when the frequencies stay away from low-order [resonances](../integrable-systems-and-perturbations/resonances-in-hamiltonian-systems.md); near them the actions can change considerably.
 
@@ -110,4 +110,4 @@ where $v_\perp$ is the speed perpendicular to the field. If $B$ changes little d
 
 ## Connections
 
-This page builds on [action-angle variables](action-angle-variables.md). Its method, removing a term with zero average, is the first step of [canonical perturbation theory](../integrable-systems-and-perturbations/canonical-perturbation-theory.md). For a quantum oscillator $E/\omega=(n+\tfrac12)\hbar$, so a constant action means that the quantum number $n$ does not change in a slow process. That robustness is why the old quantum theory chose the action as the quantity to quantize.
+This page builds on [action-angle variables](action-angle-variables.md). Its method, removing a term with zero average, is the first step of [canonical perturbation theory](../integrable-systems-and-perturbations/canonical-perturbation-theory.md). For a quantum oscillator $E/\omega=(n+\tfrac12)\hbar$, so a constant action means that the quantum number $n$ does not change in a slow process. In the old quantum theory this robustness, stressed by Paul Ehrenfest, was a main argument for taking the action as the quantity to quantize.

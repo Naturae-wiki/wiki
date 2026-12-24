@@ -9,7 +9,7 @@ status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []
 ---
-In a geometric series each term is the one before it times a fixed number. Let that ratio depend on the position $n$ of the term, but only as a fraction of simple polynomials in $n$, and an enormous family appears: the logarithm, the arcsine, the Legendre polynomials, the elliptic integrals. All of them are the *same* function with different settings of three knobs, $a$, $b$ and $c$. This is the **Gauss hypergeometric function** ${}_2F_1$. Knowing it well means proving a property once and reading it off for each special case.
+In a geometric series each term is the one before it times a fixed number. Let that ratio depend on the position $n$ of the term, but only as a fraction of simple polynomials in $n$, and an enormous family appears: the logarithm, the arcsine, the Legendre polynomials, the elliptic integrals. Up to a simple factor and a change of variable, all of them are the *same* function with different settings of three knobs, $a$, $b$ and $c$. This is the **Gauss hypergeometric function** ${}_2F_1$. Knowing it well means proving a property once and reading it off for each special case.
 
 ## The series
 
@@ -70,7 +70,7 @@ $$
 
 At $x = 0.2$, $w = 0.4$ and the sum is $1 - 2.4 + 0.96 = -0.44$. Directly, $P_2(0.2) = \tfrac12(3\times0.04 - 1) = -0.44$.
 
-**A physical number.** A [pendulum](../../mechanics/oscillations/large-amplitude-pendulum.md) swinging to $60^\circ$ has period $T = T_0\;{}_2F_1(\tfrac12, \tfrac12; 1; \tfrac14)$, where $T_0$ is the period of small swings and $\tfrac14 = \sin^230^\circ$. The successive ratios are $\left(\frac{n + 1/2}{n+1}\right)^2\cdot\tfrac14$, and the terms are $1 + 0.0625 + 0.008789 + 0.001526 + \dots = 1.0732$. The real pendulum is $7.3\,\%$ slower than the small-swing formula says.
+**A physical number.** A [pendulum](../../mechanics/oscillations/large-amplitude-pendulum.md) swinging to $60^\circ$ has period $T = T_0\;{}_2F_1(\tfrac12, \tfrac12; 1; \tfrac14)$, where $T_0$ is the period of small swings and $\tfrac14 = \sin^230^\circ$. The successive ratios are $\left(\frac{n + 1/2}{n+1}\right)^2\cdot\tfrac14$, and the terms are $1 + 0.0625 + 0.008789 + 0.001526 + \dots = 1.0732$. The real period is $7.3\,\%$ longer than the small-swing formula says.
 
 ## Euler's integral and the value at $z = 1$
 

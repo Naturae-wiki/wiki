@@ -70,13 +70,13 @@ $$
 Since $\tau v_x$ is of the order of $\lambda$, the relative correction is of the order of $\lambda|\nabla T|/T$, the ratio found above. Two lessons follow.
 
 1. The correction is odd in $v_x$: more energy is carried one way than the other. This tiny lopsidedness *is* the heat flux. Local equilibrium does not mean that nothing flows.
-2. Being odd, it does not change the density or the energy. And since $f_0$ has the *greatest* entropy for given density and energy, a first-order change of $f$ lowers the entropy only at second order. In this model the deficit per molecule is about $10^{-14}k_\text{B}$ for $1000\unit{K/m}$. Using the equilibrium formula for $s$ is far more accurate than one might fear.
+2. Being odd, it does not change the density or the energy. And since $f_0$ has the *greatest* entropy for given density and energy, a first-order change of $f$ lowers the entropy only at second order. In this model the deficit per molecule is about $3\times10^{-14}k_\text{B}$ for $1000\unit{K/m}$. Using the equilibrium formula for $s$ is far more accurate than one might fear.
 
 ## Where it fails
 
 - **Shock waves.** A strong shock is only a few mean free paths thick, so the first condition fails inside it. It holds again on both sides.
-- **Rarefied gases.** At an altitude of $100\unit{km}$ the mean free path is of the order of ten centimetres, comparable with the size of a small satellite.
-- **Very small devices.** In a crystal heat is carried by lattice vibrations that can travel $100\unit{nm}$ or more without scattering. In a thinner layer they cross *ballistically*, and a local temperature loses its meaning.
+- **Rarefied gases.** At an altitude of $100\unit{km}$ the mean free path is about $14\unit{cm}$, some two million times its value at the ground. For a body of that size the air is no longer a continuous fluid.
+- **Very small devices.** In an electrically insulating crystal heat is carried by lattice vibrations that can travel $100\unit{nm}$ or more without scattering. In a thinner layer they cross *ballistically*, and a local temperature loses its meaning.
 - **Very fast events.** Just after an ultrashort laser pulse the electrons of a metal are much hotter than its lattice. Each group may be described by its own temperature, but one $T$ is not enough.
 
 **Limiting case.** If $\nabla T \to 0$ the correction vanishes, all cells agree, and ordinary equilibrium thermodynamics returns.

@@ -91,7 +91,7 @@ Now let $\alpha = -1$, $\beta = 1$, $\gamma = 0.3$, $\omega = 1.2$, so that the 
 
 ![Double-well Duffing oscillator. Left: at $F = 0.2$ the motion is periodic within one well; at $F = 0.5$ it hops between the wells (dotted lines) without repeating. Right: position and velocity recorded once per drive period. The chaotic motion builds up a folded, layered set, while the periodic one always returns to the same point, the diamond.](../../../figures/mechanics/nonlinear-dynamics-and-chaos/duffing-double-well.svg)
 
-Recording the state once per drive period gives a [Poincaré section](poincare-sections.md). The chaotic motion fills a fractal set, a [strange attractor](strange-attractors.md). A numerical estimate of its largest [Lyapunov exponent](lyapunov-exponents.md) is $0.11$ per unit time, positive as chaos demands. More drive does not always mean more disorder: at $F = 0.37$ a motion of period five appears, and at $F = 0.65$ one of period two.
+Recording the state once per drive period gives a [Poincaré section](poincare-sections.md). The chaotic motion fills a fractal set, a [strange attractor](strange-attractors.md). A numerical estimate of its largest [Lyapunov exponent](lyapunov-exponents.md) is about $0.1$ per unit time, positive as chaos demands. More drive does not always mean more disorder: at $F = 0.37$ a motion of period five appears, and at $F = 0.65$ one of period two.
 
 Melnikov's method, quoted here without derivation, estimates when trajectories near the hilltop first become tangled: $F > \dfrac{4\gamma\cosh(\pi\omega/2)}{3\sqrt2\,\pi\omega}$ for $\alpha = -1$, $\beta = 1$. This gives $0.25$ here. It is a warning rather than a guarantee, since the final motion may still be periodic just above it.
 

@@ -37,7 +37,7 @@ for every whole number $M$. This is possible only if $\Gamma(N)=0$. Almost every
 
 **Step 3: infinitely often.** If a state of $A$ returns only a finite number of times, then its last visit to $A$, after some number $m$ of steps, takes place at a point of $N$. The state therefore belongs to $\phi^{-m}(N)$, which has zero volume. The union of these sets over $m=0,1,2,\dots$ is a countable union of sets of zero volume, and has zero volume too.
 
-The proof used only three facts: the map is invertible, it preserves volume, and the available volume is finite.
+The proof used three facts about the motion: the map is invertible, it preserves volume, and it keeps the states in a region of finite volume.
 
 ## How long does it take?
 
@@ -49,7 +49,7 @@ $$
 
 This result is known as Kac's lemma. The smaller the target, the longer the wait.
 
-**Worked example.** Take two independent oscillators, each at a fixed energy. Their state is given by two phases, which can be drawn as a point in a square of side $1$ (in turns) with opposite edges joined. Look at them once per unit of time, and let the phases advance by $\sqrt2-1=0.414$ and $\sqrt3-1=0.732$ of a turn. The map is a shift, so it preserves area, and with these irrational steps it covers the square evenly. Let $A$ be a square of side $0.2$ centred on the initial state. The predicted mean return time is $1/0.2^2=25$ steps.
+**Worked example.** Take two independent oscillators, each at a fixed energy. Their state is given by two phases, which can be drawn as a point in a square of side $1$ (in turns) with opposite edges joined. Look at them once per unit of time, and let the phases advance by $\sqrt2-1=0.414$ and $\sqrt3-1=0.732$ of a turn. The map is a shift, so it preserves area, and it covers the square evenly, because the steps are irrational and no combination of them with whole-number coefficients, not all zero, is a whole number. Let $A$ be a square of side $0.2$ centred on the initial state. The predicted mean return time is $1/0.2^2=25$ steps.
 
 The figure shows what happens. The first return comes after $41$ steps, the next at step $75$, then $82$ and $116$. Averaged over $2000$ returns the interval is $24.99$ steps. For a side of $0.05$ the prediction is $400$ and the computed average, over $1000$ returns, is $399$.
 
@@ -59,7 +59,7 @@ With $f$ such oscillators the mean wait is $1/s^f$ for a box of side $s$. For $f
 
 ## Gases and the second law
 
-In 1896 Ernst Zermelo turned the theorem against Ludwig Boltzmann. A gas released from one half of a box spreads out, and its entropy grows. But the theorem says that it will some day come back near its initial state, so how can the growth of entropy be a law of mechanics? Boltzmann's reply was to estimate how long one would have to wait.
+In 1896 Ernst Zermelo turned the theorem against Ludwig Boltzmann. A gas released from one half of a box spreads out, and its entropy grows. But the theorem says that it will some day come back near its initial state, so how can the growth of entropy be a law of mechanics? Part of Boltzmann's reply was to estimate how long one would have to wait.
 
 A rough estimate is enough. At a random moment each of $N$ molecules is in the left half with probability $\tfrac12$, so all are there with probability $2^{-N}$. The arrangement is renewed in about the time a molecule needs to cross the box, $\tau\approx2\times10^{-4}\unit s$ for $0.1\unit m$ at $500\unit{m/s}$. The typical wait is $2^N\tau$:
 
@@ -76,7 +76,7 @@ So there is no contradiction. The growth of [entropy](../../thermodynamics/secon
 
 ## Common mistakes and limits
 
-- **"The system returns exactly to its initial state."** It comes arbitrarily close. Exact return means a periodic orbit, which is exceptional.
+- **"The system returns exactly to its initial state."** It comes arbitrarily close. Exact return means a periodic orbit. With one degree of freedom that is the rule for bounded motion, but with several it is usually the exception.
 - **"Every state returns."** Exceptions exist but fill no volume. A pendulum with exactly the energy of the upright position creeps towards the top and never comes back.
 - **"Recurrences come at regular intervals."** The intervals in the example are $41$, $34$, $7$ and $34$ steps.
 - **Unbounded motion.** A free particle never returns, because the available volume is infinite. The same can happen to a star that is thrown out of a triple system.

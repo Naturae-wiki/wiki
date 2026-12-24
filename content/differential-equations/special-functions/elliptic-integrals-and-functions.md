@@ -111,7 +111,7 @@ $$
 \frac{\dd}{\dd u}\mathrm{sn} = \mathrm{cn}\,\mathrm{dn}, \qquad \frac{\dd}{\dd u}\mathrm{cn} = -\mathrm{sn}\,\mathrm{dn} .
 $$
 
-The functions $\mathrm{sn}$ and $\mathrm{cn}$ have period $4K(k)$ in $u$, because $\phi$ grows by $\pi/2$ each time $u$ grows by $K$. For $k \to 0$ they become $\sin u$ and $\cos u$. For $k \to 1$ the period grows without limit and $\mathrm{sn}\,u \to \tanh u$, a single step instead of a wave. For complex $u$ they have a second, imaginary period, a property no trigonometric function has.
+The functions $\mathrm{sn}$ and $\mathrm{cn}$ have period $4K(k)$ in $u$, because $\phi$ grows by $\pi/2$ each time $u$ grows by $K$. For $k \to 0$ they become $\sin u$ and $\cos u$. For $k \to 1$ the period grows without limit and $\mathrm{sn}\,u \to \tanh u$, a single step instead of a wave. For complex $u$ they have a second period, which is not real, a property no trigonometric function has.
 
 ## Which oscillators they solve
 

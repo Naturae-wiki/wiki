@@ -34,7 +34,7 @@ is the **Poincaré map**, or first-return map. It is deterministic, because the 
 | Motion of the flow | Points on the section |
 |---|---|
 | periodic orbit | one point, or $m$ points visited in turn |
-| quasi-periodic orbit on a two-dimensional torus | a closed curve, filled little by little |
+| quasi-periodic orbit on a two-dimensional torus | a closed curve, or several visited in turn, filled little by little |
 | chaotic orbit, conservative system | a cloud that spreads over an area |
 | chaotic orbit, dissipative system | a fractal set |
 
@@ -52,7 +52,7 @@ $$
 \dot r = \mu\,r\,(1 - r^2), \qquad \dot\theta = 1 ,
 $$
 
-with $\mu>0$ constant and time measured so that one turn lasts $2\pi$. The circle $r = 1$ is a periodic orbit. Choose as section the half-line $\theta = 0$, $r>0$; it is crossed at right angles, once per turn.
+with $\mu>0$ constant and time measured so that one turn lasts $2\pi$. The circle $r = 1$ is a periodic orbit. Choose as section the half-line $\theta = 0$, $r>0$; every trajectory crosses it once per turn, always in the same direction, because $\dot\theta = 1$.
 
 To solve for $r$, set $u = r^{-2}$. Then $\dot u = -2r^{-3}\dot r = -2\mu(r^{-2} - 1) = -2\mu(u - 1)$, so $u - 1$ decays as $e^{-2\mu t}$. After one turn, $t = 2\pi$,
 

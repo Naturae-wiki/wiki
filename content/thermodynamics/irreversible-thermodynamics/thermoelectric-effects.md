@@ -9,7 +9,7 @@ status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []
 ---
-Heat one end of a wire and its electrons, livelier there, tend to drift to the cold end. They carry charge, so a voltage builds up. Drive a current through the wire instead, and the moving electrons carry energy along with their charge. In a conductor, heat and electricity travel on the same vehicle, and pushing one moves the other. These **thermoelectric effects** let a pair of wires measure the temperature of a furnace, a small tile cool a camera sensor, and a lump of warm plutonium power a spacecraft. They are also the classic example of coupled irreversible processes.
+Heat one end of a wire and its electrons, livelier there, tend to drift to the cold end. They carry charge, so a voltage builds up. Drive a current through the wire instead, and the moving electrons carry energy along with their charge. In a conductor, heat and electricity travel on the same vehicle, and pushing one moves the other. These **thermoelectric effects** let a pair of wires measure the temperature of a furnace, a small tile cool a camera sensor, and a lump of hot plutonium power a spacecraft. They are also the classic example of coupled irreversible processes.
 
 ## Two equations
 
@@ -21,7 +21,7 @@ $$
 
 Here $\sigma$ is the electrical conductivity, in $\mathrm{S/m}$ (on this page $\sigma$ is *not* the entropy production), and $k$ the thermal conductivity, in $\mathrm{W/(m\,K)}$. The **Seebeck coefficient** $S$, in $\mathrm{V/K}$, tells how strong a field a temperature gradient creates. The **Peltier coefficient** $\Pi$, in volts, is the heat carried per unit charge. The field $\vec E$ is minus the gradient of the voltage that a voltmeter reads, which includes the chemical potential of the electrons. With $S = \Pi = 0$ the equations are the laws of Ohm and Fourier.
 
-Metals have $|S|$ of a few microvolts per kelvin, up to some tens. In semiconductors it reaches hundreds. The sign shows which carriers dominate: negative in n-type material, where they are electrons, and positive in p-type, where they are holes.
+Metals have $|S|$ of a few microvolts per kelvin, up to some tens. In semiconductors it reaches hundreds, and there the sign shows which carriers dominate: negative in n-type material, where they are electrons, and positive in p-type, where they are holes. In metals the sign is a less simple guide: copper has a small positive $S$, although its carriers are electrons.
 
 ## The Seebeck effect
 
@@ -33,7 +33,7 @@ $$
 
 In the figure this is the voltage of the terminal on the side of $T_1$ with respect to the other.
 
-![A thermocouple: two different conductors joined at junctions at temperatures $T_1$ and $T_2$ produce a voltage proportional to the temperature difference.](../../../figures/thermodynamics/irreversible-thermodynamics/thermocouple.svg)
+![A thermocouple: two different conductors joined at junctions at temperatures $T_1$ and $T_2$ produce a voltage roughly proportional to the temperature difference.](../../../figures/thermodynamics/irreversible-thermodynamics/thermocouple.svg)
 
 This is the **thermocouple**, one of the most widely used industrial thermometers ([thermometry](../temperature-and-heat/thermometry.md)). Copper with constantan, a copper–nickel alloy, gives about $40\unit{\mu V/K}$ near room temperature, so $100\unit{K}$ produces about $4\unit{mV}$. It measures a temperature *difference*: one junction must be at a known temperature.
 
@@ -96,13 +96,13 @@ More current helps only up to a point. Setting $\dd\dot Q_c/\dd I = 0$ gives $I 
 
 ## The figure of merit
 
-At the best current the greatest temperature difference, reached when $\dot Q_c = 0$, is $T_h - T_c = \tfrac12ZT_c^2$, with $Z = S^2/(RK)$. For our couple $Z = 2.7\times10^{-3}\unit{K^{-1}}$ and the limit is $70\unit{K}$. For a single material the same combination is the dimensionless **figure of merit**
+At the best current the greatest temperature difference, reached when $\dot Q_c = 0$, is $T_h - T_c = \tfrac12ZT_c^2$, with $Z = S^2/(RK)$. For our couple $Z = 2.7\times10^{-3}\unit{K^{-1}}$ and, with the hot side at $300\unit{K}$, the limit is $70\unit{K}$. For a single material the same combination is the dimensionless **figure of merit**
 
 $$
 ZT = \frac{S^2\sigma T}{k} .
 $$
 
-It also fixes the best efficiency $\eta$ of a generator, a [heat engine](../second-law/heat-engines.md) with electrons as its working fluid:
+If the properties vary little with temperature, it also fixes the best efficiency $\eta$ of a generator, a [heat engine](../second-law/heat-engines.md) with electrons as its working fluid:
 
 $$
 \eta = \frac{T_h - T_c}{T_h}\,\frac{\sqrt{1 + ZT} - 1}{\sqrt{1 + ZT} + T_c/T_h} ,

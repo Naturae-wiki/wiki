@@ -9,7 +9,7 @@ status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []
 ---
-Some mechanical problems can be solved completely: the harmonic oscillator, the planet around its star, the spinning top. Others, such as three bodies attracting one another, cannot, however hard one tries. The difference is not a matter of skill. Solvable systems have enough conserved quantities to force each motion onto a smooth surface shaped like a torus, on which it winds steadily for ever. Such systems are called **integrable**. The picture to keep in mind is a thread wound around a doughnut at constant slope: it either joins up with itself after a few turns, or goes on for ever and covers the surface more and more densely.
+Some mechanical problems can be solved completely: the harmonic oscillator, the planet around its star, the symmetric spinning top. Others, such as three bodies attracting one another, cannot, however hard one tries. The difference is not a matter of skill. Solvable systems have enough conserved quantities to force each motion onto a smooth surface shaped like a torus, on which it winds steadily for ever. Such systems are called **integrable**. The picture to keep in mind is a thread wound around a doughnut at constant slope: it either joins up with itself after a few turns, or goes on for ever and covers the surface more and more densely.
 
 ## Definition
 
@@ -45,7 +45,7 @@ Each angle advances at its own constant rate. What the orbit looks like depends 
 
 ![An orbit on an invariant torus: with incommensurate frequencies it never closes and covers the torus densely.](../../../figures/mechanics/integrable-systems-and-perturbations/torus-orbit.svg)
 
-Since the frequencies depend on the actions, neighbouring tori generally have different ratios, some rational and some not. Two orbits that start close together drift apart in proportion to the time. There is no exponential separation, so an integrable system shows no chaos.
+Since the frequencies depend on the actions, neighbouring tori generally have different ratios, some rational and some not. Two orbits that start close together drift apart in proportion to the time. Exponential separation can occur only on exceptional sets such as separatrices, where the theorem does not apply, so an integrable system shows no chaos.
 
 ## Worked example: motion in a central force
 
@@ -63,7 +63,7 @@ $$
 \omega_1=\frac{m\kappa^2}{(J_1+L')^3},\qquad \omega_2=\omega_1\,\frac{L}{L'} .
 $$
 
-**Numbers.** In units with $m=\kappa=L=1$, choose $s=5/18=0.278$. Then $L'=\sqrt{1-5/9}=2/3$ and $\omega_2/\omega_1=3/2$: while the particle completes two oscillations in $r$ it goes three times round the centre, and the orbit closes. For the orbit in the figure, $E=-0.785$ and $J_1=0.132$, so $\omega_1=(0.132+0.667)^{-3}=1.966$. The orbit should close after $2\times2\pi/\omega_1=6.39$ time units, and direct numerical integration of Newton's equations confirms it. With $s=0.229$ the ratio is $1.3586$, chosen to be irrational. The orbit is then a rosette that never closes and fills the ring between its smallest and largest distance.
+**Numbers.** In units with $m=\kappa=L=1$, choose $s=5/18=0.278$. Then $L'=\sqrt{1-5/9}=2/3$ and $\omega_2/\omega_1=3/2$: while the particle completes two oscillations in $r$ it goes three times round the centre, and the orbit closes. For the orbit in the figure, $E=-0.785$ and $J_1=0.1316$, so $\omega_1=(0.1316+0.6667)^{-3}=1.966$. The orbit should close after $2\times2\pi/\omega_1=6.39$ time units, and direct numerical integration of Newton's equations confirms it. With $s\approx0.2291$ the ratio is $1.3586$, chosen to be irrational. The orbit is then a rosette that never closes and fills the ring between its smallest and largest distance.
 
 ![Two orbits in the central potential energy −κ/r − s/r², and the same orbits drawn on the torus of the two angles, cut open into a square. When the frequency ratio is 3/2 the orbit closes after two radial oscillations, and the straight line on the torus closes too. When the ratio is irrational the orbit never closes; seven radial oscillations are shown. Dotted circles mark the smallest and the largest distance from the centre.](../../../figures/mechanics/integrable-systems-and-perturbations/central-orbit-on-torus.svg)
 

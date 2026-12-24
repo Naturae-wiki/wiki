@@ -89,7 +89,7 @@ $$
 K_\text{c} = \frac{2}{\pi g(0)} .
 $$
 
-Below it the crowd is incoherent; above it a synchronized group appears and grows, as in a phase transition. For a Lorentzian density of half-width $\Gamma$, $g(0) = 1/(\pi\Gamma)$, so $K_\text{c} = 2\Gamma$, and the integral gives $r = \sqrt{1 - K_\text{c}/K}$. A simulation of $2000$ oscillators with $\Gamma = 0.5$ gave $r = 0.577$ at $K = 1.5$ and $0.707$ at $K = 2$, equal to the formula to three digits.
+Below it the crowd is incoherent; above it a synchronized group appears and grows, as in a phase transition. For a Lorentzian density of half-width $\Gamma$, $g(0) = 1/(\pi\Gamma)$, so $K_\text{c} = 2\Gamma$, and the integral gives $r = \sqrt{1 - K_\text{c}/K}$. A simulation of $2000$ oscillators with $\Gamma = 0.5$, their frequencies spaced regularly according to $g$ rather than drawn at random, gave $r = 0.577$ at $K = 1.5$ and $0.707$ at $K = 2$, equal to the formula to three digits.
 
 ## Common mistakes and connections
 

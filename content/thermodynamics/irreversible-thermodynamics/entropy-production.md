@@ -66,7 +66,7 @@ $$
 \sigma = \frac{k\,|\nabla T|^2}{T^2} \ge 0 .
 $$
 
-The second law therefore requires $k \ge 0$: heat flows down the temperature gradient, never up.
+The second law therefore requires $k \ge 0$: when conduction is the only process, heat flows down the temperature gradient, never up.
 
 **Dimensional check.** $\mathrm{W/(m\,K)}\times\mathrm{(K/m)^2}/\mathrm{K^2} = \mathrm{W/(m^3\,K)}$, as it should be.
 
@@ -102,7 +102,7 @@ $$
 
 | Process | Flux | Force |
 |---|---|---|
-| heat conduction | heat flux $\vec q$ | $\nabla(1/T)$ |
+| heat conduction | heat flux $\vec q$ (with diffusion, $\vec J_u$) | $\nabla(1/T)$ |
 | diffusion | particle flux $\vec J$ | $-\nabla(\mu/T)$ |
 | electric conduction | current density $\vec j$ | $\vec E/T$ |
 | chemical reaction | reaction rate per unit volume | affinity $\mathcal A/T$ |
@@ -112,7 +112,7 @@ In electric conduction, for instance, $\sigma = \vec j\cdot\vec E/T$ is the Joul
 
 ## Common mistakes
 
-- **"Steady state means no entropy production."** The bar is steady and produces entropy all the time. Only the entropy it *contains* is constant.
+- **"Steady state means no entropy production."** The bar is steady and produces entropy all the time. What stays constant is the entropy it *contains*.
 - **"The entropy of a system can never fall."** It can, if it exports more than it produces. A cooling cup of tea does so. Only $\dd_iS$ has a definite sign.
 - **Treating the entropy flux as conserved.** The heat flux through the bar is the same at each section; $\vec q/T$ is not.
 - **Dropping the minus sign.** $\nabla(1/T) = -\nabla T/T^2$ points towards the *cold* side, along the heat flux, so the product is positive.
@@ -121,4 +121,4 @@ In electric conduction, for instance, $\sigma = \vec j\cdot\vec E/T$ is the Joul
 
 ## Connections
 
-This page rests on [local equilibrium](local-equilibrium.md); the finite version, with total changes in place of rates, is in [entropy change in irreversible processes](../second-law/entropy-change-in-irreversible-processes.md). The table above is the starting point of [fluxes and forces](fluxes-and-forces.md), where each flux is related to the forces, and [minimum entropy production](minimum-entropy-production.md) asks which steady state produces least.
+This page rests on [local equilibrium](local-equilibrium.md); the finite version, with total changes in place of rates, is in [entropy change in irreversible processes](../second-law/entropy-change-in-irreversible-processes.md). The table above is the starting point of [fluxes and forces](fluxes-and-forces.md), where each flux is related to the forces, and [minimum entropy production](minimum-entropy-production.md) asks when the steady state is the state that produces least.

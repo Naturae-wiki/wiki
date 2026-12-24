@@ -18,7 +18,8 @@
 <circle cx="160.0" cy="296.0" r="4"/>
 <circle cx="405" cy="211.9" r="4.5"/><rect x="615.5" y="110.5" width="9" height="9" fill="#8C3B2E"/>
 <text x="8" y="18">(a) lifting a loop into the bundle</text><text x="352" y="18">(b) transported phase in two gauges</text>
-<text x="180.0" y="214.0" fill="#8C3B2E" stroke="#fff" stroke-width="4" paint-order="stroke"><tspan font-style="italic">q</tspan>Φ/ħ</text>
+<text x="180.0" y="214.0" fill="#fff" stroke="#fff" stroke-width="4"><tspan font-style="italic">q</tspan>Φ/ħ</text>
+<text x="180.0" y="214.0" fill="#8C3B2E"><tspan font-style="italic">q</tspan>Φ/ħ</text>
 <text x="122.0" y="236.6" stroke="#fff" stroke-width="4" paint-order="stroke">start</text>
 <text x="128.0" y="181.3" fill="#8C3B2E" stroke="#fff" stroke-width="4" paint-order="stroke">end</text>
 <text x="286" y="99">fibre:</text><text x="286" y="114">phase</text>

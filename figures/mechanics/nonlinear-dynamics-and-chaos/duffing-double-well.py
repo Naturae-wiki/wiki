@@ -48,12 +48,9 @@ class Panel:
         out.append(f'<polyline points="{s}" fill="none" stroke="{color}" stroke-width="{width}"{extra}/>')
 
     def dots(self, pts, color, size=1.5):
-        """Many small dots, as one path with relative moves on a half-pixel grid."""
+        """Many small dots, as one path of very short strokes on a half-pixel grid (browsers skip zero-length ones)."""
         grid = sorted({(round(2 * self.x(a)), round(2 * self.y(b))) for a, b in pts})
-        d, px, py = "", 0, 0
-        for a, b in grid:
-            d += f"m{a - px} {b - py}h0"
-            px, py = a, b
+        d = "".join(f"M{a} {b}h.1" for a, b in grid)
         out.append(f'<path transform="scale(.5)" d="{d}" fill="none" stroke="{color}" '
                    f'stroke-width="{2 * size}" stroke-linecap="round"/>')
 

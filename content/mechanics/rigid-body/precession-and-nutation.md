@@ -88,7 +88,7 @@ $$
 V_\text{eff} = \frac{(I_3\omega_3)^2(1 - \cos\theta)^2}{2I_1\sin^2\theta} + Mgl\cos\theta \approx Mgl + \frac12\left[\frac{(I_3\omega_3)^2}{4I_1} - Mgl\right]\theta^2 .
 $$
 
-Upright spin is a minimum, and stable, only if the bracket is positive:
+Upright spin is a minimum, and stable, if the bracket is positive, and a maximum, and unstable, if it is negative. Stability therefore needs
 
 $$
 \omega_3 > \frac{2\sqrt{I_1Mgl}}{I_3} .
@@ -106,4 +106,4 @@ The threshold for the toy top is $96\unit{rad/s}$, about $15$ turns per second. 
 
 ## Connections
 
-The page starts from the [symmetric top](symmetric-top.md). The [gyroscope](gyroscope.md) uses the rule $\Omega = \tau/L$ with torques of any origin. The Earth is a slow top as well. The Moon and the Sun pull on its equatorial bulge, with a torque that tends to set the axis upright on its orbit, and so the axis precesses, once in about $26\,000$ years. Without such torques what is left is the free wobble of the [torque-free rigid body](torque-free-rigid-body.md).
+The page starts from the [symmetric top](symmetric-top.md). The [gyroscope](gyroscope.md) uses the rule $\Omega = \tau/L$ with torques of any origin. The Earth is a top as well. The Moon and the Sun pull on its equatorial bulge, with a torque that tends to set the axis upright on its orbit, and so the axis precesses, once in about $26\,000$ years. Without such torques what is left is the free wobble of the [torque-free rigid body](torque-free-rigid-body.md).

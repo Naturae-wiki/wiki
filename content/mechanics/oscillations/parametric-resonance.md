@@ -73,7 +73,7 @@ $$
 h > \frac{2}{\omega_0}\sqrt{\epsilon^2 + \gamma^2} , \qquad\text{and at the centre}\qquad h > \frac{2\gamma}{\omega_0} = \frac2Q ,
 $$
 
-where $Q = \omega_0/\gamma$ is the [quality factor](../oscillations/quality-factor.md). Here lies a second difference from ordinary resonance. A force of any strength produces some response, while a parametric drive below threshold produces none.
+where $Q = \omega_0/\gamma$ is the [quality factor](../oscillations/quality-factor.md). Here lies a second difference from ordinary resonance. A force of any strength produces some response, while a parametric drive below threshold starts no oscillation, and any initial one dies away.
 
 ![Left: a stiffness modulated by 20 per cent at twice the natural frequency, the growing oscillation it causes with its predicted envelope (dashed), and the bounded motion when the modulation is at 1.8 times the natural frequency. No damping. Right: modulation depth needed for growth, without damping (dashed) and with a quality factor of 10 (solid). The circle and the square mark the two motions on the left.](../../../figures/mechanics/oscillations/parametric-growth.svg)
 
@@ -104,7 +104,7 @@ A pendulum of length $L = 1.00\unit{m}$ hangs from a pivot moved vertically as $
 
 - **Driving at $\omega_0$.** This hits only the weak second band. The main one is at $2\omega_0$, and the response is at half the modulation frequency.
 - **Expecting unlimited growth.** The exponential law holds for small amplitudes. As the amplitude rises the natural frequency shifts, as for the [Duffing oscillator](../nonlinear-dynamics-and-chaos/duffing-oscillator.md), and the motion slides out of the band.
-- **Thinking that modulation only destabilises.** Rapid vertical shaking of the pivot can hold a pendulum upright, as Kapitza showed.
-- **Confusing it with slow changes.** If a parameter varies slowly over many periods there is no resonance, and the action is conserved: see [adiabatic invariants](../hamiltonian-mechanics/adiabatic-invariants.md).
+- **Thinking that modulation only destabilises.** Rapid vertical shaking of the pivot can hold a pendulum upright, as Kapitza explained in 1951.
+- **Confusing it with slow changes.** If a parameter varies slowly over many periods there is no resonance, and the action is very nearly conserved: see [adiabatic invariants](../hamiltonian-mechanics/adiabatic-invariants.md).
 
 The page builds on the [driven oscillator](driven-oscillator.md) and on the idea of [resonance](resonance.md).

@@ -29,7 +29,7 @@ There seems to be a contradiction: volumes shrink, but distances grow. The Lyapu
 
 A ribbon that keeps lengthening cannot fit in a bounded region unless it folds. Each round of stretching and folding doubles, roughly, the number of layers while squeezing each of them thinner. After infinitely many rounds a cut across the layers is a Cantor set: gaps between bundles of layers, smaller gaps inside each bundle, and so on. So the fractal structure is not an accident; it is the record of all past folds.
 
-This needs room. In a flow one exponent is always zero, for displacements along the trajectory. One positive and one negative are needed besides, so a chaotic attractor of a flow requires at least **three dimensions**. Trajectories in the plane cannot cross, and the Poincaré–Bendixson theorem excludes chaos there. For an invertible map two dimensions suffice, and for a map that is not invertible, such as the [logistic map](logistic-map.md), one.
+This needs room. In a flow, on any bounded attractor other than a fixed point, one exponent is zero, for displacements along the trajectory. One positive and one negative are needed besides, so a chaotic attractor of a flow requires at least **three dimensions**. Trajectories in the plane cannot cross, and the Poincaré–Bendixson theorem excludes chaos there. For an invertible map two dimensions suffice, and for a map that is not invertible, such as the [logistic map](logistic-map.md), one.
 
 ## The Hénon map
 
@@ -49,7 +49,7 @@ so every step reduces areas to $30\,\%$, everywhere in the plane.
 
 ![The Hénon attractor at three magnifications. Each red box is enlarged in the next panel. What looks like a few lines turns out to be bundles of lines, and near the fixed point the same pattern of bands returns in every enlargement.](../../../figures/mechanics/nonlinear-dynamics-and-chaos/henon-attractor-zoom.svg)
 
-**Fixed point.** Putting $x_{n+1} = x_n = x$ and $y = bx$ gives $ax^2 + (1 - b)x - 1 = 0$, with the solution
+**Fixed point.** Putting $x_{n+1} = x_n = x$ and $y = bx$ gives $ax^2 + (1 - b)x - 1 = 0$, whose positive solution is
 
 $$
 x^* = \frac{-(1 - b) + \sqrt{(1 - b)^2 + 4a}}{2a} = 0.6314, \qquad y^* = 0.1894 .
@@ -79,7 +79,7 @@ They conjectured that for typical attractors this equals the information dimensi
 
 ## Recognising one in practice
 
-An experiment often gives a single quantity $s(t)$. By a theorem of Takens, the vectors $\big(s(t), s(t - \tau), \dots, s(t - (m-1)\tau)\big)$, built from the signal and its past with a delay $\tau$, generically reproduce the geometry of the attractor if $m$ is more than twice its dimension. Exponents and dimensions can then be estimated from data. Strange attractors have been identified in this way in convection cells, chemical reactions, lasers and driven pendulums. Noise blurs the smallest layers, so in practice the fractal structure is seen only over a limited range of scales.
+An experiment often gives a single quantity $s(t)$. By a theorem of Takens, later extended to fractal sets, the vectors $\big(s(t), s(t - \tau), \dots, s(t - (m-1)\tau)\big)$, built from the signal and its past with a delay $\tau$, generically reproduce the geometry of the attractor if $m$ is more than twice its dimension. Exponents and dimensions can then be estimated from data. Strange attractors have been identified in this way in convection cells, chemical reactions, lasers and driven pendulums. Noise blurs the smallest layers, so in practice the fractal structure is seen only over a limited range of scales.
 
 ## Common mistakes and connections
 

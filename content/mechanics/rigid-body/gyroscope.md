@@ -43,9 +43,9 @@ $$
 
 The rotor pushes back on its supports with the opposite torque, the **gyroscopic reaction**.
 
-How good is $\vec L = I\omega\,\vers{n}$? Turning the axis adds an angular momentum of its own, $I_\text{t}\,\vers{n}\times\dot{\vers{n}}$, where $I_\text{t}$ is the moment of inertia about a transverse axis. If $\vec\Omega$ is constant and perpendicular to the axis, then $\dot{\vers{n}} = \vec\Omega\times\vers{n}$ and this extra part is $I_\text{t}\,\vers{n}\times(\vec\Omega\times\vers{n}) = I_\text{t}\vec\Omega$. It is constant, so it needs no torque, and the formula is exact. In other cases the correction is smaller than the main term by a factor of order $\Omega/\omega$.
+How good is $\vec L = I\omega\,\vers{n}$? Turning the axis adds an angular momentum of its own, $I_\text{t}\,\vers{n}\times\dot{\vers{n}}$, where $I_\text{t}$ is the moment of inertia about a transverse axis. If $\vec\Omega$ is constant and perpendicular to the axis, then $\dot{\vers{n}} = \vec\Omega\times\vers{n}$ and this extra part is $I_\text{t}\,\vers{n}\times(\vec\Omega\times\vers{n}) = I_\text{t}\vec\Omega$. It is constant, so it needs no torque, and the formula is exact. For a steady turn at another angle the correction is smaller than the main term by a factor of order $\Omega/\omega$.
 
-**A ship's flywheel.** A flywheel with $I = 500\unit{kg\,m^2}$ turns at $3000$ revolutions per minute ($314\unit{rad/s}$) on a horizontal shaft, so $L = 1.57\times10^5\unit{kg\,m^2/s}$. When the ship changes heading at $2^\circ$ per second, $\Omega = 0.0349\unit{rad/s}$ and $\tau = 5.5\unit{kN\,m}$. With bearings $2.0\unit{m}$ apart, one is pressed down and the other lifted with $2.7\unit{kN}$, on top of the weight. Rolling and pitching reverse such loads every few seconds, which is why large flywheels aboard ships need careful mounting.
+**A ship's flywheel.** A flywheel with $I = 500\unit{kg\,m^2}$ turns at $3000$ revolutions per minute ($314\unit{rad/s}$) on a horizontal shaft, so $L = 1.57\times10^5\unit{kg\,m^2/s}$. When the ship changes heading at $2^\circ$ per second, $\Omega = 0.0349\unit{rad/s}$ and $\tau = 5.5\unit{kN\,m}$. With bearings $2.0\unit{m}$ apart, one is pressed down and the other lifted with $2.7\unit{kN}$, on top of the weight. If the shaft runs along the ship, pitching in the waves turns it too, and presses the bearings sideways with a load that reverses with every swing.
 
 ## Does a bicycle lean because of its wheels?
 
@@ -75,7 +75,7 @@ $$
 I_\text{t}\ddot\alpha = -I\omega\,\omega_\text{E}\cos\lambda\,\sin\alpha ,
 $$
 
-a pendulum equation. For the disc above, with $I_\text{t} = 0.005\unit{kg\,m^2}$, the swings at $45^\circ$ latitude take about $36\unit{s}$. Damping makes the axis settle on *true* north, with no use of magnetism. At the poles $\cos\lambda = 0$ and the compass fails.
+a pendulum equation. For the disc above, with $I_\text{t} = 0.005\unit{kg\,m^2}$, small swings at $45^\circ$ latitude take about $36\unit{s}$. Damping makes the axis settle on *true* north, with no use of magnetism. At the poles $\cos\lambda = 0$ and the compass fails.
 
 **Rate gyroscope.** A spring holds the axis in a turning vehicle. The spring supplies $\tau = I\omega\,\Omega$, so its deflection measures the rate of turn $\Omega$.
 

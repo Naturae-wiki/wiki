@@ -29,7 +29,7 @@ One crossing forces infinitely many. Both curves are invariant, so the image of 
 
 ![Unstable (solid) and stable (dashed) manifolds of the hyperbolic point X of the standard map; the points X at $\theta = 0$ and $\theta = 2\pi$ are the same state. Left, K = 0.2: the two curves cannot be told apart at this scale. Right, K = 1.3: they cross at h and at its images (open circles), which crowd towards X while the lobes between them become long and thin.](../../../figures/mechanics/nonlinear-dynamics-and-chaos/homoclinic-tangle.svg)
 
-The right panel shows this for the [standard map](standard-map.md) at $K = 1.3$. The crossing at $\theta = \pi$ has $p = 1.970$, and the angular distances of its next images from $X$ are $1.172$, $0.400$, $0.136$ and $0.047$. Each is roughly a third of the one before, as expected: the contraction factor at $X$ is $1/\lambda_X = 0.338$, where $\lambda_X = 2.962$ is the larger eigenvalue of the map linearised there.
+The right panel shows this for the [standard map](standard-map.md) at $K = 1.3$. The crossing at $\theta = \pi$ has $p = 1.970$, and the angular distances of its next images from $X$ are $1.172$, $0.400$, $0.135$ and $0.046$. Each is roughly a third of the one before, as expected: the contraction factor at $X$ is $1/\lambda_X = 0.338$, where $\lambda_X = 2.962$ is the larger eigenvalue of the map linearised there.
 
 The Smale–Birkhoff theorem, quoted without proof, turns the picture into a statement about chaos. A transversal homoclinic point implies a set of orbits on which some power of the map acts like a *Smale horseshoe*: for any prescribed random-looking sequence of visits to two small regions, there is an orbit that follows it. This is the origin of the chaotic layer around every separatrix of a perturbed [resonance](../integrable-systems-and-perturbations/resonances-in-hamiltonian-systems.md).
 
@@ -62,14 +62,14 @@ $$
 
 For $E<1/6$ a star that starts near the centre is held inside a triangular region with these corners.
 
-![Sections of the Hénon–Heiles system: the values of y and $p_y$ each time an orbit crosses x = 0 with positive $p_x$. The outer line bounds the region allowed by the energy. At E = 1/12 the regular orbits (small dots) lie on smooth curves. At E = 1/8 one chaotic orbit (large dots) wanders around the islands. Just below E = 1/6 a single orbit covers almost everything.](../../../figures/mechanics/nonlinear-dynamics-and-chaos/henon-heiles-sections.svg)
+![Sections of the Hénon–Heiles system: the values of y and $p_y$ each time an orbit crosses x = 0 with positive $p_x$. The outer line bounds the region allowed by the energy. At E = 1/12 every orbit shown seems to lie on smooth curves, although the one started at y = −0.12, $p_y$ = 0 really moves in a very thin chaotic layer. At E = 1/8 one chaotic orbit (large dots) wanders around islands of regular orbits (small dots). Just below E = 1/6 a single orbit covers almost everything.](../../../figures/mechanics/nonlinear-dynamics-and-chaos/henon-heiles-sections.svg)
 
-**How fast does the sea rise?** The table comes from starting orbits on a grid of spacing $0.04$ in the $(y,p_y)$ section, integrating each for $3000$ time units and calling it chaotic if its Lyapunov exponent over that time exceeds $0.012$. The cut-off is a choice, so the percentages are estimates.
+**How fast does the sea rise?** The table comes from starting orbits on a grid of spacing $0.04$ in the $(y,p_y)$ section, integrating each for $3000$ time units and calling it chaotic if its Lyapunov exponent over that time exceeds $0.012$. The last column is the median over the chaotic orbits. The cut-off is a choice, so the percentages are estimates.
 
 | $E$ | chaotic orbits | typical exponent $\lambda$ |
 |---|---|---|
-| $1/12$ | $1\%$ | $0.014$ |
-| $1/10$ | $9\%$ | $0.027$ |
+| $1/12$ | $1\%$ | $0.015$ |
+| $1/10$ | $9\%$ | $0.026$ |
 | $1/8$ | $56\%$ | $0.051$ |
 | $1/6$ | $97\%$ | $0.13$ |
 

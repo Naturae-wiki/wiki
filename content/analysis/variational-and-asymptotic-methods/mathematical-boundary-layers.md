@@ -98,7 +98,7 @@ $$
 \varepsilon c''-c'=0,\qquad \varepsilon=\frac{D}{uL}=0.010 .
 $$
 
-The units cancel: $\mathrm{m^2/s}$ over $\mathrm{(m/s)\,m}$. Now $a=-1$, so the layer is at the outlet, and $c\approx c_0\big(1-e^{-(1-x)/\varepsilon}\big)$. The concentration stays at $c_0$ almost to the end and falls to zero within a few times $\varepsilon L=D/u=0.10\unit{mm}$. Information is carried downstream, so the upstream region cannot know about the outlet.
+The units cancel: $\mathrm{m^2/s}$ over $\mathrm{(m/s)\,m}$. Now $a=-1$, so the layer is at the outlet, and $c\approx c_0\big(1-e^{-(1-x)/\varepsilon}\big)$. The concentration stays at $c_0$ almost to the end and falls to zero within a few times $\varepsilon L=D/u=0.10\unit{mm}$. The solute is carried downstream faster than it can diffuse back, so the region further upstream hardly feels the outlet.
 
 In a viscous flow the layer runs along the wall instead. A fluid of kinematic viscosity $\nu$ passes a plate of length $L$ at speed $U$. Inertia, of size $U^2/L$, balances friction across the layer, of size $\nu U/\delta^2$, which gives
 

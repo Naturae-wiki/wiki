@@ -51,7 +51,7 @@ For $K = 0$ the momentum never changes. Every line $p = \text{const}$ is an inva
 
 For small $K$, Moser's theorem, the map version of the [KAM theorem](../integrable-systems-and-perturbations/kam-theorem.md), says that circles with sufficiently irrational $p/2\pi$ survive, slightly bent. The rational ones break into chains of elliptic islands with hyperbolic points between them, each surrounded by a thin chaotic layer.
 
-![Orbits of the standard map for three kick strengths. K = 0.5: regular orbits (small dots) almost everywhere. K = 0.97: a chaotic orbit started at the hyperbolic point (large dots) fills a wide layer but stays between the two golden-mean invariant curves (solid lines). K = 2: the curves are gone and the chaotic orbit covers nearly everything except the central island.](../../../figures/mechanics/nonlinear-dynamics-and-chaos/standard-map-three-strengths.svg)
+![Orbits of the standard map for three kick strengths. K = 0.5: regular orbits (small dots) almost everywhere. K = 0.97: a chaotic orbit started next to the hyperbolic point (large dots) fills a wide layer but stays between the two golden-mean invariant curves (solid lines). K = 2: the curves are gone and the chaotic orbit covers nearly everything except the central island.](../../../figures/mechanics/nonlinear-dynamics-and-chaos/standard-map-three-strengths.svg)
 
 **A surviving curve that spans all angles is a fence.** The map is continuous and sends the curve to itself, so points below it stay below. As $K$ grows the fences fall one by one. Greene's criterion, supported by very accurate numerics but not by a complete proof, puts the fall of the last ones at
 
@@ -65,17 +65,17 @@ A quick estimate comes from [resonance overlap](../integrable-systems-and-pertur
 
 ## Escape and diffusion
 
-What happens just above $K_c$? A numerical experiment: start 200 orbits within $10^{-3}$ of $(0,0)$ and count the kicks until $|p|$ first exceeds $2\pi$.
+What happens just above $K_c$? A numerical experiment: start 1000 orbits with $\theta$ and $p$ within $10^{-3}$ of $(0,0)$ and count the kicks until $|p|$ first exceeds $2\pi$.
 
 | $K$ | kicks followed | orbits past $2\pi$ | median time of those |
 |---|---|---|---|
 | $0.97$ | $200\,000$ | none (largest $\lvert p\rvert$: $2.94$) | |
-| $1.0$ | $200\,000$ | none (largest $\lvert p\rvert$: $4.28$) | |
-| $1.2$ | $20\,000$ | $85\%$ | $7000$ |
-| $1.5$ | $20\,000$ | all | $660$ |
-| $2.0$ | $20\,000$ | all | $92$ |
+| $1.0$ | $200\,000$ | none (largest $\lvert p\rvert$: $4.27$) | |
+| $1.2$ | $20\,000$ | $79\%$ | about $8000$ |
+| $1.5$ | $20\,000$ | $99.9\%$ | about $600$ |
+| $2.0$ | $20\,000$ | all | about $100$ |
 
-At $K = 1.0$ no fence exists any more, but its broken remains, invariant Cantor sets called *cantori*, let orbits through very slowly. **The absence of a barrier does not mean fast transport.**
+At $K = 1.0$ no fence exists any more, but its broken remains, invariant Cantor sets called *cantori*, let orbits through very slowly: in a longer run of $10^7$ kicks, 27 orbits out of 40 did pass $2\pi$. **The absence of a barrier does not mean fast transport.**
 
 For large $K$ the angle changes so much at each kick that successive values of $\sin\theta_n$ are nearly uncorrelated. Then $p$ performs a *random walk*: each step $K\sin\theta$ has zero mean and mean square $K^2/2$, so
 

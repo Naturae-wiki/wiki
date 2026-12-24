@@ -120,4 +120,4 @@ in general not zero. There are two useful consequences.
 
 ## Connections
 
-The theorems rest only on the definition of the center of mass, not on any law of force, so they hold at every instant for any system in Newtonian mechanics. Together with the [angular momentum theorem for systems](angular-momentum-of-a-system.md) they separate every rigid-body problem into a translation and a rotation. The rotational part is taken up in [rotational kinetic energy](../rigid-body/rotational-kinetic-energy.md) and in the [inertia tensor](../rigid-body/inertia-tensor.md).
+The theorems rest only on the definition of the center of mass, not on any law of force, so they hold at every instant for any system in Newtonian mechanics. Together with the [angular momentum theorem for systems](angular-momentum-of-a-system.md) they separate the motion of any rigid body into a translation and a rotation. The rotational part is taken up in [rotational kinetic energy](../rigid-body/rotational-kinetic-energy.md) and in the [inertia tensor](../rigid-body/inertia-tensor.md).

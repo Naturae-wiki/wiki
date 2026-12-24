@@ -9,7 +9,7 @@ status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []
 ---
-The force on a charge in a magnetic field depends on how fast it moves and always points sideways. It does no work, so it cannot come from an ordinary potential energy. Yet it does have a Lagrangian, provided the "potential" is allowed to contain the velocity. The price is that momentum changes meaning. Besides $m\vec v$, a charge in a field carries an extra piece that depends on where it is, and only the sum obeys simple conservation laws. The picture to keep in mind is an account with two columns: as the charge moves, momentum passes from one column to the other while the total stays fixed. This page defines such potentials, derives the magnetic force from one, and uses the two columns to solve a motion almost without calculation.
+The force on a charge in a magnetic field depends on how fast it moves and always points sideways. It does no work, so it cannot come from an ordinary potential energy. Yet it does have a Lagrangian, provided the "potential" is allowed to contain the velocity. The price is that momentum changes meaning. Besides $m\vec v$, a charge in a field carries an extra piece that depends on where it is, and only the sum obeys simple conservation laws. The picture to keep in mind is an account with two columns: as the charge moves, momentum passes from one column to the other while the total, along any direction in which the potentials do not change, stays fixed. This page defines such potentials, derives the magnetic force from one, and uses the two columns to solve a motion almost without calculation.
 
 ## Generalized potentials
 
@@ -119,7 +119,7 @@ $$
 
 a cycloid. On average the proton drifts at $E/B = 10^4\unit{m/s}$ along $-y$, at right angles to both fields. This drift is studied in [single-particle motion in fields](../../plasma-physics/basic-concepts/single-particle-motion-in-fields.md).
 
-**Limits.** As $E\to0$ the proton, released from rest, stays where it is: a magnetic field cannot set a charge in motion. As $B\to0$ the distance $x_\text{max}$ grows without bound, and the proton simply falls along $\vec E$. The dependence $1/B^2$ means that doubling the field cuts the reach by four. This is how a strong enough magnetic field stops charges released at one plate from reaching the other, although they are pulled towards it. Notice also what was *not* needed: the path. Two conserved quantities gave the turning point from algebra alone, which is the practical reward for finding the right momentum.
+**Limits.** As $E\to0$ the proton, released from rest, stays where it is: a constant magnetic field cannot set a charge in motion. As $B\to0$ the distance $x_\text{max}$ grows without bound, and the proton simply falls along $\vec E$. The dependence $1/B^2$ means that doubling the field cuts the reach by four. This is how a strong enough magnetic field stops charges released at one plate from reaching the other, although they are pulled towards it. Notice also what was *not* needed: the path. Two conserved quantities gave the turning point from algebra alone, which is the practical reward for finding the right momentum.
 
 ## Gauge freedom
 
@@ -137,7 +137,7 @@ $$
 
 a total time derivative, which does not affect the equations of motion ([principle of least action](principle-of-least-action.md)).
 
-The canonical momentum does change, by $q\nabla\chi$. In the example we could use $\vec A' = \tfrac12B(-y, x, 0)$, obtained with $\chi = -\tfrac12Bxy$. Then $L'$ contains $y$, and $p_y' = m\dot y + \tfrac12qBx$ is not conserved. The motion is the same and the symmetry is still there, but it is hidden. Only $m\vec v$ is independent of the choice.
+The canonical momentum does change, by $q\nabla\chi$. In the example we could use $\vec A' = \tfrac12B(-y, x, 0)$, obtained with $\chi = -\tfrac12Bxy$. Then $L'$ contains $y$, and $p_y' = m\dot y + \tfrac12qBx$ is not conserved. The motion is the same and the symmetry is still there, but it is hidden. Of the two momenta, only $m\vec v$ is independent of the choice.
 
 ## Where the method applies
 

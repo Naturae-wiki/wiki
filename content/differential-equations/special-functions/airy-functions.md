@@ -56,7 +56,7 @@ So $\mathrm{Ai}=c_1f-c_2g$, where $c_1=0.35503$ and $c_2=0.25882$. The second st
 
 ## Far from the turning point
 
-Write $y=e^{S}$. The equation becomes $S''+S'^2=x$. For large positive $x$ the first guess is $S'=\pm\sqrt x$. Correct it with $S'=\pm\sqrt x+\sigma$, where $\sigma$ is small: $\pm\frac1{2\sqrt x}\pm2\sqrt x\,\sigma\approx0$, so $\sigma=-\frac1{4x}$ in both cases. Integrating, $S=\pm\frac23x^{3/2}-\frac14\ln x$. With $\zeta=\frac23|x|^{3/2}$, and with constants taken from the integral formula,
+Write $y=e^{S}$. The equation becomes $S''+S'^2=x$. For large positive $x$ the first guess is $S'=\pm\sqrt x$. Correct it with $S'=\pm\sqrt x+\sigma$, where $\sigma$ is small: $\pm\frac1{2\sqrt x}\pm2\sqrt x\,\sigma\approx0$, so $\sigma=-\frac1{4x}$ in both cases. Integrating, $S=\pm\frac23x^{3/2}-\frac14\ln x$. With $\zeta=\frac23|x|^{3/2}$, with the constant of $\mathrm{Ai}$ taken from the integral formula and that of $\mathrm{Bi}$ quoted without proof,
 
 $$
 \mathrm{Ai}(x)\simeq\frac{e^{-\zeta}}{2\sqrt\pi\,x^{1/4}},\qquad \mathrm{Bi}(x)\simeq\frac{e^{\zeta}}{\sqrt\pi\,x^{1/4}}\qquad(x\to+\infty).
@@ -104,7 +104,7 @@ $$
 E_n=-a_n\,mg\ell,\qquad mg\ell=0.602\unit{peV}.
 $$
 
-The lowest energies are $1.41$, $2.46$ and $3.32\unit{peV}$ ($1\unit{peV}=10^{-12}\unit{eV}$), with turning heights $13.7$, $24.0$ and $32.4\unit{\mu m}$ (right panel of the figure). Quantum states of this kind have been observed with ultracold neutrons: gravity alone quantises the bounce.
+The lowest energies are $1.41$, $2.46$ and $3.32\unit{peV}$ ($1\unit{peV}=10^{-12}\unit{eV}$), with turning heights $13.7$, $24.0$ and $32.4\unit{\mu m}$ (right panel of the figure). Quantum states of this kind have been observed with ultracold neutrons: gravity and the mirror together quantise the bounce.
 
 The differences between levels can be probed by shaking the mirror. The step from the first to the second state, $1.05\unit{peV}$, corresponds to a frequency $(E_2-E_1)/(2\pi\hbar)=255\unit{Hz}$, in the range of audible sound.
 

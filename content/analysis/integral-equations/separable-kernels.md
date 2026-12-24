@@ -67,7 +67,7 @@ $$
 \varphi(x)=f(x)+\frac{\lambda\,a_1(x)}{1-\lambda M_{11}}\int_a^bb_1f\,\dd t .
 $$
 
-Expanding $1/(1-\lambda M_{11})$ in powers of $\lambda$ gives the Neumann series, which converges only for $|\lambda M_{11}|<1$. The closed formula has no such restriction: it sums the series even where the series diverges.
+Expanding $1/(1-\lambda M_{11})$ in powers of $\lambda$ gives the Neumann series, which converges only for $|\lambda M_{11}|<1$ (unless $\int b_1f\,\dd t=0$, when every correction vanishes). The closed formula has no such restriction: it sums the series even where the series diverges.
 
 ## Worked example: the kernel $x+t$
 
@@ -118,7 +118,7 @@ The error in $\varphi$ is proportional to the error in the kernel, magnified by 
 
 against the exact $\varphi(1)=3.6894$, computed with a [quadrature rule](../../numerical-analysis/core-algorithms/numerical-quadrature.md). Six numbers fix the whole function to two parts in ten thousand, because this kernel is smooth. A kernel with a kink, such as $|x-t|$, needs many more terms.
 
-The Taylor series is only one choice. A Fourier series, or an expansion in [orthogonal polynomials](../../differential-equations/special-functions/orthogonal-polynomials.md), spreads the error more evenly over the interval. Replacing the integral by a weighted sum over $N$ points, as is done on a computer, leads to the same kind of algebra: the unknowns are then the values of $\varphi$ at the points instead of the averages $c_i$, and the system is again $N\times N$.
+The Taylor series is only one choice. An expansion in [orthogonal polynomials](../../differential-equations/special-functions/orthogonal-polynomials.md) spreads the error more evenly over the interval, and a Fourier series suits kernels that are periodic. Replacing the integral by a weighted sum over $N$ points, as is done on a computer, leads to the same kind of algebra: the unknowns are then the values of $\varphi$ at the points instead of the averages $c_i$, and the system is again $N\times N$.
 
 ## Common mistakes and limits
 

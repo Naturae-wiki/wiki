@@ -10,7 +10,7 @@ generated_by: claude-sonnet-5-5
 reviews: []
 ---
 
-A wave that enters a region where its wavelength changes gently does not scatter; it adapts. Its crests crowd together or spread out, and its height adjusts so that no energy is lost on the way. The **WKB approximation** turns this picture into a formula. It gives approximate solutions of linear second-order equations whose coefficients vary little over one wavelength, and it is named after Gregor Wentzel, Hendrik Kramers and Léon Brillouin, who applied it to quantum mechanics in 1926. There it is the bridge to classical mechanics: the phase of the wave is built from the classical momentum, and the method works when $\hbar$ is small compared with the classical action.
+A wave that enters a region where its wavelength changes gently is hardly reflected; it adapts. Its crests crowd together or spread out, and its height adjusts so that no energy is lost on the way. The **WKB approximation** turns this picture into a formula. It gives approximate solutions of linear second-order equations whose coefficients vary little over one wavelength, and it is named after Gregor Wentzel, Hendrik Kramers and Léon Brillouin, who applied it to quantum mechanics in 1926. There it is the bridge to classical mechanics: the phase of the wave is built from the classical momentum, and the method works when $\hbar$ is small compared with the classical action.
 
 ## The formula and its derivation
 
@@ -99,8 +99,8 @@ so $T\approx e^{-13.0}=2\times10^{-6}$. This is the exponent of Fowler–Nordhei
 
 - **Using $1/\sqrt p$ at the turning point.** The divergence belongs to the approximation, not to the wave.
 - **Using $n+\frac12$ with a hard wall.** An infinitely steep wall forces $\psi=0$ and brings no $\pi/4$. With one wall and one smooth turning point the rule has $n+\frac34$ in place of $n+\frac12$; with two walls, $n+1$.
-- **Expecting the lowest states to be accurate.** The approximation improves with growing $n$, when many wavelengths fit in the well. The oscillator is a lucky exception.
-- **Following a decaying wave towards the direction of growth.** A tiny error in the coefficient of the growing exponential soon dominates, so the connection formulas must be used with care about direction.
+- **Expecting the lowest states to be accurate.** The approximation improves with growing $n$, when many wavelengths fit in the well. The oscillator's energies are a lucky exception.
+- **Following a decaying wave deeper into the forbidden region.** A tiny error in the coefficient of the growing exponential soon dominates there, so the connection formulas must be used with care about direction.
 
 ## Connections
 

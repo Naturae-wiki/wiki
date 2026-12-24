@@ -24,7 +24,7 @@ holds with the same accuracy over the whole domain (it is *uniform* in $x$). One
 
 A problem is **singular** when no such expansion covers everything. Three signs give it away:
 
-- $\varepsilon$ multiplies the highest power or the highest derivative. In $\varepsilon y''+y'+y=0$, setting $\varepsilon=0$ leaves a first-order equation, which cannot satisfy two boundary conditions.
+- $\varepsilon$ multiplies the highest power or the highest derivative. In $\varepsilon y''+y'+y=0$, setting $\varepsilon=0$ leaves a first-order equation, which in general cannot satisfy two boundary conditions.
 - The corrections grow. If $y_1$ contains a term proportional to $t$, then $\varepsilon y_1$ is as large as $y_0$ when $t\sim1/\varepsilon$.
 - The solution lives on two very different scales of length or time.
 
@@ -38,7 +38,7 @@ $$
 \varepsilon x^2+x-1=0 .
 $$
 
-For $\varepsilon=0$ the only root is $x=1$, yet for every $\varepsilon\neq0$ there are two. To find the lost one, ask which two terms can balance while the third stays small. This is the method of **dominant balance**.
+For $\varepsilon=0$ the only root is $x=1$, yet for every small $\varepsilon\neq0$ there are two. To find the lost one, ask which two terms can balance while the third stays small. This is the method of **dominant balance**.
 
 | balance | size of $x$ | neglected term | verdict |
 |---|---|---|---|
@@ -119,7 +119,7 @@ Take $m=0.20\unit{kg}$, $k=20\unit{N/m}$ and $b=0.20\unit{kg/s}$. Then $\omega_0
 | 40 | $4.0\unit{s}$ | $-0.080$ | $0.704$ | $-0.090$ |
 | 60 | $6.0\unit{s}$ | $-0.049$ | $1.890$ | $-0.047$ |
 
-The two-scale error never exceeds $0.048$, about $\varepsilon$, at any time. The *phase* slowly slips, because $\omega\approx1-\varepsilon^2/2$, and is wrong by one radian at $t\approx2/\varepsilon^2=800$. By then the amplitude has fallen to $e^{-40}$, so it does not matter here; in a problem without damping it would, and a third clock $\varepsilon^2t$ would be needed.
+The two-scale error never exceeds $0.049$, about $\varepsilon$, at any time. The *phase* slowly slips, because $\omega\approx1-\varepsilon^2/2$, and is wrong by one radian at $t\approx2/\varepsilon^2=800$. By then the amplitude has fallen to $e^{-40}$, so it does not matter here; in a problem without damping it would, and a third clock $\varepsilon^2t$ would be needed.
 
 ## Which method for which symptom
 

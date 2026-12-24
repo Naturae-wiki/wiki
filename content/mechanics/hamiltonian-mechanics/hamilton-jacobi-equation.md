@@ -109,10 +109,10 @@ When the right-hand side is negligible, this is the Hamilton-Jacobi equation. Ke
 - **Forgetting the sign of the root.** On the way down $p_y<0$, and the other branch of $W$ is needed. The two branches meet at the turning height, where the fronts of the rising family end.
 - **Expecting a smooth $S$ everywhere.** Where neighbouring trajectories of a family cross, $S$ has several values. The equation is a local tool.
 - **Holding the wrong variables fixed.** In $\partial S/\partial\alpha$ the coordinates and $t$ are fixed, not the momenta.
-- **Expecting a miracle.** If no separation exists, the partial differential equation is no easier than the original problem.
+- **Expecting a miracle.** If no separation is found, the partial differential equation is usually no easier than the original problem.
 
 **Dimensional check.** $\partial S/\partial t$ is an action per second, an energy, like $H$; $\partial S/\partial q$ is an action per metre, a momentum.
 
 ## Connections
 
-The equation is the end point of the theory of [generating functions](generating-functions.md). Choosing the constants $\alpha_i$ cleverly in periodic motion turns $W$ into the generator of [action-angle variables](action-angle-variables.md), and separable problems are the main source of explicit [integrable systems](../integrable-systems-and-perturbations/integrable-systems.md). As a first-order equation it can also be solved by the [method of characteristics](../../differential-equations/partial-differential-equations/method-of-characteristics.md), whose characteristic curves are the solutions of [Hamilton's equations](hamiltons-equations.md).
+The equation is the end point of the theory of [generating functions](generating-functions.md). Choosing the constants $\alpha_i$ cleverly in periodic motion turns $W$ into the generator of [action-angle variables](action-angle-variables.md), and separable problems are the main source of explicit [integrable systems](../integrable-systems-and-perturbations/integrable-systems.md). As a first-order equation it can also be solved by an extension of the [method of characteristics](../../differential-equations/partial-differential-equations/method-of-characteristics.md), whose characteristic curves are the solutions of [Hamilton's equations](hamiltons-equations.md).

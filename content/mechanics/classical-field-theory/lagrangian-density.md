@@ -116,11 +116,11 @@ where the fields to vary are the potentials $A_\mu = (\varphi/c, -\vec A)$, $F_{
 
 ## Common mistakes, limits and connections
 
-- **Treating $x$ as a dynamical variable.** It is an integration label. One varies $\phi$, never $x$.
+- **Treating $x$ as a dynamical variable.** It is an integration label. To find the field equations one varies $\phi$, not $x$.
 - **Forgetting the divergence.** Every derivative has its own term: $\partial_\mu$ acts on the sum over time and space, not only on time.
 - **Varying the kinetic term carelessly.** $\partial(\partial_\nu\phi\,\partial^\nu\phi)/\partial(\partial_\mu\phi) = 2\,\partial^\mu\phi$, not $\partial^\mu\phi$.
-- **"Least" action.** Only stationarity is required. In the example the action is a minimum because $\tau$ is short; for longer times it need not be.
-- **Friction.** A string losing energy to the air is not described by a density like these, because its motion does not come from a stationary action of $u$ alone.
+- **"Least" action.** Only stationarity is required. In the example the action is a minimum among shapes of the form $q(t)\sin(\pi x/\ell)$, because $\tau$ is less than half a period. Among all shapes it is not: adding a little of the third mode, $\sin(3\pi x/\ell)\sin(\pi t/\tau)$, lowers it.
+- **Friction.** A string losing energy to the air is not described by a density like these, which do not depend on time explicitly. For the simplest drag, proportional to velocity, the equation of motion does follow if the string density is multiplied by $e^{\gamma t}$, but then $\mathcal{H}$ is no longer the energy.
 
 The string density is also a small-slope approximation: large displacements change the tension and add nonlinear terms.
 

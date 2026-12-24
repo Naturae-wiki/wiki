@@ -45,7 +45,7 @@ $$
 G = \sum_a\vec p_a\cdot(\vec n\times\vec r_a) = \vec n\cdot\sum_a\vec r_a\times\vec p_a = \vec n\cdot\vec J ,
 $$
 
-using the cyclic property of the triple product. So the component along $\vec n$ of the total [angular momentum](../angular-momentum/angular-momentum-of-a-system.md) $\vec J$ is conserved. If only rotations about one axis are symmetries, only that component is conserved, and only about points on that axis.
+using the cyclic property of the triple product. So the component along $\vec n$ of the total [angular momentum](../angular-momentum/angular-momentum-of-a-system.md) $\vec J$ is conserved. If only rotations about one axis are symmetries, only that component is guaranteed to be conserved, and only about points on that axis.
 
 ## Time shifts give energy
 

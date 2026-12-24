@@ -21,7 +21,7 @@ $$
 \sum_i\vec R_i\cdot\delta\vec r_i = 0 .
 $$
 
-A smooth surface pushes at right angles to the displacements it allows. In a rigid rod the works at the two ends cancel. A string that stays taut and rolling without slipping on a fixed surface are ideal too. Sliding friction is not, and must be counted among the applied forces. [D'Alembert's principle](dalemberts-principle.md) looks at these cases one by one.
+A smooth surface pushes at right angles to the displacements it allows. In a rigid rod the works at the two ends cancel. A string that stays taut and rolling without slipping on a fixed surface are ideal too. Sliding friction is not, and must be counted among the applied forces. [D'Alembert's principle](dalemberts-principle.md) looks at surfaces, rods and rolling one by one.
 
 ## The principle
 
@@ -103,4 +103,4 @@ For $W = 120\unit{N}$ and $\theta = 75^\circ$ this is $16\unit{N}$. Torques and 
 
 ## Connections
 
-The page needs only [generalized coordinates](generalized-coordinates.md). The trade of force against distance in [simple machines](../work-and-energy/simple-machines.md) is the principle in its oldest form. Adding the terms $-m_i\ddot{\vec r}_i$ to the applied forces extends it from rest to motion: that is [D'Alembert's principle](dalemberts-principle.md), from which [Lagrange's equations](lagranges-equations.md) follow. When the constraint forces themselves are wanted, [Lagrange multipliers](constraint-forces-and-lagrange-multipliers.md) recover them in a systematic way.
+The page needs only [generalized coordinates](generalized-coordinates.md). The trade of force against distance in [simple machines](../work-and-energy/simple-machines.md) is the principle in an early form. Adding the terms $-m_i\ddot{\vec r}_i$ to the applied forces extends it from rest to motion: that is [D'Alembert's principle](dalemberts-principle.md), from which [Lagrange's equations](lagranges-equations.md) follow. When the constraint forces themselves are wanted, [Lagrange multipliers](constraint-forces-and-lagrange-multipliers.md) recover them in a systematic way.

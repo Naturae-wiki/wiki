@@ -9,7 +9,7 @@ status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []
 ---
-A Lagrangian describes systems that keep their energy. Real ones do not: dampers warm up, wires have resistance, pendulums die away. Friction has no potential energy, so it seems to fall outside the scheme. For friction proportional to velocity there is a neat way back in. One adds a second scalar, the **Rayleigh dissipation function** $\mathcal F$, which does for the friction forces what the potential energy does for conservative ones: a derivative of it gives the force along any coordinate. The picture to keep in mind is a pair of functions, one telling how the system stores energy and the other how fast it loses it. This page defines $\mathcal F$, shows why it works in any coordinates, relates it to the heat produced, and applies it to two carts joined by a damper.
+The usual Lagrangian, kinetic minus potential energy, has no place for friction. Real systems do have it: dampers warm up, wires have resistance, pendulums die away. Friction has no potential energy, so it seems to fall outside the scheme. For friction proportional to velocity there is a neat way back in. One adds a second scalar, the **Rayleigh dissipation function** $\mathcal F$, which does for the friction forces what the potential energy does for conservative ones: a derivative of it gives the force along any coordinate. The picture to keep in mind is a pair of functions, one telling how the system stores energy and the other how fast it loses it. This page defines $\mathcal F$, shows why it works in any coordinates, relates it to the heat produced, and applies it to two carts joined by a damper.
 
 ## Definition
 

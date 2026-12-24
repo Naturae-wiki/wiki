@@ -98,7 +98,7 @@ This is **Dirac's quantization condition**. The integer $n$ is the *Chern number
 ## Common mistakes and connections
 
 - **"The potential is unobservable."** Its value at a point is, but its holonomy around a loop is measurable.
-- **"Zero field means no effect."** That holds only on regions without holes. Outside the solenoid the connection is flat, and the holonomy is still not $1$.
+- **"Zero field means no effect."** That is guaranteed only where every loop can be shrunk to a point. Outside the solenoid the connection is flat, and the holonomy is still not $1$ in general.
 - **Mixing conventions.** Physics books often write $D_\mu = \partial_\mu \pm \mathrm iqA_\mu$ with Hermitian fields, and the signs depend on the metric and on the sign of the charge. The formulas for $\mathcal A$ and $\mathcal F$ above do not depend on the metric.
 - **Confusing gauge transformations with motions.** They change the description over each point, not the point.
 

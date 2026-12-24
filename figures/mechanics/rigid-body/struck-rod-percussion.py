@@ -116,8 +116,9 @@ for s, c in ((1 / 2, GREEN), (2 / 3, BLUE), (1, RED)):
 x, y = ax(2 / 3, 0)
 text(x - 8, y - 22, "centre of", BLUE, "end")
 text(x - 8, y - 8, "percussion", BLUE, "end")
-text(x + 2, ax(0, -0.55)[1], "pivot pushes", INK, "start")
-text(x + 2, ax(0, -0.55)[1] + 15, "back", INK, "start")
+text(ax(0.04, 0)[0], ax(0, -0.16)[1], "pivot pushes", INK, "start")
+text(ax(0.04, 0)[0], ax(0, -0.16)[1] + 15, "back", INK, "start")
+text(ax(0.97, 0)[0], ax(0, 0.64)[1], "pivot pushes forward", INK, "end")
 text(530, 24, "Rod pivoted at its upper end")
 
 out.append("</svg>")

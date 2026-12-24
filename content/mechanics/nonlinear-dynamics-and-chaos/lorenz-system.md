@@ -9,7 +9,7 @@ status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []
 ---
-Heat a shallow layer of fluid from below and at first it just conducts the heat. Heat it more and it begins to turn over in steady rolls; more still and the flow becomes irregular. In 1963 the meteorologist Edward Lorenz reduced this story to three simple equations and found that they never settle down. The **Lorenz system is a set of three differential equations whose solutions wander for ever on a butterfly-shaped [strange attractor](strange-attractors.md)**, without repeating and without being random. Picture a wheel that turns one way for a while, speeds up, stalls, and then turns the other way, with no rule for how many turns come next.
+Heat a shallow layer of fluid from below and at first it just conducts the heat. Heat it more and it begins to turn over in steady rolls; more still and the flow becomes irregular. In 1963 the meteorologist Edward Lorenz reduced this story to three simple equations and found that they never settle down. The **Lorenz system is a set of three differential equations whose solutions, for suitable parameters, typically wander for ever on a butterfly-shaped [strange attractor](strange-attractors.md)**, without repeating and without being random. Picture a wheel that turns one way for a while, speeds up, stalls, and then turns the other way, with no rule for how many turns come next.
 
 ## The equations
 
@@ -71,9 +71,9 @@ The picture shows the result: two thin lobes around $C_+$ and $C_-$. That it is 
 
 How can one show order in such a motion? Lorenz recorded only the successive maxima of $z(t)$ and plotted each against the one before.
 
-![Left: $z(t)$ for the Lorenz system, with its maxima numbered. Right: every maximum plotted against the previous one, for a run of 480 time units. The points lie on a thin tent-shaped curve, everywhere steeper than the dashed diagonal. The solid path follows maxima 2 to 5 of the left panel.](../../../figures/mechanics/nonlinear-dynamics-and-chaos/lorenz-return-map.svg)
+![Left: $z(t)$ for the Lorenz system, with its maxima numbered. Right: every maximum plotted against the previous one, for a run of 480 time units. The points lie on a thin tent-shaped curve, everywhere steeper than the dashed diagonal. The solid path follows maxima 1 to 5 of the left panel.](../../../figures/mechanics/nonlinear-dynamics-and-chaos/lorenz-return-map.svg)
 
-The points fall almost exactly on a curve $z_{n+1} = f(z_n)$, as if the three-dimensional flow were a one-dimensional map. (There is a tiny thickness, because the flow can be run backwards and a tent cannot.) On the curve the slope satisfies $|f'| > 1$ throughout; in the run shown it is never below $1.1$. Now suppose the motion settled into a cycle through the maxima $z_1,\dots,z_k$. A small deviation would be multiplied after one round by $f'(z_1)\cdots f'(z_k)$, whose size exceeds $1$, so the cycle would be unstable. This is a strong argument, though not a proof, that no cycle can attract the motion.
+The points fall almost exactly on a curve $z_{n+1} = f(z_n)$, as if the three-dimensional flow were a one-dimensional map. (There is a tiny thickness, because the flow can be run backwards and a tent cannot.) On the curve the slope satisfies $|f'| > 1$ throughout; in the run shown it is never below about $1.1$. Now suppose the motion settled into a cycle through the maxima $z_1,\dots,z_k$. A small deviation would be multiplied after one round by $f'(z_1)\cdots f'(z_k)$, whose size exceeds $1$, so the cycle would be unstable. This is a strong argument, though not a proof, that no cycle can attract the motion.
 
 ## Worked example: numbers for ρ = 28
 
@@ -83,7 +83,7 @@ The points fall almost exactly on a curve $z_{n+1} = f(z_n)$, as if the three-di
 
 **Check.** The roots add up to $-13.85 + 2\times0.094 = -13.67$, the divergence, as they must.
 
-**Forecast.** The largest [Lyapunov exponent](lyapunov-exponents.md) is about $0.906$. An error of $10^{-6}$ reaches the size of the attractor, about $20$, after roughly $\ln(2\times10^7)/0.906 = 18.6$ time units, or about $25$ maxima of $z$. Making the initial data a thousand times better buys only $7.6$ units more.
+**Forecast.** The largest [Lyapunov exponent](lyapunov-exponents.md) is about $0.906$. An error of $10^{-6}$ grows to about $20$, comparable with the attractor itself, after roughly $\ln(2\times10^7)/0.906 = 18.6$ time units, or about $25$ maxima of $z$. Making the initial data a thousand times better buys only $7.6$ units more.
 
 ## Sensitive dependence and its discovery
 

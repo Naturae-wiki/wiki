@@ -9,7 +9,7 @@ status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []
 ---
-Leave an isolated body alone and it settles where its entropy is greatest. A body with its two ends held at different temperatures also settles, but not to equilibrium: heat keeps flowing, for ever, in a pattern that no longer changes. Is there a quantity that singles out this **steady state**, as entropy singles out equilibrium? In 1945 Ilya Prigogine gave an answer for systems close to equilibrium: it is the state that *produces the least entropy* compatible with what is imposed from outside. The picture is a mountain stream. The slope keeps it from ever coming to rest, yet it settles into the most economical flow the slope allows. The principle is elegant and also narrow, and this page shows both where it holds and where it does not.
+Leave an isolated body alone and it settles where its entropy is greatest. A body with its two ends held at different temperatures also settles, but not to equilibrium: heat keeps flowing, for ever, in a pattern that no longer changes. Is there a quantity that singles out this **steady state**, as entropy singles out equilibrium? In 1945 Ilya Prigogine gave an answer for systems close to equilibrium: it is the state that *produces the least entropy* compatible with what is imposed from outside. The principle is elegant and also narrow, and this page shows both where it holds and where it does not.
 
 ## Statement
 
@@ -71,7 +71,7 @@ $$
 \frac{\dd\sigma}{\dd t} = \frac{\partial\sigma}{\partial X_2}\frac{\dd X_2}{\dd t} = 2J_2\,(-gJ_2) = -2gJ_2^2 \le 0 .
 $$
 
-The entropy production only falls, and stops falling when $J_2 = 0$. If a small disturbance shifts $X_2$, the system returns. A quantity that can only decrease towards its minimum is called a *Lyapunov function*, and its existence proves that the steady state is [stable](../../differential-equations/ordinary-differential-equations/stability-of-ode-solutions.md). Close to equilibrium, therefore, no oscillations or patterns can arise spontaneously.
+The entropy production only falls, and stops falling when $J_2 = 0$. If a small disturbance shifts $X_2$, the system returns. A quantity that can only decrease towards its minimum is called a *Lyapunov function*, and its existence proves that the steady state is [stable](../../differential-equations/ordinary-differential-equations/stability-of-ode-solutions.md). Under the three conditions above, therefore, no oscillations or patterns can arise spontaneously.
 
 ## A closer look at the conditions
 
@@ -90,7 +90,7 @@ $$
 
 The real bar does not quite minimize its entropy production, as the right-hand graph shows. For a small temperature difference the discrepancy fades, and the principle becomes exact in the limit $T_h \to T_c$.
 
-The resistors tell the same story. If $R_1$ is kept at $300\unit{K}$ and $R_2$ at $600\unit{K}$, the entropy production $P_1/300 + P_2/600$ is least at $V = 9.6\unit{V}$. But the steady state is still at $8\unit{V}$, where the currents match. Charge conservation decides, not the principle.
+The resistors give a similar warning, for a different reason: at unequal temperatures, fixing the total voltage no longer fixes the sum of the forces $V/T$. If $R_1$ is kept at $300\unit{K}$ and $R_2$ at $600\unit{K}$, the entropy production $P_1/300 + P_2/600$ is least at $V = 9.6\unit{V}$. But the steady state is still at $8\unit{V}$, where the currents match. Charge conservation decides, not the principle.
 
 ## Far from equilibrium
 

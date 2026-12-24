@@ -72,7 +72,7 @@ Dividing $V$ by four halves the width, as the square root requires. The small is
 
 ## What is left of a resonant torus
 
-For two degrees of freedom a [Poincaré section](../nonlinear-dynamics-and-chaos/poincare-sections.md) turns the flow on an energy surface into an area-preserving map. A torus with $\omega_1/\omega_2 = p/q$ (integers here) becomes a circle whose points all return after $q$ steps. The Poincaré–Birkhoff theorem, quoted without proof, says that a small area-preserving perturbation leaves at least two of these period-$q$ orbits. Generically one is stable and sits at the centres of a chain of $q$ islands; the other is unstable and sits at the corners between them.
+For two degrees of freedom a [Poincaré section](../nonlinear-dynamics-and-chaos/poincare-sections.md) turns the flow on an energy surface into an area-preserving map. A torus with $\omega_1/\omega_2 = p/q$ (integers without a common factor) becomes a circle whose points all return after $q$ steps. The Poincaré–Birkhoff theorem, quoted without proof, says that, if the frequency ratio changes from circle to circle, a small area-preserving perturbation leaves at least two of these period-$q$ orbits. Generically one is stable and sits at the centres of a chain of $q$ islands; the other is unstable and sits at the corners between them.
 
 The pendulum model draws a perfectly sharp separatrix through the corners. In the full system the discarded harmonics split it, and a thin chaotic layer takes its place: this is where [Hamiltonian chaos](../nonlinear-dynamics-and-chaos/hamiltonian-chaos.md) begins.
 
@@ -80,15 +80,15 @@ The pendulum model draws a perfectly sharp separatrix through the corners. In th
 
 As $\varepsilon$ grows the islands widen until neighbours touch. **Chirikov's overlap criterion** takes this as the onset of large-scale chaos: the sum of the half-widths of two neighbouring resonances equals their distance. For the two waves this reads $2\sqrt V + 2\sqrt V = 1$, so $V = 1/16 = 0.0625$.
 
-The real threshold is lower. In a numerical test with 100 orbits started near the corner of the first island and followed for 3000 wave periods, none got beyond $p = 0.41$ at $V = 0.03$, while at $V = 0.035$ some reached the second wave. The criterion ignores the smaller islands in the gap and the chaotic layers around them, which bridge it early. For the [standard map](../nonlinear-dynamics-and-chaos/standard-map.md) it gives $K = \pi^2/4\approx2.47$ against the true $0.97$. It is a quick estimate, not a theorem.
+The real threshold is lower. In a numerical test with 100 orbits started within $0.1$ of the corner of the first island and followed for 3000 wave periods, none got beyond $p = 0.41$ at $V = 0.03$, while at $V = 0.035$ some reached the second wave. The criterion ignores the smaller islands in the gap and the chaotic layers around them, which bridge it early. For the [standard map](../nonlinear-dynamics-and-chaos/standard-map.md) it gives $K = \pi^2/4\approx2.47$ against the true $0.97$. It is a quick estimate, not a theorem.
 
 ## Checks and common mistakes
 
 - **Dimensions.** $G$ is an energy per action squared and $V$ an energy, so $\sqrt{V/G}$ is an action and $\sqrt{GV}$ is an energy divided by an action, a frequency.
 - **Degenerate case.** If $G = 0$, as for coupled harmonic oscillators, the frequency does not change with $I$, nothing detunes the resonance, and the pendulum model does not apply. Higher orders are then needed.
-- **"Resonance means instability."** Not here. A trapped orbit rocks within a bounded strip. In the asteroid belt the $3:1$ resonance with Jupiter, at $5.204\times3^{-2/3} = 2.50$ astronomical units by [Kepler's third law](../gravitation-and-central-forces/keplers-laws.md), is a nearly empty gap, but the Hilda asteroids are trapped in the $3:2$ resonance at $3.97$.
+- **"Resonance means instability."** Not necessarily. A trapped orbit rocks within a bounded strip. In the asteroid belt the $3:1$ resonance with Jupiter, at $5.204\times3^{-2/3} = 2.50$ astronomical units by [Kepler's third law](../gravitation-and-central-forces/keplers-laws.md), is a nearly empty gap, but the Hilda asteroids are trapped in the $3:2$ resonance at $3.97$.
 - **Forgetting the factor 2 in $V$.** With complex Fourier coefficients the cosine amplitude is $2\varepsilon|h_{\vec k}|$, because $\vec k$ and $-\vec k$ both contribute.
 
 ## Connections
 
-This page continues [canonical perturbation theory](canonical-perturbation-theory.md) at the point where it fails. The tori that stay away from all low-order resonances survive, which is the content of the [KAM theorem](kam-theorem.md). For resonance with an outside force and damping, see [resonance](../oscillations/resonance.md).
+This page continues [canonical perturbation theory](canonical-perturbation-theory.md) at the point where it fails. The tori whose frequencies stay far enough from every resonance survive a weak perturbation, which is the content of the [KAM theorem](kam-theorem.md). For resonance with an outside force and damping, see [resonance](../oscillations/resonance.md).

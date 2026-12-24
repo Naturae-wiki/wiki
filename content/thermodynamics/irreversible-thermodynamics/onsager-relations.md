@@ -61,7 +61,7 @@ The second law was not used to get the symmetry, and could not have given it: an
 
 ## Worked example: water and charge in a porous plug
 
-Let a pressure difference $\Delta p$ and a voltage $\Delta V$ act across a plug soaked in salt water at uniform temperature. The volume flow $J_V$ (in $\mathrm{m^3/s}$) and the current $I$ (in $\mathrm{A}$) dissipate the power $J_V\Delta p + I\Delta V$, which is $T$ times the entropy production. So these are properly paired, and up to a common factor $T$
+Let a pressure difference $\Delta p$ and a voltage $\Delta V$ act across a plug soaked in very dilute salt water at uniform temperature. The volume flow $J_V$ (in $\mathrm{m^3/s}$) and the current $I$ (in $\mathrm{A}$) dissipate the power $J_V\Delta p + I\Delta V$, which is $T$ times the entropy production. So these are properly paired, and up to a common factor $T$
 
 $$
 J_V = L_{11}\Delta p + L_{12}\Delta V, \qquad I = L_{21}\Delta p + L_{22}\Delta V .
@@ -95,7 +95,7 @@ Some crystal symmetries would permit this, and the second law does not object. E
 
 ## Common mistakes
 
-- **Using badly paired fluxes and forces.** The symmetry holds for the pairs that appear in $\sigma$. The coefficients of $\vec q$ against $\nabla T$ and of $\vec j$ against $\vec E$ are related by factors of $T$, not equal.
+- **Using badly paired fluxes and forces.** The symmetry holds for the pairs that appear in $\sigma$. The coefficients of $\vec q$ against $\vec E$ and of $\vec j$ against $-\nabla T$ are not equal: they differ by a factor $T$.
 - **Forgetting the field.** At fixed $\vec B$ the matrix need not be symmetric. The Hall effect is a familiar example.
 - **"The process is reversible."** The microscopic motion is. The heat and matter flows produce entropy as usual.
 - **Applying the relations far from equilibrium.** The proof uses linear laws and equilibrium fluctuations. Beyond that regime there is no general symmetry of this form.

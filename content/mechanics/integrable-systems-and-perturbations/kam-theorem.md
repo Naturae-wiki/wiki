@@ -23,7 +23,7 @@ $$
 
 Here $\gamma$ has the units of a frequency and $\tau$ is a pure number. The Fourier coefficients of an analytic perturbation decrease exponentially with $|\vec k|$, so they beat a divisor that falls only as a power.
 
-**Do such frequencies exist?** Take $n = 2$, $\vec\omega = (1,\alpha)$ with $\alpha$ between $0$ and $1$, and write the condition as $|\alpha - p/q|\ge\gamma/q^{\tau+1}$ for every fraction $p/q$. Around each fraction we cut out a strip of length $2\gamma/q^{\tau+1}$. There are at most $q$ fractions with denominator $q$ (counting the half-strips at the two ends as one), so the total length removed is at most
+**Do such frequencies exist?** Take $n = 2$, $\vec\omega = (1,\alpha)$ with $\alpha$ between $0$ and $1$, and write the condition, up to a constant factor in $\gamma$, as $|\alpha - p/q|\ge\gamma/q^{\tau+1}$ for every fraction $p/q$. Around each fraction we cut out a strip of length $2\gamma/q^{\tau+1}$. There are at most $q$ fractions with denominator $q$ (counting the half-strips at the two ends as one), so the total length removed is at most
 
 $$
 \sum_{q=1}^\infty q\cdot\frac{2\gamma}{q^{\tau+1}} = 2\gamma\sum_{q=1}^\infty\frac1{q^\tau},
@@ -76,7 +76,7 @@ $$
 |k_1+k_2\alpha| \ge \frac{1}{1.618\,|\vec k|} = \frac{0.618}{|\vec k|} .
 $$
 
-So $\gamma = 0.618$, and the bound is reached at $\vec k = (0,1)$. For comparison, the best fractions for $\alpha$ are ratios of Fibonacci numbers: $5/8$ gives $|8\alpha-5| = 0.0557$, and $8\times0.0557 = 0.446$, close to $1/\sqrt5 = 0.447$. The number $\pi-3$ is approximated far better: $16/113$ gives $113\times|113(\pi-3)-16| = 0.0034$. In this sense the golden mean is the hardest number to approximate. In the [standard map](../nonlinear-dynamics-and-chaos/standard-map.md) the last invariant curve to break has, according to all numerical evidence, a golden-mean frequency ratio. By contrast $\vec\omega = (1,\tfrac12)$ has $\vec k\cdot\vec\omega = 0$ for $\vec k = (1,-2)$, and its torus is generically destroyed by any perturbation, however weak.
+So $\gamma = 0.618$, and the bound is reached at $\vec k = (0,1)$. Since $|\vec k|\ge1$, the same $\gamma$ works for every $\tau>1$, as the theorem requires. For comparison, the best fractions for $\alpha$ are ratios of Fibonacci numbers: $5/8$ gives $|8\alpha-5| = 0.0557$, and $8\times0.0557 = 0.446$, close to $1/\sqrt5 = 0.447$. The number $\pi-3$ is approximated far better: $16/113$ gives $113\times|113(\pi-3)-16| = 0.0034$. In this sense no number is harder to approximate than the golden mean. In the [standard map](../nonlinear-dynamics-and-chaos/standard-map.md) the last invariant curve to break has, according to all numerical evidence, a golden-mean frequency ratio. By contrast $\vec\omega = (1,\tfrac12)$ has $\vec k\cdot\vec\omega = 0$ for $\vec k = (1,-2)$, and its torus is generically destroyed by any perturbation, however weak.
 
 ## What it means for stability
 
@@ -86,8 +86,8 @@ With $n = 2$ (and Arnold's condition) the energy surface has three dimensions an
 
 - **"All tori survive a small perturbation."** Resonant ones are generically destroyed at once, and they are dense.
 - **"Orbits off the tori are chaotic."** They may lie on regular islands. KAM says nothing about them.
-- **"KAM proves the Solar System stable."** The thresholds $\varepsilon_0$ of the original proofs are far smaller than the real planetary perturbations, and planetary motion has more than two degrees of freedom. Computer-assisted proofs do reach realistic values in some model problems.
-- **Looking for a border.** In any region, however small, surviving tori and gaps are interleaved.
+- **"KAM proves the Solar System stable."** The thresholds $\varepsilon_0$ of the original proofs are far smaller than the real planetary perturbations, planetary motion has more than two degrees of freedom, and the unperturbed Kepler problem is degenerate, so the theorem as stated here does not apply to it. Computer-assisted proofs do reach realistic values in some model problems.
+- **Looking for a border.** Around a typical surviving torus, however closely one looks, gaps and other surviving tori are interleaved.
 
 ## Connections
 
