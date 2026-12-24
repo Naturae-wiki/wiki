@@ -41,7 +41,7 @@ One consequence is worth stating separately. About the center of mass, $\vec r_\
 
 Hang a flat object freely from a point $A$. Two forces act on it: the support at $A$, which has no torque about $A$, and the weight. At rest the torque of the weight about $A$ must vanish too, so the center of gravity lies on the vertical through $A$. Mark that line, hang the object from a second point and mark the new vertical. The lines cross at the center of gravity. It can lie outside the material, as it does for a ring or a boomerang.
 
-A body free to turn about a fixed pivot can balance with its center of gravity either directly below the pivot or directly above it. Below is stable: any tilt raises the center of gravity, and the weight brings it back. Above is unstable: any tilt lowers it, and the weight carries it further away ([stability of equilibrium](../work-and-energy/stability-of-equilibrium.md)).
+If the pivot is at the center of gravity itself, the body balances in any position. Otherwise, a body free to turn about a fixed pivot can balance with its center of gravity either directly below the pivot or directly above it. Below is stable: any tilt raises the center of gravity, and the weight brings it back. Above is unstable: any tilt lowers it, and the weight carries it further away ([stability of equilibrium](../work-and-energy/stability-of-equilibrium.md)).
 
 ## Standing on a base
 

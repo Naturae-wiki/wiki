@@ -92,7 +92,7 @@ Its average over time is zero everywhere: the two travelling waves carry equal p
 
 **A string.** Waves of amplitude $A = 3.0\unit{mm}$ and frequency $50\unit{Hz}$ travel both ways at $20\unit{m/s}$, with a node at $x = 0$. The wavelength is $\lambda = 20/50 = 0.40\unit{m}$, so the nodes are $0.20\unit{m}$ apart. Antinodes have amplitude $6.0\unit{mm}$ and a greatest speed of $2A\omega = 0.0060\times2\pi\times50 = 1.9\unit{m/s}$. At $x = 0.05\unit{m}$, an eighth of a wavelength, the amplitude is $6.0\sin45^\circ = 4.2\unit{mm}$.
 
-**Measuring the speed of sound.** In Kundt's tube, a tone of known frequency sets up a standing sound wave in a tube with a little fine powder in it. The moving air sweeps the powder away from the antinodes of displacement, and it gathers in heaps at the nodes. Suppose the tone is $1000\unit{Hz}$ and the distance from the first heap to the sixth is $0.858\unit{m}$. That is five spacings, not six, so $\lambda/2 = 0.858/5 = 0.1716\unit{m}$, $\lambda = 0.343\unit{m}$, and $v = \lambda f = 343\unit{m/s}$. Measuring across several nodes divides the reading error by their number.
+**Measuring the speed of sound.** In Kundt's tube, a tone of known frequency sets up a standing sound wave in a tube with a little fine powder in it. The moving air sweeps the powder away from the antinodes of displacement, and it gathers in heaps at the nodes. Suppose the tone is $1000\unit{Hz}$ and the distance from the first heap to the sixth is $0.858\unit{m}$. That is five spacings, not six, so $\lambda/2 = 0.858/5 = 0.1716\unit{m}$, $\lambda = 0.343\unit{m}$, and $v = \lambda f = 343\unit{m/s}$. Measuring across several nodes divides the reading error by the number of spacings.
 
 ## Partial standing waves
 

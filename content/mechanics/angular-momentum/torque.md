@@ -77,7 +77,7 @@ $$
 \tau_z = 0.30\times(-50) - 0.10\times20 = -17\unit{N\,m},
 $$
 
-which is clockwise. As a check with the lever arm: $F = \sqrt{20^2 + 50^2} = 53.9\unit{N}$, so the line of action must pass at $b = 17/53.9 = 0.316\unit{m}$ from $O$. This is just under $r = 0.3162\unit{m}$, as it should be, because the angle between $\vec r$ and $\vec F$ is $86.6^\circ$, almost a right angle.
+which is clockwise. As a check with the lever arm: $F = \sqrt{20^2 + 50^2} = 53.85\unit{N}$, so the line of action must pass at $b = 17/53.85 = 0.3157\unit{m}$ from $O$. This is just under $r = 0.3162\unit{m}$, as it should be, because the angle between $\vec r$ and $\vec F$ is $86.6^\circ$, almost a right angle.
 
 About a different point, $(0.10, 0.20)\unit{m}$, the relative position is $(0.20, -0.10)\unit{m}$ and the same force has torque $0.20\times(-50) + 0.10\times20 = -8\unit{N\,m}$. Nothing about the force has changed, only the reference point.
 

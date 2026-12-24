@@ -112,7 +112,7 @@ about $1\,\%$ of $C_p$, so $C_V = 74.5\unit{J/(mol\,K)}$ and $\gamma = 1.011$.
 
 The figure shows both relations at work on water. The curves meet at $4^\circ\mathrm{C}$ and draw apart as $\beta$ grows; near boiling $\gamma$ reaches $1.12$. "The difference is small" is therefore a statement about a temperature range, not a law.
 
-**Sound.** The speed of [sound](../../acoustics/acoustics/acoustic-wave-equation.md) is $v = 1/\sqrt{\rho\kappa_S}$, with $\rho$ the density: the compressions are too quick for heat to flow between crests and troughs. For water, $\kappa_S = \kappa_T/\gamma = 4.48\times10^{-10}\unit{Pa^{-1}}$ and $\rho = 997\unit{kg/m^3}$ give $1497\unit{m/s}$. For air at $20^\circ\mathrm{C}$, with $\gamma = 1.40$, the choice matters more: the adiabatic value gives $343\unit{m/s}$, as observed, and the isothermal one $290\unit{m/s}$.
+**Sound.** The speed of [sound](../../acoustics/acoustics/acoustic-wave-equation.md) is $v = 1/\sqrt{\rho\kappa_S}$, with $\rho$ the density: the compressions are too quick for heat to flow between crests and troughs. For water, $\kappa_S = \kappa_T/\gamma = 4.47\times10^{-10}\unit{Pa^{-1}}$ and $\rho = 997\unit{kg/m^3}$ give $1497\unit{m/s}$. For air at $20^\circ\mathrm{C}$, with $\gamma = 1.40$, the choice matters more: the adiabatic value gives $343\unit{m/s}$, as observed, and the isothermal one $290\unit{m/s}$.
 
 ## Limits and common mistakes
 

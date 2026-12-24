@@ -106,7 +106,7 @@ $$
 \left(\frac{\partial S}{\partial f}\right)_T = \left(\frac{\partial L}{\partial T}\right)_f .
 $$
 
-A stretched rubber band under constant load *shortens* when heated, so the right side is negative. Therefore pulling on it at constant temperature lowers its entropy, and it gives off heat. This fits the molecular picture: stretching lines up tangled polymer chains, which leaves them fewer arrangements. A steel wire, which lengthens when heated, does the opposite.
+A well-stretched rubber band under constant load *shortens* when heated, so the right side is negative. Therefore pulling on it at constant temperature lowers its entropy, and it gives off heat. This fits the molecular picture: stretching lines up tangled polymer chains, which leaves them fewer arrangements. A steel wire, which lengthens when heated, does the opposite.
 
 ## Common mistakes
 

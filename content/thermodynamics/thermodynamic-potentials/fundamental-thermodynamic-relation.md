@@ -75,7 +75,7 @@ Take $1\unit{mol}$ of this gas at $T = 300\unit{K}$, $V = 24.0\unit{L}$. Its pre
 - The entropy change is $\Delta S = \tfrac32R\ln\frac{303}{300} + R\ln\frac{24.3}{24.0} = 0.2274\unit{J/K}$, so $T\,\Delta S = 68.2\unit{J}$.
 - The second term is $p\,\Delta V = 103.9\times0.3 = 31.2\unit{J}$.
 
-The relation predicts $68.2 - 31.2 = 37.0\unit{J}$, within $1\,\%$ of the exact value. The small gap is there because the relation is differential: $T$ and $p$ change slightly during a finite step. For larger steps it has to be integrated.
+The relation predicts $68.2 - 31.2 = 37.0\unit{J}$, about $1\,\%$ below the exact value. The small gap is there because the relation is differential: $T$ and $p$ change slightly during a finite step. For larger steps it has to be integrated.
 
 Now let the same gas expand *freely* into a vacuum, from $24.00$ to $24.24\unit{L}$, inside an insulated container. No heat enters and no work is done: $Q = W = 0$, so $U$ and $T$ do not change. Yet $\Delta S = R\ln1.01 = 0.0827\unit{J/K}$, which gives $T\,\Delta S = 24.8\unit{J}$, and $p\,\Delta V = 24.9\unit{J}$. The two terms cancel to first order, as $\dd U = 0$ requires, although neither is the heat or the work of the real process.
 

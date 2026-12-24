@@ -43,7 +43,7 @@ numbers remain. This $n$ is the number of **degrees of freedom**.
 - **Planar double pendulum.** Two masses in a plane, two rods, one fixed pivot: $n=2\cdot2-2=2$, the angles of the rods.
 - **Rigid body.** Three particles in a triangle have $9-3=6$. Every further particle adds three coordinates and three independent distances to the first three particles, so $n$ stays $6$ however many particles there are.
 
-The word *independent* matters. Five particles held rigidly have ten mutual distances, but $15-10=5$ is wrong: once nine suitable distances are fixed, the tenth is determined up to a choice between mirror-image shapes. It removes no further freedom, and $n=15-9=6$.
+The word *independent* matters. Five particles held rigidly have ten mutual distances, but $15-10=5$ is wrong: once nine suitable distances are fixed, the tenth can take only one of two values, one for each side of the plane of three particles on which the last one may sit. It removes no further freedom, and $n=15-9=6$.
 
 ## What a constraint does to velocities
 
@@ -94,7 +94,7 @@ $$
 R\cos\theta\,\frac{\partial f}{\partial x}+R\sin\theta\,\frac{\partial f}{\partial y}+\frac{\partial f}{\partial\varphi}=0
 $$
 
-for *every* heading $\theta$ at the same point. Adding the cases $\theta=0$ and $\theta=\pi$ gives $\partial f/\partial\varphi=0$. The case $\theta=0$ then gives $\partial f/\partial x=0$, and $\theta=\pi/2$ gives $\partial f/\partial y=0$. So $f$ is a constant and restricts nothing: no such relation exists.
+for *every* heading $\theta$ at the same point. Adding the cases $\theta=0$ and $\theta=\pi$ gives $\partial f/\partial\varphi=0$. The case $\theta=0$ then gives $\partial f/\partial x=0$, and $\theta=\pi/2$ gives $\partial f/\partial y=0$. So $f$ is a constant and restricts nothing: no such relation exists. Letting $f$ depend on $t$ as well does not help, because the coin may also stand still, which gives $\partial f/\partial t=0$.
 
 ## Common mistakes and limits
 

@@ -121,7 +121,7 @@ $$
 
 **Reading the result.** While the bob swings one way the block slides the other way, so the light rod turns about a point between them that stays nearly still. The pendulum behaves as if it were shorter, with length $\ell M/(M+m)=0.667\unit{m}$. The rod force, which Newton's method would introduce for both bodies and then eliminate, was never mentioned.
 
-The curves in the figure solve the full equations for a $20^\circ$ release. Their periods, $1.674$ and $2.022\unit{s}$, are slightly longer than the small-swing values, as for any [large-amplitude pendulum](../oscillations/large-amplitude-pendulum.md). Released from rest, the centre of mass cannot move horizontally, so the block recoils by $\tfrac{m}{M+m}\,2\ell\sin20^\circ=0.228\unit{m}$ in each half swing.
+The curves in the figure solve the full equations for a $20^\circ$ release. Their periods, $1.675$ and $2.021\unit{s}$, are slightly longer than the small-swing values, as for any [large-amplitude pendulum](../oscillations/large-amplitude-pendulum.md). Released from rest, the centre of mass cannot move horizontally, so the block recoils by $\tfrac{m}{M+m}\,2\ell\sin20^\circ=0.228\unit{m}$ in each half swing.
 
 **Limits.** For $M\to\infty$ the block does not move and $\omega^2\to g/\ell$, the [simple pendulum](../oscillations/simple-pendulum.md). For $M\ll m$ the light block shuttles quickly over an almost motionless bob and $\omega$ grows without bound.
 

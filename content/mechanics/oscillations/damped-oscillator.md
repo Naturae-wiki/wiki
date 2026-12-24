@@ -50,7 +50,7 @@ $$
 x(t) = A\,e^{-\beta t}\cos(\omega_d t + \varphi) .
 $$
 
-The system oscillates at the slightly lower frequency $\omega_d$ inside the envelope $\pm A e^{-\beta t}$, which falls by a factor $e$ in each time $1/\beta$. The period $T_d = 2\pi/\omega_d$ stays the same as the swings shrink, and each maximum is smaller than the one before by the constant factor $e^{-\beta T_d}$. The logarithm of that factor, $\beta T_d$, is the *logarithmic decrement*: measuring two successive maxima is a direct way to find $\beta$.
+The system oscillates at the slightly lower frequency $\omega_d$ inside the envelope $\pm A e^{-\beta t}$, which falls by a factor $e$ in each time $1/\beta$. The period $T_d = 2\pi/\omega_d$ stays the same as the swings shrink, and each maximum is smaller than the one before by the constant factor $e^{-\beta T_d}$. The logarithm of the ratio of one maximum to the next, $\beta T_d$, is the *logarithmic decrement*: measuring two successive maxima is a direct way to find $\beta$.
 
 ![Release from rest with $\omega_0 = 20$ rad/s. Left: light damping, $\beta = 1$ per second; the motion stays inside a dashed envelope that falls to 0.37 of its initial value after 1 s. Right: the three regimes. The underdamped system overshoots, the critically damped one returns without overshoot, the overdamped one creeps back.](../../../figures/mechanics/oscillations/damping-regimes.svg)
 

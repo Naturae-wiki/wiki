@@ -94,7 +94,7 @@ The energy needed is $\tfrac12v_\text{esc}^2 = 6.26\times10^7\unit{J}$ for each 
 | Surface of the Sun | $618$ |
 | The Sun's gravity, starting at the Earth's distance | $42.1$ |
 
-The last row uses the Sun's mass with $R$ replaced by the distance from the Sun, $1.496\times10^{11}\unit{m}$. The Earth already moves at $29.8\unit{km/s}$, so a probe sent off in the same direction needs only $42.1 - 29.8 = 12.3\unit{km/s}$ relative to the Earth, *after* it has left the Earth's gravity behind. Taking this as $v_\infty$, the launch speed from the surface is $\sqrt{11.19^2 + 12.3^2} = 16.7\unit{km/s}$, not $11.2 + 12.3$.
+The last row uses the Sun's mass with $R$ replaced by the distance from the Sun, $1.496\times10^{11}\unit{m}$. The Earth already moves at $29.8\unit{km/s}$, so a probe sent off in the same direction needs only $42.12 - 29.78 = 12.34\unit{km/s}$ relative to the Earth, *after* it has left the Earth's gravity behind. Taking this as $v_\infty$, the launch speed from the surface is $\sqrt{11.19^2 + 12.34^2} = 16.7\unit{km/s}$, not $11.2 + 12.3$.
 
 ## Relation to orbits
 

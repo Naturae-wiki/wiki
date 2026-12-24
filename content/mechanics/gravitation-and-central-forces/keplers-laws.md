@@ -108,7 +108,7 @@ The periods range over a factor of almost $700$, and the ratio stays constant to
 
 ## Limits of the laws
 
-Kepler's laws are exact for two point masses under Newtonian gravity. Real planets also pull on one another, so their ellipses slowly turn and change shape; this is the domain of the [three-body problem](three-body-problem.md) and its generalizations. General relativity adds a small extra advance of the perihelion, noticeable for Mercury. And the third law compares bodies circling the *same* centre: the moons of Jupiter obey it among themselves, with Jupiter's mass in the constant.
+Kepler's laws are exact for the relative motion of two bound point masses under Newtonian gravity, with $M + m$ in the third law. Real planets also pull on one another, so their ellipses slowly turn and change shape; this is the domain of the [three-body problem](three-body-problem.md) and its generalizations. General relativity adds a small extra advance of the perihelion, noticeable for Mercury. And the third law compares bodies circling the *same* centre: the moons of Jupiter obey it among themselves, with Jupiter's mass in the constant.
 
 ## Common mistakes
 

@@ -97,7 +97,7 @@ $$
 \langle K\rangle = \frac n2\,\langle U\rangle .
 $$
 
-This is a case of the *virial theorem*, and only $n = 2$ gives equal shares. The result is behind the [equipartition of energy](../../thermodynamics/kinetic-theory-of-gases/equipartition-of-energy.md). At high temperature $T$ each vibrational mode of a molecule has mean energy $k_\text{B}T$, half kinetic and half potential, where $k_\text{B}$ is the Boltzmann constant.
+This is a case of the *virial theorem*, and only $n = 2$ gives equal shares. The equal shares reappear in the [equipartition of energy](../../thermodynamics/kinetic-theory-of-gases/equipartition-of-energy.md), a statistical result that also rests on quadratic energies. At high temperature $T$ each vibrational mode of a molecule has mean energy $k_\text{B}T$, half kinetic and half potential, where $k_\text{B}$ is the Boltzmann constant.
 
 ## Phase space
 

@@ -116,4 +116,4 @@ Real bodies do pick one answer, because nothing is perfectly rigid. The tiny def
 
 ## Connections
 
-The page builds on [torque](torque.md) and on free-body diagrams. Balanced torques also explain the lever and other [simple machines](../work-and-energy/simple-machines.md). The same equilibrium conditions can be derived from work instead of forces, through the [principle of virtual work](../lagrangian-mechanics/virtual-work-principle.md), which avoids the reaction forces altogether.
+The page builds on [torque](torque.md) and on free-body diagrams. Balanced torques also explain the lever and other [simple machines](../work-and-energy/simple-machines.md). The same equilibrium conditions can be derived from work instead of forces, through the [principle of virtual work](../lagrangian-mechanics/virtual-work-principle.md), which leaves out the reactions of ideal constraints altogether.

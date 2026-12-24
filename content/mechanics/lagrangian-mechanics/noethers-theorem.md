@@ -15,7 +15,7 @@ status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []
 ---
-Turn a perfectly round bowl about its axis and nothing about it changes. A marble rolling in it without friction keeps its angular momentum about that axis. These two facts are the same fact. Noether's theorem, published by Emmy Noether in 1918, says that whenever the laws of a system are unchanged by a continuous transformation, such as a shift, a rotation or a delay, there is a quantity that stays constant during every motion, and it gives the formula for that quantity. The picture to keep in mind is a landscape with a direction in which it is level: nothing pushes along that direction, so the momentum in that direction is conserved. This page states and proves the theorem for mechanical systems and shows what happens when the symmetry is broken.
+Turn a perfectly round bowl about its axis and nothing about it changes. A marble rolling in it without friction keeps its angular momentum about that axis. These two facts are the same fact. Noether's theorem, published by Emmy Noether in 1918, says that whenever the action of a system is unchanged by a continuous transformation, such as a shift, a rotation or a delay, there is a quantity that stays constant during every motion, and it gives the formula for that quantity. The picture to keep in mind is a landscape with a direction in which it is level: nothing pushes along that direction, so the momentum in that direction is conserved. This page states and proves the theorem for mechanical systems and shows what happens when the symmetry is broken.
 
 ## What counts as a symmetry
 
@@ -93,7 +93,7 @@ $$
 \frac{\dd}{\dd t}\sum_ip_iK_i=\frac{\delta L}{\varepsilon} .
 $$
 
-In the centre panel of the figure $V=\tfrac12(k_xx^2+k_yy^2)$ with $k_x=8$ and $k_y=18\unit{N/m}$. A rotation changes $L$ by $\varepsilon(k_x-k_y)xy$, so the angular momentum changes at the rate $(k_x-k_y)xy$, which is the torque. At $t=0.2\unit{s}$, with $x=\cos2t=0.921\unit{m}$ and $y=0.4\sin3t=0.226\unit{m}$, the rate is $-2.08\unit{N\,m}$, matching the falling curve on the right. When $k_y\to k_x$ the rate goes to zero and the conservation law returns. A small asymmetry thus gives a slowly changing, almost conserved quantity.
+In the centre panel of the figure $V=\tfrac12(k_xx^2+k_yy^2)$ with $k_x=8$ and $k_y=18\unit{N/m}$. A rotation changes $L$ by $\varepsilon(k_x-k_y)xy$, so the angular momentum changes at the rate $(k_x-k_y)xy$, which is the torque. At $t=0.2\unit{s}$, with $x=\cos2t=0.921\unit{m}$ and $y=0.4\sin3t=0.226\unit{m}$, the rate is $-2.08\unit{N\,m}$, matching the falling curve on the right. When $k_y\to k_x$ the rate goes to zero and the conservation law returns. A small asymmetry thus gives a slowly changing quantity, almost conserved over short times, although the change can add up over many orbits.
 
 ## Two symmetries with $F\ne0$
 
