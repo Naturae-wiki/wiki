@@ -31,7 +31,7 @@ For a finite group, Lagrange's theorem states that the order of every subgroup d
 
 ## Worked example
 
-Take $\mathbb Z_{12}$, the integers $0,\dots,11$ under addition modulo $12$ (the hours on a clock). It is abelian with order $12$. The element $8$ has multiples $8,16\equiv4,12\equiv0$, so its order is $3$ and it generates the subgroup $\{0,4,8\}$. This agrees with the general rule that the order of $k$ is $12/\gcd(k,12)=12/4=3$. The subgroup orders $1,2,3,4,6,12$ are exactly the divisors of $12$, as Lagrange's theorem allows; for $\mathbb Z_{12}$ every divisor occurs. The subgroup $\{0,4,8\}$ has $12/3=4$ cosets: $\{0,4,8\}$, $\{1,5,9\}$, $\{2,6,10\}$ and $\{3,7,11\}$.
+Take $\mathbb Z_{12}$, the integers $0,\dots,11$ under addition modulo $12$ (the hours on a clock). It is abelian with order $12$. The element $8$ has multiples $8,\,16\equiv4,\,24\equiv0$, so its order is $3$ and it generates the subgroup $\{0,4,8\}$. This agrees with the general rule that the order of $k$ is $12/\gcd(k,12)=12/4=3$. The subgroup orders $1,2,3,4,6,12$ are exactly the divisors of $12$, as Lagrange's theorem allows; for $\mathbb Z_{12}$ every divisor occurs. The subgroup $\{0,4,8\}$ has $12/3=4$ cosets: $\{0,4,8\}$, $\{1,5,9\}$, $\{2,6,10\}$ and $\{3,7,11\}$.
 
 ## Role in physics
 

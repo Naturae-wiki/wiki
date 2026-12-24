@@ -18,7 +18,7 @@ A fixed point $\vec x_*$ satisfies $\vec f(\vec x_*)=\vec0$. It is stable (in th
 
 ## Linearization
 
-Write $\vec x=\vec x_*+\vec\eta$ with $\vec\eta$ small. Expanding $\vec f$ gives $\dot{\vec\eta}\approx J\vec\eta$, where $J_{ij}=\partial f_i/\partial x_j$ is the Jacobian matrix evaluated at $\vec x_*$. This is a [linear system](linear-systems-of-odes.md) with solutions $e^{\lambda t}$, where $\lambda$ are the eigenvalues of $J$. If all eigenvalues have negative real parts, the fixed point is asymptotically stable; if any has a positive real part it is unstable; if the largest real part is zero the linearization is inconclusive and nonlinear terms decide (this is the Hartman-Grobman theorem for hyperbolic points, with no zero real parts).
+Write $\vec x=\vec x_*+\vec\eta$ with $\vec\eta$ small. Expanding $\vec f$ gives $\dot{\vec\eta}\approx J\vec\eta$, where $J_{ij}=\partial f_i/\partial x_j$ is the Jacobian matrix evaluated at $\vec x_*$. This is a [linear system](linear-systems-of-odes.md) with solutions $e^{\lambda t}$, where $\lambda$ are the eigenvalues of $J$. If all eigenvalues have negative real parts, the fixed point is asymptotically stable; if any has a positive real part it is unstable; if the largest real part is zero the linearization is inconclusive and nonlinear terms decide. For hyperbolic points, with no zero real parts, the Hartman-Grobman theorem says more: near $\vec x_*$ the nonlinear flow is a continuous deformation of the linear one.
 
 ## Classification in the plane
 
@@ -31,7 +31,7 @@ For $n=2$, let $\tau=\operatorname{tr}J$ and $\Delta=\det J$, so that $\lambda=\
 
 ## Lyapunov functions
 
-If a function $V(\vec x)$ has a strict minimum at $\vec x_*$ and $\dot V=\nabla V\cdot\vec f\le0$ nearby, then $\vec x_*$ is stable. If $\dot V<0$ except at $\vec x_*$, it is asymptotically stable. For a mechanical system, the energy is often such a function, and friction makes $\dot E<0$.
+If a function $V(\vec x)$ has a strict minimum at $\vec x_*$ and $\dot V=\nabla V\cdot\vec f\le0$ nearby, then $\vec x_*$ is stable. If $\dot V<0$ except at $\vec x_*$, it is asymptotically stable. For a mechanical system, the energy is often a function of the first kind: friction makes $\dot E<0$ while the system moves, but $\dot E=0$ wherever the velocity vanishes, so the energy alone proves stability. Asymptotic stability then follows from LaSalle's invariance principle, because the system cannot stay at zero velocity away from equilibrium.
 
 **Example 1.** The damped pendulum $\ddot\theta+\gamma\dot\theta+\omega_0^2\sin\theta=0$ with $\gamma=1\unit{s^{-1}}$ and $\omega_0=2\unit{s^{-1}}$. Set $x_1=\theta$, $x_2=\dot\theta$. At $\theta_*=0$: $J=\begin{pmatrix}0&1\\-4&-1\end{pmatrix}$, $\tau=-1$, $\Delta=4$, $\tau^2-4\Delta=-15<0$: a stable spiral, with $\lambda=-\tfrac12\pm\tfrac{i}{2}\sqrt{15}$. At $\theta_*=\pi$: $J=\begin{pmatrix}0&1\\4&-1\end{pmatrix}$, $\Delta=-4<0$: a saddle, so the inverted pendulum is unstable.
 

@@ -20,7 +20,7 @@ $$
 C_2=\sum_a T_aT_a .
 $$
 
-It commutes with each generator because $[T_b,\sum_aT_aT_a]=\sum_a\left(f_{bac}T_cT_a+f_{bac}T_aT_c\right)$ and $f_{bac}$ is antisymmetric in $a,c$ while $T_cT_a+T_aT_c$ is symmetric, so the sum vanishes. Schur's lemma then gives $C_2=c\,\mathbb 1$ on any irreducible representation, with $c$ a number depending only on the representation. Algebras of rank $r$ have $r$ independent Casimir operators (of different degrees); for $\mathrm{SU}(2)$ and $\mathrm{SU}(3)$ one needs degree two, and for $\mathrm{SU}(3)$ also degree three.
+It commutes with each generator because $[T_b,\sum_aT_aT_a]=\sum_a\left(f_{bac}T_cT_a+f_{bac}T_aT_c\right)$ and $f_{bac}$ is antisymmetric in $a,c$ while $T_cT_a+T_aT_c$ is symmetric, so the sum vanishes. Schur's lemma then gives $C_2=c\,\mathbb 1$ on any irreducible representation, with $c$ a number depending only on the representation. Semisimple algebras of rank $r$ have $r$ independent Casimir operators (of different degrees); for $\mathrm{SU}(2)$ and $\mathrm{SU}(3)$ one needs degree two, and for $\mathrm{SU}(3)$ also degree three.
 
 ## Angular momentum
 

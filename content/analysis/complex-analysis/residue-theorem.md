@@ -40,4 +40,4 @@ For a simple pole ($m = 1$) this is $\lim_{z\to z_0}(z - z_0)f(z)$. If $f = g/h$
 
 ## Use in physics
 
-The theorem evaluates the definite integrals met in [real-integral calculations](real-integrals-by-contour-methods.md), inverts Fourier and Laplace transforms, and extracts physical content from propagators, where poles correspond to particles. It also yields the argument principle, which counts zeros of a response function (stability analysis), and the [Kramers-Kronig relations](kramers-kronig-relations.md).
+The theorem evaluates the definite integrals met in [real-integral calculations](real-integrals-by-contour-methods.md), inverts Fourier and Laplace transforms, and extracts physical content from propagators, where poles correspond to particles. It also yields the argument principle, which counts the zeros minus the poles of a function inside a contour (used in stability analysis), and the [Kramers-Kronig relations](kramers-kronig-relations.md).
