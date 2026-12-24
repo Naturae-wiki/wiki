@@ -33,6 +33,10 @@ $$
 
 This is how [velocity](../../mechanics/kinematics/velocity.md) and [acceleration](../../mechanics/kinematics/acceleration.md) are obtained from position.
 
+The left panel of the figure follows the limit for $\vec A(t) = (2t,\ 3t - t^2)$ at $t = 0.5$. For $\Delta t = 1$ and $\Delta t = 0.5$ the difference quotients are $(2, 1)$ and $(2, 1.5)$; as $\Delta t$ shrinks they approach the derivative $(2,\ 3 - 2t) = (2, 2)$, which is tangent to the curve traced by the tip of $\vec A$. The right panel anticipates the result on vectors of constant length below.
+
+![Left: the curve traced by A(t) = (2t, 3t − t²); at t = 0.5 the difference quotients for Δt = 1 and Δt = 0.5, (2, 1) and (2, 1.5), approach the tangent derivative (2, 2). Right: a vector of constant length 1.5 rotating at unit angular velocity; the chord ΔA and the derivative, of length 1.5, perpendicular to A](../../../figures/geometry/vector-algebra/vector-derivative.svg)
+
 ## Product rules
 
 For a scalar function $f(t)$ and vector functions $\vec A(t)$, $\vec B(t)$:
