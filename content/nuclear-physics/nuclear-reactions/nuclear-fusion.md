@@ -54,7 +54,7 @@ $$
 \sigma(E)=\frac{S(E)}{E}\,e^{-\sqrt{E_G/E}},\qquad E_G=2\mu c^2(\pi\alpha Z_1Z_2)^2 .
 $$
 
-$E_G$ is the **Gamow energy**, $\mu$ the reduced mass, $\alpha\approx1/137$ the fine-structure constant, and $S(E)$ the **astrophysical factor**, in units such as $\mathrm{keV\,b}$. The factor $1/E$ is the square of the de Broglie wavelength, the exponential is the tunnelling probability, and $S$ contains the nuclear physics. Away from resonances it varies slowly.
+$E_G$ is the **Gamow energy**, $\mu$ the reduced mass, $\alpha\approx1/137$ the fine-structure constant, and $S(E)$ the **astrophysical factor**, in units such as $\mathrm{keV\,b}$. The factor $1/E$ comes from the square of the de Broglie wavelength, which is proportional to it, the exponential is the tunnelling probability, and $S$ contains the nuclear physics. Away from resonances it varies slowly.
 
 **Rate.** In a gas with number densities $n_1$ and $n_2$ of two different species the number of reactions per unit volume and time is $n_1n_2\langle\sigma v\rangle$, where $\langle\sigma v\rangle$, the **reactivity**, is the average of cross section times relative speed over the thermal distribution.
 
@@ -102,7 +102,7 @@ $$
 E_0=\left(\frac{493\times1.29^2}{4}\right)^{1/3}=5.9\unit{keV},\qquad \Delta=6.4\unit{keV}.
 $$
 
-The protons that fuse have nearly five times the thermal energy $k_\text{B}T$, yet only one hundredth of the barrier height, $0.60\unit{MeV}$. At $E_0$ the tunnelling factor is $10^{-4}$; at $k_\text{B}T$ it would be $3\times10^{-9}$.
+The protons that fuse have about four and a half times the thermal energy $k_\text{B}T$, yet only one hundredth of the barrier height, $0.60\unit{MeV}$. At $E_0$ the tunnelling factor is $10^{-4}$; at $k_\text{B}T$ it would be $3\times10^{-9}$.
 
 ![Left: fusion cross sections against centre-of-mass energy on logarithmic axes; deuterium-tritium reaches 5 barns near 65 keV, far above deuterium-deuterium and deuterium-helium-3 at low energy. Right: for two protons at 15 million kelvin, the falling Boltzmann factor times the rising tunnelling factor gives a peak at 5.9 keV](../../../figures/nuclear-physics/nuclear-reactions/fusion-cross-sections-and-gamow-peak.svg)
 
@@ -132,7 +132,7 @@ The right side is smallest near $k_\text{B}T=13.6\unit{keV}$, about $160$ millio
 
 - **Dimensions.** $E_G$ is a rest energy times a pure number. $E_0$ is the cube root of an energy cubed.
 - **Neutral particles.** If $Z_1Z_2=0$, then $E_G=0$ and the exponential is $1$: neutrons meet no Coulomb barrier.
-- **Numerical test.** Evaluating the integral at two nearby temperatures with constant $S$, near the solar value, gives a slope of $3.8$, in agreement with the formula for $\nu$.
+- **Numerical test.** Evaluating the integral at two nearby temperatures with constant $S$, near the solar value, gives a slope of $3.9$, in agreement with the formula for $\nu$.
 
 ## Common mistakes and limits
 

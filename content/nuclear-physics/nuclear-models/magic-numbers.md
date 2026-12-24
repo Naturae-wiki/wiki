@@ -103,7 +103,7 @@ The gaps depend on the average potential, which depends on how many protons and 
 
 **A closure that vanishes.** At $N = 20$, $\delta_{2n}$ is $9.1\unit{MeV}$ in calcium-40. In magnesium-32, which has the same $N$ but only $12$ protons, it is $8.09-6.99 = 1.1\unit{MeV}$. The cliff has disappeared, and the nucleus is deformed.
 
-**A closure that appears.** In oxygen-24, with $N = 16$, the last neutron is bound by $4.20\unit{MeV}$, while oxygen-25 is unbound by $0.76\unit{MeV}$. The one-neutron difference is $4.96\unit{MeV}$, as large as in tin-132. Here $16$ acts as a magic number.
+**A closure that appears.** In oxygen-24, with $N = 16$, the last neutron is bound by $4.20\unit{MeV}$, while oxygen-25 is unbound by $0.76\unit{MeV}$. The one-neutron difference is $4.96\unit{MeV}$, as large as in tin-132. Pairing alone does not explain it, because $\delta_{2n}$ is also large, $6.9\unit{MeV}$. Here $16$ acts as a magic number.
 
 For superheavy nuclei most calculations with a spherical well predict a neutron closure at $184$, with proton closures at $114$ or higher. This is the basis for the expected *island of stability*, not yet reached.
 

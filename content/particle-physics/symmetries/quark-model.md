@@ -69,7 +69,7 @@ $$
 \frac{6\cdot7\cdot8}{3!} = 56 .
 $$
 
-Spin and flavor share this symmetry in two ways. If both are symmetric, the spin is $\tfrac32$ (four components) and the flavor multiplet is the decuplet: $4\times10 = 40$ states. If both have mixed symmetry, the spin is $\tfrac12$ and the flavor multiplet is an octet; the two mixed octets of flavor and the two mixed spin doublets combine into one symmetric product: $2\times8 = 16$ states. Since $40 + 16 = 56$, nothing is left over. This is why the lightest baryons are exactly one spin-$\tfrac12$ octet and one spin-$\tfrac32$ decuplet, and why no light $uuu$ particle of spin $\tfrac12$ exists.
+Spin and flavor share this symmetry in two ways. If both are symmetric, the spin is $\tfrac32$ (four components) and the flavor multiplet is the decuplet: $4\times10 = 40$ states. If both have mixed symmetry, the spin is $\tfrac12$ and the flavor multiplet is an octet; the two mixed octets of flavor and the two mixed spin doublets combine into one symmetric product: $2\times8 = 16$ states. Since $40 + 16 = 56$, nothing is left over. This is why the lightest baryons are exactly one spin-$\tfrac12$ octet and one spin-$\tfrac32$ decuplet, and why there is no $uuu$ particle of spin $\tfrac12$ among them. (With orbital motion such states do exist, at higher mass.)
 
 ## Worked example: magnetic moments
 

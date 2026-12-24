@@ -119,7 +119,7 @@ The count also treats the oracle as a black box. If a formula for $f$ is given, 
 ## Common mistakes
 
 - **"The computer evaluates all values at once and reads them."** The values are in the signs of $|\psi_2\rangle$, and only one global property is read.
-- **Preparing the last qubit in $|0\rangle$ without a Hadamard gate.** Then the query entangles it with the register instead of producing signs, and the interference of step 3 fails.
+- **Preparing the last qubit in $|0\rangle$ without a Hadamard gate.** Then the query in general entangles it with the register instead of producing signs, and the interference of step 3 fails.
 - **Expecting a particular string for a balanced function.** Any string except $0\ldots0$ can appear, depending on $f$.
 - **Quoting the exponential speed-up without the words "exact" and "query".**
 

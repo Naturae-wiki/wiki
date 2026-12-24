@@ -16,7 +16,7 @@ generated_by: claude-opus-5-6
 reviews: []
 ---
 
-Perturbation theory in the [interaction picture](interaction-picture-in-qft.md) turns every question about an interacting field into vacuum expectation values of long time-ordered products of free fields, such as $\langle0|T\,\phi(x)\phi(y)\phi^4(z)|0\rangle$. Each field is a sum of a creation and an annihilation part, so writing such a product out by hand gives $2^6 = 64$ terms, most of which vanish. **Wick's theorem** does the bookkeeping once and for all. Its content in words: a product of free fields in the vacuum is the sum over all ways of joining the fields in pairs, and each pair contributes one [Feynman propagator](../canonical-quantization/feynman-propagator.md). The picture to keep in mind is a set of dots on a page, connected two by two with lines in every possible way.
+Perturbation theory in the [interaction picture](interaction-picture-in-qft.md) turns every question about an interacting field into vacuum expectation values of long time-ordered products of free fields, such as $\langle0|T\,\phi(x)\phi(y)\phi^4(z)|0\rangle$. Each field is a sum of a creation and an annihilation part, so writing such a product out by hand gives $2^6 = 64$ terms, most of which vanish. **Wick's theorem** does the bookkeeping once and for all. Its content in words: the vacuum expectation value of a time-ordered product of free fields is the sum over all ways of joining the fields in pairs, and each pair contributes one [Feynman propagator](../canonical-quantization/feynman-propagator.md). The picture to keep in mind is a set of dots on a page, connected two by two with lines in every possible way.
 
 The theorem is named after Gian Carlo Wick, who published it in 1950. All fields on this page are free (interaction-picture) fields, and natural units $\hbar = c = 1$ are used.
 
@@ -87,7 +87,7 @@ $$
 \phi_1:\!X\!:\; = \;:\!\phi_1X\!:\; + \sum_{k\text{ in }X}D_{1k}\,:\!X\text{ without }\phi_k\!: .
 $$
 
-The first term, summed over all $X$, gives every contraction pattern in which $\phi_1$ is left uncontracted. The second gives every pattern in which $\phi_1$ is contracted with some $\phi_k$. Each pattern of the $n$ fields appears exactly once, which proves the theorem for $n$. The only fact used about the fields is that $[\phi_j^+, \phi_k^-]$ is a number. That holds for free fields and fails for interacting ones.
+The first term, summed over all $X$, gives every contraction pattern in which $\phi_1$ is left uncontracted. The second gives every pattern in which $\phi_1$ is contracted with some $\phi_k$. Each pattern of the $n$ fields appears exactly once, which proves the theorem for $n$. The only facts used about the fields are that the $\phi_k^+$ commute with each other, as do the $\phi_k^-$, and that $[\phi_j^+, \phi_k^-]$ is a number. They hold for free fields and fail for interacting ones.
 
 ## Worked examples
 
@@ -131,7 +131,7 @@ Multiplying by $-i\lambda/4!$ and integrating over $z$ gives the first-order ter
 - **Forgetting the partly contracted terms.** They vanish in the vacuum, but between states with incoming and outgoing particles the uncontracted fields absorb and create those particles.
 - **Missing or repeating pairings.** Fields at the same point count as distinct objects when pairings are counted. That is where the factors 3 and 12 come from.
 - **Contracting fields inside a normal-ordered interaction.** If the interaction is defined as $:\!\phi^4\!:$, contractions between two fields at the same vertex are absent, and all factors $D_F(0)$ disappear. Without the colons they are present and infinite, and must be regularized.
-- **Applying the theorem to interacting fields or to other states.** The proof needs free fields and the vacuum condition $\phi^+|0\rangle = 0$. An extension to thermal states exists, with a different contraction.
+- **Applying the theorem to interacting fields or to other states.** The proof needs free fields, and the formula with full pairings only needs also the vacuum condition $\phi^+|0\rangle = 0$. An extension to thermal states exists, with a different contraction.
 - **Ignoring signs for fermions.** Fermion fields anticommute, so each term carries a factor $-1$ for every exchange of neighboring fields needed to bring the contracted pairs together. Otherwise the theorem has the same form.
 
 ## Connections

@@ -11,7 +11,17 @@ references:
     author: Wikipedia contributors
     url: https://en.wikipedia.org/wiki/Shor%27s_algorithm
     license: CC-BY-SA-4.0
-    note: "Checked the 1994 origin, the reduction to order finding, the conditions on N, the continued-fraction step, the experiments and their criticism, and the 2021 resource estimate."
+    note: "Checked the 1994 origin, the reduction to order finding, the conditions on N, the continued-fraction step, and the experiments and their criticism."
+  - title: How to factor 2048 bit RSA integers in 8 hours using 20 million noisy qubits
+    author: Craig Gidney, Martin Ekerå
+    url: https://arxiv.org/abs/1905.09749
+    license: CC-BY-4.0
+    note: "Resource estimate for 2048 bits: 20 million noisy qubits and 8 hours."
+  - title: How to factor 2048 bit RSA integers with less than a million noisy qubits
+    author: Craig Gidney
+    url: https://arxiv.org/abs/2505.15917
+    license: CC-BY-4.0
+    note: "Lower estimate of 2025: less than a million noisy qubits and less than a week, with the same hardware assumptions."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -132,6 +142,6 @@ If the result is $y = 171$, the fraction is $1/3$, because $k/r = 2/6$ has been 
 
 ## Limits and connections
 
-The derivation assumes perfect gates. Demonstrations began in 2001 with seven nuclear spins, followed by photons, solid-state qubits and trapped ions. They treated only very small numbers, and many used circuits simplified with knowledge of the answer. Attacking a key of practical size requires *quantum error correction*. An estimate published in 2021 by Gidney and Ekerå was 20 million noisy qubits working for 8 hours for a number of 2048 bits. Such estimates depend strongly on the assumptions about the hardware.
+The derivation assumes perfect gates. Demonstrations began in 2001 with seven nuclear spins, followed by photons, solid-state qubits and trapped ions. They treated only very small numbers, and many used circuits simplified with knowledge of the answer. Attacking a key of practical size requires *quantum error correction*. For a number of 2048 bits, an estimate published in 2021 by Gidney and Ekerå was 20 million noisy qubits working for 8 hours. In 2025 Gidney lowered it, with the same assumptions about the hardware, to less than a million qubits working for less than a week. Several preprints of 2026 go below 100 000 qubits, with other error-correcting codes and more demanding assumptions, such as connections between qubits that are not neighbors or qubits almost free of one type of error. Their running times go from days to many years. These numbers are calculations for machines that do not exist yet, and they depend strongly on the assumptions.
 
 The page builds on [quantum circuits](quantum-circuits.md): the order-finding circuit extends the phase readout described there from one control qubit to $t$. The *Deutsch-Jozsa algorithm* has the same structure with Hadamard gates in place of the QFT. The relation between a period and sharp peaks is that of the [Fourier series](../../analysis/fourier-analysis-and-transforms/fourier-series.md).

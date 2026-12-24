@@ -102,7 +102,7 @@ where the two $n$ are the numbers of electrons in each kind of orbital. It corre
 
 | Molecule | Valence electrons | $b$ | Bond length | $D_0$ |
 |---|---|---|---|---|
-| $\mathrm{N_2}$ | 10 | 3 | $0.110\unit{nm}$ | $9.76\unit{eV}$ |
+| $\mathrm{N_2}$ | 10 | 3 | $0.110\unit{nm}$ | $9.75\unit{eV}$ |
 | $\mathrm{N_2^+}$ | 9 | 2.5 | $0.112\unit{nm}$ | $8.71\unit{eV}$ |
 | $\mathrm{O_2^+}$ | 11 | 2.5 | $0.112\unit{nm}$ | $6.66\unit{eV}$ |
 | $\mathrm{O_2}$ | 12 | 2 | $0.121\unit{nm}$ | $5.12\unit{eV}$ |
@@ -116,9 +116,9 @@ $$
 0.910\,E^2+(26.14\unit{eV})\,E+170.6\unit{eV^2}=0,
 $$
 
-with solutions $E=-18.69\unit{eV}$ and $E=-10.03\unit{eV}$. The bonding level is $1.26\unit{eV}$ below the fluorine orbital, and the antibonding one $3.57\unit{eV}$ above the hydrogen orbital.
+with solutions $E=-18.69\unit{eV}$ and $E=-10.03\unit{eV}$. The bonding level is $1.27\unit{eV}$ below the fluorine orbital, and the antibonding one $3.57\unit{eV}$ above the hydrogen orbital.
 
-The bonding coefficients are $c_\mathrm F=0.804$ and $c_\mathrm H=0.401$. Dividing the overlap term equally between the atoms, the share of fluorine is $c_\mathrm F^2+c_\mathrm Fc_\mathrm HS=0.74$. The two bonding electrons therefore place $1.49$ electrons on fluorine instead of one, a charge of about $-0.5e$, where $e$ is the elementary charge. The measured electric dipole moment, $1.83$ debye, corresponds to charges of $\pm0.41e$ at the bond length. The agreement in size is encouraging, but the model is too crude for more.
+The bonding coefficients are $c_\mathrm F=0.804$ and $c_\mathrm H=0.401$. Dividing the overlap term equally between the atoms, the share of fluorine is $c_\mathrm F^2+c_\mathrm Fc_\mathrm HS=0.74$. The two bonding electrons therefore place $1.49$ electrons on fluorine instead of one, a charge of about $-0.5e$, where $e$ is the elementary charge. The measured electric dipole moment, $1.83$ debye, corresponds to charges of about $\pm0.4e$ at the bond length. The agreement in size is encouraging, but the model is too crude for more.
 
 ## Checks
 

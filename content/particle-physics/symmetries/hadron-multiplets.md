@@ -128,7 +128,7 @@ The $\eta$ has $548\unit{MeV}$, only $3\,\%$ less: it is mostly the octet state,
 
 - **Charges.** $\Xi^-$: $Q = -\tfrac12 + \tfrac12(1-2) = -1$. $\Omega^-$: $Q = 0 + \tfrac12(1-3) = -1$. The script of the first figure checks every member.
 - **Limiting case.** For $m_1 = m_2 = 0$ all octet masses are equal to $M_0$.
-- **Stability.** The strong interaction conserves strangeness, so the $\Omega^-$ could decay strongly only into a set of hadrons with $S = -3$. The lightest is $\Xi\bar K$, of mass $1318+496 = 1814\unit{MeV}$, more than $1672$. It must decay through the weak interaction and lives about $10^{-10}\unit{s}$. The other nine members of the decuplet have open strong channels, such as $\Delta\to N\pi$, and last between about $5\times10^{-24}$ and $10^{-22}\unit{s}$.
+- **Stability.** The strong interaction conserves strangeness and baryon number, so the $\Omega^-$ could decay strongly only into a set of hadrons with $S = -3$ and $B = 1$. The lightest is $\Xi\bar K$, of mass $1318+496 = 1814\unit{MeV}$, more than $1672$. It must decay through the weak interaction and lives about $10^{-10}\unit{s}$. The other nine members of the decuplet have open strong channels, such as $\Delta\to N\pi$, and last between about $5\times10^{-24}$ and $10^{-22}\unit{s}$.
 
 ## Common mistakes
 

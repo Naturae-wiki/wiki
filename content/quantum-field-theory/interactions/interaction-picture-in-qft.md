@@ -52,7 +52,7 @@ $$
 \phi(t, \vec x) = U^\dagger(t, t_0)\,\phi_\text{I}(t, \vec x)\,U(t, t_0) .
 $$
 
-For $t > t'$ the evolution operator between any two times is the **time-ordered exponential**, or **Dyson series**,
+The evolution operator between any two times is $U(t, t') = U(t, t_0)\,U^\dagger(t', t_0)$, so that $U(t_1, t_2)U(t_2, t_3) = U(t_1, t_3)$. For $t > t'$ it is the **time-ordered exponential**, or **Dyson series**,
 
 $$
 U(t, t') = T\exp\left[-i\int_{t'}^t\dd t_1\,H_\text{I}(t_1)\right], \qquad H_\text{I}(t) = \int\dd^3x\,\frac{\lambda}{4!}\,\phi_\text{I}^4(t, \vec x) .
@@ -73,6 +73,8 @@ This is the **Gell-Mann–Low formula**. Its right side contains only free field
 $$
 i\,\frac{\partial U}{\partial t} = e^{iH_0(t-t_0)}(H - H_0)\,e^{-iH(t-t_0)} = e^{iH_0(t-t_0)}H_\text{int}\,e^{-iH_0(t-t_0)}\,U = H_\text{I}(t)\,U .
 $$
+
+The operator $U(t, t')$ obeys the same equation in $t$, because the factor $U^\dagger(t', t_0)$ does not depend on $t$.
 
 The free Hamiltonian has cancelled, and $H_\text{I}$ is $H_\text{int}$ written with $\phi_\text{I}$, because $e^{iH_0t}\phi^4e^{-iH_0t} = (e^{iH_0t}\phi e^{-iH_0t})^4$.
 
@@ -100,7 +102,7 @@ $$
 e^{-iH\mathcal T}|0\rangle = e^{-iE_\Omega\mathcal T}|\Omega\rangle\langle\Omega|0\rangle + \sum_{n\neq\Omega}e^{-iE_n\mathcal T}|n\rangle\langle n|0\rangle .
 $$
 
-If $\mathcal T$ has a small negative imaginary part, each term is damped at a rate that grows with its energy, and for $\mathcal T\to\infty$ only the ground state remains, provided $\langle\Omega|0\rangle \ne 0$. Because $H_0|0\rangle = 0$, the left side with $\mathcal T$ replaced by $t_0 + \mathcal T$ is $U(t_0, -\mathcal T)|0\rangle$. So $|\Omega\rangle$ is proportional to $U(t_0, -\mathcal T)|0\rangle$, and likewise $\langle\Omega|$ to $\langle0|U(\mathcal T, t_0)$. For $x^0 > y^0$, inserting these and $\phi = U^\dagger\phi_\text{I}U$, and using $U(t_1, t_2)U(t_2, t_3) = U(t_1, t_3)$, gives in the numerator
+If $\mathcal T$ has a small negative imaginary part, each term is damped at a rate that grows with its energy, and for $\mathcal T\to\infty$ only the ground state remains, provided $\langle\Omega|0\rangle \ne 0$. Because $H_0|0\rangle = 0$, the left side with $\mathcal T$ replaced by $t_0 + \mathcal T$ is $U(t_0, -\mathcal T)|0\rangle$. So $|\Omega\rangle$ is proportional to $U(t_0, -\mathcal T)|0\rangle$, and likewise $\langle\Omega|$ to $\langle0|U(\mathcal T, t_0)$. For $x^0 > y^0$, inserting these and $\phi = U^\dagger\phi_\text{I}U$, and combining the operators $U$ that stand next to each other, gives in the numerator
 
 $$
 \langle0|U(\mathcal T, x^0)\,\phi_\text{I}(x)\,U(x^0, y^0)\,\phi_\text{I}(y)\,U(y^0, -\mathcal T)|0\rangle .

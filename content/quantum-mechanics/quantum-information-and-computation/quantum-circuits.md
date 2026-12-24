@@ -17,13 +17,13 @@ generated_by: claude-opus-5-6
 reviews: []
 ---
 
-A classical computer turns input bits into output bits through a network of elementary operations such as AND and NOT. A quantum circuit is the same kind of description for a register of [qubits](qubit.md). Each elementary operation, called a **gate**, acts on one or two qubits, and the gates are applied in a fixed order. At the end the qubits are measured, and the results are ordinary bits.
+A classical computer turns input bits into output bits through a network of elementary operations such as AND and NOT. A quantum circuit is the same kind of description for a register of [qubits](qubit.md). Each elementary operation, called a **gate**, acts on a few qubits, usually one or two, and the gates are applied in a fixed order. At the end the qubits are measured, and the results are ordinary bits.
 
 ## The idea in words
 
 A circuit is drawn like a musical score. Each horizontal line, or **wire**, is one qubit, and time runs from left to right. A box on a wire is a gate on that qubit. A vertical link between wires is a gate that makes the qubits act on each other. A meter is a measurement.
 
-A gate changes amplitudes, not probabilities. This makes the difference from a random classical computation: two paths leading to the same result can have amplitudes of opposite sign and cancel. Designing a quantum algorithm means arranging the gates so that wrong results cancel and right ones add up. The final measurement returns only one string of bits, so without this interference a superposition of many inputs would be of no use.
+A gate acts on amplitudes, not on probabilities. This makes the difference from a random classical computation: two paths leading to the same result can have amplitudes of opposite sign and cancel. Designing a quantum algorithm means arranging the gates so that wrong results cancel and right ones add up. The final measurement returns only one string of bits, so without this interference a superposition of many inputs would be of no use.
 
 ## Precise statement
 
@@ -53,7 +53,7 @@ where $\oplus$ is addition modulo 2. The first qubit is the **control**, drawn a
 
 ## How gates combine
 
-**A gate on one wire of many.** A gate $V$ on the first of two qubits is the operator $V\otimes\mathbb 1$. It acts on every term of a superposition, so one physical operation changes all $2^n$ amplitudes. Gates on different wires commute, since $(V\otimes\mathbb 1)(\mathbb 1\otimes W) = V\otimes W = (\mathbb 1\otimes W)(V\otimes\mathbb 1)$.
+**A gate on one wire of many.** A gate $V$ on the first of two qubits is the operator $V\otimes\mathbb 1$. It acts on every term of a superposition, so one physical operation acts on all $2^n$ amplitudes. Gates on different wires commute, since $(V\otimes\mathbb 1)(\mathbb 1\otimes W) = V\otimes W = (\mathbb 1\otimes W)(V\otimes\mathbb 1)$.
 
 **Making entanglement.** Start from $|\psi_0\rangle = |00\rangle$ and apply $\mathsf H$ to the first qubit, then a CNOT, as in the upper circuit of the figure:
 
@@ -93,7 +93,7 @@ Not every unitary operation has to be built as a separate device. Two facts are 
 
 The gates $\mathsf H$, $S$ and CNOT alone are not universal. They generate the *Clifford* operations, and circuits made of them, starting from $|0\ldots0\rangle$, can be simulated efficiently on a classical computer (Gottesman-Knill theorem), although they create entanglement.
 
-Universal does not mean cheap. A general unitary on $n$ qubits has about $4^n$ real parameters, so most of them need exponentially many gates. The useful algorithms are the special cases with a number of gates that grows only as a power of $n$.
+Universal does not mean cheap. A general unitary on $n$ qubits has about $4^n$ real parameters, so most of them need exponentially many gates. Useful algorithms are special cases that need far fewer. In the most powerful ones, such as Shor's, the number of gates grows only as a power of $n$.
 
 ## Worked example: reading the phase of a gate
 
@@ -123,7 +123,7 @@ Unitary factors do not change lengths, so the error on any state is at most the 
 
 - **Multiplying the matrices in the order of the drawing.** The leftmost gate is the rightmost factor.
 - **Thinking that the control is never affected.** Phase kickback changes it. With a Hadamard gate on both wires before and after, a CNOT even acts as a CNOT with control and target exchanged.
-- **Reading a wire as a path in space.** For trapped ions or superconducting circuits the qubits stay in place, and the wire is only time.
+- **Reading a wire as a path in space.** The qubits of a superconducting chip, for example, stay in place, and the wire is only time.
 - **Thinking that $n$ qubits return $2^n$ results.** One run returns $n$ bits.
 - **Mixing conventions for the order of bits.** Some software takes the top wire as the least significant bit.
 

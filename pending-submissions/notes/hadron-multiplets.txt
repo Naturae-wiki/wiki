@@ -1,1 +1,3 @@
 Figures: weight diagrams (charges asserted in the script) and baryon masses with the mass formula. Octet formula derived from the three invariant traces; baryon test, eta and vector mixing recomputed. Sources: Wikipedia Gell-Mann-Okubo formula (baryon mean masses), Eightfold way (members). Meson masses, the lifetime ranges and phi to K Kbar dominance are PDG values from memory: please check. Mixing angle uses quadratic masses and the quoted sign convention.
+Checker: all masses, widths and lifetimes confirmed with the PyPI particle package (PDG table).
+Checker: phi -> K Kbar dominance not confirmed in a source (fetch budget exhausted): still from memory (about 83%).

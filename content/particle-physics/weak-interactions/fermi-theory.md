@@ -44,7 +44,7 @@ An energy density has dimension (energy)$^4$ and a fermion field (energy)$^{3/2}
 
 ## Beta decay from the golden rule
 
-Take a nucleon much heavier than the energy released, $\Delta$, which is the mass difference between the initial and the final nucleus. The recoil energy is negligible, so the electron energy $E$ and the neutrino energy $E_\nu$ satisfy $E+E_\nu=\Delta$. The recoiling nucleus takes up whatever momentum is needed, so the electron and neutrino directions are independent.
+Take a nucleus (or a single neutron) much heavier than the energy released, $\Delta$, which is the mass difference between the initial and the final nucleus. The recoil energy is negligible, so the electron energy $E$ and the neutrino energy $E_\nu$ satisfy $E+E_\nu=\Delta$. The recoiling nucleus takes up whatever momentum is needed, so the electron and neutrino directions are independent.
 
 For a contact interaction and leptons with wavelengths much longer than the nucleus, the lepton waves are constant over it. The matrix element is then a constant, $G_\beta\,|M|/V$, where $V$ is the normalization volume, $G_\beta$ is the strength and $|M|^2$ is a dimensionless number of order 1 that depends on the spins and the nuclear states. The number of states of the electron with momentum between $p$ and $p+\dd p$ is $V\,4\pi p^2\,\dd p/(2\pi)^3$, and similarly for the neutrino, with $p_\nu=E_\nu$ if its mass is neglected. The golden rule from [particle decays](../overview/particle-decays.md) gives
 
@@ -52,7 +52,7 @@ $$
 \frac{\dd\Gamma}{\dd p}=2\pi\,G_\beta^2|M|^2\,\frac{4\pi p^2}{(2\pi)^3}\,\frac{4\pi E_\nu^2}{(2\pi)^3}=\frac{G_\beta^2|M|^2}{2\pi^3}\,p^2(\Delta-E)^2 .
 $$
 
-The volume cancels. This is the **beta spectrum**, shown in the left panel of the figure. The electron can have any energy from its mass $m_e$ up to $\Delta$. The attraction of the nucleus on the electron multiplies the formula by a known correction, the Fermi function, left out here.
+The volume cancels. This is the **beta spectrum**. Since $p\,\dd p=E\,\dd E$, the rate per unit energy is proportional to $pE(\Delta-E)^2$, the form shown in the left panel of the figure. The electron can have any energy from its mass $m_e$ up to $\Delta$. The attraction of the nucleus on the electron multiplies the formula by a known correction, the Fermi function, left out here.
 
 If $\Delta\gg m_e$, then $p\approx E$ and $\int_0^\Delta E^2(\Delta-E)^2\,\dd E=\Delta^5/30$, so
 

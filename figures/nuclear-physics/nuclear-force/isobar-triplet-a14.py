@@ -31,7 +31,7 @@ def y(en):
 
 o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" '
      f'font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="{INK}">']
-for left, title, f in ((56, "Measured", lambda m, z: m), (396, "Coulomb energy and n−p difference removed", strip)):
+for left, title, f in ((56, "Measured", lambda m, z: m), (396, "Coulomb energy and n−H difference removed", strip)):
     o.append(f'<text x="{left - 6}" y="20" font-weight="bold">{title}</text>')
     o.append(f'<path d="M{left} {Y1 - 8}V{Y0 + 8}' + "".join(f"M{left} {y(v):.1f}h-4" for v in range(6))
              + f'" fill="none" stroke="{INK}"/>')

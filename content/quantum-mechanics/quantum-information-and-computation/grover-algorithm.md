@@ -120,7 +120,7 @@ For a large case, $N = 2^{20} = 1\,048\,576$ gives $k_* = 803.7$. With 804 itera
 
 ## Limits of the speed-up
 
-Bennett, Bernstein, Brassard and Vazirani proved that any quantum method for this problem needs a number of queries proportional to $\sqrt N$. Grover's algorithm cannot be improved except in the constant, and Zalka showed that not even that can be improved. An exponential gain for problems without structure is therefore impossible. The square root of $2^n$ is $2^{n/2}$, which is still exponential in $n$.
+Bennett, Bernstein, Brassard and Vazirani proved that any quantum method for this problem needs a number of queries proportional to $\sqrt N$. So Grover's algorithm could at most be improved in the constant. Zalka showed that for a given number of queries no method finds the marked item with a larger probability. An exponential gain for problems without structure is therefore impossible. The square root of $2^n$ is $2^{n/2}$, which is still exponential in $n$.
 
 In cryptography, finding a key of 128 bits would need about $\frac\pi4\,2^{64} = 1.4\times10^{19}$ iterations, one after the other. At a million iterations per second this takes $4.6\times10^5$ years. Dividing the work does not help much: with $p$ machines, each searching $N/p$ keys, the time falls only by $\sqrt p$. Doubling the length of the key restores the original security against this method.
 

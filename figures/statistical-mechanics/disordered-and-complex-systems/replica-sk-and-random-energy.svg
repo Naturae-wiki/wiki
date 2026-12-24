@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 320" width="660" height="320" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<path d="M56 26V262H316" fill="none" stroke="#2b2724"/>
+<path d="M56.0 262v4" stroke="#2b2724"/>
+<text x="56.0" y="279.0" fill="#2b2724" text-anchor="middle">0.0</text>
+<path d="M99.3 262v4" stroke="#2b2724"/>
+<text x="99.3" y="279.0" fill="#2b2724" text-anchor="middle">0.2</text>
+<path d="M142.7 262v4" stroke="#2b2724"/>
+<text x="142.7" y="279.0" fill="#2b2724" text-anchor="middle">0.4</text>
+<path d="M186.0 262v4" stroke="#2b2724"/>
+<text x="186.0" y="279.0" fill="#2b2724" text-anchor="middle">0.6</text>
+<path d="M229.3 262v4" stroke="#2b2724"/>
+<text x="229.3" y="279.0" fill="#2b2724" text-anchor="middle">0.8</text>
+<path d="M272.7 262v4" stroke="#2b2724"/>
+<text x="272.7" y="279.0" fill="#2b2724" text-anchor="middle">1.0</text>
+<path d="M316.0 262v4" stroke="#2b2724"/>
+<text x="316.0" y="279.0" fill="#2b2724" text-anchor="middle">1.2</text>
+<path d="M56 262.0h-4" stroke="#2b2724"/>
+<text x="49.0" y="266.0" fill="#2b2724" text-anchor="end">−0.2</text>
+<path d="M56 222.7h-4" stroke="#2b2724"/>
+<text x="49.0" y="226.7" fill="#2b2724" text-anchor="end">0.0</text>
+<path d="M56 183.3h-4" stroke="#2b2724"/>
+<text x="49.0" y="187.3" fill="#2b2724" text-anchor="end">0.2</text>
+<path d="M56 144.0h-4" stroke="#2b2724"/>
+<text x="49.0" y="148.0" fill="#2b2724" text-anchor="end">0.4</text>
+<path d="M56 104.7h-4" stroke="#2b2724"/>
+<text x="49.0" y="108.7" fill="#2b2724" text-anchor="end">0.6</text>
+<path d="M56 65.3h-4" stroke="#2b2724"/>
+<text x="49.0" y="69.3" fill="#2b2724" text-anchor="end">0.8</text>
+<path d="M56 26.0h-4" stroke="#2b2724"/>
+<text x="49.0" y="30.0" fill="#2b2724" text-anchor="end">1.0</text>
+<text x="186.0" y="14.0" fill="#2b2724" text-anchor="middle">SK model, replica symmetric</text>
+<text x="186.0" y="302.0" fill="#2b2724" text-anchor="middle">temperature, units of J/k</text>
+<text transform="translate(13 144) rotate(-90)" text-anchor="middle">q, or entropy / k per spin</text>
+<polyline points="56.0,222.7 316.0,222.7" fill="none" stroke="#2b2724" stroke-width="1" stroke-dasharray="1 4"/>
+<polyline points="60.3,29.2 64.7,32.4 69.0,35.6 73.3,39.0 77.7,42.3 82.0,45.7 86.3,49.2 90.7,52.7 95.0,56.2 99.3,59.8 103.7,63.5 108.0,67.2 112.3,70.9 116.7,74.6 121.0,78.5 125.3,82.3 129.7,86.2 134.0,90.1 138.3,94.0 142.7,98.0 147.0,102.0 151.3,106.1 155.7,110.2 160.0,114.2 164.3,118.4 168.7,122.5 173.0,126.7 177.3,130.8 181.7,135.0 186.0,139.2 190.3,143.4 194.7,147.7 199.0,151.9 203.3,156.1 207.7,160.4 212.0,164.6 216.3,168.9 220.7,173.1 225.0,177.4 229.3,181.6 233.7,185.8 238.0,190.0 242.3,194.2 246.7,198.3 251.0,202.5 255.3,206.6 259.7,210.7 264.0,214.7 268.3,218.7 272.7,222.7 316.0,222.7" fill="none" stroke="#2F5D7C" stroke-width="2" stroke-dasharray="7 4"/>
+<polyline points="60.3,251.9 64.7,249.7 69.0,247.6 73.3,245.3 77.7,243.1 82.0,240.8 86.3,238.5 90.7,236.2 95.0,233.8 99.3,231.4 103.7,229.0 108.0,226.6 112.3,224.1 116.7,221.6 121.0,219.1 125.3,216.6 129.7,214.1 134.0,211.6 138.3,209.0 142.7,206.5 147.0,203.9 151.3,201.4 155.7,198.8 160.0,196.2 164.3,193.7 168.7,191.1 173.0,188.6 177.3,186.1 181.7,183.5 186.0,181.0 190.3,178.5 194.7,176.1 199.0,173.6 203.3,171.1 207.7,168.7 212.0,166.3 216.3,163.9 220.7,161.6 225.0,159.2 229.3,156.9 233.7,154.6 238.0,152.4 242.3,150.2 246.7,148.0 251.0,145.8 255.3,143.7 259.7,141.6 264.0,139.5 268.3,137.5 272.7,135.5 316.0,120.5" fill="none" stroke="#8C3B2E" stroke-width="2"/>
+<text x="147.0" y="65.3" fill="#2F5D7C" text-anchor="start">order parameter q</text>
+<text x="255.3" y="163.7" fill="#8C3B2E" text-anchor="start">entropy</text>
+<text x="121.0" y="246.3" fill="#8C3B2E" text-anchor="start">negative: impossible</text>
+<path d="M400 26V262H646" fill="none" stroke="#2b2724"/>
+<path d="M400.0 262v4" stroke="#2b2724"/>
+<text x="400.0" y="279.0" fill="#2b2724" text-anchor="middle">0.0</text>
+<path d="M441.0 262v4" stroke="#2b2724"/>
+<text x="441.0" y="279.0" fill="#2b2724" text-anchor="middle">0.2</text>
+<path d="M482.0 262v4" stroke="#2b2724"/>
+<text x="482.0" y="279.0" fill="#2b2724" text-anchor="middle">0.4</text>
+<path d="M523.0 262v4" stroke="#2b2724"/>
+<text x="523.0" y="279.0" fill="#2b2724" text-anchor="middle">0.6</text>
+<path d="M564.0 262v4" stroke="#2b2724"/>
+<text x="564.0" y="279.0" fill="#2b2724" text-anchor="middle">0.8</text>
+<path d="M605.0 262v4" stroke="#2b2724"/>
+<text x="605.0" y="279.0" fill="#2b2724" text-anchor="middle">1.0</text>
+<path d="M646.0 262v4" stroke="#2b2724"/>
+<text x="646.0" y="279.0" fill="#2b2724" text-anchor="middle">1.2</text>
+<path d="M400 232.5h-4" stroke="#2b2724"/>
+<text x="393.0" y="236.5" fill="#2b2724" text-anchor="end">−1.4</text>
+<path d="M400 173.5h-4" stroke="#2b2724"/>
+<text x="393.0" y="177.5" fill="#2b2724" text-anchor="end">−1.2</text>
+<path d="M400 114.5h-4" stroke="#2b2724"/>
+<text x="393.0" y="118.5" fill="#2b2724" text-anchor="end">−1.0</text>
+<path d="M400 55.5h-4" stroke="#2b2724"/>
+<text x="393.0" y="59.5" fill="#2b2724" text-anchor="end">−0.8</text>
+<text x="523.0" y="14.0" fill="#2b2724" text-anchor="middle">random energy model</text>
+<text x="523.0" y="302.0" fill="#2b2724" text-anchor="middle">temperature, units of J/k</text>
+<text transform="translate(357 144) rotate(-90)" text-anchor="middle">free energy per spin, units of J</text>
+<polyline points="438.3,252.1 441.9,222.5 445.4,198.0 448.9,177.5 452.4,160.2 455.9,145.6 459.5,133.1 463.0,122.4 466.5,113.2 470.0,105.3 473.5,98.5 477.1,92.6 480.6,87.5 484.1,83.2 487.6,79.5 491.1,76.3 494.7,73.6 498.2,71.4 501.7,69.6 505.2,68.1 508.7,67.0 512.2,66.2 515.8,65.6 519.3,65.2 522.8,65.1 526.3,65.2 529.8,65.5 533.4,65.9 536.9,66.5 540.4,67.2 543.9,68.1 547.4,69.1 551.0,70.2 554.5,71.5 558.0,72.8 561.5,74.2 565.0,75.7 568.6,77.3 572.1,79.0 575.6,80.8 579.1,82.6 582.6,84.5 586.2,86.4 589.7,88.4 593.2,90.5 596.7,92.6 600.2,94.7 603.8,96.9 607.3,99.2 610.8,101.5 614.3,103.8 617.8,106.2 621.4,108.6 624.9,111.0 628.4,113.5 631.9,116.0 635.4,118.6 639.0,121.1 642.5,123.7 646.0,126.3" fill="none" stroke="#2b2724" stroke-width="1.5" stroke-dasharray="6 4"/>
+<polyline points="402.1,65.1 523.1,65.1 527.4,65.2 531.6,65.6 535.8,66.3 540.1,67.1 544.3,68.2 548.5,69.4 552.8,70.8 557.0,72.4 561.3,74.1 565.5,75.9 569.7,77.9 574.0,79.9 578.2,82.1 582.4,84.3 586.7,86.7 590.9,89.1 595.2,91.6 599.4,94.2 603.6,96.9 607.9,99.6 612.1,102.3 616.3,105.2 620.6,108.1 624.8,111.0 629.1,114.0 633.3,117.0 637.5,120.1 641.8,123.2 646.0,126.3" fill="none" stroke="#8C3B2E" stroke-width="2"/>
+<path d="M523.1 65.1V262" stroke="#2b2724" stroke-dasharray="1 4"/>
+<rect x="417.0" y="42.2" width="7" height="7" fill="#2F5D7C"/>
+<rect x="437.5" y="43.0" width="7" height="7" fill="#2F5D7C"/>
+<rect x="458.0" y="44.5" width="7" height="7" fill="#2F5D7C"/>
+<rect x="478.5" y="46.9" width="7" height="7" fill="#2F5D7C"/>
+<rect x="499.0" y="50.4" width="7" height="7" fill="#2F5D7C"/>
+<rect x="519.5" y="55.3" width="7" height="7" fill="#2F5D7C"/>
+<rect x="540.0" y="62.1" width="7" height="7" fill="#2F5D7C"/>
+<rect x="560.5" y="70.9" width="7" height="7" fill="#2F5D7C"/>
+<rect x="581.0" y="81.6" width="7" height="7" fill="#2F5D7C"/>
+<rect x="601.5" y="94.1" width="7" height="7" fill="#2F5D7C"/>
+<rect x="622.0" y="107.9" width="7" height="7" fill="#2F5D7C"/>
+<rect x="642.5" y="122.8" width="7" height="7" fill="#2F5D7C"/>
+<text x="528.1" y="254.0" fill="#2b2724" text-anchor="start">critical temperature</text>
+<text x="459.4" y="149.9" fill="#2b2724" text-anchor="start">annealed</text>
+<text x="404.1" y="79.1" fill="#8C3B2E" text-anchor="start">quenched</text>
+<text x="477.9" y="36.3" fill="#2F5D7C" text-anchor="start">samples with N = 20</text>
+</svg>

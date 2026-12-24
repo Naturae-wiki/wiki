@@ -121,7 +121,7 @@ $$
 \left(\frac{\dd\sigma}{\dd\Omega}\right)_\text{exp}=\frac{2J_B+1}{2J_A+1}\,S\left(\frac{\dd\sigma}{\dd\Omega}\right)_\text{calc},
 $$
 
-where the calculated cross section assumes a pure orbit. For an empty orbit outside a closed shell, $S=1$ in the ideal case. In pick-up, the spectroscopic factors of all the levels reached by emptying one orbit add up to the number of nucleons that it contained. When the strength of an orbit is spread over many levels, the individual factors show how.
+where the calculated cross section assumes a pure orbit and is an average over the $2j+1$ orientations of the neutron's angular momentum. For an empty orbit outside a closed shell, $S=1$ in the ideal case. In pick-up, the spectroscopic factors of all the levels reached by emptying one orbit add up to the number of nucleons that it contained. When the strength of an orbit is spread over many levels, the individual factors show how.
 
 ## Checks
 

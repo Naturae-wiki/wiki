@@ -97,7 +97,7 @@ The canonical momentum of a particle of charge $-e$ is $\vec p=m_e\vec v_s-e\vec
 
 ## Worked example: lead
 
-Take lead with $\lambda=37\unit{nm}$ at low temperature, a textbook value, and an applied field of $80\unit{mT}$, about its critical field.
+Take lead with $\lambda=37\unit{nm}$ at low temperature, a textbook estimate of the London depth, and an applied field of $80\unit{mT}$, about its critical field.
 
 - **Depth.** The field falls to $1\%$ at $x=\lambda\ln100=170\unit{nm}$. In a sample one millimetre thick it occupies a negligible fraction of the volume.
 - **Current.** At the surface $J=B_0/(\mu_0\lambda)=0.080/(1.257\times10^{-6}\times3.7\times10^{-8})=1.7\times10^{12}\unit{A/m^2}$. The current per unit length is $B_0/\mu_0=6.4\times10^4\unit{A/m}$.
@@ -105,7 +105,7 @@ Take lead with $\lambda=37\unit{nm}$ at low temperature, a textbook value, and a
 - **Velocity.** With this $n_s$ the electrons at the surface move at $J/(n_se)=5.2\times10^2\unit{m/s}$, a tiny fraction of the speed of electrons in a metal.
 - **Thin film.** For a film $74\unit{nm}$ thick, $d=\lambda$. The field at its centre is $B_0/\cosh1=0.65B_0$, and $|M|$ is only $24\%$ of the value for a thick plate.
 
-The difference between $15$ and $37\unit{nm}$ shows the limits of the simple picture. Electrons in a crystal do not respond with the free mass $m_e$. Moreover, in pure lead the current at a point depends on the field over a neighbourhood wider than $\lambda$, which weakens the screening. In practice $\lambda$ is measured, and $n_s/m_e$ is treated as one parameter.
+The difference between $15$ and $37\unit{nm}$ shows the limits of the simple picture. Electrons in a crystal do not respond with the free mass $m_e$. Moreover, in pure lead the current at a point depends on the field over a neighbourhood wider than $\lambda$. This weakens the screening further, so the field enters somewhat deeper than the London depth and does not fall exactly exponentially. In practice $\lambda$ is found by fitting measurements, and the result depends on the purity of the sample and on the model used: experiments on lead films have given values above $50\unit{nm}$. The ratio $n_s/m_e$ is then treated as one parameter.
 
 ## Dependence on temperature
 

@@ -25,7 +25,7 @@ The superconducting state is described by a complex function $\psi(\vec r)$, the
 
 Three tendencies compete. Below the critical temperature the material lowers its energy by making $\psi$ nonzero. Changing $\psi$ over a short distance costs energy. Expelling or bending a magnetic field also costs energy. From this competition two lengths emerge. The **coherence length** $\xi$ is the shortest distance over which $\psi$ can change without a large cost. The **penetration depth** $\lambda$ is the distance over which the field dies away. Their ratio decides the behaviour in a strong field.
 
-![Order parameter, solid, and magnetic field, dashed, across a wall between a normal region at the critical field and a superconducting one, computed from the Ginzburg-Landau equations. Left: ratio of lengths 0.3; there is a zone where both are small, and the wall costs energy. Right: ratio 3; field and order parameter overlap, and the wall lowers the energy](../../../figures/condensed-matter-physics/superconductivity/normal-superconducting-wall.svg)
+![Order parameter, solid, and magnetic field, dashed, across a wall between a normal region at the critical field and a superconducting one, computed from the Ginzburg-Landau equations. Left: ratio of lengths 0.3; there is a zone where both are well below their full values, and the wall costs energy. Right: ratio 3; field and order parameter overlap, and the wall lowers the energy](../../../figures/condensed-matter-physics/superconductivity/normal-superconducting-wall.svg)
 
 ## Precise statement
 

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 320" width="680" height="320" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<polygon points="56.0,253.1 306.0,253.1 306.0,193.6 56.0,193.6" fill="#2F5D7C" fill-opacity=".28" stroke="#2F5D7C" stroke-width="1.6"/>
+<polygon points="56.0,253.1 306.0,104.4 306.0,44.9 56.0,193.6" fill="#8C3B2E" fill-opacity=".18" stroke="#8C3B2E" stroke-width="1.6" stroke-dasharray="6 3"/>
+<g fill="none" stroke="#2b2724">
+<path d="M56 30V268H306.0M56.0 268v4M106.0 268v4M156.0 268v4M206.0 268v4M256.0 268v4M306.0 268v4M56 223.4h-4M56 163.9h-4M56 104.4h-4M56 44.9h-4"/>
+<path d="M156.0 42V268" stroke-dasharray="2 4"/>
+<path d="M56.0 223.4L306.0 149.0" stroke-dasharray="8 3 2 3"/>
+<path d="M276.0 193.6V122.2m-3 6l3 -6l3 6M273.0 187.6l3 6l3 -6"/>
+<path d="M400 30V268H660.0M400.0 268v4M452.0 268v4M504.0 268v4M556.0 268v4M608.0 268v4M660.0 268v4M400 268.0h-4M400 234.0h-4M400 200.0h-4M400 166.0h-4M400 132.0h-4M400 98.0h-4M400 64.0h-4M400 30.0h-4"/>
+<path d="M504.0 268.0L660.0 64.0" stroke="#2F5D7C" stroke-width="2" stroke-dasharray="7 4"/>
+<polyline points="400.0,268.0 405.2,268.0 410.4,268.0 415.6,268.0 420.8,268.0 426.0,267.8 431.2,267.5 436.4,266.8 441.6,265.6 446.8,264.1 452.0,262.1 457.2,259.7 462.4,256.9 467.6,253.8 472.8,250.3 478.0,246.5 483.2,242.5 488.4,238.2 493.6,233.8 498.8,229.1 504.0,224.3 509.2,219.3 514.4,214.1 519.6,208.9 524.8,203.6 530.0,198.1 535.2,192.6 540.4,186.9 545.6,181.2 550.8,175.5 556.0,169.6 561.2,163.8 566.4,157.8 571.6,151.8 576.8,145.8 582.0,139.8 587.2,133.6 592.4,127.5 597.6,121.3 602.8,115.1 608.0,108.9 613.2,102.6 618.4,96.4 623.6,90.1 628.8,83.7 634.0,77.4 639.2,71.0 644.4,64.6 649.6,58.2 654.8,51.8 660.0,45.4" stroke="#8C3B2E" stroke-width="2"/>
+</g>
+<g text-anchor="middle">
+<text x="56.0" y="285">0</text>
+<text x="106.0" y="285">0.5</text>
+<text x="156.0" y="285">1</text>
+<text x="206.0" y="285">1.5</text>
+<text x="256.0" y="285">2</text>
+<text x="306.0" y="285">2.5</text>
+<text x="400.0" y="285">0</text>
+<text x="452.0" y="285">2</text>
+<text x="504.0" y="285">4</text>
+<text x="556.0" y="285">6</text>
+<text x="608.0" y="285">8</text>
+<text x="660.0" y="285">10</text>
+<text x="181.0" y="306">repulsion U / W</text>
+<text x="530.0" y="306">repulsion U / t</text>
+<text transform="translate(24 149) rotate(-90)">energy / W</text>
+<text transform="translate(372 149) rotate(-90)">gap / t</text>
+<text x="106.0" y="34">metal</text><text x="221.0" y="34">insulator</text>
+<text x="530.0" y="18">half-filled chain</text></g>
+<g text-anchor="end">
+<text x="49" y="227.4">0</text>
+<text x="49" y="167.9">1</text>
+<text x="49" y="108.4">2</text>
+<text x="49" y="48.9">3</text>
+<text x="393" y="272.0">0</text>
+<text x="393" y="238.0">1</text>
+<text x="393" y="204.0">2</text>
+<text x="393" y="170.0">3</text>
+<text x="393" y="136.0">4</text>
+<text x="393" y="102.0">5</text>
+<text x="393" y="68.0">6</text>
+<text x="393" y="34.0">7</text>
+</g>
+<text x="201.0" y="228.1" fill="#2F5D7C">removal</text>
+<text transform="translate(206.0 140.1) rotate(-31)" fill="#8C3B2E">addition</text>
+<text x="281.0" y="180.5">gap</text>
+<text x="576.8" y="189.8" fill="#2F5D7C">U − 4t</text>
+<text x="545.6" y="142.2" fill="#8C3B2E" text-anchor="end">exact</text>
+</svg>

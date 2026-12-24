@@ -90,7 +90,7 @@ $$
 \tilde\nu_P(J)=\tilde\nu_0-(\tilde B_1+\tilde B_0)J+(\tilde B_1-\tilde B_0)J^2,\qquad J\ge1 .
 $$
 
-Here $\tilde\nu_0$ is the **band origin**, the wavenumber of the pure vibrational jump. No line lies there, because $\Delta J=0$ (the *Q branch*) is forbidden. That is the gap in the figure. The heights of the lines follow the thermal populations of the levels $J$.
+Here $\tilde\nu_0$ is the **band origin**, the wavenumber of the pure vibrational jump. No line lies there, because $\Delta J=0$ (the *Q branch*) is forbidden. That is the gap in the figure. The heights of the lines follow mainly the thermal populations of the levels $J$.
 
 ## Worked example: hydrogen chloride
 
@@ -106,7 +106,7 @@ For $^1\mathrm H^{35}\mathrm{Cl}$ the measured constants are $\tilde\omega=2990.
 
 ## Checks
 
-**Isotopes.** Replacing hydrogen by deuterium leaves $U(r)$ and $k$ unchanged and multiplies $\omega$ by $\sqrt{\mu_\mathrm{HCl}/\mu_\mathrm{DCl}}=0.7172$. The prediction is $\tilde\omega=2145.1\unit{cm^{-1}}$, and the measured value is $2145.2\unit{cm^{-1}}$.
+**Isotopes.** Replacing hydrogen by deuterium leaves $U(r)$ and $k$ unchanged and multiplies $\omega$ by $\sqrt{\mu_\mathrm{HCl}/\mu_\mathrm{DCl}}=0.7172$. The prediction is $\tilde\omega=2145.1\unit{cm^{-1}}$, and the measured value is $2145.1\unit{cm^{-1}}$.
 
 **Well depth.** The Morse relation gives $D_e=\tilde\omega^2/(4\tilde\omega x_e)=42\,340\unit{cm^{-1}}=5.25\unit{eV}$. The measured depth is about $4.62\unit{eV}$, so the estimate is $14\%$ too high. The Morse curve is good near the minimum, but it does not have the correct shape near dissociation.
 

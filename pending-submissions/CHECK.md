@@ -24,3 +24,11 @@ note if your fixes make it wrong. WebFetch is a shared budget: if it is exhauste
 Finish with `python3 /home/user/work/precheck.py <ids>` and `python3 scripts/validate.py` clean.
 Final message, at most 20 lines: per page, the errors you found and fixed (say what was wrong), what you verified, and any
 remaining doubt a human reviewer should look at. "No errors found" is a valid result; do not invent findings.
+
+## Checking facts without the shared fetch budget
+curl from the shell reaches arXiv (`https://export.arxiv.org/abs/<id>`, `/pdf/<id>`, and the API `http://export.arxiv.org/api/query?search_query=...`,
+at most one request every 3 seconds) and GitHub raw files. The open textbook OpenStax Physics (CC BY 4.0) is in raw.githubusercontent.com/openstax/osbooks-physics.
+PyPI works (`pip install --target /home/user/work/scratch/pk ...`): scipy.constants has CODATA, `radioactivedecay` ICRP-107 decay data, `periodictable` and
+`mendeleev` masses and moments, `particle` the PDG particle table. Prefer these over memory for measured values. arXiv papers go in
+`references` only if their abstract page shows a CC BY, CC BY-SA or CC0 licence; otherwise name them in the submission note.
+A measured value you cannot confirm anywhere must be marked in the note as "from memory".

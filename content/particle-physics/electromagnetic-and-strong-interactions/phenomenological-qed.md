@@ -47,7 +47,7 @@ For unpolarized beams and massless particles the [cross sections](../overview/cr
 | $e^+e^-\to e^+e^-$ (Bhabha) | $\dfrac{s^2+u^2}{t^2}+\dfrac{2u^2}{st}+\dfrac{t^2+u^2}{s^2}$ |
 | $e^+e^-\to\gamma\gamma$ | $\dfrac ut+\dfrac tu$ |
 
-Particle 1 is the electron, and particle 3 is the outgoing negative lepton (or one of the photons). For scattering of a photon of energy $\omega$ on an electron of mass $m$ at rest, **Compton scattering**, the mass cannot be neglected, and the result is the **Klein-Nishina formula**
+Particle 1 is the incoming electron. Particle 3 is the $\mu^-$ in the first row, the outgoing electron in the second and third, and one of the photons in the last. For scattering of a photon of energy $\omega$ on an electron of mass $m$ at rest, **Compton scattering**, the mass cannot be neglected, and the result is the **Klein-Nishina formula**
 
 $$
 \frac{\dd\sigma}{\dd\Omega}=\frac{\alpha^2}{2m^2}\left(\frac{\omega'}{\omega}\right)^2\left[\frac{\omega'}{\omega}+\frac{\omega}{\omega'}-\sin^2\theta\right],
@@ -101,9 +101,9 @@ $$
 \omega'=\frac{\omega}{1+(\omega/m)(1-\cos\theta)} .
 $$
 
-The scattered photon always has less energy. The dynamics comes from two diagrams, in which the electron absorbs the first photon before or after emitting the second.
+Except at $\theta=0$, the scattered photon has less energy. The dynamics comes from two diagrams, in which the electron absorbs the first photon before or after emitting the second.
 
-![Left: angular distributions of three QED processes, in units of α²/s; Bhabha and electron-muon scattering rise steeply in the forward direction, muon-pair production is nearly flat. Right: Klein-Nishina cross section against photon angle for three energies; as the energy grows, backward scattering is suppressed](../../../figures/particle-physics/electromagnetic-and-strong-interactions/qed-angular-distributions.svg)
+![Left: angular distributions of three QED processes, in units of α²/s; Bhabha and electron-muon scattering rise steeply in the forward direction, muon-pair production varies only by a factor of two. Right: Klein-Nishina cross section against photon angle for three energies; as the energy grows, backward scattering is suppressed](../../../figures/particle-physics/electromagnetic-and-strong-interactions/qed-angular-distributions.svg)
 
 ## Worked examples
 

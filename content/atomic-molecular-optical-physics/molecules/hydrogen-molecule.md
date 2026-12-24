@@ -87,7 +87,7 @@ $$
 The singlet and triplet energies, measured from two separate atoms, are
 
 $$
-\frac{Q+A}{1+S^2}=\frac{-0.1705}{1.4706}=-0.1160=-3.16\unit{eV},\qquad \frac{Q-A}{1-S^2}=\frac{0.1372}{0.5294}=0.2591=+7.05\unit{eV}.
+\frac{Q+A}{1+S^2}=\frac{-0.1706}{1.4706}=-0.1160=-3.16\unit{eV},\qquad \frac{Q-A}{1-S^2}=\frac{0.1372}{0.5294}=0.2591=+7.05\unit{eV}.
 $$
 
 The classical part alone would give only $-0.45\unit{eV}$. Most of the bond comes from the exchange energy, and the same term with the opposite sign makes the triplet repulsive.
@@ -119,7 +119,7 @@ All the calculated depths are below the measured one, as the variational princip
 
 **The molecular orbital at large distance.** Half of its weight is then ionic. Two electrons in one unscaled $1s$ orbital repel each other with energy $\tfrac58E_\text h$, so the energy tends to $2E_{1s}+\tfrac5{16}E_\text h$, that is $8.50\unit{eV}$ too high. The dotted curve in the figure is on its way to this wrong limit.
 
-**Why there is no helium molecule of this kind.** Four electrons cannot all enter the bonding orbital, which holds two. The other two must occupy the antibonding orbital, whose rise in energy exceeds the gain.
+**Why there is no helium molecule of this kind.** Four electrons cannot all enter the bonding orbital, which holds two. The other two must occupy the antibonding orbital, whose rise in energy exceeds the gain. A third hydrogen atom meets a similar obstacle: its electron must have its spin parallel to one of the two already paired, and the exchange term between parallel spins is repulsive.
 
 ## Common mistakes
 

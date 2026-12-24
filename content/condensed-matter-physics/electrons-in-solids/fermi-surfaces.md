@@ -23,7 +23,7 @@ In the [free Fermi gas](free-fermi-gas.md) the occupied states at zero temperatu
 
 Imagine pouring electrons into the bands, two for each allowed wave vector, always into the lowest free state. When all the electrons are used, stop and mark the energy reached. The states of exactly that energy form a surface in the space of wave vectors, with occupied states on one side and empty states on the other.
 
-If the filling stops inside a gap, no state has that energy and there is no Fermi surface: the crystal is an insulator. If it stops inside one or more bands there is a surface, and the crystal is a metal. The surface may be a slightly deformed sphere, as in sodium. When it meets a boundary of the Brillouin zone it breaks up into separate sheets, some enclosing electrons and others enclosing empty states.
+If the filling stops inside a gap, no state has that energy and there is no Fermi surface: the crystal is an insulator. If it stops inside one or more bands there is a surface, and the crystal is a metal. The surface may be a slightly deformed sphere, as in sodium. When it meets a boundary of the Brillouin zone it is distorted, and it may break up into separate sheets, some enclosing electrons and others enclosing empty states.
 
 ![Square lattice with two electrons per cell. Left: for free electrons the filled circle crosses the boundary of the first Brillouin zone. Middle: with a weak potential the first band has a pocket of empty states around the corner M, hatched. Right: the second band has pockets of electrons around the midpoints X of the edges. The two kinds of pocket have equal total area](../../../figures/condensed-matter-physics/electrons-in-solids/square-lattice-fermi-surface.svg)
 

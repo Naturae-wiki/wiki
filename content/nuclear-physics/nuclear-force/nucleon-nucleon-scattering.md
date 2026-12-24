@@ -21,7 +21,7 @@ generated_by: claude-opus-5-6
 reviews: []
 ---
 
-The [deuteron](deuteron.md) is a single bound state, and it tests the nuclear force at one energy and for one arrangement of spins. To learn more, one sends nucleons against nucleons. Two protons, two neutrons, or a neutron and a proton can be studied at any energy and in any spin state. The remarkable result at low energy is how little of the force can be seen: two lengths for each spin state are enough to describe all the data.
+The [deuteron](deuteron.md) is a single bound state, and it tests the nuclear force at one energy and for one arrangement of spins. To learn more, one sends nucleons against nucleons. A beam of protons or neutrons on a proton target can be studied at any energy and with chosen spin directions. The remarkable result at low energy is how little of the force can be seen: two lengths for each spin state are enough to describe all the data.
 
 ## The idea in words
 
@@ -133,7 +133,7 @@ In the triplet well the wave has turned over inside the range and comes out fall
 
 The near miss is called a **virtual state**. Using the bound-state relation with $a_s$ and $r_{e,s}$ gives $\gamma=-0.040\unit{fm^{-1}}$. The negative sign means a growing exponential, not an acceptable bound state. Its energy scale is $\hbar^2\gamma^2/2\mu=0.066\unit{MeV}$, very small on the nuclear scale.
 
-A total cross section contains $a^2$ and cannot give the sign. Interference can. When very slow neutrons scatter from many protons in phase, the amplitudes of the spin states add, in the combination $\frac34a_t+\frac14a_s$. The sum $3\times5.42-23.74=-7.48\unit{fm}$ shows a strong cancellation, which is observed. With $a_s=+23.74\unit{fm}$ it would be $+40\unit{fm}$.
+A total cross section contains $a^2$ and cannot give the sign. Interference can. When very slow neutrons scatter from many protons in phase, the amplitudes of the spin states add, in the combination $\frac34a_t+\frac14a_s$. Four times this is $3\times5.42-23.74=-7.48\unit{fm}$, a strong cancellation, which is observed. With $a_s=+23.74\unit{fm}$ it would be $+40\unit{fm}$.
 
 ## Protons, neutrons and higher energies
 
@@ -144,7 +144,7 @@ At higher energies more partial waves enter, and polarization experiments are ne
 ## Checks
 
 - **Dimensions.** $k\cot\delta$, $1/a$ and $r_ek^2$ are all inverse lengths.
-- **Maximum cross section.** If $1/a\to0$, then $\sigma\to4\pi/k^2$ when $k r_e\ll1$, the largest value the S wave allows. The singlet is close to this limit.
+- **Maximum cross section.** If $1/a\to0$, then $\sigma\to4\pi/k^2$ when $k r_e\ll1$, the largest value the S wave allows. The singlet, with its large $|a|$, comes close: at $T=1\unit{MeV}$ it reaches $\sin^2\delta_s=78\%$ of it.
 - **Weak binding.** If $\gamma r_e\ll1$, then $a\approx1/\gamma$. For the deuteron this would give $4.32\unit{fm}$, 20% below $a_t$: the finite range is a visible correction.
 
 ## Common mistakes

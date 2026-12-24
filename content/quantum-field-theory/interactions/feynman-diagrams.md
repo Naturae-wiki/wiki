@@ -28,7 +28,7 @@ To compute the correlation function $\langle\Omega|T\,\phi(x_1)\cdots\phi(x_n)|\
 
 1. a factor $D_F(x - y)$ for every line joining $x$ and $y$;
 2. a factor $-i\lambda\int\dd^4z$ for every vertex $z$;
-3. a factor $1/S$, where the **symmetry factor** $S$ is the number of ways of exchanging lines and vertices that leave the diagram unchanged, with the external points held fixed.
+3. a factor $1/S$, where the **symmetry factor** $S$ is the number of ways of exchanging lines, the two ends of a line, or vertices that leave the diagram unchanged, with the external points held fixed.
 
 **In momentum space**, give each line a four-momentum. The factors are then:
 
@@ -36,6 +36,8 @@ To compute the correlation function $\langle\Omega|T\,\phi(x_1)\cdots\phi(x_n)|\
 2. $-i\lambda$ for every vertex, with four-momentum conserved there;
 3. $\displaystyle\int\frac{\dd^4k}{(2\pi)^4}$ for every momentum $k$ not fixed by conservation;
 4. $1/S$, as before.
+
+For a connected diagram this gives the Fourier transform of the correlation function, without the overall factor $(2\pi)^4\delta^4$ that expresses the conservation of the external momenta.
 
 A connected diagram with $I$ internal lines and $V$ vertices has $L = I - V + 1$ undetermined momenta: there are $I$ momenta and $V$ conservation conditions, but one of these only expresses the overall conservation of the external momenta. $L$ is the number of independent **loops**. Diagrams with $L = 0$ are called **tree** diagrams.
 

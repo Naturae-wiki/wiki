@@ -137,7 +137,7 @@ a Yukawa potential with $g=0.075$, less than a third of the critical value. The 
 
 ## Common mistakes and limits
 
-- **Treating $\lambda$ as a sharp edge.** The potential is not zero beyond $\lambda$; it has only been reduced by $1/e$ relative to $1/r$.
+- **Treating $\lambda$ as a sharp edge.** The potential is not zero beyond $\lambda$; it has only been reduced by a factor $e$ relative to $1/r$.
 - **Taking the Yukawa potential as the complete nuclear force.** One-pion exchange describes well only the outer part, beyond about $2\unit{fm}$. At intermediate distances the exchange of two pions matters, and below about $0.7\unit{fm}$ the force becomes repulsive.
 - **Picturing the exchanged pion as a ball in flight.** It is *virtual*: it does not satisfy $E^2=p^2c^2+m^2c^4$ and is never detected. Free pions appear only when a collision supplies at least their rest energy.
 - **Regarding pions as fundamental.** Nucleons and pions are made of quarks, and the nuclear force is a residue of the strong interaction between them. Pion exchange is the correct description at large distance because the pion is the lightest hadron.

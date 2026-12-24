@@ -103,7 +103,7 @@ An exchanged particle of mass $M$ contributes a factor $1/(q^2-M^2)$, where $q^2
 **Proton-proton elastic scattering.** A proton of total energy $E_1=10\unit{GeV}$ hits a proton at rest ($m=0.9383\unit{GeV}$), and the target recoils with kinetic energy $0.500\unit{GeV}$. Then
 
 $$
-s=2m^2+2mE_1=1.761+18.765=20.53\unit{GeV^2},\qquad\sqrt s=4.53\unit{GeV},
+s=2m^2+2mE_1=1.761+18.766=20.53\unit{GeV^2},\qquad\sqrt s=4.53\unit{GeV},
 $$
 
 $$
@@ -119,7 +119,7 @@ In the centre-of-mass frame $p^2=s/4-m^2=4.25\unit{GeV^2}$, so $p=2.06\unit{GeV}
 - **Dimensions.** Each variable is an energy squared. In $\dd\sigma/\dd t$ the factor $\pi/(pp')$ is an inverse energy squared, as needed to turn area per steradian into area per $\mathrm{GeV^2}$.
 - **Backward scattering.** For $\theta=180°$ and equal masses, $t=-4p^2=4m^2-s$, and the sum rule gives $u=0$. The proton example confirms that $t$ cannot go below $-17.0\unit{GeV^2}$.
 - **Threshold.** At $s=4m^2$ the momentum vanishes and $t=u=0$: the wedge closes to a point.
-- **Slow particles.** For elastic scattering at low speed, $-t$ is the square of the ordinary momentum transfer $|\vec p_1-\vec p_3|^2$, because the energies of particles 1 and 3 agree in the centre-of-mass frame.
+- **Slow particles.** In elastic scattering $-t=|\vec p_1-\vec p_3|^2$ exactly in the centre-of-mass frame, where particles 1 and 3 have the same energy. At low speed the momentum transfer is the same in every frame, so there $-t$ is simply the square of the ordinary momentum transfer.
 
 ## Common mistakes
 

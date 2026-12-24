@@ -90,7 +90,7 @@ This single ratio is the quickest test of the character of an even-even nucleus.
 
 ## Worked examples
 
-**Erbium-166, a rotor.** The measured energies of the $2^+$, $4^+$, $6^+$ and $8^+$ states are $80.6$, $265.0$, $545.5$ and $911.2\unit{keV}$. From the first, $\hbar^2/(2\mathcal I) = 80.6/6 = 13.43\unit{keV}$. The formula then predicts $268.6$, $564.0$ and $966.9\unit{keV}$ for the others. The errors are $1.4\%$, $3.4\%$ and $6.1\%$, always in the same direction: the nucleus stretches and its pairs weaken as it spins faster, and $\mathcal I$ increases.
+**Erbium-166, a rotor.** The measured energies of the $2^+$, $4^+$, $6^+$ and $8^+$ states are $80.6$, $265.0$, $545.5$ and $911.2\unit{keV}$. From the first, $\hbar^2/(2\mathcal I) = 80.6/6 = 13.43\unit{keV}$. The formula then predicts $268.7$, $564.2$ and $967.2\unit{keV}$ for the others. The errors are $1.4\%$, $3.4\%$ and $6.1\%$, always in the same direction: the nucleus stretches and its pairs weaken as it spins faster, and $\mathcal I$ increases.
 
 **What is rotating?** The value above corresponds to $\mathcal I = 37.2\,\hbar^2/\mathrm{MeV}$. Take a uniform spheroid with half-axes $c = 8.01\unit{fm}$ and $a = 6.00\unit{fm}$, the shape inferred from the quadrupole moment of its neighbour erbium-167. As a rigid body it has $\mathcal I_\text{rig} = \tfrac15M(a^2+c^2) = 79.5\,\hbar^2/\mathrm{MeV}$. If instead only a wave travels around the surface of a fluid without whirls, then
 
@@ -100,7 +100,7 @@ $$
 
 The measured value is $0.47\,\mathcal I_\text{rig}$, between the two. A nucleus is neither a solid nor a simple fluid. Pairing makes it behave partly like a superfluid.
 
-**Cadmium-114, nearly a vibrator.** The first $2^+$ state is at $558.5\unit{keV}$, and states $0^+$, $2^+$, $4^+$ follow at $1134.5$, $1209.7$ and $1283.7\unit{keV}$, that is $2.03$, $2.17$ and $2.30$ times higher. The pattern is right, the equality only approximate. Other levels not of this type lie close by.
+**Cadmium-114, nearly a vibrator.** The first $2^+$ state is at $558.5\unit{keV}$, and states $0^+$, $2^+$, $4^+$ follow at $1134.5$, $1209.7$ and $1283.7\unit{keV}$, that is $2.03$, $2.17$ and $2.30$ times higher. The pattern is right, the equality only approximate. Other levels not of this type lie close by, and measured rates of gamma transitions from the higher states do not all fit the picture, so how far cadmium-114 is a true vibrator is still debated.
 
 The drop formula for its frequency does less well. With the mass-formula coefficients, $E_{s0} = 430.2\unit{MeV}$ and $E_{c0} = 332.2\unit{MeV}$, so $C = 84.1\unit{MeV}$. With $R_0 = 1.2\times114^{1/3} = 5.82\unit{fm}$, $D = 11.0\,\hbar^2/\mathrm{MeV}$. Then $\hbar\omega = \sqrt{84.1/11.0} = 2.8\unit{MeV}$, five times the observed energy. The *kinds* of motion follow from the drop, but the stiffness and the inertia depend on the shells.
 
