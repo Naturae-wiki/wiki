@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" width="720" height="330" font-family="sans-serif">
+<path d="M 80 40 L 80 250 L 330 250" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<line x1="80" y1="250" x2="80" y2="255" stroke="#2b2724"/>
+<text x="80" y="269" fill="#2b2724" font-size="12" text-anchor="middle">1e-16</text>
+<line x1="142" y1="250" x2="142" y2="255" stroke="#2b2724"/>
+<text x="142" y="269" fill="#2b2724" font-size="12" text-anchor="middle">1e-12</text>
+<line x1="205" y1="250" x2="205" y2="255" stroke="#2b2724"/>
+<text x="205" y="269" fill="#2b2724" font-size="12" text-anchor="middle">1e-8</text>
+<line x1="268" y1="250" x2="268" y2="255" stroke="#2b2724"/>
+<text x="268" y="269" fill="#2b2724" font-size="12" text-anchor="middle">1e-4</text>
+<line x1="330" y1="250" x2="330" y2="255" stroke="#2b2724"/>
+<text x="330" y="269" fill="#2b2724" font-size="12" text-anchor="middle">1</text>
+<line x1="75" y1="250" x2="80" y2="250" stroke="#2b2724"/>
+<text x="71" y="254" fill="#2b2724" font-size="12" text-anchor="end">1e-16</text>
+<line x1="75" y1="198" x2="80" y2="198" stroke="#2b2724"/>
+<text x="71" y="202" fill="#2b2724" font-size="12" text-anchor="end">1e-12</text>
+<line x1="75" y1="145" x2="80" y2="145" stroke="#2b2724"/>
+<text x="71" y="149" fill="#2b2724" font-size="12" text-anchor="end">1e-8</text>
+<line x1="75" y1="92" x2="80" y2="92" stroke="#2b2724"/>
+<text x="71" y="96" fill="#2b2724" font-size="12" text-anchor="end">1e-4</text>
+<line x1="75" y1="40" x2="80" y2="40" stroke="#2b2724"/>
+<text x="71" y="44" fill="#2b2724" font-size="12" text-anchor="end">1</text>
+<text x="205" y="290" fill="#2b2724" font-size="13" text-anchor="middle">step h</text>
+<text x="34" y="145" fill="#2b2724" font-size="13" text-anchor="middle" transform="rotate(-90 34 145.0)">relative error</text>
+<text x="205" y="28" fill="#2b2724" font-size="13" text-anchor="middle">(a) forward difference of eˣ at x = 1</text>
+<path d="M 85 250 L 330 44" fill="none" stroke="#B07A2A" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M 85 39 L 330 245" fill="none" stroke="#5B7F3A" stroke-width="1.5" stroke-dasharray="2 3"/>
+<path d="M 330 42 L 326 46 L 322 50 L 318 53 L 314 57 L 310 60 L 307 64 L 303 67 L 299 70 L 295 73 L 291 77 L 287 80 L 283 83 L 279 87 L 275 90 L 271 93 L 268 96 L 264 100 L 260 103 L 256 106 L 252 110 L 248 113 L 244 116 L 240 119 L 236 123 L 232 126 L 228 129 L 225 133 L 221 136 L 217 139 L 213 141 L 209 142 L 205 153 L 201 144 L 197 141 L 193 137 L 189 133 L 185 136 L 182 127 L 178 124 L 174 122 L 170 118 L 166 120 L 162 106 L 158 105 L 154 100 L 150 99 L 146 92 L 142 90 L 139 87 L 135 89 L 131 84 L 127 90 L 123 82 L 119 73 L 115 78 L 111 72 L 107 65 L 103 63 L 100 66 L 96 51 L 92 50 L 88 59 L 84 41 L 80 40" fill="none" stroke="#8C3B2E" stroke-width="2"/>
+<path d="M330 42h0M326 46h0M322 50h0M318 53h0M314 57h0M310 60h0M307 64h0M303 67h0M299 70h0M295 73h0M291 77h0M287 80h0M283 83h0M279 87h0M275 90h0M271 93h0M268 96h0M264 100h0M260 103h0M256 106h0M252 110h0M248 113h0M244 116h0M240 119h0M236 123h0M232 126h0M228 129h0M225 133h0M221 136h0M217 139h0M213 141h0M209 142h0M205 153h0M201 144h0M197 141h0M193 137h0M189 133h0M185 136h0M182 127h0M178 124h0M174 122h0M170 118h0M166 120h0M162 106h0M158 105h0M154 100h0M150 99h0M146 92h0M142 90h0M139 87h0M135 89h0M131 84h0M127 90h0M123 82h0M119 73h0M115 78h0M111 72h0M107 65h0M103 63h0M100 66h0M96 51h0M92 50h0M88 59h0M84 41h0M80 40h0" stroke="#8C3B2E" stroke-width="4.4" stroke-linecap="round"/>
+<text x="264" y="140" fill="#B07A2A" font-size="12" text-anchor="start">truncation ≈ h/2</text>
+<text x="86" y="150" fill="#5B7F3A" font-size="12" text-anchor="start">rounding ≈ ε/h</text>
+<text x="205" y="187" fill="#8C3B2E" font-size="12" text-anchor="middle">smallest: 2e-09 at h = 1e-08</text>
+<path d="M 450 40 L 450 250 L 690 250" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<line x1="450" y1="250" x2="450" y2="255" stroke="#2b2724"/>
+<text x="450" y="269" fill="#2b2724" font-size="12" text-anchor="middle">1e-10</text>
+<line x1="530" y1="250" x2="530" y2="255" stroke="#2b2724"/>
+<text x="530" y="269" fill="#2b2724" font-size="12" text-anchor="middle">1e-7</text>
+<line x1="610" y1="250" x2="610" y2="255" stroke="#2b2724"/>
+<text x="610" y="269" fill="#2b2724" font-size="12" text-anchor="middle">1e-4</text>
+<line x1="690" y1="250" x2="690" y2="255" stroke="#2b2724"/>
+<text x="690" y="269" fill="#2b2724" font-size="12" text-anchor="middle">1e-1</text>
+<line x1="445" y1="250" x2="450" y2="250" stroke="#2b2724"/>
+<text x="441" y="254" fill="#2b2724" font-size="12" text-anchor="end">0</text>
+<line x1="445" y1="198" x2="450" y2="198" stroke="#2b2724"/>
+<text x="441" y="202" fill="#2b2724" font-size="12" text-anchor="end">0.25</text>
+<line x1="445" y1="145" x2="450" y2="145" stroke="#2b2724"/>
+<text x="441" y="149" fill="#2b2724" font-size="12" text-anchor="end">0.5</text>
+<line x1="445" y1="92" x2="450" y2="92" stroke="#2b2724"/>
+<text x="441" y="96" fill="#2b2724" font-size="12" text-anchor="end">0.75</text>
+<line x1="445" y1="40" x2="450" y2="40" stroke="#2b2724"/>
+<text x="441" y="44" fill="#2b2724" font-size="12" text-anchor="end">1</text>
+<text x="570" y="290" fill="#2b2724" font-size="13" text-anchor="middle">x</text>
+<text x="404" y="145" fill="#2b2724" font-size="13" text-anchor="middle" transform="rotate(-90 404 145.0)">computed value</text>
+<text x="570" y="28" fill="#2b2724" font-size="13" text-anchor="middle">(b) (1 − cos x)/x² near x = 0</text>
+<path d="M 690 145 L 663 145 L 637 145 L 610 145 L 583 145 L 557 145 L 530 145 L 503 145 L 477 145 L 450 145 L 450 145" fill="none" stroke="#2F5D7C" stroke-width="2.5"/>
+<path d="M 690 145 L 687 145 L 683 145 L 680 145 L 677 145 L 673 145 L 670 145 L 667 145 L 663 145 L 660 145 L 657 145 L 653 145 L 650 145 L 647 145 L 643 145 L 640 145 L 637 145 L 633 145 L 630 145 L 627 145 L 623 145 L 620 145 L 617 145 L 613 145 L 610 145 L 607 145 L 603 145 L 600 145 L 597 145 L 593 145 L 590 145 L 587 145 L 583 145 L 580 145 L 577 145 L 573 145 L 570 145 L 567 145 L 563 145 L 560 145 L 557 145 L 553 145 L 550 145 L 547 145 L 543 145 L 540 145 L 537 145 L 533 145 L 530 145 L 527 146 L 523 147 L 520 145 L 517 133 L 513 126 L 510 176 L 507 119 L 503 250 L 500 250 L 497 250 L 493 250 L 490 250 L 487 250 L 483 250 L 480 250 L 477 250 L 473 250 L 470 250 L 467 250 L 463 250 L 460 250 L 457 250 L 453 250 L 450 250" fill="none" stroke="#8C3B2E" stroke-width="1" stroke-dasharray="3 2"/>
+<path d="M690 145h0M687 145h0M683 145h0M680 145h0M677 145h0M673 145h0M670 145h0M667 145h0M663 145h0M660 145h0M657 145h0M653 145h0M650 145h0M647 145h0M643 145h0M640 145h0M637 145h0M633 145h0M630 145h0M627 145h0M623 145h0M620 145h0M617 145h0M613 145h0M610 145h0M607 145h0M603 145h0M600 145h0M597 145h0M593 145h0M590 145h0M587 145h0M583 145h0M580 145h0M577 145h0M573 145h0M570 145h0M567 145h0M563 145h0M560 145h0M557 145h0M553 145h0M550 145h0M547 145h0M543 145h0M540 145h0M537 145h0M533 145h0M530 145h0M527 146h0M523 147h0M520 145h0M517 133h0M513 126h0M510 176h0M507 119h0M503 250h0M500 250h0M497 250h0M493 250h0M490 250h0M487 250h0M483 250h0M480 250h0M477 250h0M473 250h0M470 250h0M467 250h0M463 250h0M460 250h0M457 250h0M453 250h0M450 250h0" stroke="#8C3B2E" stroke-width="4.8" stroke-linecap="round"/>
+<text x="682" y="132" fill="#2F5D7C" font-size="12" text-anchor="end">2 sin²(x/2)/x²</text>
+<text x="461" y="233" fill="#8C3B2E" font-size="12" text-anchor="start">naive: 0</text>
+<text x="525" y="92" fill="#8C3B2E" font-size="12" text-anchor="start">naive: digits lost</text>
+</svg>
