@@ -5,44 +5,123 @@ summary: Antisymmetric covariant tensor fields integrated over submanifolds, wit
 prerequisites: [geometry/differential-geometry/vector-fields-on-manifolds, algebra/linear-algebra/dual-spaces]
 tags: [differential-forms, exterior-derivative, stokes-theorem]
 aliases: [forme differenziali]
+references:
+  - title: "Differential form"
+    author: "Wikipedia contributors"
+    url: "https://en.wikipedia.org/wiki/Differential_form"
+    license: "CC-BY-SA-4.0"
+    note: "k-forms integrated over oriented k-manifolds; exterior derivative with d squared = 0; the general Stokes theorem."
 status: ai-draft
 generated_by: claude-sonnet-5-5
 reviews: []
 ---
+What can be integrated along a curve? Not a function: the answer would depend on how fast the curve is travelled. The integrand must take each small step of the curve and turn it into a number, so that a step twice as long counts double. For a surface it must do the same with small parallelograms, and change sign when the surface is turned over. **Differential forms** are these machines. A $1$-form eats one vector, a $2$-form eats two, and none of them needs a notion of length or angle. That is why they suit a general [manifold](manifolds.md), and why the laws of electromagnetism and mechanics look simplest when written with them.
 
-Differential forms are the objects that can be integrated over curves, surfaces and volumes of a manifold without any need for a metric. A $p$-form is a field that takes $p$ [vectors](vector-fields-on-manifolds.md) at a point and returns a number, linearly and antisymmetrically in the vectors. Electromagnetism, thermodynamics and Hamiltonian mechanics are naturally written in this language.
+## One-forms: counting lines crossed
 
-## Forms and the wedge product
-
-A $1$-form $\omega=\omega_\mu\,\dd x^\mu$ is an element of the [dual space](../../algebra/linear-algebra/dual-spaces.md) of the tangent space: $\omega(V)=\omega_\mu V^\mu$. The basis $\dd x^\mu$ is dual to $\partial_\mu$, and the components $\omega_\mu$ transform covariantly. The wedge product builds higher forms and is antisymmetric:
-
-$$
-\dd x^\mu\wedge\dd x^\nu=-\dd x^\nu\wedge\dd x^\mu .
-$$
-
-A $p$-form has components $\omega_{\mu_1\dots\mu_p}$ antisymmetric in all indices, and in $n$ dimensions $\binom np$ independent components. For $\alpha$ a $p$-form and $\beta$ a $q$-form, $\alpha\wedge\beta=(-1)^{pq}\beta\wedge\alpha$. The top degree $p=n$ has one component, and an $n$-form is what one integrates over the whole manifold: under a change of coordinates its component picks up the Jacobian, as a volume element does.
-
-## Exterior derivative
-
-The exterior derivative $\dd$ maps $p$-forms to $(p+1)$-forms. On $\omega=\omega_{\mu_1\dots\mu_p}\dd x^{\mu_1}\wedge\dots\wedge\dd x^{\mu_p}$,
+At each point of a manifold with coordinates $x^\mu$, a **$1$-form** $\omega$ takes a [tangent vector](vector-fields-on-manifolds.md) $V=V^\mu\partial_\mu$ and returns a number, linearly. It is an element of the [dual space](../../algebra/linear-algebra/dual-spaces.md) of the tangent space. The basic $1$-forms $\dd x^\mu$ read off components, $\dd x^\mu(V)=V^\mu$, so
 
 $$
-\dd\omega=\partial_\nu\omega_{\mu_1\dots\mu_p}\,\dd x^\nu\wedge\dd x^{\mu_1}\wedge\dots\wedge\dd x^{\mu_p},
-\qquad \dd^2=0 .
+\omega=\omega_\mu\,\dd x^\mu,\qquad \omega(V)=\omega_\mu V^\mu .
 $$
 
-The property $\dd^2=0$ follows because $\partial_\mu\partial_\nu$ is symmetric while $\dd x^\mu\wedge\dd x^\nu$ is antisymmetric. A form with $\dd\omega=0$ is closed; one with $\omega=\dd\eta$ is exact. Every exact form is closed, and on a region without holes the converse also holds (the Poincare lemma). In $\mathbb R^3$, $\dd$ acting on $0$-, $1$- and $2$-forms reproduces the gradient, curl and divergence, and $\dd^2=0$ expresses $\nabla\times\nabla f=0$ and $\nabla\cdot(\nabla\times\vec A)=0$.
+The differential of a function, $\dd f=\partial_\mu f\,\dd x^\mu$, is the first example: $\dd f(V)=V^\mu\partial_\mu f$ is the rate of change of $f$ along $V$.
 
-## Stokes' theorem and a worked example
+There is a good picture. Draw the lines on which a function takes whole-number values. Then $\dd f(V)$ counts the lines that the arrow $V$ crosses, with a sign for the direction. In panel (a) of the figure $\alpha=\dd x+2\,\dd y$ is the differential of $x+2y$, and the arrow $(3,1)$ crosses $3+2\cdot1=5$ lines. Stretching the plane distorts arrows and lines together, and the count stays the same.
 
-For a region $D$ of dimension $p+1$ with boundary $\partial D$, and $\omega$ a $p$-form,
+This makes the line integral natural. Along a curve $x^\mu(t)$ with tangent $\dot x^\mu$,
+
+$$
+\int_\gamma\omega=\int\omega_\mu\,\frac{\dd x^\mu}{\dd t}\,\dd t .
+$$
+
+Travel twice as fast, and $\dot x^\mu$ doubles while $\dd t$ halves. The result depends on the curve and its direction, not on the speed, which is what the introduction asked for. The units follow the same logic. If $\omega_\mu$ is a force in newtons and $x^\mu$ a length in metres, the integral is a work in joules.
+
+![(a) A 1-form as a family of lines: $\alpha=\mathrm dx+2\,\mathrm dy$ applied to $V=(3,1)$ gives $5$, the number of level lines of $x+2y$ (dashed) that the arrow crosses. (b) The 2-form $\mathrm dx\wedge\mathrm dy$ applied to $V$ and $W=(1,2)$ gives the signed area of their parallelogram, positive when the turn from $V$ to $W$ is counterclockwise.](../../../figures/geometry/differential-geometry/forms-as-counters.svg)
+
+## The wedge product and signed areas
+
+Two $1$-forms combine into a **$2$-form** by the **wedge product**
+
+$$
+(\alpha\wedge\beta)(V,W)=\alpha(V)\,\beta(W)-\alpha(W)\,\beta(V).
+$$
+
+Exchanging $V$ and $W$ changes the sign, and so does exchanging $\alpha$ and $\beta$. In particular $\dd x\wedge\dd x=0$. In the plane, $(\dd x\wedge\dd y)(V,W)=V^xW^y-W^xV^y$ is the signed area of the parallelogram built on $V$ and $W$. For $V=(3,1)$ and $W=(1,2)$ it is $3\cdot2-1\cdot1=5$, as in panel (b).
+
+The antisymmetry carries the Jacobian of a change of variables automatically. In polar coordinates $\dd x=\cos\varphi\,\dd r-r\sin\varphi\,\dd\varphi$ and $\dd y=\sin\varphi\,\dd r+r\cos\varphi\,\dd\varphi$. Multiplying out, with $\dd r\wedge\dd r=\dd\varphi\wedge\dd\varphi=0$,
+
+$$
+\dd x\wedge\dd y=r\cos^2\varphi\,\dd r\wedge\dd\varphi-r\sin^2\varphi\,\dd\varphi\wedge\dd r=r\,\dd r\wedge\dd\varphi .
+$$
+
+A general **$p$-form** takes $p$ vectors and changes sign when any two are exchanged:
+
+$$
+\omega=\frac1{p!}\,\omega_{\mu_1\dots\mu_p}\,\dd x^{\mu_1}\wedge\dots\wedge\dd x^{\mu_p},
+$$
+
+with components antisymmetric in all indices. The factor $1/p!$ compensates for counting each set of indices $p!$ times in the sum. In $n$ dimensions there are $\binom np$ independent components, so none survive for $p>n$. For a $p$-form $\alpha$ and a $q$-form $\beta$, $\alpha\wedge\beta=(-1)^{pq}\,\beta\wedge\alpha$.
+
+## The exterior derivative
+
+The **exterior derivative** $\dd$ turns a $p$-form into a $(p+1)$-form by differentiating its components and wedging:
+
+$$
+\dd\omega=\frac1{p!}\,\partial_\nu\omega_{\mu_1\dots\mu_p}\,\dd x^\nu\wedge\dd x^{\mu_1}\wedge\dots\wedge\dd x^{\mu_p}.
+$$
+
+For a $1$-form in the plane, $\omega=P\,\dd x+Q\,\dd y$, this gives $\dd\omega=(\partial_xQ-\partial_yP)\,\dd x\wedge\dd y$, the two-dimensional curl.
+
+Applying $\dd$ twice always gives zero. The result contains $\partial_\lambda\partial_\nu\omega_{\dots}\,\dd x^\lambda\wedge\dd x^\nu$. The derivatives are symmetric under $\lambda\leftrightarrow\nu$ and the wedge is antisymmetric, so the terms cancel in pairs: $\dd^2=0$.
+
+In $\mathbb R^3$ with Cartesian coordinates the familiar operators are one operator acting on different degrees:
+
+| Degree | Form | Its $\dd$ contains |
+|---|---|---|
+| $0$ | $f$ | the [gradient](../vector-and-tensor-calculus/gradient.md) of $f$ |
+| $1$ | $A_x\dd x+A_y\dd y+A_z\dd z$ | the [curl](../vector-and-tensor-calculus/curl.md) of $\vec A$ |
+| $2$ | $B_x\dd y\wedge\dd z+B_y\dd z\wedge\dd x+B_z\dd x\wedge\dd y$ | the [divergence](../vector-and-tensor-calculus/divergence.md) of $\vec B$ |
+
+Then $\dd^2=0$ contains both $\nabla\times\nabla f=0$ and $\nabla\cdot(\nabla\times\vec A)=0$.
+
+## Stokes' theorem, with a worked example
+
+Let $D$ be a compact oriented region of dimension $p+1$ with boundary $\partial D$, oriented to match, and let $\omega$ be a smooth $p$-form on $D$. Then
 
 $$
 \int_D\dd\omega=\int_{\partial D}\omega .
 $$
 
-This single statement contains the fundamental theorem of calculus, Green's, Gauss's and Kelvin-Stokes' theorems. **Example:** let $\omega=x\,\dd y-y\,\dd x$ on $\mathbb R^2$. Then $\dd\omega=\dd x\wedge\dd y-\dd y\wedge\dd x=2\,\dd x\wedge\dd y$. On the unit disc $D$, $\int_D\dd\omega=2\times\text{area}=2\pi$. On the boundary circle $x=\cos t$, $y=\sin t$, $\dd x=-\sin t\,\dd t$, $\dd y=\cos t\,\dd t$, so $\omega=(\cos^2t+\sin^2t)\dd t=\dd t$ and $\oint\omega=\int_0^{2\pi}\dd t=2\pi$. Both sides agree.
+For $p=0$ on an interval this is the fundamental theorem of calculus. It also contains [Green's theorem](../vector-and-tensor-calculus/greens-theorem.md), the [divergence theorem](../vector-and-tensor-calculus/divergence-theorem.md) and the classical [Stokes theorem](../vector-and-tensor-calculus/stokes-theorem.md).
 
-## Use in physics
+**Example.** Take $\omega=x\,\dd y-y\,\dd x$ and let $D$ be the inside of an ellipse with semi-axes $3\unit{m}$ and $2\unit{m}$. Then $\dd\omega=\dd x\wedge\dd y-\dd y\wedge\dd x=2\,\dd x\wedge\dd y$, and the left side is twice the area, $2\pi\cdot3\cdot2=37.70\unit{m^2}$. On the boundary, in metres, $x=3\cos t$ and $y=2\sin t$, so
 
-The electromagnetic potential is a $1$-form $A=A_\mu\dd x^\mu$ and the field strength is the $2$-form $F=\dd A$. Then $\dd F=0$ is automatically true and contains the homogeneous Maxwell equations (Gauss's law for magnetism and Faraday's law); the dynamics is $\dd{\star F}=\star J$ with the Hodge star defined by a metric. In Hamiltonian mechanics the symplectic form $\omega=\dd p\wedge\dd q$ is a closed $2$-form, and its integral over a surface of phase space is the same under time evolution (Poincare invariant). The gauge-field generalisation is in [fiber bundles and gauge connections](fiber-bundles-and-gauge-connections.md).
+$$
+\omega=3\cos t\cdot2\cos t\,\dd t+2\sin t\cdot3\sin t\,\dd t=6\,\dd t,\qquad \oint\omega=\int_0^{2\pi}6\,\dd t=12\pi=37.70 .
+$$
+
+The two sides agree. This is how the area of a region can be measured by tracing only its outline.
+
+## Closed, exact, and holes
+
+A form with $\dd\omega=0$ is **closed**; one that can be written $\omega=\dd\eta$ is **exact**. Every exact form is closed, since $\dd^2=0$. On a region that can be contracted to a point the converse holds too (the *Poincaré lemma*).
+
+With a hole it can fail. On the plane without the origin let
+
+$$
+\eta=\frac{x\,\dd y-y\,\dd x}{x^2+y^2}.
+$$
+
+With $r^2=x^2+y^2$ its derivative has the coefficient $\partial_x(x/r^2)+\partial_y(y/r^2)=\frac2{r^2}-\frac{2(x^2+y^2)}{r^4}=0$, so $\eta$ is closed. Yet around the unit circle $\oint\eta=2\pi$. If $\eta$ were $\dd f$, the integral around a closed curve would be zero. Locally $\eta$ is $\dd\varphi$, but the angle $\varphi$ is not a single-valued function around the hole. Counting such forms is a way to count holes, taken up in [topology for physicists](topology-for-physicists.md).
+
+## Common mistakes
+
+- **Taking $\dd x\wedge\dd y$ for the $\dd x\,\dd y$ of a double integral.** The first has a sign, given by the orientation. A surface that cannot be oriented, like a Möbius strip, has no integral of $2$-forms in this sense.
+- **Identifying forms and vectors.** Turning $\omega_\mu$ into a vector takes a metric, and so does the *Hodge star*, which turns $p$-forms into $(n-p)$-forms.
+- **"Closed means exact."** Only when the region has no holes of the relevant kind.
+- **Differentiating other tensors with $\dd$.** The trick depends on antisymmetry. Other tensors need a [connection](connections-and-covariant-derivative.md).
+
+## Connections
+
+In electromagnetism the potential is a $1$-form $A$ and the field a $2$-form $F=\dd A$. Then $\dd F=0$ holds automatically, and it contains two of Maxwell's equations: $\nabla\cdot\vec B=0$ and Faraday's law. The other two involve the charges and the Hodge star, hence the metric. In mechanics the [symplectic form](../../mechanics/hamiltonian-mechanics/symplectic-structure.md) $\dd q\wedge\dd p$ is a closed $2$-form that the motion preserves. The [Lie derivative](lie-derivative.md) of a form has a compact expression through $\dd$, and [gauge connections](fiber-bundles-and-gauge-connections.md) are $1$-forms with matrix values.
