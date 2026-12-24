@@ -82,7 +82,7 @@ $$
 k_BT_\text{NI} = 0.2202\,u, \qquad S(T_\text{NI}) = 0.429 .
 $$
 
-At $T_\text{NI}$ the order parameter drops discontinuously from $0.43$ to zero, and a latent heat is released: the nematic–isotropic transition is first order in the [Ehrenfest classification](../../thermodynamics/thermodynamic-phase-transitions/ehrenfest-classification.md). The reason is a symmetry argument. Expanding $f$ in powers of $S$ produces a term in $S^3$, which is allowed because $S$ and $-S$ are different states (rods aligned versus rods lying in a plane). A cubic term always makes the minimum jump rather than grow continuously from zero.
+At $T_\text{NI}$ the order parameter drops discontinuously from $0.43$ to zero, and a latent heat is absorbed on heating: the nematic–isotropic transition is first order in the [Ehrenfest classification](../../thermodynamics/thermodynamic-phase-transitions/ehrenfest-classification.md). The reason is a symmetry argument. Expanding $f$ in powers of $S$ produces a term in $S^3$, which is allowed because $S$ and $-S$ are different states (rods aligned versus rods lying in a plane). A cubic term always makes the minimum jump rather than grow continuously from zero.
 
 ## Worked example: 5CB at room temperature
 
