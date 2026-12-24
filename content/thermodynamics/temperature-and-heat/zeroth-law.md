@@ -32,6 +32,10 @@ Transitivity means that thermal equilibrium sorts all bodies into classes: bodie
 
 This is what makes a thermometer possible: body C is the thermometer. If it reads the same value when in contact with A and with B, then A and B would not exchange energy if put in contact.
 
+The figure shows this use of the law. The thermometer C is left in contact first with A and then with B until nothing changes, and its column stands at the same level both times; the law then guarantees what the third panel shows, that A and B put in contact through a diathermal wall exchange no net heat.
+
+![The zeroth law with body C as a thermometer: C gives the same reading in equilibrium with A and with B, so A and B in contact exchange no net heat.](../../../figures/thermodynamics/temperature-and-heat/zeroth-law-thermometer.svg)
+
 ## What the law does not say
 
 The zeroth law only establishes that temperature exists and gives equality of temperatures a meaning. It does not say which body is "hotter", nor how to assign numbers. Order and scale come from [thermometry](thermometry.md), and an absolute scale from the [second law](../second-law/thermodynamic-temperature-scale.md).
