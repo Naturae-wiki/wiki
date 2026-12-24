@@ -1,0 +1,46 @@
+area: environmental-chemistry
+title: "Environmental chemistry"
+sections:
+  - id: environmental-chemistry/atmosphere-and-climate
+    title: "Chemistry of the atmosphere"
+    pages:
+      - id: environmental-chemistry/atmosphere-and-climate/stratospheric-ozone
+        title: "Stratospheric ozone"
+        summary: "The Chapman cycle that forms and removes ozone, catalytic destruction by halogen radicals, and the Antarctic ozone hole."
+        prerequisites: [physical-chemistry/chemical-kinetics/steady-state-approximation, physical-chemistry/photochemistry/photochemical-laws-and-quantum-yield]
+      - id: environmental-chemistry/atmosphere-and-climate/photochemical-smog
+        title: "Photochemical smog"
+        summary: "How nitrogen oxides, organic vapours and sunlight build up ozone and particles near the ground."
+        prerequisites: [environmental-chemistry/atmosphere-and-climate/stratospheric-ozone]
+      - id: environmental-chemistry/atmosphere-and-climate/acid-rain
+        title: "Acid rain"
+        summary: "The natural acidity of rain, its increase by sulfur and nitrogen oxides, the damage it causes and the effect of emission limits."
+        prerequisites: [general-chemistry/equilibrium-acids-and-bases/polyprotic-acids, inorganic-chemistry/main-group-elements/oxygen-group, inorganic-chemistry/main-group-elements/nitrogen-group]
+
+  - id: environmental-chemistry/water-and-carbon
+    title: "Water and the carbon cycle"
+    pages:
+      - id: environmental-chemistry/water-and-carbon/carbonate-system-and-ocean-acidification
+        title: "Carbonate system and ocean acidification"
+        summary: "Dissolved carbon dioxide, bicarbonate and carbonate in natural waters, alkalinity, and how rising atmospheric carbon dioxide lowers the pH of the sea."
+        prerequisites: [general-chemistry/equilibrium-acids-and-bases/polyprotic-acids, general-chemistry/equilibrium-acids-and-bases/solubility-equilibria, thermodynamics/open-and-chemical-systems/solutions]
+      - id: environmental-chemistry/water-and-carbon/water-hardness-and-treatment
+        title: "Water hardness and treatment"
+        summary: "Calcium and magnesium in natural water, softening by precipitation and ion exchange, and the main steps that make drinking water."
+        prerequisites: [general-chemistry/equilibrium-acids-and-bases/solubility-equilibria, inorganic-chemistry/main-group-elements/alkaline-earth-metals]
+      - id: environmental-chemistry/water-and-carbon/carbon-cycle
+        title: "Global carbon cycle"
+        summary: "The reservoirs of carbon in air, oceans, living things and rocks, the fluxes between them, their timescales and the human contribution."
+        prerequisites: [environmental-chemistry/water-and-carbon/carbonate-system-and-ocean-acidification]
+      - id: environmental-chemistry/water-and-carbon/nitrogen-and-phosphorus-cycles
+        title: "Nitrogen and phosphorus cycles"
+        summary: "Fixation, nitrification and denitrification, the slower cycle of phosphorus, and what fertilisers do to rivers and lakes."
+        prerequisites: [inorganic-chemistry/main-group-elements/nitrogen-group]
+
+  - id: environmental-chemistry/sustainable-chemistry
+    title: "Sustainable chemistry"
+    pages:
+      - id: environmental-chemistry/sustainable-chemistry/green-chemistry
+        title: "Green chemistry"
+        summary: "Principles for making chemicals with less waste and hazard, and measures such as atom economy and the E factor."
+        prerequisites: [general-chemistry/chemical-reactions/stoichiometry, physical-chemistry/chemical-kinetics/catalysis]

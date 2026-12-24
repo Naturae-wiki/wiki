@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 440" width="700" height="440" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2b2724"/></marker></defs>
+<text x="85" y="20" text-anchor="middle" font-weight="bold">Triggers</text>
+<rect x="10" y="32" width="150" height="46" rx="7" fill="#B07A2A" fill-opacity="0.13" stroke="#B07A2A" stroke-width="1.6"/>
+<text x="85" y="51" text-anchor="middle" font-weight="bold">Classical</text>
+<text x="85" y="67" text-anchor="middle" font-size="11">antibody on a surface</text>
+<rect x="10" y="92" width="150" height="46" rx="7" fill="#B07A2A" fill-opacity="0.13" stroke="#B07A2A" stroke-width="1.6"/>
+<text x="85" y="111" text-anchor="middle" font-weight="bold">Lectin</text>
+<text x="85" y="127" text-anchor="middle" font-size="11">microbial sugars</text>
+<rect x="10" y="152" width="150" height="46" rx="7" fill="#B07A2A" fill-opacity="0.13" stroke="#B07A2A" stroke-width="1.6"/>
+<text x="85" y="171" text-anchor="middle" font-weight="bold">Alternative</text>
+<text x="85" y="187" text-anchor="middle" font-size="11">always ticking over</text>
+<path d="M160 55H185V108H208" fill="none" stroke="#2b2724" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M160 115H208" fill="none" stroke="#2b2724" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M160 175H185V122H208" fill="none" stroke="#2b2724" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="210" y="92" width="130" height="46" rx="7" fill="#2b2724" fill-opacity="0.08" stroke="#2b2724" stroke-width="1.6"/>
+<text x="275" y="111" text-anchor="middle" font-weight="bold">C3 convertase</text>
+<text x="275" y="127" text-anchor="middle" font-size="11">surface enzyme</text>
+<path d="M340 115H403" fill="none" stroke="#2b2724" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="364" y="107" text-anchor="middle" font-size="11">cuts C3</text>
+<rect x="405" y="92" width="70" height="46" rx="7" fill="#2F5D7C" fill-opacity="0.13" stroke="#2F5D7C" stroke-width="1.6"/>
+<text x="440" y="111" text-anchor="middle" font-weight="bold">C3b</text>
+<text x="440" y="127" text-anchor="middle" font-size="11">sticks</text>
+<path d="M390 115V62H523" fill="none" stroke="#2b2724" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="525" y="40" width="165" height="44" rx="7" fill="#8C3B2E" fill-opacity="0.13" stroke="#8C3B2E" stroke-width="1.6"/>
+<text x="607" y="58" text-anchor="middle" font-weight="bold">C3a, C5a</text>
+<text x="607" y="74" text-anchor="middle" font-size="11">drift away: alarm</text>
+<path d="M430 138V170H275V140" fill="none" stroke="#5B7F3A" stroke-width="2" marker-end="url(#a)" stroke-dasharray="7 4"/>
+<text x="352" y="188" text-anchor="middle" fill="#5B7F3A" font-size="11">amplification loop: C3b</text>
+<text x="352" y="202" text-anchor="middle" fill="#5B7F3A" font-size="11">builds more C3 convertase</text>
+<path d="M458 138V218" fill="none" stroke="#2b2724" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="385" y="220" width="146" height="46" rx="7" fill="#2b2724" fill-opacity="0.08" stroke="#2b2724" stroke-width="1.6"/>
+<text x="458" y="239" text-anchor="middle" font-weight="bold">C5 convertase</text>
+<text x="458" y="255" text-anchor="middle" font-size="11">C3 convertase + C3b</text>
+<path d="M531 243H575V86" fill="none" stroke="#2b2724" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="583" y="170" font-size="11">cuts C5:</text>
+<text x="583" y="184" font-size="11">C5a leaves</text>
+<path d="M458 266V298" fill="none" stroke="#2b2724" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="385" y="300" width="146" height="46" rx="7" fill="#2F5D7C" fill-opacity="0.13" stroke="#2F5D7C" stroke-width="1.6"/>
+<text x="458" y="319" text-anchor="middle" font-weight="bold">C5b + C6, C7, C8</text>
+<text x="458" y="335" text-anchor="middle" font-size="11">then up to 18 C9</text>
+<text x="10" y="268" font-weight="bold">Three effects</text>
+<rect x="10" y="284" width="235" height="46" rx="7" fill="#2F5D7C" fill-opacity="0.13" stroke="#2F5D7C" stroke-width="1.6"/>
+<text x="127" y="303" text-anchor="middle" font-weight="bold">1 Opsonisation</text>
+<text x="127" y="319" text-anchor="middle" font-size="11">C3b marks microbe for phagocytes</text>
+<rect x="10" y="338" width="235" height="46" rx="7" fill="#8C3B2E" fill-opacity="0.13" stroke="#8C3B2E" stroke-width="1.6"/>
+<text x="127" y="357" text-anchor="middle" font-weight="bold">2 Inflammation</text>
+<text x="127" y="373" text-anchor="middle" font-size="11">C3a, C5a: vessels widen, cells come</text>
+<rect x="10" y="392" width="235" height="46" rx="7" fill="#5B7F3A" fill-opacity="0.13" stroke="#5B7F3A" stroke-width="1.6"/>
+<text x="127" y="411" text-anchor="middle" font-weight="bold">3 Lysis</text>
+<text x="127" y="427" text-anchor="middle" font-size="11">a pore punctures the membrane</text>
+<circle cx="300" cy="395" r="4" fill="white" stroke="#2b2724"/><path d="M300 399v9" stroke="#2b2724"/>
+<circle cx="300" cy="425" r="4" fill="white" stroke="#2b2724"/><path d="M300 421v-9" stroke="#2b2724"/>
+<circle cx="312" cy="395" r="4" fill="white" stroke="#2b2724"/><path d="M312 399v9" stroke="#2b2724"/>
+<circle cx="312" cy="425" r="4" fill="white" stroke="#2b2724"/><path d="M312 421v-9" stroke="#2b2724"/>
+<circle cx="324" cy="395" r="4" fill="white" stroke="#2b2724"/><path d="M324 399v9" stroke="#2b2724"/>
+<circle cx="324" cy="425" r="4" fill="white" stroke="#2b2724"/><path d="M324 421v-9" stroke="#2b2724"/>
+<circle cx="336" cy="395" r="4" fill="white" stroke="#2b2724"/><path d="M336 399v9" stroke="#2b2724"/>
+<circle cx="336" cy="425" r="4" fill="white" stroke="#2b2724"/><path d="M336 421v-9" stroke="#2b2724"/>
+<circle cx="348" cy="395" r="4" fill="white" stroke="#2b2724"/><path d="M348 399v9" stroke="#2b2724"/>
+<circle cx="348" cy="425" r="4" fill="white" stroke="#2b2724"/><path d="M348 421v-9" stroke="#2b2724"/>
+<circle cx="360" cy="395" r="4" fill="white" stroke="#2b2724"/><path d="M360 399v9" stroke="#2b2724"/>
+<circle cx="360" cy="425" r="4" fill="white" stroke="#2b2724"/><path d="M360 421v-9" stroke="#2b2724"/>
+<circle cx="372" cy="395" r="4" fill="white" stroke="#2b2724"/><path d="M372 399v9" stroke="#2b2724"/>
+<circle cx="372" cy="425" r="4" fill="white" stroke="#2b2724"/><path d="M372 421v-9" stroke="#2b2724"/>
+<circle cx="384" cy="395" r="4" fill="white" stroke="#2b2724"/><path d="M384 399v9" stroke="#2b2724"/>
+<circle cx="384" cy="425" r="4" fill="white" stroke="#2b2724"/><path d="M384 421v-9" stroke="#2b2724"/>
+<circle cx="396" cy="395" r="4" fill="white" stroke="#2b2724"/><path d="M396 399v9" stroke="#2b2724"/>
+<circle cx="396" cy="425" r="4" fill="white" stroke="#2b2724"/><path d="M396 421v-9" stroke="#2b2724"/>
+<circle cx="408" cy="395" r="4" fill="white" stroke="#2b2724"/><path d="M408 399v9" stroke="#2b2724"/>
+<circle cx="408" cy="425" r="4" fill="white" stroke="#2b2724"/><path d="M408 421v-9" stroke="#2b2724"/>
+<circle cx="420" cy="395" r="4" fill="white" stroke="#2b2724"/><path d="M420 399v9" stroke="#2b2724"/>
+<circle cx="420" cy="425" r="4" fill="white" stroke="#2b2724"/><path d="M420 421v-9" stroke="#2b2724"/>
+<circle cx="432" cy="395" r="4" fill="white" stroke="#2b2724"/><path d="M432 399v9" stroke="#2b2724"/>
+<circle cx="432" cy="425" r="4" fill="white" stroke="#2b2724"/><path d="M432 421v-9" stroke="#2b2724"/>
+<circle cx="492" cy="395" r="4" fill="white" stroke="#2b2724"/><path d="M492 399v9" stroke="#2b2724"/>
+<circle cx="492" cy="425" r="4" fill="white" stroke="#2b2724"/><path d="M492 421v-9" stroke="#2b2724"/>
+<circle cx="504" cy="395" r="4" fill="white" stroke="#2b2724"/><path d="M504 399v9" stroke="#2b2724"/>
+<circle cx="504" cy="425" r="4" fill="white" stroke="#2b2724"/><path d="M504 421v-9" stroke="#2b2724"/>
+<circle cx="516" cy="395" r="4" fill="white" stroke="#2b2724"/><path d="M516 399v9" stroke="#2b2724"/>
+<circle cx="516" cy="425" r="4" fill="white" stroke="#2b2724"/><path d="M516 421v-9" stroke="#2b2724"/>
+<circle cx="528" cy="395" r="4" fill="white" stroke="#2b2724"/><path d="M528 399v9" stroke="#2b2724"/>
+<circle cx="528" cy="425" r="4" fill="white" stroke="#2b2724"/><path d="M528 421v-9" stroke="#2b2724"/>
+<circle cx="540" cy="395" r="4" fill="white" stroke="#2b2724"/><path d="M540 399v9" stroke="#2b2724"/>
+<circle cx="540" cy="425" r="4" fill="white" stroke="#2b2724"/><path d="M540 421v-9" stroke="#2b2724"/>
+<circle cx="552" cy="395" r="4" fill="white" stroke="#2b2724"/><path d="M552 399v9" stroke="#2b2724"/>
+<circle cx="552" cy="425" r="4" fill="white" stroke="#2b2724"/><path d="M552 421v-9" stroke="#2b2724"/>
+<circle cx="564" cy="395" r="4" fill="white" stroke="#2b2724"/><path d="M564 399v9" stroke="#2b2724"/>
+<circle cx="564" cy="425" r="4" fill="white" stroke="#2b2724"/><path d="M564 421v-9" stroke="#2b2724"/>
+<circle cx="576" cy="395" r="4" fill="white" stroke="#2b2724"/><path d="M576 399v9" stroke="#2b2724"/>
+<circle cx="576" cy="425" r="4" fill="white" stroke="#2b2724"/><path d="M576 421v-9" stroke="#2b2724"/>
+<circle cx="588" cy="395" r="4" fill="white" stroke="#2b2724"/><path d="M588 399v9" stroke="#2b2724"/>
+<circle cx="588" cy="425" r="4" fill="white" stroke="#2b2724"/><path d="M588 421v-9" stroke="#2b2724"/>
+<circle cx="600" cy="395" r="4" fill="white" stroke="#2b2724"/><path d="M600 399v9" stroke="#2b2724"/>
+<circle cx="600" cy="425" r="4" fill="white" stroke="#2b2724"/><path d="M600 421v-9" stroke="#2b2724"/>
+<circle cx="612" cy="395" r="4" fill="white" stroke="#2b2724"/><path d="M612 399v9" stroke="#2b2724"/>
+<circle cx="612" cy="425" r="4" fill="white" stroke="#2b2724"/><path d="M612 421v-9" stroke="#2b2724"/>
+<circle cx="624" cy="395" r="4" fill="white" stroke="#2b2724"/><path d="M624 399v9" stroke="#2b2724"/>
+<circle cx="624" cy="425" r="4" fill="white" stroke="#2b2724"/><path d="M624 421v-9" stroke="#2b2724"/>
+<circle cx="636" cy="395" r="4" fill="white" stroke="#2b2724"/><path d="M636 399v9" stroke="#2b2724"/>
+<circle cx="636" cy="425" r="4" fill="white" stroke="#2b2724"/><path d="M636 421v-9" stroke="#2b2724"/>
+<circle cx="648" cy="395" r="4" fill="white" stroke="#2b2724"/><path d="M648 399v9" stroke="#2b2724"/>
+<circle cx="648" cy="425" r="4" fill="white" stroke="#2b2724"/><path d="M648 421v-9" stroke="#2b2724"/>
+<circle cx="660" cy="395" r="4" fill="white" stroke="#2b2724"/><path d="M660 399v9" stroke="#2b2724"/>
+<circle cx="660" cy="425" r="4" fill="white" stroke="#2b2724"/><path d="M660 421v-9" stroke="#2b2724"/>
+<circle cx="672" cy="395" r="4" fill="white" stroke="#2b2724"/><path d="M672 399v9" stroke="#2b2724"/>
+<circle cx="672" cy="425" r="4" fill="white" stroke="#2b2724"/><path d="M672 421v-9" stroke="#2b2724"/>
+<rect x="446" y="380" width="9" height="54" rx="3" fill="#2F5D7C"/>
+<rect x="472" y="380" width="9" height="54" rx="3" fill="#2F5D7C"/>
+<path d="M458 346V374" fill="none" stroke="#2b2724" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="490" y="366" >membrane attack complex:</text>
+<text x="490" y="382" >a pore about 10 nm wide</text>
+</svg>

@@ -4,6 +4,7 @@ title: "Pressure"
 summary: "The normal force per unit area exerted by a fluid, acting equally in all directions at a point."
 prerequisites: []
 tags: [fluid-statics, pressure, fluids, pascal, isotropy]
+aliases: [pressione]
 references:
   - title: "Pressure"
     author: "Wikipedia contributors"

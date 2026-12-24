@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 290" width="660" height="290" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="none">
+<polygon points="52.0,240.0 60.3,217.0 68.7,194.5 77.0,172.7 85.3,152.0 93.7,132.9 102.0,115.6 110.3,100.4 118.7,87.6 127.0,77.4 135.3,70.0 143.7,65.6 152.0,64.1 160.3,65.6 168.7,70.0 177.0,77.4 185.3,87.6 193.7,100.4 202.0,115.6 210.3,132.9 218.7,152.0 227.0,172.7 235.3,194.5 243.7,217.0 252.0,240.0" fill="#8C3B2E" fill-opacity="0.16"/><polyline points="52.0,240.0 60.3,217.0 68.7,194.5 77.0,172.7 85.3,152.0 93.7,132.9 102.0,115.6 110.3,100.4 118.7,87.6 127.0,77.4 135.3,70.0 143.7,65.6 152.0,64.1 160.3,65.6 168.7,70.0 177.0,77.4 185.3,87.6 193.7,100.4 202.0,115.6 210.3,132.9 218.7,152.0 227.0,172.7 235.3,194.5 243.7,217.0 252.0,240.0" stroke="#8C3B2E" stroke-width="2"/>
+<path d="M52 128.0H252.0V240" stroke="#2F5D7C" stroke-width="2" stroke-dasharray="6 4"/>
+<path d="M52 28V240H308M52.0 240v4M102.0 240v4M152.0 240v4M202.0 240v4M252.0 240v4M52 240.0h-4M52 197.1h-4M52 154.2h-4M52 111.2h-4M52 68.3h-4" stroke="#2b2724"/>
+<text x="52.0" y="257.0" fill="#2b2724" text-anchor="middle">0</text>
+<text x="102.0" y="257.0" fill="#2b2724" text-anchor="middle">0.25</text>
+<text x="152.0" y="257.0" fill="#2b2724" text-anchor="middle">0.5</text>
+<text x="202.0" y="257.0" fill="#2b2724" text-anchor="middle">0.75</text>
+<text x="252.0" y="257.0" fill="#2b2724" text-anchor="middle">1</text>
+<text x="45.0" y="244.0" fill="#2b2724" text-anchor="end">0</text>
+<text x="45.0" y="201.1" fill="#2b2724" text-anchor="end">5</text>
+<text x="45.0" y="158.2" fill="#2b2724" text-anchor="end">10</text>
+<text x="45.0" y="115.2" fill="#2b2724" text-anchor="end">15</text>
+<text x="45.0" y="72.3" fill="#2b2724" text-anchor="end">20</text>
+<text x="177.0" y="276.0" fill="#2b2724" text-anchor="middle">time (ms)</text>
+<text x="56.0" y="18.0" fill="#2b2724" text-anchor="start">Ball on bat: force (kN)</text>
+<text x="180.0" y="52.0" fill="#8C3B2E" text-anchor="start">peak 20.5 kN</text>
+<text x="257.0" y="126.0" fill="#2F5D7C" text-anchor="start">average</text>
+<text x="257.0" y="141.0" fill="#2F5D7C" text-anchor="start">13.05 kN</text>
+<text x="152.0" y="190.0" fill="#2b2724" text-anchor="middle">area = <tspan font-style="italic">J</tspan></text>
+<text x="152.0" y="206.0" fill="#2b2724" text-anchor="middle">13.05 N s</text>
+<polygon points="392.0,240.0 401.5,237.5 410.9,235.1 420.4,232.8 429.9,230.6 439.3,228.5 448.8,226.7 458.3,225.0 467.8,223.7 477.2,222.6 486.7,221.8 496.2,221.3 505.6,221.1 515.1,221.3 524.6,221.8 534.0,222.6 543.5,223.7 553.0,225.0 562.5,226.7 571.9,228.5 581.4,230.6 590.9,232.8 600.3,235.1 609.8,237.5 619.3,240.0" fill="#2F5D7C" fill-opacity="0.16"/><polyline points="392.0,240.0 401.5,237.5 410.9,235.1 420.4,232.8 429.9,230.6 439.3,228.5 448.8,226.7 458.3,225.0 467.8,223.7 477.2,222.6 486.7,221.8 496.2,221.3 505.6,221.1 515.1,221.3 524.6,221.8 534.0,222.6 543.5,223.7 553.0,225.0 562.5,226.7 571.9,228.5 581.4,230.6 590.9,232.8 600.3,235.1 609.8,237.5 619.3,240.0" stroke="#2F5D7C" stroke-width="2" stroke-dasharray="6 4"/>
+<polygon points="392.0,240.0 392.9,215.4 393.9,191.1 394.8,167.8 395.8,145.6 396.7,125.1 397.7,106.5 398.6,90.2 399.6,76.5 400.5,65.6 401.5,57.7 402.4,52.9 403.4,51.2 404.3,52.9 405.3,57.7 406.2,65.6 407.2,76.5 408.1,90.2 409.0,106.5 410.0,125.1 410.9,145.6 411.9,167.8 412.8,191.1 413.8,215.4 414.7,240.0" fill="#8C3B2E" fill-opacity="0.16"/><polyline points="392.0,240.0 392.9,215.4 393.9,191.1 394.8,167.8 395.8,145.6 396.7,125.1 397.7,106.5 398.6,90.2 399.6,76.5 400.5,65.6 401.5,57.7 402.4,52.9 403.4,51.2 404.3,52.9 405.3,57.7 406.2,65.6 407.2,76.5 408.1,90.2 409.0,106.5 410.0,125.1 410.9,145.6 411.9,167.8 412.8,191.1 413.8,215.4 414.7,240.0" stroke="#8C3B2E" stroke-width="2"/>
+<path d="M392 28V240H648M392.0 240v4M448.8 240v4M505.6 240v4M562.5 240v4M619.3 240v4M392 240.0h-4M392 171.3h-4M392 102.7h-4M392 34.0h-4" stroke="#2b2724"/>
+<text x="392.0" y="257.0" fill="#2b2724" text-anchor="middle">0</text>
+<text x="448.8" y="257.0" fill="#2b2724" text-anchor="middle">50</text>
+<text x="505.6" y="257.0" fill="#2b2724" text-anchor="middle">100</text>
+<text x="562.5" y="257.0" fill="#2b2724" text-anchor="middle">150</text>
+<text x="619.3" y="257.0" fill="#2b2724" text-anchor="middle">200</text>
+<text x="385.0" y="244.0" fill="#2b2724" text-anchor="end">0</text>
+<text x="385.0" y="175.3" fill="#2b2724" text-anchor="end">10</text>
+<text x="385.0" y="106.7" fill="#2b2724" text-anchor="end">20</text>
+<text x="385.0" y="38.0" fill="#2b2724" text-anchor="end">30</text>
+<text x="517.0" y="276.0" fill="#2b2724" text-anchor="middle">time (ms)</text>
+<text x="396.0" y="18.0" fill="#2b2724" text-anchor="start">Landing: net force (kN)</text>
+<text x="422.0" y="66.0" fill="#8C3B2E" text-anchor="start">stiff legs, 20 ms</text>
+<text x="422.0" y="82.0" fill="#8C3B2E" text-anchor="start">peak 27.5 kN, area 350 N s</text>
+<text x="462.0" y="188.0" fill="#2F5D7C" text-anchor="start">bent knees, 200 ms</text>
+<text x="462.0" y="204.0" fill="#2F5D7C" text-anchor="start">peak 2.75 kN, area 350 N s</text>
+</svg>

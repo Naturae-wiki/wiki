@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 308" width="660" height="308" font-family="DejaVu Sans, Verdana, sans-serif" fill="#2b2724">
+<path d="M52 173.2H305M115.2 262V40" stroke="#2b2724" stroke-width="1.0" fill="none"/>
+<path d="M52.0 249.5L58.3 238.0L64.6 227.6L71.0 218.2L77.3 209.7L83.6 202.0L89.9 195.0L96.3 188.7L102.6 183.0L108.9 177.9L115.2 173.2L121.6 169.0L127.9 165.2L134.2 161.7L140.6 158.6L146.9 155.7L153.2 153.2L159.5 150.8L165.9 148.8L172.2 146.9L178.5 145.1L184.8 143.6L191.2 142.2L197.5 140.9L203.8 139.7L210.1 138.7L216.5 137.8L222.8 136.9L229.1 136.1L235.4 135.4L241.8 134.8L248.1 134.2L254.4 133.7L260.7 133.3L267.0 132.8L273.4 132.4L279.7 132.1L286.0 131.8L292.4 131.5L298.7 131.2L305.0 131.0" stroke="#8C3B2E" stroke-width="2.4" fill="none"/>
+<path d="M52.0 217.6L305.0 40.0" stroke="#2F5D7C" stroke-width="2" fill="none" stroke-dasharray="7 4"/>
+<path d="M52.0 173.2v5" stroke="#2b2724" stroke-width="1.0" fill="none"/>
+<text x="52.0" y="191.2" text-anchor="middle" fill="#2b2724" font-size="12">−1</text>
+<path d="M178.5 173.2v5" stroke="#2b2724" stroke-width="1.0" fill="none"/>
+<text x="178.5" y="191.2" text-anchor="middle" fill="#2b2724" font-size="12">1</text>
+<path d="M241.8 173.2v5" stroke="#2b2724" stroke-width="1.0" fill="none"/>
+<text x="241.8" y="191.2" text-anchor="middle" fill="#2b2724" font-size="12">2</text>
+<path d="M305.0 173.2v5" stroke="#2b2724" stroke-width="1.0" fill="none"/>
+<text x="305.0" y="191.2" text-anchor="middle" fill="#2b2724" font-size="12">3</text>
+<path d="M115.2 262.0h-5" stroke="#2b2724" stroke-width="1.0" fill="none"/>
+<text x="107.2" y="266.0" text-anchor="end" fill="#2b2724" font-size="12">−2</text>
+<path d="M115.2 217.6h-5" stroke="#2b2724" stroke-width="1.0" fill="none"/>
+<text x="107.2" y="221.6" text-anchor="end" fill="#2b2724" font-size="12">−1</text>
+<path d="M115.2 128.8h-5" stroke="#2b2724" stroke-width="1.0" fill="none"/>
+<text x="107.2" y="132.8" text-anchor="end" fill="#2b2724" font-size="12">1</text>
+<path d="M115.2 84.4h-5" stroke="#2b2724" stroke-width="1.0" fill="none"/>
+<text x="107.2" y="88.4" text-anchor="end" fill="#2b2724" font-size="12">2</text>
+<path d="M115.2 40.0h-5" stroke="#2b2724" stroke-width="1.0" fill="none"/>
+<text x="107.2" y="44.0" text-anchor="end" fill="#2b2724" font-size="12">3</text>
+<text x="210.1" y="73.3" text-anchor="end" fill="#2F5D7C" font-size="12">linear law</text>
+<text x="305.0" y="119.9" text-anchor="end" fill="#8C3B2E" font-size="12">actual rate</text>
+<text x="213.3" y="206.5" text-anchor="middle" fill="#2b2724" font-size="12">affinity / RT</text>
+<text x="123.2" y="258.0" text-anchor="start" fill="#2b2724" font-size="12">net rate / forward rate</text>
+<text x="178.5" y="20.0" text-anchor="middle" fill="#2b2724" font-size="12">a reaction leaves the linear regime</text>
+<path d="M551.8 226.8L557.3 234.3L562.8 240.2L568.4 244.3L573.9 246.7L579.4 247.1L584.9 245.7L590.4 242.5L595.9 237.5L601.4 230.8L604.2 226.8Z" fill="#8C3B2E" fill-opacity="0.3"/>
+<path d="M392 40V262M392 225.0H640" stroke="#2b2724" stroke-width="1.0" fill="none"/>
+<path d="M392.0 151.0L398.9 151.0L405.8 151.0L412.7 151.0L419.6 151.0L426.4 151.0L433.3 151.0L440.2 151.0L447.1 151.0L454.0 151.0L460.9 151.0L467.8 151.0L474.7 151.0L481.6 151.0L488.4 151.0L495.3 151.0L502.2 151.0L509.1 151.0L516.0 151.0L522.9 151.0L529.8 151.0L536.7 151.0L543.6 151.0L550.4 151.0L557.3 151.0L564.2 151.0L571.1 151.0L578.0 151.0L584.9 151.0L591.8 151.0L598.7 151.0L605.6 151.0L612.4 151.0L619.3 151.0L626.2 151.0L633.1 151.0L640.0 151.0" stroke="#2b2724" stroke-width="1.6" fill="none" stroke-dasharray="2 4"/>
+<path d="M392.0 151.0L398.9 143.3L405.8 135.8L412.7 128.8L419.6 122.5L426.4 117.0L433.3 112.5L440.2 109.3L447.1 107.3L454.0 106.6L460.9 107.3L467.8 109.3L474.7 112.5L481.6 117.0L488.4 122.5L495.3 128.8L502.2 135.8L509.1 143.3L516.0 151.0L522.9 158.7L529.8 166.2L536.7 173.2L543.6 179.5L550.4 185.0L557.3 189.5L564.2 192.7L571.1 194.7L578.0 195.4L584.9 194.7L591.8 192.7L598.7 189.5L605.6 185.0L612.4 179.5L619.3 173.2L626.2 166.2L633.1 158.7L640.0 151.0" stroke="#2F5D7C" stroke-width="2.2" fill="none" stroke-dasharray="8 4"/>
+<path d="M392.0 151.0L398.9 134.3L405.8 118.1L412.7 102.9L419.6 89.2L426.4 77.3L433.3 67.7L440.2 60.6L447.1 56.3L454.0 54.8L460.9 56.3L467.8 60.6L474.7 67.7L481.6 77.3L488.4 89.2L495.3 102.9L502.2 118.1L509.1 134.3L516.0 151.0L522.9 167.7L529.8 183.9L536.7 199.1L543.6 212.8L550.4 224.7L557.3 234.3L564.2 241.4L571.1 245.7L578.0 247.2L584.9 245.7L591.8 241.4L598.7 234.3L605.6 224.7L612.4 212.8L619.3 199.1L626.2 183.9L633.1 167.7L640.0 151.0" stroke="#8C3B2E" stroke-width="2.4" fill="none"/>
+<path d="M454.0 225.0v5" stroke="#2b2724" stroke-width="1.0" fill="none"/>
+<path d="M516.0 225.0v5" stroke="#2b2724" stroke-width="1.0" fill="none"/>
+<path d="M578.0 225.0v5" stroke="#2b2724" stroke-width="1.0" fill="none"/>
+<path d="M640.0 225.0v5" stroke="#2b2724" stroke-width="1.0" fill="none"/>
+<text x="454.0" y="243.0" text-anchor="middle" fill="#2b2724" font-size="12">45°</text>
+<text x="516.0" y="243.0" text-anchor="middle" fill="#2b2724" font-size="12">90°</text>
+<text x="640.0" y="243.0" text-anchor="middle" fill="#2b2724" font-size="12">180°</text>
+<path d="M392 225.0h-5" stroke="#2b2724" stroke-width="1.0" fill="none"/>
+<text x="384.0" y="229.0" text-anchor="end" fill="#2b2724" font-size="12">0</text>
+<path d="M392 151.0h-5" stroke="#2b2724" stroke-width="1.0" fill="none"/>
+<text x="384.0" y="155.0" text-anchor="end" fill="#2b2724" font-size="12">1</text>
+<path d="M392 77.0h-5" stroke="#2b2724" stroke-width="1.0" fill="none"/>
+<text x="384.0" y="81.0" text-anchor="end" fill="#2b2724" font-size="12">2</text>
+<text x="454.0" y="45.8" text-anchor="middle" fill="#8C3B2E" font-size="12">r = 1.3, impossible</text>
+<text x="454.0" y="136.2" text-anchor="middle" fill="#2F5D7C" font-size="12">r = 0.6</text>
+<text x="578.0" y="144.0" text-anchor="middle" fill="#2b2724" font-size="12">r = 0</text>
+<text x="578.0" y="265.2" text-anchor="middle" fill="#8C3B2E" font-size="12">σ &lt; 0</text>
+<text x="516.0" y="294.0" text-anchor="middle" fill="#2b2724" font-size="12">direction of the pair of forces, θ</text>
+<text x="362.0" y="151.0" text-anchor="middle" fill="#2b2724" font-size="12" transform="rotate(-90 362.0 151.0)">entropy production σ</text>
+<text x="516.0" y="20.0" text-anchor="middle" fill="#2b2724" font-size="12">too strong a coupling breaks the second law</text>
+</svg>

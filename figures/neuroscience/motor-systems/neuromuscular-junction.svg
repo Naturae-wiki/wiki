@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" width="680" height="400" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724" stroke-linejoin="round" stroke-linecap="round">
+<defs><marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2b2724"/></marker></defs>
+<text x="200" y="18" text-anchor="middle" fill="#2b2724" font-weight="bold">One nerve terminal on a muscle fibre</text>
+<path d="M20 74H90Q120 44 200 44Q320 44 330 104Q332 142 296 142H120Q88 142 88 104H20" fill="none" stroke="#2F5D7C" stroke-width="3"/>
+<text x="24" y="64" text-anchor="start" fill="#2F5D7C">motor axon</text>
+<circle cx="144" cy="126" r="8" fill="#fff" stroke="#B07A2A" stroke-width="2"/>
+<circle cx="164" cy="126" r="8" fill="#fff" stroke="#B07A2A" stroke-width="2"/>
+<circle cx="154" cy="106" r="8" fill="#fff" stroke="#B07A2A" stroke-width="2"/>
+<circle cx="194" cy="126" r="8" fill="#fff" stroke="#B07A2A" stroke-width="2"/>
+<circle cx="214" cy="126" r="8" fill="#fff" stroke="#B07A2A" stroke-width="2"/>
+<circle cx="204" cy="106" r="8" fill="#fff" stroke="#B07A2A" stroke-width="2"/>
+<circle cx="244" cy="126" r="8" fill="#fff" stroke="#B07A2A" stroke-width="2"/>
+<circle cx="264" cy="126" r="8" fill="#fff" stroke="#B07A2A" stroke-width="2"/>
+<circle cx="254" cy="106" r="8" fill="#fff" stroke="#B07A2A" stroke-width="2"/>
+<circle cx="294" cy="126" r="8" fill="#fff" stroke="#B07A2A" stroke-width="2"/>
+<circle cx="304" cy="106" r="8" fill="#fff" stroke="#B07A2A" stroke-width="2"/>
+<text x="200" y="76" text-anchor="middle" fill="#B07A2A">vesicles of acetylcholine</text>
+<path d="M70 158H350" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="3 5"/>
+<path d="M20 174H122Q126 174 126 184V214Q130 224 134 214V184Q134 174 142 174H168Q176 174 176 184V214Q180 224 184 214V184Q184 174 192 174H218Q226 174 226 184V214Q230 224 234 214V184Q234 174 242 174H268Q276 174 276 184V214Q280 224 284 214V184Q284 174 292 174H318H364M372 174H390" fill="none" stroke="#2b2724" stroke-width="2.5"/>
+<path d="M144 174H166" stroke="#5B7F3A" stroke-width="7" stroke-linecap="butt"/>
+<path d="M194 174H216" stroke="#5B7F3A" stroke-width="7" stroke-linecap="butt"/>
+<path d="M244 174H266" stroke="#5B7F3A" stroke-width="7" stroke-linecap="butt"/>
+<path d="M294 174H316" stroke="#5B7F3A" stroke-width="7" stroke-linecap="butt"/>
+<path d="M96 174H120" stroke="#5B7F3A" stroke-width="7" stroke-linecap="butt"/>
+<path d="M125 206V214M135 206V214" stroke="#2F5D7C" stroke-width="5" stroke-linecap="butt"/>
+<path d="M175 206V214M185 206V214" stroke="#2F5D7C" stroke-width="5" stroke-linecap="butt"/>
+<path d="M225 206V214M235 206V214" stroke="#2F5D7C" stroke-width="5" stroke-linecap="butt"/>
+<path d="M275 206V214M285 206V214" stroke="#2F5D7C" stroke-width="5" stroke-linecap="butt"/>
+<path d="M364 174V262M372 174V262" stroke="#2b2724" stroke-width="2"/>
+<rect x="334" y="220" width="26" height="40" rx="8" fill="none" stroke="#B07A2A" stroke-width="2"/>
+<rect x="376" y="220" width="26" height="40" rx="8" fill="none" stroke="#B07A2A" stroke-width="2"/>
+<text x="20" y="162" text-anchor="start" fill="#2b2724">cleft</text>
+<text x="20" y="290" text-anchor="start" fill="#8C3B2E">acetylcholinesterase in the cleft (red dashes)</text>
+<text x="20" y="307" text-anchor="start" fill="#5B7F3A">receptors on the crests (green bars)</text>
+<text x="20" y="324" text-anchor="start" fill="#2F5D7C">sodium channels in the depths (blue bars)</text>
+<text x="20" y="341" text-anchor="start" fill="#2b2724">transverse tubule (black) between two sacs of</text>
+<text x="20" y="358" text-anchor="start" fill="#2b2724">sarcoplasmic reticulum (ochre)</text>
+<text x="24" y="250" text-anchor="start" fill="#2b2724">muscle fibre</text>
+<path d="M300 236H326" fill="none" stroke="#2b2724" stroke-width="2" marker-end="url(#k)"/>
+<text x="294" y="240" text-anchor="end" fill="#2b2724">impulse spreads</text>
+<text x="550" y="18" text-anchor="middle" fill="#2b2724" font-weight="bold">Released and needed</text>
+<text x="550" y="36" text-anchor="middle" fill="#2b2724">quanta per impulse</text>
+<path d="M440 70V290H675" fill="none" stroke="#2b2724"/>
+<path d="M435 290H440" stroke="#2b2724"/>
+<text x="431" y="294" text-anchor="end" fill="#2b2724" font-size="11">0</text>
+<path d="M435 226H440" stroke="#2b2724"/>
+<text x="431" y="230" text-anchor="end" fill="#2b2724" font-size="11">10</text>
+<path d="M435 162H440" stroke="#2b2724"/>
+<text x="431" y="166" text-anchor="end" fill="#2b2724" font-size="11">20</text>
+<path d="M435 98H440" stroke="#2b2724"/>
+<text x="431" y="102" text-anchor="end" fill="#2b2724" font-size="11">30</text>
+<rect x="454" y="130" width="24" height="160" fill="#B07A2A"/>
+<rect x="482" y="210" width="24" height="80" fill="none" stroke="#2b2724" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="480" y="308" text-anchor="middle" fill="#2b2724" font-size="11">healthy</text>
+<text x="480" y="322" text-anchor="middle" fill="#2b2724" font-size="11"></text>
+<text x="480" y="344" text-anchor="middle" fill="#8C3B2E" font-weight="bold">0.3 %</text>
+<rect x="530" y="130" width="24" height="160" fill="#B07A2A"/>
+<rect x="558" y="130" width="24" height="160" fill="none" stroke="#2b2724" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="556" y="308" text-anchor="middle" fill="#2b2724" font-size="11">half the</text>
+<text x="556" y="322" text-anchor="middle" fill="#2b2724" font-size="11">receptors</text>
+<text x="556" y="344" text-anchor="middle" fill="#8C3B2E" font-weight="bold">47 %</text>
+<rect x="606" y="178" width="24" height="112" fill="#B07A2A"/>
+<rect x="634" y="130" width="24" height="160" fill="none" stroke="#2b2724" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="632" y="308" text-anchor="middle" fill="#2b2724" font-size="11">same, after</text>
+<text x="632" y="322" text-anchor="middle" fill="#2b2724" font-size="11">repeated use</text>
+<text x="632" y="344" text-anchor="middle" fill="#8C3B2E" font-weight="bold">95 %</text>
+<text x="550" y="364" text-anchor="middle" fill="#8C3B2E">computed share of impulses that fail</text>
+<rect x="450" y="52" width="12" height="12" fill="#B07A2A"/><rect x="545" y="52" width="12" height="12" fill="none" stroke="#2b2724" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="467" y="62" text-anchor="start" fill="#2b2724">released</text>
+<text x="562" y="62" text-anchor="start" fill="#2b2724">needed</text>
+</svg>

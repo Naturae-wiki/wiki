@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 340" width="680" height="340" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<text x="14" y="22" text-anchor="start" fill="#2b2724" font-weight="bold">10 000 people, prevalence 1 %</text>
+<rect x="118" y="38" width="100" height="28" rx="4" fill="none" stroke="#2b2724" stroke-width="2"/>
+<text x="168" y="55" text-anchor="middle" fill="#2b2724" font-weight="bold">10000</text>
+<path d="M150 66L88 98M186 66L248 98" fill="none" stroke="#2b2724" stroke-width="1"/>
+<rect x="34" y="100" width="108" height="42" rx="4" fill="none" stroke="#8C3B2E" stroke-width="2"/>
+<text x="88" y="117" text-anchor="middle" fill="#2b2724" font-weight="bold">100</text>
+<text x="88" y="132" text-anchor="middle" fill="#8C3B2E">condition</text>
+<rect x="194" y="100" width="108" height="42" rx="4" fill="none" stroke="#2F5D7C" stroke-width="2" stroke-dasharray="6 3"/>
+<text x="248" y="117" text-anchor="middle" fill="#2b2724" font-weight="bold">9900</text>
+<text x="248" y="132" text-anchor="middle" fill="#2F5D7C">no condition</text>
+<path d="M70 142L44 178M106 142L126 178M230 142L208 178M266 142L290 178" fill="none" stroke="#2b2724" stroke-width="1"/>
+<rect x="8" y="180" width="72" height="42" rx="4" fill="none" stroke="#8C3B2E" stroke-width="2"/>
+<text x="44" y="197" text-anchor="middle" fill="#2b2724" font-weight="bold">90</text>
+<text x="44" y="212" text-anchor="middle" fill="#8C3B2E">test +</text>
+<rect x="90" y="180" width="72" height="42" rx="4" fill="none" stroke="#8C3B2E" stroke-width="2"/>
+<text x="126" y="197" text-anchor="middle" fill="#2b2724" font-weight="bold">10</text>
+<text x="126" y="212" text-anchor="middle" fill="#8C3B2E">test −</text>
+<rect x="172" y="180" width="72" height="42" rx="4" fill="none" stroke="#2F5D7C" stroke-width="2" stroke-dasharray="6 3"/>
+<text x="208" y="197" text-anchor="middle" fill="#2b2724" font-weight="bold">495</text>
+<text x="208" y="212" text-anchor="middle" fill="#2F5D7C">test +</text>
+<rect x="254" y="180" width="72" height="42" rx="4" fill="none" stroke="#2F5D7C" stroke-width="2" stroke-dasharray="6 3"/>
+<text x="290" y="197" text-anchor="middle" fill="#2b2724" font-weight="bold">9405</text>
+<text x="290" y="212" text-anchor="middle" fill="#2F5D7C">test −</text>
+<text x="14" y="256" text-anchor="start" fill="#2b2724">All positives: 90 + 495 = 585</text>
+<text x="14" y="274" text-anchor="start" fill="#2b2724" font-weight="bold">PPV = 90 / 585 = 0.154</text>
+<text x="14" y="300" text-anchor="start" fill="#2b2724">All negatives: 9405 + 10 = 9415</text>
+<text x="14" y="318" text-anchor="start" fill="#2b2724" font-weight="bold">NPV = 9405 / 9415 = 0.999</text>
+<text x="366" y="22" text-anchor="start" fill="#2b2724" font-weight="bold">Predictive value against prevalence</text>
+<path d="M400 50V280H660" fill="none" stroke="#2b2724" stroke-width="1"/>
+<path d="M400 280v4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="400" y="298" text-anchor="middle" fill="#2b2724">0.1 %</text>
+<path d="M487 280v4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="487" y="298" text-anchor="middle" fill="#2b2724">1 %</text>
+<path d="M573 280v4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="573" y="298" text-anchor="middle" fill="#2b2724">10 %</text>
+<path d="M660 280v4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="660" y="298" text-anchor="middle" fill="#2b2724">100 %</text>
+<path d="M396 280h4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="392" y="284" text-anchor="end" fill="#2b2724">0.0</text>
+<path d="M396 234h4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="392" y="238" text-anchor="end" fill="#2b2724">0.2</text>
+<path d="M396 188h4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="392" y="192" text-anchor="end" fill="#2b2724">0.4</text>
+<path d="M396 142h4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="392" y="146" text-anchor="end" fill="#2b2724">0.6</text>
+<path d="M396 96h4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="392" y="100" text-anchor="end" fill="#2b2724">0.8</text>
+<path d="M396 50h4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="392" y="54" text-anchor="end" fill="#2b2724">1.0</text>
+<text x="530" y="320" text-anchor="middle" fill="#2b2724">prevalence (logarithmic scale)</text>
+<path d="M400 276L404 275L409 275L413 274L417 274L422 273L426 272L430 271L435 270L439 269L443 268L448 266L452 265L456 263L461 261L465 259L469 256L474 254L478 251L482 248L487 245L491 241L495 237L500 233L504 228L508 223L513 218L517 213L521 207L526 201L530 195L534 188L539 182L543 175L547 168L552 161L556 154L560 147L565 140L569 133L573 127L578 120L582 114L586 108L591 102L595 97L599 92L604 87L608 83L612 79L617 75L621 71L625 68L630 65L634 62L638 60L643 57L647 55L651 53L656 52L657 51L658 51L659 50L660 50L660 50" fill="none" stroke="#8C3B2E" stroke-width="2"/>
+<path d="M400 50L404 50L409 50L413 50L417 50L422 50L426 50L430 50L435 50L439 50L443 50L448 50L452 50L456 50L461 50L465 50L469 50L474 50L478 50L482 50L487 50L491 50L495 50L500 50L504 50L508 50L513 50L517 51L521 51L526 51L530 51L534 51L539 51L543 51L547 51L552 51L556 52L560 52L565 52L569 52L573 53L578 53L582 53L586 54L591 54L595 55L599 56L604 57L608 58L612 59L617 61L621 63L625 65L630 68L634 72L638 77L643 85L647 97L651 116L656 157L657 184L658 215L659 243L660 260L660 280" fill="none" stroke="#2F5D7C" stroke-width="2" stroke-dasharray="7 4"/>
+<text x="415" y="66" text-anchor="start" fill="#2F5D7C">NPV</text>
+<text x="497" y="183" text-anchor="end" fill="#8C3B2E">PPV</text>
+<circle cx="487" cy="245" r="4" fill="#8C3B2E"/>
+<text x="496" y="253" text-anchor="start" fill="#2b2724">0.15</text>
+<circle cx="573" cy="127" r="4" fill="#8C3B2E"/>
+<text x="582" y="135" text-anchor="start" fill="#2b2724">0.67</text>
+<circle cx="599" cy="92" r="4" fill="#8C3B2E"/>
+<text x="608" y="100" text-anchor="start" fill="#2b2724">0.82</text>
+</svg>

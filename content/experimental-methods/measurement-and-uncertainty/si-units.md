@@ -4,6 +4,7 @@ title: "SI units"
 summary: "The International System of Units and the seven base units, defined by fixed physical constants."
 prerequisites: []
 tags: [measurement, units, si, metrology, physical-constants]
+aliases: [Sistema Internazionale di unità di misura, unità SI]
 references:
   - title: "International System of Units"
     author: "Wikipedia contributors"
@@ -128,4 +129,4 @@ The new definitions also pass a continuity check. The values of the seven consta
 
 ## Connections
 
-This page needs no prerequisites. *Dimensional analysis* builds on it by tracking the dimensions $[L]$, $[M]$, $[T]$ and so on that sit behind the units, and *significant figures* deals with how many digits of a measured value in these units are meaningful. The defining constants reappear across the wiki: the elementary charge on the page about *electric charge*, the Boltzmann constant in thermodynamics, and the speed of light throughout relativity.
+This page needs no prerequisites. *Dimensional analysis* builds on it by tracking the dimensions $[L]$, $[M]$, $[T]$ and so on that sit behind the units, and *significant figures* deals with how many digits of a measured value in these units are meaningful. The defining constants reappear across the wiki: the elementary charge on the page about [electric charge](../../electromagnetism/electrostatics-in-vacuum/electric-charge.md), the Boltzmann constant in thermodynamics, and the speed of light throughout relativity.

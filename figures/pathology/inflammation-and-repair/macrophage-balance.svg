@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 375" width="690" height="375" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724" stroke-linejoin="round">
+<rect x="70" y="50" width="81" height="270" fill="#B07A2A" fill-opacity="0.13"/>
+<path d="M70 50V320H458" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M65 320h5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="60" y="324" text-anchor="end">0</text>
+<path d="M65 258h5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="60" y="262" text-anchor="end">1</text>
+<path d="M65 196h5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="60" y="200" text-anchor="end">2</text>
+<path d="M65 134h5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="60" y="138" text-anchor="end">3</text>
+<path d="M65 72h5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="60" y="76" text-anchor="end">4</text>
+<path d="M70 320v5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="70" y="340" text-anchor="middle">0</text>
+<path d="M124 320v5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="124" y="340" text-anchor="middle">2</text>
+<path d="M178 320v5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="178" y="340" text-anchor="middle">4</text>
+<path d="M232 320v5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="232" y="340" text-anchor="middle">6</text>
+<path d="M286 320v5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="286" y="340" text-anchor="middle">8</text>
+<path d="M340 320v5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="340" y="340" text-anchor="middle">10</text>
+<path d="M394 320v5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="394" y="340" text-anchor="middle">12</text>
+<path d="M448 320v5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="448" y="340" text-anchor="middle">14</text>
+<text x="259" y="360" text-anchor="middle">days since the start</text>
+<text x="20" y="30">macrophages in the tissue (units of one day's influx)</text>
+<path d="M70 320L84 293L97 271L110 255L124 242L138 232L151 224L164 245L178 262L192 274L205 285L218 292L232 299L246 303L259 307L272 310L286 312L300 314L313 315L326 316L340 317L354 318L367 318L380 319L394 319L408 319L421 319L434 319L448 320" fill="none" stroke="#5B7F3A" stroke-width="2.8"/>
+<path d="M70 320L84 293L97 271L110 255L124 242L138 232L151 224L164 218L178 213L192 209L205 206L218 204L232 202L246 201L259 200L272 199L286 198L300 198L313 197L326 197L340 197L354 197L367 197L380 196L394 196L408 196L421 196L434 196L448 196" fill="none" stroke="#2F5D7C" stroke-width="2.8" stroke-dasharray="8 4"/>
+<path d="M70 320L84 291L97 265L110 242L124 222L138 205L151 189L164 175L178 163L192 153L205 143L218 135L232 127L246 121L259 115L272 110L286 106L300 102L313 98L326 95L340 92L354 90L367 88L380 86L394 84L408 83L421 82L434 80L448 79" fill="none" stroke="#8C3B2E" stroke-width="2.8" stroke-dasharray="2 4"/>
+<text x="110" y="68" text-anchor="middle" fill="#B07A2A">all three</text>
+<text x="110" y="83" text-anchor="middle" fill="#B07A2A">recruit</text>
+<text x="470" y="88" fill="#8C3B2E" font-weight="bold" font-size="13">Exit halved too</text>
+<text x="470" y="104" fill="#8C3B2E">dotted: tends to 4, still rising</text>
+<text x="470" y="186" fill="#2F5D7C" font-weight="bold" font-size="13">Cause persists</text>
+<text x="470" y="202" fill="#2F5D7C">dashed: levels off at 2</text>
+<text x="470" y="288" fill="#5B7F3A" font-weight="bold" font-size="13">Cause removed on day 3</text>
+<text x="470" y="304" fill="#5B7F3A">solid: peak 1.55, then halves</text>
+<text x="470" y="319" fill="#5B7F3A">every 1.4 days</text>
+</svg>

@@ -4,6 +4,7 @@ title: "Numerical solution of PDEs"
 summary: "Finite difference, finite element and spectral methods for partial differential equations."
 prerequisites: [numerical-analysis/differential-equations/numerical-integration-of-odes]
 tags: [computational-physics, numerical-methods, pdes, finite-differences, finite-elements, spectral-methods, method-of-lines]
+aliases: [soluzione numerica delle equazioni alle derivate parziali, risoluzione numerica delle EDP]
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []

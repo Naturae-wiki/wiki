@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 450" width="660" height="450" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724" stroke-linejoin="round">
+<path d="M22 40V190H212" fill="none" stroke="#2b2724"/>
+<text x="117.0" y="18.0" text-anchor="middle" font-weight="bold">saddle-node</text>
+<text x="117.0" y="34.0" text-anchor="middle"><tspan font-style="italic">x</tspan>′ = <tspan font-style="italic">μ</tspan> − <tspan font-style="italic">x</tspan>²</text>
+<text x="212.0" y="206.0" text-anchor="end"><tspan font-style="italic">μ</tspan></text>
+<text x="16.0" y="50.0" text-anchor="end"><tspan font-style="italic">x</tspan></text>
+<path d="M117.0 190v4" stroke="#2b2724"/>
+<text x="117.0" y="206.0" text-anchor="middle">0</text>
+<polyline points="117.0,115.0 117.2,112.3 117.7,109.6 118.5,106.8 119.6,104.1 121.1,101.4 122.9,98.7 125.1,96.0 127.6,93.3 130.4,90.5 133.5,87.8 137.0,85.1 140.8,82.4 144.9,79.7 149.3,77.0 154.1,74.2 159.2,71.5 164.7,68.8 170.4,66.1 176.5,63.4 183.0,60.7 189.7,57.9 196.8,55.2 204.2,52.5 212.0,49.8" fill="none" stroke="#2F5D7C" stroke-width="2.4"/>
+<polyline points="117.0,115.0 117.2,117.7 117.7,120.4 118.5,123.2 119.6,125.9 121.1,128.6 122.9,131.3 125.1,134.0 127.6,136.7 130.4,139.5 133.5,142.2 137.0,144.9 140.8,147.6 144.9,150.3 149.3,153.0 154.1,155.8 159.2,158.5 164.7,161.2 170.4,163.9 176.5,166.6 183.0,169.3 189.7,172.1 196.8,174.8 204.2,177.5 212.0,180.2" fill="none" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="6 4"/>
+<polyline points="69.5,79.1 69.5,150.9" fill="none" stroke="#2b2724" stroke-width="1"/>
+<path d="M69.5 154.4L66.7 147.4L72.3 147.4z" fill="#2b2724"/>
+<polyline points="174.0,108.5 174.0,82.4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<path d="M174.0 78.9L176.8 85.9L171.2 85.9z" fill="#2b2724"/>
+<polyline points="174.0,177.0 174.0,186.7" fill="none" stroke="#2b2724" stroke-width="1"/>
+<path d="M174.0 190.2L171.2 183.2L176.8 183.2z" fill="#2b2724"/>
+<polyline points="174.0,43.3 174.0,53.0" fill="none" stroke="#2b2724" stroke-width="1"/>
+<path d="M174.0 56.5L171.2 49.5L176.8 49.5z" fill="#2b2724"/>
+<path d="M238 40V190H428" fill="none" stroke="#2b2724"/>
+<text x="333.0" y="18.0" text-anchor="middle" font-weight="bold">transcritical</text>
+<text x="333.0" y="34.0" text-anchor="middle"><tspan font-style="italic">x</tspan>′ = <tspan font-style="italic">μ</tspan><tspan font-style="italic">x</tspan> − <tspan font-style="italic">x</tspan>²</text>
+<text x="428.0" y="206.0" text-anchor="end"><tspan font-style="italic">μ</tspan></text>
+<text x="232.0" y="50.0" text-anchor="end"><tspan font-style="italic">x</tspan></text>
+<path d="M333.0 190v4" stroke="#2b2724"/>
+<text x="333.0" y="206.0" text-anchor="middle">0</text>
+<polyline points="238.0,115.0 333.0,115.0" fill="none" stroke="#2F5D7C" stroke-width="2.4"/>
+<polyline points="333.0,115.0 428.0,115.0" fill="none" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="6 4"/>
+<polyline points="238.0,180.2 333.0,115.0" fill="none" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="6 4"/>
+<polyline points="333.0,115.0 428.0,49.8" fill="none" stroke="#2F5D7C" stroke-width="2.4"/>
+<polyline points="276.0,69.3 276.0,102.0" fill="none" stroke="#2b2724" stroke-width="1"/>
+<path d="M276.0 105.5L273.2 98.5L278.8 98.5z" fill="#2b2724"/>
+<polyline points="276.0,147.6 276.0,124.8" fill="none" stroke="#2b2724" stroke-width="1"/>
+<path d="M276.0 121.3L278.8 128.3L273.2 128.3z" fill="#2b2724"/>
+<polyline points="390.0,107.2 390.0,85.7" fill="none" stroke="#2b2724" stroke-width="1"/>
+<path d="M390.0 82.2L392.8 89.2L387.2 89.2z" fill="#2b2724"/>
+<polyline points="390.0,43.3 390.0,66.1" fill="none" stroke="#2b2724" stroke-width="1"/>
+<path d="M390.0 69.6L387.2 62.6L392.8 62.6z" fill="#2b2724"/>
+<path d="M454 40V190H644" fill="none" stroke="#2b2724"/>
+<text x="549.0" y="18.0" text-anchor="middle" font-weight="bold">supercritical pitchfork</text>
+<text x="549.0" y="34.0" text-anchor="middle"><tspan font-style="italic">x</tspan>′ = <tspan font-style="italic">μ</tspan><tspan font-style="italic">x</tspan> − <tspan font-style="italic">x</tspan>³</text>
+<text x="644.0" y="206.0" text-anchor="end"><tspan font-style="italic">μ</tspan></text>
+<text x="448.0" y="50.0" text-anchor="end"><tspan font-style="italic">x</tspan></text>
+<path d="M549.0 190v4" stroke="#2b2724"/>
+<text x="549.0" y="206.0" text-anchor="middle">0</text>
+<polyline points="454.0,115.0 549.0,115.0" fill="none" stroke="#2F5D7C" stroke-width="2.4"/>
+<polyline points="549.0,115.0 644.0,115.0" fill="none" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="6 4"/>
+<polyline points="549.0,115.0 549.2,112.3 549.7,109.6 550.5,106.8 551.6,104.1 553.1,101.4 554.9,98.7 557.1,96.0 559.6,93.3 562.4,90.5 565.5,87.8 569.0,85.1 572.8,82.4 576.9,79.7 581.3,77.0 586.1,74.2 591.2,71.5 596.7,68.8 602.4,66.1 608.5,63.4 615.0,60.7 621.7,57.9 628.8,55.2 636.2,52.5 644.0,49.8" fill="none" stroke="#2F5D7C" stroke-width="2.4"/>
+<polyline points="496.8,66.1 496.8,102.0" fill="none" stroke="#2b2724" stroke-width="1"/>
+<path d="M496.8 105.5L493.9 98.5L499.6 98.5z" fill="#2b2724"/>
+<polyline points="606.0,107.2 606.0,75.9" fill="none" stroke="#2b2724" stroke-width="1"/>
+<path d="M606.0 72.4L608.8 79.4L603.2 79.4z" fill="#2b2724"/>
+<polyline points="549.0,115.0 549.2,117.7 549.7,120.4 550.5,123.2 551.6,125.9 553.1,128.6 554.9,131.3 557.1,134.0 559.6,136.7 562.4,139.5 565.5,142.2 569.0,144.9 572.8,147.6 576.9,150.3 581.3,153.0 586.1,155.8 591.2,158.5 596.7,161.2 602.4,163.9 608.5,166.6 615.0,169.3 621.7,172.1 628.8,174.8 636.2,177.5 644.0,180.2" fill="none" stroke="#2F5D7C" stroke-width="2.4"/>
+<polyline points="496.8,163.9 496.8,128.0" fill="none" stroke="#2b2724" stroke-width="1"/>
+<path d="M496.8 124.5L499.6 131.5L493.9 131.5z" fill="#2b2724"/>
+<polyline points="606.0,122.8 606.0,154.1" fill="none" stroke="#2b2724" stroke-width="1"/>
+<path d="M606.0 157.6L603.2 150.6L608.8 150.6z" fill="#2b2724"/>
+<path d="M22 254V404H212" fill="none" stroke="#2b2724"/>
+<text x="117.0" y="232.0" text-anchor="middle" font-weight="bold">subcritical pitchfork</text>
+<text x="117.0" y="248.0" text-anchor="middle"><tspan font-style="italic">x</tspan>′ = <tspan font-style="italic">μ</tspan><tspan font-style="italic">x</tspan> + <tspan font-style="italic">x</tspan>³ − <tspan font-style="italic">x</tspan>⁵</text>
+<text x="212.0" y="420.0" text-anchor="end"><tspan font-style="italic">μ</tspan></text>
+<text x="16.0" y="264.0" text-anchor="end"><tspan font-style="italic">x</tspan></text>
+<path d="M140.8 404v4" stroke="#2b2724"/>
+<text x="140.8" y="420.0" text-anchor="middle">0</text>
+<polyline points="22.0,329.0 140.8,329.0" fill="none" stroke="#2F5D7C" stroke-width="2.4"/>
+<polyline points="140.8,329.0 212.0,329.0" fill="none" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="6 4"/>
+<polyline points="140.8,329.0 140.5,327.4 139.9,325.7 138.9,324.1 137.5,322.5 135.7,320.8 133.6,319.2 131.1,317.5 128.3,315.9 125.2,314.3 121.9,312.6 118.4,311.0 114.8,309.4 111.0,307.7 107.2,306.1 103.4,304.4 99.7,302.8 96.1,301.2 92.7,299.5 89.6,297.9 86.9,296.3 84.6,294.6 82.9,293.0 81.8,291.4 81.4,289.7" fill="none" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="6 4"/>
+<polyline points="81.4,289.7 81.5,288.8 81.9,287.8 82.7,286.9 83.8,285.9 85.2,285.0 87.0,284.1 89.2,283.1 91.9,282.2 95.0,281.2 98.5,280.3 102.6,279.3 107.1,278.4 112.2,277.5 117.9,276.5 124.2,275.6 131.1,274.6 138.6,273.7 146.9,272.8 155.8,271.8 165.5,270.9 175.9,269.9 187.1,269.0 199.1,268.0 212.0,267.1" fill="none" stroke="#2F5D7C" stroke-width="2.4"/>
+<polyline points="140.8,329.0 140.5,330.6 139.9,332.3 138.9,333.9 137.5,335.5 135.7,337.2 133.6,338.8 131.1,340.5 128.3,342.1 125.2,343.7 121.9,345.4 118.4,347.0 114.8,348.6 111.0,350.3 107.2,351.9 103.4,353.6 99.7,355.2 96.1,356.8 92.7,358.5 89.6,360.1 86.9,361.7 84.6,363.4 82.9,365.0 81.8,366.6 81.4,368.3" fill="none" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="6 4"/>
+<polyline points="81.4,368.3 81.5,369.2 81.9,370.2 82.7,371.1 83.8,372.1 85.2,373.0 87.0,373.9 89.2,374.9 91.9,375.8 95.0,376.8 98.5,377.7 102.6,378.7 107.1,379.6 112.2,380.5 117.9,381.5 124.2,382.4 131.1,383.4 138.6,384.3 146.9,385.2 155.8,386.2 165.5,387.1 175.9,388.1 187.1,389.0 199.1,390.0 212.0,390.9" fill="none" stroke="#2F5D7C" stroke-width="2.4"/>
+<polyline points="147.9,323.4 147.9,279.0" fill="none" stroke="#2b2724" stroke-width="1"/>
+<path d="M147.9 275.5L150.7 282.5L145.1 282.5z" fill="#2b2724"/>
+<polyline points="76.6,295.7 76.6,323.4" fill="none" stroke="#2b2724" stroke-width="1"/>
+<path d="M76.6 326.9L73.8 319.9L79.4 319.9z" fill="#2b2724"/>
+<text x="153.9" y="305.2" text-anchor="start">jump up</text>
+<text x="70.6" y="313.0" text-anchor="end">drop</text>
+<path d="M238 254V404H428" fill="none" stroke="#2b2724"/>
+<text x="333.0" y="232.0" text-anchor="middle" font-weight="bold">supercritical Hopf</text>
+<text x="333.0" y="248.0" text-anchor="middle"><tspan font-style="italic">r</tspan>′ = <tspan font-style="italic">μ</tspan><tspan font-style="italic">r</tspan> − <tspan font-style="italic">r</tspan>³</text>
+<text x="428.0" y="420.0" text-anchor="end"><tspan font-style="italic">μ</tspan></text>
+<text x="232.0" y="264.0" text-anchor="end"><tspan font-style="italic">r</tspan></text>
+<path d="M333.0 404v4" stroke="#2b2724"/>
+<text x="333.0" y="420.0" text-anchor="middle">0</text>
+<polyline points="238.0,404.0 333.0,404.0" fill="none" stroke="#2F5D7C" stroke-width="2.4"/>
+<polyline points="333.0,404.0 428.0,404.0" fill="none" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="6 4"/>
+<polyline points="333.0,404.0 333.2,398.6 333.7,393.1 334.5,387.7 335.6,382.3 337.1,376.8 338.9,371.4 341.1,366.0 343.6,360.5 346.4,355.1 349.5,349.7 353.0,344.2 356.8,338.8 360.9,333.3 365.3,327.9 370.1,322.5 375.2,317.0 380.7,311.6 386.4,306.2 392.5,300.7 399.0,295.3 405.7,289.9 412.8,284.4 420.2,279.0 428.0,273.6" fill="none" stroke="#2F5D7C" stroke-width="2.4"/>
+<polyline points="252.2,325.7 252.2,388.3" fill="none" stroke="#2b2724" stroke-width="1"/>
+<path d="M252.2 391.8L249.4 384.8L255.1 384.8z" fill="#2b2724"/>
+<polyline points="390.0,388.3 390.0,323.1" fill="none" stroke="#2b2724" stroke-width="1"/>
+<path d="M390.0 319.6L392.8 326.6L387.2 326.6z" fill="#2b2724"/>
+<polyline points="390.0,257.9 390.0,286.6" fill="none" stroke="#2b2724" stroke-width="1"/>
+<path d="M390.0 290.1L387.2 283.1L392.8 283.1z" fill="#2b2724"/>
+<text x="340.4" y="324.8" text-anchor="end" fill="#2F5D7C">limit cycle</text>
+<path d="M454 254V404H644" fill="none" stroke="#2b2724"/>
+<text x="549.0" y="232.0" text-anchor="middle" font-weight="bold">bead on a hoop</text>
+<text x="549.0" y="248.0" text-anchor="middle">cos <tspan font-style="italic">θ</tspan>* = <tspan font-style="italic">g</tspan>/(<tspan font-style="italic">R</tspan><tspan font-style="italic">Ω</tspan>²)</text>
+<text x="644.0" y="420.0" text-anchor="end"><tspan font-style="italic">Ω</tspan> (rad/s)</text>
+<text x="448.0" y="264.0" text-anchor="end"><tspan font-style="italic">θ</tspan>*</text>
+<polyline points="454.0,329.0 529.3,329.0" fill="none" stroke="#2F5D7C" stroke-width="2.4"/>
+<polyline points="529.3,329.0 644.0,329.0" fill="none" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="6 4"/>
+<polyline points="529.3,329.0 529.5,324.4 530.1,319.7 531.1,315.2 532.5,310.8 534.3,306.6 536.4,302.5 539.0,298.7 542.0,295.1 545.4,291.7 549.2,288.5 553.4,285.6 558.0,282.9 562.9,280.5 568.3,278.2 574.1,276.2 580.3,274.4 586.8,272.7 593.8,271.3 601.2,269.9 608.9,268.7 617.1,267.7 625.7,266.7 634.6,265.8 644.0,265.1" fill="none" stroke="#2F5D7C" stroke-width="2.4"/>
+<circle cx="568.0" cy="278.4" r="4" fill="#B07A2A" stroke="#B07A2A" stroke-width="1.6"/>
+<polyline points="529.3,329.0 529.5,333.6 530.1,338.3 531.1,342.8 532.5,347.2 534.3,351.4 536.4,355.5 539.0,359.3 542.0,362.9 545.4,366.3 549.2,369.5 553.4,372.4 558.0,375.1 562.9,377.5 568.3,379.8 574.1,381.8 580.3,383.6 586.8,385.3 593.8,386.7 601.2,388.1 608.9,389.3 617.1,390.3 625.7,391.3 634.6,392.2 644.0,392.9" fill="none" stroke="#2F5D7C" stroke-width="2.4"/>
+<circle cx="568.0" cy="379.6" r="4" fill="#B07A2A" stroke="#B07A2A" stroke-width="1.6"/>
+<text x="575.0" y="294.4" text-anchor="start">64°</text>
+<text x="454.0" y="420.0" text-anchor="middle">0</text>
+<path d="M454.0 404.0v4" stroke="#2b2724"/>
+<text x="529.2" y="420.0" text-anchor="middle">9.9</text>
+<path d="M529.2 404.0v4" stroke="#2b2724"/>
+<polyline points="196.0,437.0 226.0,437.0" fill="none" stroke="#2F5D7C" stroke-width="2.4"/>
+<text x="232.0" y="441.0" text-anchor="start">stable</text>
+<polyline points="336.0,437.0 366.0,437.0" fill="none" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="372.0" y="441.0" text-anchor="start">unstable</text>
+</svg>

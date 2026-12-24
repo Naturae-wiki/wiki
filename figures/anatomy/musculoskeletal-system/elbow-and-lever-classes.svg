@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" width="680" height="420" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724"><defs>
+<marker id="r" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#8C3B2E"/></marker>
+<marker id="b" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#2F5D7C"/></marker>
+<marker id="o" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#B07A2A"/></marker>
+</defs>
+<text x="200" y="20" text-anchor="middle" font-weight="bold">forearm held at a right angle</text>
+<path d="M64 75H86V248H64Z" fill="#efe6d6" stroke="#2b2724" stroke-width="1.3"/>
+<path d="M51 48Q75 34 117 46L113 62Q75 56 57 76Z" fill="#efe6d6" stroke="#2b2724" stroke-width="1.3"/>
+<path d="M111 56Q114 80 104 100Q92 140 106 176L110 254H113L117 176Q131 140 119 100Q118 80 114 56Z" fill="#d9aaa0" stroke="#8C3B2E" stroke-width="1.3"/>
+<path d="M61 254H323V270H61Z" fill="#efe6d6" stroke="#2b2724" stroke-width="1.3"/>
+<path d="M323 254Q363 248 375 258Q371 272 323 270Z" fill="#efe6d6" stroke="#2b2724" stroke-width="1.3"/>
+<circle cx="75" cy="262" r="5" fill="#2b2724"/>
+<path d="M111 252V188" fill="none" stroke="#8C3B2E" stroke-width="4" marker-end="url(#r)"/>
+<text x="139" y="122" text-anchor="start" fill="#8C3B2E">biceps</text>
+<text x="139" y="190" text-anchor="start" fill="#8C3B2E">pull 431 N</text>
+<path d="M195 262V296" fill="none" stroke="#2F5D7C" stroke-width="3" marker-end="url(#b)"/>
+<text x="203" y="296" text-anchor="start" fill="#2F5D7C">forearm 15 N</text>
+<path d="M355 262V320" fill="none" stroke="#2F5D7C" stroke-width="3" marker-end="url(#b)"/>
+<text x="343" y="320" text-anchor="end" fill="#2F5D7C">load 49 N</text>
+<path d="M75 276V314" fill="none" stroke="#B07A2A" stroke-width="3" marker-end="url(#o)"/>
+<text x="69" y="334" text-anchor="start" fill="#B07A2A">humerus pushes, 367 N</text>
+<text x="32" y="160" text-anchor="middle" transform="rotate(-90 32 160)" dy="14">humerus</text>
+<path d="M75 348v8M111 348v8M75 352H111" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="118" y="356" text-anchor="start" font-size="11">4.5 cm</text>
+<path d="M75 370v8M195 370v8M75 374H195" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="202" y="378" text-anchor="start" font-size="11">15 cm</text>
+<path d="M75 392v8M355 392v8M75 396H355" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="362" y="400" text-anchor="start" font-size="11">35 cm</text>
+<path d="M405 10V410" fill="none" stroke="#2b2724" stroke-width="0.7"/>
+<text x="545" y="20" text-anchor="middle" font-weight="bold">three orders of the same parts</text>
+<text x="425" y="51" text-anchor="start">first class: fulcrum between</text>
+<path d="M425 105H575V112H425Z" fill="#efe6d6" stroke="#2b2724" stroke-width="1.3"/>
+<path d="M430 67V103" fill="none" stroke="#8C3B2E" stroke-width="3" marker-end="url(#r)"/>
+<text x="437" y="81" text-anchor="start" font-size="11" fill="#8C3B2E">effort</text>
+<path d="M500 113l-10 17h20Z" fill="#2b2724" stroke="#2b2724" stroke-width="1.3"/>
+<path d="M570 67V103" fill="none" stroke="#2F5D7C" stroke-width="3" marker-end="url(#b)"/>
+<text x="577" y="81" text-anchor="start" font-size="11" fill="#2F5D7C">load</text>
+<text x="425" y="147" text-anchor="start" font-size="11">head on the neck</text>
+<text x="425" y="171" text-anchor="start">second class: load between</text>
+<path d="M425 225H575V232H425Z" fill="#efe6d6" stroke="#2b2724" stroke-width="1.3"/>
+<path d="M570 223V187" fill="none" stroke="#8C3B2E" stroke-width="3" marker-end="url(#r)"/>
+<text x="577" y="201" text-anchor="start" font-size="11" fill="#8C3B2E">effort</text>
+<path d="M430 233l-10 17h20Z" fill="#2b2724" stroke="#2b2724" stroke-width="1.3"/>
+<path d="M490 187V223" fill="none" stroke="#2F5D7C" stroke-width="3" marker-end="url(#b)"/>
+<text x="497" y="201" text-anchor="start" font-size="11" fill="#2F5D7C">load</text>
+<text x="425" y="267" text-anchor="start" font-size="11">standing on the toes</text>
+<text x="425" y="291" text-anchor="start">third class: effort between</text>
+<path d="M425 345H575V352H425Z" fill="#efe6d6" stroke="#2b2724" stroke-width="1.3"/>
+<path d="M465 343V307" fill="none" stroke="#8C3B2E" stroke-width="3" marker-end="url(#r)"/>
+<text x="472" y="321" text-anchor="start" font-size="11" fill="#8C3B2E">effort</text>
+<path d="M430 344l-10 -17h20Z" fill="#2b2724" stroke="#2b2724" stroke-width="1.3"/>
+<path d="M570 307V343" fill="none" stroke="#2F5D7C" stroke-width="3" marker-end="url(#b)"/>
+<text x="577" y="321" text-anchor="start" font-size="11" fill="#2F5D7C">load</text>
+<text x="425" y="387" text-anchor="start" font-size="11">biceps at the elbow</text>
+</svg>
