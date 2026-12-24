@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 480" width="760" height="480" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724" stroke-linejoin="round" stroke-linecap="round">
+<g font-size="13" font-weight="bold" text-anchor="middle"><text x="150" y="20">Prokaryotic cell (bacterium)</text><text x="490" y="20">Eukaryotic cell (animal)</text></g>
+<rect x="60" y="80" width="190" height="90" rx="45" fill="none" stroke="#B07A2A" stroke-width="5"/>
+<rect x="67" y="87" width="176" height="76" rx="38" fill="none" stroke="#2F5D7C" stroke-width="2"/>
+<polygon points="190,125 195,127 198,129 199,131 198,133 195,134 190,135 185,135 179,135 174,135 171,134 169,135 168,136 167,138 166,141 165,143 162,146 159,148 155,148 151,148 148,146 145,143 144,141 143,138 142,136 141,135 139,134 136,135 131,135 125,135 120,135 115,134 112,133 111,131 112,129 115,127 120,125 125,124 129,123 131,122 132,121 131,120 129,118 127,115 125,112 125,110 126,107 128,106 133,106 137,106 142,108 147,109 150,111 153,113 155,113 157,113 160,111 163,109 168,108 173,106 177,106 182,106 184,107 185,110 185,112 183,115 181,118 179,120 178,121 179,122 181,123 185,124 190,125" fill="none" stroke="#8C3B2E" stroke-width="1.6"/>
+<circle cx="214" cy="110" r="8" fill="none" stroke="#8C3B2E" stroke-width="1.6" stroke-dasharray="3 2"/>
+<circle cx="92" cy="108" r="2" fill="#5B7F3A"/><circle cx="100" cy="140" r="2" fill="#5B7F3A"/><circle cx="112" cy="120" r="2" fill="#5B7F3A"/><circle cx="205" cy="145" r="2" fill="#5B7F3A"/><circle cx="220" cy="132" r="2" fill="#5B7F3A"/><circle cx="190" cy="100" r="2" fill="#5B7F3A"/><circle cx="120" cy="98" r="2" fill="#5B7F3A"/>
+<polyline points="250,125 253,130 256,132 259,131 262,127 265,123 268,119 271,118 274,121 277,125 280,130 283,132 286,131 289,127 292,122 295,119 298,118 301,121" fill="none" stroke="#2b2724" stroke-width="1.6"/>
+<path d="M40 56L78 88" stroke="#2b2724" stroke-width="0.8" fill="none"/>
+<text x="46" y="60" text-anchor="start">cell wall</text>
+<path d="M250 56L232 90" stroke="#2b2724" stroke-width="0.8" fill="none"/>
+<text x="244" y="60" text-anchor="end">plasma membrane</text>
+<path d="M30 201L140 140" stroke="#2b2724" stroke-width="0.8" fill="none"/>
+<text x="36" y="205" text-anchor="start">nucleoid (no envelope)</text>
+<path d="M215 201L205 147" stroke="#2b2724" stroke-width="0.8" fill="none"/>
+<text x="221" y="205" text-anchor="start">70S ribosomes</text>
+<path d="M270 88L220 106" stroke="#2b2724" stroke-width="0.8" fill="none"/>
+<text x="276" y="92" text-anchor="start">plasmid</text>
+<path d="M276 164L286 133" stroke="#2b2724" stroke-width="0.8" fill="none"/>
+<text x="282" y="168" text-anchor="start">flagellum</text>
+<g transform="translate(0 25)">
+<ellipse cx="490" cy="135" rx="150" ry="100" fill="none" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="470" cy="135" r="38" fill="none" stroke="#8C3B2E" stroke-width="1.6"/>
+<circle cx="470" cy="135" r="34" fill="none" stroke="#8C3B2E" stroke-width="1.6" stroke-dasharray="6 3"/>
+<circle cx="478" cy="128" r="10" fill="#8C3B2E" fill-opacity="0.35"/>
+<g fill="none" stroke="#5B7F3A" stroke-width="1.6"><path d="M424 98Q400 135 424 172"/><path d="M415 94Q388 135 415 176"/><path d="M406 90Q376 135 406 180"/></g>
+<circle cx="400" cy="116" r="2" fill="#5B7F3A"/><circle cx="396" cy="136" r="2" fill="#5B7F3A"/><circle cx="400" cy="156" r="2" fill="#5B7F3A"/><circle cx="386" cy="120" r="2" fill="#5B7F3A"/><circle cx="383" cy="140" r="2" fill="#5B7F3A"/><circle cx="387" cy="160" r="2" fill="#5B7F3A"/>
+<circle cx="540" cy="205" r="2" fill="#5B7F3A"/><circle cx="470" cy="215" r="2" fill="#5B7F3A"/><circle cx="430" cy="200" r="2" fill="#5B7F3A"/>
+<ellipse cx="570" cy="90" rx="34" ry="15" fill="none" stroke="#B07A2A" stroke-width="1.6"/>
+<path d="M548 78v16M557 82v8M566 78v16M575 82v8M584 78v16" stroke="#B07A2A" stroke-width="1.4" fill="none"/>
+<g fill="none" stroke="#2F5D7C" stroke-width="2"><path d="M548 128Q585 150 548 172"/><path d="M554 128Q591 150 554 172"/><path d="M560 128Q597 150 560 172"/><path d="M566 128Q603 150 566 172"/></g>
+<circle cx="520" cy="200" r="7" fill="none" stroke="#2b2724" stroke-width="1.4"/>
+<path d="M370 221L384 206" stroke="#2b2724" stroke-width="0.8" fill="none"/>
+<text x="364" y="225" text-anchor="end">plasma membrane</text>
+<path d="M470 258L472 174" stroke="#2b2724" stroke-width="0.8" fill="none"/>
+<text x="476" y="262" text-anchor="start">nucleus (double envelope)</text>
+<path d="M330 18L410 100" stroke="#2b2724" stroke-width="0.8" fill="none"/>
+<text x="336" y="22" text-anchor="start">rough ER with 80S ribosomes</text>
+<path d="M652 66L605 88" stroke="#2b2724" stroke-width="0.8" fill="none"/>
+<text x="658" y="70" text-anchor="start">mitochondrion</text>
+<path d="M652 146L598 150" stroke="#2b2724" stroke-width="0.8" fill="none"/>
+<text x="658" y="150" text-anchor="start">Golgi</text>
+<path d="M652 201L528 201" stroke="#2b2724" stroke-width="0.8" fill="none"/>
+<text x="658" y="205" text-anchor="start">lysosome</text>
+</g>
+<path d="M20 312H740" stroke="#2b2724" stroke-width="0.6" stroke-dasharray="4 4"/>
+<text x="20" y="300" font-style="italic">Above: not to scale.</text>
+<text x="20" y="332" font-style="italic">Below: both cells to one scale.</text>
+<rect x="150" y="398" width="12" height="4" rx="2" fill="#2F5D7C"/>
+<text x="172" y="404"><tspan font-style="italic">E. coli</tspan>, about 2 µm × 0.7 µm</text>
+<rect x="440" y="340" width="120" height="120" fill="none" stroke="#5B7F3A" stroke-width="2"/>
+<text x="570" y="396">hepatocyte,</text><text x="570" y="412">20 µm across</text>
+<path d="M150 440h60M150 436v8M210 436v8" stroke="#2b2724" stroke-width="1.6"/>
+<text x="180" y="458" text-anchor="middle">10 µm</text>
+</svg>
