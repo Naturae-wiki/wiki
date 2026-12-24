@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 330" width="660" height="330" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<path d="M160.0 77.0L243.7 137.8L211.7 236.2L108.3 236.2L76.3 137.8Z" stroke="#2b2724" stroke-width="1.6" fill="none"/>
+<circle cx="160.0" cy="77.0" r="15" fill="#2F5D7C" stroke="#2b2724" stroke-width="1.6"/>
+<text x="160.0" y="82.0" fill="white" text-anchor="middle" font-size="14">1</text>
+<text x="160.0" y="56.0" fill="#2b2724" text-anchor="middle" font-size="12">P₁</text>
+<circle cx="243.7" cy="137.8" r="15" fill="white" stroke="#2b2724" stroke-width="1.6"/>
+<text x="243.7" y="142.8" fill="#2b2724" text-anchor="middle" font-size="14">0</text>
+<text x="271.3" y="134.8" fill="#2b2724" text-anchor="middle" font-size="12">P₂</text>
+<circle cx="211.7" cy="236.2" r="15" fill="#2F5D7C" stroke="#2b2724" stroke-width="1.6"/>
+<text x="211.7" y="241.2" fill="white" text-anchor="middle" font-size="14">1</text>
+<text x="228.8" y="262.2" fill="#2b2724" text-anchor="middle" font-size="12">P₃</text>
+<circle cx="108.3" cy="236.2" r="15" fill="white" stroke="#2b2724" stroke-width="1.6"/>
+<text x="108.3" y="241.2" fill="#2b2724" text-anchor="middle" font-size="14">0</text>
+<text x="91.2" y="262.2" fill="#2b2724" text-anchor="middle" font-size="12">P₄</text>
+<circle cx="76.3" cy="137.8" r="15" fill="white" stroke="#2b2724" stroke-width="1.6"/>
+<text x="76.3" y="142.8" fill="#2b2724" text-anchor="middle" font-size="14">0</text>
+<text x="48.7" y="134.8" fill="#2b2724" text-anchor="middle" font-size="12">P₅</text>
+<text x="160.0" y="24.0" fill="#2b2724" text-anchor="middle" font-size="12" font-weight="bold">Pentagon: five yes/no tests</text>
+<text x="160.0" y="160.0" fill="#2b2724" text-anchor="middle" font-size="11">each side:</text>
+<text x="160.0" y="175.0" fill="#2b2724" text-anchor="middle" font-size="11">a compatible pair</text>
+<text x="160.0" y="282.0" fill="#2b2724" text-anchor="middle" font-size="12">fixed marks: sum of the five ≤ 2</text>
+<text x="160.0" y="302.0" fill="#8C3B2E" text-anchor="middle" font-size="12">quantum: 5 × 0.447 = 2.236</text>
+<text x="484.0" y="24.0" fill="#2b2724" text-anchor="middle" font-size="12" font-weight="bold">Square: nine two-spin observables</text>
+<rect x="370" y="52" width="76" height="52" fill="none" stroke="#2b2724"/>
+<text x="408.0" y="83.0" fill="#2b2724" text-anchor="middle" font-size="14">X⊗1</text>
+<rect x="446" y="52" width="76" height="52" fill="none" stroke="#2b2724"/>
+<text x="484.0" y="83.0" fill="#2b2724" text-anchor="middle" font-size="14">1⊗X</text>
+<rect x="522" y="52" width="76" height="52" fill="none" stroke="#2b2724"/>
+<text x="560.0" y="83.0" fill="#2b2724" text-anchor="middle" font-size="14">X⊗X</text>
+<text x="608.0" y="83.0" fill="#2F5D7C" text-anchor="start" font-size="12">= +1</text>
+<text x="408.0" y="228.0" fill="#2F5D7C" text-anchor="middle" font-size="12">= +1</text>
+<rect x="370" y="104" width="76" height="52" fill="none" stroke="#2b2724"/>
+<text x="408.0" y="135.0" fill="#2b2724" text-anchor="middle" font-size="14">1⊗Y</text>
+<rect x="446" y="104" width="76" height="52" fill="none" stroke="#2b2724"/>
+<text x="484.0" y="135.0" fill="#2b2724" text-anchor="middle" font-size="14">Y⊗1</text>
+<rect x="522" y="104" width="76" height="52" fill="none" stroke="#2b2724"/>
+<text x="560.0" y="135.0" fill="#2b2724" text-anchor="middle" font-size="14">Y⊗Y</text>
+<text x="608.0" y="135.0" fill="#2F5D7C" text-anchor="start" font-size="12">= +1</text>
+<text x="484.0" y="228.0" fill="#2F5D7C" text-anchor="middle" font-size="12">= +1</text>
+<rect x="370" y="156" width="76" height="52" fill="none" stroke="#2b2724"/>
+<text x="408.0" y="187.0" fill="#2b2724" text-anchor="middle" font-size="14">X⊗Y</text>
+<rect x="446" y="156" width="76" height="52" fill="none" stroke="#2b2724"/>
+<text x="484.0" y="187.0" fill="#2b2724" text-anchor="middle" font-size="14">Y⊗X</text>
+<rect x="522" y="156" width="76" height="52" fill="none" stroke="#2b2724"/>
+<text x="560.0" y="187.0" fill="#2b2724" text-anchor="middle" font-size="14">Z⊗Z</text>
+<text x="608.0" y="187.0" fill="#2F5D7C" text-anchor="start" font-size="12">= +1</text>
+<text x="560.0" y="228.0" fill="#8C3B2E" text-anchor="middle" font-size="12" font-weight="bold">= −1</text>
+<text x="484.0" y="252.0" fill="#2b2724" text-anchor="middle" font-size="11">product of each row (right) and column (below)</text>
+<text x="484.0" y="282.0" fill="#2b2724" text-anchor="middle" font-size="12">fixed values: χ ≤ 4</text>
+<text x="484.0" y="302.0" fill="#8C3B2E" text-anchor="middle" font-size="12">quantum: χ = 6 in every state</text>
+</svg>

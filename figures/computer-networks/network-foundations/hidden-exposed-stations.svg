@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 300" width="820" height="300" font-family="sans-serif">
+<path d="M143 150 Q167.5 150 192 150" fill="none" stroke="#2F5D7C" stroke-width="2.5"/>
+<path d="M277 150 Q252.5 150 228 150" fill="none" stroke="#8C3B2E" stroke-width="2.5"/>
+<path d="M210 262 L210 170" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M552 150 Q527.5 150 503 150" fill="none" stroke="#2F5D7C" stroke-width="2.5"/>
+<path d="M673 150 Q697.5 150 722 150" fill="none" stroke="#8C3B2E" stroke-width="2.5" stroke-dasharray="5 4"/>
+<circle cx="125" cy="150" r="110" fill="none" stroke="#2F5D7C" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="295" cy="150" r="110" fill="none" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M192 150 L183.7 146.5 L183.7 153.5 Z" fill="#2F5D7C"/>
+<path d="M228 150 L236.3 153.5 L236.3 146.5 Z" fill="#8C3B2E"/>
+<circle cx="125" cy="150" r="18" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="210" cy="150" r="18" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="295" cy="150" r="18" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M210 170 L206.5 178.3 L213.5 178.3 Z" fill="#2b2724"/>
+<circle cx="570" cy="150" r="110" fill="none" stroke="#2F5D7C" stroke-width="2" stroke-dasharray="none"/>
+<path d="M655 40 A110 110 0 0 0 655 260" fill="none" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M655 40 A110 110 0 0 1 655 260" fill="none" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M503 150 L511.3 153.5 L511.3 146.5 Z" fill="#2F5D7C"/>
+<path d="M722 150 L713.7 146.5 L713.7 153.5 Z" fill="#8C3B2E"/>
+<circle cx="485" cy="150" r="18" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="570" cy="150" r="18" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="655" cy="150" r="18" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="740" cy="150" r="18" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<text x="125" y="154.9" font-size="14" fill="#2b2724" text-anchor="middle">A</text>
+<text x="210" y="154.9" font-size="14" fill="#2b2724" text-anchor="middle">B</text>
+<text x="295" y="154.9" font-size="14" fill="#2b2724" text-anchor="middle">C</text>
+<text x="210" y="278.6" font-size="13" fill="#2b2724" text-anchor="middle">collision at B</text>
+<text x="210" y="22.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">hidden stations</text>
+<text x="80" y="284.6" font-size="13" fill="#2F5D7C" text-anchor="middle">range of A</text>
+<text x="340" y="284.6" font-size="13" fill="#8C3B2E" text-anchor="middle">range of C</text>
+<text x="485" y="154.9" font-size="14" fill="#2b2724" text-anchor="middle">A</text>
+<text x="570" y="154.9" font-size="14" fill="#2b2724" text-anchor="middle">B</text>
+<text x="655" y="154.9" font-size="14" fill="#2b2724" text-anchor="middle">C</text>
+<text x="740" y="154.9" font-size="14" fill="#2b2724" text-anchor="middle">D</text>
+<text x="612" y="120.5" font-size="13" fill="#2b2724" text-anchor="middle">C hears B</text>
+<text x="612" y="22.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">exposed station</text>
+<text x="545" y="282.6" font-size="13" fill="#2F5D7C" text-anchor="middle">range of B</text>
+<text x="680" y="282.6" font-size="13" fill="#8C3B2E" text-anchor="middle">range of C</text>
+</svg>

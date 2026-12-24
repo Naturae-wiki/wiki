@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 540" width="660" height="540" font-family="sans-serif">
+<path d="M60.0 490.0 L348.0 490.0 L252.0 346.0 L60.0 250.0 Z" fill="#d5e1ea"/>
+<path d="M60 39.2 L60 490 L588 490" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M60 490 L60 495" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M156 490 L156 495" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M252 490 L252 495" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M348 490 L348 495" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M444 490 L444 495" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M540 490 L540 495" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M55 394 L60 394" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M55 298 L60 298" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M55 202 L60 202" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M55 106 L60 106" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M60 250 L540 490" fill="none" stroke="#2F5D7C" stroke-width="1.5"/>
+<path d="M60 58 L348 490" fill="none" stroke="#2F5D7C" stroke-width="1.5"/>
+<path d="M60 298 L300 490" fill="none" stroke="#B07A2A" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M60 192.4 L357.6 430.5" fill="none" stroke="#B07A2A" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M60 106 L333.6 324.9" fill="none" stroke="#B07A2A" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M60 490 L60 250" fill="none" stroke="#8C3B2E" stroke-width="3"/>
+<path d="M60 250 L252 346" fill="none" stroke="#8C3B2E" stroke-width="3"/>
+<path d="M60 346 L54.9 358 L65.1 358 Z" fill="#8C3B2E"/>
+<path d="M175.2 307.6 L166.8 297.7 L162.2 306.8 Z" fill="#8C3B2E"/>
+<circle cx="60" cy="490" r="5" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="348" cy="490" r="5" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="252" cy="346" r="5" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="60" cy="250" r="5" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<text x="60" y="509.2" font-size="12" fill="#2b2724" text-anchor="middle">0</text>
+<text x="156" y="509.2" font-size="12" fill="#2b2724" text-anchor="middle">2</text>
+<text x="252" y="509.2" font-size="12" fill="#2b2724" text-anchor="middle">4</text>
+<text x="348" y="509.2" font-size="12" fill="#2b2724" text-anchor="middle">6</text>
+<text x="444" y="509.2" font-size="12" fill="#2b2724" text-anchor="middle">8</text>
+<text x="540" y="509.2" font-size="12" fill="#2b2724" text-anchor="middle">10</text>
+<text x="51" y="398.2" font-size="12" fill="#2b2724" text-anchor="end">2</text>
+<text x="51" y="302.2" font-size="12" fill="#2b2724" text-anchor="end">4</text>
+<text x="51" y="206.2" font-size="12" fill="#2b2724" text-anchor="end">6</text>
+<text x="51" y="110.2" font-size="12" fill="#2b2724" text-anchor="end">8</text>
+<text x="324" y="528.5" font-size="13" fill="#2b2724" text-anchor="middle">x</text>
+<text x="44" y="42.5" font-size="13" fill="#2b2724" text-anchor="middle">y</text>
+<text x="439.2" y="427.4" font-size="13" fill="#2F5D7C">x + 2y = 10</text>
+<text x="110.4" y="110.5" font-size="13" fill="#2F5D7C">3x + 2y = 18</text>
+<text x="110.4" y="388.9" font-size="13" fill="#B07A2A" text-anchor="middle">4x + 5y = 20</text>
+<text x="362.4" y="456.2" font-size="13" fill="#B07A2A">4x + 5y = 31</text>
+<text x="309.6" y="288.2" font-size="13" fill="#B07A2A">4x + 5y = 40, no feasible point</text>
+<text x="102" y="480.6" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">(0, 0): 0</text>
+<text x="384" y="480.6" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">(6, 0): 24</text>
+<text x="288" y="330.6" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">(4, 3): 31</text>
+<text x="108" y="302.6" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">(0, 5): 25</text>
+<text x="117.6" y="444.2" font-size="13" fill="#2b2724">feasible region</text>
+</svg>

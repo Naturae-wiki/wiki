@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 390" width="690" height="390" font-family="sans-serif">
+<path d="M120 108 L120 133" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M120 178 L120 203" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M120 248 L120 273" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M345 108 L345 133" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M345 178 L345 203" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M345 248 L345 273" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M570 108 L570 133" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M570 178 L570 203" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M570 248 L570 273" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M671 296 L682 296 L682 86 L672 86" fill="none" stroke="#8C3B2E" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="20" y="64" width="200" height="44" fill="#d5e1ea" stroke="#2b2724" stroke-width="2.5" rx="6"/>
+<rect x="20" y="134" width="200" height="44" fill="#ffffff" stroke="#2b2724" stroke-width="1.2" rx="6"/>
+<path d="M120 133 L123.5 124.7 L116.5 124.7 Z" fill="#2b2724"/>
+<rect x="20" y="204" width="200" height="44" fill="#ffffff" stroke="#2b2724" stroke-width="1.2" rx="6"/>
+<path d="M120 203 L123.5 194.7 L116.5 194.7 Z" fill="#2b2724"/>
+<rect x="20" y="274" width="200" height="44" fill="#dfe8d5" stroke="#2b2724" stroke-width="2.5" rx="6"/>
+<path d="M120 273 L123.5 264.7 L116.5 264.7 Z" fill="#2b2724"/>
+<rect x="245" y="64" width="200" height="44" fill="#d5e1ea" stroke="#2b2724" stroke-width="2.5" rx="6"/>
+<rect x="245" y="134" width="200" height="44" fill="#ffffff" stroke="#2b2724" stroke-width="1.2" rx="6"/>
+<path d="M345 133 L348.5 124.7 L341.5 124.7 Z" fill="#2b2724"/>
+<rect x="245" y="204" width="200" height="44" fill="#ffffff" stroke="#2b2724" stroke-width="1.2" rx="6"/>
+<path d="M345 203 L348.5 194.7 L341.5 194.7 Z" fill="#2b2724"/>
+<rect x="245" y="274" width="200" height="44" fill="#dfe8d5" stroke="#2b2724" stroke-width="2.5" rx="6"/>
+<path d="M345 273 L348.5 264.7 L341.5 264.7 Z" fill="#2b2724"/>
+<rect x="470" y="64" width="200" height="44" fill="#d5e1ea" stroke="#2b2724" stroke-width="2.5" rx="6"/>
+<rect x="470" y="134" width="200" height="44" fill="#ffffff" stroke="#2b2724" stroke-width="1.2" rx="6"/>
+<path d="M570 133 L573.5 124.7 L566.5 124.7 Z" fill="#2b2724"/>
+<rect x="470" y="204" width="200" height="44" fill="#ffffff" stroke="#2b2724" stroke-width="1.2" rx="6"/>
+<path d="M570 203 L573.5 194.7 L566.5 194.7 Z" fill="#2b2724"/>
+<rect x="470" y="274" width="200" height="44" fill="#ecd9d4" stroke="#2b2724" stroke-width="2.5" rx="6"/>
+<path d="M570 273 L573.5 264.7 L566.5 264.7 Z" fill="#2b2724"/>
+<path d="M672 86 L680.3 89.5 L680.3 82.5 Z" fill="#8C3B2E"/>
+<text x="120" y="21.6" font-size="16" fill="#2b2724" text-anchor="middle" font-weight="bold">Direct</text>
+<text x="120" y="44.9" font-size="14" fill="#2F5D7C" text-anchor="middle">a, b odd  ⇒  ab odd</text>
+<text x="120" y="90.9" font-size="14" fill="#2b2724" text-anchor="middle">assume a and b odd</text>
+<text x="120" y="152.2" font-size="14" fill="#2b2724" text-anchor="middle">a = 2j + 1</text>
+<text x="120" y="169.7" font-size="14" fill="#2b2724" text-anchor="middle">b = 2k + 1</text>
+<text x="120" y="230.9" font-size="14" fill="#2b2724" text-anchor="middle">ab = 2(2jk + j + k) + 1</text>
+<text x="120" y="300.9" font-size="14" fill="#2b2724" text-anchor="middle">ab is odd</text>
+<text x="120" y="344.9" font-size="14" fill="#5B7F3A" text-anchor="middle" font-style="italic">the claim itself</text>
+<text x="345" y="21.6" font-size="16" fill="#2b2724" text-anchor="middle" font-weight="bold">Contraposition</text>
+<text x="345" y="44.9" font-size="14" fill="#2F5D7C" text-anchor="middle">n² even  ⇒  n even</text>
+<text x="345" y="90.9" font-size="14" fill="#2b2724" text-anchor="middle">assume n not even</text>
+<text x="345" y="160.9" font-size="14" fill="#2b2724" text-anchor="middle">n is odd</text>
+<text x="345" y="230.9" font-size="14" fill="#2b2724" text-anchor="middle">n · n is odd</text>
+<text x="345" y="300.9" font-size="14" fill="#2b2724" text-anchor="middle">n² is not even</text>
+<text x="345" y="344.9" font-size="14" fill="#5B7F3A" text-anchor="middle" font-style="italic">claim, read backwards</text>
+<text x="570" y="21.6" font-size="16" fill="#2b2724" text-anchor="middle" font-weight="bold">Contradiction</text>
+<text x="570" y="44.9" font-size="14" fill="#2F5D7C" text-anchor="middle">√2 is not a fraction</text>
+<text x="570" y="82.2" font-size="14" fill="#2b2724" text-anchor="middle">assume √2 = p/q</text>
+<text x="570" y="99.7" font-size="14" fill="#2b2724" text-anchor="middle">in lowest terms</text>
+<text x="570" y="160.9" font-size="14" fill="#2b2724" text-anchor="middle">p² = 2q², so p = 2r</text>
+<text x="570" y="230.9" font-size="14" fill="#2b2724" text-anchor="middle">q² = 2r², so q is even</text>
+<text x="570" y="300.9" font-size="14" fill="#2b2724" text-anchor="middle">p, q share the factor 2</text>
+<text x="570" y="344.9" font-size="14" fill="#8C3B2E" text-anchor="middle" font-style="italic">clash with lowest terms</text>
+<text x="345" y="376.6" font-size="13" fill="#2b2724" text-anchor="middle">blue: what is assumed;  last box: where the proof ends</text>
+</svg>

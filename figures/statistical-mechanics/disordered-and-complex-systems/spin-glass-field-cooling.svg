@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 320" width="660" height="320" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<path d="M62 20V268H640" fill="none" stroke="#2b2724"/>
+<path d="M62.0 268v4" stroke="#2b2724"/>
+<text x="62.0" y="285.0" fill="#2b2724" text-anchor="middle">0.0</text>
+<path d="M169.0 268v4" stroke="#2b2724"/>
+<text x="169.0" y="285.0" fill="#2b2724" text-anchor="middle">0.5</text>
+<path d="M276.1 268v4" stroke="#2b2724"/>
+<text x="276.1" y="285.0" fill="#2b2724" text-anchor="middle">1.0</text>
+<path d="M383.1 268v4" stroke="#2b2724"/>
+<text x="383.1" y="285.0" fill="#2b2724" text-anchor="middle">1.5</text>
+<path d="M490.1 268v4" stroke="#2b2724"/>
+<text x="490.1" y="285.0" fill="#2b2724" text-anchor="middle">2.0</text>
+<path d="M597.2 268v4" stroke="#2b2724"/>
+<text x="597.2" y="285.0" fill="#2b2724" text-anchor="middle">2.5</text>
+<path d="M62 268.0h-4" stroke="#2b2724"/>
+<text x="55.0" y="272.0" fill="#2b2724" text-anchor="end">0.0</text>
+<path d="M62 222.9h-4" stroke="#2b2724"/>
+<text x="55.0" y="226.9" fill="#2b2724" text-anchor="end">0.2</text>
+<path d="M62 177.8h-4" stroke="#2b2724"/>
+<text x="55.0" y="181.8" fill="#2b2724" text-anchor="end">0.4</text>
+<path d="M62 132.7h-4" stroke="#2b2724"/>
+<text x="55.0" y="136.7" fill="#2b2724" text-anchor="end">0.6</text>
+<path d="M62 87.6h-4" stroke="#2b2724"/>
+<text x="55.0" y="91.6" fill="#2b2724" text-anchor="end">0.8</text>
+<path d="M62 42.5h-4" stroke="#2b2724"/>
+<text x="55.0" y="46.5" fill="#2b2724" text-anchor="end">1.0</text>
+<text x="351.0" y="308.0" fill="#2b2724" text-anchor="middle">temperature, in units of J/k</text>
+<text transform="translate(18 144) rotate(-90)" text-anchor="middle">magnetization / field, in units of 1/J</text>
+<polyline points="258.9,22.9 271.8,37.9 284.6,51.2 297.5,63.0 310.3,73.6 323.2,83.2 336.0,91.9 348.9,99.8 361.7,107.0 374.5,113.6 387.4,119.7 400.2,125.3 413.1,130.5 425.9,135.4 438.8,139.9 451.6,144.1 464.5,148.1 477.3,151.8 490.1,155.3 503.0,158.6 515.8,161.7 528.7,164.6 541.5,167.4 554.4,170.0 567.2,172.5 580.1,174.8 592.9,177.1 605.7,179.2 618.6,181.3" fill="none" stroke="#2b2724" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M265.6 20V268" stroke="#2b2724" stroke-dasharray="1 4"/>
+<polyline points="104.8,138.0 147.6,136.5 190.4,139.6 233.3,135.3 276.1,137.3 318.9,137.1 361.7,133.2 404.5,139.8 447.3,152.9 490.1,153.8 533.0,172.9 575.8,174.9 618.6,183.4" fill="none" stroke="#8C3B2E" stroke-width="1.5"/>
+<rect x="100.8" y="134.0" width="8" height="8" fill="#8C3B2E"/>
+<rect x="143.6" y="132.5" width="8" height="8" fill="#8C3B2E"/>
+<rect x="186.4" y="135.6" width="8" height="8" fill="#8C3B2E"/>
+<rect x="229.3" y="131.3" width="8" height="8" fill="#8C3B2E"/>
+<rect x="272.1" y="133.3" width="8" height="8" fill="#8C3B2E"/>
+<rect x="314.9" y="133.1" width="8" height="8" fill="#8C3B2E"/>
+<rect x="357.7" y="129.2" width="8" height="8" fill="#8C3B2E"/>
+<rect x="400.5" y="135.8" width="8" height="8" fill="#8C3B2E"/>
+<rect x="443.3" y="148.9" width="8" height="8" fill="#8C3B2E"/>
+<rect x="486.1" y="149.8" width="8" height="8" fill="#8C3B2E"/>
+<rect x="529.0" y="168.9" width="8" height="8" fill="#8C3B2E"/>
+<rect x="571.8" y="170.9" width="8" height="8" fill="#8C3B2E"/>
+<rect x="614.6" y="179.4" width="8" height="8" fill="#8C3B2E"/>
+<polyline points="104.8,249.8 147.6,237.6 190.4,223.7 233.3,205.2 276.1,190.1 318.9,171.6 361.7,157.5 404.5,153.2 447.3,152.4 490.1,161.1 533.0,172.3 575.8,171.1 618.6,182.9" fill="none" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="104.8" cy="249.8" r="3.5" fill="#fff" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="147.6" cy="237.6" r="3.5" fill="#fff" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="190.4" cy="223.7" r="3.5" fill="#fff" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="233.3" cy="205.2" r="3.5" fill="#fff" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="276.1" cy="190.1" r="3.5" fill="#fff" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="318.9" cy="171.6" r="3.5" fill="#fff" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="361.7" cy="157.5" r="3.5" fill="#fff" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="404.5" cy="153.2" r="3.5" fill="#fff" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="447.3" cy="152.4" r="3.5" fill="#fff" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="490.1" cy="161.1" r="3.5" fill="#fff" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="533.0" cy="172.3" r="3.5" fill="#fff" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="575.8" cy="171.1" r="3.5" fill="#fff" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="618.6" cy="182.9" r="3.5" fill="#fff" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="104.8" y="124.0" fill="#8C3B2E" text-anchor="start">field-cooled (FC)</text>
+<text x="301.8" y="200.4" fill="#2F5D7C" text-anchor="start">zero-field-cooled (ZFC)</text>
+<text x="393.8" y="105.7" fill="#2b2724" text-anchor="start">Curie law, independent spins</text>
+<text x="272.6" y="258.0" fill="#2b2724" text-anchor="start">critical temperature</text>
+</svg>

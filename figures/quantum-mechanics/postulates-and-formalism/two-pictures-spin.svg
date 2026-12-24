@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 350" width="720" height="350" font-family="DejaVu Sans, Verdana, sans-serif">
+<text x="175.0" y="22.0" fill="#2b2724" text-anchor="middle" font-size="14">Schrödinger picture: the state turns</text>
+<circle cx="175" cy="180" r="112" fill="none" stroke="#2b2724" stroke-opacity="0.35"/>
+<path d="M175 180H287" stroke="#8C3B2E" stroke-width="2.4" stroke-dasharray="2 4"/>
+<path d="M175.0 180.0L309.0 180.0" stroke="#2F5D7C" stroke-width="1.6" stroke-dasharray="7 4"/><polygon points="315.0,180.0 304.9,184.3 304.9,175.7" fill="#2F5D7C"/>
+<path d="M175.0 180.0L175.0 46.0" stroke="#2F5D7C" stroke-width="1.6" stroke-dasharray="7 4"/><polygon points="175.0,40.0 179.3,50.1 170.7,50.1" fill="#2F5D7C"/>
+<path d="M175.0 180.0L228.0 88.2" stroke="#8C3B2E" stroke-width="3"/><polygon points="231.0,83.0 229.6,93.9 222.2,89.6" fill="#8C3B2E"/>
+<path d="M231.0 83.0L231.0 180.0" stroke="#2b2724" stroke-dasharray="3 3"/>
+<path d="M175 180L231.0 180.0" stroke="#5B7F3A" stroke-width="5"/>
+<polyline points="201.0,180.0 200.9,178.3 200.8,176.6 200.5,174.9 200.1,173.3 199.6,171.6 199.0,170.1 198.3,168.5 197.5,167.0 196.6,165.6 195.6,164.2 194.5,162.9 193.4,161.6 192.1,160.5 190.8,159.4 189.4,158.4 188.0,157.5" fill="none" stroke="#2b2724" stroke-width="1.5"/><polygon points="188.0,157.5 196.8,159.2 192.1,165.5" fill="#2b2724"/>
+<text x="535.0" y="22.0" fill="#2b2724" text-anchor="middle" font-size="14">Heisenberg picture: the operators turn</text>
+<circle cx="535" cy="180" r="112" fill="none" stroke="#2b2724" stroke-opacity="0.35"/>
+<path d="M535 180V46" stroke="#2F5D7C" stroke-opacity="0.6" stroke-dasharray="2 4"/>
+<path d="M535.0 180.0L602.0 296.0" stroke="#2F5D7C" stroke-width="1.6" stroke-dasharray="7 4"/><polygon points="605.0,301.2 596.2,294.6 603.6,290.3" fill="#2F5D7C"/>
+<path d="M535.0 180.0L651.0 113.0" stroke="#2F5D7C" stroke-width="1.6" stroke-dasharray="7 4"/><polygon points="656.2,110.0 649.6,118.8 645.3,111.4" fill="#2F5D7C"/>
+<path d="M535.0 180.0L641.0 180.0" stroke="#8C3B2E" stroke-width="3"/><polygon points="647.0,180.0 636.9,184.3 636.9,175.7" fill="#8C3B2E"/>
+<path d="M647.0 180.0L563.0 228.5" stroke="#2b2724" stroke-dasharray="3 3"/>
+<path d="M535 180L563.0 228.5" stroke="#5B7F3A" stroke-width="5"/>
+<polyline points="561.0,180.0 560.9,181.7 560.8,183.4 560.5,185.1 560.1,186.7 559.6,188.4 559.0,189.9 558.3,191.5 557.5,193.0 556.6,194.4 555.6,195.8 554.5,197.1 553.4,198.4 552.1,199.5 550.8,200.6 549.4,201.6 548.0,202.5" fill="none" stroke="#2b2724" stroke-width="1.5"/><polygon points="548.0,202.5 552.1,194.5 556.8,200.8" fill="#2b2724"/>
+<text x="321.0" y="185.0" fill="#2F5D7C" text-anchor="start" font-size="15">x</text>
+<text x="163.0" y="48.0" fill="#2F5D7C" text-anchor="middle" font-size="15">y</text>
+<text x="241.0" y="70.0" fill="#8C3B2E" text-anchor="start" font-size="13">spin</text>
+<text x="203.0" y="200.0" fill="#5B7F3A" text-anchor="middle" font-size="13">0.5</text>
+<text x="202.0" y="168.0" fill="#2b2724" text-anchor="start" font-size="13">ωt</text>
+<text x="283.0" y="200.0" fill="#8C3B2E" text-anchor="end" font-size="11">spin at 0</text>
+<text x="613.0" y="313.2" fill="#2F5D7C" text-anchor="middle" font-size="13">x axis of X(t)</text>
+<text x="660.2" y="102.0" fill="#2F5D7C" text-anchor="start" font-size="15">y</text>
+<text x="527.0" y="56.0" fill="#2F5D7C" text-anchor="end" font-size="11">y axis at 0</text>
+<text x="653.0" y="185.0" fill="#8C3B2E" text-anchor="start" font-size="13">spin</text>
+<text x="539.0" y="220.0" fill="#5B7F3A" text-anchor="end" font-size="13">0.5</text>
+<text x="573.0" y="206.0" fill="#2b2724" text-anchor="start" font-size="13">ωt</text>
+</svg>

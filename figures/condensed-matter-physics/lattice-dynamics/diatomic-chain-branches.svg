@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 340" width="700" height="340" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<rect x="52" y="111.8" width="250" height="32.8" fill="#2b2724" fill-opacity="0.1"/>
+<g fill="none">
+<polyline points="52.0,144.5 56.2,145.0 60.3,146.5 64.5,148.8 68.7,151.7 72.8,155.1 77.0,158.7 81.2,162.7 85.3,166.8 89.5,171.2 93.7,175.6 97.8,180.2 102.0,184.9 106.2,189.7 110.3,194.6 114.5,199.6 118.7,204.7 122.8,209.8 127.0,215.0 131.2,220.2 135.3,225.5 139.5,230.8 143.7,236.2 147.8,241.6 152.0,247.0 156.2,252.5 160.3,257.9 164.5,263.4 168.7,269.0 172.8,274.5 177.0,280.0 181.2,274.5 185.3,269.0 189.5,263.4 193.7,257.9 197.8,252.5 202.0,247.0 206.2,241.6 210.3,236.2 214.5,230.8 218.7,225.5 222.8,220.2 227.0,215.0 231.2,209.8 235.3,204.7 239.5,199.6 243.7,194.6 247.8,189.7 252.0,184.9 256.2,180.2 260.3,175.6 264.5,171.2 268.7,166.8 272.8,162.7 277.0,158.7 281.2,155.1 285.3,151.7 289.5,148.8 293.7,146.5 297.8,145.0 302.0,144.5" stroke="#2F5D7C" stroke-width="2.2"/>
+<polyline points="52.0,111.8 56.2,111.3 60.3,110.2 64.5,108.4 68.7,106.2 72.8,103.8 77.0,101.3 81.2,98.6 85.3,96.0 89.5,93.4 93.7,90.9 97.8,88.4 102.0,86.0 106.2,83.8 110.3,81.6 114.5,79.5 118.7,77.6 122.8,75.7 127.0,74.0 131.2,72.4 135.3,71.0 139.5,69.7 143.7,68.5 147.8,67.4 152.0,66.5 156.2,65.8 160.3,65.1 164.5,64.6 168.7,64.3 172.8,64.1 177.0,64.0 181.2,64.1 185.3,64.3 189.5,64.6 193.7,65.1 197.8,65.8 202.0,66.5 206.2,67.4 210.3,68.5 214.5,69.7 218.7,71.0 222.8,72.4 227.0,74.0 231.2,75.7 235.3,77.6 239.5,79.5 243.7,81.6 247.8,83.8 252.0,86.0 256.2,88.4 260.3,90.9 264.5,93.4 268.7,96.0 272.8,98.6 277.0,101.3 281.2,103.8 285.3,106.2 289.5,108.4 293.7,110.2 297.8,111.3 302.0,111.8" stroke="#8C3B2E" stroke-width="2.2" stroke-dasharray="8 3"/>
+<path d="M177 280.0L292.0 127.5" stroke="#2b2724" stroke-dasharray="2 3"/>
+<path d="M52 28V280H302V28M52 280.0h-4M52 236.1h-4M52 192.1h-4M52 148.2h-4M52 104.3h-4M52 60.4h-4M52 280v4M177 280v4M302 280v4" stroke="#2b2724"/>
+</g>
+<text x="44.0" y="284.0" fill="#2b2724" text-anchor="end">0</text>
+<text x="44.0" y="240.1" fill="#2b2724" text-anchor="end">1</text>
+<text x="44.0" y="196.1" fill="#2b2724" text-anchor="end">2</text>
+<text x="44.0" y="152.2" fill="#2b2724" text-anchor="end">3</text>
+<text x="44.0" y="108.3" fill="#2b2724" text-anchor="end">4</text>
+<text x="44.0" y="64.4" fill="#2b2724" text-anchor="end">5</text>
+<text x="52.0" y="298.0" fill="#2b2724" text-anchor="middle">−π/a</text>
+<text x="177.0" y="298.0" fill="#2b2724" text-anchor="middle">0</text>
+<text x="302.0" y="298.0" fill="#2b2724" text-anchor="middle">π/a</text>
+<text x="177.0" y="320.0" fill="#2b2724" text-anchor="middle">wave number k</text>
+<text x="0.0" y="0.0" fill="#2b2724" text-anchor="middle" transform="translate(18 157.0) rotate(-90)">frequency (THz)</text>
+<text x="177.0" y="54.0" fill="#8C3B2E" text-anchor="middle">optical</text>
+<text x="124.5" y="240.5" fill="#2F5D7C" text-anchor="end">acoustic</text>
+<text x="177.0" y="132.1" fill="#2b2724" text-anchor="middle">no modes</text>
+<text x="232.0" y="248.4" fill="#2b2724" text-anchor="start">sound</text>
+<circle cx="208.2" cy="238.9" r="4"/>
+<text x="199.2" y="233.9" fill="#2b2724" text-anchor="middle" font-weight="bold">A</text>
+<text x="360.0" y="30.0" fill="#2b2724" text-anchor="start"><tspan font-weight="bold">A</tspan>  acoustic, long wave</text>
+<path d="M360 62H686" stroke="#2b2724" stroke-width="0.7"/>
+<path d="M363 62V45.3" stroke="#2b2724" stroke-width="0.8"/>
+<circle cx="363" cy="45.3" r="4" fill="#fff" stroke="#8C3B2E" stroke-width="2"/>
+<path d="M383 62V46.3" stroke="#2b2724" stroke-width="0.8"/>
+<circle cx="383" cy="46.3" r="5.5" fill="#2F5D7C"/>
+<path d="M403 62V50.2" stroke="#2b2724" stroke-width="0.8"/>
+<circle cx="403" cy="50.2" r="4" fill="#fff" stroke="#8C3B2E" stroke-width="2"/>
+<path d="M423 62V55.5" stroke="#2b2724" stroke-width="0.8"/>
+<circle cx="423" cy="55.5" r="5.5" fill="#2F5D7C"/>
+<circle cx="443" cy="62.0" r="4" fill="#fff" stroke="#8C3B2E" stroke-width="2"/>
+<path d="M463 62V68.5" stroke="#2b2724" stroke-width="0.8"/>
+<circle cx="463" cy="68.5" r="5.5" fill="#2F5D7C"/>
+<path d="M483 62V73.8" stroke="#2b2724" stroke-width="0.8"/>
+<circle cx="483" cy="73.8" r="4" fill="#fff" stroke="#8C3B2E" stroke-width="2"/>
+<path d="M503 62V77.7" stroke="#2b2724" stroke-width="0.8"/>
+<circle cx="503" cy="77.7" r="5.5" fill="#2F5D7C"/>
+<path d="M523 62V78.7" stroke="#2b2724" stroke-width="0.8"/>
+<circle cx="523" cy="78.7" r="4" fill="#fff" stroke="#8C3B2E" stroke-width="2"/>
+<path d="M543 62V77.7" stroke="#2b2724" stroke-width="0.8"/>
+<circle cx="543" cy="77.7" r="5.5" fill="#2F5D7C"/>
+<path d="M563 62V73.8" stroke="#2b2724" stroke-width="0.8"/>
+<circle cx="563" cy="73.8" r="4" fill="#fff" stroke="#8C3B2E" stroke-width="2"/>
+<path d="M583 62V68.5" stroke="#2b2724" stroke-width="0.8"/>
+<circle cx="583" cy="68.5" r="5.5" fill="#2F5D7C"/>
+<circle cx="603" cy="62.0" r="4" fill="#fff" stroke="#8C3B2E" stroke-width="2"/>
+<path d="M623 62V55.5" stroke="#2b2724" stroke-width="0.8"/>
+<circle cx="623" cy="55.5" r="5.5" fill="#2F5D7C"/>
+<path d="M643 62V50.2" stroke="#2b2724" stroke-width="0.8"/>
+<circle cx="643" cy="50.2" r="4" fill="#fff" stroke="#8C3B2E" stroke-width="2"/>
+<path d="M663 62V46.3" stroke="#2b2724" stroke-width="0.8"/>
+<circle cx="663" cy="46.3" r="5.5" fill="#2F5D7C"/>
+<path d="M683 62V45.3" stroke="#2b2724" stroke-width="0.8"/>
+<circle cx="683" cy="45.3" r="4" fill="#fff" stroke="#8C3B2E" stroke-width="2"/>
+<circle cx="177.0" cy="64.0" r="4"/>
+<text x="168.0" y="79.0" fill="#2b2724" text-anchor="middle" font-weight="bold">B</text>
+<text x="360.0" y="102.0" fill="#2b2724" text-anchor="start"><tspan font-weight="bold">B</tspan>  optical, k = 0</text>
+<path d="M360 134H686" stroke="#2b2724" stroke-width="0.7"/>
+<path d="M363 134V117.0" stroke="#2b2724" stroke-width="0.8"/>
+<circle cx="363" cy="117.0" r="4" fill="#fff" stroke="#8C3B2E" stroke-width="2"/>
+<path d="M383 134V145.0" stroke="#2b2724" stroke-width="0.8"/>
+<circle cx="383" cy="145.0" r="5.5" fill="#2F5D7C"/>
+<path d="M403 134V117.0" stroke="#2b2724" stroke-width="0.8"/>
+<circle cx="403" cy="117.0" r="4" fill="#fff" stroke="#8C3B2E" stroke-width="2"/>
+<path d="M423 134V145.0" stroke="#2b2724" stroke-width="0.8"/>
+<circle cx="423" cy="145.0" r="5.5" fill="#2F5D7C"/>
+<path d="M443 134V117.0" stroke="#2b2724" stroke-width="0.8"/>
+<circle cx="443" cy="117.0" r="4" fill="#fff" stroke="#8C3B2E" stroke-width="2"/>
+<path d="M463 134V145.0" stroke="#2b2724" stroke-width="0.8"/>
+<circle cx="463" cy="145.0" r="5.5" fill="#2F5D7C"/>
+<path d="M483 134V117.0" stroke="#2b2724" stroke-width="0.8"/>
+<circle cx="483" cy="117.0" r="4" fill="#fff" stroke="#8C3B2E" stroke-width="2"/>
+<path d="M503 134V145.0" stroke="#2b2724" stroke-width="0.8"/>
+<circle cx="503" cy="145.0" r="5.5" fill="#2F5D7C"/>
+<path d="M523 134V117.0" stroke="#2b2724" stroke-width="0.8"/>
+<circle cx="523" cy="117.0" r="4" fill="#fff" stroke="#8C3B2E" stroke-width="2"/>
+<path d="M543 134V145.0" stroke="#2b2724" stroke-width="0.8"/>
+<circle cx="543" cy="145.0" r="5.5" fill="#2F5D7C"/>
+<path d="M563 134V117.0" stroke="#2b2724" stroke-width="0.8"/>
+<circle cx="563" cy="117.0" r="4" fill="#fff" stroke="#8C3B2E" stroke-width="2"/>
+<path d="M583 134V145.0" stroke="#2b2724" stroke-width="0.8"/>
+<circle cx="583" cy="145.0" r="5.5" fill="#2F5D7C"/>
+<path d="M603 134V117.0" stroke="#2b2724" stroke-width="0.8"/>
+<circle cx="603" cy="117.0" r="4" fill="#fff" stroke="#8C3B2E" stroke-width="2"/>
+<path d="M623 134V145.0" stroke="#2b2724" stroke-width="0.8"/>
+<circle cx="623" cy="145.0" r="5.5" fill="#2F5D7C"/>
+<path d="M643 134V117.0" stroke="#2b2724" stroke-width="0.8"/>
+<circle cx="643" cy="117.0" r="4" fill="#fff" stroke="#8C3B2E" stroke-width="2"/>
+<path d="M663 134V145.0" stroke="#2b2724" stroke-width="0.8"/>
+<circle cx="663" cy="145.0" r="5.5" fill="#2F5D7C"/>
+<path d="M683 134V117.0" stroke="#2b2724" stroke-width="0.8"/>
+<circle cx="683" cy="117.0" r="4" fill="#fff" stroke="#8C3B2E" stroke-width="2"/>
+<circle cx="302.0" cy="144.5" r="4"/>
+<text x="311.0" y="148.5" fill="#2b2724" text-anchor="middle" font-weight="bold">C</text>
+<text x="360.0" y="174.0" fill="#2b2724" text-anchor="start"><tspan font-weight="bold">C</tspan>  acoustic, k = π/a: only Cl moves</text>
+<path d="M360 206H686" stroke="#2b2724" stroke-width="0.7"/>
+<circle cx="363" cy="206.0" r="4" fill="#fff" stroke="#8C3B2E" stroke-width="2"/>
+<path d="M383 206V189.0" stroke="#2b2724" stroke-width="0.8"/>
+<circle cx="383" cy="189.0" r="5.5" fill="#2F5D7C"/>
+<circle cx="403" cy="206.0" r="4" fill="#fff" stroke="#8C3B2E" stroke-width="2"/>
+<path d="M423 206V223.0" stroke="#2b2724" stroke-width="0.8"/>
+<circle cx="423" cy="223.0" r="5.5" fill="#2F5D7C"/>
+<circle cx="443" cy="206.0" r="4" fill="#fff" stroke="#8C3B2E" stroke-width="2"/>
+<path d="M463 206V189.0" stroke="#2b2724" stroke-width="0.8"/>
+<circle cx="463" cy="189.0" r="5.5" fill="#2F5D7C"/>
+<circle cx="483" cy="206.0" r="4" fill="#fff" stroke="#8C3B2E" stroke-width="2"/>
+<path d="M503 206V223.0" stroke="#2b2724" stroke-width="0.8"/>
+<circle cx="503" cy="223.0" r="5.5" fill="#2F5D7C"/>
+<circle cx="523" cy="206.0" r="4" fill="#fff" stroke="#8C3B2E" stroke-width="2"/>
+<path d="M543 206V189.0" stroke="#2b2724" stroke-width="0.8"/>
+<circle cx="543" cy="189.0" r="5.5" fill="#2F5D7C"/>
+<circle cx="563" cy="206.0" r="4" fill="#fff" stroke="#8C3B2E" stroke-width="2"/>
+<path d="M583 206V223.0" stroke="#2b2724" stroke-width="0.8"/>
+<circle cx="583" cy="223.0" r="5.5" fill="#2F5D7C"/>
+<circle cx="603" cy="206.0" r="4" fill="#fff" stroke="#8C3B2E" stroke-width="2"/>
+<path d="M623 206V189.0" stroke="#2b2724" stroke-width="0.8"/>
+<circle cx="623" cy="189.0" r="5.5" fill="#2F5D7C"/>
+<circle cx="643" cy="206.0" r="4" fill="#fff" stroke="#8C3B2E" stroke-width="2"/>
+<path d="M663 206V223.0" stroke="#2b2724" stroke-width="0.8"/>
+<circle cx="663" cy="223.0" r="5.5" fill="#2F5D7C"/>
+<circle cx="683" cy="206.0" r="4" fill="#fff" stroke="#8C3B2E" stroke-width="2"/>
+<circle cx="302.0" cy="111.8" r="4"/>
+<text x="311.0" y="115.8" fill="#2b2724" text-anchor="middle" font-weight="bold">D</text>
+<text x="360.0" y="246.0" fill="#2b2724" text-anchor="start"><tspan font-weight="bold">D</tspan>  optical, k = π/a: only Na moves</text>
+<path d="M360 278H686" stroke="#2b2724" stroke-width="0.7"/>
+<path d="M363 278V261.0" stroke="#2b2724" stroke-width="0.8"/>
+<circle cx="363" cy="261.0" r="4" fill="#fff" stroke="#8C3B2E" stroke-width="2"/>
+<circle cx="383" cy="278.0" r="5.5" fill="#2F5D7C"/>
+<path d="M403 278V295.0" stroke="#2b2724" stroke-width="0.8"/>
+<circle cx="403" cy="295.0" r="4" fill="#fff" stroke="#8C3B2E" stroke-width="2"/>
+<circle cx="423" cy="278.0" r="5.5" fill="#2F5D7C"/>
+<path d="M443 278V261.0" stroke="#2b2724" stroke-width="0.8"/>
+<circle cx="443" cy="261.0" r="4" fill="#fff" stroke="#8C3B2E" stroke-width="2"/>
+<circle cx="463" cy="278.0" r="5.5" fill="#2F5D7C"/>
+<path d="M483 278V295.0" stroke="#2b2724" stroke-width="0.8"/>
+<circle cx="483" cy="295.0" r="4" fill="#fff" stroke="#8C3B2E" stroke-width="2"/>
+<circle cx="503" cy="278.0" r="5.5" fill="#2F5D7C"/>
+<path d="M523 278V261.0" stroke="#2b2724" stroke-width="0.8"/>
+<circle cx="523" cy="261.0" r="4" fill="#fff" stroke="#8C3B2E" stroke-width="2"/>
+<circle cx="543" cy="278.0" r="5.5" fill="#2F5D7C"/>
+<path d="M563 278V295.0" stroke="#2b2724" stroke-width="0.8"/>
+<circle cx="563" cy="295.0" r="4" fill="#fff" stroke="#8C3B2E" stroke-width="2"/>
+<circle cx="583" cy="278.0" r="5.5" fill="#2F5D7C"/>
+<path d="M603 278V261.0" stroke="#2b2724" stroke-width="0.8"/>
+<circle cx="603" cy="261.0" r="4" fill="#fff" stroke="#8C3B2E" stroke-width="2"/>
+<circle cx="623" cy="278.0" r="5.5" fill="#2F5D7C"/>
+<path d="M643 278V295.0" stroke="#2b2724" stroke-width="0.8"/>
+<circle cx="643" cy="295.0" r="4" fill="#fff" stroke="#8C3B2E" stroke-width="2"/>
+<circle cx="663" cy="278.0" r="5.5" fill="#2F5D7C"/>
+<path d="M683 278V261.0" stroke="#2b2724" stroke-width="0.8"/>
+<circle cx="683" cy="261.0" r="4" fill="#fff" stroke="#8C3B2E" stroke-width="2"/>
+<circle cx="440" cy="322" r="4" fill="#fff" stroke="#8C3B2E" stroke-width="2"/><circle cx="560" cy="322" r="5.5" fill="#2F5D7C"/>
+<text x="450.0" y="326.0" fill="#8C3B2E" text-anchor="start">Na (light)</text>
+<text x="571.0" y="326.0" fill="#2F5D7C" text-anchor="start">Cl (heavy)</text>
+</svg>
