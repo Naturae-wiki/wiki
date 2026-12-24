@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 300" width="660" height="300" font-family="Helvetica, Arial, sans-serif">
+<path d="M60 30 V250 H320" fill="none" stroke="#2b2724" stroke-width="1.2"/>
+<path d="M420 30 V250 H630" fill="none" stroke="#2b2724" stroke-width="1.2"/>
+<line x1="60" y1="250" x2="60" y2="255" stroke="#2b2724"/>
+<text x="60" y="268" font-size="11" text-anchor="middle" fill="#2b2724">0</text>
+<line x1="112" y1="250" x2="112" y2="255" stroke="#2b2724"/>
+<text x="112" y="268" font-size="11" text-anchor="middle" fill="#2b2724">300</text>
+<line x1="164" y1="250" x2="164" y2="255" stroke="#2b2724"/>
+<text x="164" y="268" font-size="11" text-anchor="middle" fill="#2b2724">600</text>
+<line x1="216" y1="250" x2="216" y2="255" stroke="#2b2724"/>
+<text x="216" y="268" font-size="11" text-anchor="middle" fill="#2b2724">900</text>
+<line x1="268" y1="250" x2="268" y2="255" stroke="#2b2724"/>
+<text x="268" y="268" font-size="11" text-anchor="middle" fill="#2b2724">1200</text>
+<line x1="320" y1="250" x2="320" y2="255" stroke="#2b2724"/>
+<text x="320" y="268" font-size="11" text-anchor="middle" fill="#2b2724">1500</text>
+<line x1="55" y1="228" x2="60" y2="228" stroke="#2b2724"/>
+<text x="51" y="232" font-size="11" text-anchor="end" fill="#2b2724">20</text>
+<line x1="55" y1="184" x2="60" y2="184" stroke="#2b2724"/>
+<text x="51" y="188" font-size="11" text-anchor="end" fill="#2b2724">22</text>
+<line x1="55" y1="140" x2="60" y2="140" stroke="#2b2724"/>
+<text x="51" y="144" font-size="11" text-anchor="end" fill="#2b2724">24</text>
+<line x1="55" y1="96" x2="60" y2="96" stroke="#2b2724"/>
+<text x="51" y="100" font-size="11" text-anchor="end" fill="#2b2724">26</text>
+<line x1="55" y1="52" x2="60" y2="52" stroke="#2b2724"/>
+<text x="51" y="56" font-size="11" text-anchor="end" fill="#2b2724">28</text>
+<text x="190" y="288" font-size="12" text-anchor="middle" fill="#2b2724">time t (s)</text>
+<text x="22" y="140" font-size="12" text-anchor="middle" fill="#2b2724" transform="rotate(-90 22 140)">T (°C)</text>
+<text x="70" y="22" font-size="12" text-anchor="start" fill="#2b2724">(a) heating and cooling</text>
+<line x1="164" y1="30" x2="164" y2="250" stroke="#B07A2A" stroke-dasharray="2 4"/>
+<text x="168" y="244" font-size="10" text-anchor="start" fill="#B07A2A">heater off</text>
+<line x1="60" y1="228" x2="164" y2="48" stroke="#2F5D7C" stroke-width="2" stroke-dasharray="7 4"/>
+<rect x="160" y="44" width="8" height="8" fill="#2F5D7C"/>
+<text x="172" y="44" font-size="11" text-anchor="start" fill="#2F5D7C">no loss 28.17 °C</text>
+<polyline points="60,228 64,221 69,213 73,206 77,198 82,191 86,184 90,177 95,170 99,162 103,155 108,148 112,141 116,135 121,128 125,121 129,114 134,107 138,101 142,94 147,87 151,81 155,74 160,68 164,61 168,62 173,63 177,64 181,65 186,66 190,67 194,68 199,69 203,70 207,71 212,72 216,73 220,74 225,75 229,76 233,77 238,78 242,79 246,80 251,81 255,82 259,83 264,84 268,84 272,85 277,86 281,87 285,88 290,89 294,90 298,91 303,91 307,92 311,93 316,94 320,95" fill="none" stroke="#8C3B2E" stroke-width="2"/>
+<circle cx="164" cy="61" r="4.5" fill="#8C3B2E"/>
+<text x="172" y="91" font-size="11" text-anchor="start" fill="#8C3B2E">read 27.58 °C</text>
+<line x1="154" y1="48" x2="154" y2="61" stroke="#2b2724" stroke-width="1.2"/>
+<text x="150" y="58" font-size="11" text-anchor="end" fill="#2b2724">0.58 K</text>
+<line x1="420" y1="250" x2="420" y2="255" stroke="#2b2724"/>
+<text x="420" y="268" font-size="11" text-anchor="middle" fill="#2b2724">600</text>
+<line x1="490" y1="250" x2="490" y2="255" stroke="#2b2724"/>
+<text x="490" y="268" font-size="11" text-anchor="middle" fill="#2b2724">900</text>
+<line x1="560" y1="250" x2="560" y2="255" stroke="#2b2724"/>
+<text x="560" y="268" font-size="11" text-anchor="middle" fill="#2b2724">1200</text>
+<line x1="630" y1="250" x2="630" y2="255" stroke="#2b2724"/>
+<text x="630" y="268" font-size="11" text-anchor="middle" fill="#2b2724">1500</text>
+<line x1="415" y1="250" x2="420" y2="250" stroke="#2b2724"/>
+<text x="411" y="254" font-size="11" text-anchor="end" fill="#2b2724">1.7</text>
+<line x1="415" y1="195" x2="420" y2="195" stroke="#2b2724"/>
+<text x="411" y="199" font-size="11" text-anchor="end" fill="#2b2724">1.8</text>
+<line x1="415" y1="140" x2="420" y2="140" stroke="#2b2724"/>
+<text x="411" y="144" font-size="11" text-anchor="end" fill="#2b2724">1.9</text>
+<line x1="415" y1="85" x2="420" y2="85" stroke="#2b2724"/>
+<text x="411" y="89" font-size="11" text-anchor="end" fill="#2b2724">2.0</text>
+<line x1="415" y1="30" x2="420" y2="30" stroke="#2b2724"/>
+<text x="411" y="34" font-size="11" text-anchor="end" fill="#2b2724">2.1</text>
+<text x="525" y="288" font-size="12" text-anchor="middle" fill="#2b2724">time t (s)</text>
+<text x="380" y="140" font-size="12" text-anchor="middle" fill="#2b2724" transform="rotate(-90 380 140)">ln(ΔT/K)</text>
+<text x="430" y="22" font-size="12" text-anchor="start" fill="#2b2724">(b) cooling: slope −k</text>
+<line x1="420" y1="71" x2="630" y2="195" stroke="#5B7F3A" stroke-width="1.5" stroke-dasharray="2 3"/>
+<polygon points="420,65 415,75 425,75" fill="#5B7F3A"/>
+<polygon points="443,79 438,89 448,89" fill="#5B7F3A"/>
+<polygon points="467,92 462,102 472,102" fill="#5B7F3A"/>
+<polygon points="490,106 485,116 495,116" fill="#5B7F3A"/>
+<polygon points="513,120 508,130 518,130" fill="#5B7F3A"/>
+<polygon points="537,134 532,144 542,144" fill="#5B7F3A"/>
+<polygon points="560,147 555,157 565,157" fill="#5B7F3A"/>
+<polygon points="583,161 578,171 588,171" fill="#5B7F3A"/>
+<polygon points="607,175 602,185 612,185" fill="#5B7F3A"/>
+<polygon points="630,189 625,199 635,199" fill="#5B7F3A"/>
+<text x="625" y="70" font-size="11" text-anchor="end" fill="#5B7F3A">k = 1/(4000 s)</text>
+<text x="625" y="86" font-size="11" text-anchor="end" fill="#2b2724">ΔT = T − T_room</text>
+</svg>
