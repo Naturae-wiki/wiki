@@ -110,4 +110,4 @@ The irreducible representations are labelled by $j=0,\tfrac12,1,\dots$ with dime
 
 ## Where it leads
 
-In physics $\mathrm{SU}(2)$ appears as spin, as the isospin that relates proton and neutron, and as the weak-isospin gauge group of the electroweak theory. Its two commuting copies organise the representations of the [Lorentz group](lorentz-and-poincare-groups.md), and it sits inside [SU(3)](su3-group.md) in three different ways. The general pattern for $N\times N$ matrices is on the page [SU(N)](sun-groups.md).
+In physics $\mathrm{SU}(2)$ appears as spin, as the isospin that relates proton and neutron, and as the weak-isospin gauge group of the electroweak theory. Its two commuting copies organise the representations of the [Lorentz group](lorentz-and-poincare-groups.md), and it sits inside [SU(3)](su3-group.md) in several ways, for example as the isospin, U-spin and V-spin subgroups. The general pattern for $N\times N$ matrices is on the page [SU(N)](sun-groups.md).
