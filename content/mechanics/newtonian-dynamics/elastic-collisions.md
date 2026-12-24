@@ -74,7 +74,7 @@ $$
 \frac{\tfrac12m_2v_2'^2}{\tfrac12m_1v_1^2} = \frac{m_2}{m_1}\left(\frac{2m_1}{m_1 + m_2}\right)^2 = \frac{4m_1m_2}{(m_1 + m_2)^2} .
 $$
 
-It is a pure number, unchanged if the two masses are exchanged, and it reaches its maximum of $1$ when $m_1 = m_2$. Unequal masses exchange energy poorly, whichever is the heavier.
+It is a pure number, unchanged if the two masses are exchanged, and it reaches its maximum of $1$ when $m_1 = m_2$. Very unequal masses exchange energy poorly, whichever is the heavier.
 
 This decides how fast neutrons are slowed down in a nuclear reactor. A neutron has a mass of about $1$ atomic mass unit. In a head-on elastic collision it gives up
 

@@ -70,6 +70,8 @@ $$
 \{Q_i,P_j\}=\sum_k\frac{\partial Q_i}{\partial q_k}\frac{\partial P_j}{\partial p_k}=\sum_k\frac{\partial Q_i}{\partial q_k}\frac{\partial q_k}{\partial Q_j}=\delta_{ij} .
 $$
 
+The brackets $\{Q_i,Q_j\}$ vanish because no $Q_i$ contains a momentum, and $\{P_i,P_j\}=0$ follows from the equality of the mixed derivatives of $q_k(Q)$.
+
 For plane polar coordinates it gives $p_r=(xp_x+yp_y)/r$ and $p_\varphi=xp_y-yp_x$. At $(x,y)=(3,4)\unit m$ with $(p_x,p_y)=(2,1)\unit{kg\,m/s}$, these are $p_r=2\unit{kg\,m/s}$ and $p_\varphi=-5\unit{kg\,m^2/s}$. The kinetic term agrees: $p_x^2+p_y^2=5$ and $p_r^2+p_\varphi^2/r^2=4+25/25=5$, in $\mathrm{(kg\,m/s)^2}$.
 
 **The motion itself.** The map from the state at time $0$ to the state at time $t$ is canonical for any Hamiltonian. For a free particle, $Q=q+pt/m$, $P=p$ has $\{Q,P\}=1$. The general proof uses the small steps built in [generating functions](generating-functions.md).
@@ -90,11 +92,11 @@ A further step to polar variables in this plane makes the new coordinate an angl
 
 ## When the transformation depends on time
 
-Then $K$ is not just $H$ rewritten. Go to a frame moving at speed $v$: $Q=q-vt$, $P=p-mv$, with $\{Q,P\}=1$. For a free particle $H=p^2/2m$, but $\dot Q=p/m-v=P/m$, so the correct Hamiltonian is $K=P^2/2m$. With $m=2\unit{kg}$, $v=3\unit{m/s}$ and $p=10\unit{kg\,m/s}$, $H=25\unit J$, while $P=4\unit{kg\,m/s}$ and $K=4\unit J$. Substituting alone would give $(P+mv)^2/2m$ and the wrong velocity. The general rule for the extra term is derived with [generating functions](generating-functions.md).
+Then $K$ is not just $H$ rewritten. Go to a frame moving at speed $v$: $Q=q-vt$, $P=p-mv$, with $\{Q,P\}=1$. For a free particle $H=p^2/2m$, but $\dot Q=p/m-v=P/m$, so a correct Hamiltonian is $K=P^2/2m$ (up to an added constant). With $m=2\unit{kg}$, $v=3\unit{m/s}$ and $p=10\unit{kg\,m/s}$, $H=25\unit J$, while $P=4\unit{kg\,m/s}$ and $K=4\unit J$. Substituting alone would give $(P+mv)^2/2m$ and the wrong velocity. The general rule for the extra term is derived with [generating functions](generating-functions.md).
 
 ## How to test a given map
 
-To decide whether a proposed change of variables is canonical, write $Q_i$ and $P_i$ in terms of the old variables, compute the brackets $\{Q_i,P_j\}$, $\{Q_i,Q_j\}$ and $\{P_i,P_j\}$ for all pairs, and compare them with $\delta_{ij}$, $0$ and $0$. No Hamiltonian is needed: the test concerns the variables alone, and a map that passes it works for every system. As an example, let $Q=\ln q$ and $P=qp$ for $q>0$ (with $q$ measured in some unit of length). Then $\{Q,P\}=\frac1q\cdot q-0\cdot p=1$, so the pair is canonical. With $Q=\ln q$ and $P=p$, on the other hand, $\{Q,P\}=1/q$, which is not even constant, and no Hamiltonian $K$ exists that would work for every $H$.
+To decide whether a proposed change of variables is canonical, write $Q_i$ and $P_i$ in terms of the old variables, compute the brackets $\{Q_i,P_j\}$, $\{Q_i,Q_j\}$ and $\{P_i,P_j\}$ for all pairs, and compare them with $\delta_{ij}$, $0$ and $0$. No Hamiltonian is needed: the test concerns the variables alone, and a map that passes it works for every system. As an example, let $Q=\ln q$ and $P=qp$ for $q>0$ (with $q$ measured in some unit of length). Then $\{Q,P\}=\frac1q\cdot q-0\cdot p=1$, so the pair is canonical. With $Q=\ln q$ and $P=p$, on the other hand, $\{Q,P\}=1/q$, which is not even constant, and for most Hamiltonians, already for $H=p^2/2m$, no $K$ gives the right equations.
 
 ## Common mistakes and limits
 

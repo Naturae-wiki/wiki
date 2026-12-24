@@ -78,7 +78,7 @@ $$
 \mu_s \ge \frac{\beta}{1 + \beta}\tan\theta .
 $$
 
-For a solid cylinder this reads $\tan\theta \le 3\mu_s$; in the example it needs only $\mu_s \ge 0.12$. A hoop needs more grip than a sphere on the same slope, as the figure shows, because more torque is needed to spin it up. On steeper or icier slopes the body slides as it turns, friction becomes kinetic, and mechanical energy is lost.
+For a solid cylinder this reads $\tan\theta \le 3\mu_s$; in the example it needs only $\mu_s \approx 0.12$ or more. A hoop needs more grip than a sphere on the same slope, as the figure shows, because more torque is needed to spin it up. On steeper or icier slopes the body slides as it turns, friction becomes kinetic, and mechanical energy is lost.
 
 ![Left: forces on a body rolling down an incline (not to scale). Friction $f$ points up the slope and supplies the torque that spins the body up. Right: smallest coefficient of static friction for rolling without slipping against the slope angle, for a hoop, a solid cylinder and a solid sphere.](../../../figures/mechanics/rigid-body/rolling-incline-forces.svg)
 

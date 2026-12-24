@@ -98,7 +98,7 @@ that is $r = 0.60\unit{m}$, the start, and $r = 0.25\unit{m}$. The speed at the 
 
 ## Which orbits close?
 
-A bounded orbit swings between a smallest and a largest distance. Whether it retraces itself depends on the angle turned during one swing. For most force laws that angle does not fit into a whole number of turns, and the orbit is a rosette that never closes, like the middle panel. **Bertrand's theorem** (1873) says that among all central forces with potential $U(r)$ only two make *every* bounded orbit close: the attractive inverse square and Hooke's law. Closure is thus a sensitive test. A slow turning of a planet's ellipse reveals either the pull of other planets or a departure from the pure inverse square, and a small unexplained part of Mercury's turning was one of the first successes of general relativity.
+A bounded orbit swings between a smallest and a largest distance. Whether it retraces itself depends on the angle turned during one swing. For most force laws that angle is not, in general, a rational fraction of a full turn, and the orbit is a rosette that never closes, like the middle panel. **Bertrand's theorem** (1873) says that among all central forces with potential $U(r)$ only two make *every* bounded orbit close: the attractive inverse square and Hooke's law. Closure is thus a sensitive test. A slow turning of a planet's ellipse reveals either the pull of other planets or a departure from the pure inverse square, and a small unexplained part of Mercury's turning was one of the first successes of general relativity.
 
 ## Common mistakes and limits
 

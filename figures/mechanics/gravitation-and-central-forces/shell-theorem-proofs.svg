@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 300" width="660" height="300" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.5" fill="#2b2724" stroke-linejoin="round">
+<path d="M20 150a85 85 0 1 0 170 0a85 85 0 1 0 -170 0" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M158.5 83.9L156.2 82.1L153.8 80.4L151.3 78.7L148.8 77.1L148.8 222.9L151.3 221.3L153.8 219.6L156.2 217.9L158.5 216.1Z" fill="#B07A2A" stroke="#B07A2A" stroke-width="1" fill-opacity="0.35"/>
+<path d="M105 150H320" fill="none" stroke="#2b2724" stroke-width="1" stroke-dasharray="5 3"/>
+<path d="M105.0 150.0L153.8 80.4" fill="none" stroke="#2F5D7C" stroke-width="1.6"/>
+<path d="M153.8 80.4L320.0 150.0" fill="none" stroke="#8C3B2E" stroke-width="1.6"/>
+<path d="M129.0 150.0L128.8 147.1L128.3 144.3L127.5 141.5L126.3 138.9L124.8 136.4L123.0 134.2L121.0 132.1L118.8 130.3" fill="none" stroke="#2b2724" stroke-width="1.0"/>
+<circle cx="105.0" cy="150.0" r="3" fill="#2b2724"/>
+<circle cx="320.0" cy="150.0" r="5" fill="#2b2724"/>
+<text x="133.0" y="138.0" fill="#2b2724" text-anchor="start"><tspan font-style="italic">θ</tspan></text>
+<text x="119.0" y="105.0" fill="#2F5D7C" text-anchor="end"><tspan font-style="italic">R</tspan></text>
+<text x="255.0" y="104.0" fill="#8C3B2E" text-anchor="start"><tspan font-style="italic">ℓ</tspan></text>
+<text x="235.0" y="167.0" fill="#2b2724" text-anchor="start"><tspan font-style="italic">s</tspan></text>
+<text x="320.0" y="171.0" fill="#2b2724" text-anchor="middle"><tspan font-style="italic">m</tspan></text>
+<text x="163.8" y="243.0" fill="#B07A2A" text-anchor="start">ring: all of it at</text>
+<text x="163.8" y="259.0" fill="#B07A2A" text-anchor="start">distance <tspan font-style="italic">ℓ</tspan> from <tspan font-style="italic">m</tspan></text>
+<text x="20.0" y="24.0" fill="#2b2724" text-anchor="start">mass outside: add up rings</text>
+<path d="M415 160a105 105 0 1 0 210 0a105 105 0 1 0 -210 0" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M548.0 128.0L611.5 108.6L610.4 106.5L609.1 104.5L607.9 102.6L606.6 100.7L605.3 98.8L604.0 97.0L602.6 95.2L601.2 93.4Z" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1" fill-opacity="0.18"/>
+<path d="M611.5 108.6L610.4 106.5L609.1 104.5L607.9 102.6L606.6 100.7L605.3 98.8L604.0 97.0L602.6 95.2L601.2 93.4" fill="none" stroke="#2F5D7C" stroke-width="5"/>
+<path d="M548.0 128.0L415.3 168.6L415.9 173.5L416.6 178.4L417.6 183.3L418.9 188.2L420.3 193.0L422.0 197.8L424.0 202.5L426.2 207.1Z" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1" fill-opacity="0.18"/>
+<path d="M415.3 168.6L415.9 173.5L416.6 178.4L417.6 183.3L418.9 188.2L420.3 193.0L422.0 197.8L424.0 202.5L426.2 207.1" fill="none" stroke="#8C3B2E" stroke-width="5"/>
+<circle cx="548.0" cy="128.0" r="4" fill="#2b2724"/>
+<text x="546.0" y="117.0" fill="#2b2724" text-anchor="middle"><tspan font-style="italic">P</tspan></text>
+<text x="592.0" y="126.0" fill="#2F5D7C" text-anchor="start"><tspan font-style="italic">ℓ</tspan><tspan dy="4" font-size="11">1</tspan></text>
+<text x="476.0" y="138.0" fill="#8C3B2E" text-anchor="start"><tspan font-style="italic">ℓ</tspan><tspan dy="4" font-size="11">2</tspan></text>
+<text x="376.0" y="24.0" fill="#2b2724" text-anchor="start">mass inside: opposite patches cancel</text>
+<text x="652.0" y="72.0" fill="#2F5D7C" text-anchor="end">mass ∝ <tspan font-style="italic">ℓ</tspan>₁²</text>
+<text x="414.0" y="244.0" fill="#8C3B2E" text-anchor="end">mass ∝ <tspan font-style="italic">ℓ</tspan>₂²</text>
+<text x="520.0" y="288.0" fill="#2b2724" text-anchor="middle">pull ∝ mass / <tspan font-style="italic">ℓ</tspan>²: the same from both</text>
+</svg>

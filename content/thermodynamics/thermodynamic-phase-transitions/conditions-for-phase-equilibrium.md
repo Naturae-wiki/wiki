@@ -92,7 +92,7 @@ $$
 \mu_i^{(1)} = \mu_i^{(2)}
 $$
 
-for every species that can pass between the phases. The compositions generally *differ*: the vapour above a mixture of water and ethanol is richer in ethanol, although each substance has the same chemical potential in both phases. If a membrane stops one species, its condition is dropped and a pressure difference can remain, which is [osmotic pressure](../open-and-chemical-systems/osmotic-pressure.md).
+for every species that can pass between the phases. The compositions generally *differ*: the vapour above a dilute solution of ethanol in water is richer in ethanol than the liquid, although each substance has the same chemical potential in both phases. If a membrane stops one species, its condition is dropped and a pressure difference can remain, which is [osmotic pressure](../open-and-chemical-systems/osmotic-pressure.md).
 
 ## Common mistakes and limits
 

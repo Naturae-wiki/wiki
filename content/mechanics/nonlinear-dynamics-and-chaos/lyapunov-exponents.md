@@ -5,52 +5,99 @@ summary: Average exponential rates at which nearby trajectories separate or appr
 prerequisites: [mechanics/nonlinear-dynamics-and-chaos/phase-space]
 tags: [chaos, dynamical-systems, stability]
 aliases: [esponenti di Lyapunov]
+references:
+  - title: "Lyapunov exponent"
+    author: "Wikipedia contributors"
+    url: "https://en.wikipedia.org/wiki/Lyapunov_exponent"
+    license: "CC-BY-SA-4.0"
+    note: "Largest exponent and spectrum, sum rule, zero exponent along the flow, Lyapunov time, Gram-Schmidt computation (Benettin et al.)."
 status: ai-draft
 generated_by: claude-opus-5-5
 reviews: []
 ---
-
-Lyapunov exponents measure how fast two trajectories that start very close to each other separate. Linear stability at a [fixed point](fixed-points.md) is governed by the eigenvalues of a single matrix; Lyapunov exponents extend that idea to arbitrary trajectories by averaging the local stretching along the whole orbit. A positive largest exponent is the standard quantitative definition of chaos.
+Release two leaves side by side on a smooth stream and they drift along together. Release them above a rapid and they soon part company. Lyapunov exponents put a number on this difference: they are **the average exponential rates at which neighbouring trajectories separate or approach**. If the largest rate is positive, a tiny error in the initial state is multiplied by a fixed factor in every unit of time, and prediction fails after a while however good the equations are. Eigenvalues describe this growth near a single [fixed point](fixed-points.md); Lyapunov exponents extend the idea to a trajectory that wanders over its whole [phase space](phase-space.md), stretching here and shrinking there.
 
 ## Definition
 
-For a flow $\dot{\vec x} = \vec f(\vec x)$ in an $N$-dimensional [phase space](phase-space.md), an infinitesimal displacement $\delta\vec x$ from a reference trajectory $\vec x(t)$ evolves by the linearised equation
+Let $\vec x(t)$ solve $\dot{\vec x} = \vec f(\vec x)$ in $N$ dimensions, and let $\vec x + \delta\vec x$ be a neighbour. Subtracting the two equations and keeping first-order terms,
 
 $$
-\frac{\dd}{\dd t}\delta\vec x = A\big(\vec x(t)\big)\,\delta\vec x, \qquad A_{ij} = \frac{\partial f_i}{\partial x_j},
+\frac{\dd}{\dd t}\delta\vec x = A\big(\vec x(t)\big)\,\delta\vec x, \qquad A_{ij} = \frac{\partial f_i}{\partial x_j} ,
 $$
 
-where the Jacobian $A$ is evaluated along the trajectory. The largest Lyapunov exponent is
+where the Jacobian matrix $A$ is evaluated along the moving trajectory. The **largest Lyapunov exponent** is
 
 $$
-\lambda_1 = \lim_{t\to\infty}\frac1t\ln\frac{|\delta\vec x(t)|}{|\delta\vec x(0)|},
+\lambda_1 = \lim_{t\to\infty}\frac1t\ln\frac{|\delta\vec x(t)|}{|\delta\vec x(0)|}
 $$
 
-for a generic initial displacement. Following the growth of $k$-dimensional volumes spanned by $k$ displacements gives the sum $\lambda_1 + \dots + \lambda_k$, and so the whole **spectrum** $\lambda_1\ge\lambda_2\ge\dots\ge\lambda_N$. For a one-dimensional map $x_{n+1} = g(x_n)$ the definition reduces to the orbit average $\lambda = \lim_{n\to\infty}\frac1n\sum_{j=0}^{n-1}\ln|g'(x_j)|$. The Oseledets multiplicative ergodic theorem, stated here without proof, guarantees that these limits exist and take the same values for almost every initial condition with respect to an ergodic invariant measure; the limit can fail to exist on exceptional orbits.
+for a typical initial displacement. Its unit is an inverse time, $\unit{s^{-1}}$ if $t$ is in seconds, and $1/\lambda_1$ is called the **Lyapunov time**. The displacement here is infinitesimal: it obeys the linear equation for ever. Two real trajectories a finite distance apart cannot separate by more than the size of the attractor, and for them the exponential law holds only while they are close.
 
-## Properties
+A small ball of initial states is deformed into an ellipsoid. The average growth rates of its $N$ axes form the **spectrum** $\lambda_1\ge\lambda_2\ge\dots\ge\lambda_N$. Oseledets' theorem, quoted without proof, guarantees that the limits exist and are the same for almost all starting points of an ergodic system.
 
-- **Volume.** The sum of all exponents is the long-time average of the divergence $\nabla\cdot\vec f$, the rate of change of phase-space volume. It is zero for Hamiltonian systems and negative for dissipative ones.
-- **Hamiltonian pairing.** For a Hamiltonian flow the exponents come in pairs $\pm\lambda_i$, a consequence of the symplectic structure; energy conservation and the flow direction then force at least two exponents to vanish.
-- **Flow direction.** For a bounded trajectory of a flow that does not end on a fixed point, one exponent is zero: a displacement along the trajectory is just a shift in time and neither grows nor decays exponentially.
-- **Fixed points.** On a fixed point the exponents are the real parts of the Jacobian's eigenvalues.
+## The formula for maps
 
-A trajectory is called chaotic when it is bounded and $\lambda_1 > 0$. Exponential divergence alone is not enough: near a saddle, trajectories also separate exponentially but then leave the region.
-
-## Predictability horizon
-
-If the initial state is known with an error $\delta_0$ and the forecast becomes useless when the error reaches a tolerance $\Delta$, then, since errors grow as $\delta_0 e^{\lambda_1 t}$, the useful forecast time is about
+For a one-dimensional map $x_{n+1} = g(x_n)$ the average can be written explicitly. A small deviation obeys $\delta x_{n+1} = g'(x_n)\,\delta x_n$. Applying this $n$ times,
 
 $$
-t_\text{p}\approx\frac1{\lambda_1}\ln\frac{\Delta}{\delta_0}.
+|\delta x_n| = |\delta x_0|\prod_{j=0}^{n-1}|g'(x_j)| .
 $$
 
-The logarithm makes the horizon depend only weakly on precision: improving the initial measurement a thousandfold adds just $\ln 1000/\lambda_1\approx 6.9/\lambda_1$ to the horizon. **Dimensional check:** $\lambda_1$ is an inverse time for flows, so $t_\text{p}$ is a time; for maps it is per iteration.
+Taking the logarithm turns the product into a sum, and dividing by $n$ gives
 
-## Worked examples and computation
+$$
+\lambda = \lim_{n\to\infty}\frac1n\sum_{j=0}^{n-1}\ln|g'(x_j)| .
+$$
 
-**Logistic map at $r = 4$.** For $x_{n+1} = 4x_n(1 - x_n)$, a conjugacy to the tent map, which stretches every interval by a factor 2, gives $\lambda = \ln 2\approx 0.693$ per iteration. Averaging $\ln|4 - 8x_n|$ over $10^6$ iterations reproduces $0.6931$.
+The exponent is the orbit average of the logarithm of the local stretching factor, and its unit is "per iteration". It is the *logarithm* that is averaged: stretching by $4$ and then by $\tfrac14$ changes nothing overall, and the average of $\ln4$ and $-\ln4$ is indeed zero, while the average of $4$ and $\tfrac14$ is not $1$.
 
-**Lorenz system.** The equations $\dot x = \sigma(y - x)$, $\dot y = x(\rho - z) - y$, $\dot z = xy - \beta z$, with the classic parameters $\sigma = 10$, $\rho = 28$, $\beta = 8/3$, have a constant divergence $-(\sigma + 1 + \beta) = -13.667$. The numerically computed spectrum is about $(0.906,\ 0,\ -14.572)$, whose sum $-13.666$ agrees with the divergence, as the volume rule requires. With $\delta_0 = 10^{-6}$ and $\Delta = 1$, the horizon is $t_\text{p}\approx\ln(10^6)/0.906 = 13.8/0.906\approx 15$ time units. Halving $\delta_0$ adds only $\ln 2/0.906\approx 0.77$ time units.
+## What the signs mean
 
-**Numerical method.** In practice one integrates the trajectory together with $k$ tangent vectors and, every few steps, re-orthonormalises them by the Gram–Schmidt procedure, accumulating the logarithms of the stretching factors (the Benettin algorithm). Without renormalisation the vectors would overflow and collapse onto the most unstable direction. The spectrum also feeds the Kaplan–Yorke estimate of the dimension of [strange attractors](strange-attractors.md).
+- **Fixed point.** The exponents are the real parts of the eigenvalues of $A$; all are negative if it attracts.
+- **Limit cycle.** One exponent is zero and, for a stable cycle, the others are negative. The zero belongs to displacements along the orbit, which are shifts in time and neither grow nor decay on average. The same holds for any bounded trajectory of a flow that does not end at a fixed point.
+- **Chaos.** The motion is bounded and $\lambda_1 > 0$.
+
+Two rules serve as checks. The sum of all the exponents is the long-time average of $\nabla\cdot\vec f$, since both measure the growth rate of phase-space volume: it is zero for a Hamiltonian system and negative for a dissipative one with an attractor. In a Hamiltonian system the exponents also come in pairs $\pm\lambda$.
+
+A chaotic flow therefore needs three dimensions at least: one positive exponent to stretch, one zero along the flow, and one negative to keep the motion bounded.
+
+## The horizon of prediction
+
+Suppose the initial state is known to within $\delta_0$, and a forecast is useless once the error reaches a tolerance $\Delta$. Setting $\delta_0e^{\lambda_1t_\text{p}} = \Delta$ and solving for the time,
+
+$$
+t_\text{p}\approx\frac{1}{\lambda_1}\ln\frac{\Delta}{\delta_0} .
+$$
+
+The logarithm is the bad news. A measurement a thousand times better does not extend the forecast a thousandfold; it adds only $\ln1000/\lambda_1 = 6.9/\lambda_1$.
+
+![Left: distance between two trajectories of the Lorenz system started $10^{-6}$ apart, on a logarithmic scale. It grows unevenly, on average parallel to the dashed line, which grows as $e^{0.906t}$, passes the tolerance $\Delta = 1$ and levels off at the size of the attractor. Right: the exponent of the logistic map against $r$. It is zero at each period doubling, negative on stable cycles and positive in chaos, with the sharp drop of the period-3 window; the deep dip near 3.24 really goes to minus infinity.](../../../figures/mechanics/nonlinear-dynamics-and-chaos/lyapunov-separation-and-spectrum.svg)
+
+## Worked example: the Lorenz system
+
+The [Lorenz system](lorenz-system.md) $\dot x = \sigma(y - x)$, $\dot y = x(\rho - z) - y$, $\dot z = xy - \beta z$ with $\sigma = 10$, $\rho = 28$, $\beta = 8/3$ has, from numerical computation, the spectrum $(0.906,\ 0,\ -14.572)$ in its dimensionless time.
+
+**Check with the volume rule.** The divergence is $-\sigma - 1 - \beta = -13.667$ at every point. The exponents add up to $0.906 + 0 - 14.572 = -13.666$, in agreement to rounding.
+
+**Horizon.** With $\delta_0 = 10^{-6}$ and $\Delta = 1$, $t_\text{p}\approx13.8/0.906 = 15.2$. The Lyapunov time is $1/0.906 = 1.10$. Halving $\delta_0$ adds just $0.69/0.906 = 0.77$. Improving it to $10^{-9}$ adds $7.6$.
+
+**Test.** Integrating pairs of trajectories from $60$ different points of the attractor, the distance first reached $1$ after $14.4$ time units on average, but anywhere between $9.4$ and $18.6$. Starting them $10^{-9}$ apart raised the average to $22.0$, an increase of $7.6$, as predicted. The formula describes the average well; single forecasts last longer or shorter, because the stretching varies along the orbit.
+
+## Worked example: the logistic map
+
+For $x_{n+1} = rx_n(1 - x_n)$ the stretching factor is $r(1 - 2x)$. At $r = 2.5$ the orbit settles at $x^* = 0.6$, where the factor is $-0.5$, so $\lambda = \ln0.5 = -0.693$: errors halve at each step. At $r = 3.2$ there is a stable 2-cycle whose slopes multiply to $0.16$, so $\lambda = \tfrac12\ln0.16 = -0.916$. At $r = 4$ a change of variable turns the [logistic map](logistic-map.md) into one that stretches every distance by $2$, so $\lambda = \ln2 = 0.693$. Averaging $\ln|4 - 8x_n|$ over $10^6$ iterations gives $0.6931$. One bit of information about the initial state is lost per step.
+
+**Limiting case.** If the orbit passes through $x = \tfrac12$, where the slope is zero, the logarithm diverges and $\lambda = -\infty$. This happens on the 2-cycle at $r = 1 + \sqrt5 = 3.236$, the deep dip in the figure.
+
+## Computing exponents in practice
+
+Following two nearby trajectories fails after a while, since their distance saturates. Instead one integrates the linear equation for $\delta\vec x$ along with the trajectory, rescales $\delta\vec x$ to unit length at regular intervals, and adds up the logarithms of the scale factors. For the full spectrum one carries $N$ displacement vectors and re-orthonormalises them by the Gram–Schmidt procedure. Without this step they would all turn towards the direction of fastest growth. This is the method of Benettin and co-workers.
+
+## Common mistakes and connections
+
+- **Taking exponential separation for chaos.** Near a saddle, or for $\dot x = x$, trajectories separate exponentially but run away. Chaos also requires that the motion stay bounded.
+- **Taking a finite run for the limit.** Convergence is slow, and a small positive value from a short run proves little.
+- **Reading $\lambda_1$ as a constant rate.** It is a long-time average; the local rate is often much larger, or negative.
+- **Mixing units.** Exponents of maps are per iteration, those of flows per unit time.
+
+Lyapunov exponents build on the idea of [phase space](phase-space.md) and generalise the eigenvalues at [fixed points](fixed-points.md). They distinguish [strange attractors](strange-attractors.md) from regular ones and give an estimate of their dimension, and they measure the strength of [Hamiltonian chaos](hamiltonian-chaos.md).

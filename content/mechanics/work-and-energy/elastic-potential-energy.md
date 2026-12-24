@@ -97,7 +97,7 @@ $$
 
 The energy is spread through the volume $AL$ with density $\tfrac12E\varepsilon^2 = \tfrac12\sigma\varepsilon$, where $\sigma = E\varepsilon$ is the stress. For steel, with $E = 2.0\times10^{11}\unit{Pa}$ and a strain of $0.1\,\%$, this is $1.0\times10^5\unit{J/m^3}$, or about $13\unit{J}$ per kilogram: enough to lift the steel itself by only $1.3\unit{m}$.
 
-The parabola reaches even further. Near any minimum of a smooth potential energy the graph is, to a first approximation, a parabola. That is why $\tfrac12kx^2$ describes the bond of a molecule or a swaying bridge, and why every stable system has [small oscillations](../oscillations/small-oscillations.md).
+The parabola reaches even further. Near a minimum of a smooth potential energy the graph is, to a first approximation, a parabola, except in the special case where the second derivative vanishes there. That is why $\tfrac12kx^2$ describes the bond of a molecule or a swaying bridge, and why almost every stable system has [small oscillations](../oscillations/small-oscillations.md).
 
 ## Common mistakes and limits
 

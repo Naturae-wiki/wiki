@@ -19,7 +19,7 @@ C_LO, C_HI = -1, 3.5                    # powers of ten on the vertical axis
 
 def cd(re):
     """Clift-Gauvin fit for a smooth sphere, Re <= 2e5."""
-    return 24 / re * (1 + 0.152 * re**0.677) + 0.417 / (1 + 5070 * re**-0.94)
+    return 24 / re * (1 + 0.15 * re**0.687) + 0.42 / (1 + 42500 * re**-1.16)
 
 
 def it(s):

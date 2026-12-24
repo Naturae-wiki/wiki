@@ -56,7 +56,7 @@ The route from a physical system to its equations of motion is always the same:
 4. form $H=\sum_ip_i\dot q_i-L$ and eliminate every velocity;
 5. differentiate $H$, and solve the $2n$ first-order equations with the $2n$ initial values of $q$ and $p$.
 
-The first of each pair of equations only repeats step 3, turned around. The dynamics, that is the effect of the forces, sits in the second. Equilibria can be found before solving anything: they are the points where all the derivatives of $H$ vanish, so that the state does not move.
+The first of each pair of equations only repeats step 3, that is the definition of the momentum turned around. The dynamics, that is the effect of the forces, sits in the second. Equilibria can be found before solving anything: they are the points where all the derivatives of $H$ vanish, so that the state does not move.
 
 ## The flow and its conserved quantities
 

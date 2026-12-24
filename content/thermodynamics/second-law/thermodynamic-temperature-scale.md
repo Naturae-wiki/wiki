@@ -69,7 +69,7 @@ In the figure $Q/T = 1\unit{J/K}$ all the way down. The first engine has efficie
 
 Nobody measures temperature by building Carnot engines. What makes the scale practical is that it coincides with the scale of the ideal gas.
 
-Let $\Theta$ be the temperature defined by an ideal gas, $pV = nR\Theta$, and carry that gas around a [Carnot cycle](carnot-cycle.md) between $\Theta_h$ and $\Theta_c$, with volumes $V_1 \to V_2$ on the hot isotherm and $V_3 \to V_4$ on the cold one. The heats are
+Let $\Theta$ be the temperature defined by an ideal gas, $pV = nR\Theta$, whose internal energy depends on $\Theta$ only, and carry that gas around a [Carnot cycle](carnot-cycle.md) between $\Theta_h$ and $\Theta_c$, with volumes $V_1 \to V_2$ on the hot isotherm and $V_3 \to V_4$ on the cold one. The heats are
 
 $$
 Q_h = nR\Theta_h\ln\frac{V_2}{V_1}, \qquad Q_c = nR\Theta_c\ln\frac{V_3}{V_4} .

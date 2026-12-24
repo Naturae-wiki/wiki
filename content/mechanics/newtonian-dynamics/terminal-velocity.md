@@ -111,7 +111,7 @@ $$
 v_t = \frac{mg}{b} = \frac{2\rho_w g r^2}{9\eta} = \frac{2\cdot1000\cdot9.81\cdot(10^{-5})^2}{9\cdot1.8\times10^{-5}} = 0.012\unit{m/s},
 $$
 
-reached with $\tau = v_t/g = 1.2\unit{ms}$. Falling one kilometre at this speed would take almost a day, and the slightest upward current holds the droplet up. That is why clouds do not fall. A raindrop $2\unit{mm}$ across, in the nearly quadratic regime, falls at about $6.5\unit{m/s}$.
+reached with $\tau = v_t/g = 1.2\unit{ms}$. Falling one kilometre at this speed would take almost a day, and the slightest upward current holds the droplet up. That is why clouds seem to float. A raindrop $2\unit{mm}$ across, in the nearly quadratic regime, falls at about $6.5\unit{m/s}$.
 
 ## Checks
 

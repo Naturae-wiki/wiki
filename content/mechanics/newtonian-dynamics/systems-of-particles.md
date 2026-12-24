@@ -66,7 +66,7 @@ $$
 \frac{\dd\vec P}{\dd t} = (4 - 2 + 4,\ 0 + 3 + 0) = (6, 3)\unit{N} ,
 $$
 
-exactly the sum of the two external pushes. Changing the strength of any attraction or repulsion would alter the three rows and leave this sum as it is.
+exactly the sum of the two external pushes. Changing the strength of any attraction or repulsion would alter the rows of the two particles involved and leave this sum as it is.
 
 ## What internal forces can change
 

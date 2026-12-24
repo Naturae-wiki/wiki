@@ -86,7 +86,7 @@ $$
 p(T) = p_0\exp\left[-\frac{L}{R}\left(\frac1T - \frac1{T_0}\right)\right] .
 $$
 
-![Vapour pressure of water versus temperature: approximately exponential, so that $\ln p$ is nearly linear in $1/T$.](../../../figures/thermodynamics/thermodynamic-phase-transitions/vapour-pressure.svg)
+![Vapour pressure of water versus temperature, computed from the formula with constant $L$: $p$ rises steeply, and $\ln p$ is linear in $1/T$.](../../../figures/thermodynamics/thermodynamic-phase-transitions/vapour-pressure.svg)
 
 A plot of $\ln p$ against $1/T$ is a straight line of slope $-L/R$, so a latent heat can be found with a thermometer and a pressure gauge, without measuring heat. From the tabulated vapour pressures $47.37\unit{kPa}$ at $80^\circ\mathrm{C}$ and $101.32\unit{kPa}$ at $100^\circ\mathrm{C}$,
 

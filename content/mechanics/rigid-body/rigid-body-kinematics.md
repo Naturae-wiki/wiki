@@ -67,7 +67,7 @@ $$
 \vec r_C = \vec r_O + \frac{\vec\omega\times\vec v_O}{\omega^2} .
 $$
 
-Its velocity is $\vec v_O + \vec\omega\times(\vec\omega\times\vec v_O)/\omega^2 = \vec v_O - \vec v_O = 0$, because $\vec\omega\times(\vec\omega\times\vec v_O) = -\omega^2\vec v_O$ when the two are perpendicular. $C$ is the **instantaneous center of rotation**. Taking it as reference point, $\vec v_P = \vec\omega\times(\vec r_P - \vec r_C)$: every velocity is perpendicular to the line from $C$, and every speed is $\omega$ times the distance from $C$. So $C$ can be found by drawing: it lies where the perpendiculars to two velocities meet.
+Its velocity is $\vec v_O + \vec\omega\times(\vec\omega\times\vec v_O)/\omega^2 = \vec v_O - \vec v_O = 0$, because $\vec\omega\times(\vec\omega\times\vec v_O) = -\omega^2\vec v_O$ when the two are perpendicular. $C$ is the **instantaneous center of rotation**. Taking it as reference point, $\vec v_P = \vec\omega\times(\vec r_P - \vec r_C)$: every velocity is perpendicular to the line from $C$, and every speed is $\omega$ times the distance from $C$. So $C$ can be found by drawing: it lies where the perpendiculars to two velocities meet. If the two velocities are parallel this may fail, and the ratio of the speeds locates $C$ instead.
 
 For a wheel [rolling](rolling-motion.md) without slipping $C$ is the contact point. The axle, at distance $R$, moves at $v$; the top, at distance $2R$, moves at $2v$.
 

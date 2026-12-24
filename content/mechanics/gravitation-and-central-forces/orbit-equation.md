@@ -69,7 +69,7 @@ $$
 
 This is a **conic section** with a focus at the centre of force. The length $p$, the *semi-latus rectum*, is set by $L$ alone. The pure numbers $e$ (the *eccentricity*) and $\theta_0$ (the direction of closest approach) are set by the initial conditions. The closest distance is $p/(1 + e)$. For $e < 1$ the farthest is $p/(1 - e)$; for $e \ge 1$ the denominator reaches zero and the body goes to infinity. The classification is in [orbits](orbits.md).
 
-The comparison with a spring explains why the orbit closes. A mass on a spring that also carries a constant load oscillates about a displaced position, at its natural frequency, whatever the amplitude. Here the "displaced position" is the circular orbit $u = 1/p$, the amplitude is $e/p$, and the coefficient $1$ in front of $u$ makes the natural period exactly $2\pi$ in the angle, one full turn. Any other coefficient would spoil the match.
+The comparison with a spring explains why the orbit closes. A mass on a spring that also carries a constant load oscillates about a displaced position, at its natural frequency, whatever the amplitude. Here the "displaced position" is the circular orbit $u = 1/p$, the amplitude is $e/p$, and the coefficient $1$ in front of $u$ makes the natural period exactly $2\pi$ in the angle, one full turn. A coefficient slightly different from $1$ would spoil the match.
 
 ![Left: inverse distance against angle. For the inverse-square force (solid) it is a cosine wave with period 360°. Adding a small attractive inverse-cube force (dashed) stretches the period, here to 400°. Right: the same solutions as orbits. The solid one closes, with nearest point A and farthest point B; the dashed one returns to its nearest distance only at C, so the ellipse turns.](../../../figures/mechanics/gravitation-and-central-forces/orbit-equation-u-and-r.svg)
 
@@ -113,7 +113,7 @@ $$
 \frac{\dd^2u}{\dd\theta^2} + \gamma^2u = \frac1p, \qquad \gamma^2 = 1 - \frac{m\beta}{L^2} .
 $$
 
-If $\gamma^2 > 0$, the distance now oscillates as $\cos\gamma(\theta - \theta_0)$ and repeats after $360^\circ/\gamma$. For $\gamma = 0.9$ that is $400^\circ$: each closest approach is $40^\circ$ further on, as in the figure. This is the simplest model of **precession**. General relativity adds a different small term, of fourth power in $1/r$, with the same kind of effect: $0.1''$ per turn for Mercury, or $43''$ per century.
+If $\gamma^2 > 0$, the inverse distance now oscillates as $\cos\gamma(\theta - \theta_0)$ and repeats after $360^\circ/\gamma$. For $\gamma = 0.9$ that is $400^\circ$: each closest approach is $40^\circ$ further on, as in the figure. This is the simplest model of **precession**. General relativity adds a different small term, of fourth power in $1/r$, with the same kind of effect: $0.1''$ per turn for Mercury, or $43''$ per century.
 
 If the inverse cube is strong enough that $\gamma^2 \le 0$, the solutions are no longer oscillating, and the body can spiral into the centre. With the inverse cube alone the curves are known as *Cotes's spirals*.
 

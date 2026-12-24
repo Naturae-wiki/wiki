@@ -48,7 +48,7 @@ A useful test is to complete, for every arrow, the sentence "the force of *this 
 5. **Write one equation per axis**, $\sum F_x = ma_x$ and $\sum F_y = ma_y$, resolving each slanted arrow into components.
 6. **Add what is known about the contacts**, such as $f_k = \mu_k N$ for sliding surfaces, and solve.
 
-If the direction of an unknown force is not clear, guess it. A negative answer then means that it points the other way.
+If the direction of an unknown force is not clear, guess it. A negative answer then means that it points the other way. Kinetic friction is the exception: $f_k = \mu_k N$ gives only its size, so it must be drawn against the sliding from the start.
 
 ## Worked example: a block pulled by a slanted rope
 

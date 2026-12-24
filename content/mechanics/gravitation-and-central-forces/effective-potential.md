@@ -90,7 +90,7 @@ For an attraction $f = -Cr^n$, with $C > 0$, the same steps give $\omega_r = \sq
 
 ## Common mistakes and limits
 
-- **"The barrier always protects the centre."** It does so only if the attraction grows more slowly than $1/r^2$ in the potential. For $U = -C/r^3$, for example, a particle with enough energy goes over the top and falls in. Something similar happens around black holes.
+- **"The barrier always protects the centre."** It does so if the attractive potential grows more slowly than $1/r^2$ towards the centre, but not if it grows faster. For $U = -C/r^3$, for example, a particle with enough energy goes over the top and falls in. Something similar happens around black holes.
 - **Changing $L$ and keeping the curve.** Each value of $L$ has its own $U_\text{eff}$. A tangential kick changes both the energy and the graph.
 - **Counting the energy twice.** Once $L^2/(2\mu r^2)$ is in the potential, only $\tfrac12\mu\dot r^2$ is left as kinetic energy.
 - **Replacing $\dot\varphi$ by $L/(\mu r^2)$ in the Lagrangian.** That gives the barrier the wrong sign. The substitution is safe in the energy and in the equations of motion.

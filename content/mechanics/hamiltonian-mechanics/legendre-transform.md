@@ -68,7 +68,7 @@ Because $g(p)$ is a maximum over $x$, the inequality $px\le f(x)+g(p)$ holds for
 
 ## Several variables and spectators
 
-For $f(x_1,\dots,x_n;\lambda)$ let $p_i=\partial f/\partial x_i$, and suppose these relations can be solved for the $x_i$. Locally this requires the Hessian matrix $\partial^2f/\partial x_i\partial x_j$ to have non-zero determinant. The parameter $\lambda$ is a spectator, not transformed. Define $g(p;\lambda)=\sum_ip_ix_i-f$ and take its differential:
+For $f(x_1,\dots,x_n;\lambda)$ let $p_i=\partial f/\partial x_i$, and suppose these relations can be solved for the $x_i$. Locally this is guaranteed when the Hessian matrix $\partial^2f/\partial x_i\partial x_j$ has non-zero determinant. The parameter $\lambda$ is a spectator, not transformed. Define $g(p;\lambda)=\sum_ip_ix_i-f$ and take its differential:
 
 $$
 \dd g=\sum_i\big(p_i\,\dd x_i+x_i\,\dd p_i\big)-\sum_i\frac{\partial f}{\partial x_i}\,\dd x_i-\frac{\partial f}{\partial\lambda}\,\dd\lambda

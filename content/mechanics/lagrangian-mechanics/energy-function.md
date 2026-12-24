@@ -45,7 +45,7 @@ $$
 
 **If the time does not appear explicitly in $L$, the energy function is constant.** "Explicitly" matters. $L$ changes during the motion anyway, because $q$ and $\dot q$ change, but that does not count.
 
-If other forces act that are not included in $L$, with generalized components $Q_j$, the bracket equals $Q_j$ and the result gains the term $\sum_jQ_j\dot q_j$, their power. Friction makes this term negative.
+If other forces act that are not included in $L$, with generalized components $Q_j$, the bracket equals $Q_j$ and the result gains the term $\sum_jQ_j\dot q_j$, which is their power when the relation between positions and coordinates does not contain the time. Friction against fixed surfaces makes this term negative.
 
 ## When is it the energy?
 

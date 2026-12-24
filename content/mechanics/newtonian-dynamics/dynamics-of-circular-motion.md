@@ -49,7 +49,7 @@ $$
 \frac{mv^2}{r} \le \mu_s mg \quad\Rightarrow\quad v_\text{max} = \sqrt{\mu_s g r} .
 $$
 
-For $r = 50\unit{m}$ and $\mu_s = 0.8$, typical of dry asphalt, this is $19.8\unit{m/s}$, or $71\unit{km/h}$. With $\mu_s = 0.4$ on a wet road it drops to $50\unit{km/h}$. The mass does not matter: a loaded lorry needs more force and has proportionally more grip. The square root means that half the grip still allows $71\,\%$ of the speed, but also that a slightly too high speed needs a lot more grip.
+For $r = 50\unit{m}$ and $\mu_s = 0.8$, typical of dry asphalt, this is $19.8\unit{m/s}$, or $71\unit{km/h}$. With $\mu_s = 0.4$ on a wet road it drops to $50\unit{km/h}$. The mass does not matter: a loaded lorry needs more force and has proportionally more grip. The square root means that half the grip still allows $71\,\%$ of the speed, but also that going $10\,\%$ faster needs $21\,\%$ more grip.
 
 ## A banked bend
 
@@ -73,7 +73,7 @@ $$
 v_\text{max} = \sqrt{gr\,\frac{\sin\theta + \mu_s\cos\theta}{\cos\theta - \mu_s\sin\theta}} .
 $$
 
-Driving slower, friction points up the slope, and the same steps with $\mu_s \to -\mu_s$ give the *lowest* speed without sliding down.
+Driving slower, friction points up the slope, and the same steps with $\mu_s \to -\mu_s$ give the *lowest* speed without sliding down. There is such a lowest speed only if $\tan\theta > \mu_s$; on a gentler bank the car can even stand still.
 
 **Worked example.** Take $r = 100\unit{m}$, $\theta = 15^\circ$ and a slippery road, $\mu_s = 0.20$. The design speed is $16.2\unit{m/s}$ ($58\unit{km/h}$), the maximum $22.0\unit{m/s}$ ($79\unit{km/h}$) and the minimum $8.0\unit{m/s}$ ($29\unit{km/h}$). The same bend without banking would allow at most $50\unit{km/h}$. As checks, $\theta = 0$ gives back $\sqrt{\mu_s gr}$, and $\mu_s = 0$ gives $v_0$.
 

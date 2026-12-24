@@ -88,12 +88,12 @@ $$
 \Gamma(t)=\Gamma(0)\,e^{-\gamma t} .
 $$
 
-For $\gamma=0.3$ and $t=4$ this gives $0.636\times e^{-1.2}=0.192$, the area found numerically. The density along a trajectory grows as $e^{+\gamma t}$, and all clouds shrink onto the point of rest. This is how the theorem fails when forces are dissipative.
+For $\gamma=0.3$ and $t=4$ this gives $0.636\times e^{-1.2}=0.192$, the area found numerically. The density along a trajectory grows as $e^{+\gamma t}$, and this cloud shrinks onto the point of rest. This is how the theorem fails when forces are dissipative.
 
 ## Consequences
 
 - **No attractors.** An asymptotically stable fixed point, or a [limit cycle](../nonlinear-dynamics-and-chaos/limit-cycles.md) attracting its neighbours, would shrink a small volume around it to zero. A Hamiltonian system can have neither.
-- **Beams cannot be focused at will.** For an upright rectangular cloud in $(x,p_x)$, squeezing the width from $1\unit{mm}$ to $0.1\unit{mm}$ must raise the spread in transverse momentum tenfold. Lenses and magnets trade one for the other.
+- **Beams cannot be focused at will.** For an upright rectangular cloud in $(x,p_x)$, with the motion along $x$ independent of the other directions, squeezing the width from $1\unit{mm}$ to $0.1\unit{mm}$ must raise the spread in transverse momentum tenfold. Lenses and magnets trade one for the other.
 - **Return.** Volume conservation in a bounded region leads to the [Poincaré recurrence theorem](poincare-recurrence-theorem.md).
 
 ## Common mistakes and limits

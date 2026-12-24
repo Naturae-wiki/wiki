@@ -35,7 +35,7 @@ The *air-standard* model makes three simplifications. The working substance is a
 
 The strokes are treated as adiabatic because they last only milliseconds, and as reversible, which is a further idealization.
 
-![The Otto cycle on the $p$–$V$ diagram: two adiabats joined by two isochores.](../../../figures/thermodynamics/second-law/otto-cycle.svg)
+![The Otto cycle on the $p$–$V$ diagram: two adiabats joined by two isochores. The numbers mark the corners used in the text.](../../../figures/thermodynamics/second-law/otto-cycle.svg)
 
 ## Efficiency
 

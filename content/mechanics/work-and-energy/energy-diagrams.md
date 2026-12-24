@@ -66,7 +66,7 @@ In the well, the greatest kinetic energy is $0 - (-2) = 2\unit{J}$, at $x = -1\u
 
 **Energy $E = 3\unit{J}$.** Now the line lies above the hill, and only one turning point is left, at $x = -2.10\unit{m}$. A body coming from the right slows down to $1.0\unit{m/s}$ over the hilltop, speeds up to $2.2\unit{m/s}$ over the well, turns, and goes back the way it came.
 
-**Escape.** To leave the well a body resting at its bottom needs at least the height of the hill above it, $2 - (-2) = 4\unit{J}$, that is a kick to $\sqrt{2\cdot4/2.0} = 2.0\unit{m/s}$. The lower panel of the figure shows the same facts in another way: closed loops for bound motion, open curves for unbound motion.
+**Escape.** To leave the well a body resting at its bottom needs more than the height of the hill above it, $2 - (-2) = 4\unit{J}$, that is a kick to more than $\sqrt{2\cdot4/2.0} = 2.0\unit{m/s}$. The lower panel of the figure shows the same facts in another way: closed loops for bound motion, open curves for unbound motion.
 
 ## Two limiting cases
 
@@ -86,7 +86,7 @@ In the well, the greatest kinetic energy is $0 - (-2) = 2\unit{J}$, at $x = -1\u
 - **Thinking that the force is zero at a turning point.** The speed is zero there, not the force.
 - **Reading meaning into $U = 0$.** Shifting $U$ and $E$ by the same constant changes nothing. Only the gap counts.
 - **Letting the body jump.** Enough energy on the other side of a hill is no help if the hill itself is higher than $E$.
-- **Friction.** With friction $E$ is not constant. The line sinks as the body moves, and the body ends up at rest at or near the bottom of a well.
+- **Friction.** With friction $E$ is not constant. The line sinks as the body moves, and a trapped body ends up at rest, usually at or near the bottom of a well.
 - **More dimensions.** In a plane or in space, $U \le E$ still marks the allowed region. But the body need not reach the boundary and stop there: it can turn sideways first.
 - **Quantum mechanics.** For very light particles the edges are not sharp. An electron can be found a little way inside a forbidden region and can pass through a thin hill, an effect called *tunnelling*, which the [WKB approximation](../../analysis/variational-and-asymptotic-methods/wkb-approximation.md) estimates.
 
