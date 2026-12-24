@@ -32,4 +32,8 @@ where $\vec r$ and $\vec r'$ are the positions of the same particle in $S$ and $
 
 **Example.** A train moves at $u = 20\unit{m/s}$ along $x$ relative to the ground ($S$). A passenger walks forward at $v' = 1.5\unit{m/s}$ relative to the train ($S'$). Then $v = v' + u = 21.5\unit{m/s}$ relative to the ground. After $t = 10\unit{s}$ the passenger has moved $15\unit{m}$ in the train and $215\unit{m}$ on the ground; consistently $x' = x - ut = 215 - 200 = 15\unit{m}$. The acceleration is zero in both frames.
 
+The figure draws this example to scale at $t = 0$, when the origins $O$ and $O'$ coincide, and at $t = 10\unit{s}$. The origin $O'$, fixed to the carriage, has moved $ut = 200\unit{m}$ along the ground; the passenger is $x' = 15\unit{m}$ ahead of it, and the two lengths add up to the ground coordinate $x = 215\unit{m}$.
+
+![Galilean transformation for a passenger walking in a train: at $t = 10\unit{s}$ the ground coordinate $x = 215\unit{m}$ is the sum of $ut = 200\unit{m}$ and $x' = 15\unit{m}$.](../../../figures/mechanics/kinematics/galilean-train.svg)
+
 **Limiting case.** For $u \to 0$ the frames coincide and the transformation reduces to the identity. The Galilean law $v = v'+u$ fails when speeds approach the speed of light, where special relativity replaces it.

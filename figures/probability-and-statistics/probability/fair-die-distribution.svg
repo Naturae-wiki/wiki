@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 300" width="660" height="300" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724" stroke-linejoin="round">
+<rect x="85" y="110" width="22" height="140" fill="#2F5D7C" fill-opacity="0.75"/>
+<rect x="121" y="110" width="22" height="140" fill="#2F5D7C" fill-opacity="0.75"/>
+<rect x="157" y="110" width="22" height="140" fill="#2F5D7C" fill-opacity="0.75"/>
+<rect x="193" y="110" width="22" height="140" fill="#2F5D7C" fill-opacity="0.75"/>
+<rect x="229" y="110" width="22" height="140" fill="#2F5D7C" fill-opacity="0.75"/>
+<rect x="265" y="110" width="22" height="140" fill="#2F5D7C" fill-opacity="0.75"/>
+<path d="M60 40V250H312M96 250v4M132 250v4M168 250v4M204 250v4M240 250v4M276 250v4M60 110h-4M60 250h-4" fill="none" stroke="#2b2724"/>
+<path d="M186 250V53" fill="none" stroke="#8C3B2E" stroke-width="2" stroke-dasharray="6 3"/>
+<path d="M125 90H247M132 86L125 90l7 4M240 86L247 90l-7 4" fill="none" stroke="#8C3B2E" stroke-width="2"/>
+<text x="186" y="47" text-anchor="middle" fill="#8C3B2E">mean μ = 3.5</text>
+<text x="178" y="83" text-anchor="end" fill="#8C3B2E">μ ± σ</text>
+<text x="194" y="83" fill="#8C3B2E">σ ≈ 1.708</text>
+<path d="M390 40V250H642M426 250v4M462 250v4M498 250v4M534 250v4M570 250v4M606 250v4M390 250h-4M390 215h-4M390 180h-4M390 145h-4M390 110h-4M390 75h-4M390 40h-4" fill="none" stroke="#2b2724"/>
+<path d="M390 250H426M426 215H462M462 180H498M498 145H534M534 110H570M570 75H606M606 40H642" fill="none" stroke="#2F5D7C" stroke-width="2"/>
+<path d="M426 250V215M462 215V180M498 180V145M534 145V110M570 110V75M606 75V40" fill="none" stroke="#2F5D7C" stroke-dasharray="2 3"/>
+<circle cx="426" cy="250" r="4" fill="#fff" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="426" cy="215" r="4" fill="#2F5D7C"/>
+<circle cx="462" cy="215" r="4" fill="#fff" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="462" cy="180" r="4" fill="#2F5D7C"/>
+<circle cx="498" cy="180" r="4" fill="#fff" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="498" cy="145" r="4" fill="#2F5D7C"/>
+<circle cx="534" cy="145" r="4" fill="#fff" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="534" cy="110" r="4" fill="#2F5D7C"/>
+<circle cx="570" cy="110" r="4" fill="#fff" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="570" cy="75" r="4" fill="#2F5D7C"/>
+<circle cx="606" cy="75" r="4" fill="#fff" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="606" cy="40" r="4" fill="#2F5D7C"/>
+<g text-anchor="middle">
+<text x="96" y="267">1</text>
+<text x="426" y="267">1</text>
+<text x="132" y="267">2</text>
+<text x="462" y="267">2</text>
+<text x="168" y="267">3</text>
+<text x="498" y="267">3</text>
+<text x="204" y="267">4</text>
+<text x="534" y="267">4</text>
+<text x="240" y="267">5</text>
+<text x="570" y="267">5</text>
+<text x="276" y="267">6</text>
+<text x="606" y="267">6</text>
+<text x="186" y="288">face shown by the die</text>
+<text x="516" y="288">x</text>
+<text x="186" y="16" font-weight="bold">probabilities P(X = x)</text>
+<text x="516" y="16" font-weight="bold">cumulative distribution F(x) = P(X ≤ x)</text>
+</g>
+<g text-anchor="end">
+<text x="53" y="254">0</text>
+<text x="53" y="114">1/6</text>
+<text x="383" y="254">0</text>
+<text x="383" y="219">1/6</text>
+<text x="383" y="184">1/3</text>
+<text x="383" y="149">1/2</text>
+<text x="383" y="114">2/3</text>
+<text x="383" y="79">5/6</text>
+<text x="383" y="44">1</text>
+</g>
+</svg>
