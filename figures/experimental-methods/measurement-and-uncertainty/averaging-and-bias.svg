@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 320" width="660" height="320" font-family="DejaVu Sans, Verdana, sans-serif" font-size="13" fill="#2b2724">
+<path d="M20 262H280M50 262v5M100 262v5M150 262v5M200 262v5M250 262v5" stroke="#2b2724" fill="none"/>
+<path d="M150 40V262" stroke="#2b2724" stroke-dasharray="2 4"/>
+<text x="150" y="30" text-anchor="middle">true value</text>
+<circle cx="152.0" cy="72" r="4" fill="#8C3B2E"/>
+<circle cx="173.2" cy="80" r="4" fill="#8C3B2E"/>
+<circle cx="127.0" cy="88" r="4" fill="#8C3B2E"/>
+<circle cx="167.6" cy="96" r="4" fill="#8C3B2E"/>
+<circle cx="196.3" cy="104" r="4" fill="#8C3B2E"/>
+<circle cx="170.6" cy="72" r="4" fill="#8C3B2E"/>
+<circle cx="228.1" cy="80" r="4" fill="#8C3B2E"/>
+<circle cx="105.7" cy="88" r="4" fill="#8C3B2E"/>
+<circle cx="153.4" cy="96" r="4" fill="#8C3B2E"/>
+<circle cx="114.7" cy="104" r="4" fill="#8C3B2E"/>
+<circle cx="110.8" cy="72" r="4" fill="#8C3B2E"/>
+<circle cx="140.8" cy="80" r="4" fill="#8C3B2E"/>
+<path d="M150.0 62v54" stroke="#8C3B2E" stroke-width="2"/>
+<text x="22" y="60" fill="#8C3B2E" font-weight="bold">A</text>
+<rect x="174.3" y="168.5" width="7" height="7" fill="#2F5D7C"/>
+<rect x="176.7" y="176.5" width="7" height="7" fill="#2F5D7C"/>
+<rect x="177.9" y="184.5" width="7" height="7" fill="#2F5D7C"/>
+<rect x="199.4" y="192.5" width="7" height="7" fill="#2F5D7C"/>
+<rect x="182.3" y="200.5" width="7" height="7" fill="#2F5D7C"/>
+<rect x="151.6" y="168.5" width="7" height="7" fill="#2F5D7C"/>
+<rect x="174.1" y="176.5" width="7" height="7" fill="#2F5D7C"/>
+<rect x="163.7" y="184.5" width="7" height="7" fill="#2F5D7C"/>
+<rect x="165.1" y="192.5" width="7" height="7" fill="#2F5D7C"/>
+<rect x="187.8" y="200.5" width="7" height="7" fill="#2F5D7C"/>
+<rect x="168.7" y="168.5" width="7" height="7" fill="#2F5D7C"/>
+<rect x="147.1" y="176.5" width="7" height="7" fill="#2F5D7C"/>
+<path d="M175.0 162v54" stroke="#2F5D7C" stroke-width="2"/>
+<text x="22" y="160" fill="#2F5D7C" font-weight="bold">B</text>
+<path d="M150 228H175.0M169.0 224l6 4l-6 4" stroke="#2F5D7C" fill="none" stroke-width="1.5"/>
+<text x="183.0" y="233" fill="#2F5D7C">bias of B</text>
+<text x="50" y="282" text-anchor="middle">−2</text>
+<text x="100" y="282" text-anchor="middle">−1</text>
+<text x="150" y="282" text-anchor="middle">0</text>
+<text x="200" y="282" text-anchor="middle">1</text>
+<text x="250" y="282" text-anchor="middle">2</text>
+<text x="150" y="306" text-anchor="middle">error of one reading</text>
+<path d="M370 40.0V262H635M370.0 262v5M458.3 262v5M546.7 262v5M635.0 262v5M370 262.0h-5M370 193.7h-5M370 131.3h-5M370 63.0h-5" stroke="#2b2724" fill="none"/>
+<polyline points="370.0,63.0 378.8,69.5 387.7,76.1 396.5,82.6 405.3,89.1 414.2,95.7 423.0,102.2 431.8,108.7 440.7,115.3 449.5,121.8 458.3,128.3 467.2,134.9 476.0,141.4 484.8,147.9 493.7,154.5 502.5,161.0 511.3,167.5 520.2,174.1 529.0,180.6 537.8,187.1 546.7,193.7 555.5,200.2 564.3,206.7 573.2,213.3 582.0,219.8 590.8,226.3 599.7,232.9 608.5,239.4 617.3,245.9 626.2,252.5 635.0,259.0" fill="none" stroke="#8C3B2E" stroke-width="2.2"/>
+<polyline points="370.0,96.0 378.8,97.2 387.7,98.2 396.5,99.0 405.3,99.7 414.2,100.2 423.0,100.6 431.8,101.0 440.7,101.2 449.5,101.5 458.3,101.6 467.2,101.8 476.0,101.9 484.8,102.0 493.7,102.1 502.5,102.1 511.3,102.2 520.2,102.2 529.0,102.2 537.8,102.3 546.7,102.3 555.5,102.3 564.3,102.3 573.2,102.3 582.0,102.3 590.8,102.3 599.7,102.3 608.5,102.3 617.3,102.3 626.2,102.3 635.0,102.3" fill="none" stroke="#2F5D7C" stroke-width="2.2" stroke-dasharray="8 4"/>
+<text x="370.0" y="282" text-anchor="middle">1</text>
+<text x="458.3" y="282" text-anchor="middle">10</text>
+<text x="546.7" y="282" text-anchor="middle">100</text>
+<text x="635.0" y="282" text-anchor="middle">1000</text>
+<text x="361" y="267.0" text-anchor="end">0.03</text>
+<text x="361" y="198.7" text-anchor="end">0.1</text>
+<text x="361" y="136.3" text-anchor="end">0.3</text>
+<text x="361" y="68.0" text-anchor="end">1</text>
+<text x="502" y="306" text-anchor="middle">number of readings averaged, n</text>
+<text transform="translate(318 151) rotate(-90)" text-anchor="middle">rms error of the mean</text>
+<text x="632" y="93.3" text-anchor="end" fill="#2F5D7C">B: stops at its bias</text>
+<text x="492.5" y="178.8" text-anchor="end" fill="#8C3B2E">A: falls as 1/√n</text>
+</svg>
