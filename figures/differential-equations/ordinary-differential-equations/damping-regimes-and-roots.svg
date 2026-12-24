@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" width="720" height="340" font-family="sans-serif">
+<text x="210" y="26" fill="#2b2724" font-size="13" text-anchor="middle">(a) x(t) for x″ + b x′ + 25 x = 0</text>
+<line x1="70" y1="40" x2="70" y2="240" stroke="#2b2724" stroke-width="1.5"/>
+<line x1="70" y1="140" x2="350" y2="140" stroke="#2b2724" stroke-width="1.5"/>
+<line x1="70" y1="140" x2="70" y2="145" stroke="#2b2724"/>
+<text x="70" y="256" fill="#2b2724" font-size="12" text-anchor="middle">0</text>
+<line x1="163" y1="140" x2="163" y2="145" stroke="#2b2724"/>
+<text x="163" y="256" fill="#2b2724" font-size="12" text-anchor="middle">1</text>
+<line x1="257" y1="140" x2="257" y2="145" stroke="#2b2724"/>
+<text x="257" y="256" fill="#2b2724" font-size="12" text-anchor="middle">2</text>
+<line x1="350" y1="140" x2="350" y2="145" stroke="#2b2724"/>
+<text x="350" y="256" fill="#2b2724" font-size="12" text-anchor="middle">3</text>
+<line x1="65" y1="235" x2="70" y2="235" stroke="#2b2724"/>
+<text x="61" y="239" fill="#2b2724" font-size="12" text-anchor="end">-1</text>
+<line x1="65" y1="188" x2="70" y2="188" stroke="#2b2724"/>
+<text x="61" y="192" fill="#2b2724" font-size="12" text-anchor="end">-0.5</text>
+<line x1="65" y1="140" x2="70" y2="140" stroke="#2b2724"/>
+<text x="61" y="144" fill="#2b2724" font-size="12" text-anchor="end">0</text>
+<line x1="65" y1="92" x2="70" y2="92" stroke="#2b2724"/>
+<text x="61" y="96" fill="#2b2724" font-size="12" text-anchor="end">0.5</text>
+<line x1="65" y1="45" x2="70" y2="45" stroke="#2b2724"/>
+<text x="61" y="49" fill="#2b2724" font-size="12" text-anchor="end">1</text>
+<text x="210" y="274" fill="#2b2724" font-size="13" text-anchor="middle">time t (s)</text>
+<text x="26" y="140.0" fill="#2b2724" font-size="13" text-anchor="middle" transform="rotate(-90 26 140.0)">x (m)</text>
+<path d="M 70 45 L 72 45 L 74 47 L 76 49 L 77 52 L 79 56 L 81 61 L 83 67 L 85 74 L 87 81 L 89 89 L 91 97 L 92 105 L 94 115 L 96 124 L 98 133 L 100 143 L 102 152 L 104 162 L 105 171 L 107 180 L 109 188 L 111 196 L 113 203 L 115 210 L 117 216 L 119 222 L 120 226 L 122 230 L 124 232 L 126 234 L 128 235 L 130 235 L 132 234 L 133 232 L 135 229 L 137 225 L 139 221 L 141 215 L 143 209 L 145 202 L 147 195 L 148 187 L 150 178 L 152 169 L 154 160 L 156 151 L 158 141 L 160 132 L 161 122 L 163 113 L 165 104 L 167 95 L 169 87 L 171 80 L 173 73 L 175 66 L 176 61 L 178 56 L 180 52 L 182 49 L 184 46 L 186 45 L 188 45 L 189 45 L 191 47 L 193 50 L 195 53 L 197 57 L 199 62 L 201 68 L 203 75 L 204 82 L 206 90 L 208 98 L 210 107 L 212 116 L 214 125 L 216 135 L 217 144 L 219 154 L 221 163 L 223 172 L 225 181 L 227 189 L 229 197 L 231 205 L 232 211 L 234 217 L 236 222 L 238 227 L 240 230 L 242 233 L 244 234 L 245 235 L 247 235 L 249 234 L 251 232 L 253 229 L 255 225 L 257 220 L 259 214 L 260 208 L 262 201 L 264 193 L 266 185 L 268 177 L 270 168 L 272 159 L 273 149 L 275 140 L 277 130 L 279 121 L 281 111 L 283 103 L 285 94 L 287 86 L 288 78 L 290 71 L 292 65 L 294 60 L 296 55 L 298 51 L 300 48 L 301 46 L 303 45 L 305 45 L 307 46 L 309 47 L 311 50 L 313 54 L 315 58 L 316 63 L 318 69 L 320 76 L 322 83 L 324 91 L 326 100 L 328 108 L 329 118 L 331 127 L 333 136 L 335 146 L 337 155 L 339 165 L 341 174 L 343 183 L 344 191 L 346 199 L 348 206 L 350 212" fill="none" stroke="#8a847e" stroke-width="1.5" stroke-dasharray="6 3"/>
+<path d="M 70 45 L 72 45 L 74 47 L 76 49 L 77 52 L 79 56 L 81 60 L 83 65 L 85 71 L 87 77 L 89 83 L 91 90 L 92 97 L 94 104 L 96 111 L 98 119 L 100 126 L 102 133 L 104 139 L 105 146 L 107 152 L 109 158 L 111 163 L 113 168 L 115 173 L 117 177 L 119 180 L 120 183 L 122 186 L 124 188 L 126 189 L 128 190 L 130 190 L 132 190 L 133 189 L 135 188 L 137 187 L 139 185 L 141 182 L 143 180 L 145 177 L 147 173 L 148 170 L 150 167 L 152 163 L 154 159 L 156 155 L 158 152 L 160 148 L 161 144 L 163 141 L 165 137 L 167 134 L 169 131 L 171 128 L 173 125 L 175 123 L 176 121 L 178 119 L 180 117 L 182 116 L 184 115 L 186 114 L 188 114 L 189 114 L 191 114 L 193 114 L 195 115 L 197 115 L 199 116 L 201 118 L 203 119 L 204 121 L 206 122 L 208 124 L 210 126 L 212 128 L 214 130 L 216 132 L 217 134 L 219 136 L 221 138 L 223 140 L 225 141 L 227 143 L 229 145 L 231 146 L 232 148 L 234 149 L 236 150 L 238 151 L 240 152 L 242 153 L 244 153 L 245 154 L 247 154 L 249 154 L 251 154 L 253 154 L 255 153 L 257 153 L 259 152 L 260 152 L 262 151 L 264 150 L 266 149 L 268 148 L 270 147 L 272 146 L 273 145 L 275 144 L 277 143 L 279 142 L 281 141 L 283 140 L 285 139 L 287 138 L 288 138 L 290 137 L 292 136 L 294 135 L 296 135 L 298 134 L 300 134 L 301 133 L 303 133 L 305 133 L 307 133 L 309 133 L 311 133 L 313 133 L 315 133 L 316 133 L 318 133 L 320 134 L 322 134 L 324 135 L 326 135 L 328 136 L 329 136 L 331 137 L 333 137 L 335 138 L 337 138 L 339 139 L 341 139 L 343 140 L 344 140 L 346 141 L 348 141 L 350 142" fill="none" stroke="#8C3B2E" stroke-width="2.2"/>
+<path d="M 70 45 L 72 45 L 74 46 L 76 48 L 77 51 L 79 53 L 81 56 L 83 60 L 85 63 L 87 66 L 89 70 L 91 73 L 92 77 L 94 80 L 96 84 L 98 87 L 100 90 L 102 93 L 104 96 L 105 99 L 107 101 L 109 104 L 111 106 L 113 108 L 115 111 L 117 113 L 119 115 L 120 116 L 122 118 L 124 120 L 126 121 L 128 122 L 130 124 L 132 125 L 133 126 L 135 127 L 137 128 L 139 129 L 141 130 L 143 131 L 145 131 L 147 132 L 148 133 L 150 133 L 152 134 L 154 134 L 156 135 L 158 135 L 160 135 L 161 136 L 163 136 L 165 136 L 167 137 L 169 137 L 171 137 L 173 137 L 175 138 L 176 138 L 178 138 L 180 138 L 182 138 L 184 138 L 186 139 L 188 139 L 189 139 L 191 139 L 193 139 L 195 139 L 197 139 L 199 139 L 201 139 L 203 139 L 204 139 L 206 139 L 208 140 L 210 140 L 212 140 L 214 140 L 216 140 L 217 140 L 219 140 L 221 140 L 223 140 L 225 140 L 227 140 L 229 140 L 231 140 L 232 140 L 234 140 L 236 140 L 238 140 L 240 140 L 242 140 L 244 140 L 245 140 L 247 140 L 249 140 L 251 140 L 253 140 L 255 140 L 257 140 L 259 140 L 260 140 L 262 140 L 264 140 L 266 140 L 268 140 L 270 140 L 272 140 L 273 140 L 275 140 L 277 140 L 279 140 L 281 140 L 283 140 L 285 140 L 287 140 L 288 140 L 290 140 L 292 140 L 294 140 L 296 140 L 298 140 L 300 140 L 301 140 L 303 140 L 305 140 L 307 140 L 309 140 L 311 140 L 313 140 L 315 140 L 316 140 L 318 140 L 320 140 L 322 140 L 324 140 L 326 140 L 328 140 L 329 140 L 331 140 L 333 140 L 335 140 L 337 140 L 339 140 L 341 140 L 343 140 L 344 140 L 346 140 L 348 140 L 350 140" fill="none" stroke="#2F5D7C" stroke-width="2.2" stroke-dasharray="8 3 2 3"/>
+<path d="M 70 45 L 72 45 L 74 46 L 76 47 L 77 49 L 79 51 L 81 52 L 83 54 L 85 56 L 87 57 L 89 59 L 91 60 L 92 62 L 94 64 L 96 65 L 98 67 L 100 68 L 102 69 L 104 71 L 105 72 L 107 74 L 109 75 L 111 76 L 113 77 L 115 79 L 117 80 L 119 81 L 120 82 L 122 83 L 124 84 L 126 86 L 128 87 L 130 88 L 132 89 L 133 90 L 135 91 L 137 92 L 139 93 L 141 94 L 143 95 L 145 95 L 147 96 L 148 97 L 150 98 L 152 99 L 154 100 L 156 100 L 158 101 L 160 102 L 161 103 L 163 104 L 165 104 L 167 105 L 169 106 L 171 106 L 173 107 L 175 108 L 176 108 L 178 109 L 180 110 L 182 110 L 184 111 L 186 111 L 188 112 L 189 112 L 191 113 L 193 113 L 195 114 L 197 115 L 199 115 L 201 116 L 203 116 L 204 116 L 206 117 L 208 117 L 210 118 L 212 118 L 214 119 L 216 119 L 217 120 L 219 120 L 221 120 L 223 121 L 225 121 L 227 122 L 229 122 L 231 122 L 232 123 L 234 123 L 236 123 L 238 124 L 240 124 L 242 124 L 244 125 L 245 125 L 247 125 L 249 125 L 251 126 L 253 126 L 255 126 L 257 127 L 259 127 L 260 127 L 262 127 L 264 128 L 266 128 L 268 128 L 270 128 L 272 129 L 273 129 L 275 129 L 277 129 L 279 129 L 281 130 L 283 130 L 285 130 L 287 130 L 288 130 L 290 131 L 292 131 L 294 131 L 296 131 L 298 131 L 300 132 L 301 132 L 303 132 L 305 132 L 307 132 L 309 132 L 311 132 L 313 133 L 315 133 L 316 133 L 318 133 L 320 133 L 322 133 L 324 133 L 326 134 L 328 134 L 329 134 L 331 134 L 333 134 L 335 134 L 337 134 L 339 134 L 341 135 L 343 135 L 344 135 L 346 135 L 348 135 L 350 135" fill="none" stroke="#5B7F3A" stroke-width="2.2" stroke-dasharray="3 2"/>
+<path d="M 40 298 L 64 298" fill="none" stroke="#8a847e" stroke-width="1.5" stroke-dasharray="6 3"/>
+<text x="70" y="302" fill="#8a847e" font-size="11" text-anchor="start">b = 0 (undamped)</text>
+<path d="M 200 298 L 224 298" fill="none" stroke="#8C3B2E" stroke-width="2.2"/>
+<text x="230" y="302" fill="#8C3B2E" font-size="11" text-anchor="start">b = 2 (page example)</text>
+<path d="M 40 316 L 64 316" fill="none" stroke="#2F5D7C" stroke-width="2.2" stroke-dasharray="8 3 2 3"/>
+<text x="70" y="320" fill="#2F5D7C" font-size="11" text-anchor="start">b = 10 (critical)</text>
+<path d="M 200 316 L 224 316" fill="none" stroke="#5B7F3A" stroke-width="2.2" stroke-dasharray="3 2"/>
+<text x="230" y="320" fill="#5B7F3A" font-size="11" text-anchor="start">b = 26 (overdamped)</text>
+<text x="560" y="26" fill="#2b2724" font-size="13" text-anchor="middle">(b) roots of r² + b r + 25 = 0</text>
+<line x1="400" y1="120" x2="702" y2="120" stroke="#2b2724" stroke-width="1.2"/>
+<line x1="676" y1="52" x2="676" y2="188" stroke="#2b2724" stroke-width="1.2"/>
+<text x="702" y="150" fill="#2b2724" font-size="11" text-anchor="end">Re r</text>
+<text x="671" y="58" fill="#2b2724" font-size="11" text-anchor="end">Im r</text>
+<line x1="416" y1="120" x2="416" y2="124" stroke="#2b2724"/>
+<text x="416" y="137" fill="#2b2724" font-size="11" text-anchor="middle">−25</text>
+<line x1="468" y1="120" x2="468" y2="124" stroke="#2b2724"/>
+<text x="468" y="137" fill="#2b2724" font-size="11" text-anchor="middle">−20</text>
+<line x1="520" y1="120" x2="520" y2="124" stroke="#2b2724"/>
+<text x="520" y="137" fill="#2b2724" font-size="11" text-anchor="middle">−15</text>
+<line x1="572" y1="120" x2="572" y2="124" stroke="#2b2724"/>
+<text x="572" y="137" fill="#2b2724" font-size="11" text-anchor="middle">−10</text>
+<line x1="624" y1="120" x2="624" y2="124" stroke="#2b2724"/>
+<text x="624" y="137" fill="#2b2724" font-size="11" text-anchor="middle">−5</text>
+<line x1="676" y1="172" x2="680" y2="172" stroke="#2b2724"/>
+<text x="683" y="176" fill="#2b2724" font-size="11" text-anchor="start">−5i</text>
+<line x1="676" y1="68" x2="680" y2="68" stroke="#2b2724"/>
+<text x="683" y="72" fill="#2b2724" font-size="11" text-anchor="start">5i</text>
+<path d="M 676 68 L 675 68 L 674 68 L 673 68 L 673 68 L 672 68 L 671 68 L 670 68 L 669 68 L 668 69 L 667 69 L 666 69 L 666 69 L 665 69 L 664 69 L 663 70 L 662 70 L 661 70 L 660 70 L 660 71 L 659 71 L 658 71 L 657 72 L 656 72 L 655 72 L 654 73 L 653 73 L 653 74 L 652 74 L 651 74 L 650 75 L 649 75 L 648 76 L 647 77 L 647 77 L 646 78 L 645 78 L 644 79 L 643 80 L 642 80 L 641 81 L 640 82 L 640 83 L 639 84 L 638 85 L 637 86 L 636 87 L 635 88 L 634 89 L 634 90 L 633 91 L 632 93 L 631 94 L 630 96 L 629 97 L 628 99 L 627 101 L 627 104 L 626 107 L 625 111 L 624 120" fill="none" stroke="#2F5D7C" stroke-width="2"/>
+<path d="M 676 172 L 675 172 L 674 172 L 673 172 L 673 172 L 672 172 L 671 172 L 670 172 L 669 172 L 668 171 L 667 171 L 666 171 L 666 171 L 665 171 L 664 171 L 663 170 L 662 170 L 661 170 L 660 170 L 660 169 L 659 169 L 658 169 L 657 168 L 656 168 L 655 168 L 654 167 L 653 167 L 653 166 L 652 166 L 651 166 L 650 165 L 649 165 L 648 164 L 647 163 L 647 163 L 646 162 L 645 162 L 644 161 L 643 160 L 642 160 L 641 159 L 640 158 L 640 157 L 639 156 L 638 155 L 637 154 L 636 153 L 635 152 L 634 151 L 634 150 L 633 149 L 632 147 L 631 146 L 630 144 L 629 143 L 628 141 L 627 139 L 627 136 L 626 133 L 625 129 L 624 120" fill="none" stroke="#2F5D7C" stroke-width="2"/>
+<path d="M 666 120 L 416 120" fill="none" stroke="#5B7F3A" stroke-width="3.5"/>
+<circle cx="676" cy="68" r="4.2" fill="#8a847e" stroke="white" stroke-width="1"/>
+<circle cx="676" cy="172" r="4.2" fill="#8a847e" stroke="white" stroke-width="1"/>
+<circle cx="666" cy="69" r="4.2" fill="#8C3B2E" stroke="white" stroke-width="1"/>
+<circle cx="666" cy="171" r="4.2" fill="#8C3B2E" stroke="white" stroke-width="1"/>
+<circle cx="624" cy="120" r="4.2" fill="#2F5D7C" stroke="white" stroke-width="1"/>
+<circle cx="666" cy="120" r="4.2" fill="#5B7F3A" stroke="white" stroke-width="1"/>
+<circle cx="416" cy="120" r="4.2" fill="#5B7F3A" stroke="white" stroke-width="1"/>
+<text x="624" y="110" fill="#2F5D7C" font-size="11" text-anchor="middle">−5 (b = 10)</text>
+<text x="420" y="110" fill="#5B7F3A" font-size="11" text-anchor="middle">−25 (b = 26)</text>
+<text x="410" y="172" fill="#8a847e" font-size="11" text-anchor="start">b = 0: roots ±5i</text>
+<text x="410" y="189" fill="#8C3B2E" font-size="11" text-anchor="start">b = 2: roots −1 ± 4.90i</text>
+<text x="410" y="206" fill="#2F5D7C" font-size="11" text-anchor="start">b = 10: double root −5</text>
+<text x="410" y="223" fill="#5B7F3A" font-size="11" text-anchor="start">b = 26: roots −1 and −25</text>
+<text x="410" y="248" fill="#2F5D7C" font-size="11" text-anchor="start">as b grows, complex roots follow the circle</text>
+<text x="410" y="265" fill="#5B7F3A" font-size="11" text-anchor="start">|r| = 5 (thin), real roots the axis (thick)</text>
+</svg>
