@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 270" width="690" height="270" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724" stroke-linejoin="round" stroke-linecap="round">
+<path d="M13 150H217M115 233V67" stroke="#9a948e" stroke-width="1"/>
+<path d="M13 201L217 99" stroke="#5B7F3A" stroke-width="5" stroke-opacity="0.35"/>
+<path d="M120 161L207 117" stroke="#2b2724" stroke-width="1.5" stroke-dasharray="5 3"/><polygon points="216,113 205,113 209,121" fill="#2b2724" stroke="none"/>
+<path d="M115 150L170 122" stroke="#2F5D7C" stroke-width="2.5"/><polygon points="179,118 168,118 172,126" fill="#2F5D7C" stroke="none"/>
+<path d="M179 118L202 106" stroke="#8C3B2E" stroke-width="2.5"/><polygon points="211,102 200,102 204,110" fill="#8C3B2E" stroke="none"/>
+<circle cx="115" cy="150" r="3.5" fill="#2b2724"/>
+<text x="109" y="166" fill="#2b2724" text-anchor="end" font-size="12" font-style="italic">0</text>
+<text x="177" y="108" fill="#2F5D7C" text-anchor="middle" font-size="12" font-style="italic">u</text>
+<text x="193" y="100" fill="#8C3B2E" text-anchor="middle" font-size="12" font-style="italic">v</text>
+<text x="218" y="131" fill="#2b2724" text-anchor="middle" font-size="12" font-style="italic">u + v</text>
+<text x="23" y="218" fill="#5B7F3A" text-anchor="start" font-size="12" font-style="italic">W</text>
+<path d="M243 185H447M345 223V89" stroke="#9a948e" stroke-width="1"/>
+<path d="M243 188L422 99" stroke="#B07A2A" stroke-width="5" stroke-opacity="0.4"/>
+<path d="M281 169L313 105L377 121" fill="none" stroke="#9a948e" stroke-dasharray="3 3"/>
+<path d="M345 185L291 171" stroke="#2F5D7C" stroke-width="2.5"/><polygon points="281,169 290,176 292,167" fill="#2F5D7C" stroke="none"/>
+<path d="M345 185L373 130" stroke="#8C3B2E" stroke-width="2.5"/><polygon points="377,121 369,128 377,132" fill="#8C3B2E" stroke="none"/>
+<path d="M345 185L317 114" stroke="#2b2724" stroke-width="1.5" stroke-dasharray="5 3"/><polygon points="313,105 313,116 321,113" fill="#2b2724" stroke="none"/>
+<circle cx="281" cy="169" r="3.5" fill="#B07A2A"/>
+<circle cx="377" cy="121" r="3.5" fill="#B07A2A"/>
+<circle cx="313" cy="105" r="5" fill="white" stroke="#2b2724" stroke-width="1.5"/>
+<text x="351" y="201" fill="#2b2724" text-anchor="start" font-size="12" font-style="italic">0</text>
+<text x="275" y="187" fill="#2F5D7C" text-anchor="middle" font-size="12" font-style="italic">u</text>
+<text x="387" y="125" fill="#8C3B2E" text-anchor="start" font-size="12" font-style="italic">v</text>
+<text x="303" y="101" fill="#2b2724" text-anchor="end" font-size="12" font-style="italic">u + v</text>
+<text x="303" y="115" fill="#2b2724" text-anchor="end" font-size="10">off the line</text>
+<path d="M457 160H649M540 238V72" stroke="#9a948e" stroke-width="1"/>
+<circle cx="540" cy="160" r="52" fill="none" stroke="#B07A2A" stroke-width="5" stroke-opacity="0.4"/>
+<path d="M540 160L575 136" stroke="#2F5D7C" stroke-width="2.5"/><polygon points="583,130 572,132 577,139" fill="#2F5D7C" stroke="none"/>
+<path d="M583 130L617 106" stroke="#2F5D7C" stroke-width="2.5" stroke-dasharray="6 3"/><polygon points="625,100 614,102 619,109" fill="#2F5D7C" stroke="none"/>
+<text x="581" y="120" fill="#2F5D7C" text-anchor="end" font-size="12" font-style="italic">v</text>
+<text x="635" y="98" fill="#2b2724" text-anchor="start" font-size="12" font-style="italic">v + v</text>
+<text x="635" y="112" fill="#2b2724" text-anchor="start" font-size="10">length 2</text>
+<circle cx="625" cy="100" r="5" fill="white" stroke="#2b2724" stroke-width="1.5"/>
+<text x="497" y="207" fill="#B07A2A" text-anchor="end" font-size="12" font-style="italic">|v| = 1</text>
+<text x="115" y="20" fill="#2b2724" text-anchor="middle" font-size="13">line through 0</text>
+<text x="115" y="36" fill="#2b2724" text-anchor="middle" font-size="11">a subspace: closed</text>
+<text x="345" y="20" fill="#2b2724" text-anchor="middle" font-size="13">line shifted off 0</text>
+<text x="345" y="36" fill="#2b2724" text-anchor="middle" font-size="11">not a subspace</text>
+<text x="565" y="20" fill="#2b2724" text-anchor="middle" font-size="13">unit vectors</text>
+<text x="565" y="36" fill="#2b2724" text-anchor="middle" font-size="11">not a vector space</text>
+</svg>

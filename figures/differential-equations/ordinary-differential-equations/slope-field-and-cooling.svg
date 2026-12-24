@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" width="720" height="340" font-family="sans-serif">
+<line x1="70" y1="40" x2="70" y2="260" stroke="#2b2724" stroke-width="1.5"/>
+<line x1="70" y1="186.7" x2="330" y2="186.7" stroke="#2b2724" stroke-width="1.5"/>
+<line x1="70.0" y1="186.7" x2="70.0" y2="191.7" stroke="#2b2724"/>
+<text x="70.0" y="279.0" fill="#2b2724" font-size="12" text-anchor="middle">0</text>
+<line x1="156.7" y1="186.7" x2="156.7" y2="191.7" stroke="#2b2724"/>
+<text x="156.7" y="279.0" fill="#2b2724" font-size="12" text-anchor="middle">1</text>
+<line x1="243.3" y1="186.7" x2="243.3" y2="191.7" stroke="#2b2724"/>
+<text x="243.3" y="279.0" fill="#2b2724" font-size="12" text-anchor="middle">2</text>
+<line x1="330.0" y1="186.7" x2="330.0" y2="191.7" stroke="#2b2724"/>
+<text x="330.0" y="279.0" fill="#2b2724" font-size="12" text-anchor="middle">3</text>
+<line x1="65" y1="260.0" x2="70" y2="260.0" stroke="#2b2724"/>
+<text x="61.0" y="264.0" fill="#2b2724" font-size="12" text-anchor="end">-1</text>
+<line x1="65" y1="186.7" x2="70" y2="186.7" stroke="#2b2724"/>
+<text x="61.0" y="190.7" fill="#2b2724" font-size="12" text-anchor="end">0</text>
+<line x1="65" y1="113.3" x2="70" y2="113.3" stroke="#2b2724"/>
+<text x="61.0" y="117.3" fill="#2b2724" font-size="12" text-anchor="end">1</text>
+<line x1="65" y1="40.0" x2="70" y2="40.0" stroke="#2b2724"/>
+<text x="61.0" y="44.0" fill="#2b2724" font-size="12" text-anchor="end">2</text>
+<text x="200.0" y="300.0" fill="#2b2724" font-size="13" text-anchor="middle">x</text>
+<text x="30.0" y="150.0" fill="#2b2724" font-size="13" text-anchor="middle" transform="rotate(-90 30 150.0)">y</text>
+<text x="200.0" y="30.0" fill="#2b2724" font-size="13" text-anchor="middle">(a) direction field of y′ + 2y = e⁻ˣ</text>
+<path d="M78 259L84 246M77 238L84 226M77 217L85 206M75 196L86 187M74 173L87 168M74 149L88 151M75 126L87 133M76 104L86 114M77 83L85 94M78 62L84 74M78 41L83 54M98 259L104 246M97 238L104 226M96 217L105 206M95 195L107 187M94 172L108 169M94 148L108 152M95 125L106 134M96 104L105 114M97 82L104 94M98 62L104 74M98 41L103 54M118 259L124 246M117 238L125 226M116 217L126 207M115 195L127 188M114 171L128 170M114 148L127 152M115 125L126 134M116 103L125 115M117 82L124 95M118 61L124 74M118 41L123 54M137 259L144 246M137 238L145 226M136 216L146 207M134 194L147 188M134 171L148 171M134 147L147 153M136 125L146 134M137 103L145 115M137 82L144 95M138 61L143 74M138 41L143 54M157 259L164 247M156 238L165 227M155 216L166 207M154 194L167 188M154 170L168 171M154 147L167 153M156 124L165 134M157 103L164 115M157 82L164 95M158 61L163 74M158 41L163 54M177 259L184 247M176 238L185 227M175 216L186 207M174 193L187 189M174 170L187 171M175 146L186 154M176 124L185 135M177 103L184 115M177 82L184 95M178 61L183 74M178 41L183 54M197 259L204 247M196 238L205 227M195 216L206 207M194 193L207 189M194 169L207 172M195 146L206 154M196 124L205 135M197 103L204 115M197 82L203 95M198 61L203 74M198 41L203 54M217 259L224 247M216 238L225 227M215 216L226 207M214 193L227 189M214 169L227 172M215 146L226 154M216 124L225 135M217 103L224 115M217 82L223 95M218 61L223 74M218 41L223 54M237 259L244 247M236 237L245 227M235 216L246 208M233 193L247 190M234 169L247 172M235 146L246 154M236 124L245 135M237 103L244 115M237 82L243 95M238 61L243 74M238 41L242 54M257 259L264 247M256 237L265 227M254 215L266 208M253 192L267 190M253 169L267 172M255 146L266 154M256 124L265 135M257 103L264 115M257 82L263 95M258 61L263 74M258 41L262 54M276 259L284 247M276 237L285 227M274 215L286 208M273 192L287 190M273 169L287 173M275 146L286 154M276 124L285 135M277 103L284 115M277 82L283 95M278 61L283 74M278 41L282 54M296 259L304 247M295 237L305 227M294 215L306 208M293 192L307 190M293 168L307 173M295 146L306 154M296 124L304 135M297 103L304 115M297 82L303 95M298 61L303 74M298 41L302 54M316 259L324 247M315 237L325 227M314 215L326 208M313 192L327 190M313 168L327 173M315 146L326 154M316 124L324 135M317 103L324 115M317 82L323 95M318 61L322 74M318 41L322 54" stroke="#9a948e" stroke-width="1.2"/>
+<path d="M 70 260 L 76 245 L 83 232 L 90 222 L 96 213 L 102 206 L 109 200 L 116 195 L 122 191 L 128 187 L 135 185 L 142 183 L 148 181 L 154 180 L 161 179 L 168 178 L 174 178 L 180 178 L 187 178 L 194 178 L 200 178 L 206 178 L 213 178 L 220 178 L 226 179 L 232 179 L 239 179 L 246 180 L 252 180 L 258 180 L 265 181 L 272 181 L 278 181 L 284 182 L 291 182 L 298 182 L 304 182 L 310 183 L 317 183 L 324 183 L 330 183" fill="none" stroke="#2F5D7C" stroke-width="1.6" stroke-dasharray="5 3"/>
+<path d="M 70 187 L 76 182 L 83 178 L 90 175 L 96 173 L 102 171 L 109 170 L 116 169 L 122 169 L 128 168 L 135 168 L 142 169 L 148 169 L 154 169 L 161 170 L 168 171 L 174 171 L 180 172 L 187 173 L 194 173 L 200 174 L 206 175 L 213 175 L 220 176 L 226 177 L 232 177 L 239 178 L 246 178 L 252 179 L 258 179 L 265 180 L 272 180 L 278 181 L 284 181 L 291 181 L 298 182 L 304 182 L 310 182 L 317 183 L 324 183 L 330 183" fill="none" stroke="#2F5D7C" stroke-width="1.6" stroke-dasharray="5 3"/>
+<path d="M 70 40 L 76 56 L 83 69 L 90 81 L 96 92 L 102 102 L 109 110 L 116 118 L 122 124 L 128 130 L 135 136 L 142 140 L 148 145 L 154 149 L 161 152 L 168 155 L 174 158 L 180 160 L 187 163 L 194 165 L 200 167 L 206 168 L 213 170 L 220 171 L 226 173 L 232 174 L 239 175 L 246 176 L 252 177 L 258 177 L 265 178 L 272 179 L 278 179 L 284 180 L 291 180 L 298 181 L 304 181 L 310 182 L 317 182 L 324 183 L 330 183" fill="none" stroke="#2F5D7C" stroke-width="1.6" stroke-dasharray="5 3"/>
+<path d="M 96 52 L 102 67 L 109 80 L 116 92 L 122 102 L 128 111 L 135 119 L 142 126 L 148 133 L 154 138 L 161 143 L 168 147 L 174 151 L 180 155 L 187 158 L 194 161 L 200 163 L 206 165 L 213 167 L 220 169 L 226 171 L 232 172 L 239 173 L 246 174 L 252 175 L 258 176 L 265 177 L 272 178 L 278 179 L 284 179 L 291 180 L 298 181 L 304 181 L 310 182 L 317 182 L 324 182 L 330 183" fill="none" stroke="#2F5D7C" stroke-width="1.6" stroke-dasharray="5 3"/>
+<path d="M 70 113 L 76 119 L 83 124 L 90 128 L 96 132 L 102 136 L 109 140 L 116 143 L 122 146 L 128 149 L 135 152 L 142 155 L 148 157 L 154 159 L 161 161 L 168 163 L 174 165 L 180 166 L 187 168 L 194 169 L 200 170 L 206 171 L 213 173 L 220 174 L 226 175 L 232 175 L 239 176 L 246 177 L 252 178 L 258 178 L 265 179 L 272 179 L 278 180 L 284 180 L 291 181 L 298 181 L 304 182 L 310 182 L 317 182 L 324 183 L 330 183" fill="none" stroke="#8C3B2E" stroke-width="2.5"/>
+<circle cx="70.0" cy="113.3" r="4.5" fill="#8C3B2E"/>
+<rect x="176" y="49" width="171" height="16" fill="white" opacity="0.85"/>
+<text x="178.3" y="60.5" fill="#8C3B2E" font-size="12" text-anchor="start">solid: y(0) = 1, y = e⁻ˣ</text>
+<rect x="176" y="63" width="129" height="16" fill="white" opacity="0.85"/>
+<text x="178.3" y="75.2" fill="#2F5D7C" font-size="12" text-anchor="start">dashed: C = ±1, ±2</text>
+<line x1="450" y1="40" x2="450" y2="260" stroke="#2b2724" stroke-width="1.5"/>
+<line x1="450" y1="260.0" x2="690" y2="260.0" stroke="#2b2724" stroke-width="1.5"/>
+<line x1="450.0" y1="260.0" x2="450.0" y2="265.0" stroke="#2b2724"/>
+<text x="450.0" y="279.0" fill="#2b2724" font-size="12" text-anchor="middle">0</text>
+<line x1="510.0" y1="260.0" x2="510.0" y2="265.0" stroke="#2b2724"/>
+<text x="510.0" y="279.0" fill="#2b2724" font-size="12" text-anchor="middle">10</text>
+<line x1="570.0" y1="260.0" x2="570.0" y2="265.0" stroke="#2b2724"/>
+<text x="570.0" y="279.0" fill="#2b2724" font-size="12" text-anchor="middle">20</text>
+<line x1="630.0" y1="260.0" x2="630.0" y2="265.0" stroke="#2b2724"/>
+<text x="630.0" y="279.0" fill="#2b2724" font-size="12" text-anchor="middle">30</text>
+<line x1="690.0" y1="260.0" x2="690.0" y2="265.0" stroke="#2b2724"/>
+<text x="690.0" y="279.0" fill="#2b2724" font-size="12" text-anchor="middle">40</text>
+<line x1="445" y1="260.0" x2="450" y2="260.0" stroke="#2b2724"/>
+<text x="441.0" y="264.0" fill="#2b2724" font-size="12" text-anchor="end">0</text>
+<line x1="445" y1="216.0" x2="450" y2="216.0" stroke="#2b2724"/>
+<text x="441.0" y="220.0" fill="#2b2724" font-size="12" text-anchor="end">20</text>
+<line x1="445" y1="172.0" x2="450" y2="172.0" stroke="#2b2724"/>
+<text x="441.0" y="176.0" fill="#2b2724" font-size="12" text-anchor="end">40</text>
+<line x1="445" y1="128.0" x2="450" y2="128.0" stroke="#2b2724"/>
+<text x="441.0" y="132.0" fill="#2b2724" font-size="12" text-anchor="end">60</text>
+<line x1="445" y1="84.0" x2="450" y2="84.0" stroke="#2b2724"/>
+<text x="441.0" y="88.0" fill="#2b2724" font-size="12" text-anchor="end">80</text>
+<line x1="445" y1="40.0" x2="450" y2="40.0" stroke="#2b2724"/>
+<text x="441.0" y="44.0" fill="#2b2724" font-size="12" text-anchor="end">100</text>
+<text x="570.0" y="300.0" fill="#2b2724" font-size="13" text-anchor="middle">time t (min)</text>
+<text x="410.0" y="150.0" fill="#2b2724" font-size="13" text-anchor="middle" transform="rotate(-90 410 150.0)">temperature T (°C)</text>
+<text x="570.0" y="30.0" fill="#2b2724" font-size="13" text-anchor="middle">(b) Newton's law of cooling</text>
+<line x1="450" y1="216.0" x2="690" y2="216.0" stroke="#5B7F3A" stroke-width="1.5" stroke-dasharray="2 3"/>
+<rect x="591" y="219" width="101" height="16" fill="white" opacity="0.85"/>
+<text x="690.0" y="231.0" fill="#5B7F3A" font-size="12" text-anchor="end">T = Ts = 20 °C</text>
+<path d="M 450 62 L 456 77 L 462 90 L 468 102 L 474 113 L 480 123 L 486 131 L 492 140 L 498 147 L 504 153 L 510 159 L 516 165 L 522 170 L 528 174 L 534 178 L 540 182 L 546 185 L 552 188 L 558 191 L 564 193 L 570 195 L 576 197 L 582 199 L 588 201 L 594 202 L 600 203 L 606 205 L 612 206 L 618 207 L 624 208 L 630 208 L 636 209 L 642 210 L 648 210 L 654 211 L 660 211 L 666 212 L 672 212 L 678 213 L 684 213 L 690 213" fill="none" stroke="#8C3B2E" stroke-width="2"/>
+<rect x="454" y="54" width="39" height="16" fill="white" opacity="0.85"/>
+<text x="456.0" y="66.0" fill="#8C3B2E" font-size="12" text-anchor="start">90 °C</text>
+<path d="M 450 128 L 456 136 L 462 144 L 468 151 L 474 157 L 480 163 L 486 168 L 492 172 L 498 176 L 504 180 L 510 184 L 516 187 L 522 189 L 528 192 L 534 194 L 540 196 L 546 198 L 552 200 L 558 201 L 564 203 L 570 204 L 576 205 L 582 206 L 588 207 L 594 208 L 600 209 L 606 209 L 612 210 L 618 211 L 624 211 L 630 212 L 636 212 L 642 212 L 648 213 L 654 213 L 660 213 L 666 214 L 672 214 L 678 214 L 684 214 L 690 214" fill="none" stroke="#2F5D7C" stroke-width="2" stroke-dasharray="6 3"/>
+<rect x="454" y="120" width="39" height="16" fill="white" opacity="0.85"/>
+<text x="456.0" y="132.0" fill="#2F5D7C" font-size="12" text-anchor="start">60 °C</text>
+<path d="M 450 249 L 456 246 L 462 243 L 468 240 L 474 238 L 480 236 L 486 234 L 492 232 L 498 231 L 504 229 L 510 228 L 516 227 L 522 226 L 528 225 L 534 224 L 540 223 L 546 223 L 552 222 L 558 221 L 564 221 L 570 220 L 576 220 L 582 220 L 588 219 L 594 219 L 600 219 L 606 218 L 612 218 L 618 218 L 624 218 L 630 218 L 636 217 L 642 217 L 648 217 L 654 217 L 660 217 L 666 217 L 672 217 L 678 217 L 684 217 L 690 217" fill="none" stroke="#B07A2A" stroke-width="2" stroke-dasharray="3 3"/>
+<rect x="454" y="227" width="32" height="16" fill="white" opacity="0.85"/>
+<text x="456.0" y="239.0" fill="#B07A2A" font-size="12" text-anchor="start">5 °C</text>
+<line x1="510.0" y1="260.0" x2="510.0" y2="159.3" stroke="#2b2724" stroke-width="1" stroke-dasharray="3 3"/>
+<circle cx="510.0" cy="159.3" r="4.5" fill="#8C3B2E"/>
+<rect x="516" y="139" width="122" height="16" fill="white" opacity="0.85"/>
+<text x="518.0" y="151.3" fill="#8C3B2E" font-size="12" text-anchor="start">45.8 °C at 10 min</text>
+</svg>
