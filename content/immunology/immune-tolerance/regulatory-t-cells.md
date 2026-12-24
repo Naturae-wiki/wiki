@@ -91,11 +91,11 @@ The volume goes as $\lambda^3$, that is as $f^{-3/2}$. Three times as many Treg 
 
 ## When they are missing
 
-**IPEX syndrome** stands for *immune dysregulation, polyendocrinopathy, enteropathy, X-linked*. It is caused by variants in *FOXP3*, and is estimated to affect fewer than one person in a million. Because the gene lies on the X chromosome, almost all those affected are boys. The illness usually begins in the first year of life. In one series the gut was involved in 97.7 % of cases, the skin in 62.1 % and endocrine glands in 53.3 %. Type 1 diabetes in the first months is typical, and IgE is often high. Mice with a defect in the same gene, called *scurfy*, have a similar disease.
+**IPEX syndrome** stands for *immune dysregulation, polyendocrinopathy, enteropathy, X-linked*. It is caused by variants in *FOXP3*, and is estimated to affect fewer than one person in a million. Because the gene lies on the X chromosome, almost all those affected are boys. The illness usually begins in the first year of life. In a review of 195 published cases the gut was involved in 97.7 % of cases, the skin in 62.1 % and endocrine glands in 53.3 %. Type 1 diabetes in the first months is typical, and IgE is often high. Mice with a defect in the same gene, called *scurfy*, have a similar disease.
 
 Women with one altered copy are usually well. Each of their cells uses one X chromosome, and conventional T cells are found with either copy in use, but their Treg cells are those that use the healthy one. These evidently suffice to restrain all the others. The defect is in the control, not in the cells controlled.
 
-About half of the children with this picture in one study had no variant in *FOXP3*. Some had changes in other genes of the same circuit, such as *IL2RA*, which encodes CD25, and *CTLA4*. Each mechanism above thus has its human counterpart.
+About half of the children with this picture in one study had no variant in *FOXP3*. Some had changes in other genes of the same circuit, such as *IL2RA*, which encodes CD25, and *CTLA4*. The first two mechanisms above thus have their human counterparts.
 
 ## Too much of a good thing
 

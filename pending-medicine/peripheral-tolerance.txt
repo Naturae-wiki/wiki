@@ -1,4 +1,6 @@
-Sources opened: Wikipedia "Peripheral tolerance", Bardhan 2016, Ciesielska-Figlon 2024, Domogalla 2017, Malkiel 2018 (all in references). Consulted, licence not confirmed, not listed: PMC10987875 (ALPS from Fas, Fas ligand or caspase variants), PMC8524049 (people heterozygous for CTLA4 variants).
-Carried over from the central tolerance page: 10-20 % self-reactive mature naive B cells.
-Derived: f = 1/(1+rc) (monovalent competition, CD80 limiting, CD80 fully occupied); layer calculation. Assumed: r = 20, 10 % failure per layer, 1 % common cause. No measured Kd values were found in the sources opened, so none are given.
-Not verified in an opened source, textbook knowledge: autoimmunity in ALPS often against blood cells, enlarged spleen and nodes; incomplete penetrance of CTLA4 variants; inflammation of own organs as an unwanted effect of checkpoint-blocking antibodies (no efficacy claim made); role of self DNA/RNA and Toll-like receptors in lupus (stated as "thought to contribute").
+FACT-CHECK (independent of the writer).
+Searched in full text and confirmed, CC BY 4.0 confirmed: Bardhan 2016 (two signals, anergy, late, organ-specific, incompletely penetrant disease without PD-1), Ciesielska-Figlon 2024 (death at 2-3 weeks without CTLA-4, Fas and AICD), Domogalla 2017 (NFAT without AP-1, IL-10, TGF-beta), Malkiel 2018 (anergic B cells, TLR and BCR synergy).
+Abstracts, not listed: Schubert 2014, doi 10.1038/nm.3746 (8 of 19 CTLA4 carriers unaffected); Price 2014, doi 10.1182/blood-2013-10-535393 (ALPS: nodes, spleen, cytopenias, penetrance <60 %).
+Corrected: added that many FAS carriers stay well; FOXP3 disease "usually" begins in infancy.
+Recomputed: 1/2, 0.09, 0.67, 0.1, 1.1. r = 20, 10 % and 1 % are assumed values. Figure viewed, agrees with the text.
+Open: 10-20 % self-reactive mature naive B cells is carried over from the central tolerance page; the abstract of Wardemann 2003 (doi 10.1126/science.1086907) gives only 55-75 % for early immature cells. Organ inflammation under checkpoint-blocking antibodies is standard knowledge, no source opened. Wikipedia "Peripheral tolerance" not reopened.

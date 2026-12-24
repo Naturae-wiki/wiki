@@ -103,7 +103,7 @@ Between 2 and 3 lies a **threshold**, at $C = 2.8$. Let an injury add 1 to produ
 
 ## Can it be reversed?
 
-For a long time fibrosis was held to be permanent. The liver has shown otherwise. When the cause is removed, for instance when a hepatitis virus is suppressed, stellate cells die or fall quiet, macrophages change from promoting scar to digesting it, and matrix can shrink. In one study, people with chronic hepatitis B had a biopsy before and after five years of antiviral treatment. Of 96 who had cirrhosis at the start, 71 (74 %) no longer met the definition. Yet a review estimates that in 15 to 25 % of people with compensated cirrhosis from viral hepatitis the fibrosis does not regress even though treatment controls the virus.
+For a long time fibrosis was held to be permanent. The liver has shown otherwise. When the cause is removed, for instance when a hepatitis virus is suppressed, stellate cells die or fall quiet, macrophages change from promoting scar to digesting it, and matrix can shrink. In one study without a control group, 348 people with chronic hepatitis B had a biopsy before and after five years of antiviral treatment. Of 96 who had cirrhosis at the start, 71 (74 %) no longer met the definition. Yet a review estimates that in 15 to 25 % of people with compensated cirrhosis from viral hepatitis the fibrosis does not regress even though treatment controls the virus.
 
 Several things work against reversal: dense cross-linking, new vessels within the scar, and distorted architecture. Collagen may be digested, but a lost alveolus or nephron does not grow back with it. The lung and the kidney recover less readily than the liver.
 

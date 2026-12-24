@@ -37,7 +37,7 @@ for x in (74, 254):                              # pyramidal cells
 o.append(f'<circle cx="164" cy="176" r="20" fill="white" stroke="{RED}" stroke-width="2.5"/>')
 text(164, 180, "I", "middle", RED, ' font-weight="bold"')
 line("M92 74Q164 36 232 74", GREEN, "g")
-line("M226 98Q164 124 104 98", GREEN, "g")
+line("M226 98Q164 120 118 103L104 98", GREEN, "g")
 line("M66 112Q80 178 138 178", GREEN, "g")
 line("M176 158Q196 122 226 112", RED, "r", 2.5)
 line("M152 158Q134 122 104 112", RED, "r", 2.5)

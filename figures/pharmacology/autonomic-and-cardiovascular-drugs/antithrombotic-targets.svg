@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 430" width="680" height="430" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<rect width="680" height="430" fill="white"/>
+<defs>
+<marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2b2724"/></marker>
+<marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8C3B2E"/></marker>
+<marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2F5D7C"/></marker>
+<marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5B7F3A"/></marker>
+</defs>
+<text x="12" y="22" font-weight="bold" font-size="13">Targets (box) and drugs that act there</text>
+<text x="100" y="48" text-anchor="middle" fill="#8C3B2E" font-weight="bold" font-size="11">PLATELETS</text>
+<text x="300" y="48" text-anchor="middle" fill="#2F5D7C" font-weight="bold" font-size="11">COAGULATION</text>
+<rect x="14" y="58" width="172" height="42" rx="6" fill="none" stroke="#8C3B2E" stroke-width="1.5"/>
+<text x="100" y="75" text-anchor="middle" font-weight="bold" font-size="11">COX-1, makes TXA2</text>
+<text x="100" y="91" text-anchor="middle" fill="#8C3B2E" font-size="11">− aspirin</text>
+<rect x="14" y="124" width="172" height="42" rx="6" fill="none" stroke="#8C3B2E" stroke-width="1.5"/>
+<text x="100" y="141" text-anchor="middle" font-weight="bold" font-size="11">ADP receptor P2Y12</text>
+<text x="100" y="157" text-anchor="middle" fill="#8C3B2E" font-size="11">− clopidogrel</text>
+<rect x="14" y="190" width="172" height="42" rx="6" fill="none" stroke="#8C3B2E" stroke-width="1.5"/>
+<text x="100" y="207" text-anchor="middle" font-weight="bold" font-size="11">GPIIb/IIIa</text>
+<text x="100" y="223" text-anchor="middle" fill="#8C3B2E" font-size="11">− tirofiban</text>
+<rect x="214" y="58" width="172" height="42" rx="6" fill="none" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="300" y="75" text-anchor="middle" font-weight="bold" font-size="11">factors II, VII, IX, X made</text>
+<text x="300" y="91" text-anchor="middle" fill="#2F5D7C" font-size="11">− warfarin</text>
+<rect x="214" y="124" width="172" height="42" rx="6" fill="none" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="300" y="141" text-anchor="middle" font-weight="bold" font-size="11">factor Xa</text>
+<text x="300" y="157" text-anchor="middle" fill="#2F5D7C" font-size="11">− apixaban, heparins</text>
+<rect x="214" y="190" width="172" height="42" rx="6" fill="none" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="300" y="207" text-anchor="middle" font-weight="bold" font-size="11">thrombin (IIa)</text>
+<text x="300" y="223" text-anchor="middle" fill="#2F5D7C" font-size="11">− dabigatran, heparin</text>
+<path d="M14 79H5V211H13" fill="none" stroke="#8C3B2E" stroke-width="1.5" marker-end="url(#r)"/>
+<path d="M100 166V188" fill="none" stroke="#8C3B2E" stroke-width="1.5" marker-end="url(#r)"/>
+<path d="M300 100V122" fill="none" stroke="#2F5D7C" stroke-width="1.5" marker-end="url(#b)"/>
+<path d="M300 166V188" fill="none" stroke="#2F5D7C" stroke-width="1.5" marker-end="url(#b)"/>
+<path d="M100 232L156 276" fill="none" stroke="#8C3B2E" stroke-width="1.5" marker-end="url(#r)"/>
+<path d="M300 232L244 276" fill="none" stroke="#2F5D7C" stroke-width="1.5" marker-end="url(#b)"/>
+<text x="66" y="262" text-anchor="middle" font-size="11">platelet plug</text>
+<text x="326" y="262" text-anchor="middle" font-size="11">fibrin</text>
+<rect x="110" y="278" width="180" height="34" rx="6" fill="#eee" stroke="#2b2724" stroke-width="1.5"/>
+<text x="200" y="300" text-anchor="middle" font-weight="bold">THROMBUS</text>
+<rect x="110" y="352" width="180" height="42" rx="6" fill="none" stroke="#5B7F3A" stroke-width="1.5"/>
+<text x="200" y="369" text-anchor="middle" font-weight="bold" font-size="11">plasmin</text>
+<text x="200" y="385" text-anchor="middle" fill="#5B7F3A" font-size="11">+ alteplase</text>
+<path d="M200 352V316" fill="none" stroke="#5B7F3A" stroke-width="2.2" marker-end="url(#g)"/>
+<text x="210" y="338" fill="#5B7F3A" font-size="11">cuts fibrin</text>
+<text x="14" y="418" font-size="11">− inhibits   + promotes</text>
+<text x="424" y="22" font-weight="bold" font-size="13">Clotting factor left (%)</text>
+<text x="424" y="40" font-size="11">synthesis cut to 20 % at time 0</text>
+<path d="M452 70V320H662" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M448 320H452" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="444" y="324" text-anchor="end" font-size="11">0</text>
+<path d="M448 270H452" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="444" y="274" text-anchor="end" font-size="11">20</text>
+<path d="M448 220H452" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="444" y="224" text-anchor="end" font-size="11">40</text>
+<path d="M448 170H452" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="444" y="174" text-anchor="end" font-size="11">60</text>
+<path d="M448 120H452" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="444" y="124" text-anchor="end" font-size="11">80</text>
+<path d="M448 70H452" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="444" y="74" text-anchor="end" font-size="11">100</text>
+<path d="M452 320V324" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="452" y="338" text-anchor="middle" font-size="11">0</text>
+<path d="M494 320V324" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="494" y="338" text-anchor="middle" font-size="11">1</text>
+<path d="M536 320V324" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="536" y="338" text-anchor="middle" font-size="11">2</text>
+<path d="M578 320V324" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="578" y="338" text-anchor="middle" font-size="11">3</text>
+<path d="M620 320V324" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="620" y="338" text-anchor="middle" font-size="11">4</text>
+<path d="M662 320V324" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="662" y="338" text-anchor="middle" font-size="11">5</text>
+<text x="557" y="358" text-anchor="middle">days</text>
+<path d="M452 270H662" fill="none" stroke="#B07A2A" stroke-width="1.5" stroke-dasharray="2 3"/>
+<path d="M452 70L457 129L462 170L468 199L473 220L478 235L484 245L489 252L494 258L499 261L504 264L510 266L515 267L520 268L526 268L531 269L536 269L541 269L546 270L552 270L557 270L562 270L568 270L573 270L578 270L583 270L588 270L594 270L599 270L604 270L610 270L615 270L620 270L625 270L630 270L636 270L641 270L646 270L652 270L657 270L662 270" fill="none" stroke="#2F5D7C" stroke-width="2.2"/>
+<path d="M452 70L462 83L473 96L484 108L494 118L504 129L515 138L526 147L536 155L546 163L557 170L568 177L578 183L588 189L599 194L610 199L620 204L630 208L641 213L652 216L662 220" fill="none" stroke="#8C3B2E" stroke-width="2.2" stroke-dasharray="8 4"/>
+<text x="566" y="146" fill="#8C3B2E">half-life 60 h</text>
+<text x="500" y="238" fill="#2F5D7C">half-life 6 h</text>
+<text x="658" y="288" text-anchor="end" fill="#B07A2A" font-size="11">new steady level</text>
+<text x="424" y="385" font-size="11">Half-lives rounded, for illustration</text>
+</svg>

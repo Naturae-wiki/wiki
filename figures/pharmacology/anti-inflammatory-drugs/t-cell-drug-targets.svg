@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 520" width="680" height="520" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724" stroke-linejoin="round">
+<rect width="680" height="520" fill="white"/>
+<rect x="8" y="40" width="96" height="200" rx="18" fill="#f3ead9" stroke="#2b2724" stroke-width="2"/>
+<text x="62" y="30" text-anchor="middle" font-weight="bold" font-size="13">Presenting cell</text>
+<rect x="196" y="40" width="326" height="254" rx="22" fill="#e8eef3" stroke="#2b2724" stroke-width="2"/>
+<text x="359" y="30" text-anchor="middle" font-weight="bold" font-size="13">T cell</text>
+<text x="612" y="30" text-anchor="middle" font-weight="bold" font-size="13">Outside</text>
+<text x="56" y="86" text-anchor="middle">antigen</text>
+<text x="56" y="101" text-anchor="middle">on MHC</text>
+<path d="M106 90L170 90" fill="none" stroke="#2b2724" stroke-width="1.8"/>
+<path d="M170 90L163 93L163 87Z" fill="#2b2724" stroke="#2b2724" stroke-width="1"/>
+<text x="138" y="82" text-anchor="middle">signal 1</text>
+<rect x="174" y="77" width="44" height="26" rx="5" fill="white" stroke="#2b2724" stroke-width="1.5"/>
+<text x="196" y="94" text-anchor="middle">TCR</text>
+<path d="M218 90L254 90" fill="none" stroke="#2b2724" stroke-width="1.8"/>
+<path d="M254 90L247 93L247 87Z" fill="#2b2724" stroke="#2b2724" stroke-width="1"/>
+<text x="236" y="82" text-anchor="middle">Ca²⁺</text>
+<rect x="258" y="77" width="78" height="26" rx="5" fill="white" stroke="#2b2724" stroke-width="1.5"/>
+<text x="297" y="94" text-anchor="middle">calcineurin</text>
+<path d="M336 90L364 90" fill="none" stroke="#2b2724" stroke-width="1.8"/>
+<path d="M364 90L357 93L357 87Z" fill="#2b2724" stroke="#2b2724" stroke-width="1"/>
+<rect x="368" y="77" width="48" height="26" rx="5" fill="white" stroke="#2b2724" stroke-width="1.5"/>
+<text x="392" y="94" text-anchor="middle">NFAT</text>
+<path d="M416 90L440 90" fill="none" stroke="#2b2724" stroke-width="1.8"/>
+<path d="M440 90L433 93L433 87Z" fill="#2b2724" stroke="#2b2724" stroke-width="1"/>
+<rect x="444" y="77" width="70" height="26" rx="5" fill="#f3ead9" stroke="#2b2724" stroke-width="1.5"/>
+<text x="479" y="94" text-anchor="middle">IL-2 gene</text>
+<text x="297" y="58" text-anchor="middle" fill="#8C3B2E" font-weight="bold">ciclosporin, tacrolimus</text>
+<path d="M297 62L297 74M290 74L304 74" fill="none" stroke="#8C3B2E" stroke-width="2.2"/>
+<text x="56" y="172" text-anchor="middle">CD80</text>
+<text x="56" y="187" text-anchor="middle">CD86</text>
+<path d="M106 178L168 178" fill="none" stroke="#2b2724" stroke-width="1.8"/>
+<path d="M168 178L161 181L161 175Z" fill="#2b2724" stroke="#2b2724" stroke-width="1"/>
+<rect x="172" y="165" width="48" height="26" rx="5" fill="white" stroke="#2b2724" stroke-width="1.5"/>
+<text x="196" y="182" text-anchor="middle">CD28</text>
+<path d="M220 178H470" fill="none" stroke="#2b2724" stroke-width="1.8"/>
+<path d="M470 178L470 106" fill="none" stroke="#2b2724" stroke-width="1.8"/>
+<path d="M470 106L473 113L467 113Z" fill="#2b2724" stroke="#2b2724" stroke-width="1"/>
+<text x="330" y="172" text-anchor="middle">signal 2 helps the gene</text>
+<path d="M140 158L140 173M133 173L147 173" fill="none" stroke="#8C3B2E" stroke-width="2.2"/>
+<text x="150" y="138" text-anchor="middle" fill="#8C3B2E" font-weight="bold">belatacept,</text>
+<text x="150" y="153" text-anchor="middle" fill="#8C3B2E" font-weight="bold">abatacept</text>
+<path d="M500 103V212H150V256" fill="none" stroke="#2F5D7C" stroke-width="1.8" stroke-dasharray="7 4"/>
+<path d="M150 250L170 256" fill="none" stroke="#2F5D7C" stroke-width="1.8"/>
+<path d="M170 256L162 257L164 251Z" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1"/>
+<text x="330" y="206" text-anchor="middle" fill="#2F5D7C">signal 3: IL-2 returns to the cell</text>
+<rect x="174" y="243" width="50" height="26" rx="5" fill="white" stroke="#2b2724" stroke-width="1.5"/>
+<text x="199" y="260" text-anchor="middle">IL-2R</text>
+<path d="M224 256L246 256" fill="none" stroke="#2b2724" stroke-width="1.8"/>
+<path d="M246 256L239 259L239 253Z" fill="#2b2724" stroke="#2b2724" stroke-width="1"/>
+<rect x="250" y="243" width="40" height="26" rx="5" fill="white" stroke="#2b2724" stroke-width="1.5"/>
+<text x="270" y="260" text-anchor="middle">JAK</text>
+<path d="M290 256L312 256" fill="none" stroke="#2b2724" stroke-width="1.8"/>
+<path d="M312 256L305 259L305 253Z" fill="#2b2724" stroke="#2b2724" stroke-width="1"/>
+<rect x="316" y="243" width="50" height="26" rx="5" fill="white" stroke="#2b2724" stroke-width="1.5"/>
+<text x="341" y="260" text-anchor="middle">mTOR</text>
+<path d="M366 256L388 256" fill="none" stroke="#2b2724" stroke-width="1.8"/>
+<path d="M388 256L381 259L381 253Z" fill="#2b2724" stroke="#2b2724" stroke-width="1"/>
+<rect x="392" y="243" width="70" height="26" rx="5" fill="white" stroke="#2b2724" stroke-width="1.5"/>
+<text x="427" y="260" text-anchor="middle">new DNA</text>
+<path d="M462 256L484 256" fill="none" stroke="#2b2724" stroke-width="1.8"/>
+<path d="M484 256L477 259L477 253Z" fill="#2b2724" stroke="#2b2724" stroke-width="1"/>
+<text x="488" y="250" font-weight="bold">two</text>
+<text x="488" y="265" font-weight="bold">cells</text>
+<path d="M176 300L176 273M183 273L169 273" fill="none" stroke="#8C3B2E" stroke-width="2.2"/>
+<text x="176" y="312" text-anchor="middle" fill="#8C3B2E" font-weight="bold">basiliximab</text>
+<path d="M263 300L263 273M270 273L256 273" fill="none" stroke="#8C3B2E" stroke-width="2.2"/>
+<text x="263" y="312" text-anchor="middle" fill="#8C3B2E" font-weight="bold">tofacitinib</text>
+<path d="M342 300L342 273M349 273L335 273" fill="none" stroke="#8C3B2E" stroke-width="2.2"/>
+<text x="342" y="312" text-anchor="middle" fill="#8C3B2E" font-weight="bold">sirolimus,</text>
+<text x="342" y="327" text-anchor="middle" fill="#8C3B2E" font-weight="bold">everolimus</text>
+<path d="M438 300L438 273M445 273L431 273" fill="none" stroke="#8C3B2E" stroke-width="2.2"/>
+<text x="438" y="312" text-anchor="middle" fill="#8C3B2E" font-weight="bold">azathioprine,</text>
+<text x="438" y="327" text-anchor="middle" fill="#8C3B2E" font-weight="bold">mycophenolate</text>
+<rect x="556" y="57" width="112" height="26" rx="5" fill="white" stroke="#2b2724" stroke-width="1.5"/>
+<text x="612" y="74" text-anchor="middle">TNF</text>
+<text x="612" y="98" text-anchor="middle" fill="#8C3B2E" font-weight="bold">infliximab,</text>
+<text x="612" y="112" text-anchor="middle" fill="#8C3B2E" font-weight="bold">etanercept</text>
+<rect x="556" y="127" width="112" height="26" rx="5" fill="white" stroke="#2b2724" stroke-width="1.5"/>
+<text x="612" y="144" text-anchor="middle">IL-6 receptor</text>
+<text x="612" y="168" text-anchor="middle" fill="#8C3B2E" font-weight="bold">tocilizumab</text>
+<rect x="556" y="183" width="112" height="26" rx="5" fill="white" stroke="#2b2724" stroke-width="1.5"/>
+<text x="612" y="200" text-anchor="middle">CD20 on B cells</text>
+<text x="612" y="224" text-anchor="middle" fill="#8C3B2E" font-weight="bold">rituximab</text>
+<rect x="556" y="239" width="112" height="26" rx="5" fill="white" stroke="#2b2724" stroke-width="1.5"/>
+<text x="612" y="256" text-anchor="middle">complement C5</text>
+<text x="612" y="280" text-anchor="middle" fill="#8C3B2E" font-weight="bold">eculizumab</text>
+<path d="M14 340H666" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="14" y="362" font-weight="bold" font-size="13">Size of a clone (model): dividing every 12 h or every 24 h</text>
+<path d="M80 374V490H486" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M80 490v5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="80" y="508" text-anchor="middle">0</text>
+<path d="M160 490v5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="160" y="508" text-anchor="middle">day 1</text>
+<path d="M240 490v5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="240" y="508" text-anchor="middle">day 2</text>
+<path d="M320 490v5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="320" y="508" text-anchor="middle">day 3</text>
+<path d="M400 490v5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="400" y="508" text-anchor="middle">day 4</text>
+<path d="M480 490v5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="480" y="508" text-anchor="middle">day 5</text>
+<path d="M75 490h5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="70" y="494" text-anchor="end">1</text>
+<path d="M75 435h5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="70" y="439" text-anchor="end">32</text>
+<path d="M75 380h5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="70" y="384" text-anchor="end">1024</text>
+<path d="M80 490L480 380" fill="none" stroke="#2F5D7C" stroke-width="2.4"/>
+<path d="M80 490L480 435" fill="none" stroke="#8C3B2E" stroke-width="2.4" stroke-dasharray="7 4"/>
+<text x="494" y="384" fill="#2F5D7C">every 12 h: 1024 cells</text>
+<text x="494" y="439" fill="#8C3B2E">every 24 h: 32 cells</text>
+</svg>

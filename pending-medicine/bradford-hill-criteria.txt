@@ -1,9 +1,5 @@
-Sources opened in full text: Fedak 2015, Phillips & Goodman 2004, Lee 2012 (Tables 15, 18, 19), Kordiak 2022; STROBE (British doctors 249/17). Wikipedia "Bradford Hill criteria" read through a summarising fetch, not listed.
-Lee (doi 10.1186/1471-2407-12-385) and Phillips & Goodman (10.1186/1742-5573-1-3) are CC BY 2.0, which the schema does not accept, so they are named here and not in references.
-Hill's 1965 paper itself could NOT be opened (PMC gives no text): its content is taken from the two papers above.
-Derived here: monotonicity in p1, bound gamma*k/(gamma+k-1), E-value formula; recomputed 1.92, 5.45, 28.8 by the figure script. The bound is derived for one binary confounder with multiplicative effect.
-"E-value" as the name of that number: textbook knowledge, no source opened.
-Lee 2012 was sponsored by Philip Morris (stated in the page); numbers are random-effects pooled ratios.
-Kordiak: 1.21 reproduced from the paper's Table 2 (ATBC and the two CARET arms: 1.207, 1.08-1.35). Its overall 1.16 can be reproduced only without the Chinese trial, so it is not quoted. The trials also gave other substances (tocopherol, retinol).
-The gene hypothesis is presented as a thought experiment; its history (Fisher) was not checked.
-Figure from an earlier writer, checked; curve sampling made smoother.
+Independent check. Sources: Fedak 2015 and Kordiak 2022 (full text, CC BY 4.0 confirmed, titles and authors match); Lee 2012 (full text: 287 studies, 8.43 (7.63-9.31), dose table 3.49/7.33/13.69, quitting 0.95/0.57/0.28, regions, Philip Morris sponsorship, all as stated); Phillips & Goodman 2004 (viewpoints, no hard-and-fast rules, warning on significance tests); VanderWeele & Ding 2017 abstract (E-value: name and definition). Lee and Phillips are CC BY 2.0 according to the writer, so not in references.
+Corrected: for an observed ratio of 14.6 the equal-strength value is 28.7, not 28.8 (figure, alt text); a confounder with factor 2 and 2 explains 1.3 only if every exposed person has it (B = 1.33 is the limiting case), now said; "all continents" is now "every region compared".
+Recomputed: derivative, bound gamma*k/(gamma+k-1), 1.92, 5.45, 28.7.
+Kordiak's trials also gave other substances (retinol, tocopherol); the page says "supplements containing beta-carotene".
+Not verified: Hill's 1965 paper itself was not opened (content through the two papers above). The British doctors' ratio 14.6 is taken from the attributable-risk page.

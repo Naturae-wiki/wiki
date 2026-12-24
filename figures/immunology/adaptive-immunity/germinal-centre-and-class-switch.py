@@ -105,10 +105,11 @@ text(454, 107, "cut out as DNA", "middle", RED)
 text(530, 100, "black dots: switch regions", "start", INK, ' font-size="11"')
 arrow(380, 86, 380, 124)
 text(354, 144, "after: IgG, same VDJ")
-path("M354 166H550", INK, 1.5)
+path("M354 166H590", INK, 1.5)
 gene(358, 154, "VDJ", LRED, RED)
-circle(409, 166, 6, INK, INK)
-for x, s, f, c in ((422, "Cγ", LGREEN, GREEN), (472, "Cε", LOCHRE, OCHRE), (522, "Cα", "white", INK)):
+for x in (409, 469, 529):
+    circle(x, 166, 6, INK, INK)
+for x, s, f, c in ((422, "Cγ", LGREEN, GREEN), (482, "Cε", LOCHRE, OCHRE), (542, "Cα", "white", INK)):
     gene(x, 154, s, f, c, 34)
 
 path("M340 196H668", INK, 0.8, "none", ' stroke-dasharray="4 4"')

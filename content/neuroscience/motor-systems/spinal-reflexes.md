@@ -48,7 +48,7 @@ Spinal reflexes are useful in two ways. They act fast, because the path is short
 
 ## The stretch reflex
 
-The sensor is the **muscle spindle**, a capsule up to $8\unit{mm}$ long that lies *alongside* the ordinary muscle fibres. It contains a few thin fibres of its own, about $8$ to $20$ in people. When the muscle is lengthened, the spindle is lengthened too. A knee tap does this briefly: the tendon is pushed in and the quadriceps, on the front of the thigh, is pulled longer by a small amount.
+The sensor is the **muscle spindle**, a small capsule that lies *alongside* the ordinary muscle fibres. It contains a few thin fibres of its own, in people about $8$ to $20$, up to $8\unit{mm}$ long. When the muscle is lengthened, the spindle is lengthened too. A knee tap does this briefly: the tendon is pushed in and the quadriceps, on the front of the thigh, is pulled longer by a small amount.
 
 1. The stretch opens channels in the sensory endings, and the thick **Ia fibre** fires. It signals length and, very strongly, the speed of lengthening. (Thinner group II fibres signal mainly length.)
 2. The Ia fibre enters the back of the cord and makes excitatory synapses directly on motor neurons *of the same muscle*. This is a **monosynaptic** connection: nothing stands between sensory and motor neuron.
@@ -96,20 +96,20 @@ Step on something sharp and the leg is pulled up. The **withdrawal reflex** diff
 - Many muscles act together, chosen so that the limb moves away.
 - In a standing animal or person the other leg must take the weight. Interneurons whose axons cross the midline can excite the extensors there. This is the *crossed extensor reflex*.
 
-In one study of $22$ people, short trains of electrical pulses to the sole made a shin muscle contract after $65$ to $137\unit{ms}$, with a mean of $91\unit{ms}$. That is about three times the delay of the knee jerk. The path is longer, but the difference also reflects additional synapses and the need to add up several pulses. Pressing a button on feeling the pain took $259\unit{ms}$ on average in the six people tested, almost three times as long again. So the leg is moving before the person can act on the pain.
+In one study of $22$ people, short trains of electrical pulses to the sole made a shin muscle contract after $65$ to $137\unit{ms}$, with a mean of $91\unit{ms}$. That is about three times the delay of the knee jerk. The path is longer, but the difference also reflects additional synapses and the need to add up several pulses. Pressing a button on feeling the pain of a weaker pulse train took $259\unit{ms}$ on average in the six people tested, almost three times as long as the reflex. So the muscle is active before the person can act on the pain.
 
-The reflex is not simply a measure of pain. The current that evoked it was several times the current at which pain began. When a pressure block had silenced mainly the thick, fast touch fibres, the reflex vanished although people still felt pain. Which fibres matter most is still debated.
+The reflex is not simply a measure of pain. The current that evoked it was several times the current at which pain began. When a pressure block had silenced mainly the thick, fast touch fibres, the reflex vanished although most people still felt pain at the same current. Which fibres matter most is still debated.
 
 ## A reflex is adjustable
 
 The arc in a textbook diagram looks like a fixed wire. In the living cord its strength changes from moment to moment.
 
-- **Tendon organs** report force through Ib fibres. At rest they inhibit the motor neurons of their own muscle through an interneuron. In walking cats the effect on extensor muscles turns into *excitation* while the foot carries weight.
+- **Tendon organs** report force through Ib fibres. At rest they inhibit the motor neurons of their own muscle through an interneuron. In cat preparations producing the rhythm of walking, the effect on extensor muscles turns into *excitation*. In walking people this reversal was found in only some of those tested.
 - **Presynaptic inhibition** reduces the transmitter released by the Ia ending, so the same stretch has less effect.
 - **Renshaw cells** are excited by branches of motor axons and inhibit the motor neurons in return.
 - **The brain** acts on all these interneurons through descending pathways.
 
-Even training leaves a trace. People rewarded over many sessions for a larger or smaller version of the reflex, evoked by an electrical pulse to the nerve, could change its size; about three quarters succeeded.
+Even training leaves a trace. People rewarded over many sessions for a larger or smaller version of the reflex, evoked by an electrical pulse to the nerve, could change its size; about $80\,\%$ succeeded.
 
 ## What a tendon tap reveals
 

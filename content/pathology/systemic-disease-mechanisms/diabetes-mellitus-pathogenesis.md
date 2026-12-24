@@ -98,7 +98,7 @@ All are linked to an excess of *reactive oxygen species*. Basement membranes thi
 
 **Large vessels (macroangiopathy).** Here the process is *atherosclerosis*, earlier and more extensive. Glucose is only one cause beside abnormal blood lipids, high blood pressure and inflammation. In a meta-analysis diabetes was associated with about twice the risk of coronary heart disease (hazard ratio 2.0) and of ischaemic stroke (2.3).
 
-**The evidence that glucose is a cause** comes from trials. In a systematic review of type 1 diabetes, lower glucose targets reduced new retinopathy from 23.2 to 6.2 % and new nephropathy from 28.4 to 16.3 %. Severe hypoglycaemia is the main risk of such targets. For large vessels the same review found no firm evidence either way, because heart attacks and strokes were very rare in its trials.
+**The evidence that glucose is a cause** comes from trials. In a systematic review of type 1 diabetes, lower glucose targets reduced new retinopathy from 23.2 to 6.2 % and new nephropathy from 28.4 to 16.3 %. Severe hypoglycaemia is an important risk of such targets. For large vessels the same review found no firm evidence either way, because heart attacks and strokes were very rare in its trials.
 
 ## Misconceptions and limits
 

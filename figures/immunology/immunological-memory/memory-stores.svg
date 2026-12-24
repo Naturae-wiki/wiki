@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 366" width="690" height="366" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724" stroke-linejoin="round">
+<path d="M385 66L401 108L418 143L434 172L450 197L467 217L483 234L499 247L516 259L532 269L548 277L565 283L581 289L597 293L614 297L630 300L630 315L614 314L597 313L581 312L565 310L548 308L532 305L516 300L499 294L483 285L467 272L450 254L434 228L418 191L401 139L385 66Z" fill="#8C3B2E" fill-opacity="0.15"/>
+<text x="170" y="18" text-anchor="middle" font-weight="bold">Three stores left by one response</text>
+<rect x="95" y="30" width="150" height="36" rx="6" fill="#f3ead9" stroke="#2b2724" stroke-width="1.6"/>
+<text x="170" y="52" text-anchor="middle">activated B and T cells</text>
+<path d="M95 48H22V312" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M22 128L40 128" fill="none" stroke="#2b2724" stroke-width="1.8"/>
+<path d="M40 128L33 131L33 125Z" fill="#2b2724" stroke="#2b2724" stroke-width="1"/>
+<rect x="42" y="96" width="268" height="66" rx="6" fill="white" stroke="#2F5D7C" stroke-width="1.6"/>
+<text x="176" y="118" text-anchor="middle" fill="#2F5D7C" font-weight="bold">long-lived plasma cells</text>
+<text x="176" y="133" text-anchor="middle">home: bone marrow</text>
+<text x="176" y="148" text-anchor="middle">on return: antibody is there already</text>
+<path d="M22 220L40 220" fill="none" stroke="#2b2724" stroke-width="1.8"/>
+<path d="M40 220L33 223L33 217Z" fill="#2b2724" stroke="#2b2724" stroke-width="1"/>
+<rect x="42" y="188" width="268" height="66" rx="6" fill="white" stroke="#5B7F3A" stroke-width="1.6"/>
+<text x="176" y="210" text-anchor="middle" fill="#5B7F3A" font-weight="bold">memory B cells</text>
+<text x="176" y="225" text-anchor="middle">home: lymphoid organs, blood</text>
+<text x="176" y="240" text-anchor="middle">on return: new plasma cells in days</text>
+<path d="M22 312L40 312" fill="none" stroke="#2b2724" stroke-width="1.8"/>
+<path d="M40 312L33 315L33 309Z" fill="#2b2724" stroke="#2b2724" stroke-width="1"/>
+<rect x="42" y="280" width="268" height="66" rx="6" fill="white" stroke="#8C3B2E" stroke-width="1.6"/>
+<text x="176" y="302" text-anchor="middle" fill="#8C3B2E" font-weight="bold">memory T cells</text>
+<text x="176" y="317" text-anchor="middle">home: blood, lymph nodes, tissues</text>
+<text x="176" y="332" text-anchor="middle">on return: help, cytokines, killing</text>
+<text x="507" y="18" text-anchor="middle" font-weight="bold">Share left if the half-life is constant</text>
+<path d="M385 66V316H630" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M385 316v5" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="385" y="335" text-anchor="middle">0</text>
+<path d="M467 316v5" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="467" y="335" text-anchor="middle">20</text>
+<path d="M548 316v5" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="548" y="335" text-anchor="middle">40</text>
+<path d="M630 316v5" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="630" y="335" text-anchor="middle">60</text>
+<path d="M380 316h5" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="376" y="320" text-anchor="end">0 %</text>
+<path d="M380 191h5" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="376" y="195" text-anchor="end">50 %</text>
+<path d="M380 66h5" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="376" y="70" text-anchor="end">100 %</text>
+<text x="507" y="353" text-anchor="middle">years</text>
+<path d="M385 66L397 69L410 71L422 74L434 76L446 79L458 81L471 84L483 86L495 88L508 91L520 93L532 95L544 98L556 100L569 102L581 104L593 107L606 109L618 111L630 113" fill="none" stroke="#2F5D7C" stroke-width="2.4"/>
+<path d="M385 66L397 76L410 86L422 95L434 104L446 113L458 121L471 129L483 137L495 144L508 151L520 158L532 164L544 170L556 176L569 182L581 187L593 193L606 198L618 203L630 207" fill="none" stroke="#5B7F3A" stroke-width="2.4" stroke-dasharray="9 4"/>
+<path d="M385 66L397 109L410 145L422 174L434 199L446 219L458 236L471 249L483 261L495 270L508 278L520 285L532 290L544 295L556 298L569 301L581 304L593 306L606 308L618 309L630 310" fill="none" stroke="#8C3B2E" stroke-width="2.4" stroke-dasharray="3 3"/>
+<path d="M385 66L385 191L387 314L397 316" fill="none" stroke="#B07A2A" stroke-width="3.2"/>
+<text x="475" y="71" fill="#2F5D7C">measles antibody, 200 y or more</text>
+<text x="503" y="132" fill="#5B7F3A">varicella antibody, 50 y</text>
+<text x="467" y="211" fill="#8C3B2E">tetanus antibody, 11 y</text>
+<text x="467" y="227" fill="#8C3B2E">shaded: smallpox T cells, 8 to 15 y</text>
+<path d="M463 214L446 216" fill="none" stroke="#8C3B2E" stroke-width="1"/>
+<text x="536" y="246" fill="#B07A2A">one batch of IgG,</text>
+<text x="536" y="261" fill="#B07A2A">21 days</text>
+<path d="M532 256L391 308" fill="none" stroke="#B07A2A" stroke-width="1"/>
+</svg>

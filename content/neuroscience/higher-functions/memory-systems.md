@@ -93,7 +93,7 @@ Take $a = 0.5$, $c = 0.35$ and $b = 0.01$ per year, values chosen only for illus
 
 This is graded retrograde amnesia. The same model gives the anterograde kind: with no $H$ there is nothing to teach the cortex, and $C$ stays at zero.
 
-**A check from experiment.** Rats learned to fear a place where they had received a shock. Damage to the hippocampus one day later abolished the memory. Damage $28$ days later spared it. The time scale is far shorter than in the table, but the order is the same.
+**A check from experiment.** Rats learned to fear a place where they had received a shock. Damage to the hippocampus one day later abolished the memory. After damage $28$ days later, clear fear of the place remained. The time scale is far shorter than in the table, but the order is the same.
 
 **Limiting case.** If $c = 0$ the cortex never learns, and a hippocampal lesion would erase old and new memories alike. A gradient is therefore evidence for transfer, provided that old and recent memories were equally strong and equally well tested, which is hard to ensure in people.
 

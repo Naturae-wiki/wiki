@@ -48,7 +48,7 @@ These proteins exist to receive signals. How they pass the signal on is explaine
 
 ## Three families that are not signal receptors
 
-**Enzymes.** Most drugs here are inhibitors. Many compete with the natural substrate and leave again. Others bond for good: aspirin inactivates cyclooxygenase-1 irreversibly, and organophosphorus compounds do so with acetylcholinesterase. The function then comes back when new enzyme is made.
+**Enzymes.** Most drugs here are inhibitors. Many compete with the natural substrate and leave again. Others bond for good: aspirin inactivates cyclooxygenase-1 irreversibly, and many organophosphorus compounds do much the same to acetylcholinesterase. The function then comes back when new enzyme is made.
 
 **Transporters** move substances across membranes, as described in [membrane transport](../../physiology/cell-physiology/membrane-transport.md). Loop diuretics and thiazides block two different salt transporters of the kidney tubule. Proton pump inhibitors stop the pump that acidifies the stomach. Digoxin inhibits the sodium-potassium pump. Fluoxetine blocks the reuptake of serotonin.
 

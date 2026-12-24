@@ -7,7 +7,7 @@ tags: [pathology, neoplasia, carcinogenesis, clonal-evolution, dysplasia, genomi
 aliases: [cancerogenesi multistadio, cancerogenesi a più tappe, sequenza adenoma-carcinoma]
 references:
   - title: "From Crypts to Cancer: A Holistic Perspective on Colorectal Carcinogenesis and Therapeutic Strategies"
-    author: "Ehsan Gharib and Gilles A. Robichaud"
+    author: "E. Gharib, G. A. Robichaud"
     url: "https://doi.org/10.3390/ijms25179463"
     license: "CC-BY-4.0"
     note: "Adenoma-carcinoma sequence, APC, KRAS and TP53 with frequencies, serrated route, chromosomal and microsatellite instability, familial adenomatous polyposis."
@@ -24,7 +24,7 @@ A cancer is seldom the result of one accident. It is closer to a burglary in a h
 
 ## The two engines
 
-**Mutation supplies variety.** Each time a cell copies its DNA a few errors remain, and carcinogens add others. Most changes do nothing for the cell. These are **passenger** mutations. A few give it an advantage in survival or division, and these are **drivers**. They affect the [oncogenes and tumour suppressor genes](oncogenes-and-tumour-suppressor-genes.md). One estimate for an average breast or colon cancer is 60 to 70 mutations that alter a protein, of which 3 or 4 are drivers. Counts differ widely between types of tumour and between methods. Drivers need not be changes of sequence: a gene silenced by methylation counts too.
+**Mutation supplies variety.** Each time a cell copies its DNA a few errors remain, and carcinogens add others. Most changes do nothing for the cell. These are **passenger** mutations. A few give it an advantage in survival or division, and these are **drivers**. They affect the [oncogenes and tumour suppressor genes](oncogenes-and-tumour-suppressor-genes.md). One estimate for an average breast or colon cancer is 60 to 70 mutations that alter a protein, of which 3 or 4 are drivers; a review of many cancers gives two to eight. Counts differ widely between types of tumour and between methods. Drivers need not be changes of sequence: a gene silenced by methylation counts too.
 
 **Selection chooses.** A cell with a driver leaves more descendants than its neighbours. Its **clone** expands, and is now the largest target for the next mutation. In this second round a sub-clone overtakes the first, and so on. This is evolution by natural selection inside a tissue, a view formulated by Peter Nowell in 1976. It explains why a cancer is *clonal* and at the same time *heterogeneous*: all its cells share the early changes, while the later ones differ from region to region.
 
@@ -39,7 +39,7 @@ The steps in the genes have a counterpart under the microscope, although the two
 | **Carcinoma in situ** | cells that look malignant, still above the basement membrane |
 | **Invasive carcinoma** | the basement membrane is crossed |
 
-Dysplasia is not cancer, and it often goes away. In a meta-analysis of untreated moderate dysplasia of the cervix (CIN2), after two years about 50 % of the lesions had regressed, 32 % persisted and 18 % had progressed to a higher grade. A stage is a *raised probability*, not a sentence.
+Dysplasia is not cancer, and it can go away. In a meta-analysis of untreated moderate dysplasia of the cervix (CIN2), after two years about 50 % of the lesions had regressed, 32 % persisted and 18 % had progressed to a higher grade. A stage is a *raised probability*, not a sentence.
 
 ![Above, four panels of epithelium on a basement membrane. Normal epithelium: one row of cells. Small adenoma, after loss of APC: some cells carry one dot and pile up. Large adenoma with dysplasia, after activation of KRAS: a taller heap of cells with two dots. Carcinoma, after loss of TP53: cells with three dots, some below a gap in the basement membrane. Below, bars on a log scale from the worked example: with growth of each hit cell into 1000 cells, 2000, 40 and 0.8 cells are expected with one, two and three hits; without growth, 2000, 0.04 and 8 in 10 million.](../../../figures/pathology/neoplasia/multistep-carcinogenesis.svg)
 
@@ -81,13 +81,13 @@ $$
 
 Death rates from many cancers rose with about the sixth power of age, which suggested some six or seven steps. With $n = 6$, doubling the age multiplies the incidence by $2^5 = 32$; with $n = 1$ the incidence would not depend on age at all.
 
-The number must not be taken literally. The formula leaves out the growth of clones, which steepens the curve by itself. A later study, combining sequencing with epidemiology, concluded that three driver genes are enough for cancers of the lung and colon. Leukaemias that need a single driver also become more common with age, so the ageing of the tissue itself, which changes which clones have an advantage, probably contributes.
+The number must not be taken literally. The formula leaves out the growth of clones, which steepens the curve by itself. A later study, combining sequencing with epidemiology, concluded that three driver genes are enough for adenocarcinomas of the lung and colon. Leukaemias that need a single driver also become more common with age, so the ageing of the tissue itself, which changes which clones have an advantage, probably contributes.
 
 ## The model case: the colon
 
-Most colorectal cancers arise in an **adenoma**, a benign growth that can be seen and removed at every size. This allowed the steps to be studied in order, above all by Bert Vogelstein and colleagues.
+Most colorectal cancers arise in an **adenoma**, a benign growth that can be seen and removed at many different sizes. This allowed the steps to be studied in order, above all by Bert Vogelstein and colleagues.
 
-1. **APC is lost.** APC helps to destroy β-catenin, a protein that tells cells of the crypt to go on dividing. Without it the signal does not stop, and a small adenoma forms. *APC* is mutated in about 80 % of the non-hereditary cancers. Both copies must be lost, so this "step" is itself two hits.
+1. **APC is lost.** APC helps to destroy β-catenin, a protein that tells cells of the crypt to go on dividing. Without it the signal does not stop, and a small adenoma forms. *APC* is mutated in about 80 % of the non-hereditary cancers. Both copies are usually hit, so this "step" is itself two hits.
 2. **KRAS is switched on**, in some 30 to 50 %. The adenoma grows, and dysplasia becomes more marked.
 3. **TP53 is lost**, in about half. Damaged cells no longer stop or die, and the carcinoma invades. Loss of other suppressors, such as *SMAD4*, is common around this stage.
 

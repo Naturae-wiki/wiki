@@ -1,0 +1,6 @@
+Sources opened: full texts of Jennings 2021, Dubin & Pozo 2023 and Bellelli 2026 (Physiol Rep, doi 10.14814/phy2.71249).
+Bellelli gives solubility 0.03, pK 6.1, blood bicarbonate at PCO2 10/20/40/80 (oxy 9.4/13.4/18.8/25.6, deoxy 11.7/16.5/22.7/30.4 mmol/L, Hb 150 g/L), carbamate about 1 mmol/L, H+/O2 about 0.53. The PubMed tool did not return its licence, so it is NOT in references; if the CC BY licence is confirmed it should be added, since the figure and worked example rest on it.
+Derived by the script: power-law interpolation between the table points, linear mixing by saturation (97.2 and 74.3 %, from the oxygen page), venous PCO2 43.7 with and 47.8 mmHg without Haldane effect. Both are model results without carbamate; textbook venous value about 45.
+Also derived: 40 mL/L = 1.8 mmol/L (22.4 mL/mmol, ideal gas at 0 C), 470 mL/L, pH 2.8 for free H+, pH 7.40.
+Not verified in an opened source (please check): arteriovenous pH difference of "a few hundredths", oxygen-induced hypercapnia in chronic lung disease and its causes, lower bicarbonate in red cells as reason for the plasma/blood difference (Bellelli gives the ratio 0.79).
+Not covered: acid-base compensation (separate page).

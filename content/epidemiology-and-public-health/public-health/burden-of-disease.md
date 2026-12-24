@@ -73,7 +73,7 @@ By deaths the order is A, B, C. By DALYs it is C, A, B. Disease B has a quarter 
 
 ## What it shows
 
-For 2021 the GBD study estimated 2.88 billion DALYs in the world (95 % uncertainty interval 2.64 to 3.15), of which 31.3 % (25.4 to 37.5) were YLD. COVID-19 was the leading single cause that year, ahead of neonatal disorders, ischaemic heart disease and stroke. Among causes of YLD, low back pain came first with 70 million, followed by depressive disorders with 56 million and headache disorders with 48 million. The interval for headache, 10 to 101 million, is a reminder of how uncertain some of these estimates are. Death registers would hardly show these three at all.
+For 2021 the GBD study estimated 2.88 billion DALYs in the world (95 % uncertainty interval 2.64 to 3.15), of which 31.3 % (25.4 to 37.5) were YLD. COVID-19 was the leading single cause that year, ahead of ischaemic heart disease, neonatal disorders and stroke. Among causes of YLD, low back pain came first with 70 million, followed by depressive disorders with 56 million and headache disorders with 48 million. The interval for headache, 10 to 101 million, is a reminder of how uncertain some of these estimates are. Death registers would hardly show these three at all.
 
 Totals follow population size and age. Between 2010 and 2019 the world's DALYs stayed level, near 2.6 billion, while the *age-standardised rate* fell by 14 %. More people, and older ones, hid an improvement.
 

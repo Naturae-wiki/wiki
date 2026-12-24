@@ -64,7 +64,7 @@ Five trials invited people to a stool test (guaiac faecal occult blood) for bowe
 | Funen | 786 | 851 | 0.92 | −0.081 | 0.049 | 409 |
 | Gothenburg | 252 | 300 | 0.84 | −0.172 | 0.085 | 137 |
 | Nottingham | 1176 | 1300 | 0.90 | −0.100 | 0.040 | 617 |
-| Finland | 170 | 164 | 1.04 | 0.036 | 0.109 | 84 |
+| Finland | 170 | 164 | 1.04 | 0.036 | 0.109 | 83 |
 
 In Minnesota the invited group was twice as large as the other, which is why 437 deaths make a *lower* rate than 295. Pooling, $\hat\theta = -170.7/1423 = -0.120$ with standard error $1/\sqrt{1423} = 0.0265$. The rate ratio is $e^{-0.120} = 0.89$, with 95 % interval 0.84 to 0.93.
 
@@ -104,7 +104,7 @@ New weights $1/(v_i+\tau^2)$ give a rate ratio of 0.88 (0.80 to 0.96), the publi
 
 **What the pooled value now means.** It is the *average* of effects that differ. Where the true effect of a new, similar trial would lie is another question. The **prediction interval** combines both uncertainties, $\sqrt{\tau^2 + \text{SE}^2} = \sqrt{0.0058+0.0021} = 0.089$. Multiplied by 3.18 (the $t$ value for $k-2 = 3$ degrees of freedom, a common choice) it gives a range from 0.66 to 1.17. The mean effect is a benefit with fair confidence. That *every* programme would show one is not established.
 
-**Look for the reason.** Without Minnesota, $Q$ is 2.3 for an expected 3, and the ratio is 0.91. That trial also tested some people every year instead of every second year, and 90 % of those invited took part, against 57 to 70 % elsewhere. This is a plausible explanation, but one found after seeing the data and resting on a single trial.
+**Look for the reason.** Without Minnesota, $Q$ is 2.3 for an expected 3, and the ratio is 0.91. That trial was also the only one of the five to test some people every year, and 90 % of those invited took part, against 57 to 70 % elsewhere. This is a plausible explanation, but one found after seeing the data and resting on a single trial.
 
 ## What is missing: publication bias
 

@@ -33,7 +33,7 @@ o.append(f'<path d="M{X(1)} {Y(1)}L{X(TOP)} {Y(TOP)}" stroke="{INK}" stroke-dash
 text((X0 + X1) // 2, 412, "risk ratio of the confounder for the disease, γ", "middle")
 text(22, (Y0 + Y1) // 2, "times commoner among the exposed, k", "middle",
      extra=f' transform="rotate(-90 22 {(Y0 + Y1) // 2})"')
-for i, (rr, c, dash) in enumerate(((249 / 17, RED, ""), (3, OCHRE, "9 4"), (1.3, BLUE, "3 3"))):
+for i, (rr, c, dash) in enumerate(((14.6, RED, ""), (3, OCHRE, "9 4"), (1.3, BLUE, "3 3"))):
     c0 = sqrt(rr * (rr - 1))                  # the curve is (gamma - rr)(k - rr) = rr(rr - 1)
     span = log((TOP - rr) / c0)
     pts = []

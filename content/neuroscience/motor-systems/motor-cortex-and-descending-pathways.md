@@ -84,7 +84,7 @@ The main brainstem pathways are:
 | **Vestibulospinal** | vestibular nuclei | balance, from signals of the inner ear |
 | **Rubrospinal** | red nucleus of the midbrain | arm movements in many mammals; much reduced in people |
 
-Lesions in monkeys show the division of labour. When the pyramids were cut, the animals could later reach and grasp with the whole hand, but the separate movement of the fingers was lost for good. When the lateral tract was cut lower down, in the neck at C5, a precise finger grip *returned* within weeks to months. Neurons of the upper neck cord, above the cut, still received the cortical command and could pass it on. The recovered grip used a different pattern of muscles.
+Lesions in monkeys show the division of labour. When the pyramids were cut, the animals could later reach and grasp with the whole hand, but the separate movement of the fingers recovered little and stayed impaired. When the lateral tract was cut lower down, in the neck at C5, a precise finger grip *returned* within weeks to months. Neurons of the upper neck cord, above the cut, still received the cortical command and could pass it on. The recovered grip used a different pattern of muscles.
 
 ## Worked example: numbers and speed
 

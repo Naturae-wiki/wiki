@@ -109,9 +109,9 @@ A rare common cause raises the number elevenfold, although each single layer is 
 
 ## What inherited defects show
 
-- **Fas pathway.** People with variants in the genes for Fas, its ligand or related caspases can develop **autoimmune lymphoproliferative syndrome**: lymphocytes that should have died accumulate, lymph nodes and spleen enlarge, and autoimmunity follows, often against blood cells.
+- **Fas pathway.** People with variants in the genes for Fas, its ligand or related caspases can develop **autoimmune lymphoproliferative syndrome**: lymphocytes that should have died accumulate, lymph nodes and spleen enlarge, and autoimmunity follows, often against blood cells. Many carriers of a *FAS* variant stay well.
 - **CTLA-4.** People with one defective copy of *CTLA4* can have autoimmune disease in several organs. The severity varies, and some carriers are well.
-- **FOXP3.** Without functioning regulatory T cells, severe autoimmunity begins in infancy.
+- **FOXP3.** Without functioning regulatory T cells, severe autoimmunity usually begins in infancy.
 
 Each defect concerns one mechanism, and the others do not fully make up for it.
 

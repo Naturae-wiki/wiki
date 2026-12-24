@@ -10,7 +10,7 @@ references:
     author: "Wikipedia contributors"
     url: "https://en.wikipedia.org/wiki/Overdiagnosis"
     license: "CC-BY-SA-4.0"
-    note: "Definition, difference from a false positive, slow and fast tumours, persistent excess of cases after a trial as evidence; figures for the Malmö mammography and Mayo lung trials."
+    note: "Definition, difference from a false positive, slow and fast tumours, persistent excess of cases after a trial as evidence; mammography and lung trials as examples."
   - title: "Income differences in screening, incidence, postoperative complications, and mortality of thyroid cancer in South Korea: a national population-based time trend study"
     author: "H. Y. Kang, I. Kim, Y. Y. Kim, J. Bahk, Y. H. Khang"
     url: "https://doi.org/10.1186/s12885-020-07597-4"
@@ -91,9 +91,9 @@ No one can say *which* person was overdiagnosed, since nearly all are treated. I
 
 ## What the traces look like
 
-**After a trial ends.** Lead time only moves diagnoses forward. If screening stops, the unscreened group should catch up in number of cases. An excess that persists for years is the best evidence of overdiagnosis. In the Malmö trial of mammography an excess of 115 breast cancers remained 15 years after the end of the trial, which its authors read as 10 % overdiagnosis. Estimates vary with the disease, the ages and the denominator chosen.
+**After a trial ends.** Lead time only moves diagnoses forward. If screening stops, the unscreened group should catch up in number of cases. An excess that persists for years is the best evidence of overdiagnosis. In the Malmö trial of mammography, among women aged 55 to 69 at the start, the invited group still had 10 % more breast cancers than the control group 15 years after the end of the trial. Its authors read this as overdiagnosis, though the 95 % interval, from 1 % fewer to 22 % more, was wide. Estimates vary with the disease, the ages and the denominator chosen.
 
-**In a population.** In South Korea, where in a 2012 survey 17 % of adults reported thyroid screening in the previous two years, the recorded incidence of thyroid cancer rose from 46.6 to 115.0 per 100 000 between 2006 and 2012. It then fell to 63.5 by 2015, after public criticism. Mortality stayed near 1 per 100 000 throughout. New cases per year went from 15 943 to 44 174, and deaths from 322 to 358. Many of those treated paid a price: damage to the vocal cords or parathyroid glands, recorded more than a month after surgery, amounted each year to between 14 and 21 per 100 new cases. This is an observational study. A real rise in disease exactly offset by better treatment could give a similar picture, but would not explain so rapid a fall.
+**In a population.** In South Korea, where in surveys between 2010 and 2014 from 13 to 19 % of adults reported thyroid screening in the previous two years, the recorded incidence of thyroid cancer rose from 46.6 to 115.0 per 100 000 between 2006 and 2012. It then fell to 63.5 by 2015. The decline began in 2013 and was steepest in 2014, the year in which Korean doctors publicly criticised the screening. Mortality stayed near 1 per 100 000 throughout. Between 2006 and 2012 new cases per year went from 15 943 to 44 174, and deaths from 322 to 358. Many of those treated paid a price: damage to the vocal cords or parathyroid glands, recorded more than a month after surgery, amounted each year to between 14 and 21 per 100 new cases. This is an observational study. A real rise in disease exactly offset by better treatment could give a similar picture, but would not explain so rapid a fall.
 
 ## The remedy
 

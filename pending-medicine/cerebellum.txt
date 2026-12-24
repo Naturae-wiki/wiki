@@ -1,7 +1,5 @@
-Sources opened: Wikipedia Cerebellum (WebFetch); PMC full texts of Reeber 2013, Popa & Ebner 2019, Popa, Hewitt & Ebner 2014. Abstract of Criscimagna-Hemminger 2010 (doi 10.1152/jn.00822.2009, not openly licensed, so not listed): people with cerebellar degeneration were profoundly impaired with sudden, much less with gradual perturbations.
-69 of 86 billion neurons: from the wiki's brain anatomy page.
-Conflict between sources: mossy fibres 25 million (Reeber) or 200 million (Wikipedia). Both are given.
-Illustrative values: 2 m/s and 100 ms delay; k = 0.1 per trial. Table and curve are computed by the script. The one-rate model without forgetting is a simplification; the persistence of aftereffects in patients is not discussed.
-Statements on disputed plasticity ("some animals with impaired depression still learn", plasticity in the nuclei) rest on Wikipedia and the Popa reviews, not on primary papers.
-Not verified in an opened source: that the nuclei excite the thalamus (standard; a part of the nuclear neurons, e.g. to the inferior olive, is inhibitory), and that strength is "nearly normal".
-Figure is schematic: basket, stellate and Golgi interneurons are left out.
+Independent check. Wikipedia "Cerebellum" (fetched): 10 % of volume, 50 billion granule cells, 200 million mossy fibres, up to 200 000 spines on a human Purkinje cell, up to 300 climbing fibre synapses, complex spikes about 1 Hz, peduncles, same-side signs, hypotonia. Reeber 2013 (CC BY 3.0 confirmed): 25 million mossy fibres, 50 billion granule cells. Popa & Ebner (CC BY 4.0) and Popa 2014 (CC BY 3.0): implicit and explicit learning, aftereffect. Abstracts: Napper & Harvey 1988 (175 000 synapses, rat); Schonewille 2011 (mutant mice without this depression learn normally); Criscimagna-Hemminger 2010 (severe degeneration: impaired with sudden, less with gradual perturbation).
+Corrected: the 200 000 synapses, cited from a rat study, are now given with species.
+Recomputed: 0.2 m, ratios 2000 and 250, errors 10.5/3.6/0.4 degrees, aftereffect 29.6. Speed, delay and k are illustrative. Figure viewed; interneurons are left out.
+In the 2010 study aftereffects lasted longer in patients; not discussed in the page.
+Not verified: 69 of 86 billion neurons (from the wiki's brain anatomy page); "nearly normal" strength; that the output of the nuclei is mainly excitatory (textbook).

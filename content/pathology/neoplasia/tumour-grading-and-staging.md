@@ -17,7 +17,7 @@ references:
     license: "CC-BY-SA-4.0"
     note: "Why moving members between groups can raise both averages, and its description in cancer staging by Feinstein and colleagues in 1985."
   - title: "ISUP Grade Group Migration Between Prostate Biopsy and Radical Prostatectomy: A Systematic Review of Emerging Predictors"
-    author: "Victor Pasecinic et al."
+    author: "V. Pasecinic, D. Novacescu, F. Zara, C.-S. Dumitru, A. Armega-Anghelescu, S. Latcu, and others"
     url: "https://doi.org/10.3390/biomedicines14081736"
     license: "CC-BY-4.0"
     note: "Five grade groups of prostate cancer, and how often the grade of a biopsy differs from that of the removed gland."
@@ -68,7 +68,7 @@ The most widely used system was developed by Pierre Denoix between 1943 and 1952
 
 The meaning of the numbers is defined separately for each organ. In some, such as the breast, T depends largely on diameter. In the bowel it depends on depth: T1 reaches the submucosa, T2 the muscle layer, T3 passes through it, and T4 reaches the outer surface or neighbouring structures.
 
-Small letters say how the information was obtained. **c** is clinical, before surgery; **p** is pathological, from the tissue removed; **y** marks assessment after earlier treatment; **r** a recurrence. So cT2 and pT3 for the same tumour do not contradict each other. The second examination saw more. An X, as in NX, means *not assessable*, which is not the same as zero.
+Small letters say how the information was obtained. **c** is clinical, from the evidence gathered before treatment; **p** is pathological, from the tissue removed; **y** marks assessment after earlier treatment; **r** a recurrence. So cT2 and pT3 for the same tumour do not contradict each other. The second examination saw more. An X, as in NX, means *not assessable*, which is not the same as zero.
 
 **From letters to stages.** Four T, four N and two M categories already give $4\times4\times2 = 32$ combinations, too many to compare. They are therefore grouped by similar outlook. As a rough rule:
 

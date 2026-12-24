@@ -1718,5 +1718,337 @@
    "figures/pharmacology/pharmacodynamics/receptor-occupancy.svg"
   ],
   "notes": "INDEPENDENT CHECK. Full texts opened, CC BY 4.0 confirmed: Bosma 2017, Table 2 (25 C, homogenate of HEK293T cells with human H1 receptor): triprolidine 36e6 /M/min and 0.30 /min, levocetirizine 1.2e6 and 0.008; Fenouillet 2019: 40 % and 4 % occupancy of A1 receptors in guinea pig atrium, spare receptors, Clark.\nRecomputed: Kd 8.3 and 6.7 nmol/L, half-lives 2.3 and 87 min, 0.66 and 0.020 /min, 55, 60 and 58 % at three hours, 62 % after one hour, 81-fold, selectivity example, quadratic 49, 38 and 9 %.\nThe paper gives a mean residence time of 140 min for levocetirizine; 1/0.008 = 125 min, a difference of averaging and rounding.\nCorrected: selectivity \"not a fixed property of the molecule\": the ratio of the two Kd is fixed, the difference in occupancy depends on concentration.\n10 nmol/L and the selectivity example are invented and labelled so; they are not plasma levels or doses. Figure looked at.\nTextbook knowledge, not looked up: kinds of weak bond, covalent drugs, dependence of Kd on salts and temperature, plasma protein binding, ligand depletion (the writer read Jarmoskaite 2020, 10.7554/eLife.57264, licence unconfirmed)."
+ },
+ {
+  "page": "epidemiology-and-public-health/bias-and-causation/bradford-hill-criteria",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/epidemiology-and-public-health/bias-and-causation/bradford-hill-criteria.md",
+   "figures/epidemiology-and-public-health/bias-and-causation/confounder-strength-needed.py",
+   "figures/epidemiology-and-public-health/bias-and-causation/confounder-strength-needed.svg"
+  ],
+  "notes": "Independent check. Sources: Fedak 2015 and Kordiak 2022 (full text, CC BY 4.0 confirmed, titles and authors match); Lee 2012 (full text: 287 studies, 8.43 (7.63-9.31), dose table 3.49/7.33/13.69, quitting 0.95/0.57/0.28, regions, Philip Morris sponsorship, all as stated); Phillips & Goodman 2004 (viewpoints, no hard-and-fast rules, warning on significance tests); VanderWeele & Ding 2017 abstract (E-value: name and definition). Lee and Phillips are CC BY 2.0 according to the writer, so not in references.\nCorrected: for an observed ratio of 14.6 the equal-strength value is 28.7, not 28.8 (figure, alt text); a confounder with factor 2 and 2 explains 1.3 only if every exposed person has it (B = 1.33 is the limiting case), now said; \"all continents\" is now \"every region compared\".\nRecomputed: derivative, bound gamma*k/(gamma+k-1), 1.92, 5.45, 28.7.\nKordiak's trials also gave other substances (retinol, tocopherol); the page says \"supplements containing beta-carotene\".\nNot verified: Hill's 1965 paper itself was not opened (content through the two papers above). The British doctors' ratio 14.6 is taken from the attributable-risk page."
+ },
+ {
+  "page": "epidemiology-and-public-health/study-designs/systematic-reviews-and-meta-analysis",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/epidemiology-and-public-health/study-designs/systematic-reviews-and-meta-analysis.md",
+   "figures/epidemiology-and-public-health/study-designs/forest-plot-stool-test-trials.py",
+   "figures/epidemiology-and-public-health/study-designs/forest-plot-stool-test-trials.svg",
+   "figures/epidemiology-and-public-health/study-designs/funnel-plot-publication-bias.py",
+   "figures/epidemiology-and-public-health/study-designs/funnel-plot-publication-bias.svg"
+  ],
+  "notes": "Independent check (second agent). Full texts searched: PRISMA 2020 explanation, Zheng 2023, Dwan 2013 (all CC BY 4.0 by the copyright tool; BMJ's statement line for PRISMA also carries a contradictory \"no commercial re-use\" remark).\nChecked: the five stool-test trials against Zheng Tables 1 and 2 (deaths, person-years, adherence 57 to 70 % and 90 %). Recomputed from the person-years: ratios, SE, weights, fixed 0.887 (0.842-0.934), Q 9.76, I2 59 %, tau2 0.0058, DerSimonian-Laird 0.878 (0.803-0.961), prediction interval 0.66-1.17, without Minnesota Q 2.35 and 0.91. They agree with the published pooled value. Dwan: 2.2 to 4.7 (outcomes fully reported), non-submission. PRISMA: model not chosen from I2, \"at least 10 trials\" comes from an example.\nCorrected: Finland weight 83 (was 84); the other trials were not all \"every second year\" (Gothenburg: 2-3 rounds).\nZheng's Table 1 labels the Funen trial \"Finland\"; the programme name is Funen.\nDerived on the page: weights, mean of Q, truncated normal mean 2.34. SIMULATED: the 50 trials of the funnel plot.\nNot verified in an opened source: t with k-2 degrees of freedom (some use k-1). The Minnesota explanation is post hoc, as the page says."
+ },
+ {
+  "page": "epidemiology-and-public-health/diagnostic-tests-and-screening/screening-biases",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/epidemiology-and-public-health/diagnostic-tests-and-screening/screening-biases.md",
+   "figures/epidemiology-and-public-health/diagnostic-tests-and-screening/screening-bias-mechanisms.py",
+   "figures/epidemiology-and-public-health/diagnostic-tests-and-screening/screening-bias-mechanisms.svg"
+  ],
+  "notes": "FACT-CHECK (independent of the writer).\nOpened and confirmed: Kang 2020 full text (46.6/115.0/63.5; cases and deaths 2006-2012; complications 14.1-20.5 % of cases, 31-365 days after surgery; mortality about 1.0, then 0.8; screening 12.6-18.7 % in the 2010-2014 surveys; public criticism in 2014); Wauchope 2023 (autopsy reservoir, definition). Both CC BY 4.0 confirmed.\nMalmö: abstract of Zackrisson 2006 (doi 10.1136/bmj.38764.572569.7C, not listed): RR 1.10, 95 % CI 0.99-1.22, women 55-69 at randomisation. PMC gives no full text, so the \"115 cases\" of the earlier draft (from Wikipedia) was not confirmed and was removed.\nCorrected: \"17 % in 2012\" is not in the text of Kang and became the published range; the fall in incidence began in 2013, before the criticism of 2014.\nRecomputed: 37 to 55 %, 32 %, 3.4 y, 1.7 y, 64 %, 5 and 20 %. Figure viewed, agrees with the text; its data and the worked examples are invented.\nOpen: Wikipedia \"Overdiagnosis\" was not reopened in this check. Remarks on stage distribution, cause of death and healthier attenders are methodological reasoning without a source."
+ },
+ {
+  "page": "epidemiology-and-public-health/public-health/population-and-high-risk-strategies",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/epidemiology-and-public-health/public-health/population-and-high-risk-strategies.md",
+   "figures/epidemiology-and-public-health/public-health/two-prevention-strategies.py",
+   "figures/epidemiology-and-public-health/public-health/two-prevention-strategies.svg"
+  ],
+  "notes": "Independent check. Kusama 2020 (full text, CC BY 4.0 confirmed): 1542 children, 1138 caries-free, 317 new cases, 55.8 % of them caries-free at baseline; Rose's axiom. 177, 140, 15.6 %, 34.7 % and RR 2.2 are crude values derived here; the paper's 60 % is a model estimate. Aagaard-Hansen 2023 (Front Public Health, text searched, licence not confirmed, not listed): stigma, Frohlich and Potvin on inequality and vulnerable populations.\nRecomputed, all correct: mean risk 2.29 %, 2289 cases, 9.1 % and 20.8 %, 5.2 % against 2.0 %, 238 and 364 cases, 38 and 275 people per case, break-even 3.2 units, 4.8 %, combined 21.2 %, 75 % for beta s = 2, harm 18 and 200. Figure viewed and correct. No error found; page text unchanged.\nModel values are invented and labelled.\nNot rechecked: the Wikipedia article \"Prevention paradox\" (1981, Down syndrome, preparedness paradox) was opened by the writer only. Rose's papers were not read. The remark that measures needing no personal effort widen inequality less rests on the abstract of McLaren 2010, read by the writer only. Salt in bread is an illustration, no efficacy claimed."
+ },
+ {
+  "page": "epidemiology-and-public-health/public-health/burden-of-disease",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/epidemiology-and-public-health/public-health/burden-of-disease.md",
+   "figures/epidemiology-and-public-health/public-health/dalys-lifeline-and-ranking.py",
+   "figures/epidemiology-and-public-health/public-health/dalys-lifeline-and-ranking.svg"
+  ],
+  "notes": "Independent check (second agent). GBD 2021 (Lancet 2024, CC BY 4.0) full text searched: 1993 origin, YLL/YLD/DALY definitions, prevalence-based YLD, weights from general-population surveys, multiplicative comorbidity, 2.88 billion (2.64-3.15), 31.3 % (25.4-37.5), 70.2 / 56.3 / 48.0 (9.80-101) million YLD, 2.63 to 2.61 billion and the 14.2 % fall 2010-2019, Sullivan method.\nCorrected: order of the leading causes in 2021 (ischaemic heart disease 188.3 million, neonatal disorders 186.3, stroke 160.4; the page had the first two reversed).\nRecomputed: tables (2000/1700/2400), 12 774 and 2555, discounted 28.7 and 12.1, ratios 2.4 and 4.4, HALE 41.1 (e0 = 45.7 is on the life-table page), 0.44.\nAll tables and standard life expectancies are invented, not the GBD standard.\nTaken from the writer, not reopened here: Soerjomataram 2012 (10.1186/1471-2288-12-125) for incidence-based YLD, 3 % discounting and age weighting in earlier studies.\nNot verified in an opened source: comparison with QALYs and the outline of the disability-rights criticism (general knowledge)."
+ },
+ {
+  "page": "immunology/adaptive-immunity/b-cell-activation",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/immunology/adaptive-immunity/b-cell-activation.md",
+   "figures/immunology/adaptive-immunity/b-cell-activation-routes.py",
+   "figures/immunology/adaptive-immunity/b-cell-activation-routes.svg"
+  ],
+  "notes": "FACT-CHECK (independent of the writer).\nOpened in full text and confirmed, CC BY confirmed for all five references: Li 2018 (three-residue tails, Lyn/Syk, lower threshold for membrane antigen, monovalent antigen works on a membrane but not in solution), Malkiel 2018 (TI-1/TI-2, transient germinal centre, marginal zone cells, plasma cell life spans <7 and >28 days), Xu 2013, Stebegg 2018 (CCR7, T:B border, first wave dies within days), Silveira 2018 (<2 weeks).\nCorrected: title of the Silveira reference; \"within a day or so\" for marginal zone cells (source: pre-activated, blasts within 24 h of a mitogen); CD40LG defects now stated as low IgG and usually low IgA with normal or raised IgM (abstract, Winkelstein 2003, doi 10.1097/01.md.0000100046.06009.b0, 79 patients; not listed); two over-absolute sentences softened (polysaccharides and T cell help; repetitive antigens).\nRecomputed: whole table, factor 23, small-np limit. Binding chances are invented. Figure viewed, agrees with the text.\nOpen: repetitive viral coats as strong stimuli and mouse/human differences of marginal zone cells are textbook statements, no source opened."
+ },
+ {
+  "page": "immunology/adaptive-immunity/antibodies",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/immunology/adaptive-immunity/antibodies.md",
+   "figures/immunology/adaptive-immunity/antibody-structure-and-action.py",
+   "figures/immunology/adaptive-immunity/antibody-structure-and-action.svg"
+  ],
+  "notes": "Independent check. Vidarsson 2014 (text searched, CC BY 4.0 confirmed): chains 50 and 25 kDa, serum levels 6.98/3.8/0.51/0.56 g/L, masses 146 and 170 kDa, half-life 21 days (IgG3 7 to 21), FcRn, hexamers, IgG2 and polysaccharides. Silveira 2018 (CC BY 4.0 confirmed): Fc in phagocytosis and ADCC. Vattepu 2022 (not listed): IgE 50-100 ng/mL, J chain, dimeric secretory IgA.\nCorrected: the title of the Silveira reference was shortened, now given in full.\nRecomputed: 150 and 145 kDa, 11.85 g/L -> 81 umol/L (146 kDa used for all, IgG3 is 170), 59 %, IgE ratio 118 500 to 237 000 (rounded in the text), 1/8 after 63 days, dwell time 51 s. The rates in the two-arm model are invented.\nFigure viewed: domain order, J chains, numbers of sites and the three actions are correct.\nNot rechecked: Wikipedia \"Antibody\" was opened by the writer only. Textbook statements without an opened source: mouse and human subclasses do not correspond one to one; IgM leaves vessels poorly; size about 10 nm; cross-reaction; history (1890, 1948, Nobel Prize 1972)."
+ },
+ {
+  "page": "immunology/adaptive-immunity/affinity-maturation-and-class-switching",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/immunology/adaptive-immunity/affinity-maturation-and-class-switching.md",
+   "figures/immunology/adaptive-immunity/germinal-centre-and-class-switch.py",
+   "figures/immunology/adaptive-immunity/germinal-centre-and-class-switch.svg"
+  ],
+  "notes": "Independent check (second agent). Searched in full text: Pilzecker 2019 (rate 1e-9 to 1e-3, sequence preference, error-prone repair), Vaidyanathan 2014 (switch regions, excision, cytokines; IL-4 with LPS opens C epsilon), Stebegg 2018 (zones, selection, regulatory cells), Malkiel 2018 (switching outside germinal centres and without T cells). Wikipedia \"Affinity maturation\" read through a fetch summary. Licences of the four papers confirmed.\nRecomputed: 0.66 mutations per division, 0.52, 1.5 million divisions, 6.6 and 25 rounds, 91 % after 10, occupancies, 11.9 kJ/mol.\nCorrected: \"inside a lymph node\" (also spleen and other lymphoid organs); figure: switch regions now also drawn in front of C epsilon and C alpha after the switch.\nInvented: advantages 2 and 1.2, start at 1 %. Figure simplified: no C delta, one gene per class.\nFrom the writer, not reopened: PMC8045557, PMC4566074, PMC6653682 (lymphomas, hyper-IgM).\nNot verified in an opened source, textbook: IgM/IgD from one transcript, no normal switch region before C delta, unswitched mutated memory cells, several clones per germinal centre, comparison with hydrogen bonds, duration in persistent infection."
+ },
+ {
+  "page": "immunology/immune-tolerance/peripheral-tolerance",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/immunology/immune-tolerance/peripheral-tolerance.md",
+   "figures/immunology/immune-tolerance/peripheral-tolerance-mechanisms.py",
+   "figures/immunology/immune-tolerance/peripheral-tolerance-mechanisms.svg"
+  ],
+  "notes": "FACT-CHECK (independent of the writer).\nSearched in full text and confirmed, CC BY 4.0 confirmed: Bardhan 2016 (two signals, anergy, late, organ-specific, incompletely penetrant disease without PD-1), Ciesielska-Figlon 2024 (death at 2-3 weeks without CTLA-4, Fas and AICD), Domogalla 2017 (NFAT without AP-1, IL-10, TGF-beta), Malkiel 2018 (anergic B cells, TLR and BCR synergy).\nAbstracts, not listed: Schubert 2014, doi 10.1038/nm.3746 (8 of 19 CTLA4 carriers unaffected); Price 2014, doi 10.1182/blood-2013-10-535393 (ALPS: nodes, spleen, cytopenias, penetrance <60 %).\nCorrected: added that many FAS carriers stay well; FOXP3 disease \"usually\" begins in infancy.\nRecomputed: 1/2, 0.09, 0.67, 0.1, 1.1. r = 20, 10 % and 1 % are assumed values. Figure viewed, agrees with the text.\nOpen: 10-20 % self-reactive mature naive B cells is carried over from the central tolerance page; the abstract of Wardemann 2003 (doi 10.1126/science.1086907) gives only 55-75 % for early immature cells. Organ inflammation under checkpoint-blocking antibodies is standard knowledge, no source opened. Wikipedia \"Peripheral tolerance\" not reopened."
+ },
+ {
+  "page": "immunology/immune-tolerance/regulatory-t-cells",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/immunology/immune-tolerance/regulatory-t-cells.md",
+   "figures/immunology/immune-tolerance/regulatory-t-cells-and-il2.py",
+   "figures/immunology/immune-tolerance/regulatory-t-cells-and-il2.svg"
+  ],
+  "notes": "Independent check. Ben-Skowronek 2021 (full text), Stebegg 2018, Domogalla 2017: CC BY 4.0 confirmed. Oyler-Yaniv 2017: 3.5 +/- 0.2 diameters (100 % consumers), 13.5 +/- 1.6 (10 %), Tregs 5-15 % of helper cells. Grover 2021: 5-10 % of CD4 cells, IL-35, fatal disease after Treg-specific loss of CTLA-4, 1970s. Brunkow 2001 abstract (Ramsdell last author): scurfy gene. Tommasini 2002 abstract: female carriers healthy, random X inactivation in CD4 cells; Ben-Skowronek: natural Tregs express the normal FOXP3.\nCorrected: 97.7/62.1/53.3 % come from a review of 195 published cases, not \"one series\"; \"each mechanism has its human counterpart\" now covers only the first two (IL2RA, CTLA4).\nRecomputed: 15.7/11.1/9.0, volumes 0.35 and 0.19, factor 5.2. The example assumes Tregs are the only consumers. Figure viewed, correct.\nNot verified in an opened source (textbook): bystander effect; transient FOXP3 in activated human T cells; normal Treg numbers in common autoimmune diseases; effects in persistent infection; TGF-beta with IL-6 giving Th17. Wikipedia \"Peripheral tolerance\" (Nobel Prize 2025) opened by the writer only."
+ },
+ {
+  "page": "neuroscience/motor-systems/spinal-reflexes",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/neuroscience/motor-systems/spinal-reflexes.md",
+   "figures/neuroscience/motor-systems/spinal-reflexes.py",
+   "figures/neuroscience/motor-systems/spinal-reflexes.svg"
+  ],
+  "notes": "Independent check (second agent). Searched in full text (licences confirmed, CC BY 3.0/4.0): Côté 2018, Kröger 2021, Botter 2020 (28.2 and 3.6 ms, 5 men, 179 cm), Thorell 2024 (22 people, 65-137, mean 91 ms; button 258.8 ms, n = 6; pain 2.0 mA, reflex 13.5 mA), Thompson & Wolpaw 2014, Trompetto 2014 (reflexes reduced, later increased).\nCorrected: 8 mm is the length of the spindle's own fibres, not of the capsule; success of reflex training in people about 80 % (was \"three quarters\"); reversal of the Ib effect is from fictive walking in cat preparations and was found in only some people; the button test used a weaker current than the reflex test; during the block most, not all, people still felt pain at the reflex current; \"leg is moving\" changed to \"muscle is active\" (EMG delays).\nAssumed and marked: 0.65 m paths, 60 m/s. Derived: 22, 6 and 50 ms. The gain model is illustrative.\nFigure viewed: schematic, positions in the grey matter not exact.\nNot verified in an opened source: a side difference tells more than size alone; list of causes of a missing reflex; overshoot of delayed strong feedback; crossed extensor reflex by name (Côté describes commissural interneurons)."
+ },
+ {
+  "page": "neuroscience/motor-systems/motor-cortex-and-descending-pathways",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/neuroscience/motor-systems/motor-cortex-and-descending-pathways.md",
+   "figures/neuroscience/motor-systems/motor-cortex-and-descending-pathways.py",
+   "figures/neuroscience/motor-systems/motor-cortex-and-descending-pathways.svg"
+  ],
+  "notes": "FACT-CHECK (independent of the writer).\nOpened: Wikipedia Corticospinal tract (30/30/40 %, Betz 5 %, >70 m/s, layer V, capsule, anterior tract, myelination by 2 years; it gives both 90 % and 75-80 % for crossing, the page says estimates vary); full texts of Isa 2013 (C5 versus pyramid lesions, cats lack direct connections), Capaday 2013 (over 45 % of CM cells act on proximal and distal muscles, linear sum, overlap), Trompetto 2014 (early and late signs, pyramidal lesions without spasticity), Ames 2019. CC BY confirmed for all four.\nTiming: 5.2 and 11.8 ms, 199 people, abstract of Imajo 2017, doi 10.1080/10790268.2015.1117193 (not listed). Recomputed: 0.31 m, 47 m/s.\nCorrected: finger movements after pyramid lesions \"lost for good\" became \"recovered little and stayed impaired\" (source: permanent deficit, limited recovery).\nFigure viewed: sides, crossing and labels correct; schematic.\nOpen: segment positions come from the wiki's spinal cord page; muscle levels, lower motor neuron column, wasting, body map and vestibulospinal role are textbook knowledge. The C5 lesions also hit rubrospinal fibres."
+ },
+ {
+  "page": "neuroscience/motor-systems/cerebellum",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/neuroscience/motor-systems/cerebellum.md",
+   "figures/neuroscience/motor-systems/cerebellum.py",
+   "figures/neuroscience/motor-systems/cerebellum.svg"
+  ],
+  "notes": "Independent check. Wikipedia \"Cerebellum\" (fetched): 10 % of volume, 50 billion granule cells, 200 million mossy fibres, up to 200 000 spines on a human Purkinje cell, up to 300 climbing fibre synapses, complex spikes about 1 Hz, peduncles, same-side signs, hypotonia. Reeber 2013 (CC BY 3.0 confirmed): 25 million mossy fibres, 50 billion granule cells. Popa & Ebner (CC BY 4.0) and Popa 2014 (CC BY 3.0): implicit and explicit learning, aftereffect. Abstracts: Napper & Harvey 1988 (175 000 synapses, rat); Schonewille 2011 (mutant mice without this depression learn normally); Criscimagna-Hemminger 2010 (severe degeneration: impaired with sudden, less with gradual perturbation).\nCorrected: the 200 000 synapses, cited from a rat study, are now given with species.\nRecomputed: 0.2 m, ratios 2000 and 250, errors 10.5/3.6/0.4 degrees, aftereffect 29.6. Speed, delay and k are illustrative. Figure viewed; interneurons are left out.\nIn the 2010 study aftereffects lasted longer in patients; not discussed in the page.\nNot verified: 69 of 86 billion neurons (from the wiki's brain anatomy page); \"nearly normal\" strength; that the output of the nuclei is mainly excitatory (textbook)."
+ },
+ {
+  "page": "neuroscience/motor-systems/basal-ganglia",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/neuroscience/motor-systems/basal-ganglia.md",
+   "figures/neuroscience/motor-systems/basal-ganglia.py",
+   "figures/neuroscience/motor-systems/basal-ganglia.svg"
+  ],
+  "notes": "Independent check (second agent), no errors found that needed a change. Searched in full text (all CC BY 4.0, confirmed): Galvan 2015 (nuclei, transmitters, loops, D1/D2, rate changes, bursts, beta 13-30 Hz, dopamine blockade in rats without more beta in the STN), Zeugin & Ionta 2021 (hyperdirect pathway first, in the model of Nambu), Fujiyama 2015 (reward prediction error in monkeys). Also Rocha 2023 (10.3389/fnsys.2023.1242929, not listed) for both pathways active at movement onset in mice.\nRecomputed: signs of the three pathways, table of the toy model, limits 0.4 and 0.75, zero-drive check. Figure viewed and consistent with the text.\nToy model, numbers and threshold are invented and declared so; letting the indirect pathway act on all channels is a modelling choice.\nNot verified in an opened source, textbook: medium spiny neurons nearly silent at rest; more dopamine firing for better, less for worse rewards than expected; EARLY involvement of the indirect pathway in Huntington's disease; loss of dopamine greatest in the motor part of the striatum (Galvan links the motor circuit to parkinsonism but the wording was not found)."
+ },
+ {
+  "page": "neuroscience/sensory-systems/nociception-and-pain",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/neuroscience/sensory-systems/nociception-and-pain.md",
+   "figures/neuroscience/sensory-systems/nociception-and-pain.py",
+   "figures/neuroscience/sensory-systems/nociception-and-pain.svg"
+  ],
+  "notes": "FACT-CHECK (independent of the writer).\nOpened: Wikipedia Nociceptor (5-30 and 0.4-2 m/s, first and second pain, 43 degrees, silent nociceptors, crossing); full texts of Staud 2014 (at least 0.33 Hz; 38 and 33 people; steeper slope) and Stoicea 2015 (allodynia, NMDA), both CC BY 4.0 confirmed.\nUsed as checks, not listed: Schaible 2011, doi 10.1186/ar3305 (TRPV1 threshold falling to body temperature, silent nociceptors, neuropathic pain); Basbaum 2022, doi 10.3389/fpain.2022.910954 (parallel tracts, pain almost always returns after cordotomy); Palazzo 2010, doi 10.1186/1744-8069-6-66 (ON/OFF cells and morphine).\nCorrected: the crossed pattern now reads \"below\" a one-sided cord injury and \"mainly\"; cordotomy wording brought into line with the source.\nRecomputed: 0.07, 1.0, 0.93, 0.28 s, ranges, 24, 40, 108. Paths, speeds and the sensitised curve are assumed.\nFigure viewed: sides, crossing, dorsal horn and shading correct.\nOpen: SCN9A (Nav1.7) and painlessness, injuries unnoticed in an emergency, warm shower after sunburn: standard, no source opened in this check. Laminae only given as \"outermost layers\"."
+ },
+ {
+  "page": "neuroscience/higher-functions/circadian-rhythms",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/neuroscience/higher-functions/circadian-rhythms.md",
+   "figures/neuroscience/higher-functions/circadian-rhythms.py",
+   "figures/neuroscience/higher-functions/circadian-rhythms.svg"
+  ],
+  "notes": "Independent check. Ashton 2022, Maury 2019, Quera Salva 2017, Van Drunen 2021 (texts searched, CC BY 4.0 confirmed): loop, PACAP/CREB, one hour per day, 20,000 neurons, lesions, grafts, FASPD, one week of misalignment. Wikipedia (fetched): 1729, 1971, 2017, temperature minimum about 05:00. Abstracts, not listed: Duffy 2011 (157 people, 24.15 +/- 0.2 h, 35 and 14 %); Khalsa 2003 (5.02 h, 6.7 h light, no prolonged dead zone by day).\nCorrected: by day the effect was called \"much smaller\" in general; now said for nocturnal rodents, less clear in people (Khalsa). The 12 minutes are a standard deviation. \"Clinical descriptions\" of a three-week cycle is the statement of one review. Figure: end of the light arrow straightened, since the head was drawn reversed in one renderer.\nRecomputed: 49 and 21 days, fixed points 0.6 and 11.4, east 5.2/4.3/3.5/2.8/0.5 h, west 2.2/0.4 h. The sine curve with a = 1 h is an illustrative model and keeps a daytime effect.\nNot verified: easier westward travel is shown by the model only; \"probably with help from other signals\" in entrained blind people is an inference; melatonin at night in nocturnal animals is textbook."
+ },
+ {
+  "page": "neuroscience/higher-functions/memory-systems",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/neuroscience/higher-functions/memory-systems.md",
+   "figures/neuroscience/higher-functions/memory-systems.py",
+   "figures/neuroscience/higher-functions/memory-systems.svg"
+  ],
+  "notes": "Independent check (second agent). Allen 2018 (main sections read) and Girardeau 2021 (searched): CC BY 4.0 confirmed; support preserved procedural and working memory, graded retrograde loss, causes, open debates, replay and disruption of ripples. Annese 2014 (10.1038/ncomms4122, not listed) read: 1953, age 27, about half the length of the hippocampus, almost all entorhinal cortex, IQ above average, skills, conditioning and priming spared, a few new facts. Kim & Fanselow 1992 (10.1126/science.1585183), abstract: rats, lesion after 1 day abolished fear of the place; after longer intervals significant fear remained.\nCorrected: \"spared it\" for the 28-day lesion softened to what the abstract says.\nRecomputed: model solution and table (17, 31, 54, 99 %). Rates are invented, teaching model.\nFrom the writer, not reopened: Cowan 2010 (3-5 items), Li 2020 (delay firing), Barham 2021 (sequence learning), Kitamura 2014 (two-speed stores).\nNot verified in an opened source, textbook: role of the cerebellum in skills; hours and new proteins for synaptic consolidation; early entorhinal damage in Alzheimer's disease. Figure viewed."
+ },
+ {
+  "page": "neuroscience/higher-functions/sleep-stages",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/neuroscience/higher-functions/sleep-stages.md",
+   "figures/neuroscience/higher-functions/sleep-stages.py",
+   "figures/neuroscience/higher-functions/sleep-stages.svg"
+  ],
+  "notes": "FACT-CHECK (independent of the writer).\nOpened: Wikipedia Non-REM sleep (spindles 11-15 Hz, K-complexes, waking threshold, inertia, sleepwalking); full texts of Lazarus 2019 (0.5-4.5 Hz, adenosine doubled in the basal forebrain of cats after 6 h, caffeine needs A2A in mice), Girardeau 2021 (up and down states, thalamic spindles), Putilov 2024 (90 min, 4-6 cycles; fitted constants 12.0 and 1.4 h). CC BY 4.0 confirmed for all three.\nChecks, not listed: Kishi 2023, doi 10.2147/NSS.S392038 (17 adults, 555.8 and 658.7 min, 70-150 min, S2 about 50 %); Li 2025, doi 10.3389/fnins.2025.1590556 (insomnia after preoptic damage); abstract of Ohayon 2004, doi 10.1093/sleep/27.7.1255.\nCorrected: age changes concern the shares of N1, N2, N3 and REM, not their amounts.\nRecomputed: 0.62, 0.084, 0.90, 9.5 h, 9.9 h. Time constants 18 and 4 h are assumed; 8.8 h (figure script) was read, not recomputed. Figure viewed; the hypnogram is invented.\nOpen: orexin loss up to 95 %, the pons-medulla circuit, sparing of diaphragm and eye muscles, cataplexy as REM intrusion and lower tiredness next morning were not reopened; textbook statements."
+ },
+ {
+  "page": "neuroscience/neurological-disorders/epilepsy",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/neuroscience/neurological-disorders/epilepsy.md",
+   "figures/neuroscience/neurological-disorders/epilepsy.py",
+   "figures/neuroscience/neurological-disorders/epilepsy.svg"
+  ],
+  "notes": "Independent check. Shao 2019 and Kubista 2019 (texts searched, CC BY 4.0 confirmed): Dravet and disinhibition, KCNT1, KCC2, absence seizures, desynchronised onset, SV2A; shift of 20-50 mV, tens to hundreds of ms, AMPA/NMDA, early spikes in models. Wikipedia \"Epilepsy\" (fetched): 50 million, nearly 80 %, 24 h and 60 % criteria, half without clear cause, single gene 1-2 %, 5 minutes, normal EEG. Abstracts: Nevitt 2022, Cochrane (60-70 % longer-term remission, a background statement); He 2022 (SCN1A loss acting through inhibitory interneurons is the most accepted mechanism).\nCorrected: 14-fold growth in ten rounds holds only with unlimited resting cells; the saturating curve gives 9.5 %, now stated. The total of 5 activations includes the first cell's own. Figure: one arrow end straightened (head reversed in one renderer).\nRecomputed: E_Cl -80 and -48 mV, 0.11, 13.8, 23 %. Chloride values and the model are assumed.\nNot verified in an opened source (textbook): provoking factors (poor sleep, fever, flicker); most seizures end within minutes; medicines not shown to remove the tendency. Bjellvi 2019 on surgery was read by the writer only."
+ },
+ {
+  "page": "neuroscience/nervous-system-organisation/blood-brain-barrier",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/neuroscience/nervous-system-organisation/blood-brain-barrier.md",
+   "figures/neuroscience/nervous-system-organisation/blood-brain-barrier.py",
+   "figures/neuroscience/nervous-system-organisation/blood-brain-barrier.svg"
+  ],
+  "notes": "Independent check (second agent), no errors found that needed a change. Searched in full text (all CC BY 4.0, confirmed): Kadry 2020 (Ehrlich and Goldmann, 12-18 m2, end-feet close to 99 %, quail/chick grafts, one log per pair of hydrogen bonds, potassium 2.5-2.9 against 4.5 mmol/L, more than 98 % of small molecules, arachnoid as third barrier), Han 2021 (Mfsd2a, GLUT1, pumps, mannitol, ultrasound), Archie 2021 (pericyte numbers, stroke, MS, epilepsy, GLUT1 deficiency, cause or consequence open), Miyata 2015 (circumventricular organs, vomiting, fenestrated capillaries).\nRecomputed: E = 95, 26, 3 %, both limits. PS/F = 3 is invented. Figure viewed.\nKadry's 150-200 cm2 per gram would give more than 12-18 m2 for a whole brain; only the second figure is used.\nNot verified in an opened source: tracers of high and low permeability for flow and leakage (follows from the formula); cell cultures leakier than living vessels (textbook). Opening the barrier is described without any claim of benefit."
+ },
+ {
+  "page": "pharmacology/pharmacodynamics/agonists-and-antagonists",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/pharmacology/pharmacodynamics/agonists-and-antagonists.md",
+   "figures/pharmacology/pharmacodynamics/agonist-antagonist-curves.py",
+   "figures/pharmacology/pharmacodynamics/agonist-antagonist-curves.svg"
+  ],
+  "notes": "FACT-CHECK (independent of the writer). No error found; page unchanged.\nOpened: Wikipedia Receptor antagonist (buprenorphine, naloxone, phenoxybenzamine, memantine, H1 antihistamines reclassified as inverse agonists); full text of Fenouillet 2019, CC BY 4.0 confirmed (receptor reserve, irreversible antagonists, partial agonist acting as full agonist).\nChecks, not listed: Berg and Clarke 2018, doi 10.1093/ijnp/pyy071 (two-state model, prenalterol in different tissues); Brezniczky 2026, doi 10.3389/fphar.2026.1973500 (operable A1 receptors 0.020-0.025 after the lower concentration in rat and guinea pig atria, maximum not significantly reduced); PMC5627017 (slow dissociation gives insurmountable antagonism before equilibrium).\nRecomputed: active shares 91/50/9/1 %, mixture 45, 46, 71 %, Gaddum table, free receptors 5 %. All values are invented and labelled so. Figure viewed, agrees with the text.\nOpen: the original prenalterol paper (Kenakin and Beek 1980) was not opened. \"Full\" and \"partial\" in the two-state table refer to active receptors, not tissue response."
+ },
+ {
+  "page": "pharmacology/pharmacodynamics/dose-response-relationship",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/pharmacology/pharmacodynamics/dose-response-relationship.md",
+   "figures/pharmacology/pharmacodynamics/potency-efficacy-schild.py",
+   "figures/pharmacology/pharmacodynamics/potency-efficacy-schild.svg"
+  ],
+  "notes": "Independent check. Fenouillet 2019 (text searched, CC BY 4.0 confirmed, authors match): EC50 below the dissociation constant as the sign of spare receptors. Daley-Yates 2015 abstract (Br J Clin Pharmacol, not listed): inhaled corticosteroids differ in receptor affinity and potency and are classified by dose equivalence.\nRecomputed, all correct: midpoint slope n ln10/4, factors 81, 9 and 3, drugs A, B, C (20 %, 1 %, 91 %, 40 %), operational model table, 9.2-fold rise of the EC50, Schild table (r = 3, 7, 21; KB = 5 nmol/L; pA2 = 8.30), invariance of the dose ratio. Figure viewed, agrees with the text. No error found; page text unchanged.\nAll numbers in the examples are invented and labelled. The operational model is given without its slope exponent; the dose ratio is unchanged with it.\nNot rechecked: Wikipedia \"Receptor antagonist\" was opened by the writer only. Textbook statements without an opened source: reasons for a Schild slope other than 1, biphasic curves, the Hill coefficient not counting sites."
+ },
+ {
+  "page": "pharmacology/pharmacodynamics/therapeutic-index",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/pharmacology/pharmacodynamics/therapeutic-index.md",
+   "figures/pharmacology/pharmacodynamics/therapeutic-index-slopes.py",
+   "figures/pharmacology/pharmacodynamics/therapeutic-index-slopes.svg"
+  ],
+  "notes": "Independent check (second agent). Searched in full text (CC BY 4.0 confirmed): Tamargo 2015 (twofold criterion, flecainide 381 / 710 / 750 / 1500 ng/mL, CAST 2.3-fold after 10 months at non-toxic levels), Gozzo 2022 (80.00-125.00 and 90.00-111.11 % for EMA, FDA and Japan). Wikipedia \"Therapeutic index\" read through a fetch summary.\nCorrected: \"a value above 10 is generally regarded as good\" removed, found in no source.\nRecomputed: ED99 20.1 / 51.0, TD1 49.8 / 19.6, CSF 2.48 / 0.39, harmed at ED99 4e-8 and 17 %, break-even sigma 0.49, ratios 1.9 and 3.9, window times. Figure viewed.\nTamargo gives other flecainide ranges elsewhere (e.g. 200-400 ng/mL as a minimum); the page says values vary. The trial behind the figures (Salerno) was not opened.\nCSF is written with TD1/ED99; Wikipedia gives LD1/ED99. The FDA method for narrow-index drugs is more complex than one fixed interval.\nTwo drugs are invented. Assumed: log-normal thresholds. Not verified in an opened source: allergic reactions escaping a dose-based index (worded cautiously)."
+ },
+ {
+  "page": "pharmacology/pharmacodynamics/drug-target-families",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/pharmacology/pharmacodynamics/drug-target-families.md",
+   "figures/pharmacology/pharmacodynamics/drug-target-map.py",
+   "figures/pharmacology/pharmacodynamics/drug-target-map.svg"
+  ],
+  "notes": "FACT-CHECK (independent of the writer).\nOpened: Santos 2017, doi 10.1038/nrd.2016.230, not listed (1578 drugs, 667 human proteins, 12/19/10/3 % of targets and 33/18/3/16 % of small-molecule drugs, sums 44 and 70 %, 61 glucocorticoid receptor drugs, few kinase drugs on many targets); Concise Guide 2023/24 on GPCRs (about 800, about half sensory, mostly olfactory); Gurevich 2020 (800, seven helices); Vinkers 2012 (pentamer, opening frequency); abstract of Barale 2020 (irreversible COX-1 inhibition).\nCorrected: organophosphorus compounds no longer said without exception to bind acetylcholinesterase irreversibly.\nRecomputed: ratios 2.8, 0.9, 5, 0.3, about 80 proteins, 10 to 100 umol/L, 0.4 against 0.5 Vmax. Km, v and [I] are invented. Figure viewed, numbers agree; \"everything else\" is the remainder.\nLicences: CC BY confirmed for the three listed articles.\nOpen: Wikipedia \"Biological target\" not reopened. Single drug-target pairs, state-dependent channel block and response times are textbook knowledge; the times are orders of magnitude."
+ },
+ {
+  "page": "pharmacology/pharmacodynamics/tolerance-and-receptor-desensitisation",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/pharmacology/pharmacodynamics/tolerance-and-receptor-desensitisation.md",
+   "figures/pharmacology/pharmacodynamics/desensitisation-and-adaptation.py",
+   "figures/pharmacology/pharmacodynamics/desensitisation-and-adaptation.svg"
+  ],
+  "notes": "Independent check. Texts searched, licences confirmed (CC BY 4.0; Vinkers CC BY 3.0), titles and authors match. Allouche 2014: homologous and heterologous, down-regulation not mandatory, cAMP overshoot, less respiratory tolerance as a possible reason for fatal overdoses, arrestin-3 knockout (morphine, not fentanyl or methadone). Gurevich 2020: minutes, hours, days to weeks, link unresolved. Vinkers 2012: sedative, then anticonvulsant, little or no anxiolytic tolerance; dependence without tolerance and the reverse. Its abstract calls anticonvulsant tolerance quick too; the order is in its text. Maiuolo 2022: ALDH2, sympathetic activation. Fuhr 2021: autoinduction of CYP3A4 and CYP2B6.\nCorrected: \"hardly felt\" and \"nearly abolishes\" contradicted the table (98 to 83 %, 60 to 13 %); now \"a seventh\" and \"nearly four fifths\" of the effect.\nRecomputed: q = 0.10, 14 h, table, adaptation 2.1, -7.9, -2.9. Both models and all parameters are invented and labelled. Figure viewed, agrees.\nNot verified in an opened source: definition of addiction (general usage); fading of the bakery smell; disease progression as another explanation of a weaker effect."
+ },
+ {
+  "page": "pathology/inflammation-and-repair/inflammatory-mediators",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/pathology/inflammation-and-repair/inflammatory-mediators.md",
+   "figures/pathology/inflammation-and-repair/mediator-sources.py",
+   "figures/pathology/inflammation-and-repair/mediator-sources.svg"
+  ],
+  "notes": "Independent check (second agent), no errors found that needed a change. Searched in full text (all CC BY 4.0, confirmed): Branco 2018 (histidine, receptors, H2 and IL-10), Wang 2021 (COX-1/COX-2 and exceptions, 5-LOX, PGE2 raising 15-LOX, LXA4, PGI2 against TXA2, montelukast), Bender 2017 (kallikrein loop, B1 and B2 receptors, half-lives 27 +/- 10 and 643 +/- 436 s, autosomal dominant angioedema, C1INH and B2R null mice), Jang 2020 (sensitisation by PGE2).\nRecomputed: 0.11 and 0.53 mm, factor e^9.3, 4.9 times, 0.05 % after five minutes. D = 3e-10 m2/s is an assumption, stated as such. Figure viewed.\nFrom the writer, not reopened: PMC8312722 (lipid mediator switch).\nNot found in the opened sources, textbook: TGF-beta as a calming cytokine, physical injury as mast cell trigger, PGE2 in fever, plasma precursors made mostly in the liver, \"seconds to minutes\" and \"over hours\" in the figure. \"In the common forms\" of hereditary angioedema: no shares were found."
+ },
+ {
+  "page": "pathology/inflammation-and-repair/pathological-fibrosis",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/pathology/inflammation-and-repair/pathological-fibrosis.md",
+   "figures/pathology/inflammation-and-repair/fibrosis-threshold.py",
+   "figures/pathology/inflammation-and-repair/fibrosis-threshold.svg"
+  ],
+  "notes": "FACT-CHECK (independent of the writer).\nSearched in full text: Zhang 2023 (resident fibroblasts the main source), Pei 2023 (stellate cells, space of Disse, vitamin A), Banerjee 2024 (TIMP rise in patients, 15-25 % without regression), Puente 2019 (macrophages, new vessels, point of no return), Marchioni 2021 (foci, stiffness, honeycombing).\nChecks, not listed: doi 10.1038/s41392-022-01070-3 (stiffness, oxygen diffusion, persisting myofibroblasts), 10.1038/s41392-023-01379-7 (debated origin of myofibroblasts, common final kidney appearance); abstract of Marcellin 2013, doi 10.1016/S0140-6736(12)61425-1 (71 of 96 = 74 %; 348 of 641 people had both biopsies).\nCorrected: the hepatitis B study is now said to have no control group and 348 biopsied people.\nRecomputed: production table, fixed points 1.00, 2.79, 4.58, peak 2.1, maximum p/C 1.07, loss of the fibrotic state with k + 10 %. The model is illustrative. Figure viewed, agrees.\nLicences: CC BY 4.0 confirmed for all five.\nOpen: Textbook, no source opened: nodules in cirrhosis, sinusoids becoming capillaries, TGF-beta restraining immunity and epithelium, silent build-up, healing in mice within weeks, plaque cap and heart."
+ },
+ {
+  "page": "pathology/neoplasia/multistep-carcinogenesis",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/pathology/neoplasia/multistep-carcinogenesis.md",
+   "figures/pathology/neoplasia/multistep-carcinogenesis.py",
+   "figures/pathology/neoplasia/multistep-carcinogenesis.svg"
+  ],
+  "notes": "Independent check. Gharib & Robichaud 2024 (text searched, CC BY 4.0 confirmed): APC about 80 %, KRAS 30-50 %, TP53 over 50 %, microsatellite instability 15-20 %, serrated route. Wikipedia (fetched): 60-70 protein-altering mutations; it also quotes 12 driver events per tumour; \"3 or 4 drivers\" was not returned by this fetch. Abstracts or texts, not listed: Vogelstein 2013 (2-8 driver mutations), Rozhok 2019 (Nordling, Armitage-Doll, sixth power, Nowell 1976, CML), Tomasetti 2015, Jones 2008, Brenner 2007, Tainio 2018 (50/32/18 %), Martincorena 2018 (nine donors).\nCorrected: \"two to eight\" drivers added; the three-driver result is for adenocarcinomas; dysplasia \"can\" go away (evidence is for CIN2 only); adenomas not seen \"at every size\"; both APC copies \"usually\" hit.\nRecomputed: 2000/40/0.8, 0.04, 8e-7, 3.6e-6, 2^5 = 32. N, k and clone size are assumed. Figure viewed; cells schematic.\nNot verified in an opened source (textbook): Lynch syndrome as an inherited repair defect in these words; most adenomas never progress; cancers without visible precursor; timing of SMAD4 loss."
+ },
+ {
+  "page": "pathology/neoplasia/tumour-grading-and-staging",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/pathology/neoplasia/tumour-grading-and-staging.md",
+   "figures/pathology/neoplasia/tumour-grading-and-staging.py",
+   "figures/pathology/neoplasia/tumour-grading-and-staging.svg"
+  ],
+  "notes": "Independent check (second agent). Wikipedia \"TNM staging system\" read through a fetch summary (Denoix 1943-1952, T/N/M, prefixes, leukaemia and brain excluded). Prostate review (Biomedicines 2026, CC BY 4.0 confirmed), full text searched: agreement 44 to about 70 %, upgrading 14-67 %, downgrading 5-26 %, grade groups, grade as most powerful predictor. van Dooijeweert 2021 (10.1007/s00428-021-03141-2, licence not confirmed, not listed): Nottingham limits, points, kappa 0.43-0.85.\nCorrected: prefix c means evidence gathered before treatment, not only before surgery.\nRecomputed: 2+3+2 = 7, 32 combinations, 73, 16 and 48 %. The example is invented. Figure viewed; tissue is schematic.\nWikipedia \"Will Rogers phenomenon\" read through a fetch summary (Feinstein 1985). From the writer, not reopened: Balch 2006 (T1 and T2 in the rectum).\nGeneral knowledge, not found in an opened source: T by diameter in the breast, exact T4 in the bowel, stage at diagnosis is kept, stage often the stronger guide, Gleason based on architecture alone. The letters-to-stages rule is a simplification and says so."
+ },
+ {
+  "page": "pathology/systemic-disease-mechanisms/diabetes-mellitus-pathogenesis",
+  "task": null,
+  "model": "claude-opus-5-6",
+  "files": [
+   "content/pathology/systemic-disease-mechanisms/diabetes-mellitus-pathogenesis.md",
+   "figures/pathology/systemic-disease-mechanisms/diabetes-mellitus-pathogenesis.py",
+   "figures/pathology/systemic-disease-mechanisms/diabetes-mellitus-pathogenesis.svg"
+  ],
+  "notes": "FACT-CHECK (independent of the writer).\nSearched in full text: Galicia-Garcia 2020 (>90 % type 2, HR 2.00 and 2.27, GLUT4, diacylglycerol, amyloid), Burrack 2017 (DR4, DQ8, DQ2, autoantibodies), Bergman 2022 (hyperbola, disposition index).\nChecks, not listed: Insel 2015, 10.2337/dc15-1419 (stages); Ziegler 2020, 10.1001/jama.2019.21565 (280 children, 24.9 % at 3 years); Vallon 2017, 10.1007/s00125-016-4157-3 (450 g/day); abstracts of Butler 2003, 10.2337/diabetes.52.1.102 (63 and 41 %) and Fullerton 2014, 10.1002/14651858.CD009122.pub2 (23.2 to 6.2 %, 28.4 to 16.3 %, macrovascular evidence not firm).\nCorrected: severe hypoglycaemia is \"an important\", not \"the main\", risk (the review found heterogeneous results).\nRecomputed: products, 162, 648, 198 g, 14 mmol/L, 3.7 L, about 790 kcal. Assumed: 180 L/day, 300 mmol/L, points B, C, D. Figure viewed, agrees.\nLicences: CC BY 4.0 confirmed for all three.\nOpen: Ketoacidosis papers and the polyol and hexosamine sources not reopened. Textbook, no source opened: most HLA carriers stay healthy, onset at any age, little insulin suffices against lipolysis, other forms, route-specific drugs disappointed."
  }
 ]

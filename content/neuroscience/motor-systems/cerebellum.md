@@ -74,7 +74,7 @@ The cortex of the cerebellum repeats nearly the same circuit throughout.
 
 1. **Mossy fibres** bring the context: the command, the position of the limbs, signals from the skin. They excite the cerebellar nuclei and the granule cells.
 2. **Granule cells**, tiny and about $50$ billion in number, send axons to the surface. There these split and run as **parallel fibres**.
-3. Each **Purkinje cell** spreads a flat tree of dendrites across them and receives very many contacts, by one estimate about $200\,000$. They make it fire *simple spikes*, tens of times per second.
+3. Each **Purkinje cell** spreads a flat tree of dendrites across them and receives very many contacts, some $175\,000$ in the rat by one count, and by estimates up to $200\,000$ in people. They make it fire *simple spikes*, tens of times per second.
 4. Each adult Purkinje cell also receives a single **climbing fibre** from the *inferior olive* in the medulla. It winds round the dendrites and makes hundreds of contacts. One impulse triggers a large *complex spike*. These are rare, about one per second.
 5. Purkinje axons are the only output of the cerebellar cortex, and they are **inhibitory**. They act on the deep **cerebellar nuclei** (dentate, interposed and fastigial) and on the vestibular nuclei. The nuclei excite the thalamus and brainstem.
 

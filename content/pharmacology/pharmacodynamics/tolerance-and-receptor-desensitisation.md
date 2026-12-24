@@ -84,7 +84,7 @@ where $\tau$ is proportional to the number of receptors. (It is derived on the p
 | large reserve, $\tau = 99$ | 98 % | $\tau = 9.9$: 83 % |
 | small reserve, $\tau = 3$ | 60 % | $\tau = 0.3$: 13 % |
 
-The same loss is hardly felt in one tissue and nearly abolishes the effect in the other. One drug can therefore show strong tolerance for one effect and little for another. It also follows that an agonist of low efficacy, with a small $\tau$, loses more than one of high efficacy in the same tissue.
+The same loss costs one tissue about a seventh of its effect and the other nearly four fifths. One drug can therefore show strong tolerance for one effect and little for another. It also follows that an agonist of low efficacy, with a small $\tau$, loses more than one of high efficacy in the same tissue.
 
 **Check.** With $k_1=0$, $q=1$ and nothing changes. For $\tau\ll1$ the effect is proportional to $\tau$, so it falls by the same 90 % as the receptors.
 

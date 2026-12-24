@@ -37,7 +37,7 @@ reviews: []
 ---
 The antibodies made at the start of a response are the best that happened to be available, and often no more than passable. Weeks later the antibodies against the same antigen bind it more tightly, and many belong to another class. The body has improved them, although no cell knows what a better antibody looks like.
 
-The method is the breeder's: vary, test, keep the best, repeat. B cells copy the genes of their receptor with deliberate errors, and the copies compete for a scarce antigen. This is **affinity maturation**, evolution by mutation and selection in a few weeks, inside a lymph node. A second and separate change gives the same binding site a new stem: **class switching**. Both start with one enzyme.
+The method is the breeder's: vary, test, keep the best, repeat. B cells copy the genes of their receptor with deliberate errors, and the copies compete for a scarce antigen. This is **affinity maturation**, evolution by mutation and selection in a few weeks, inside lymph nodes and other lymphoid organs. A second and separate change gives the same binding site a new stem: **class switching**. Both start with one enzyme.
 
 ## Two changes, two parts of the gene
 

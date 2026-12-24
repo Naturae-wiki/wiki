@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 430" width="680" height="430" font-family="DejaVu Sans, Verdana, sans-serif" font-size="11" fill="#2b2724">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2b2724"/></marker></defs>
+<rect x="8" y="8" width="160" height="218" rx="7" fill="#B07A2A" fill-opacity="0.05" stroke="#B07A2A" stroke-width="1.5"/>
+<text x="88" y="27" fill="#B07A2A" text-anchor="middle" font-weight="bold" font-size="14">Type I</text>
+<text x="88" y="43" text-anchor="middle">IgE on a mast cell</text>
+<rect x="176" y="8" width="160" height="218" rx="7" fill="#8C3B2E" fill-opacity="0.05" stroke="#8C3B2E" stroke-width="1.5"/>
+<text x="256" y="27" fill="#8C3B2E" text-anchor="middle" font-weight="bold" font-size="14">Type II</text>
+<text x="256" y="43" text-anchor="middle">IgG or IgM on a cell</text>
+<rect x="344" y="8" width="160" height="218" rx="7" fill="#2F5D7C" fill-opacity="0.05" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="424" y="27" fill="#2F5D7C" text-anchor="middle" font-weight="bold" font-size="14">Type III</text>
+<text x="424" y="43" text-anchor="middle">immune complexes</text>
+<rect x="512" y="8" width="160" height="218" rx="7" fill="#5B7F3A" fill-opacity="0.05" stroke="#5B7F3A" stroke-width="1.5"/>
+<text x="592" y="27" fill="#5B7F3A" text-anchor="middle" font-weight="bold" font-size="14">Type IV</text>
+<text x="592" y="43" text-anchor="middle">T cells</text>
+<circle cx="88" cy="140" r="34" fill="#B07A2A" fill-opacity="0.18" stroke="#B07A2A" stroke-width="1.6"/>
+<circle cx="74" cy="118" r="4" fill="#B07A2A"/>
+<circle cx="88" cy="132" r="4" fill="#B07A2A"/>
+<circle cx="102" cy="146" r="4" fill="#B07A2A"/>
+<circle cx="78" cy="160" r="4" fill="#B07A2A"/>
+<circle cx="96" cy="162" r="4" fill="#B07A2A"/>
+<path d="M76 107V98M76 98L69 90M76 98L83 90" fill="none" stroke="#2F5D7C" stroke-width="2.2"/>
+<path d="M100 107V98M100 98L93 90M100 98L107 90" fill="none" stroke="#2F5D7C" stroke-width="2.2"/>
+<rect x="80" y="76" width="16" height="12" fill="#2b2724"/>
+<text x="103" y="82">allergen</text>
+<path d="M122 150H150" fill="none" stroke="#2b2724" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="88" y="192" text-anchor="middle">granules empty:</text>
+<text x="88" y="206" text-anchor="middle">histamine and others</text>
+<circle cx="256" cy="140" r="30" fill="#8C3B2E" fill-opacity="0.18" stroke="#8C3B2E" stroke-width="1.6"/>
+<rect x="234" y="112" width="8" height="7" fill="#2b2724"/>
+<path d="M238 92V101M238 101L231 109M238 101L245 109" fill="none" stroke="#2F5D7C" stroke-width="2.2"/>
+<rect x="252" y="106" width="8" height="7" fill="#2b2724"/>
+<path d="M256 86V95M256 95L249 103M256 95L263 103" fill="none" stroke="#2F5D7C" stroke-width="2.2"/>
+<rect x="270" y="112" width="8" height="7" fill="#2b2724"/>
+<path d="M274 92V101M274 101L267 109M274 101L281 109" fill="none" stroke="#2F5D7C" stroke-width="2.2"/>
+<text x="256" y="78" text-anchor="middle">stems call helpers</text>
+<text x="256" y="192" text-anchor="middle">cell coated: destroyed,</text>
+<text x="256" y="206" text-anchor="middle">or its function changed</text>
+<path d="M356 160H492" fill="none" stroke="#2F5D7C" stroke-width="6"/>
+<path d="M388 146V137M388 137L381 129M388 137L395 129" fill="none" stroke="#2F5D7C" stroke-width="2.2"/>
+<rect x="376" y="121" width="8" height="7" fill="#2b2724"/>
+<rect x="392" y="121" width="8" height="7" fill="#2b2724"/>
+<path d="M430 150V141M430 141L423 133M430 141L437 133" fill="none" stroke="#2F5D7C" stroke-width="2.2"/>
+<rect x="418" y="125" width="8" height="7" fill="#2b2724"/>
+<rect x="434" y="125" width="8" height="7" fill="#2b2724"/>
+<path d="M466 144V135M466 135L459 127M466 135L473 127" fill="none" stroke="#2F5D7C" stroke-width="2.2"/>
+<rect x="454" y="119" width="8" height="7" fill="#2b2724"/>
+<rect x="470" y="119" width="8" height="7" fill="#2b2724"/>
+<text x="424" y="84" text-anchor="middle">soluble antigen</text>
+<text x="424" y="98" text-anchor="middle">+ antibody</text>
+<text x="424" y="178" fill="#2F5D7C" text-anchor="middle">vessel wall</text>
+<text x="424" y="194" text-anchor="middle">clumps lodge: complement,</text>
+<text x="424" y="208" text-anchor="middle">neutrophils</text>
+<circle cx="556" cy="128" r="18" fill="#5B7F3A" fill-opacity="0.18" stroke="#5B7F3A" stroke-width="1.6"/>
+<text x="556" y="132" text-anchor="middle" font-weight="bold" font-size="13">T</text>
+<circle cx="632" cy="128" r="28" fill="#8C3B2E" fill-opacity="0.18" stroke="#8C3B2E" stroke-width="1.6"/>
+<text x="632" y="125" text-anchor="middle">macro-</text>
+<text x="632" y="139" text-anchor="middle">phage</text>
+<path d="M576 128H601" fill="none" stroke="#2b2724" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="592" y="74" text-anchor="middle">cytokines, such as</text>
+<text x="592" y="88" text-anchor="middle">interferon gamma</text>
+<text x="592" y="192" text-anchor="middle">cells gather, activate</text>
+<text x="592" y="206" text-anchor="middle">and damage tissue</text>
+<text x="8" y="254" font-weight="bold" font-size="12">Typical onset after exposure (logarithmic scale)</text>
+<text x="8" y="283" fill="#B07A2A" font-weight="bold" font-size="12">Type I</text>
+<rect x="130" y="270" width="203" height="17" fill="#B07A2A" fill-opacity="0.45" stroke="#B07A2A"/>
+<text x="341" y="283">minutes to about an hour</text>
+<text x="8" y="311" fill="#8C3B2E" font-weight="bold" font-size="12">Type II</text>
+<rect x="368" y="298" width="123" height="17" fill="#8C3B2E" fill-opacity="0.45" stroke="#8C3B2E"/>
+<text x="499" y="311">2 to 24 h (varies)</text>
+<text x="8" y="339" fill="#2F5D7C" font-weight="bold" font-size="12">Type III</text>
+<rect x="588" y="326" width="54" height="17" fill="#2F5D7C" fill-opacity="0.45" stroke="#2F5D7C"/>
+<text x="580" y="339" text-anchor="end">1 to 3 weeks (drugs)</text>
+<text x="8" y="367" fill="#5B7F3A" font-weight="bold" font-size="12">Type IV</text>
+<rect x="526" y="354" width="62" height="17" fill="#5B7F3A" fill-opacity="0.45" stroke="#5B7F3A"/>
+<text x="518" y="367" text-anchor="end">2 to 7 days (drugs)</text>
+<path d="M130 388H660" fill="none" stroke="#2b2724" stroke-width="1.6"/>
+<path d="M130 388v6" fill="none" stroke="#2b2724" stroke-width="1.6"/>
+<text x="130" y="408" text-anchor="middle">1 min</text>
+<path d="M244 388v6" fill="none" stroke="#2b2724" stroke-width="1.6"/>
+<text x="244" y="408" text-anchor="middle">10 min</text>
+<path d="M333 388v6" fill="none" stroke="#2b2724" stroke-width="1.6"/>
+<text x="333" y="408" text-anchor="middle">1 h</text>
+<path d="M448 388v6" fill="none" stroke="#2b2724" stroke-width="1.6"/>
+<text x="448" y="408" text-anchor="middle">10 h</text>
+<path d="M491 388v6" fill="none" stroke="#2b2724" stroke-width="1.6"/>
+<text x="491" y="408" text-anchor="middle">1 d</text>
+<path d="M546 388v6" fill="none" stroke="#2b2724" stroke-width="1.6"/>
+<text x="546" y="408" text-anchor="middle">3 d</text>
+<path d="M588 388v6" fill="none" stroke="#2b2724" stroke-width="1.6"/>
+<text x="588" y="408" text-anchor="middle">7 d</text>
+<path d="M660 388v6" fill="none" stroke="#2b2724" stroke-width="1.6"/>
+<text x="660" y="408" text-anchor="middle">30 d</text>
+</svg>

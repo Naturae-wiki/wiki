@@ -26,7 +26,7 @@ references:
     url: "https://doi.org/10.3389/fimmu.2018.02469"
     license: "CC-BY-4.0"
     note: "Steps from antigen binding to the three fates: extrafollicular plasma cell, memory B cell, germinal centre."
-  - title: "To B or Not to B…Malaria Infection"
+  - title: "To B or Not to B: Understanding B Cell Responses in the Development of Malaria Infection"
     author: "E. L. V. Silveira, M. R. Dominguez, I. S. Soares"
     url: "https://doi.org/10.3389/fimmu.2018.02961"
     license: "CC-BY-4.0"
@@ -66,12 +66,12 @@ The condition in step 4 is called **linked recognition**. The B cell and the T c
 
 ## Without T cell help
 
-A T cell receptor of the usual kind sees peptides. A pure polysaccharide yields none, so it cannot obtain help in this way. Two kinds of **T-independent antigen** can nevertheless start a response.
+A T cell receptor of the usual kind sees peptides. A pure polysaccharide yields none, so as a rule it cannot obtain help in this way. Two kinds of **T-independent antigen** can nevertheless start a response.
 
 - **Type 1** antigens engage the B cell receptor and, on the same cell, a [pattern recognition receptor](../innate-immunity/pattern-recognition-receptors.md) such as a Toll-like receptor. Bacterial lipopolysaccharide is the classic example. Here the innate signal takes the place of help.
 - **Type 2** antigens carry the same motif many times and cross-link many receptors at once. The polysaccharide capsules of some bacteria belong here.
 
-Such antigens find rapid partners in the **marginal zone B cells** of the spleen, which can respond to microbes in the blood within a day or so. The response is fast. The antibody is mostly IgM, and there is usually little of the improvement that a germinal centre brings.
+Such antigens find rapid partners in the **marginal zone B cells** of the spleen, which stand by in a partly activated state and meet microbes in the blood early. The response is fast. The antibody is mostly IgM, and there is usually little of the improvement that a germinal centre brings.
 
 ## From B cell to plasma cell
 
@@ -96,7 +96,7 @@ Take an invented value, $p = 0.2$.
 | 5 | 0.328 | 0.410 | 0.263 |
 | 20 | 0.012 | 0.058 | 0.931 |
 
-Ten times more epitopes, from 2 to 20, raise the chance about 23 times. That is why a repetitive capsule or the regular coat of a virus is a strong stimulus, and a small soluble protein, with one copy of each epitope, a weak one.
+Ten times more epitopes, from 2 to 20, raise the chance about 23 times. This helps to explain why a repetitive capsule or the regular coat of a virus can be a strong stimulus, and a small soluble protein, with one copy of each epitope, a weak one.
 
 **Checks.** For $n = 1$ the chance is zero whatever $p$ is, and for $p = 0$ it is zero whatever $n$ is. For small $np$ the formula approaches $\tfrac{n(n-1)}{2}p^2$, the number of pairs times the chance of each: with $n = 2$ this gives exactly 0.04.
 
@@ -110,7 +110,7 @@ Ten times more epitopes, from 2 to 20, raise the chance about 23 times. That is 
 - *"The B cell and the T cell recognise the same epitope."* They usually see different ones on the same particle.
 - *"Every antibody response needs T cells."* T-independent responses do not. Conversely, the border is not sharp: some type 2 antigens induce a brief germinal centre, and a few responses without help are long-lasting.
 - *"Plasma cells find the microbe."* They stay in tissue or marrow. Their product travels.
-- **When help is missing.** People with inherited defects of *CD40LG*, the gene for CD40L, make poor antibody responses, as the page on helper cells noted. This shows how much of the human response depends on step 4.
+- **When help is missing.** People with inherited defects of *CD40LG*, the gene for CD40L, have too little IgG and usually too little IgA, while IgM is normal or raised. This shows how much of the human response depends on step 4.
 - **Limits.** Much of this sequence was worked out in mice, and marginal zone B cells differ between mice and humans. The worked example ignores the shape of the antigen and the movement of receptors in the membrane.
 
 ## Place in the wiki

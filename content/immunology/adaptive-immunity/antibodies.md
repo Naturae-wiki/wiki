@@ -16,7 +16,7 @@ references:
     url: "https://en.wikipedia.org/wiki/Antibody"
     license: "CC-BY-SA-4.0"
     note: "Domain size, Fab, Fc and complementarity-determining regions, the five classes and their valency, effector functions, history."
-  - title: "To B or Not to B…Malaria Infection"
+  - title: "To B or Not to B: Understanding B Cell Responses in the Development of Malaria Infection"
     author: "E. L. V. Silveira, M. R. Dominguez, I. S. Soares"
     url: "https://doi.org/10.3389/fimmu.2018.02961"
     license: "CC-BY-4.0"

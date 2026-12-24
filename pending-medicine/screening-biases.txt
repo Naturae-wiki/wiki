@@ -1,8 +1,6 @@
-Sources opened: Wikipedia "Overdiagnosis" (WebFetch), Kang 2020 full text (Tables 1-2, limits), Wauchope 2023 full text.
-Malmö figures (115, 15 years, 10 %) are as reported by Wikipedia; the original paper (Zackrisson, BMJ 2006) was not opened.
-Derived here: survival shift P(T>t-L); size-biased sojourn mean E[s2]/E[s] and mean lead time E[s2]/(2E[s]) (steady state, perfect test, single day); sigma'=(sigma+v)/(1+v); competing-risk share lambda L/(1+lambda L). All recomputed by script: 37 -> 55 %; 50 -> 32 %; 3.4 y and 1.7 y; 64 %; 5 % and 20 %.
-All numbers in the figure and worked examples are invented and labelled so.
-"One in six" for lasting complications: paper gives 14.1 to 20.5 % of incident cases across years (codes 31 to 365 days after surgery).
-"Unexplained by a real rise" is the reviewer-checkable interpretation of Kang et al., who call it corroborating evidence, not proof.
-Not verified: the healthier-attender statement relies on the screening-programmes page. Remarks on stage distribution and on cause-of-death attribution are methodological reasoning, no source cited.
-Read but not listed: Syriopoulou 2022 on lead-time bias (licence not confirmed).
+FACT-CHECK (independent of the writer).
+Opened and confirmed: Kang 2020 full text (46.6/115.0/63.5; cases and deaths 2006-2012; complications 14.1-20.5 % of cases, 31-365 days after surgery; mortality about 1.0, then 0.8; screening 12.6-18.7 % in the 2010-2014 surveys; public criticism in 2014); Wauchope 2023 (autopsy reservoir, definition). Both CC BY 4.0 confirmed.
+Malmö: abstract of Zackrisson 2006 (doi 10.1136/bmj.38764.572569.7C, not listed): RR 1.10, 95 % CI 0.99-1.22, women 55-69 at randomisation. PMC gives no full text, so the "115 cases" of the earlier draft (from Wikipedia) was not confirmed and was removed.
+Corrected: "17 % in 2012" is not in the text of Kang and became the published range; the fall in incidence began in 2013, before the criticism of 2014.
+Recomputed: 37 to 55 %, 32 %, 3.4 y, 1.7 y, 64 %, 5 and 20 %. Figure viewed, agrees with the text; its data and the worked examples are invented.
+Open: Wikipedia "Overdiagnosis" was not reopened in this check. Remarks on stage distribution, cause of death and healthier attenders are methodological reasoning without a source.

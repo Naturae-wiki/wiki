@@ -70,9 +70,9 @@ The gap is about $0.93\unit{s}$. Using the full ranges, the times are $0.03$ to 
 2. The **second neuron** crosses the midline *within the cord*, near the level of entry. It climbs in the front and side of the opposite half as the **spinothalamic tract** and ends in the thalamus.
 3. The **third neuron** runs to the cortex.
 
-The crossing differs from that of fine touch, which crosses in the medulla. A one-sided injury of the cord therefore disturbs touch on the same side of the body and pain and temperature on the other.
+The crossing differs from that of fine touch, which crosses in the medulla. Below a one-sided injury of the cord, therefore, touch is disturbed mainly on the same side of the body, and pain and temperature on the other.
 
-No single area of cortex is "the pain centre". Somatosensory cortex is linked with location and intensity, the *insula* and *anterior cingulate cortex* more with the unpleasantness. Other tracts run in parallel to the brainstem, some of them towards areas for emotion and arousal. This helps to explain why cutting the spinothalamic tract, once done for severe pain, often did not abolish it permanently.
+No single area of cortex is "the pain centre". Somatosensory cortex is linked with location and intensity, the *insula* and *anterior cingulate cortex* more with the unpleasantness. Other tracts run in parallel to the brainstem, some of them towards areas for emotion and arousal. This helps to explain why cutting the spinothalamic tract, long used against severe pain, often does not abolish it permanently.
 
 ![Left, the route seen from behind. A nociceptor from the left skin, with its cell body beside the cord, reaches neuron 2 in the left dorsal horn. The axon of neuron 2 crosses in the cord and climbs on the right to neuron 3 in the thalamus, which projects to the cortex. A dashed line descends from the periaqueductal grey of the midbrain through the ventromedial medulla to the dorsal horn. Right, schematic response against skin temperature: the normal line rises from 43 degrees, the sensitised line from 39 degrees and more steeply. The area where only the sensitised system responds is allodynia, the area between the lines above 43 degrees is hyperalgesia](../../../figures/neuroscience/sensory-systems/nociception-and-pain.svg)
 

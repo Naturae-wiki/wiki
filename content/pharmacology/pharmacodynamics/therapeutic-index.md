@@ -50,7 +50,7 @@ $$
 \mathrm{TI} = \frac{LD_{50}}{ED_{50}} \quad\text{(in animals)} .
 $$
 
-It is a pure number, a ratio of two doses. A value above 10 is generally regarded as good, though this is a rule of thumb.
+It is a pure number, a ratio of two doses. A larger value means a wider gap between benefit and harm, but no single limit separates safe drugs from unsafe ones.
 
 Midpoints, however, hide the ends of the curves. What matters is the harm at a dose at which *nearly everyone* benefits. A stricter measure compares the dose that harms 1 % with the dose that helps 99 %. It is called the **certain safety factor**:
 

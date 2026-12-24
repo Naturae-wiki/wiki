@@ -86,13 +86,13 @@ The same event has opposite results at different times.
 
 - **In the evening and early night**, PER is due to fall. Extra PER postpones the fall: the clock is **delayed**.
 - **In the late night and early morning**, PER is due to rise. Extra PER starts the rise sooner: the clock is **advanced**.
-- **By day** the cell's response is damped, and the effect is much smaller.
+- **By day** the response is damped, and in many animals, above all nocturnal rodents, light then has little effect. In people the insensitive stretch is less clear.
 
 A graph of the shift against the time of light is a **phase response curve**. In people the change from delay to advance falls near the minimum of body temperature, on average around 5 in the morning, some two hours before usual waking.
 
 ## Worked example 1: a clock without light
 
-In a month-long study of 157 people the free-running period averaged $24.15\unit{h}$, nine minutes too long, and most people lay within about $12$ minutes of the average. In people who perceive no light at all the correction is often missing. In some of them the rhythm drifts round the clock, and spells of poor sleep come and go with it.
+In a month-long study of 157 people the free-running period averaged $24.15\unit{h}$, nine minutes too long, with a standard deviation of $12$ minutes. In people who perceive no light at all the correction is often missing. In some of them the rhythm drifts round the clock, and spells of poor sleep come and go with it.
 
 Let the period be $\tau$. After each internal day the clock is late by $\tau - 24$. It is back in step when the delays add up to a full day, after $n = 24/(\tau - 24)$ internal days. In calendar days this takes
 
@@ -100,7 +100,7 @@ $$
 \frac{n\tau}{24} = \frac{\tau}{\tau - 24}.
 $$
 
-For $\tau = 24.5\unit{h}$ this gives $24.5/0.5 = 49$ days, in which the person's body has lived through only $48$. For $\tau = 25.2\unit{h}$ it gives $21$ days. **Check:** clinical descriptions of a person with a period of $25.2\unit{h}$ report good spells about every three weeks. *Limiting case:* as $\tau \to 24$ the time becomes infinite, since a perfect clock never drifts.
+For $\tau = 24.5\unit{h}$ this gives $24.5/0.5 = 49$ days, in which the person's body has lived through only $48$. For $\tau = 25.2\unit{h}$ it gives $21$ days. **Check:** a clinical review gives the same figure: with a period of $25.2\unit{h}$ a person is in step with the day, and free of symptoms, for a short time every three weeks. *Limiting case:* as $\tau \to 24$ the time becomes infinite, since a perfect clock never drifts.
 
 ## Worked example 2: six time zones
 

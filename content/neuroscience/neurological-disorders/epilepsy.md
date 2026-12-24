@@ -76,11 +76,11 @@ $$
 
 others. Start with $1\%$ of the cells. As long as few are active, the number after $n$ rounds is multiplied by $m^n$.
 
-- **$h = 0.60$, $m = 0.8$.** The activity shrinks. After ten rounds $0.8^{10} = 0.11$ of it is left. Adding up all rounds, each first cell causes $1/(1 - 0.8) = 5$ activations in total, and then silence.
+- **$h = 0.60$, $m = 0.8$.** The activity shrinks. After ten rounds $0.8^{10} = 0.11$ of it is left. Adding up all rounds, each first cell accounts for $1/(1 - 0.8) = 5$ activations in total, its own included, and then silence.
 - **$h = 0.50$, $m = 1$.** Each cell replaces itself. The activity lingers.
-- **$h = 0.35$, $m = 1.3$.** The activity grows by $1.3^{10} = 14$ times in ten rounds.
+- **$h = 0.35$, $m = 1.3$.** The activity would grow $1.3^{10} = 14$ times in ten rounds if there were always enough resting cells.
 
-Growth cannot go on for ever, since a cell that is already firing cannot be recruited again. Letting only the inactive fraction respond, $x_{n+1} = m\,x_n(1 - x_n)$, gives a steady level at which $m(1 - x) = 1$, so $x = 1 - 1/1.3 = 23\%$. This is the red curve.
+Growth cannot go on for ever, since a cell that is already firing cannot be recruited again. Letting only the inactive fraction respond, $x_{n+1} = m\,x_n(1 - x_n)$, gives a steady level at which $m(1 - x) = 1$, so $x = 1 - 1/1.3 = 23\%$. This is the red curve, which has reached $9.5\%$ rather than $14\%$ after ten rounds.
 
 **What the example teaches.** Between $h = 0.60$ and $h = 0.35$ nothing dramatic happens to any single cell. But at $m = 1$ the *behaviour* of the network changes from fading to spreading. A circuit close to this border can work normally most of the time and be carried over it now and then by poor sleep, a fever or a flickering light in a sensitive person. That is one way to understand why seizures come and go although the cause is always present.
 

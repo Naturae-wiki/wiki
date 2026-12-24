@@ -60,7 +60,7 @@ People woken from REM sleep usually report a dream. But dreams are not confined 
 
 Non-REM and REM sleep alternate in cycles of about $90\unit{min}$, four to six in a night. The figure is an average: cycles from $70$ to $150\unit{min}$ have been described. The mixture changes as the night goes on. N3 dominates the first cycles, and REM periods lengthen towards morning. Someone who sleeps only the first half of the night therefore keeps most of their N3 and loses most of their REM sleep.
 
-Age changes the mixture as well. Across adult life, total sleep, N3 and the share of REM sleep decrease, while N1, N2 and time awake after falling asleep increase.
+Age changes the mixture as well. Across adult life, total sleep and the shares of N3 and REM sleep decrease on average, while the shares of N1 and N2 and the time awake after falling asleep increase.
 
 ## The two processes
 

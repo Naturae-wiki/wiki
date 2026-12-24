@@ -1,4 +1,6 @@
-Sources opened: Pilzecker & Jacobs 2019, Vaidyanathan 2014, Stebegg 2018, Malkiel 2018, Wikipedia "Affinity maturation" (all in references). Consulted, licence not confirmed, not listed: PMC8045557 (germinal centre B cells as precursors of lymphomas), PMC4566074 (cytokines that trigger switching; AID mutants in hyper-IgM), PMC6653682 (hyper-IgM and CD40/CD40L).
-Derived: 0.66 mutations per division from 2 x 330 bp x 1e-3; 0.52; 6.6 and 25 rounds; 91 % after 10; occupancies; 11.9 kJ/mol at 310 K. Selection advantages 2 and 1.2 and the start at 1 % are invented.
-Figure: heavy chain locus simplified (no C delta, one gene per class).
-Not verified in an opened source, textbook knowledge: IgM and IgD made from one transcript by splicing, absence of a normal switch region before C delta; unswitched mutated memory B cells; several clones persisting in one germinal centre; Ig levels in hyper-IgM syndromes; comparison of 11.9 kJ/mol with hydrogen bonds; duration in persistent infection.
+Independent check (second agent). Searched in full text: Pilzecker 2019 (rate 1e-9 to 1e-3, sequence preference, error-prone repair), Vaidyanathan 2014 (switch regions, excision, cytokines; IL-4 with LPS opens C epsilon), Stebegg 2018 (zones, selection, regulatory cells), Malkiel 2018 (switching outside germinal centres and without T cells). Wikipedia "Affinity maturation" read through a fetch summary. Licences of the four papers confirmed.
+Recomputed: 0.66 mutations per division, 0.52, 1.5 million divisions, 6.6 and 25 rounds, 91 % after 10, occupancies, 11.9 kJ/mol.
+Corrected: "inside a lymph node" (also spleen and other lymphoid organs); figure: switch regions now also drawn in front of C epsilon and C alpha after the switch.
+Invented: advantages 2 and 1.2, start at 1 %. Figure simplified: no C delta, one gene per class.
+From the writer, not reopened: PMC8045557, PMC4566074, PMC6653682 (lymphomas, hyper-IgM).
+Not verified in an opened source, textbook: IgM/IgD from one transcript, no normal switch region before C delta, unswitched mutated memory cells, several clones per germinal centre, comparison with hydrogen bonds, duration in persistent infection.

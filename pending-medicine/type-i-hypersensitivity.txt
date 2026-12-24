@@ -1,0 +1,5 @@
+Sources opened: Sutton 2019, Krystel-Whittemore 2016, Nguyen 2021, Small 2018 (Allergic rhinitis), Marshall 2018, Warrington 2018 (all CC BY).
+Derived: occupancy from Ka = 1e10 /M (Sutton) and 75 ng/mL (middle of the range on the wiki's antibodies page). The mass of 190 kDa for IgE is a textbook value NOT checked in a source here. Tissue IgE is assumed equal to serum, which overestimates occupancy. The comparison with 100-fold lower affinity is a thought experiment.
+Persistence: half-lives 1.5 d (serum) and 14 d ('about 2 weeks', skin) from Sutton; pure exponential decay assumed. The s-squared pair model is my own simplification.
+NOT verified in a source: role of follicular helper cells, prostaglandin D2 by name, the detailed list of histamine effects, the 'expulsion programme' reading, lactose intolerance.
+Early/late phase timing is from the nose and may differ in other organs.

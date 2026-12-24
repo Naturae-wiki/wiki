@@ -1,5 +1,7 @@
-Sources opened: Wikipedia Nociceptor (WebFetch); PMC full texts of Staud 2014, Stoicea 2015. Used but not listed (CC BY 2.0 is refused by the schema): Palazzo 2010 (doi 10.1186/1744-8069-6-66: PAG, RVM, ON and OFF cells, morphine). Used but licence not confirmed open: abstract of Chen & Heinricher 2022 (doi 10.3389/fpain.2022.932476: cognitive and emotional input to the RVM); Schaible 2011 (doi 10.1186/ar3305: TRPV1 threshold and its fall, silent nociceptors, mediators, neuropathic pain), Basbaum 2022 (doi 10.3389/fpain.2022.910954: parallel tracts, return of pain after cordotomy), abstract of Drissi 2020 (doi 10.1093/bmb/ldaa003: SCN9A and congenital insensitivity to pain).
-Assumed: 1.0 m and 0.3 m paths, speeds 15 and 1.0 m/s within the ranges. Derived: times and gaps (peripheral part only; central delays are taken as similar). Sensitised curve (39 degrees, slopes 8 and 12) is invented, computed in the script and marked schematic.
-Laminae: Wikipedia puts C fibres in lamina II; the page only says outermost layers.
-ON/OFF cells: mostly rodent data. Morphine statement is mechanistic (Palazzo), not a treatment claim.
-Not verified in an opened source: warm shower after sunburn, pain unnoticed in an emergency (standard teaching). Withdrawal before sensation follows the delays on the spinal reflexes page.
+FACT-CHECK (independent of the writer).
+Opened: Wikipedia Nociceptor (5-30 and 0.4-2 m/s, first and second pain, 43 degrees, silent nociceptors, crossing); full texts of Staud 2014 (at least 0.33 Hz; 38 and 33 people; steeper slope) and Stoicea 2015 (allodynia, NMDA), both CC BY 4.0 confirmed.
+Used as checks, not listed: Schaible 2011, doi 10.1186/ar3305 (TRPV1 threshold falling to body temperature, silent nociceptors, neuropathic pain); Basbaum 2022, doi 10.3389/fpain.2022.910954 (parallel tracts, pain almost always returns after cordotomy); Palazzo 2010, doi 10.1186/1744-8069-6-66 (ON/OFF cells and morphine).
+Corrected: the crossed pattern now reads "below" a one-sided cord injury and "mainly"; cordotomy wording brought into line with the source.
+Recomputed: 0.07, 1.0, 0.93, 0.28 s, ranges, 24, 40, 108. Paths, speeds and the sensitised curve are assumed.
+Figure viewed: sides, crossing, dorsal horn and shading correct.
+Open: SCN9A (Nav1.7) and painlessness, injuries unnoticed in an emergency, warm shower after sunburn: standard, no source opened in this check. Laminae only given as "outermost layers".

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 430" width="690" height="430" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<text x="20" y="20" font-weight="bold">Counting mismatches</text>
+<text x="170" y="44" text-anchor="middle">recipient</text>
+<text x="420" y="44" text-anchor="middle">donor</text>
+<text x="20" y="74" font-weight="bold">HLA-A</text>
+<rect x="105" y="54" width="60" height="28" fill="#dbe5ec" stroke="#2b2724" stroke-width="1"/>
+<text x="135" y="73" text-anchor="middle">A1</text>
+<rect x="355" y="54" width="60" height="28" fill="#dbe5ec" stroke="#2b2724" stroke-width="1"/>
+<text x="385" y="73" text-anchor="middle">A2</text>
+<rect x="173" y="54" width="60" height="28" fill="#dbe5ec" stroke="#2b2724" stroke-width="1"/>
+<text x="203" y="73" text-anchor="middle">A2</text>
+<rect x="423" y="54" width="60" height="28" fill="#ecdcd8" stroke="#8C3B2E" stroke-width="3"/>
+<text x="453" y="73" text-anchor="middle" font-weight="bold">A3</text>
+<text x="20" y="110" font-weight="bold">HLA-B</text>
+<rect x="105" y="90" width="60" height="28" fill="#dbe5ec" stroke="#2b2724" stroke-width="1"/>
+<text x="135" y="109" text-anchor="middle">B8</text>
+<rect x="355" y="90" width="60" height="28" fill="#ecdcd8" stroke="#8C3B2E" stroke-width="3"/>
+<text x="385" y="109" text-anchor="middle" font-weight="bold">B7</text>
+<rect x="173" y="90" width="60" height="28" fill="#dbe5ec" stroke="#2b2724" stroke-width="1"/>
+<text x="203" y="109" text-anchor="middle">B44</text>
+<rect x="423" y="90" width="60" height="28" fill="#dbe5ec" stroke="#2b2724" stroke-width="1"/>
+<text x="453" y="109" text-anchor="middle">B8</text>
+<text x="20" y="146" font-weight="bold">HLA-DR</text>
+<rect x="105" y="126" width="60" height="28" fill="#dbe5ec" stroke="#2b2724" stroke-width="1"/>
+<text x="135" y="145" text-anchor="middle">DR4</text>
+<rect x="355" y="126" width="60" height="28" fill="#dbe5ec" stroke="#2b2724" stroke-width="1"/>
+<text x="385" y="145" text-anchor="middle">DR4</text>
+<rect x="173" y="126" width="60" height="28" fill="#dbe5ec" stroke="#2b2724" stroke-width="1"/>
+<text x="203" y="145" text-anchor="middle">DR17</text>
+<rect x="423" y="126" width="60" height="28" fill="#ecdcd8" stroke="#8C3B2E" stroke-width="3"/>
+<text x="453" y="145" text-anchor="middle" font-weight="bold">DR15</text>
+<text x="510" y="73">Thick red frame: donor</text>
+<text x="510" y="89">antigen that the</text>
+<text x="510" y="105">recipient lacks.</text>
+<text x="510" y="137" font-weight="bold">Mismatches: 3 of 6</text>
+<text x="20" y="194" font-weight="bold">Cytotoxic crossmatch</text>
+<rect x="20" y="206" width="280" height="98" fill="#ecdcd8" stroke="#2b2724" stroke-width="1"/>
+<circle cx="68" cy="254" r="24" fill="#f3ead9" stroke="#2b2724" stroke-width="2" stroke-dasharray="6 5"/>
+<circle cx="68" cy="254" r="11" fill="#B07A2A"/>
+<path d="M23 254H32l9 -8M32 254l9 8" stroke="#8C3B2E" stroke-width="3" fill="none"/>
+<path d="M113 254H104l-9 -8M104 254l-9 8" stroke="#8C3B2E" stroke-width="3" fill="none"/>
+<text x="126" y="231" font-weight="bold">Positive</text>
+<text x="126" y="250">Antibody of the recipient</text>
+<text x="126" y="269">binds; complement makes</text>
+<text x="126" y="288">holes in the donor cell.</text>
+<rect x="20" y="312" width="280" height="98" fill="#e6ecdd" stroke="#2b2724" stroke-width="1"/>
+<circle cx="68" cy="360" r="24" fill="#f3ead9" stroke="#2b2724" stroke-width="2"/>
+<circle cx="68" cy="360" r="11" fill="#B07A2A"/>
+<text x="126" y="337" font-weight="bold">Negative</text>
+<text x="126" y="356">No antibody strong enough</text>
+<text x="126" y="375">to use complement;</text>
+<text x="126" y="394">the donor cell stays whole.</text>
+<text x="340" y="194" font-weight="bold">Chance of at least one donor without DSA</text>
+<path d="M380 220V380H660" fill="none" stroke="#2b2724"/>
+<path d="M376 380H380" stroke="#2b2724"/>
+<text x="372" y="384" text-anchor="end">0 %</text>
+<path d="M376 300H380" stroke="#2b2724"/>
+<text x="372" y="304" text-anchor="end">50 %</text>
+<path d="M376 220H380" stroke="#2b2724"/>
+<text x="372" y="224" text-anchor="end">100 %</text>
+<path d="M380 380v4" stroke="#2b2724"/>
+<text x="380" y="398" text-anchor="middle">0</text>
+<path d="M520 380v4" stroke="#2b2724"/>
+<text x="520" y="398" text-anchor="middle">50</text>
+<path d="M660 380v4" stroke="#2b2724"/>
+<text x="660" y="398" text-anchor="middle">100</text>
+<text x="520" y="414" text-anchor="middle">donors offered</text>
+<polyline points="380,380 383,300 386,260 388,240 391,230 394,225 397,222 400,221 402,221 405,220 408,220 422,220 436,220 450,220 464,220 478,220 492,220 506,220 520,220 534,220 548,220 562,220 576,220 590,220 604,220 618,220 632,220 646,220 660,220" fill="none" stroke="#5B7F3A" stroke-width="2.5" stroke-dasharray="2 4"/>
+<text x="392" y="212" fill="#5B7F3A" font-weight="bold">cPRA 50 %</text>
+<polyline points="380,380 383,372 386,364 388,357 391,350 394,344 397,338 400,332 402,326 405,321 408,316 422,294 436,277 450,264 464,254 478,247 492,241 506,236 520,232 534,230 548,227 562,226 576,224 590,223 604,223 618,222 632,222 646,221 660,221" fill="none" stroke="#2F5D7C" stroke-width="2.5"/>
+<text x="476" y="258" fill="#2F5D7C" font-weight="bold">cPRA 95 %</text>
+<polyline points="380,380 383,378 386,377 388,375 391,374 394,372 397,371 400,369 402,368 405,366 408,365 422,358 436,351 450,344 464,338 478,333 492,327 506,322 520,317 534,312 548,308 562,303 576,299 590,295 604,292 618,288 632,285 646,282 660,279" fill="none" stroke="#8C3B2E" stroke-width="2.5" stroke-dasharray="8 5"/>
+<text x="540" y="330" fill="#8C3B2E" font-weight="bold">cPRA 99 %</text>
+</svg>

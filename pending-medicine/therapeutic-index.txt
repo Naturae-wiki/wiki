@@ -1,5 +1,6 @@
-Sources opened: Wikipedia "Therapeutic index" (CC BY-SA); Tamargo 2015 full text (CC BY): definitions, twofold criterion, flecainide 381 / 710 / 750 / 1500 ng/mL, CAST 2.3-fold; Gozzo 2022 full text (CC BY): bioequivalence limits and narrow-index examples.
-Tamargo gives slightly different accepted ranges for flecainide in different places (200-700, 200-1000, 381-710 ng/mL); the page uses the one study whose probabilities are stated and says that values vary. The original trials were not opened.
-Derived here: CSF = TI exp(-2.326(sigma_e + sigma_t)) for log-normal thresholds, window crossing time t1/2 log2 w. Two invented drugs (ED50 10, TD50 100, sigma 0.3 and 0.7), recomputed by script, also in the figure.
-CSF is written with TD1/ED99; Wikipedia gives LD1/ED99 for animals.
-Assumed, not verified: log-normal thresholds (standard assumption of probit analysis); allergic reactions escaping a dose-based index is a general textbook statement, worded cautiously.
+Independent check (second agent). Searched in full text (CC BY 4.0 confirmed): Tamargo 2015 (twofold criterion, flecainide 381 / 710 / 750 / 1500 ng/mL, CAST 2.3-fold after 10 months at non-toxic levels), Gozzo 2022 (80.00-125.00 and 90.00-111.11 % for EMA, FDA and Japan). Wikipedia "Therapeutic index" read through a fetch summary.
+Corrected: "a value above 10 is generally regarded as good" removed, found in no source.
+Recomputed: ED99 20.1 / 51.0, TD1 49.8 / 19.6, CSF 2.48 / 0.39, harmed at ED99 4e-8 and 17 %, break-even sigma 0.49, ratios 1.9 and 3.9, window times. Figure viewed.
+Tamargo gives other flecainide ranges elsewhere (e.g. 200-400 ng/mL as a minimum); the page says values vary. The trial behind the figures (Salerno) was not opened.
+CSF is written with TD1/ED99; Wikipedia gives LD1/ED99. The FDA method for narrow-index drugs is more complex than one fixed interval.
+Two drugs are invented. Assumed: log-normal thresholds. Not verified in an opened source: allergic reactions escaping a dose-based index (worded cautiously).
