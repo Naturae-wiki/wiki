@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" width="720" height="520" font-family="DejaVu Sans, Verdana, sans-serif" font-size="11" fill="#2b2724" stroke-linejoin="round" stroke-linecap="round">
+<defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#2b2724"/></marker></defs>
+<path d="M360 16V504M16 262H704" fill="none" stroke="#2b2724" stroke-width="0.6" stroke-dasharray="4 4"/>
+<text x="18" y="26" font-size="13"><tspan font-weight="bold">A  Swallowed cysts:</tspan> <tspan font-style="italic">Giardia</tspan></text>
+<rect x="18" y="44" width="130" height="180" rx="10" fill="#B07A2A" fill-opacity="0.07" stroke="#B07A2A" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="83" y="61" text-anchor="middle" font-weight="bold" fill="#B07A2A">water, food, hands</text>
+<rect x="214" y="44" width="130" height="180" rx="10" fill="#2F5D7C" fill-opacity="0.07" stroke="#2F5D7C" stroke-width="1.6"/>
+<text x="279" y="61" text-anchor="middle" font-weight="bold" fill="#2F5D7C">human gut</text>
+<circle cx="83" cy="118" r="13" fill="#fff" stroke="#B07A2A" stroke-width="4"/>
+<path d="M79 114h0M87 114h0M79 122h0M87 122h0" fill="none" stroke="#8C3B2E" stroke-width="4"/>
+<text x="83" y="156" text-anchor="middle">cyst: thick wall,</text>
+<text x="83" y="171" text-anchor="middle">does not feed,</text>
+<text x="83" y="186" text-anchor="middle">survives outside</text>
+<g transform="rotate(0 279 100)">
+<path d="M275 114q-4 7 0 12t0 9M279 114q-4 7 0 12t0 9M283 114q-4 7 0 12t0 9" fill="none" stroke="#2b2724" stroke-width="1.4"/>
+<path d="M279 84q13 6 9 20q-3 10 -9 13q-6 -3 -9 -13q-4 -14 9 -20z" fill="#fff" stroke="#2F5D7C" stroke-width="2.2"/>
+<path d="M275 96h0M283 96h0" fill="none" stroke="#8C3B2E" stroke-width="5"/>
+</g>
+<text x="279" y="156" text-anchor="middle">trophozoite: feeds,</text>
+<text x="279" y="171" text-anchor="middle">attaches to the wall</text>
+<text x="279" y="186" text-anchor="middle">and divides in two</text>
+<path d="M150 92H212" fill="none" stroke="#2b2724" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="181" y="84" text-anchor="middle">swallowed</text>
+<path d="M212 206H150" fill="none" stroke="#2b2724" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="181" y="198" text-anchor="middle">in faeces</text>
+<text x="376" y="26" font-size="13"><tspan font-weight="bold">B  Direct contact:</tspan> <tspan font-style="italic">Trichomonas vaginalis</tspan></text>
+<rect x="376" y="44" width="130" height="180" rx="10" fill="#2F5D7C" fill-opacity="0.07" stroke="#2F5D7C" stroke-width="1.6"/>
+<text x="441" y="61" text-anchor="middle" font-weight="bold" fill="#2F5D7C">human</text>
+<rect x="572" y="44" width="130" height="180" rx="10" fill="#2F5D7C" fill-opacity="0.07" stroke="#2F5D7C" stroke-width="1.6"/>
+<text x="637" y="61" text-anchor="middle" font-weight="bold" fill="#2F5D7C">human</text>
+<g transform="rotate(180 441 114)">
+<path d="M437 128q-4 7 0 12t0 9M441 128q-4 7 0 12t0 9M445 128q-4 7 0 12t0 9M449 128q-4 7 0 12t0 9" fill="none" stroke="#2b2724" stroke-width="1.4"/>
+<path d="M441 98q13 6 9 20q-3 10 -9 13q-6 -3 -9 -13q-4 -14 9 -20z" fill="#fff" stroke="#2F5D7C" stroke-width="2.2"/>
+<path d="M441 110h0" fill="none" stroke="#8C3B2E" stroke-width="5"/>
+</g>
+<text x="441" y="160" text-anchor="middle">trophozoite in the</text>
+<text x="441" y="175" text-anchor="middle">genital tract</text>
+<g transform="rotate(180 637 114)">
+<path d="M633 128q-4 7 0 12t0 9M637 128q-4 7 0 12t0 9M641 128q-4 7 0 12t0 9M645 128q-4 7 0 12t0 9" fill="none" stroke="#2b2724" stroke-width="1.4"/>
+<path d="M637 98q13 6 9 20q-3 10 -9 13q-6 -3 -9 -13q-4 -14 9 -20z" fill="#fff" stroke="#2F5D7C" stroke-width="2.2"/>
+<path d="M637 110h0" fill="none" stroke="#8C3B2E" stroke-width="5"/>
+</g>
+<text x="637" y="160" text-anchor="middle">trophozoite in the</text>
+<text x="637" y="175" text-anchor="middle">genital tract</text>
+<path d="M508 108H570" fill="none" stroke="#2b2724" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="539" y="100" text-anchor="middle">sexual</text>
+<text x="539" y="124" text-anchor="middle">contact</text>
+<text x="18" y="286" font-size="13"><tspan font-weight="bold">C  Insect vector:</tspan> <tspan font-style="italic">Trypanosoma cruzi</tspan></text>
+<rect x="18" y="304" width="130" height="190" rx="10" fill="#5B7F3A" fill-opacity="0.07" stroke="#5B7F3A" stroke-width="1.6"/>
+<text x="83" y="321" text-anchor="middle" font-weight="bold" fill="#5B7F3A">blood-sucking bug</text>
+<rect x="214" y="304" width="130" height="190" rx="10" fill="#2F5D7C" fill-opacity="0.07" stroke="#2F5D7C" stroke-width="1.6"/>
+<text x="279" y="321" text-anchor="middle" font-weight="bold" fill="#2F5D7C">human</text>
+<path d="M62 350q8 -12 16 -4t16 -4q6 -4 10 2" fill="none" stroke="#2F5D7C" stroke-width="3.4"/>
+<path d="M78 346h0" fill="none" stroke="#8C3B2E" stroke-width="6"/>
+<text x="83" y="370" text-anchor="middle">divides in the midgut</text>
+<path d="M83 378V408" fill="none" stroke="#2b2724" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M62 430q8 -12 16 -4t16 -4q6 -4 10 2" fill="none" stroke="#2F5D7C" stroke-width="3.4"/>
+<path d="M78 426h0" fill="none" stroke="#8C3B2E" stroke-width="6"/>
+<text x="83" y="450" text-anchor="middle">infective form</text>
+<text x="83" y="465" text-anchor="middle">in the hindgut</text>
+<rect x="246" y="334" width="66" height="44" rx="8" fill="#fff" stroke="#2b2724" stroke-width="1.6"/>
+<circle cx="260" cy="348" r="5" fill="#fff" stroke="#2F5D7C" stroke-width="2.2"/><circle cx="278" cy="346" r="5" fill="#fff" stroke="#2F5D7C" stroke-width="2.2"/><circle cx="297" cy="350" r="5" fill="#fff" stroke="#2F5D7C" stroke-width="2.2"/><circle cx="268" cy="365" r="5" fill="#fff" stroke="#2F5D7C" stroke-width="2.2"/><circle cx="290" cy="366" r="5" fill="#fff" stroke="#2F5D7C" stroke-width="2.2"/>
+<text x="279" y="394" text-anchor="middle">round forms divide</text>
+<text x="279" y="409" text-anchor="middle">inside cells</text>
+<path d="M279 415V432" fill="none" stroke="#2b2724" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M258 452q8 -12 16 -4t16 -4q6 -4 10 2" fill="none" stroke="#2F5D7C" stroke-width="3.4"/>
+<path d="M274 448h0" fill="none" stroke="#8C3B2E" stroke-width="6"/>
+<text x="279" y="474" text-anchor="middle">free in the blood</text>
+<path d="M150 422L212 372" fill="none" stroke="#2b2724" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="181" y="340" text-anchor="middle">bug faeces</text>
+<text x="181" y="354" text-anchor="middle">enter skin</text>
+<path d="M212 474H150" fill="none" stroke="#2b2724" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="181" y="488" text-anchor="middle">bite</text>
+<text x="376" y="286" font-size="13"><tspan font-weight="bold">D  Eating a host:</tspan> <tspan font-style="italic">Toxoplasma gondii</tspan></text>
+<rect x="376" y="304" width="130" height="190" rx="10" fill="#5B7F3A" fill-opacity="0.07" stroke="#5B7F3A" stroke-width="1.6"/>
+<text x="441" y="321" text-anchor="middle" font-weight="bold" fill="#5B7F3A">cat</text>
+<rect x="572" y="304" width="130" height="190" rx="10" fill="#2F5D7C" fill-opacity="0.07" stroke="#2F5D7C" stroke-width="1.6"/>
+<text x="637" y="321" text-anchor="middle" font-weight="bold" fill="#2F5D7C">human or prey</text>
+<text x="441" y="346" text-anchor="middle">sexual stage in</text>
+<text x="441" y="361" text-anchor="middle">the intestine</text>
+<path d="M441 368V390" fill="none" stroke="#2b2724" stroke-width="1.6" marker-end="url(#a)"/>
+<circle cx="441" cy="412" r="13" fill="#fff" stroke="#B07A2A" stroke-width="4"/>
+<text x="441" y="444" text-anchor="middle">oocyst, leaves in</text>
+<text x="441" y="459" text-anchor="middle">faeces and matures</text>
+<path d="M617 350q8 -10 18 -2M637 362q8 -10 18 -2M620 366q8 -8 14 0" fill="none" stroke="#2F5D7C" stroke-width="4"/>
+<text x="637" y="386" text-anchor="middle">fast division,</text>
+<text x="637" y="401" text-anchor="middle">then</text>
+<ellipse cx="637" cy="430" rx="30" ry="17" fill="#fff" stroke="#B07A2A" stroke-width="3"/>
+<path d="M617 432l6 -5M628 427l6 -5M628 440l6 -5M640 432l6 -5M641 443l6 -5M651 432l6 -5" fill="none" stroke="#2F5D7C" stroke-width="3"/>
+<text x="637" y="464" text-anchor="middle">slow division in</text>
+<text x="637" y="479" text-anchor="middle">tissue cysts</text>
+<path d="M508 408L570 366" fill="none" stroke="#2b2724" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="536" y="352" text-anchor="middle">swallowed</text>
+<path d="M570 446H508" fill="none" stroke="#2b2724" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="539" y="464" text-anchor="middle">cat eats</text>
+<text x="539" y="478" text-anchor="middle">prey</text>
+</svg>

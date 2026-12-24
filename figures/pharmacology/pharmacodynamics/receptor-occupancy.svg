@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 474" width="680" height="474" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724" stroke-linejoin="round">
+<text x="12" y="20" font-weight="bold" font-size="13">Occupied receptors (%), linear axis</text>
+<path d="M46 42V200" fill="none" stroke="#2b2724" stroke-width="1.2"/>
+<path d="M42 200H46" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="39" y="204" text-anchor="end" font-size="11">0</text>
+<path d="M42 162H46" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="39" y="166" text-anchor="end" font-size="11">25</text>
+<path d="M42 125H46" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="39" y="129" text-anchor="end" font-size="11">50</text>
+<path d="M42 88H46" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="39" y="92" text-anchor="end" font-size="11">75</text>
+<path d="M42 50H46" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="39" y="54" text-anchor="end" font-size="11">100</text>
+<path d="M46 200H316" fill="none" stroke="#2b2724" stroke-width="1.2"/>
+<path d="M46 200V204" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="46" y="217" text-anchor="middle" font-size="11">0</text>
+<path d="M72 200V204" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="72" y="217" text-anchor="middle" font-size="11">1</text>
+<path d="M98 200V204" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="98" y="217" text-anchor="middle" font-size="11">2</text>
+<path d="M150 200V204" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="150" y="217" text-anchor="middle" font-size="11">4</text>
+<path d="M202 200V204" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="202" y="217" text-anchor="middle" font-size="11">6</text>
+<path d="M254 200V204" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="254" y="217" text-anchor="middle" font-size="11">8</text>
+<path d="M306 200V204" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="306" y="217" text-anchor="middle" font-size="11">10</text>
+<text x="176" y="234" text-anchor="middle">[L] / Kd</text>
+<path d="M46 200L51 175L56 157L62 144L67 133L72 125L82 112L93 104L108 94L124 88L150 80L176 75L202 71L254 67L306 64" fill="none" stroke="#2F5D7C" stroke-width="2.2"/>
+<path d="M46 125H72V200" fill="none" stroke="#8C3B2E" stroke-width="1.3" stroke-dasharray="4 3"/>
+<circle cx="72" cy="125" r="4" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1"/>
+<text x="82" y="134" fill="#8C3B2E">half at [L] = Kd</text>
+<text x="314" y="96" text-anchor="end" fill="#2F5D7C">ten times Kd: 91 %</text>
+<text x="362" y="20" font-weight="bold" font-size="13">The same curve, logarithmic axis</text>
+<path d="M396 42V200" fill="none" stroke="#2b2724" stroke-width="1.2"/>
+<path d="M392 200H396" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="389" y="204" text-anchor="end" font-size="11">0</text>
+<path d="M392 162H396" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="389" y="166" text-anchor="end" font-size="11">25</text>
+<path d="M392 125H396" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="389" y="129" text-anchor="end" font-size="11">50</text>
+<path d="M392 88H396" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="389" y="92" text-anchor="end" font-size="11">75</text>
+<path d="M392 50H396" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="389" y="54" text-anchor="end" font-size="11">100</text>
+<path d="M396 200H666" fill="none" stroke="#2b2724" stroke-width="1.2"/>
+<path d="M396 200V204" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="396" y="217" text-anchor="middle" font-size="11">0.001</text>
+<path d="M441 200V204" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="441" y="217" text-anchor="middle" font-size="11">0.01</text>
+<path d="M486 200V204" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="486" y="217" text-anchor="middle" font-size="11">0.1</text>
+<path d="M531 200V204" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="531" y="217" text-anchor="middle" font-size="11">1</text>
+<path d="M576 200V204" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="576" y="217" text-anchor="middle" font-size="11">10</text>
+<path d="M621 200V204" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="621" y="217" text-anchor="middle" font-size="11">100</text>
+<path d="M666 200V204" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="666" y="217" text-anchor="middle" font-size="11">1000</text>
+<text x="531" y="234" text-anchor="middle">[L] / Kd</text>
+<rect x="488" y="42" width="86" height="157" rx="0" fill="#f1efec" stroke="none" stroke-width="0"/>
+<path d="M396 200L405 200L414 200L423 199L432 199L441 199L450 198L459 196L468 194L477 191L486 186L495 179L504 170L513 157L522 142L531 125L540 108L549 93L558 80L567 71L576 64L585 59L594 56L603 54L612 52L621 51L630 51L639 51L648 50L657 50L666 50" fill="none" stroke="#2F5D7C" stroke-width="2.2"/>
+<circle cx="531" cy="125" r="4" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1"/>
+<text x="582" y="120">10 % to 90 %:</text>
+<text x="582" y="135">81-fold</text>
+<text x="12" y="266" font-weight="bold" font-size="13">Same affinity, different speed: 10 nmol/L present for 3 hours, then removed</text>
+<rect x="46" y="292" width="180" height="137" rx="0" fill="#f1efec" stroke="none" stroke-width="0"/>
+<path d="M46 292V430" fill="none" stroke="#2b2724" stroke-width="1.2"/>
+<path d="M42 430H46" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="39" y="434" text-anchor="end" font-size="11">0</text>
+<path d="M42 398H46" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="39" y="402" text-anchor="end" font-size="11">25</text>
+<path d="M42 365H46" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="39" y="369" text-anchor="end" font-size="11">50</text>
+<path d="M42 332H46" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="39" y="336" text-anchor="end" font-size="11">75</text>
+<path d="M42 300H46" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="39" y="304" text-anchor="end" font-size="11">100</text>
+<path d="M46 430H476" fill="none" stroke="#2b2724" stroke-width="1.2"/>
+<path d="M46 430V434" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="46" y="447" text-anchor="middle" font-size="11">0</text>
+<path d="M106 430V434" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="106" y="447" text-anchor="middle" font-size="11">1</text>
+<path d="M166 430V434" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="166" y="447" text-anchor="middle" font-size="11">2</text>
+<path d="M226 430V434" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="226" y="447" text-anchor="middle" font-size="11">3</text>
+<path d="M286 430V434" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="286" y="447" text-anchor="middle" font-size="11">4</text>
+<path d="M346 430V434" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="346" y="447" text-anchor="middle" font-size="11">5</text>
+<path d="M406 430V434" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="406" y="447" text-anchor="middle" font-size="11">6</text>
+<path d="M466 430V434" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="466" y="447" text-anchor="middle" font-size="11">7</text>
+<text x="256" y="464" text-anchor="middle">time (h)</text>
+<text x="136" y="306" text-anchor="middle">drug present</text>
+<text x="232" y="306">drug removed</text>
+<path d="M46 430L47 396L48 378L50 364L53 360L58 359L66 359L86 359L106 359L126 359L146 359L166 359L186 359L206 359L226 359L227 377L228 391L230 409L233 421L238 428L246 430L266 430L286 430L306 430L326 430L346 430L366 430L386 430L406 430L426 430L446 430L466 430" fill="none" stroke="#8C3B2E" stroke-width="2.2" stroke-dasharray="6 3"/>
+<path d="M46 430L47 428L48 427L50 424L53 420L58 413L66 404L86 387L106 375L126 368L146 363L166 359L186 357L206 355L226 354L227 355L228 355L230 357L233 358L238 361L246 365L266 375L286 383L306 390L326 396L346 401L366 405L386 409L406 412L426 415L446 417L466 419" fill="none" stroke="#2F5D7C" stroke-width="2.2"/>
+<text x="490" y="316" fill="#2F5D7C" font-weight="bold">levocetirizine</text>
+<text x="490" y="332">falls by half in 87 min</text>
+<text x="490" y="362" fill="#8C3B2E" font-weight="bold">triprolidine</text>
+<text x="490" y="378">falls by half in 2.3 min</text>
+<path d="M448 312H482" fill="none" stroke="#2F5D7C" stroke-width="2.2"/>
+<path d="M448 358H482" fill="none" stroke="#8C3B2E" stroke-width="2.2" stroke-dasharray="6 3"/>
+</svg>

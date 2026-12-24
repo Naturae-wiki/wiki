@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 494" width="680" height="494" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724">
+<defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#2b2724"/></marker><marker id="r" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#8C3B2E"/></marker><marker id="b" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#2F5D7C"/></marker><marker id="g" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#5B7F3A"/></marker></defs>
+<rect width="680" height="494" fill="#fff"/>
+<text x="20" y="22" text-anchor="start" fill="#2b2724" font-weight="bold">Two opposite responses around the same level</text>
+<rect x="20" y="36" width="140" height="48" rx="7" fill="#fff" stroke="#2F5D7C" stroke-width="2"/>
+<text x="90" y="56" text-anchor="middle" fill="#2b2724" font-weight="bold">Glucose rises</text>
+<text x="90" y="72" text-anchor="middle" fill="#2b2724" >after a meal</text>
+<path d="M162 60 h20" fill="none" stroke="#2F5D7C" stroke-width="2" marker-end="url(#b)" />
+<rect x="186" y="36" width="140" height="48" rx="7" fill="#fff" stroke="#2F5D7C" stroke-width="2"/>
+<text x="256" y="56" text-anchor="middle" fill="#2b2724" font-weight="bold">Beta cells</text>
+<text x="256" y="72" text-anchor="middle" fill="#2b2724" >more insulin</text>
+<path d="M328 60 h20" fill="none" stroke="#2F5D7C" stroke-width="2" marker-end="url(#b)" />
+<rect x="352" y="36" width="140" height="48" rx="7" fill="#fff" stroke="#2F5D7C" stroke-width="2"/>
+<text x="422" y="56" text-anchor="middle" fill="#2b2724" font-weight="bold">Liver, muscle, fat</text>
+<text x="422" y="72" text-anchor="middle" fill="#2b2724" >store glucose</text>
+<path d="M494 60 h20" fill="none" stroke="#2F5D7C" stroke-width="2" marker-end="url(#b)" />
+<rect x="518" y="36" width="140" height="48" rx="7" fill="#fff" stroke="#2F5D7C" stroke-width="2"/>
+<text x="588" y="56" text-anchor="middle" fill="#2b2724" font-weight="bold">Glucose</text>
+<text x="588" y="72" text-anchor="middle" fill="#2b2724" >comes down</text>
+<rect x="20" y="100" width="140" height="48" rx="7" fill="#fff" stroke="#8C3B2E" stroke-width="2"/>
+<text x="90" y="120" text-anchor="middle" fill="#2b2724" font-weight="bold">Glucose falls</text>
+<text x="90" y="136" text-anchor="middle" fill="#2b2724" >between meals</text>
+<path d="M162 124 h20" fill="none" stroke="#8C3B2E" stroke-width="2" marker-end="url(#r)" />
+<rect x="186" y="100" width="140" height="48" rx="7" fill="#fff" stroke="#8C3B2E" stroke-width="2"/>
+<text x="256" y="120" text-anchor="middle" fill="#2b2724" font-weight="bold">Alpha cells</text>
+<text x="256" y="136" text-anchor="middle" fill="#2b2724" >more glucagon</text>
+<path d="M328 124 h20" fill="none" stroke="#8C3B2E" stroke-width="2" marker-end="url(#r)" />
+<rect x="352" y="100" width="140" height="48" rx="7" fill="#fff" stroke="#8C3B2E" stroke-width="2"/>
+<text x="422" y="120" text-anchor="middle" fill="#2b2724" font-weight="bold">Liver</text>
+<text x="422" y="136" text-anchor="middle" fill="#2b2724" >releases glucose</text>
+<path d="M494 124 h20" fill="none" stroke="#8C3B2E" stroke-width="2" marker-end="url(#r)" />
+<rect x="518" y="100" width="140" height="48" rx="7" fill="#fff" stroke="#8C3B2E" stroke-width="2"/>
+<text x="588" y="120" text-anchor="middle" fill="#2b2724" font-weight="bold">Glucose</text>
+<text x="588" y="136" text-anchor="middle" fill="#2b2724" >is held up</text>
+<text x="20" y="190" text-anchor="start" fill="#2b2724" font-weight="bold">A 50 g glucose meal in a simple model</text>
+<rect x="70" y="362" width="450" height="26" fill="#5B7F3A" opacity="0.18"/>
+<path d="M70 450 H540" fill="none" stroke="#2b2724" stroke-width="1.5" marker-end="url(#a)" />
+<path d="M70 450 V206" fill="none" stroke="#2b2724" stroke-width="1.5" marker-end="url(#a)" />
+<text x="80" y="212" text-anchor="start" fill="#2b2724" font-size="11">mmol/L in blood</text>
+<path d="M65 450 h5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="60" y="454" text-anchor="end" fill="#2b2724" >0</text>
+<path d="M65 370 h5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="60" y="374" text-anchor="end" fill="#2b2724" >5</text>
+<path d="M65 290 h5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="60" y="294" text-anchor="end" fill="#2b2724" >10</text>
+<path d="M65 210 h5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="60" y="214" text-anchor="end" fill="#2b2724" >15</text>
+<path d="M70 450 v5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="70" y="468" text-anchor="middle" fill="#2b2724" >0</text>
+<path d="M160 450 v5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="160" y="468" text-anchor="middle" fill="#2b2724" >60</text>
+<path d="M250 450 v5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="250" y="468" text-anchor="middle" fill="#2b2724" >120</text>
+<path d="M340 450 v5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="340" y="468" text-anchor="middle" fill="#2b2724" >180</text>
+<path d="M430 450 v5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="430" y="468" text-anchor="middle" fill="#2b2724" >240</text>
+<path d="M520 450 v5" fill="none" stroke="#2b2724" stroke-width="1.5" />
+<text x="520" y="468" text-anchor="middle" fill="#2b2724" >300</text>
+<text x="520" y="486" text-anchor="end" fill="#2b2724" >minutes after the start of the meal</text>
+<path d="M70 370 L78 365 L85 352 L92 335 L100 318 L108 301 L115 285 L122 272 L130 261 L138 253 L145 247 L152 243 L160 241 L168 241 L175 242 L182 245 L190 248 L198 252 L205 257 L212 262 L220 268 L228 273 L235 279 L242 285 L250 290 L258 296 L265 301 L272 306 L280 311 L288 315 L295 319 L302 323 L310 327 L318 331 L325 334 L332 337 L340 340 L348 342 L355 345 L362 347 L370 349 L378 351 L385 352 L392 354 L400 355 L408 357 L415 358 L422 359 L430 360 L438 361 L445 362 L452 363 L460 363 L468 364 L475 364 L482 365 L490 365 L498 366 L505 366 L512 367 L520 367" fill="none" stroke="#8C3B2E" stroke-width="2.5" stroke-dasharray="7 4"/>
+<path d="M70 370 L78 365 L85 353 L92 340 L100 330 L108 325 L115 326 L122 331 L130 337 L138 344 L145 349 L152 354 L160 357 L168 359 L175 361 L182 362 L190 363 L198 364 L205 365 L212 366 L220 366 L228 367 L235 367 L242 368 L250 368 L258 368 L265 369 L272 369 L280 369 L288 369 L295 369 L302 370 L310 370 L318 370 L325 370 L332 370 L340 370 L348 370 L355 370 L362 370 L370 370 L378 370 L385 370 L392 370 L400 370 L408 370 L415 370 L422 370 L430 370 L438 370 L445 370 L452 370 L460 370 L468 370 L475 370 L482 370 L490 370 L498 370 L505 370 L512 370 L520 370" fill="none" stroke="#2F5D7C" stroke-width="2.5" />
+<text x="250" y="262" text-anchor="start" fill="#8C3B2E" >insulin stays at its fasting level</text>
+<text x="150" y="344" text-anchor="start" fill="#2F5D7C" >insulin follows glucose</text>
+<text x="526" y="379" text-anchor="start" fill="#5B7F3A" >fasting range</text>
+</svg>

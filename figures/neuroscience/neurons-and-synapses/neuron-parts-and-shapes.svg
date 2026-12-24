@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 440" width="680" height="440" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12" fill="#2b2724" stroke-linecap="round" stroke-linejoin="round">
+<path d="M152 112L112 76M158 104L146 62M150 128L92 124M152 146L108 178M162 154L150 200" fill="none" stroke="#2F5D7C" stroke-width="6"/>
+<path d="M112 76L78 66M112 76L100 48M146 62L126 40M146 62L160 38M92 124L56 108M92 124L58 140M108 178L72 184M108 178L98 206M150 200L132 220M150 200L166 220" fill="none" stroke="#2F5D7C" stroke-width="3"/>
+<path d="M84 68l2 -7M94 71l2 -7M74 116l3 -7M65 112l3 -7M84 182l-1 7M95 180l1 7" fill="none" stroke="#2F5D7C" stroke-width="2"/>
+<path d="M190 130L212 130" fill="none" stroke="#8C3B2E" stroke-width="9"/>
+<path d="M206 130H560" fill="none" stroke="#8C3B2E" stroke-width="3"/>
+<rect x="250" y="122" width="52" height="16" rx="7" fill="#fff" stroke="#2b2724"/>
+<rect x="312" y="122" width="52" height="16" rx="7" fill="#fff" stroke="#2b2724"/>
+<rect x="374" y="122" width="52" height="16" rx="7" fill="#fff" stroke="#2b2724"/>
+<rect x="436" y="122" width="52" height="16" rx="7" fill="#fff" stroke="#2b2724"/>
+<rect x="498" y="122" width="52" height="16" rx="7" fill="#fff" stroke="#2b2724"/>
+<path d="M256 130H552" fill="none" stroke="#8C3B2E" stroke-width="3" stroke-dasharray="40 22"/>
+<path d="M560 130L596 96M560 130H602M560 130L596 164" fill="none" stroke="#8C3B2E" stroke-width="3"/>
+<circle cx="600" cy="92" r="6" fill="#8C3B2E"/>
+<circle cx="608" cy="130" r="6" fill="#8C3B2E"/>
+<circle cx="600" cy="168" r="6" fill="#8C3B2E"/>
+<circle cx="170" cy="130" r="25" fill="#F0DDBB" stroke="#B07A2A" stroke-width="2"/>
+<circle cx="170" cy="130" r="10" fill="#B07A2A"/>
+<path d="M205 88V118M228 160V138M369 98V128M407 160V140" fill="none" stroke="#2b2724" stroke-width="1"/>
+<path d="M184 176L176 157" fill="none" stroke="#2b2724" stroke-width="1"/>
+<text x="100" y="30" text-anchor="middle" fill="#2F5D7C">dendrites (input)</text>
+<text x="36" y="88" text-anchor="middle" fill="#2F5D7C">spines</text>
+<text x="196" y="190" text-anchor="start" fill="#B07A2A">cell body</text>
+<text x="196" y="82" text-anchor="start">axon hillock</text>
+<text x="214" y="174" text-anchor="start">initial segment</text>
+<text x="369" y="92" text-anchor="middle">node of Ranvier</text>
+<text x="407" y="174" text-anchor="middle">myelin sheath</text>
+<text x="612" y="72" text-anchor="middle" fill="#8C3B2E">axon terminals</text>
+<text x="612" y="58" text-anchor="middle" fill="#8C3B2E">(output)</text>
+<path d="M330 208H520M512 203L520 208L512 213" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<text x="425" y="228" text-anchor="middle" fill="#8C3B2E">usual direction of signals along the axon</text>
+<path d="M20 246H660" fill="none" stroke="#2b2724" stroke-width="0.6"/>
+<path d="M90 318V370M30 370H150" fill="none" stroke="#8C3B2E" stroke-width="3"/>
+<path d="M30 370L18 360M30 370L18 380" fill="none" stroke="#2F5D7C" stroke-width="3"/>
+<circle cx="152" cy="370" r="5" fill="#8C3B2E"/>
+<circle cx="90" cy="310" r="15" fill="#F0DDBB" stroke="#B07A2A" stroke-width="2"/>
+<circle cx="90" cy="310" r="6" fill="#B07A2A"/>
+<path d="M250 330H214M214 330L200 316M214 330L200 344" fill="none" stroke="#2F5D7C" stroke-width="3"/>
+<path d="M250 330H302" fill="none" stroke="#8C3B2E" stroke-width="3"/>
+<circle cx="304" cy="330" r="5" fill="#8C3B2E"/>
+<circle cx="250" cy="330" r="15" fill="#F0DDBB" stroke="#B07A2A" stroke-width="2"/>
+<circle cx="250" cy="330" r="6" fill="#B07A2A"/>
+<path d="M420 330L388 300M420 330L384 334M420 330L392 364M420 330L422 292" fill="none" stroke="#2F5D7C" stroke-width="3"/>
+<path d="M420 330H484" fill="none" stroke="#8C3B2E" stroke-width="3"/>
+<circle cx="486" cy="330" r="5" fill="#8C3B2E"/>
+<circle cx="420" cy="330" r="15" fill="#F0DDBB" stroke="#B07A2A" stroke-width="2"/>
+<circle cx="420" cy="330" r="6" fill="#B07A2A"/>
+<path d="M590 330L556 304M590 330L550 340M590 330L574 368M590 330L626 306M590 330L630 342M590 330L604 368M590 330L592 292" fill="none" stroke="#2b2724" stroke-width="3"/>
+<circle cx="590" cy="330" r="15" fill="#F0DDBB" stroke="#B07A2A" stroke-width="2"/>
+<circle cx="590" cy="330" r="6" fill="#B07A2A"/>
+<text x="90" y="402" text-anchor="middle" font-weight="bold">pseudounipolar</text>
+<text x="90" y="420" text-anchor="middle" font-size="11">one process, then two</text>
+<text x="252" y="402" text-anchor="middle" font-weight="bold">bipolar</text>
+<text x="252" y="420" text-anchor="middle" font-size="11">one axon, one dendrite</text>
+<text x="425" y="402" text-anchor="middle" font-weight="bold">multipolar</text>
+<text x="425" y="420" text-anchor="middle" font-size="11">one axon, many dendrites</text>
+<text x="590" y="402" text-anchor="middle" font-weight="bold">anaxonic</text>
+<text x="590" y="420" text-anchor="middle" font-size="11">no distinct axon</text>
+<text x="20" y="266" text-anchor="start" font-weight="bold">Shapes</text>
+</svg>
