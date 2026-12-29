@@ -120,4 +120,4 @@ Water has historically caused most deaths. In a **storm surge** the wind piles s
 
 ## Connections
 
-The heating comes from the convection described under [thunderstorms](thunderstorms.md); [extratropical cyclones](extratropical-cyclones.md) use another energy source, and a hurricane that moves into the westerlies can turn into one. The sea's response is treated under *storm surges*.
+The heating comes from the convection described under [thunderstorms](thunderstorms.md); [extratropical cyclones](extratropical-cyclones.md) use another energy source, and a hurricane that moves into the westerlies can turn into one. The sea's response is treated under [storm surges](../../oceanography/waves-and-tides/storm-surges.md).

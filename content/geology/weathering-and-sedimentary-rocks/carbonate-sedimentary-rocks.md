@@ -115,4 +115,4 @@ Dolostone is abundant in Precambrian and Paleozoic rocks and scarce among modern
 
 ## Connections
 
-Dissolved calcium comes from [chemical weathering](chemical-weathering.md), and burying it as limestone stores carbon for millions of years. At the surface limestone dissolves into [karst and caves](../geomorphology/karst-and-caves.md). Its hardening is one case of [diagenesis](diagenesis-and-lithification.md). Its shells are used for dating rocks in [biostratigraphy](../stratigraphy-and-dating/biostratigraphy-and-index-fossils.md) and for reading past climates in *marine sediment cores*.
+Dissolved calcium comes from [chemical weathering](chemical-weathering.md), and burying it as limestone stores carbon for millions of years. At the surface limestone dissolves into [karst and caves](../geomorphology/karst-and-caves.md). Its hardening is one case of [diagenesis](diagenesis-and-lithification.md). Its shells are used for dating rocks in [biostratigraphy](../stratigraphy-and-dating/biostratigraphy-and-index-fossils.md) and for reading past climates in [marine sediment cores](../../climate-science/paleoclimate/marine-sediment-cores.md).

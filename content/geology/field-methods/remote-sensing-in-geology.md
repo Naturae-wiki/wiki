@@ -97,4 +97,4 @@ InSAR was first applied to an earthquake at Landers, California, in 1992. The Eu
 - **Expecting InSAR to work everywhere.** Growing plants, ploughing or snow change the scatterers within a pixel, and the phase becomes random. **Persistent scatterer** methods use only points that stay stable, such as buildings and bare rock.
 - **Expecting to see underground.** Most signals come from the surface. An exception is long-wave radar, which can penetrate $1$ to $2\unit{m}$ of very dry sand and has revealed old river courses beneath the Sahara.
 
-The images suggest where to go, and [fieldwork](geological-fieldwork.md) tests what they suggest. The same methods are the main source of geology for *other planets*, where samples are few.
+The images suggest where to go, and [fieldwork](geological-fieldwork.md) tests what they suggest. The same methods are the main source of geology for [other planets](../../planetary-science/surfaces-and-impacts/remote-sensing-of-planetary-surfaces.md), where samples are few.

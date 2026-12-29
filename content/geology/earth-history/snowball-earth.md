@@ -52,7 +52,7 @@ derived in [geomagnetism](../../geophysics/solid-earth/geomagnetism.md). A depos
 
 ## Freezing: the ice-albedo runaway
 
-Ice reflects much more sunlight than sea or land. If cooling lets ice spread, less sunlight is absorbed and the cooling grows: this is the *ice-albedo feedback*. In models, once ice comes within about $25^\circ$ to $30^\circ$ of the equator the runaway completes itself. The geometry helps to see why. The fraction of a sphere lying poleward of latitude $\lambda$ in both hemispheres is $1 - \sin\lambda$, so at $30^\circ$ ice already covers half the planet, and what remains is the sunnier half.
+Ice reflects much more sunlight than sea or land. If cooling lets ice spread, less sunlight is absorbed and the cooling grows: this is the [ice-albedo feedback](../../climate-science/feedbacks-and-sensitivity/ice-albedo-feedback.md). In models, once ice comes within about $25^\circ$ to $30^\circ$ of the equator the runaway completes itself. The geometry helps to see why. The fraction of a sphere lying poleward of latitude $\lambda$ in both hemispheres is $1 - \sin\lambda$, so at $30^\circ$ ice already covers half the planet, and what remains is the sunnier half.
 
 A one-box model shows the logic. The planet absorbs $\frac14S(1-\alpha)$ per square metre and emits $\varepsilon\sigma T^4$, where $S$ is the solar constant, $\alpha$ the albedo, $T$ the mean surface temperature, $\sigma$ the Stefan-Boltzmann constant and $\varepsilon$ an effective emissivity that falls as the greenhouse effect strengthens. [Earth's radiative balance](../../geophysics/climate-and-energy/earths-radiative-balance.md) gives today's values, $S = 1366\unit{W/m^2}$ and $\alpha = 0.30$; with $T = 288\unit{K}$ they imply $\varepsilon = 0.613$. The Cryogenian Sun was about 6% fainter, so take $S = 1284\unit{W/m^2}$. Assume $\alpha = 0.30$ above $5\unit{^\circ C}$ and $\alpha = 0.60$ for a frozen planet below $-10\unit{^\circ C}$, with a straight line between. Then
 
@@ -91,4 +91,4 @@ The cap carbonates are debated too. Some seem too thick for a brief thaw, and re
 
 ## Connections
 
-*Energy balance models* add latitude to the box used here. *The long-term carbon cycle* explains the thermostat that failed and then rescued the planet. The large organisms of the Ediacaran appear after the last thaw, but a causal link remains a hypothesis.
+[Energy balance models](../../climate-science/feedbacks-and-sensitivity/energy-balance-models.md) add latitude to the box used here. [The long-term carbon cycle](../../climate-science/paleoclimate/long-term-carbon-cycle.md) explains the thermostat that failed and then rescued the planet. The large organisms of the Ediacaran appear after the last thaw, but a causal link remains a hypothesis.

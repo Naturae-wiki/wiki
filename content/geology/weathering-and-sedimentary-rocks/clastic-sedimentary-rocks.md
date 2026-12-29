@@ -132,4 +132,4 @@ Colour is a clue to oxygen. Red shale contains hematite, green shale iron in its
 
 ## Connections
 
-How grains are lifted and carried is explained in [erosion and sediment transport](erosion-and-sediment-transport.md), and the patterns they form in [bedforms and sedimentary structures](bedforms-and-sedimentary-structures.md). Putting texture, structures and fossils together gives the [sedimentary environment](sedimentary-environments-and-facies.md). Well-sorted sandstones with open pores are major [petroleum reservoirs](../resources/petroleum-reservoirs-and-traps.md) and *aquifers*.
+How grains are lifted and carried is explained in [erosion and sediment transport](erosion-and-sediment-transport.md), and the patterns they form in [bedforms and sedimentary structures](bedforms-and-sedimentary-structures.md). Putting texture, structures and fossils together gives the [sedimentary environment](sedimentary-environments-and-facies.md). Well-sorted sandstones with open pores are major [petroleum reservoirs](../resources/petroleum-reservoirs-and-traps.md) and [aquifers](../../hydrology/groundwater/aquifers-and-aquitards.md).
