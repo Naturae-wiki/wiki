@@ -1,0 +1,361 @@
+area: stellar-astronomy
+title: Stellar astronomy
+sections:
+- id: stellar-astronomy/spectra-and-classification
+  title: Stellar spectra and classification
+  from: STA.01
+  pages:
+  - id: stellar-astronomy/spectra-and-classification/harvard-spectral-classification
+    title: The Harvard spectral classification
+    summary: The OBAFGKM sequence, its history at Harvard and the temperature and line features that define each spectral type.
+    prerequisites:
+    - astrophysics/observational-foundations/astronomical-spectroscopy
+    - astrophysics/stars/stellar-atmospheres
+  - id: stellar-astronomy/spectra-and-classification/luminosity-classes-and-the-mk-system
+    title: Luminosity classes and the MK system
+    summary: How pressure-sensitive line widths separate dwarfs, giants and supergiants, and the two-dimensional Morgan-Keenan system.
+    prerequisites:
+    - stellar-astronomy/spectra-and-classification/harvard-spectral-classification
+  - id: stellar-astronomy/spectra-and-classification/colour-indices-and-bolometric-corrections
+    title: Colour indices, bolometric corrections and colour-colour diagrams
+    summary: Using colours to estimate temperature, correcting magnitudes to bolometric luminosity, and reddening in colour-colour diagrams.
+    prerequisites:
+    - astrophysics/observational-foundations/magnitudes
+    - astrophysics/interstellar-medium-and-star-formation/interstellar-dust-and-extinction
+  - id: stellar-astronomy/spectra-and-classification/effective-temperature-determination
+    title: Determining stellar effective temperatures
+    summary: 'Methods for measuring the effective temperature of stars: angular diameters with bolometric flux, infrared flux, colours and line ratios.'
+    prerequisites:
+    - stellar-astronomy/spectra-and-classification/colour-indices-and-bolometric-corrections
+  - id: stellar-astronomy/spectra-and-classification/chemically-peculiar-stars
+    title: Chemically peculiar stars
+    summary: Ap, Am, mercury-manganese, carbon, barium and S stars, and the diffusion, magnetic and mass-transfer processes behind their spectra.
+    prerequisites:
+    - stellar-astronomy/spectra-and-classification/luminosity-classes-and-the-mk-system
+  - id: stellar-astronomy/spectra-and-classification/spectral-types-l-t-and-y
+    title: Spectral types L, T and Y
+    summary: The classes added for the coolest stars and brown dwarfs, defined by metal hydrides, dust clouds, methane and water absorption.
+    prerequisites:
+    - stellar-astronomy/spectra-and-classification/harvard-spectral-classification
+- id: stellar-astronomy/binary-stars-and-stellar-parameters
+  title: Binary stars and fundamental parameters
+  from: STA.02
+  pages:
+  - id: stellar-astronomy/binary-stars-and-stellar-parameters/binary-and-multiple-star-systems
+    title: Binary and multiple star systems
+    summary: How common binaries and higher-order multiples are, how they are classified, and their distributions of period and mass ratio.
+    prerequisites:
+    - mechanics/gravitation-and-central-forces/keplers-laws
+  - id: stellar-astronomy/binary-stars-and-stellar-parameters/visual-binaries
+    title: Visual binaries and orbit determination
+    summary: Measuring relative orbits of resolved binaries and deriving the total mass from Kepler's third law and the parallax.
+    prerequisites:
+    - stellar-astronomy/binary-stars-and-stellar-parameters/binary-and-multiple-star-systems
+    - astrophysics/observational-foundations/astronomical-distances
+  - id: stellar-astronomy/binary-stars-and-stellar-parameters/spectroscopic-binaries
+    title: Spectroscopic binaries and the mass function
+    summary: Radial-velocity curves of single- and double-lined binaries, orbital elements and the mass function.
+    prerequisites:
+    - stellar-astronomy/binary-stars-and-stellar-parameters/binary-and-multiple-star-systems
+    - observational-astronomy/photometry-astrometry-and-spectroscopy/measuring-radial-velocities
+  - id: stellar-astronomy/binary-stars-and-stellar-parameters/eclipsing-binaries
+    title: Eclipsing binaries and their light curves
+    summary: How eclipse depths and durations give radii, inclination and surface brightness ratios of the two stars.
+    prerequisites:
+    - stellar-astronomy/binary-stars-and-stellar-parameters/binary-and-multiple-star-systems
+  - id: stellar-astronomy/binary-stars-and-stellar-parameters/measuring-stellar-masses
+    title: Measuring stellar masses
+    summary: Combining visual, spectroscopic and eclipsing binary data, plus astrometric and asteroseismic methods, to obtain stellar masses.
+    prerequisites:
+    - stellar-astronomy/binary-stars-and-stellar-parameters/visual-binaries
+    - stellar-astronomy/binary-stars-and-stellar-parameters/spectroscopic-binaries
+    - stellar-astronomy/binary-stars-and-stellar-parameters/eclipsing-binaries
+  - id: stellar-astronomy/binary-stars-and-stellar-parameters/measuring-stellar-radii
+    title: Measuring stellar radii
+    summary: Interferometric angular diameters, lunar occultations, eclipsing binaries and the Stefan-Boltzmann law as ways to measure stellar radii.
+    prerequisites:
+    - stellar-astronomy/binary-stars-and-stellar-parameters/eclipsing-binaries
+    - stellar-astronomy/spectra-and-classification/effective-temperature-determination
+  - id: stellar-astronomy/binary-stars-and-stellar-parameters/mass-luminosity-relation
+    title: The mass-luminosity relation
+    summary: The observed steep link between the mass and luminosity of main-sequence stars and its explanation from stellar structure.
+    prerequisites:
+    - stellar-astronomy/binary-stars-and-stellar-parameters/measuring-stellar-masses
+    - astrophysics/stars/stellar-structure
+  - id: stellar-astronomy/binary-stars-and-stellar-parameters/asteroseismology
+    title: Asteroseismology
+    summary: Using oscillation frequencies of solar-like and red giant stars to measure masses, radii, ages and internal rotation.
+    prerequisites:
+    - solar-physics/solar-interior/helioseismology
+    - stellar-astronomy/binary-stars-and-stellar-parameters/measuring-stellar-radii
+  - id: stellar-astronomy/binary-stars-and-stellar-parameters/close-binaries-and-roche-lobes
+    title: Close binaries and Roche lobes
+    summary: The Roche potential, detached, semi-detached and contact binaries, and the Algol paradox.
+    prerequisites:
+    - stellar-astronomy/binary-stars-and-stellar-parameters/eclipsing-binaries
+    - mechanics/gravitation-and-central-forces/lagrange-points
+  - id: stellar-astronomy/binary-stars-and-stellar-parameters/mass-transfer-and-binary-evolution
+    title: Mass transfer and binary evolution
+    summary: How Roche-lobe overflow and common-envelope phases change binary orbits and produce stars no single star could become.
+    prerequisites:
+    - stellar-astronomy/binary-stars-and-stellar-parameters/close-binaries-and-roche-lobes
+    - astrophysics/compact-objects/accretion
+  - id: stellar-astronomy/binary-stars-and-stellar-parameters/cataclysmic-variables
+    title: Cataclysmic variables
+    summary: 'Binaries in which a white dwarf accretes from a companion: dwarf novae, polars, accretion discs and outbursts.'
+    prerequisites:
+    - stellar-astronomy/binary-stars-and-stellar-parameters/mass-transfer-and-binary-evolution
+    - astrophysics/compact-objects/white-dwarfs
+  - id: stellar-astronomy/binary-stars-and-stellar-parameters/x-ray-binaries
+    title: X-ray binaries
+    summary: Low- and high-mass X-ray binaries with neutron star or black hole accretors, their spectral states and how compact object masses are measured.
+    prerequisites:
+    - stellar-astronomy/binary-stars-and-stellar-parameters/mass-transfer-and-binary-evolution
+    - astrophysics/compact-objects/neutron-stars
+- id: stellar-astronomy/variable-stars
+  title: Variable stars
+  from: STA.03
+  pages:
+  - id: stellar-astronomy/variable-stars/classification-of-variable-stars
+    title: Classification of variable stars
+    summary: The main families of variables, intrinsic and extrinsic, pulsating, eruptive and eclipsing, and how light curves are used to classify them.
+    prerequisites:
+    - astrophysics/stars/hertzsprung-russell-diagram
+  - id: stellar-astronomy/variable-stars/stellar-pulsation-and-the-kappa-mechanism
+    title: Stellar pulsation and the kappa mechanism
+    summary: Radial pulsation as a standing sound wave, the period-density relation and how ionization zones drive pulsation by valving heat.
+    prerequisites:
+    - stellar-astronomy/variable-stars/classification-of-variable-stars
+    - astrophysics/stars/stellar-structure
+  - id: stellar-astronomy/variable-stars/instability-strip
+    title: The instability strip
+    summary: The narrow region of the HR diagram where stars pulsate, and which classes of variable lie in it.
+    prerequisites:
+    - stellar-astronomy/variable-stars/stellar-pulsation-and-the-kappa-mechanism
+  - id: stellar-astronomy/variable-stars/classical-cepheids
+    title: Classical Cepheids
+    summary: 'Young, luminous pulsating supergiants: their light and velocity curves, periods and evolutionary state.'
+    prerequisites:
+    - stellar-astronomy/variable-stars/instability-strip
+  - id: stellar-astronomy/variable-stars/period-luminosity-relation
+    title: The period-luminosity relation
+    summary: Leavitt's law for Cepheids, its calibration with parallaxes, metallicity effects and its role as a distance indicator.
+    prerequisites:
+    - stellar-astronomy/variable-stars/classical-cepheids
+    - astrophysics/observational-foundations/astronomical-distances
+  - id: stellar-astronomy/variable-stars/rr-lyrae-stars
+    title: RR Lyrae stars
+    summary: Old horizontal-branch pulsators used as distance indicators and tracers of old populations, and the Blazhko effect.
+    prerequisites:
+    - stellar-astronomy/variable-stars/instability-strip
+  - id: stellar-astronomy/variable-stars/mira-and-long-period-variables
+    title: Mira and long-period variables
+    summary: Large-amplitude pulsating red giants on the asymptotic giant branch and their period-luminosity relation in the infrared.
+    prerequisites:
+    - stellar-astronomy/variable-stars/stellar-pulsation-and-the-kappa-mechanism
+  - id: stellar-astronomy/variable-stars/flare-stars-and-eruptive-variables
+    title: Flare stars and eruptive variables
+    summary: M dwarfs that flare violently and other eruptive variables, with the magnetic origin of their outbursts.
+    prerequisites:
+    - stellar-astronomy/variable-stars/classification-of-variable-stars
+    - solar-physics/solar-activity-and-heliosphere/solar-flares
+  - id: stellar-astronomy/variable-stars/luminous-blue-variables
+    title: Luminous blue variables
+    summary: Very massive unstable stars such as Eta Carinae, their giant eruptions and their place near the Humphreys-Davidson limit.
+    prerequisites:
+    - stellar-astronomy/variable-stars/classification-of-variable-stars
+- id: stellar-astronomy/young-stars
+  title: Young stars and substellar objects
+  from: STA.04
+  pages:
+  - id: stellar-astronomy/young-stars/protostars
+    title: Protostars and their evolutionary classes
+    summary: Embedded young stars classified from Class 0 to III by their spectral energy distributions, and the accretion that builds them.
+    prerequisites:
+    - astrophysics/interstellar-medium-and-star-formation/star-formation
+  - id: stellar-astronomy/young-stars/pre-main-sequence-evolution
+    title: Pre-main-sequence evolution and Hayashi tracks
+    summary: How contracting young stars move on the HR diagram along Hayashi and Henyey tracks until hydrogen ignites.
+    prerequisites:
+    - stellar-astronomy/young-stars/protostars
+    - astrophysics/stars/hertzsprung-russell-diagram
+  - id: stellar-astronomy/young-stars/t-tauri-stars
+    title: T Tauri stars
+    summary: Low-mass pre-main-sequence stars, their emission lines, discs, magnetospheric accretion and variability.
+    prerequisites:
+    - stellar-astronomy/young-stars/pre-main-sequence-evolution
+  - id: stellar-astronomy/young-stars/protostellar-jets-and-herbig-haro-objects
+    title: Protostellar jets and Herbig-Haro objects
+    summary: Collimated outflows from young stars, the shocks they produce in surrounding gas and the magnetocentrifugal launching mechanism.
+    prerequisites:
+    - stellar-astronomy/young-stars/t-tauri-stars
+  - id: stellar-astronomy/young-stars/brown-dwarfs
+    title: Brown dwarfs
+    summary: 'Objects too light to sustain hydrogen fusion: the mass limit, degeneracy, cooling, discovery and their atmospheres.'
+    prerequisites:
+    - stellar-astronomy/young-stars/pre-main-sequence-evolution
+    - stellar-astronomy/spectra-and-classification/spectral-types-l-t-and-y
+  - id: stellar-astronomy/young-stars/main-sequence-lifetimes
+    title: The zero-age main sequence and main-sequence lifetimes
+    summary: Where stars start hydrogen burning on the HR diagram and how their main-sequence lifetime scales with mass.
+    prerequisites:
+    - stellar-astronomy/young-stars/pre-main-sequence-evolution
+    - stellar-astronomy/binary-stars-and-stellar-parameters/mass-luminosity-relation
+- id: stellar-astronomy/clusters-and-populations
+  title: Star clusters and stellar populations
+  from: STA.05
+  pages:
+  - id: stellar-astronomy/clusters-and-populations/open-clusters
+    title: Open clusters and stellar associations
+    summary: Young, loosely bound clusters and OB associations in the Galactic disc, their membership and dissolution.
+    prerequisites:
+    - astrophysics/galaxies/milky-way
+  - id: stellar-astronomy/clusters-and-populations/globular-clusters
+    title: Globular clusters
+    summary: Old, dense spherical clusters in the halo and bulge, their structure, dynamics and multiple populations.
+    prerequisites:
+    - astrophysics/galaxies/milky-way
+  - id: stellar-astronomy/clusters-and-populations/cluster-colour-magnitude-diagrams
+    title: Colour-magnitude diagrams of star clusters
+    summary: How the colour-magnitude diagram of a coeval cluster shows the main sequence, turnoff, giant branch and white dwarfs.
+    prerequisites:
+    - stellar-astronomy/clusters-and-populations/open-clusters
+    - stellar-astronomy/spectra-and-classification/colour-indices-and-bolometric-corrections
+  - id: stellar-astronomy/clusters-and-populations/main-sequence-fitting
+    title: Main-sequence fitting and cluster distances
+    summary: Determining cluster distances and reddening by matching their main sequence to a calibrated one.
+    prerequisites:
+    - stellar-astronomy/clusters-and-populations/cluster-colour-magnitude-diagrams
+  - id: stellar-astronomy/clusters-and-populations/isochrones-and-cluster-ages
+    title: Isochrones, turnoff ages and cluster ages
+    summary: Fitting theoretical isochrones to cluster diagrams to find ages, and the age of globular clusters as a cosmological constraint.
+    prerequisites:
+    - stellar-astronomy/clusters-and-populations/main-sequence-fitting
+    - stellar-astronomy/young-stars/main-sequence-lifetimes
+  - id: stellar-astronomy/clusters-and-populations/blue-stragglers
+    title: Blue stragglers
+    summary: Stars above the main-sequence turnoff of clusters and their origin in mass transfer, mergers and collisions.
+    prerequisites:
+    - stellar-astronomy/clusters-and-populations/isochrones-and-cluster-ages
+    - stellar-astronomy/binary-stars-and-stellar-parameters/mass-transfer-and-binary-evolution
+  - id: stellar-astronomy/clusters-and-populations/initial-mass-function
+    title: The initial mass function
+    summary: The distribution of stellar masses at birth, the Salpeter, Kroupa and Chabrier forms and whether it is universal.
+    prerequisites:
+    - stellar-astronomy/clusters-and-populations/open-clusters
+    - astrophysics/interstellar-medium-and-star-formation/star-formation
+  - id: stellar-astronomy/clusters-and-populations/stellar-populations
+    title: Stellar populations
+    summary: Population I, II and III stars, metallicity, kinematics and age as the signatures of different generations of stars.
+    prerequisites:
+    - stellar-astronomy/clusters-and-populations/globular-clusters
+    - stellar-astronomy/clusters-and-populations/isochrones-and-cluster-ages
+- id: stellar-astronomy/evolved-stars
+  title: Evolved stars and stellar deaths
+  from: STA.06
+  pages:
+  - id: stellar-astronomy/evolved-stars/red-giant-branch
+    title: The red giant branch and the helium flash
+    summary: Shell hydrogen burning, envelope expansion, first dredge-up and the degenerate helium flash in low-mass stars.
+    prerequisites:
+    - astrophysics/stars/stellar-evolution
+  - id: stellar-astronomy/evolved-stars/horizontal-branch-and-red-clump
+    title: The horizontal branch and red clump
+    summary: Core helium-burning stars of low mass, why their luminosity is nearly constant and their use as standard candles.
+    prerequisites:
+    - stellar-astronomy/evolved-stars/red-giant-branch
+  - id: stellar-astronomy/evolved-stars/asymptotic-giant-branch-stars
+    title: Asymptotic giant branch stars
+    summary: Double-shell burning, thermal pulses, third dredge-up, s-process nucleosynthesis and carbon star formation.
+    prerequisites:
+    - stellar-astronomy/evolved-stars/horizontal-branch-and-red-clump
+    - nuclear-physics/nuclear-astrophysics/r-and-s-processes
+  - id: stellar-astronomy/evolved-stars/stellar-mass-loss
+    title: Stellar winds and mass loss
+    summary: Dust-driven winds of cool giants, line-driven winds of hot stars and how mass loss changes the course of stellar evolution.
+    prerequisites:
+    - stellar-astronomy/evolved-stars/asymptotic-giant-branch-stars
+  - id: stellar-astronomy/evolved-stars/planetary-nebulae
+    title: Planetary nebulae
+    summary: 'Ejected envelopes ionized by hot central stars: their spectra, shapes, kinematics and the white dwarfs they leave.'
+    prerequisites:
+    - stellar-astronomy/evolved-stars/stellar-mass-loss
+    - astrophysics/interstellar-medium-and-star-formation/hii-regions
+  - id: stellar-astronomy/evolved-stars/red-supergiants
+    title: Red supergiants
+    summary: Evolved massive stars of enormous size such as Betelgeuse, their convection, mass loss and fate as core-collapse supernovae.
+    prerequisites:
+    - stellar-astronomy/evolved-stars/stellar-mass-loss
+  - id: stellar-astronomy/evolved-stars/wolf-rayet-stars
+    title: Wolf-Rayet stars
+    summary: Hot massive stars stripped of hydrogen by winds or binary interaction, with broad emission lines and WN, WC and WO subtypes.
+    prerequisites:
+    - stellar-astronomy/evolved-stars/stellar-mass-loss
+  - id: stellar-astronomy/evolved-stars/classical-novae
+    title: Classical novae
+    summary: Thermonuclear runaways on accreting white dwarfs, their light curves, ejecta and recurrence.
+    prerequisites:
+    - stellar-astronomy/binary-stars-and-stellar-parameters/cataclysmic-variables
+  - id: stellar-astronomy/evolved-stars/supernova-classification
+    title: Supernova classification
+    summary: The spectroscopic types Ia, Ib, Ic and II and their subclasses, and the physical mechanisms behind each type.
+    prerequisites:
+    - astrophysics/stars/stellar-evolution
+    - astrophysics/observational-foundations/astronomical-spectroscopy
+  - id: stellar-astronomy/evolved-stars/type-ia-supernovae
+    title: Type Ia supernovae
+    summary: Thermonuclear explosions of white dwarfs, single- and double-degenerate progenitors and the Phillips relation.
+    prerequisites:
+    - stellar-astronomy/evolved-stars/supernova-classification
+    - astrophysics/compact-objects/white-dwarfs
+  - id: stellar-astronomy/evolved-stars/core-collapse-supernovae
+    title: Core-collapse supernovae
+    summary: The collapse of massive stellar cores, neutrino-driven explosions and the observed types II, Ib and Ic, including SN 1987A.
+    prerequisites:
+    - stellar-astronomy/evolved-stars/supernova-classification
+    - astrophysics/compact-objects/neutron-stars
+  - id: stellar-astronomy/evolved-stars/supernova-light-curves
+    title: Supernova light curves and radioactive decay
+    summary: How nickel-56 and cobalt-56 decay power supernova light curves, and plateau and linear decline shapes.
+    prerequisites:
+    - stellar-astronomy/evolved-stars/type-ia-supernovae
+    - stellar-astronomy/evolved-stars/core-collapse-supernovae
+  - id: stellar-astronomy/evolved-stars/supernova-remnants
+    title: Supernova remnants
+    summary: The free-expansion, Sedov-Taylor and radiative phases of remnants, their X-ray and radio emission and particle acceleration.
+    prerequisites:
+    - stellar-astronomy/evolved-stars/core-collapse-supernovae
+    - astrophysics/radiative-processes/astrophysical-synchrotron-emission
+- id: stellar-astronomy/rotation-and-magnetism
+  title: Stellar rotation and magnetism
+  from: STA.07
+  pages:
+  - id: stellar-astronomy/rotation-and-magnetism/stellar-rotation
+    title: Stellar rotation
+    summary: Measuring rotation from line broadening and spot modulation, and how rotation varies with mass and age.
+    prerequisites:
+    - stellar-astronomy/spectra-and-classification/harvard-spectral-classification
+  - id: stellar-astronomy/rotation-and-magnetism/stellar-magnetic-fields
+    title: Stellar magnetic fields
+    summary: Zeeman broadening and Zeeman-Doppler imaging, magnetic Ap stars, and fossil versus dynamo-generated fields.
+    prerequisites:
+    - stellar-astronomy/rotation-and-magnetism/stellar-rotation
+    - solar-physics/solar-magnetism/solar-magnetography
+  - id: stellar-astronomy/rotation-and-magnetism/starspots-and-activity-cycles
+    title: Starspots and stellar activity cycles
+    summary: Spots and chromospheric activity on other stars, the calcium H and K activity index and cycles similar to the Sun's.
+    prerequisites:
+    - stellar-astronomy/rotation-and-magnetism/stellar-magnetic-fields
+    - solar-physics/solar-magnetism/solar-cycle
+  - id: stellar-astronomy/rotation-and-magnetism/stellar-chromospheres-and-coronae
+    title: Stellar chromospheres and coronae
+    summary: Chromospheric and coronal emission from stars across the HR diagram and the rotation-activity relation.
+    prerequisites:
+    - stellar-astronomy/rotation-and-magnetism/starspots-and-activity-cycles
+    - solar-physics/solar-atmosphere/solar-corona
+  - id: stellar-astronomy/rotation-and-magnetism/magnetic-braking-and-gyrochronology
+    title: Magnetic braking and gyrochronology
+    summary: How magnetized winds spin down Sun-like stars over time and how rotation periods can therefore estimate stellar ages.
+    prerequisites:
+    - stellar-astronomy/rotation-and-magnetism/stellar-rotation
+    - stellar-astronomy/evolved-stars/stellar-mass-loss

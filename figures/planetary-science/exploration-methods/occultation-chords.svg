@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" width="760" height="360" font-family="sans-serif">
+<circle cx="235" cy="192" r="112.8" fill="#e9e5df" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M60 62.4 L410 62.4" fill="none" stroke="#8a837c" stroke-width="1" stroke-dasharray="4 4"/>
+<path d="M60 132 L410 132" fill="none" stroke="#8a837c" stroke-width="1" stroke-dasharray="4 4"/>
+<path d="M139.5 132 L330.5 132" fill="none" stroke="#8C3B2E" stroke-width="2.5"/>
+<path d="M60 216 L410 216" fill="none" stroke="#8a837c" stroke-width="1" stroke-dasharray="4 4"/>
+<path d="M124.8 216 L345.2 216" fill="none" stroke="#8C3B2E" stroke-width="2.5"/>
+<path d="M60 271.2 L410 271.2" fill="none" stroke="#8a837c" stroke-width="1" stroke-dasharray="4 4"/>
+<path d="M154.7 271.2 L315.3 271.2" fill="none" stroke="#8C3B2E" stroke-width="2.5"/>
+<path d="M60 321.6 L410 321.6" fill="none" stroke="#8a837c" stroke-width="1" stroke-dasharray="4 4"/>
+<path d="M175 36 L295 36" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M470 100 L470 290 L730 290" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M509 290 L509 295" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M691 290 L691 295" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M465 290 L470 290" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M465 138 L470 138" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M470 138 L509 138 L509 278.6 L691 278.6 L691 138 L730 138" fill="none" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="139.5" cy="132" r="3.5" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="330.5" cy="132" r="3.5" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="124.8" cy="216" r="3.5" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="345.2" cy="216" r="3.5" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="154.7" cy="271.2" r="3.5" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="315.3" cy="271.2" r="3.5" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M295 36 L286.7 32.5 L286.7 39.5 Z" fill="#2b2724"/>
+<text x="53" y="67" font-size="13" fill="#2b2724" text-anchor="end">miss</text>
+<text x="53" y="136.6" font-size="13" fill="#2b2724" text-anchor="end">A</text>
+<text x="53" y="220.6" font-size="13" fill="#2b2724" text-anchor="end">B</text>
+<text x="53" y="275.8" font-size="13" fill="#2b2724" text-anchor="end">C</text>
+<text x="53" y="326.2" font-size="13" fill="#2b2724" text-anchor="end">miss</text>
+<text x="235" y="22.6" font-size="13" fill="#2b2724" text-anchor="middle">motion of the star relative to the body</text>
+<text x="235" y="349.6" font-size="13" fill="#2b2724" text-anchor="middle">sky plane: chords (solid) end at disappearance and reappearance</text>
+<text x="509" y="309.2" font-size="12" fill="#2b2724" text-anchor="middle">t1</text>
+<text x="691" y="309.2" font-size="12" fill="#2b2724" text-anchor="middle">t2</text>
+<text x="461" y="294.2" font-size="12" fill="#2b2724" text-anchor="end">0</text>
+<text x="461" y="142.2" font-size="12" fill="#2b2724" text-anchor="end">1</text>
+<text x="600" y="328.6" font-size="13" fill="#2b2724" text-anchor="middle">time at station B</text>
+<text x="470" y="90.5" font-size="13" fill="#2b2724">stellar flux</text>
+<text x="600" y="229.6" font-size="13" fill="#2b2724" text-anchor="middle">star hidden</text>
+<text x="600" y="249.6" font-size="13" fill="#2b2724" text-anchor="middle">duration = chord length / v</text>
+</svg>
