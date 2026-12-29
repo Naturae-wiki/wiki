@@ -70,7 +70,7 @@ Gravity fields are measured by following how a spacecraft or moon moves. Around 
 
 ## Interpreting J2 for a fluid planet
 
-For a planet in hydrostatic equilibrium, the page on the [hydrostatic shape of rotating planets](hydrostatic-shape-of-rotating-planets.md) shows that the flattening $f$, the rotational parameter $m = \omega^2a^3/GM$ and $J_2$ are tied by Clairaut's relation, $f = \tfrac32J_2 + \tfrac12m$. Its two limits translate directly to $J_2$. A uniform fluid has $f = \tfrac54m$ and therefore $J_2 = \tfrac12m$; a body with all its mass at the centre has $J_2 = 0$. The ratio $J_2/m$ thus runs from $0$ to $\tfrac12$ and measures how far the body's response to its own spin is diluted by mass hidden near the centre. In the language of *tidal deformation and Love numbers*, $J_2 = k_2m/3$ with the fluid Love number $k_2$, which is $\tfrac32$ for a uniform body.
+For a planet in hydrostatic equilibrium, the page on the [hydrostatic shape of rotating planets](hydrostatic-shape-of-rotating-planets.md) shows that the flattening $f$, the rotational parameter $m = \omega^2a^3/GM$ and $J_2$ are tied by Clairaut's relation, $f = \tfrac32J_2 + \tfrac12m$. Its two limits translate directly to $J_2$. A uniform fluid has $f = \tfrac54m$ and therefore $J_2 = \tfrac12m$; a body with all its mass at the centre has $J_2 = 0$. The ratio $J_2/m$ thus runs from $0$ to $\tfrac12$ and measures how far the body's response to its own spin is diluted by mass hidden near the centre. In the language of [tidal deformation and Love numbers](../magnetospheres-and-tides/tidal-deformation-and-love-numbers.md), $J_2 = k_2m/3$ with the fluid Love number $k_2$, which is $\tfrac32$ for a uniform body.
 
 ## Worked example: Saturn
 

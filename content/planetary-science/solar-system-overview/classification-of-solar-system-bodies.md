@@ -101,4 +101,4 @@ The scaling behaves sensibly at the extremes. As $M\to0$ the clearing parameter 
 
 ## Where this leads
 
-This page uses the inventory of the [architecture of the solar system](architecture-of-the-solar-system.md). Why the small bodies sit where they do, rocky asteroids inside and icy objects outside, is the subject of *the snow line and the composition gradient of the solar system*, and how the Kuiper belt got its structure is part of *giant planet migration and the Nice model*. Tidal limits on what can orbit a planet appear in the *Roche limit*.
+This page uses the inventory of the [architecture of the solar system](architecture-of-the-solar-system.md). Why the small bodies sit where they do, rocky asteroids inside and icy objects outside, is the subject of *the snow line and the composition gradient of the solar system*, and how the Kuiper belt got its structure is part of *giant planet migration and the Nice model*. Tidal limits on what can orbit a planet appear in the [Roche limit](../magnetospheres-and-tides/roche-limit.md).

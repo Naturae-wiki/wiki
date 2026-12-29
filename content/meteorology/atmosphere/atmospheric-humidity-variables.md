@@ -95,4 +95,4 @@ In the dry limit, $e \to 0$ gives $r = q = 0$, $\mathrm{RH} = 0$ and $T_v = T$, 
 
 ## Connections
 
-Water vapour's place in air is described in *composition of the atmosphere*, and the pressure that enters $r$ and $q$ is treated in [atmospheric pressure and its measurement](atmospheric-pressure-and-its-measurement.md). Specific humidity differences drive the latent heat flux in the [surface energy balance](surface-energy-balance.md), and the dew point and virtual temperature are the tools of cloud formation and atmospheric stability treated on later pages.
+Water vapour's place in air is described in [composition of the atmosphere](composition-of-the-atmosphere.md), and the pressure that enters $r$ and $q$ is treated in [atmospheric pressure and its measurement](atmospheric-pressure-and-its-measurement.md). Specific humidity differences drive the latent heat flux in the [surface energy balance](surface-energy-balance.md), and the dew point and virtual temperature are the tools of cloud formation and atmospheric stability treated on later pages.

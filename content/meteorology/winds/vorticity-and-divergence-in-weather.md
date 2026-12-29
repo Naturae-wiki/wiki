@@ -90,7 +90,7 @@ $$
 
 anticyclonic. Since a solid-body vortex has $\zeta = 2\times$ its angular velocity, this corresponds at a radius of $500\unit{km}$ to a clockwise wind of $\zeta r/2 = 2.06\times10^{-5}\times5\times10^{5}/2 = 5.2\unit{m/s}$. Air flowing over the ridge therefore curves anticyclonically over it, and when it stretches again on the far side it gains cyclonic vorticity, which is one reason troughs form downstream of major mountain ranges.
 
-**Upper-level divergence and surface pressure.** The pressure at the ground is the weight of the column above it, so it falls when mass leaves the column. Integrating the continuity equation of the *primitive equations* from the top of the atmosphere, where $p = 0$, to the ground gives
+**Upper-level divergence and surface pressure.** The pressure at the ground is the weight of the column above it, so it falls when mass leaves the column. Integrating the continuity equation of the [primitive equations](../observation-and-forecasting/primitive-equations.md) from the top of the atmosphere, where $p = 0$, to the ground gives
 
 $$
 \frac{\partial p_s}{\partial t} \approx -\int_0^{p_s}\delta\,\dd p ,
@@ -108,4 +108,4 @@ Vorticity is not the same as closed circulation: a straight jet has vorticity on
 
 ## Connections
 
-The definitions come from [vorticity](../../fluid-dynamics/ideal-fluids/vorticity.md) in fluid dynamics, and the balance of forces from [atmospheric dynamics](../../geophysics/atmosphere-and-ocean/atmospheric-dynamics.md). The equation used here is the curl of the horizontal *primitive equations*. Later pages rely on it: *Rossby waves in the atmosphere* follow from potential-vorticity conservation with varying $f$, *extratropical cyclones* deepen under upper-level divergence, *baroclinic instability* is often explained through the interaction of potential-vorticity anomalies, and *jet streams* supply divergence in parts of their entrance and exit regions.
+The definitions come from [vorticity](../../fluid-dynamics/ideal-fluids/vorticity.md) in fluid dynamics, and the balance of forces from [atmospheric dynamics](../../geophysics/atmosphere-and-ocean/atmospheric-dynamics.md). The equation used here is the curl of the horizontal [primitive equations](../observation-and-forecasting/primitive-equations.md). Later pages rely on it: *Rossby waves in the atmosphere* follow from potential-vorticity conservation with varying $f$, *extratropical cyclones* deepen under upper-level divergence, *baroclinic instability* is often explained through the interaction of potential-vorticity anomalies, and *jet streams* supply divergence in parts of their entrance and exit regions.

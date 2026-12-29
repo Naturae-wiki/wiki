@@ -96,4 +96,4 @@ A barometer measures pressure, not weather: "rain" and "fair" on old dials only 
 
 ## Connections
 
-The column picture links pressure to the *composition of the atmosphere*, which fixes the gas constant and mean molar mass used above. Pressure is the vertical coordinate of much of meteorology: the humidity variables on [atmospheric humidity variables](atmospheric-humidity-variables.md) are defined with it, and the thickness of layers between pressure levels is the subject of the hypsometric equation.
+The column picture links pressure to the [composition of the atmosphere](composition-of-the-atmosphere.md), which fixes the gas constant and mean molar mass used above. Pressure is the vertical coordinate of much of meteorology: the humidity variables on [atmospheric humidity variables](atmospheric-humidity-variables.md) are defined with it, and the thickness of layers between pressure levels is the subject of the hypsometric equation.

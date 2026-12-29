@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" width="720" height="300" font-family="sans-serif">
+<path d="M170 72 L285 72" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M435 72 L550 72" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M360 104 L360 200" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M435 232 L550 232" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="20" y="40" width="150" height="64" fill="#e9e5df" stroke="#2b2724" stroke-width="1.5" rx="6"/>
+<rect x="285" y="40" width="150" height="64" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5" rx="6"/>
+<rect x="285" y="200" width="150" height="64" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5" rx="6"/>
+<rect x="550" y="200" width="150" height="64" fill="#e9e5df" stroke="#2b2724" stroke-width="1.5" rx="6"/>
+<rect x="550" y="40" width="150" height="64" fill="#e9e5df" stroke="#2b2724" stroke-width="1.5" rx="6"/>
+<path d="M285 72 L276.7 68.5 L276.7 75.5 Z" fill="#2b2724"/>
+<path d="M550 72 L541.7 68.5 L541.7 75.5 Z" fill="#2b2724"/>
+<path d="M360 200 L363.5 191.7 L356.5 191.7 Z" fill="#2b2724"/>
+<path d="M550 232 L541.7 228.5 L541.7 235.5 Z" fill="#2b2724"/>
+<text x="95" y="68.2" font-size="14" fill="#2b2724" text-anchor="middle">ecliptic</text>
+<text x="95" y="85.7" font-size="14" fill="#2b2724" text-anchor="middle">(λ, β)</text>
+<text x="360" y="68.2" font-size="14" fill="#2b2724" text-anchor="middle">equatorial</text>
+<text x="360" y="85.7" font-size="14" fill="#2b2724" text-anchor="middle">(α, δ)</text>
+<text x="360" y="228.2" font-size="14" fill="#2b2724" text-anchor="middle">hour angle</text>
+<text x="360" y="245.7" font-size="14" fill="#2b2724" text-anchor="middle">(H, δ)</text>
+<text x="625" y="228.2" font-size="14" fill="#2b2724" text-anchor="middle">horizontal</text>
+<text x="625" y="245.7" font-size="14" fill="#2b2724" text-anchor="middle">(A, a)</text>
+<text x="625" y="68.2" font-size="14" fill="#2b2724" text-anchor="middle">galactic</text>
+<text x="625" y="85.7" font-size="14" fill="#2b2724" text-anchor="middle">(l, b)</text>
+<text x="228" y="60.5" font-size="13" fill="#8C3B2E" text-anchor="middle">R_x(ε)</text>
+<text x="492" y="60.5" font-size="13" fill="#8C3B2E" text-anchor="middle">3 fixed angles</text>
+<text x="492" y="96.2" font-size="12" fill="#2b2724" text-anchor="middle">(set by the NGP)</text>
+<text x="372" y="144.6" font-size="13" fill="#8C3B2E">H = LST − α</text>
+<text x="372" y="164.2" font-size="12" fill="#2b2724">(reflection + R_z)</text>
+<text x="492" y="220.6" font-size="13" fill="#8C3B2E" text-anchor="middle">tilt by 90° − φ</text>
+<text x="492" y="256.2" font-size="12" fill="#2b2724" text-anchor="middle">+ axis relabel</text>
+<text x="95" y="154.6" font-size="13" fill="#2F5D7C" text-anchor="middle">top row: fixed on the sky</text>
+<text x="95" y="174.2" font-size="12" fill="#2F5D7C" text-anchor="middle">(slowly precessing)</text>
+<text x="625" y="294.2" font-size="12" fill="#2F5D7C" text-anchor="middle">depends on place and time</text>
+</svg>

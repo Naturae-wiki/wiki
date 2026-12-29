@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" width="720" height="380" font-family="sans-serif">
+<path d="M90 100 L330 140" fill="none" stroke="#8C3B2E" stroke-width="2"/>
+<path d="M330 140 L650 230" fill="none" stroke="#8C3B2E" stroke-width="2"/>
+<path d="M330 140 L650 193" fill="none" stroke="#8a837c" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M330 245 L330 140" fill="none" stroke="#2b2724" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="330" cy="245" r="120" fill="none" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="330" cy="245" r="95" fill="none" stroke="#2b2724" stroke-width="2"/>
+<rect x="20" y="78" width="70" height="24" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M650 230 L643 224.4 L641.1 231.1 Z" fill="#8C3B2E"/>
+<circle cx="330" cy="245" r="3" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<text x="330" y="279.9" font-size="14" fill="#2b2724" text-anchor="middle">planet</text>
+<text x="180" y="154.6" font-size="13" fill="#2F5D7C" text-anchor="middle">atmosphere</text>
+<text x="55" y="94.2" font-size="12" fill="#2b2724" text-anchor="middle">spacecraft</text>
+<text x="700" y="254.6" font-size="13" fill="#2b2724" text-anchor="end">to Earth</text>
+<text x="520" y="158.2" font-size="12" fill="#8a837c" text-anchor="middle">undeflected path</text>
+<text x="665" y="213.6" font-size="16" fill="#8C3B2E" text-anchor="middle">δ</text>
+<text x="344" y="194.9" font-size="14" fill="#2b2724">r0</text>
+</svg>
