@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 330" width="780" height="330" font-family="sans-serif">
+<path d="M50 170 L750 170" fill="none" stroke="#8a837c" stroke-width="1.5"/>
+<path d="M125 268 L125 274" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M250 268 L250 274" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M375 268 L375 274" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M500 268 L500 274" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M625 268 L625 274" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M750 268 L750 274" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="167.8" y="100" width="22" height="140" fill="#f0e3cc" stroke="none" stroke-width="1.5"/>
+<rect x="309.6" y="100" width="27.7" height="140" fill="#d5e1ea" stroke="none" stroke-width="1.5"/>
+<rect x="625" y="100" width="125" height="140" fill="#e9e5df" stroke="none" stroke-width="1.5"/>
+<circle cx="73.9" cy="170" r="6.0242410618203035" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="107.2" cy="170" r="7.763382471671634" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="125" cy="170" r="7.889993163886546" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="147.7" cy="170" r="6.564788873732317" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="214.5" cy="170" r="19.2" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="247.4" cy="170" r="17.80962042534707" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="285.4" cy="170" r="12.748885650604969" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="309.7" cy="170" r="12.60358861497692" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<text x="178.8" y="262.6" font-size="13" fill="#2b2724" text-anchor="middle">asteroid belt</text>
+<text x="323.5" y="262.6" font-size="13" fill="#2b2724" text-anchor="middle">Kuiper belt</text>
+<text x="687.5" y="262.6" font-size="13" fill="#2b2724" text-anchor="middle">Oort cloud (schematic)</text>
+<text x="125" y="292.2" font-size="12" fill="#2b2724" text-anchor="middle">1</text>
+<text x="250" y="292.2" font-size="12" fill="#2b2724" text-anchor="middle">10</text>
+<text x="375" y="292.2" font-size="12" fill="#2b2724" text-anchor="middle">100</text>
+<text x="500" y="292.2" font-size="12" fill="#2b2724" text-anchor="middle">1000</text>
+<text x="625" y="292.2" font-size="12" fill="#2b2724" text-anchor="middle">10000</text>
+<text x="750" y="292.2" font-size="12" fill="#2b2724" text-anchor="middle">100000</text>
+<text x="400" y="316.6" font-size="13" fill="#2b2724" text-anchor="middle">distance from the Sun, au (logarithmic)</text>
+<text x="73.9" y="124.2" font-size="12" fill="#2b2724" text-anchor="middle">Mercury</text>
+<text x="73.9" y="140.2" font-size="12" fill="#2F5D7C" text-anchor="middle">5.43</text>
+<text x="107.2" y="222.2" font-size="12" fill="#2b2724" text-anchor="middle">Venus</text>
+<text x="107.2" y="238.2" font-size="12" fill="#2F5D7C" text-anchor="middle">5.24</text>
+<text x="125" y="124.2" font-size="12" fill="#2b2724" text-anchor="middle">Earth</text>
+<text x="125" y="140.2" font-size="12" fill="#2F5D7C" text-anchor="middle">5.51</text>
+<text x="147.7" y="222.2" font-size="12" fill="#2b2724" text-anchor="middle">Mars</text>
+<text x="147.7" y="238.2" font-size="12" fill="#2F5D7C" text-anchor="middle">3.93</text>
+<text x="214.5" y="124.2" font-size="12" fill="#2b2724" text-anchor="middle">Jupiter</text>
+<text x="214.5" y="140.2" font-size="12" fill="#2F5D7C" text-anchor="middle">1.33</text>
+<text x="247.4" y="222.2" font-size="12" fill="#2b2724" text-anchor="middle">Saturn</text>
+<text x="247.4" y="238.2" font-size="12" fill="#2F5D7C" text-anchor="middle">0.69</text>
+<text x="285.4" y="124.2" font-size="12" fill="#2b2724" text-anchor="middle">Uranus</text>
+<text x="285.4" y="140.2" font-size="12" fill="#2F5D7C" text-anchor="middle">1.27</text>
+<text x="309.7" y="222.2" font-size="12" fill="#2b2724" text-anchor="middle">Neptune</text>
+<text x="309.7" y="238.2" font-size="12" fill="#2F5D7C" text-anchor="middle">1.64</text>
+<text x="50" y="28.6" font-size="13" fill="#2b2724">Planets: circle size grows with diameter; number = mean density in g/cm³</text>
+<text x="50" y="48.5" font-size="13" fill="#B07A2A">Rocky planets (density above 3) are shaded red, giants blue</text>
+</svg>

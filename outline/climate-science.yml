@@ -1,0 +1,271 @@
+area: climate-science
+title: "Climate science"
+sections:
+  - id: climate-science/climate-system-and-forcing
+    title: "The climate system and radiative forcing"
+    from: CLI.01
+    pages:
+      - id: climate-science/climate-system-and-forcing/weather-and-climate-statistics
+        title: "Weather, climate and climate statistics"
+        summary: "Climate as the statistics of weather over decades, climate normals, anomalies, trends and the difference between variability and change."
+        prerequisites: []
+      - id: climate-science/climate-system-and-forcing/components-of-the-climate-system
+        title: "Components of the climate system"
+        summary: "Atmosphere, ocean, cryosphere, land surface and biosphere, their heat capacities and response times, and how they interact."
+        prerequisites: [geophysics/climate-and-energy/earths-radiative-balance]
+      - id: climate-science/climate-system-and-forcing/planetary-albedo
+        title: "Planetary albedo"
+        summary: "The fraction of sunlight Earth reflects, the contributions of clouds, ice, land and ocean, and how albedo is measured from space."
+        prerequisites: [geophysics/climate-and-energy/earths-radiative-balance]
+      - id: climate-science/climate-system-and-forcing/greenhouse-gases-and-absorption-bands
+        title: "Greenhouse gases and their absorption bands"
+        summary: "Why carbon dioxide, water vapour, methane and nitrous oxide absorb infrared, their vibrational bands and band saturation."
+        prerequisites: [geophysics/climate-and-energy/earths-radiative-balance, analytical-chemistry/spectroscopic-analysis/infrared-spectroscopy]
+      - id: climate-science/climate-system-and-forcing/emission-height-and-the-greenhouse-effect
+        title: "Emission height and the greenhouse effect"
+        summary: "The layered radiative picture: adding absorbers raises the emission level to colder air, reducing outgoing radiation."
+        prerequisites: [climate-science/climate-system-and-forcing/greenhouse-gases-and-absorption-bands, astrophysics/radiative-processes/radiative-transfer]
+      - id: climate-science/climate-system-and-forcing/radiative-forcing
+        title: "Radiative forcing"
+        summary: "Definition of forcing, instantaneous and effective forcing, the logarithmic dependence on carbon dioxide, and forcing estimates."
+        prerequisites: [climate-science/climate-system-and-forcing/emission-height-and-the-greenhouse-effect]
+      - id: climate-science/climate-system-and-forcing/global-warming-potential
+        title: "Greenhouse gas lifetimes and global warming potential"
+        summary: "Atmospheric lifetimes of greenhouse gases, global warming and temperature potentials, and comparing short and long-lived gases."
+        prerequisites: [climate-science/climate-system-and-forcing/radiative-forcing]
+      - id: climate-science/climate-system-and-forcing/aerosols-and-climate
+        title: "Aerosols and climate"
+        summary: "Sulfate, black carbon, dust and sea salt aerosols, their scattering and absorption of sunlight, and the direct aerosol forcing."
+        prerequisites: [climate-science/climate-system-and-forcing/radiative-forcing, geophysics/atmosphere-and-ocean/cloud-physics]
+      - id: climate-science/climate-system-and-forcing/aerosol-cloud-interactions
+        title: "Aerosol-cloud interactions"
+        summary: "How aerosols change cloud droplet number, brightness and lifetime, the Twomey effect, ship tracks and the uncertainty they add."
+        prerequisites: [climate-science/climate-system-and-forcing/aerosols-and-climate]
+  - id: climate-science/feedbacks-and-sensitivity
+    title: "Climate feedbacks and sensitivity"
+    from: CLI.02
+    pages:
+      - id: climate-science/feedbacks-and-sensitivity/climate-feedbacks
+        title: "Climate feedbacks and the Planck response"
+        summary: "The feedback framework: forcing, response and feedback parameters, the stabilising Planck response, and how feedbacks add."
+        prerequisites: [climate-science/climate-system-and-forcing/radiative-forcing]
+      - id: climate-science/feedbacks-and-sensitivity/water-vapour-feedback
+        title: "Water vapour feedback"
+        summary: "Why warmer air holds more water vapour, the Clausius-Clapeyron rate of about seven percent per kelvin, and its amplifying effect."
+        prerequisites: [climate-science/feedbacks-and-sensitivity/climate-feedbacks, thermodynamics/thermodynamic-phase-transitions/clausius-clapeyron-equation]
+      - id: climate-science/feedbacks-and-sensitivity/lapse-rate-feedback
+        title: "Lapse rate feedback"
+        summary: "How the vertical temperature profile changes with warming, negative in the tropics and positive at high latitudes."
+        prerequisites: [climate-science/feedbacks-and-sensitivity/water-vapour-feedback, geophysics/atmosphere-and-ocean/atmospheric-thermodynamics]
+      - id: climate-science/feedbacks-and-sensitivity/ice-albedo-feedback
+        title: "Ice-albedo feedback"
+        summary: "Loss of snow and ice exposing darker surfaces, Arctic amplification, and simple models with multiple equilibria."
+        prerequisites: [climate-science/feedbacks-and-sensitivity/climate-feedbacks, climate-science/climate-system-and-forcing/planetary-albedo]
+      - id: climate-science/feedbacks-and-sensitivity/cloud-feedbacks
+        title: "Cloud feedbacks"
+        summary: "How changes in low and high clouds alter reflected sunlight and outgoing infrared, and why cloud feedback is the largest uncertainty."
+        prerequisites: [climate-science/feedbacks-and-sensitivity/climate-feedbacks, climate-science/climate-system-and-forcing/aerosol-cloud-interactions]
+      - id: climate-science/feedbacks-and-sensitivity/energy-balance-models
+        title: "Energy balance models"
+        summary: "Zero-dimensional and latitudinal energy balance models, the Budyko-Sellers model, and two-layer models with a deep ocean."
+        prerequisites: [climate-science/feedbacks-and-sensitivity/climate-feedbacks]
+      - id: climate-science/feedbacks-and-sensitivity/equilibrium-climate-sensitivity
+        title: "Equilibrium climate sensitivity"
+        summary: "The warming for doubled carbon dioxide, estimates from process understanding, observations and paleoclimate, and its likely range."
+        prerequisites: [climate-science/feedbacks-and-sensitivity/water-vapour-feedback, climate-science/feedbacks-and-sensitivity/ice-albedo-feedback, climate-science/feedbacks-and-sensitivity/cloud-feedbacks]
+      - id: climate-science/feedbacks-and-sensitivity/transient-climate-response
+        title: "Transient climate response and TCRE"
+        summary: "Warming at the time of doubling, the near-linear relation between cumulative emissions and warming, and why it holds."
+        prerequisites: [climate-science/feedbacks-and-sensitivity/equilibrium-climate-sensitivity, climate-science/carbon-ocean-and-cryosphere/ocean-heat-uptake]
+  - id: climate-science/carbon-ocean-and-cryosphere
+    title: "Carbon, ocean and cryosphere in climate"
+    from: CLI.03
+    pages:
+      - id: climate-science/carbon-ocean-and-cryosphere/global-carbon-budget
+        title: "The global carbon budget"
+        summary: "Fossil and land-use emissions, the atmospheric increase and the ocean and land sinks, and how each term is estimated."
+        prerequisites: [environmental-chemistry/water-and-carbon/carbon-cycle]
+      - id: climate-science/carbon-ocean-and-cryosphere/airborne-fraction-and-carbon-sinks
+        title: "Airborne fraction and carbon sinks"
+        summary: "Why about half of emitted carbon dioxide stays in the air, the behaviour of ocean and land sinks, and carbon-climate feedbacks."
+        prerequisites: [climate-science/carbon-ocean-and-cryosphere/global-carbon-budget, oceanography/ocean-chemistry-and-life/ocean-carbon-pumps]
+      - id: climate-science/carbon-ocean-and-cryosphere/methane-and-nitrous-oxide-budgets
+        title: "Methane and nitrous oxide budgets"
+        summary: "Natural and human sources of methane and nitrous oxide, atmospheric sinks and the recent rise in methane."
+        prerequisites: [climate-science/carbon-ocean-and-cryosphere/global-carbon-budget, climate-science/climate-system-and-forcing/greenhouse-gases-and-absorption-bands]
+      - id: climate-science/carbon-ocean-and-cryosphere/ocean-heat-uptake
+        title: "Ocean heat uptake"
+        summary: "Where the excess energy goes, the rise in ocean heat content, mixing into the deep ocean and the efficacy of heat uptake."
+        prerequisites: [oceanography/observing-and-climate/ocean-in-the-climate-system]
+      - id: climate-science/carbon-ocean-and-cryosphere/glaciers-in-a-changing-climate
+        title: "Mountain glaciers in a changing climate"
+        summary: "Glacier mass balance as a climate indicator, the worldwide retreat of glaciers, and the response time of glaciers."
+        prerequisites: [geology/geomorphology/glacier-formation-and-flow]
+      - id: climate-science/carbon-ocean-and-cryosphere/ice-sheet-mass-balance
+        title: "Ice sheet mass balance"
+        summary: "Accumulation, surface melt and ice discharge of Greenland and Antarctica, and measurement by gravimetry, altimetry and velocity."
+        prerequisites: [climate-science/carbon-ocean-and-cryosphere/glaciers-in-a-changing-climate]
+      - id: climate-science/carbon-ocean-and-cryosphere/ice-sheet-dynamics
+        title: "Ice sheet dynamics and marine ice sheet instability"
+        summary: "Ice streams, ice shelves and grounding lines, buttressing, and the instability of ice sheets resting below sea level."
+        prerequisites: [climate-science/carbon-ocean-and-cryosphere/ice-sheet-mass-balance]
+      - id: climate-science/carbon-ocean-and-cryosphere/sea-level-rise
+        title: "Sea level rise"
+        summary: "Thermal expansion, glacier and ice sheet melt and land water as contributors, tide gauge and satellite records, and regional patterns."
+        prerequisites: [climate-science/carbon-ocean-and-cryosphere/ocean-heat-uptake, climate-science/carbon-ocean-and-cryosphere/ice-sheet-mass-balance]
+      - id: climate-science/carbon-ocean-and-cryosphere/permafrost-carbon
+        title: "Permafrost and climate"
+        summary: "Carbon stored in frozen soils, thaw and its release of carbon dioxide and methane, and the permafrost carbon feedback."
+        prerequisites: [geology/geomorphology/periglacial-processes-and-permafrost, climate-science/carbon-ocean-and-cryosphere/global-carbon-budget]
+      - id: climate-science/carbon-ocean-and-cryosphere/snow-and-sea-ice-in-climate
+        title: "Snow cover and sea ice in climate"
+        summary: "Observed decline of Arctic sea ice and spring snow cover, their albedo effect, and the different behaviour of Antarctic sea ice."
+        prerequisites: [climate-science/feedbacks-and-sensitivity/ice-albedo-feedback, oceanography/coasts-and-sea-ice/sea-ice-dynamics-and-extent]
+  - id: climate-science/paleoclimate
+    title: "Paleoclimate"
+    from: CLI.04
+    pages:
+      - id: climate-science/paleoclimate/paleoclimate-proxies
+        title: "Paleoclimate proxies"
+        summary: "How past climate is reconstructed from natural archives, calibration of proxies, dating and uncertainty."
+        prerequisites: [geology/stratigraphy-and-dating/radiometric-dating-principles]
+      - id: climate-science/paleoclimate/stable-isotopes-in-paleoclimate
+        title: "Stable isotopes in paleoclimate"
+        summary: "Oxygen and hydrogen isotope fractionation, delta notation, and isotopes as recorders of temperature and ice volume."
+        prerequisites: [climate-science/paleoclimate/paleoclimate-proxies, general-chemistry/atoms-and-amounts/atoms-elements-and-isotopes]
+      - id: climate-science/paleoclimate/ice-cores
+        title: "Ice cores"
+        summary: "Drilling and dating ice cores, temperature from water isotopes, past greenhouse gases from trapped air, and the 800,000 year record."
+        prerequisites: [climate-science/paleoclimate/stable-isotopes-in-paleoclimate]
+      - id: climate-science/paleoclimate/marine-sediment-cores
+        title: "Marine sediment cores and foraminifera"
+        summary: "Benthic and planktonic foraminifera, the benthic oxygen isotope stack, and other ocean sediment proxies."
+        prerequisites: [climate-science/paleoclimate/stable-isotopes-in-paleoclimate, oceanography/seafloor/biogenous-oozes-and-carbonate-compensation]
+      - id: climate-science/paleoclimate/tree-rings-corals-and-speleothems
+        title: "Tree rings, corals and speleothems"
+        summary: "Annually resolved archives of the last millennia and their use in reconstructing temperature and rainfall."
+        prerequisites: [climate-science/paleoclimate/paleoclimate-proxies]
+      - id: climate-science/paleoclimate/milankovitch-cycles
+        title: "Milankovitch cycles"
+        summary: "Eccentricity, obliquity and precession of Earth's orbit, their periods, and how they change the seasonal distribution of sunlight."
+        prerequisites: [mechanics/gravitation-and-central-forces/keplers-laws, aerospace-engineering/spaceflight/orbital-perturbations]
+      - id: climate-science/paleoclimate/glacial-interglacial-cycles
+        title: "Glacial-interglacial cycles"
+        summary: "The ice ages of the last million years, orbital pacing, the role of carbon dioxide feedback and the 100,000 year problem."
+        prerequisites: [climate-science/paleoclimate/milankovitch-cycles, climate-science/paleoclimate/ice-cores]
+      - id: climate-science/paleoclimate/last-glacial-maximum-and-deglaciation
+        title: "Last Glacial Maximum and deglaciation"
+        summary: "The world 21,000 years ago, ice sheet extent and lowered sea level, and the sequence of the last deglaciation."
+        prerequisites: [climate-science/paleoclimate/glacial-interglacial-cycles]
+      - id: climate-science/paleoclimate/abrupt-climate-change
+        title: "Abrupt climate change"
+        summary: "Dansgaard-Oeschger events, Heinrich events and the Younger Dryas, and the role of the Atlantic overturning circulation."
+        prerequisites: [climate-science/paleoclimate/ice-cores, oceanography/circulation/atlantic-meridional-overturning-circulation]
+      - id: climate-science/paleoclimate/holocene-climate
+        title: "Holocene climate"
+        summary: "Climate of the last 11,700 years: the early Holocene optimum, the green Sahara and the last two millennia."
+        prerequisites: [climate-science/paleoclimate/last-glacial-maximum-and-deglaciation]
+      - id: climate-science/paleoclimate/past-warm-climates
+        title: "Past warm climates"
+        summary: "The Paleocene-Eocene Thermal Maximum, the Eocene hothouse and the Pliocene as analogues for future warming."
+        prerequisites: [climate-science/paleoclimate/marine-sediment-cores, geology/earth-history/cenozoic-era]
+      - id: climate-science/paleoclimate/long-term-carbon-cycle
+        title: "The long-term carbon cycle and silicate weathering"
+        summary: "Volcanic outgassing balanced by silicate weathering and carbonate burial, a thermostat acting over millions of years."
+        prerequisites: [geology/weathering-and-sedimentary-rocks/chemical-weathering, climate-science/carbon-ocean-and-cryosphere/global-carbon-budget]
+      - id: climate-science/paleoclimate/faint-young-sun-paradox
+        title: "Faint young Sun paradox"
+        summary: "Why early Earth was not frozen despite a Sun about 30 percent dimmer, and proposed greenhouse and albedo solutions."
+        prerequisites: [climate-science/paleoclimate/long-term-carbon-cycle]
+  - id: climate-science/variability-and-natural-forcing
+    title: "Climate variability and natural forcing"
+    from: CLI.05
+    pages:
+      - id: climate-science/variability-and-natural-forcing/internal-climate-variability
+        title: "Internal climate variability"
+        summary: "Variability that arises within the climate system without external forcing, modes of variability and their statistics."
+        prerequisites: [climate-science/climate-system-and-forcing/weather-and-climate-statistics]
+      - id: climate-science/variability-and-natural-forcing/enso-teleconnections
+        title: "ENSO teleconnections"
+        summary: "How El Nino and La Nina affect rainfall and temperature worldwide through atmospheric bridges, and seasonal prediction."
+        prerequisites: [oceanography/circulation/el-nino-and-la-nina, climate-science/variability-and-natural-forcing/internal-climate-variability]
+      - id: climate-science/variability-and-natural-forcing/north-atlantic-oscillation
+        title: "North Atlantic Oscillation and annular modes"
+        summary: "The seesaw between Icelandic low and Azores high, the northern and southern annular modes, and their effect on winter weather."
+        prerequisites: [climate-science/variability-and-natural-forcing/internal-climate-variability, meteorology/general-circulation/jet-streams]
+      - id: climate-science/variability-and-natural-forcing/pacific-decadal-variability
+        title: "Pacific decadal variability"
+        summary: "The Pacific Decadal Oscillation and Interdecadal Pacific Oscillation, their origins and influence on global temperature."
+        prerequisites: [climate-science/variability-and-natural-forcing/internal-climate-variability, oceanography/circulation/el-nino-and-la-nina]
+      - id: climate-science/variability-and-natural-forcing/atlantic-multidecadal-variability
+        title: "Atlantic multidecadal variability"
+        summary: "Slow changes in North Atlantic sea-surface temperature, their link to the overturning circulation, and debates over their cause."
+        prerequisites: [climate-science/variability-and-natural-forcing/internal-climate-variability, oceanography/circulation/atlantic-meridional-overturning-circulation]
+      - id: climate-science/variability-and-natural-forcing/solar-variability-and-climate
+        title: "Solar variability and climate"
+        summary: "The 11-year cycle, total solar irradiance measured from space, grand minima, and the small solar role in recent warming."
+        prerequisites: [climate-science/climate-system-and-forcing/radiative-forcing]
+      - id: climate-science/variability-and-natural-forcing/volcanic-eruptions-and-climate
+        title: "Volcanic eruptions and climate"
+        summary: "Stratospheric sulfate from large eruptions, the cooling after Pinatubo and Tambora, and volcanic forcing in the past."
+        prerequisites: [climate-science/climate-system-and-forcing/aerosols-and-climate]
+  - id: climate-science/observed-and-projected-change
+    title: "Observed and projected climate change"
+    from: CLI.06
+    pages:
+      - id: climate-science/observed-and-projected-change/instrumental-temperature-record
+        title: "The instrumental temperature record"
+        summary: "Building global temperature from stations and ships, homogenisation, coverage, and the major global datasets."
+        prerequisites: [climate-science/climate-system-and-forcing/weather-and-climate-statistics]
+      - id: climate-science/observed-and-projected-change/observed-changes-in-the-climate-system
+        title: "Observed changes in the climate system"
+        summary: "Warming of air and ocean, sea level rise, ice loss, changes in precipitation and extremes over the instrumental era."
+        prerequisites: [climate-science/observed-and-projected-change/instrumental-temperature-record, climate-science/carbon-ocean-and-cryosphere/sea-level-rise]
+      - id: climate-science/observed-and-projected-change/detection-and-attribution
+        title: "Detection and attribution of climate change"
+        summary: "Separating forced change from variability with fingerprints, optimal detection and model ensembles, and the human contribution."
+        prerequisites: [climate-science/observed-and-projected-change/observed-changes-in-the-climate-system, geophysics/climate-and-energy/climate-models]
+      - id: climate-science/observed-and-projected-change/emission-scenarios
+        title: "Emission scenarios and shared socioeconomic pathways"
+        summary: "How scenarios such as RCPs and SSPs describe future emissions and forcing, and how they are used to drive models."
+        prerequisites: [climate-science/carbon-ocean-and-cryosphere/global-carbon-budget]
+      - id: climate-science/observed-and-projected-change/climate-projections
+        title: "Climate projections"
+        summary: "Projected warming and other changes under different scenarios, model spread, scenario and internal uncertainty."
+        prerequisites: [climate-science/observed-and-projected-change/emission-scenarios, climate-science/feedbacks-and-sensitivity/equilibrium-climate-sensitivity, geophysics/climate-and-energy/climate-models]
+      - id: climate-science/observed-and-projected-change/changes-in-the-water-cycle
+        title: "Changes in the water cycle"
+        summary: "Wet-get-wetter patterns, heavier rainfall, drying of subtropics and changes in snowpack as the climate warms."
+        prerequisites: [climate-science/feedbacks-and-sensitivity/water-vapour-feedback, climate-science/observed-and-projected-change/climate-projections]
+      - id: climate-science/observed-and-projected-change/extreme-events-in-a-warming-climate
+        title: "Extreme events in a warming climate"
+        summary: "Heatwaves, heavy precipitation, droughts and tropical cyclones in a warmer world, and event attribution methods."
+        prerequisites: [climate-science/observed-and-projected-change/detection-and-attribution, climate-science/observed-and-projected-change/climate-projections]
+      - id: climate-science/observed-and-projected-change/regional-climate-and-downscaling
+        title: "Regional climate change and downscaling"
+        summary: "Why regional change differs from the global mean, dynamical and statistical downscaling, and regional climate models."
+        prerequisites: [climate-science/observed-and-projected-change/climate-projections]
+      - id: climate-science/observed-and-projected-change/climate-tipping-points
+        title: "Climate tipping points"
+        summary: "Thresholds beyond which parts of the system change abruptly or irreversibly, such as ice sheets, the AMOC and forests, and evidence for them."
+        prerequisites: [climate-science/paleoclimate/abrupt-climate-change, climate-science/carbon-ocean-and-cryosphere/ice-sheet-dynamics]
+  - id: climate-science/mitigation-physics
+    title: "Physical basis of mitigation and intervention"
+    from: CLI.07
+    pages:
+      - id: climate-science/mitigation-physics/remaining-carbon-budget
+        title: "Remaining carbon budget"
+        summary: "How the near-linear warming-emissions relation gives a finite budget for a temperature target, and its uncertainties."
+        prerequisites: [climate-science/feedbacks-and-sensitivity/transient-climate-response]
+      - id: climate-science/mitigation-physics/committed-warming
+        title: "Committed warming and the zero emissions commitment"
+        summary: "What happens to temperature after emissions stop, the balance of ocean heat uptake and carbon uptake, and long-term sea level commitment."
+        prerequisites: [climate-science/mitigation-physics/remaining-carbon-budget]
+      - id: climate-science/mitigation-physics/carbon-dioxide-removal
+        title: "Carbon dioxide removal"
+        summary: "The physics and carbon accounting of afforestation, enhanced weathering, direct air capture and ocean-based removal, and their limits."
+        prerequisites: [climate-science/carbon-ocean-and-cryosphere/airborne-fraction-and-carbon-sinks, climate-science/mitigation-physics/remaining-carbon-budget]
+      - id: climate-science/mitigation-physics/solar-radiation-modification
+        title: "Solar radiation modification"
+        summary: "Proposed stratospheric aerosol injection and marine cloud brightening as physics, their expected effects, side effects and uncertainties."
+        prerequisites: [climate-science/variability-and-natural-forcing/volcanic-eruptions-and-climate, climate-science/climate-system-and-forcing/aerosol-cloud-interactions]

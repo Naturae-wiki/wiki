@@ -1,0 +1,247 @@
+area: oceanography
+title: "Oceanography"
+sections:
+  - id: oceanography/seafloor
+    title: "Ocean basins and the seafloor"
+    from: OCN.01
+    pages:
+      - id: oceanography/seafloor/ocean-basins
+        title: "Ocean basins and their features"
+        summary: "The major ocean basins, their area and depth, the hypsometric curve, and how plate tectonics shapes them."
+        prerequisites: [geophysics/solid-earth/plate-tectonics]
+      - id: oceanography/seafloor/bathymetry-and-seafloor-mapping
+        title: "Bathymetry and seafloor mapping"
+        summary: "From lead lines to echo sounders, multibeam sonar and satellite-derived gravity, and what seafloor maps reveal."
+        prerequisites: [oceanography/seafloor/ocean-basins]
+      - id: oceanography/seafloor/continental-margins
+        title: "Continental margins"
+        summary: "Shelf, slope and rise, active and passive margins, submarine canyons and turbidity currents."
+        prerequisites: [oceanography/seafloor/ocean-basins]
+      - id: oceanography/seafloor/deep-seafloor-features
+        title: "Abyssal plains, seamounts and trenches"
+        summary: "Features of the deep ocean floor: abyssal plains and hills, seamounts and guyots, fracture zones and trenches."
+        prerequisites: [oceanography/seafloor/ocean-basins, geology/tectonics-and-mountain-building/subduction-zones]
+      - id: oceanography/seafloor/hydrothermal-vents
+        title: "Hydrothermal vents"
+        summary: "Black smokers and diffuse vents at spreading ridges, vent fluid chemistry, and chemosynthetic ecosystems."
+        prerequisites: [geology/tectonics-and-mountain-building/mid-ocean-ridges-and-seafloor-spreading]
+      - id: oceanography/seafloor/marine-sediments
+        title: "Marine sediments"
+        summary: "Lithogenous, biogenous, hydrogenous and cosmogenous sediments, their distribution, accumulation rates and cores."
+        prerequisites: [oceanography/seafloor/ocean-basins, geology/weathering-and-sedimentary-rocks/erosion-and-sediment-transport]
+      - id: oceanography/seafloor/biogenous-oozes-and-carbonate-compensation
+        title: "Biogenous oozes and the carbonate compensation depth"
+        summary: "Calcareous and siliceous oozes, the lysocline and carbonate compensation depth, and why carbonate is absent from the deepest seafloor."
+        prerequisites: [oceanography/seafloor/marine-sediments, environmental-chemistry/water-and-carbon/carbonate-system-and-ocean-acidification]
+  - id: oceanography/seawater
+    title: "Properties of seawater"
+    from: OCN.02
+    pages:
+      - id: oceanography/seawater/seawater-composition-and-salinity
+        title: "Seawater composition and salinity"
+        summary: "Major ions, the principle of constant proportions, sources and sinks of salt, and the global pattern of surface salinity."
+        prerequisites: [general-chemistry/equilibrium-acids-and-bases/solubility-equilibria]
+      - id: oceanography/seawater/measuring-salinity
+        title: "Measuring salinity"
+        summary: "From titration of chloride to conductivity, the practical salinity scale and absolute salinity."
+        prerequisites: [oceanography/seawater/seawater-composition-and-salinity]
+      - id: oceanography/seawater/ocean-temperature-distribution
+        title: "Temperature distribution in the ocean"
+        summary: "Surface temperature patterns, the mixed layer, the deep cold ocean, and the seasonal cycle of the upper ocean."
+        prerequisites: [oceanography/seawater/seawater-composition-and-salinity, geophysics/atmosphere-and-ocean/physical-oceanography]
+      - id: oceanography/seawater/thermocline-and-pycnocline
+        title: "Thermocline, halocline and pycnocline"
+        summary: "Layers of rapid change of temperature, salinity and density, seasonal and permanent thermoclines, and their stability."
+        prerequisites: [oceanography/seawater/ocean-temperature-distribution]
+      - id: oceanography/seawater/equation-of-state-of-seawater
+        title: "Equation of state of seawater"
+        summary: "Density as a function of temperature, salinity and pressure, its nonlinearity, cabbeling, thermobaricity and TEOS-10."
+        prerequisites: [oceanography/seawater/seawater-composition-and-salinity, thermodynamics/temperature-and-heat/equations-of-state]
+      - id: oceanography/seawater/potential-temperature-and-density-of-seawater
+        title: "Potential temperature and potential density of seawater"
+        summary: "Removing the effect of compression to compare water parcels at different depths, and sigma notation for density."
+        prerequisites: [oceanography/seawater/equation-of-state-of-seawater]
+      - id: oceanography/seawater/sound-in-the-ocean
+        title: "Sound in the ocean"
+        summary: "The speed of sound in seawater, the SOFAR channel, sound refraction, and acoustic methods in oceanography."
+        prerequisites: [oceanography/seawater/equation-of-state-of-seawater, fluid-dynamics/ideal-fluids/sound-waves]
+      - id: oceanography/seawater/light-in-the-ocean
+        title: "Light in the ocean"
+        summary: "Absorption and scattering of sunlight in seawater, the euphotic zone, ocean colour and why the sea looks blue."
+        prerequisites: [analytical-chemistry/spectroscopic-analysis/beer-lambert-law]
+  - id: oceanography/circulation
+    title: "Ocean circulation"
+    from: OCN.03
+    pages:
+      - id: oceanography/circulation/water-masses-and-ts-diagrams
+        title: "Water masses and temperature-salinity diagrams"
+        summary: "Identifying water masses such as North Atlantic Deep Water and Antarctic Bottom Water from their temperature and salinity."
+        prerequisites: [oceanography/seawater/potential-temperature-and-density-of-seawater]
+      - id: oceanography/circulation/ekman-transport
+        title: "Ekman transport"
+        summary: "The Ekman spiral in the ocean, net transport at right angles to the wind, Ekman pumping and suction."
+        prerequisites: [geophysics/atmosphere-and-ocean/physical-oceanography, fluid-dynamics/geophysical-and-astrophysical-fluid-dynamics/rotating-flows]
+      - id: oceanography/circulation/geostrophic-currents
+        title: "Geostrophic currents and dynamic height"
+        summary: "Ocean currents in geostrophic balance, sea-surface slope, the dynamic method and thermal wind in the ocean."
+        prerequisites: [fluid-dynamics/geophysical-and-astrophysical-fluid-dynamics/geostrophic-balance, oceanography/seawater/equation-of-state-of-seawater]
+      - id: oceanography/circulation/sverdrup-balance
+        title: "Sverdrup balance"
+        summary: "How wind-stress curl drives meridional transport in the ocean interior through the beta effect."
+        prerequisites: [oceanography/circulation/ekman-transport, oceanography/circulation/geostrophic-currents]
+      - id: oceanography/circulation/ocean-gyres
+        title: "Subtropical and subpolar gyres"
+        summary: "The basin-scale wind-driven circulation, the great gyres, and convergence zones such as the garbage patches."
+        prerequisites: [oceanography/circulation/sverdrup-balance]
+      - id: oceanography/circulation/western-boundary-currents
+        title: "Western boundary currents"
+        summary: "Why the Gulf Stream and Kuroshio are narrow and fast, Stommel and Munk models, and western intensification."
+        prerequisites: [oceanography/circulation/ocean-gyres]
+      - id: oceanography/circulation/antarctic-circumpolar-current
+        title: "The Antarctic Circumpolar Current"
+        summary: "The strongest current on Earth, its unique zonal channel, fronts, and its role in connecting ocean basins."
+        prerequisites: [oceanography/circulation/geostrophic-currents, oceanography/circulation/ekman-transport]
+      - id: oceanography/circulation/upwelling
+        title: "Coastal and equatorial upwelling"
+        summary: "How alongshore winds and equatorial divergence bring cold, nutrient-rich water to the surface, and the productive upwelling systems."
+        prerequisites: [oceanography/circulation/ekman-transport]
+      - id: oceanography/circulation/mesoscale-eddies
+        title: "Mesoscale eddies and rings"
+        summary: "The ocean weather: eddies of tens to hundreds of kilometres, warm and cold core rings, and their role in transport."
+        prerequisites: [oceanography/circulation/geostrophic-currents, meteorology/weather-systems/baroclinic-instability]
+      - id: oceanography/circulation/equatorial-currents-and-waves
+        title: "Equatorial currents and equatorial waves"
+        summary: "The equatorial undercurrent, equatorial Kelvin and Rossby waves, and how the equatorial ocean adjusts to wind changes."
+        prerequisites: [oceanography/circulation/ekman-transport, oceanography/circulation/geostrophic-currents]
+      - id: oceanography/circulation/el-nino-and-la-nina
+        title: "El Nino and La Nina"
+        summary: "The El Nino-Southern Oscillation: coupled ocean-atmosphere feedbacks in the tropical Pacific, the Bjerknes feedback and recharge oscillator."
+        prerequisites: [oceanography/circulation/equatorial-currents-and-waves, oceanography/circulation/upwelling]
+      - id: oceanography/circulation/deep-water-formation
+        title: "Deep water formation"
+        summary: "Cooling and brine rejection in the Nordic, Labrador, Weddell and Ross Seas, open-ocean convection and overflows."
+        prerequisites: [oceanography/circulation/water-masses-and-ts-diagrams]
+      - id: oceanography/circulation/thermohaline-circulation
+        title: "Thermohaline circulation"
+        summary: "The density-driven overturning of the global ocean, the conveyor belt picture, upwelling of deep water and its timescale."
+        prerequisites: [oceanography/circulation/deep-water-formation]
+      - id: oceanography/circulation/atlantic-meridional-overturning-circulation
+        title: "Atlantic meridional overturning circulation"
+        summary: "The overturning cell of the Atlantic, its heat transport, measurement by mooring arrays and its possible weakening."
+        prerequisites: [oceanography/circulation/thermohaline-circulation]
+      - id: oceanography/circulation/ocean-mixing
+        title: "Ocean mixing"
+        summary: "Turbulent mixing in the surface and bottom layers, breaking internal waves, double diffusion and salt fingers."
+        prerequisites: [fluid-dynamics/geophysical-and-astrophysical-fluid-dynamics/stratification, oceanography/seawater/thermocline-and-pycnocline]
+  - id: oceanography/waves-and-tides
+    title: "Waves and tides"
+    from: OCN.04
+    pages:
+      - id: oceanography/waves-and-tides/linear-wave-theory-and-dispersion
+        title: "Linear wave theory and wave dispersion"
+        summary: "The dispersion relation for surface gravity waves, deep and shallow water limits, phase and group velocity, and particle orbits."
+        prerequisites: [fluid-dynamics/ideal-fluids/gravity-waves]
+      - id: oceanography/waves-and-tides/wind-wave-generation
+        title: "Generation of wind waves"
+        summary: "How wind makes waves, fetch and duration, fully developed seas, and the swell that travels across oceans."
+        prerequisites: [oceanography/waves-and-tides/linear-wave-theory-and-dispersion]
+      - id: oceanography/waves-and-tides/wave-spectra-and-sea-state
+        title: "Wave spectra and sea state"
+        summary: "Significant wave height, wave spectra such as Pierson-Moskowitz and JONSWAP, the Beaufort scale and rogue waves."
+        prerequisites: [oceanography/waves-and-tides/wind-wave-generation]
+      - id: oceanography/waves-and-tides/wave-shoaling-refraction-and-breaking
+        title: "Wave shoaling, refraction and breaking"
+        summary: "How waves change in shallow water, refraction toward headlands, breaker types and surf zone processes."
+        prerequisites: [oceanography/waves-and-tides/linear-wave-theory-and-dispersion]
+      - id: oceanography/waves-and-tides/internal-waves-in-the-ocean
+        title: "Internal waves in the ocean"
+        summary: "Waves on density surfaces, the buoyancy frequency, internal tides and solitons, and their role in mixing."
+        prerequisites: [oceanography/waves-and-tides/linear-wave-theory-and-dispersion, fluid-dynamics/geophysical-and-astrophysical-fluid-dynamics/stratification]
+      - id: oceanography/waves-and-tides/tsunamis
+        title: "Tsunamis"
+        summary: "Generation by earthquakes, landslides and eruptions, propagation as shallow-water waves, run-up and warning systems."
+        prerequisites: [oceanography/waves-and-tides/linear-wave-theory-and-dispersion, geophysics/solid-earth/earthquake-seismology]
+      - id: oceanography/waves-and-tides/storm-surges
+        title: "Storm surges"
+        summary: "Sea-level rise driven by wind stress and low pressure in storms, the effect of shelf shape, and surge forecasting."
+        prerequisites: [oceanography/circulation/ekman-transport, meteorology/weather-systems/tropical-cyclones]
+      - id: oceanography/waves-and-tides/ocean-tides
+        title: "Ocean tides and amphidromic systems"
+        summary: "The dynamic theory of tides, tidal constituents, amphidromic points, co-tidal charts and tidal prediction."
+        prerequisites: [mechanics/gravitation-and-central-forces/tides, oceanography/waves-and-tides/linear-wave-theory-and-dispersion]
+      - id: oceanography/waves-and-tides/tidal-dissipation
+        title: "Tidal dissipation and the Earth-Moon system"
+        summary: "Where tidal energy is lost, the slowing of Earth's rotation, the recession of the Moon and tidal energy resources."
+        prerequisites: [oceanography/waves-and-tides/ocean-tides]
+  - id: oceanography/coasts-and-sea-ice
+    title: "Coasts, estuaries and sea ice"
+    from: OCN.05
+    pages:
+      - id: oceanography/coasts-and-sea-ice/estuaries
+        title: "Estuaries"
+        summary: "Mixing of river and sea water, salt-wedge, partially mixed and well-mixed estuaries, and estuarine circulation."
+        prerequisites: [oceanography/seawater/seawater-composition-and-salinity, oceanography/waves-and-tides/ocean-tides]
+      - id: oceanography/coasts-and-sea-ice/beach-dynamics-and-longshore-drift
+        title: "Beach dynamics and longshore drift"
+        summary: "Seasonal beach profiles, longshore currents and sediment transport, rip currents and the effects of coastal structures."
+        prerequisites: [oceanography/waves-and-tides/wave-shoaling-refraction-and-breaking]
+      - id: oceanography/coasts-and-sea-ice/sea-ice-formation
+        title: "Sea ice formation and growth"
+        summary: "Freezing of seawater, brine rejection, frazil and pancake ice, and the thermodynamic growth of sea ice."
+        prerequisites: [oceanography/seawater/seawater-composition-and-salinity, thermodynamics/temperature-and-heat/latent-heat]
+      - id: oceanography/coasts-and-sea-ice/sea-ice-dynamics-and-extent
+        title: "Sea ice dynamics and extent"
+        summary: "Drift of sea ice under wind and currents, leads and ridges, and the seasonal cycle of Arctic and Antarctic ice extent."
+        prerequisites: [oceanography/coasts-and-sea-ice/sea-ice-formation]
+  - id: oceanography/ocean-chemistry-and-life
+    title: "Ocean chemistry and productivity"
+    from: OCN.06
+    pages:
+      - id: oceanography/ocean-chemistry-and-life/dissolved-oxygen-in-the-ocean
+        title: "Dissolved oxygen and oxygen minimum zones"
+        summary: "Oxygen solubility, ventilation and respiration, oxygen minimum zones and the observed deoxygenation of the ocean."
+        prerequisites: [oceanography/seawater/seawater-composition-and-salinity, oceanography/seawater/thermocline-and-pycnocline]
+      - id: oceanography/ocean-chemistry-and-life/nutrients-in-the-ocean
+        title: "Nutrients in the ocean"
+        summary: "Nitrate, phosphate and silicate, the Redfield ratio, and vertical nutrient profiles shaped by uptake and remineralisation."
+        prerequisites: [environmental-chemistry/water-and-carbon/nitrogen-and-phosphorus-cycles]
+      - id: oceanography/ocean-chemistry-and-life/iron-and-trace-metals-in-the-ocean
+        title: "Iron and trace metals in the ocean"
+        summary: "Iron limitation in high-nutrient low-chlorophyll regions, dust and sediment sources, and iron fertilisation experiments."
+        prerequisites: [oceanography/ocean-chemistry-and-life/nutrients-in-the-ocean]
+      - id: oceanography/ocean-chemistry-and-life/marine-primary-productivity
+        title: "Marine primary productivity"
+        summary: "Phytoplankton growth limited by light and nutrients, the spring bloom, Sverdrup's critical depth and global patterns."
+        prerequisites: [oceanography/ocean-chemistry-and-life/nutrients-in-the-ocean, oceanography/seawater/light-in-the-ocean, ecology/ecosystems-and-biosphere/primary-production]
+      - id: oceanography/ocean-chemistry-and-life/ocean-carbon-pumps
+        title: "Solubility and biological carbon pumps"
+        summary: "How the ocean stores carbon: the solubility pump, the biological pump of sinking organic matter and the carbonate counter-pump."
+        prerequisites: [environmental-chemistry/water-and-carbon/carbonate-system-and-ocean-acidification, oceanography/ocean-chemistry-and-life/marine-primary-productivity]
+  - id: oceanography/observing-and-climate
+    title: "Observing the ocean and the ocean in climate"
+    from: OCN.07
+    pages:
+      - id: oceanography/observing-and-climate/ctd-and-hydrographic-surveys
+        title: "CTD instruments and hydrographic surveys"
+        summary: "Measuring conductivity, temperature and depth from ships, water sampling rosettes, and repeat hydrography sections."
+        prerequisites: [oceanography/seawater/measuring-salinity]
+      - id: oceanography/observing-and-climate/argo-and-autonomous-platforms
+        title: "Argo floats and autonomous platforms"
+        summary: "The global array of profiling floats, gliders, moorings and drifters, and what they have revealed about the ocean."
+        prerequisites: [oceanography/observing-and-climate/ctd-and-hydrographic-surveys]
+      - id: oceanography/observing-and-climate/satellite-altimetry
+        title: "Satellite altimetry"
+        summary: "Measuring sea-surface height from space, orbit and correction errors, and mapping currents, eddies and sea level."
+        prerequisites: [oceanography/circulation/geostrophic-currents]
+      - id: oceanography/observing-and-climate/satellite-ocean-colour-and-temperature
+        title: "Satellite sea-surface temperature and ocean colour"
+        summary: "Infrared and microwave sea-surface temperature, chlorophyll from ocean colour, and satellite salinity."
+        prerequisites: [oceanography/seawater/light-in-the-ocean, oceanography/ocean-chemistry-and-life/marine-primary-productivity]
+      - id: oceanography/observing-and-climate/ocean-circulation-models
+        title: "Ocean circulation models"
+        summary: "Numerical models of the ocean: grids, vertical coordinates, eddy parameterisation and coupling to the atmosphere."
+        prerequisites: [oceanography/circulation/thermohaline-circulation, geophysics/climate-and-energy/climate-models]
+      - id: oceanography/observing-and-climate/ocean-in-the-climate-system
+        title: "The ocean in the climate system"
+        summary: "The ocean's heat capacity, poleward heat transport, uptake of carbon and its role in setting climate timescales."
+        prerequisites: [oceanography/circulation/thermohaline-circulation, geophysics/climate-and-energy/earths-radiative-balance]

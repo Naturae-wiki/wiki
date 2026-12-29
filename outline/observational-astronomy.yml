@@ -1,0 +1,405 @@
+area: observational-astronomy
+title: Observational astronomy
+sections:
+- id: observational-astronomy/spherical-astronomy
+  title: Spherical astronomy
+  from: OBS.01
+  pages:
+  - id: observational-astronomy/spherical-astronomy/celestial-sphere
+    title: The celestial sphere
+    summary: The model of the sky as a sphere centred on the observer, with its poles, equator, horizon, meridian and zenith.
+    prerequisites: []
+  - id: observational-astronomy/spherical-astronomy/spherical-trigonometry-in-astronomy
+    title: Spherical trigonometry in astronomy
+    summary: Spherical triangles, the cosine and sine rules on the sphere and their use to compute angles between objects in the sky.
+    prerequisites:
+    - observational-astronomy/spherical-astronomy/celestial-sphere
+  - id: observational-astronomy/spherical-astronomy/diurnal-motion
+    title: Diurnal motion, rising and setting
+    summary: The apparent daily rotation of the sky, circumpolar stars, hour angle and the times of rising, setting and culmination.
+    prerequisites:
+    - observational-astronomy/spherical-astronomy/celestial-sphere
+    - astrophysics/observational-foundations/celestial-coordinates
+  - id: observational-astronomy/spherical-astronomy/coordinate-transformations-on-the-sky
+    title: Transformations between celestial coordinate systems
+    summary: Converting between horizontal, equatorial, ecliptic and galactic coordinates with rotation matrices and spherical trigonometry.
+    prerequisites:
+    - observational-astronomy/spherical-astronomy/spherical-trigonometry-in-astronomy
+    - observational-astronomy/spherical-astronomy/diurnal-motion
+  - id: observational-astronomy/spherical-astronomy/ecliptic-and-the-annual-motion-of-the-sun
+    title: The ecliptic and the Sun's annual motion
+    summary: The Sun's yearly path among the stars, the obliquity of the ecliptic, equinoxes, solstices and the zodiac.
+    prerequisites:
+    - observational-astronomy/spherical-astronomy/celestial-sphere
+  - id: observational-astronomy/spherical-astronomy/seasons
+    title: The seasons
+    summary: Why axial tilt, not distance, causes the seasons, with day length and solar elevation computed for different latitudes.
+    prerequisites:
+    - observational-astronomy/spherical-astronomy/ecliptic-and-the-annual-motion-of-the-sun
+  - id: observational-astronomy/spherical-astronomy/sidereal-time
+    title: Sidereal and solar time
+    summary: The difference between the sidereal and solar day, local sidereal time and its use in pointing telescopes.
+    prerequisites:
+    - observational-astronomy/spherical-astronomy/diurnal-motion
+    - observational-astronomy/spherical-astronomy/ecliptic-and-the-annual-motion-of-the-sun
+  - id: observational-astronomy/spherical-astronomy/equation-of-time
+    title: The equation of time
+    summary: Why sundials run fast or slow through the year, from orbital eccentricity and obliquity, and the analemma.
+    prerequisites:
+    - observational-astronomy/spherical-astronomy/sidereal-time
+    - mechanics/gravitation-and-central-forces/keplers-laws
+  - id: observational-astronomy/spherical-astronomy/precession-of-the-equinoxes
+    title: Precession and nutation of Earth's axis
+    summary: The slow conical motion of Earth's rotation axis caused by lunisolar torques and its effect on coordinates and the zodiac.
+    prerequisites:
+    - observational-astronomy/spherical-astronomy/ecliptic-and-the-annual-motion-of-the-sun
+    - mechanics/rigid-body/precession-and-nutation
+  - id: observational-astronomy/spherical-astronomy/atmospheric-refraction-and-extinction
+    title: Atmospheric refraction and extinction
+    summary: How the atmosphere bends starlight and dims it as a function of airmass, and how both effects are corrected.
+    prerequisites:
+    - observational-astronomy/spherical-astronomy/diurnal-motion
+    - optics/geometrical-optics/reflection-and-refraction
+  - id: observational-astronomy/spherical-astronomy/aberration-of-starlight
+    title: Aberration of starlight
+    summary: The apparent shift of star positions caused by Earth's velocity, its discovery by Bradley and its relativistic form.
+    prerequisites:
+    - astrophysics/observational-foundations/celestial-coordinates
+    - relativity/special-relativity/relativistic-velocity-addition
+  - id: observational-astronomy/spherical-astronomy/proper-motion-and-space-velocity
+    title: Proper motion and space velocity
+    summary: Measuring the angular motion of stars across the sky and combining it with radial velocity and distance into space motion.
+    prerequisites:
+    - astrophysics/observational-foundations/celestial-coordinates
+    - astrophysics/observational-foundations/astronomical-distances
+  - id: observational-astronomy/spherical-astronomy/astronomical-reference-frames
+    title: Astronomical reference frames
+    summary: Realising fixed directions in the sky with quasars and stars, from fundamental catalogues to the ICRS and Gaia frame.
+    prerequisites:
+    - observational-astronomy/spherical-astronomy/precession-of-the-equinoxes
+    - observational-astronomy/spherical-astronomy/proper-motion-and-space-velocity
+- id: observational-astronomy/moon-eclipses-and-time
+  title: The Moon, eclipses, time and calendars
+  from: OBS.02
+  pages:
+  - id: observational-astronomy/moon-eclipses-and-time/lunar-phases
+    title: Lunar phases and the synodic month
+    summary: Why the Moon shows phases, the difference between sidereal and synodic months, and the timing of moonrise.
+    prerequisites:
+    - observational-astronomy/spherical-astronomy/ecliptic-and-the-annual-motion-of-the-sun
+  - id: observational-astronomy/moon-eclipses-and-time/lunar-orbit-and-libration
+    title: The Moon's orbit, nodes and libration
+    summary: The inclined, precessing lunar orbit, its regression of the nodes and the librations that let us see 59 percent of the surface.
+    prerequisites:
+    - observational-astronomy/moon-eclipses-and-time/lunar-phases
+  - id: observational-astronomy/moon-eclipses-and-time/solar-eclipses
+    title: Solar eclipses
+    summary: Total, annular and partial solar eclipses, the geometry of umbra and penumbra, and their scientific uses.
+    prerequisites:
+    - observational-astronomy/moon-eclipses-and-time/lunar-orbit-and-libration
+  - id: observational-astronomy/moon-eclipses-and-time/lunar-eclipses
+    title: Lunar eclipses
+    summary: How the Moon passes through Earth's shadow, why it turns red, and the eclipse conditions at the nodes.
+    prerequisites:
+    - observational-astronomy/moon-eclipses-and-time/lunar-orbit-and-libration
+  - id: observational-astronomy/moon-eclipses-and-time/eclipse-seasons-and-the-saros
+    title: Eclipse seasons and the saros cycle
+    summary: Why eclipses come in seasons and repeat in cycles such as the saros, and how ancient astronomers predicted them.
+    prerequisites:
+    - observational-astronomy/moon-eclipses-and-time/solar-eclipses
+    - observational-astronomy/moon-eclipses-and-time/lunar-eclipses
+  - id: observational-astronomy/moon-eclipses-and-time/transits-and-lunar-occultations
+    title: Planetary transits and lunar occultations
+    summary: Transits of Mercury and Venus across the Sun and occultations of stars by the Moon, with their historical and modern uses.
+    prerequisites:
+    - observational-astronomy/moon-eclipses-and-time/solar-eclipses
+  - id: observational-astronomy/moon-eclipses-and-time/astronomical-time-scales
+    title: Astronomical time scales
+    summary: Universal Time, atomic time, Terrestrial Time, leap seconds and the Julian date used to time astronomical events.
+    prerequisites:
+    - observational-astronomy/spherical-astronomy/sidereal-time
+    - observational-astronomy/spherical-astronomy/equation-of-time
+  - id: observational-astronomy/moon-eclipses-and-time/calendars
+    title: Calendars
+    summary: Lunar, solar and lunisolar calendars, the Julian and Gregorian reforms and the astronomical cycles they try to match.
+    prerequisites:
+    - observational-astronomy/moon-eclipses-and-time/lunar-phases
+    - observational-astronomy/spherical-astronomy/seasons
+  - id: observational-astronomy/moon-eclipses-and-time/astronomical-units-and-constants
+    title: Astronomical units and constants
+    summary: The astronomical unit, parsec, light year, solar and Earth units and the IAU system of astronomical constants.
+    prerequisites:
+    - experimental-methods/measurement-and-uncertainty/si-units
+- id: observational-astronomy/telescopes-and-detectors
+  title: Telescopes and detectors
+  from: OBS.03
+  pages:
+  - id: observational-astronomy/telescopes-and-detectors/telescope-optical-designs
+    title: Telescope optical designs
+    summary: Refractors and reflectors, Newtonian, Cassegrain, Ritchey-Chretien and Schmidt designs, and the aberrations each controls.
+    prerequisites:
+    - optics/geometrical-optics/optical-instruments
+    - optics/geometrical-optics/optical-aberrations
+  - id: observational-astronomy/telescopes-and-detectors/telescope-mounts-and-tracking
+    title: Telescope mounts and tracking
+    summary: Equatorial and altazimuth mounts, field rotation and how telescopes track objects across the sky.
+    prerequisites:
+    - observational-astronomy/telescopes-and-detectors/telescope-optical-designs
+    - observational-astronomy/spherical-astronomy/diurnal-motion
+  - id: observational-astronomy/telescopes-and-detectors/light-gathering-and-angular-resolution
+    title: Light-gathering power, plate scale and angular resolution
+    summary: How aperture and focal length set the brightness, scale and sharpness of a telescope image, up to the diffraction limit.
+    prerequisites:
+    - observational-astronomy/telescopes-and-detectors/telescope-optical-designs
+    - optics/wave-optics/resolving-power
+  - id: observational-astronomy/telescopes-and-detectors/astronomical-seeing
+    title: Atmospheric turbulence and seeing
+    summary: How turbulence blurs star images, the Fried parameter, seeing disks and why observatories are built on high dry sites.
+    prerequisites:
+    - observational-astronomy/telescopes-and-detectors/light-gathering-and-angular-resolution
+    - fluid-dynamics/instabilities-and-turbulence/kolmogorov-cascade
+  - id: observational-astronomy/telescopes-and-detectors/adaptive-optics
+    title: Adaptive optics
+    summary: Correcting atmospheric distortion in real time with wavefront sensors, deformable mirrors and laser guide stars.
+    prerequisites:
+    - observational-astronomy/telescopes-and-detectors/astronomical-seeing
+  - id: observational-astronomy/telescopes-and-detectors/ccd-detectors
+    title: Charge-coupled devices in astronomy
+    summary: How CCDs convert photons to charge, their quantum efficiency, readout and why they replaced photographic plates.
+    prerequisites:
+    - experimental-methods/detectors-and-accelerators/semiconductor-detectors
+  - id: observational-astronomy/telescopes-and-detectors/ccd-noise-and-signal-to-noise
+    title: Detector noise and the CCD signal-to-noise equation
+    summary: Photon, dark-current, read and sky noise in astronomical imaging and how to compute exposure times from the CCD equation.
+    prerequisites:
+    - observational-astronomy/telescopes-and-detectors/ccd-detectors
+    - experimental-methods/instrumentation/noise-in-measurements
+  - id: observational-astronomy/telescopes-and-detectors/coronagraphy-and-high-contrast-imaging
+    title: Coronagraphy and high-contrast imaging
+    summary: Suppressing starlight to image faint companions and discs, with coronagraphs, adaptive optics and differential imaging.
+    prerequisites:
+    - observational-astronomy/telescopes-and-detectors/adaptive-optics
+- id: observational-astronomy/photometry-astrometry-and-spectroscopy
+  title: Photometry, astrometry and spectroscopy
+  from: OBS.04
+  pages:
+  - id: observational-astronomy/photometry-astrometry-and-spectroscopy/photometric-systems
+    title: Photometric systems
+    summary: Standard filter systems such as Johnson-Cousins UBVRI, SDSS ugriz and infrared JHK, and the definition of zero points.
+    prerequisites:
+    - astrophysics/observational-foundations/magnitudes
+  - id: observational-astronomy/photometry-astrometry-and-spectroscopy/aperture-and-psf-photometry
+    title: Aperture and PSF photometry
+    summary: Measuring the flux of stars in images by summing pixels in an aperture or fitting the point-spread function.
+    prerequisites:
+    - observational-astronomy/photometry-astrometry-and-spectroscopy/photometric-systems
+    - observational-astronomy/telescopes-and-detectors/ccd-noise-and-signal-to-noise
+  - id: observational-astronomy/photometry-astrometry-and-spectroscopy/photometric-calibration
+    title: Photometric calibration and standard stars
+    summary: Turning instrumental magnitudes into standard ones with standard stars, extinction coefficients and colour terms.
+    prerequisites:
+    - observational-astronomy/photometry-astrometry-and-spectroscopy/aperture-and-psf-photometry
+    - observational-astronomy/spherical-astronomy/atmospheric-refraction-and-extinction
+  - id: observational-astronomy/photometry-astrometry-and-spectroscopy/astrometry
+    title: Astrometry
+    summary: Measuring precise positions of celestial objects on images and fitting plate solutions against reference catalogues.
+    prerequisites:
+    - observational-astronomy/spherical-astronomy/astronomical-reference-frames
+    - observational-astronomy/telescopes-and-detectors/ccd-detectors
+  - id: observational-astronomy/photometry-astrometry-and-spectroscopy/measuring-trigonometric-parallax
+    title: Measuring trigonometric parallax
+    summary: How the annual parallactic ellipse of a star is measured and separated from proper motion, and the error budget involved.
+    prerequisites:
+    - observational-astronomy/photometry-astrometry-and-spectroscopy/astrometry
+    - astrophysics/observational-foundations/astronomical-distances
+  - id: observational-astronomy/photometry-astrometry-and-spectroscopy/space-astrometry
+    title: Space astrometry with Hipparcos and Gaia
+    summary: How scanning satellites measure positions, parallaxes and proper motions for billions of stars at microarcsecond precision.
+    prerequisites:
+    - observational-astronomy/photometry-astrometry-and-spectroscopy/measuring-trigonometric-parallax
+  - id: observational-astronomy/photometry-astrometry-and-spectroscopy/spectrograph-design
+    title: Spectrograph design
+    summary: Slit, grating, prism and echelle spectrographs, resolving power and the trade-off between resolution and throughput.
+    prerequisites:
+    - optics/wave-optics/diffraction-gratings
+    - astrophysics/observational-foundations/astronomical-spectroscopy
+  - id: observational-astronomy/photometry-astrometry-and-spectroscopy/multi-object-and-integral-field-spectroscopy
+    title: Multi-object and integral-field spectroscopy
+    summary: Fibre and slit-mask spectrographs that observe many objects at once, and integral-field units that take a spectrum at every pixel.
+    prerequisites:
+    - observational-astronomy/photometry-astrometry-and-spectroscopy/spectrograph-design
+  - id: observational-astronomy/photometry-astrometry-and-spectroscopy/measuring-radial-velocities
+    title: Measuring radial velocities
+    summary: Cross-correlation, calibration with gas cells and laser combs, and the precision limits of Doppler measurements.
+    prerequisites:
+    - observational-astronomy/photometry-astrometry-and-spectroscopy/spectrograph-design
+    - mechanics/mechanical-waves/doppler-effect
+  - id: observational-astronomy/photometry-astrometry-and-spectroscopy/astronomical-polarimetry
+    title: Astronomical polarimetry
+    summary: Measuring the polarization of starlight with Stokes parameters and what it reveals about dust, magnetic fields and scattering.
+    prerequisites:
+    - optics/wave-optics/polarization-of-light
+- id: observational-astronomy/data-and-surveys
+  title: Data reduction and sky surveys
+  from: OBS.05
+  pages:
+  - id: observational-astronomy/data-and-surveys/ccd-image-reduction
+    title: CCD image reduction
+    summary: The standard steps of bias subtraction, dark correction, flat fielding and cosmic-ray removal for astronomical images.
+    prerequisites:
+    - observational-astronomy/telescopes-and-detectors/ccd-noise-and-signal-to-noise
+  - id: observational-astronomy/data-and-surveys/spectroscopic-data-reduction
+    title: Spectroscopic data reduction
+    summary: Extracting one-dimensional spectra, wavelength calibration with arc lamps, sky subtraction and flux calibration.
+    prerequisites:
+    - observational-astronomy/data-and-surveys/ccd-image-reduction
+    - observational-astronomy/photometry-astrometry-and-spectroscopy/spectrograph-design
+  - id: observational-astronomy/data-and-surveys/source-extraction-and-catalogues
+    title: Source detection and catalogue construction
+    summary: Finding sources in images, measuring their properties and cross-matching catalogues across wavelengths.
+    prerequisites:
+    - observational-astronomy/data-and-surveys/ccd-image-reduction
+  - id: observational-astronomy/data-and-surveys/sky-surveys
+    title: Sky surveys
+    summary: Large imaging and spectroscopic surveys from photographic atlases to SDSS, 2MASS and the Rubin Observatory, and what they enable.
+    prerequisites:
+    - observational-astronomy/data-and-surveys/source-extraction-and-catalogues
+    - observational-astronomy/photometry-astrometry-and-spectroscopy/photometric-systems
+  - id: observational-astronomy/data-and-surveys/time-domain-astronomy
+    title: Time-domain astronomy and transient surveys
+    summary: Repeated imaging of the sky to discover variables and transients, difference imaging and alert streams.
+    prerequisites:
+    - observational-astronomy/data-and-surveys/sky-surveys
+- id: observational-astronomy/multiwavelength-astronomy
+  title: Astronomy across the spectrum
+  from: OBS.06
+  pages:
+  - id: observational-astronomy/multiwavelength-astronomy/atmospheric-transmission-windows
+    title: Atmospheric transmission windows
+    summary: Which wavelengths reach the ground, why water, ozone and ions block the rest, and where telescopes must be placed.
+    prerequisites:
+    - observational-astronomy/spherical-astronomy/atmospheric-refraction-and-extinction
+  - id: observational-astronomy/multiwavelength-astronomy/observing-from-space
+    title: Observing from space
+    summary: Why telescopes go to space, the orbits used including the Sun-Earth L2 point, and thermal and pointing design.
+    prerequisites:
+    - observational-astronomy/multiwavelength-astronomy/atmospheric-transmission-windows
+    - mechanics/gravitation-and-central-forces/lagrange-points
+  - id: observational-astronomy/multiwavelength-astronomy/radio-telescopes-and-receivers
+    title: Radio telescopes and receivers
+    summary: Dish antennas, beam patterns, heterodyne receivers and system temperature in single-dish radio astronomy.
+    prerequisites:
+    - observational-astronomy/multiwavelength-astronomy/atmospheric-transmission-windows
+    - electromagnetism/radiation/antennas
+  - id: observational-astronomy/multiwavelength-astronomy/radio-interferometry-and-aperture-synthesis
+    title: Radio interferometry and aperture synthesis
+    summary: Combining antennas to measure visibilities, filling the uv-plane with Earth rotation and reconstructing images.
+    prerequisites:
+    - observational-astronomy/multiwavelength-astronomy/radio-telescopes-and-receivers
+    - optics/coherence/van-cittert-zernike-theorem
+  - id: observational-astronomy/multiwavelength-astronomy/very-long-baseline-interferometry
+    title: Very long baseline interferometry
+    summary: Correlating telescopes across continents for microarcsecond resolution, used in geodesy and to image black hole shadows.
+    prerequisites:
+    - observational-astronomy/multiwavelength-astronomy/radio-interferometry-and-aperture-synthesis
+  - id: observational-astronomy/multiwavelength-astronomy/optical-and-infrared-interferometry
+    title: Optical and infrared interferometry
+    summary: Combining light from separated optical telescopes to resolve stellar discs and close binaries despite atmospheric turbulence.
+    prerequisites:
+    - observational-astronomy/multiwavelength-astronomy/radio-interferometry-and-aperture-synthesis
+    - observational-astronomy/telescopes-and-detectors/astronomical-seeing
+  - id: observational-astronomy/multiwavelength-astronomy/infrared-astronomy
+    title: Infrared astronomy
+    summary: Infrared detectors, cooled telescopes, thermal background and what the infrared reveals about dust, cool stars and distant galaxies.
+    prerequisites:
+    - observational-astronomy/multiwavelength-astronomy/atmospheric-transmission-windows
+    - observational-astronomy/telescopes-and-detectors/ccd-detectors
+  - id: observational-astronomy/multiwavelength-astronomy/ultraviolet-astronomy
+    title: Ultraviolet astronomy
+    summary: Observing in the ultraviolet from space, its detectors and optics, and its use for hot stars and the interstellar medium.
+    prerequisites:
+    - observational-astronomy/multiwavelength-astronomy/observing-from-space
+  - id: observational-astronomy/multiwavelength-astronomy/x-ray-telescopes
+    title: X-ray telescopes and grazing-incidence optics
+    summary: Focusing X-rays with nested grazing-incidence mirrors, X-ray detectors and the hot universe they reveal.
+    prerequisites:
+    - observational-astronomy/multiwavelength-astronomy/observing-from-space
+  - id: observational-astronomy/multiwavelength-astronomy/gamma-ray-observatories
+    title: Gamma-ray observatories in space
+    summary: Coded masks, Compton telescopes and pair-conversion telescopes for detecting gamma rays from space.
+    prerequisites:
+    - observational-astronomy/multiwavelength-astronomy/x-ray-telescopes
+  - id: observational-astronomy/multiwavelength-astronomy/imaging-atmospheric-cherenkov-telescopes
+    title: Imaging atmospheric Cherenkov telescopes
+    summary: Ground-based detection of very-high-energy gamma rays through the Cherenkov light of air showers.
+    prerequisites:
+    - observational-astronomy/multiwavelength-astronomy/gamma-ray-observatories
+    - astrophysics/high-energy-astrophysics/cosmic-rays
+- id: observational-astronomy/history-of-astronomy
+  title: History of astronomy
+  from: OBS.07
+  pages:
+  - id: observational-astronomy/history-of-astronomy/ancient-astronomy
+    title: Astronomy in ancient Mesopotamia, Egypt and China
+    summary: Early sky records, Babylonian mathematical astronomy and its eclipse predictions, and calendrical astronomy in Egypt and China.
+    prerequisites:
+    - observational-astronomy/spherical-astronomy/celestial-sphere
+  - id: observational-astronomy/history-of-astronomy/greek-astronomy
+    title: Greek astronomy
+    summary: Spherical Earth and cosmos, Eudoxus's spheres, Aristarchus's distances and Hipparchus's discovery of precession.
+    prerequisites:
+    - observational-astronomy/history-of-astronomy/ancient-astronomy
+    - history-and-philosophy-of-physics/history-of-physics/ancient-and-medieval-physics
+  - id: observational-astronomy/history-of-astronomy/ptolemaic-system
+    title: The Ptolemaic system
+    summary: The geocentric model of the Almagest with deferents, epicycles and equants, and how well it predicted planetary positions.
+    prerequisites:
+    - observational-astronomy/history-of-astronomy/greek-astronomy
+  - id: observational-astronomy/history-of-astronomy/islamic-and-medieval-astronomy
+    title: Islamic and medieval European astronomy
+    summary: Observatories, improved tables and critiques of Ptolemy in the Islamic world, and the transmission of astronomy to Europe.
+    prerequisites:
+    - observational-astronomy/history-of-astronomy/ptolemaic-system
+  - id: observational-astronomy/history-of-astronomy/copernican-revolution
+    title: Copernicus and the heliocentric system
+    summary: The heliocentric model of De revolutionibus, what it explained, what it did not, and its slow reception.
+    prerequisites:
+    - observational-astronomy/history-of-astronomy/ptolemaic-system
+    - history-and-philosophy-of-physics/history-of-physics/scientific-revolution
+  - id: observational-astronomy/history-of-astronomy/tycho-brahe
+    title: Tycho Brahe and precision naked-eye astronomy
+    summary: Tycho's instruments and observations, the new star of 1572, the comet of 1577 and his geo-heliocentric model.
+    prerequisites:
+    - observational-astronomy/history-of-astronomy/copernican-revolution
+  - id: observational-astronomy/history-of-astronomy/kepler-and-the-laws-of-planetary-motion
+    title: Kepler and the discovery of planetary laws
+    summary: How Kepler used Tycho's Mars data to find elliptical orbits and his three laws, and his physical ideas about the Sun.
+    prerequisites:
+    - observational-astronomy/history-of-astronomy/tycho-brahe
+    - mechanics/gravitation-and-central-forces/keplers-laws
+  - id: observational-astronomy/history-of-astronomy/galileos-telescopic-discoveries
+    title: Galileo's telescopic discoveries
+    summary: The Moon's mountains, Jupiter's moons, the phases of Venus and sunspots, and their role in the Copernican debate.
+    prerequisites:
+    - observational-astronomy/history-of-astronomy/copernican-revolution
+  - id: observational-astronomy/history-of-astronomy/herschel-and-the-structure-of-the-heavens
+    title: William Herschel and the structure of the heavens
+    summary: Herschel's large reflectors, the discovery of Uranus and infrared light, star gauging and catalogues of nebulae.
+    prerequisites:
+    - observational-astronomy/history-of-astronomy/galileos-telescopic-discoveries
+  - id: observational-astronomy/history-of-astronomy/birth-of-astrophysics
+    title: Spectroscopy and the birth of astrophysics
+    summary: Fraunhofer lines, Kirchhoff and Bunsen, stellar spectra, photography and the first measured parallaxes in the nineteenth century.
+    prerequisites:
+    - observational-astronomy/history-of-astronomy/herschel-and-the-structure-of-the-heavens
+    - astrophysics/observational-foundations/astronomical-spectroscopy
+  - id: observational-astronomy/history-of-astronomy/great-debate-and-the-discovery-of-galaxies
+    title: The Great Debate and the discovery of galaxies
+    summary: The Shapley-Curtis debate, Leavitt's period-luminosity law and Hubble's proof that spiral nebulae are distant galaxies.
+    prerequisites:
+    - observational-astronomy/history-of-astronomy/birth-of-astrophysics
+  - id: observational-astronomy/history-of-astronomy/twentieth-century-observational-astronomy
+    title: Observational astronomy in the twentieth century
+    summary: Giant optical telescopes, radio astronomy, space observatories and digital detectors, and how they transformed astronomy.
+    prerequisites:
+    - observational-astronomy/history-of-astronomy/great-debate-and-the-discovery-of-galaxies

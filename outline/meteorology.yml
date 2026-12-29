@@ -1,0 +1,271 @@
+area: meteorology
+title: "Meteorology"
+sections:
+  - id: meteorology/atmosphere
+    title: "The atmosphere and its state"
+    from: MET.01
+    pages:
+      - id: meteorology/atmosphere/composition-of-the-atmosphere
+        title: "Composition of the atmosphere"
+        summary: "The permanent and variable gases of dry air, water vapour, trace gases and aerosols, and how the composition has changed over time."
+        prerequisites: []
+      - id: meteorology/atmosphere/vertical-structure-of-the-atmosphere
+        title: "Vertical structure of the atmosphere"
+        summary: "Troposphere, stratosphere, mesosphere and thermosphere, the temperature profile that defines them, and the tropopause."
+        prerequisites: [meteorology/atmosphere/composition-of-the-atmosphere, aerospace-engineering/aerodynamics/standard-atmosphere]
+      - id: meteorology/atmosphere/atmospheric-pressure-and-its-measurement
+        title: "Atmospheric pressure and its measurement"
+        summary: "Pressure as the weight of the air column, mercury and aneroid barometers, units, and reduction of station pressure to sea level."
+        prerequisites: [fluid-dynamics/fluid-statics/hydrostatic-pressure]
+      - id: meteorology/atmosphere/hypsometric-equation
+        title: "Hypsometric equation and geopotential height"
+        summary: "The thickness of a layer between two pressure levels, geopotential height and why upper-air charts use constant-pressure surfaces."
+        prerequisites: [meteorology/atmosphere/atmospheric-pressure-and-its-measurement, thermodynamics/temperature-and-heat/ideal-gas-law]
+      - id: meteorology/atmosphere/air-temperature-and-its-measurement
+        title: "Air temperature and its measurement"
+        summary: "Thermometers and radiation screens, daily maximum and minimum, and errors from sun, wind and siting."
+        prerequisites: [thermodynamics/temperature-and-heat/thermometry]
+      - id: meteorology/atmosphere/atmospheric-humidity-variables
+        title: "Atmospheric humidity variables"
+        summary: "Vapour pressure, mixing ratio, specific and relative humidity, dew point and virtual temperature as used in meteorology."
+        prerequisites: [energy-engineering/thermal-power-and-refrigeration/psychrometrics, thermodynamics/thermodynamic-phase-transitions/clausius-clapeyron-equation]
+      - id: meteorology/atmosphere/surface-energy-balance
+        title: "Surface energy balance"
+        summary: "Net radiation at the ground split into sensible, latent and ground heat fluxes, the Bowen ratio, and its daily cycle."
+        prerequisites: [geophysics/climate-and-energy/earths-radiative-balance]
+      - id: meteorology/atmosphere/atmospheric-boundary-layer
+        title: "The atmospheric boundary layer"
+        summary: "The turbulent lowest kilometre: daytime mixed layer, nocturnal stable layer, inversions and the logarithmic wind profile."
+        prerequisites: [meteorology/atmosphere/surface-energy-balance, fluid-dynamics/viscous-fluids/boundary-layer]
+  - id: meteorology/clouds-and-precipitation
+    title: "Stability, clouds and precipitation"
+    from: MET.02
+    pages:
+      - id: meteorology/clouds-and-precipitation/thermodynamic-diagrams
+        title: "Thermodynamic diagrams"
+        summary: "Skew-T and tephigram charts, plotting a sounding, and reading lifting condensation level, dry and moist adiabats."
+        prerequisites: [geophysics/atmosphere-and-ocean/atmospheric-thermodynamics]
+      - id: meteorology/clouds-and-precipitation/atmospheric-stability-and-convection
+        title: "Atmospheric stability and convection"
+        summary: "Stable, unstable and conditionally unstable air, parcel theory, CAPE and convective inhibition as predictors of weather."
+        prerequisites: [meteorology/clouds-and-precipitation/thermodynamic-diagrams]
+      - id: meteorology/clouds-and-precipitation/cloud-formation-mechanisms
+        title: "Lifting mechanisms and cloud formation"
+        summary: "How air is lifted to saturation by convection, orography, fronts and convergence, and the cloud base that results."
+        prerequisites: [meteorology/clouds-and-precipitation/atmospheric-stability-and-convection]
+      - id: meteorology/clouds-and-precipitation/cloud-classification
+        title: "Cloud classification"
+        summary: "The ten cloud genera by height and form, from cirrus to cumulonimbus, and what each type says about the weather."
+        prerequisites: [meteorology/clouds-and-precipitation/cloud-formation-mechanisms]
+      - id: meteorology/clouds-and-precipitation/precipitation-processes
+        title: "Precipitation processes"
+        summary: "How cloud droplets become raindrops: collision and coalescence in warm clouds and the Bergeron ice-crystal process in cold clouds."
+        prerequisites: [geophysics/atmosphere-and-ocean/cloud-physics]
+      - id: meteorology/clouds-and-precipitation/precipitation-types
+        title: "Rain, snow, sleet, freezing rain and hail"
+        summary: "How the temperature profile below the cloud decides the precipitation type, and how hailstones grow in strong updrafts."
+        prerequisites: [meteorology/clouds-and-precipitation/precipitation-processes, meteorology/clouds-and-precipitation/thermodynamic-diagrams]
+      - id: meteorology/clouds-and-precipitation/fog
+        title: "Fog"
+        summary: "Radiation, advection, upslope, steam and frontal fog, the conditions that form and clear each, and dew and frost."
+        prerequisites: [meteorology/atmosphere/atmospheric-humidity-variables, meteorology/atmosphere/atmospheric-boundary-layer]
+      - id: meteorology/clouds-and-precipitation/orographic-precipitation
+        title: "Orographic precipitation and rain shadows"
+        summary: "Forced ascent over mountains, enhanced windward rain, dry leeward slopes and the warm foehn wind."
+        prerequisites: [meteorology/clouds-and-precipitation/cloud-formation-mechanisms]
+  - id: meteorology/winds
+    title: "Winds and the forces that drive them"
+    from: MET.03
+    pages:
+      - id: meteorology/winds/forces-on-air-parcels
+        title: "Forces acting on air"
+        summary: "Pressure gradient force, Coriolis force, friction and gravity, and their relative sizes at different scales of motion."
+        prerequisites: [meteorology/atmosphere/atmospheric-pressure-and-its-measurement, fluid-dynamics/geophysical-and-astrophysical-fluid-dynamics/coriolis-effect]
+      - id: meteorology/winds/gradient-and-cyclostrophic-wind
+        title: "Gradient and cyclostrophic wind"
+        summary: "Balanced flow along curved isobars, why winds around lows are subgeostrophic, and the cyclostrophic balance in tornadoes."
+        prerequisites: [meteorology/winds/forces-on-air-parcels, fluid-dynamics/geophysical-and-astrophysical-fluid-dynamics/geostrophic-balance]
+      - id: meteorology/winds/surface-winds-and-friction
+        title: "Surface winds and friction"
+        summary: "Cross-isobar flow near the ground, the atmospheric Ekman spiral, and wind measurement with anemometers and vanes."
+        prerequisites: [meteorology/winds/gradient-and-cyclostrophic-wind, meteorology/atmosphere/atmospheric-boundary-layer]
+      - id: meteorology/winds/thermal-wind
+        title: "Thermal wind"
+        summary: "How horizontal temperature gradients make the geostrophic wind change with height, and warm and cold advection."
+        prerequisites: [fluid-dynamics/geophysical-and-astrophysical-fluid-dynamics/geostrophic-balance, meteorology/atmosphere/hypsometric-equation]
+      - id: meteorology/winds/vorticity-and-divergence-in-weather
+        title: "Vorticity and divergence in weather systems"
+        summary: "Relative and absolute vorticity, potential vorticity, and how upper-level divergence drives surface pressure change."
+        prerequisites: [geophysics/atmosphere-and-ocean/atmospheric-dynamics, fluid-dynamics/ideal-fluids/vorticity]
+      - id: meteorology/winds/atmospheric-rossby-waves
+        title: "Rossby waves in the atmosphere"
+        summary: "Planetary waves in the westerlies, the beta effect, the Rossby wave dispersion relation and troughs and ridges."
+        prerequisites: [meteorology/winds/vorticity-and-divergence-in-weather]
+      - id: meteorology/winds/sea-and-land-breezes
+        title: "Sea and land breezes"
+        summary: "Thermally driven circulations at coasts and lakes, sea-breeze fronts and their effect on convection."
+        prerequisites: [meteorology/winds/forces-on-air-parcels, meteorology/atmosphere/surface-energy-balance]
+      - id: meteorology/winds/mountain-and-valley-winds
+        title: "Mountain, valley and katabatic winds"
+        summary: "Slope and valley circulations, cold drainage winds, foehn and bora, and mountain lee waves."
+        prerequisites: [meteorology/winds/sea-and-land-breezes, meteorology/clouds-and-precipitation/orographic-precipitation]
+  - id: meteorology/general-circulation
+    title: "General circulation of the atmosphere"
+    from: MET.04
+    pages:
+      - id: meteorology/general-circulation/poleward-energy-transport
+        title: "Poleward energy transport"
+        summary: "Why the tropics gain and the poles lose radiative energy, and how atmosphere and ocean carry the surplus poleward."
+        prerequisites: [geophysics/climate-and-energy/earths-radiative-balance]
+      - id: meteorology/general-circulation/three-cell-circulation
+        title: "Hadley, Ferrel and polar cells"
+        summary: "The three-cell model of the mean meridional circulation, subtropical highs, the westerlies and its limits."
+        prerequisites: [meteorology/general-circulation/poleward-energy-transport, meteorology/winds/forces-on-air-parcels]
+      - id: meteorology/general-circulation/trade-winds-and-the-itcz
+        title: "Trade winds and the intertropical convergence zone"
+        summary: "The easterly trades, the ITCZ and its seasonal migration, and the Walker circulation over the Pacific."
+        prerequisites: [meteorology/general-circulation/three-cell-circulation]
+      - id: meteorology/general-circulation/jet-streams
+        title: "Jet streams"
+        summary: "Subtropical and polar-front jets, their link to thermal wind and temperature contrasts, and jet streaks."
+        prerequisites: [meteorology/winds/thermal-wind, meteorology/general-circulation/three-cell-circulation]
+      - id: meteorology/general-circulation/monsoons
+        title: "Monsoons"
+        summary: "Seasonal wind reversals driven by land-sea heating contrast, the South Asian and West African monsoons, and their variability."
+        prerequisites: [meteorology/general-circulation/trade-winds-and-the-itcz]
+      - id: meteorology/general-circulation/stratospheric-circulation
+        title: "Stratospheric circulation"
+        summary: "The Brewer-Dobson circulation, the polar vortex, sudden stratospheric warmings and the quasi-biennial oscillation."
+        prerequisites: [meteorology/atmosphere/vertical-structure-of-the-atmosphere, meteorology/winds/atmospheric-rossby-waves]
+  - id: meteorology/weather-systems
+    title: "Weather systems"
+    from: MET.05
+    pages:
+      - id: meteorology/weather-systems/air-masses
+        title: "Air masses"
+        summary: "Source regions and the classification of air masses as continental or maritime, polar or tropical, and how they are modified."
+        prerequisites: [meteorology/general-circulation/three-cell-circulation]
+      - id: meteorology/weather-systems/fronts
+        title: "Fronts"
+        summary: "Cold, warm, stationary and occluded fronts, their structure and the weather sequence as one passes."
+        prerequisites: [meteorology/weather-systems/air-masses]
+      - id: meteorology/weather-systems/extratropical-cyclones
+        title: "Extratropical cyclones"
+        summary: "The Norwegian cyclone model, the life cycle of mid-latitude lows and their coupling to upper-level troughs and jets."
+        prerequisites: [meteorology/weather-systems/fronts, meteorology/general-circulation/jet-streams]
+      - id: meteorology/weather-systems/baroclinic-instability
+        title: "Baroclinic instability"
+        summary: "Why mid-latitude temperature gradients spawn growing waves, the Eady model, and the scale of weather systems."
+        prerequisites: [meteorology/weather-systems/extratropical-cyclones, meteorology/winds/thermal-wind]
+      - id: meteorology/weather-systems/anticyclones-and-blocking
+        title: "Anticyclones and blocking"
+        summary: "Subsiding high-pressure systems, settled weather, inversions, and persistent blocking patterns behind heatwaves and cold spells."
+        prerequisites: [meteorology/weather-systems/extratropical-cyclones, meteorology/winds/atmospheric-rossby-waves]
+      - id: meteorology/weather-systems/thunderstorms
+        title: "Thunderstorms"
+        summary: "Single-cell, multicell and supercell storms, their life cycle, downdrafts and gust fronts, and the role of wind shear."
+        prerequisites: [meteorology/clouds-and-precipitation/atmospheric-stability-and-convection]
+      - id: meteorology/weather-systems/lightning-and-thunder
+        title: "Lightning and thunder"
+        summary: "Charge separation in clouds, leaders and return strokes, cloud-to-ground and intracloud flashes, and the origin of thunder."
+        prerequisites: [meteorology/weather-systems/thunderstorms]
+      - id: meteorology/weather-systems/mesoscale-convective-systems
+        title: "Squall lines and mesoscale convective systems"
+        summary: "Organised lines and clusters of storms, bow echoes and derechos, and the heavy rain they bring."
+        prerequisites: [meteorology/weather-systems/thunderstorms]
+      - id: meteorology/weather-systems/supercells-and-tornadoes
+        title: "Supercells and tornadoes"
+        summary: "Rotating thunderstorms, mesocyclones, how tornadoes form, the Enhanced Fujita scale and tornado warnings."
+        prerequisites: [meteorology/weather-systems/thunderstorms, meteorology/winds/gradient-and-cyclostrophic-wind]
+      - id: meteorology/weather-systems/tropical-cyclones
+        title: "Tropical cyclones"
+        summary: "Formation, structure and energetics of hurricanes and typhoons, the eye and eyewall, intensity and tracks."
+        prerequisites: [meteorology/general-circulation/trade-winds-and-the-itcz, meteorology/weather-systems/thunderstorms]
+      - id: meteorology/weather-systems/winter-storms-and-lake-effect-snow
+        title: "Winter storms and lake-effect snow"
+        summary: "Blizzards, ice storms, nor'easters and the snow bands that form when cold air crosses warm lakes."
+        prerequisites: [meteorology/weather-systems/extratropical-cyclones, meteorology/clouds-and-precipitation/precipitation-types]
+  - id: meteorology/observation-and-forecasting
+    title: "Weather observation and forecasting"
+    from: MET.06
+    pages:
+      - id: meteorology/observation-and-forecasting/surface-weather-observations
+        title: "Surface weather observations"
+        summary: "Automatic weather stations, the synoptic observing network, standard times and the station model."
+        prerequisites: [meteorology/atmosphere/air-temperature-and-its-measurement, meteorology/atmosphere/atmospheric-pressure-and-its-measurement]
+      - id: meteorology/observation-and-forecasting/radiosondes-and-upper-air-observations
+        title: "Radiosondes and upper-air observations"
+        summary: "Balloon soundings, aircraft reports and wind profilers, and how they map the three-dimensional atmosphere."
+        prerequisites: [meteorology/observation-and-forecasting/surface-weather-observations, meteorology/clouds-and-precipitation/thermodynamic-diagrams]
+      - id: meteorology/observation-and-forecasting/weather-radar
+        title: "Weather radar"
+        summary: "Reflectivity and rainfall rate, Doppler velocity, dual polarisation, and how radar detects storms and rotation."
+        prerequisites: [signals-and-systems/communications/radar, meteorology/clouds-and-precipitation/precipitation-processes]
+      - id: meteorology/observation-and-forecasting/weather-satellites
+        title: "Weather satellites"
+        summary: "Geostationary and polar orbits, visible, infrared and water vapour imagery, and retrieval of temperature profiles."
+        prerequisites: [meteorology/observation-and-forecasting/surface-weather-observations, geophysics/climate-and-energy/earths-radiative-balance]
+      - id: meteorology/observation-and-forecasting/weather-maps-and-analysis
+        title: "Weather maps and synoptic analysis"
+        summary: "Drawing isobars and fronts, upper-level charts at 500 hPa, and reading the weather from a synoptic chart."
+        prerequisites: [meteorology/observation-and-forecasting/surface-weather-observations, meteorology/weather-systems/fronts]
+      - id: meteorology/observation-and-forecasting/primitive-equations
+        title: "Primitive equations of the atmosphere"
+        summary: "The governing equations of numerical models: momentum, continuity, thermodynamics, hydrostatic approximation and pressure coordinates."
+        prerequisites: [geophysics/atmosphere-and-ocean/atmospheric-dynamics, fluid-dynamics/viscous-fluids/navier-stokes-equations]
+      - id: meteorology/observation-and-forecasting/numerical-weather-prediction
+        title: "Numerical weather prediction"
+        summary: "Grids and spectral methods, time stepping, parameterisation of unresolved processes, and the operational forecast cycle."
+        prerequisites: [meteorology/observation-and-forecasting/primitive-equations, numerical-analysis/differential-equations/finite-difference-methods]
+      - id: meteorology/observation-and-forecasting/data-assimilation
+        title: "Data assimilation"
+        summary: "Combining observations with a model forecast to make the initial state: optimal interpolation, 3D-Var, 4D-Var and ensemble Kalman filters."
+        prerequisites: [meteorology/observation-and-forecasting/numerical-weather-prediction, control-engineering/state-space-control/kalman-filter]
+      - id: meteorology/observation-and-forecasting/predictability-and-chaos
+        title: "Predictability and chaos in the atmosphere"
+        summary: "Sensitivity to initial conditions, Lorenz's discovery, error growth and the limit of about two weeks for weather forecasts."
+        prerequisites: [meteorology/observation-and-forecasting/numerical-weather-prediction, mechanics/nonlinear-dynamics-and-chaos/lorenz-system]
+      - id: meteorology/observation-and-forecasting/ensemble-forecasting
+        title: "Ensemble forecasting"
+        summary: "Running many perturbed forecasts to estimate uncertainty, spread and skill, and probabilistic weather forecasts."
+        prerequisites: [meteorology/observation-and-forecasting/predictability-and-chaos]
+      - id: meteorology/observation-and-forecasting/forecast-verification
+        title: "Forecast verification and skill scores"
+        summary: "Measuring forecast quality with bias, root mean square error, anomaly correlation, Brier score and reliability diagrams."
+        prerequisites: [meteorology/observation-and-forecasting/ensemble-forecasting]
+  - id: meteorology/applied-meteorology
+    title: "Atmospheric optics and applied meteorology"
+    from: MET.07
+    pages:
+      - id: meteorology/applied-meteorology/sky-colour-and-atmospheric-scattering
+        title: "Sky colour and atmospheric scattering"
+        summary: "Why the sky is blue and sunsets red, polarisation of skylight, and the effect of aerosols on visibility."
+        prerequisites: [electromagnetism/radiation/rayleigh-scattering]
+      - id: meteorology/applied-meteorology/rainbows
+        title: "Rainbows"
+        summary: "Refraction and reflection in raindrops, Descartes's minimum deviation angle, secondary bows, supernumeraries and Alexander's band."
+        prerequisites: [optics/geometrical-optics/reflection-and-refraction]
+      - id: meteorology/applied-meteorology/halos-and-ice-crystal-optics
+        title: "Halos and ice-crystal optics"
+        summary: "The 22 degree halo, sun dogs, arcs and pillars from refraction and reflection in hexagonal ice crystals."
+        prerequisites: [meteorology/applied-meteorology/rainbows]
+      - id: meteorology/applied-meteorology/mirages-and-atmospheric-refraction
+        title: "Mirages and atmospheric refraction"
+        summary: "Bending of light in air with a temperature gradient, inferior and superior mirages, and astronomical refraction."
+        prerequisites: [optics/geometrical-optics/reflection-and-refraction, meteorology/atmosphere/vertical-structure-of-the-atmosphere]
+      - id: meteorology/applied-meteorology/air-pollution-meteorology
+        title: "Air pollution meteorology"
+        summary: "How inversions, mixing height and wind control pollutant dispersion, Gaussian plume models and smog episodes."
+        prerequisites: [meteorology/atmosphere/atmospheric-boundary-layer, environmental-chemistry/atmosphere-and-climate/photochemical-smog]
+      - id: meteorology/applied-meteorology/urban-climate-and-microclimates
+        title: "Microclimates and the urban heat island"
+        summary: "Small-scale climates of slopes, forests, valleys and cities, and why cities are warmer than the countryside."
+        prerequisites: [meteorology/atmosphere/surface-energy-balance]
+      - id: meteorology/applied-meteorology/aviation-meteorology
+        title: "Aviation meteorology"
+        summary: "Weather hazards to aircraft: icing, turbulence, wind shear, low visibility and thunderstorms, and aviation weather reports."
+        prerequisites: [meteorology/weather-systems/thunderstorms, meteorology/clouds-and-precipitation/fog]
+      - id: meteorology/applied-meteorology/climate-classification
+        title: "Climate classification"
+        summary: "The Koppen-Geiger scheme and other systems for grouping climates by temperature and precipitation, and world climate zones."
+        prerequisites: [meteorology/general-circulation/three-cell-circulation, ecology/ecosystems-and-biosphere/terrestrial-biomes]

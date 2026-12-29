@@ -1,0 +1,215 @@
+area: solar-physics
+title: Solar physics
+sections:
+- id: solar-physics/solar-interior
+  title: The solar interior
+  from: SOL.01
+  pages:
+  - id: solar-physics/solar-interior/the-sun-as-a-star
+    title: The Sun as a star
+    summary: The Sun's mass, radius, luminosity, age and composition, how each is measured, and its place among main-sequence stars.
+    prerequisites:
+    - astrophysics/stars/stellar-structure
+  - id: solar-physics/solar-interior/standard-solar-model
+    title: The standard solar model
+    summary: The calibrated model of the Sun's structure and evolution built from the stellar structure equations and today's observed properties.
+    prerequisites:
+    - solar-physics/solar-interior/the-sun-as-a-star
+    - astrophysics/stars/stellar-equilibrium-equations
+  - id: solar-physics/solar-interior/solar-core-and-energy-generation
+    title: The solar core and hydrogen burning
+    summary: Conditions in the core, the proton-proton chain and CNO cycle as they operate in the Sun, and how the energy output is set.
+    prerequisites:
+    - solar-physics/solar-interior/standard-solar-model
+    - nuclear-physics/nuclear-astrophysics/pp-chain-and-cno-cycle
+  - id: solar-physics/solar-interior/radiative-zone-and-photon-diffusion
+    title: The radiative zone and photon diffusion
+    summary: How energy random-walks outward through the radiative zone, the role of opacity and the long photon diffusion time.
+    prerequisites:
+    - solar-physics/solar-interior/solar-core-and-energy-generation
+    - astrophysics/radiative-processes/radiative-transfer
+  - id: solar-physics/solar-interior/solar-convection-zone
+    title: The convection zone and mixing-length theory
+    summary: Why the outer third of the Sun convects, the Schwarzschild criterion and the mixing-length description of convective energy transport.
+    prerequisites:
+    - solar-physics/solar-interior/radiative-zone-and-photon-diffusion
+  - id: solar-physics/solar-interior/differential-rotation-and-the-tachocline
+    title: Differential rotation and the tachocline
+    summary: How the Sun's rotation varies with latitude and depth and the thin shear layer at the base of the convection zone.
+    prerequisites:
+    - solar-physics/solar-interior/solar-convection-zone
+  - id: solar-physics/solar-interior/solar-neutrinos
+    title: Solar neutrinos and the solar neutrino problem
+    summary: Detecting neutrinos from the solar core, the decades-long deficit problem and its resolution by neutrino oscillations.
+    prerequisites:
+    - solar-physics/solar-interior/solar-core-and-energy-generation
+    - particle-physics/neutrinos/neutrino-oscillations
+  - id: solar-physics/solar-interior/helioseismology
+    title: Helioseismology
+    summary: How acoustic and gravity oscillations of the Sun are observed and used as a probe of the solar interior.
+    prerequisites:
+    - solar-physics/solar-interior/standard-solar-model
+  - id: solar-physics/solar-interior/p-modes-and-helioseismic-inversion
+    title: p-modes and helioseismic inversion
+    summary: The frequency spectrum of solar p-modes, mode labelling by degree and order, and inversions for sound speed and rotation.
+    prerequisites:
+    - solar-physics/solar-interior/helioseismology
+  - id: solar-physics/solar-interior/local-helioseismology
+    title: Local helioseismology
+    summary: Time-distance and ring-diagram methods that map flows and structures beneath active regions and on the far side of the Sun.
+    prerequisites:
+    - solar-physics/solar-interior/p-modes-and-helioseismic-inversion
+- id: solar-physics/solar-atmosphere
+  title: The solar atmosphere
+  from: SOL.02
+  pages:
+  - id: solar-physics/solar-atmosphere/solar-photosphere
+    title: The photosphere and limb darkening
+    summary: The visible surface of the Sun, its temperature structure, H-minus opacity and the darkening of the disc toward the limb.
+    prerequisites:
+    - astrophysics/stars/stellar-atmospheres
+    - solar-physics/solar-interior/solar-convection-zone
+  - id: solar-physics/solar-atmosphere/granulation-and-supergranulation
+    title: Granulation and supergranulation
+    summary: The cellular pattern of convective cells at the solar surface on scales from a thousand to thirty thousand kilometres.
+    prerequisites:
+    - solar-physics/solar-atmosphere/solar-photosphere
+  - id: solar-physics/solar-atmosphere/solar-spectrum-and-fraunhofer-lines
+    title: The solar spectrum and Fraunhofer lines
+    summary: The continuum and absorption lines of sunlight, line formation in the photosphere and what the lines reveal.
+    prerequisites:
+    - solar-physics/solar-atmosphere/solar-photosphere
+    - astrophysics/observational-foundations/astronomical-spectroscopy
+  - id: solar-physics/solar-atmosphere/solar-chemical-abundances
+    title: Solar chemical abundances and the solar abundance problem
+    summary: How the Sun's composition is derived from spectra and meteorites, and the conflict between revised abundances and helioseismology.
+    prerequisites:
+    - solar-physics/solar-atmosphere/solar-spectrum-and-fraunhofer-lines
+    - solar-physics/solar-interior/p-modes-and-helioseismic-inversion
+  - id: solar-physics/solar-atmosphere/chromosphere-and-transition-region
+    title: The chromosphere and transition region
+    summary: The layer above the photosphere where temperature rises again, its spicules and emission lines, and the steep transition to the corona.
+    prerequisites:
+    - solar-physics/solar-atmosphere/solar-photosphere
+  - id: solar-physics/solar-atmosphere/solar-corona
+    title: The solar corona
+    summary: 'The million-degree outer atmosphere: its structure of loops, streamers and holes, and its observation in X-rays and eclipses.'
+    prerequisites:
+    - solar-physics/solar-atmosphere/chromosphere-and-transition-region
+  - id: solar-physics/solar-atmosphere/coronal-heating-problem
+    title: The coronal heating problem
+    summary: Why the corona is hotter than the surface below it, and the competing wave-heating and nanoflare explanations.
+    prerequisites:
+    - solar-physics/solar-atmosphere/solar-corona
+    - plasma-physics/magnetohydrodynamics/alfven-waves
+- id: solar-physics/solar-magnetism
+  title: Solar magnetism and the solar cycle
+  from: SOL.03
+  pages:
+  - id: solar-physics/solar-magnetism/solar-magnetography
+    title: Measuring the solar magnetic field
+    summary: Zeeman splitting and polarization of spectral lines as tools to map the Sun's magnetic field with magnetographs.
+    prerequisites:
+    - solar-physics/solar-atmosphere/solar-photosphere
+    - atomic-molecular-optical-physics/one-electron-atoms/zeeman-effect
+  - id: solar-physics/solar-magnetism/sunspots
+    title: Sunspots
+    summary: The structure of sunspots, umbra and penumbra, their strong magnetic fields and why they appear dark.
+    prerequisites:
+    - solar-physics/solar-magnetism/solar-magnetography
+    - plasma-physics/magnetohydrodynamics/frozen-in-flux
+  - id: solar-physics/solar-magnetism/active-regions-and-faculae
+    title: Active regions, plages and faculae
+    summary: Concentrations of magnetic flux around sunspots, their bright faculae and plages, and how flux emerges through the surface.
+    prerequisites:
+    - solar-physics/solar-magnetism/sunspots
+  - id: solar-physics/solar-magnetism/solar-cycle
+    title: The solar cycle
+    summary: The eleven-year sunspot cycle, the butterfly diagram, Hale's polarity law and the twenty-two-year magnetic cycle.
+    prerequisites:
+    - solar-physics/solar-magnetism/sunspots
+  - id: solar-physics/solar-magnetism/solar-dynamo
+    title: The solar dynamo
+    summary: How differential rotation and helical convection regenerate the Sun's magnetic field, including flux-transport models.
+    prerequisites:
+    - solar-physics/solar-magnetism/solar-cycle
+    - solar-physics/solar-interior/differential-rotation-and-the-tachocline
+    - plasma-physics/magnetohydrodynamics/dynamo-theory
+  - id: solar-physics/solar-magnetism/grand-minima-and-long-term-solar-activity
+    title: Grand minima and long-term solar activity
+    summary: The Maunder minimum, cosmogenic isotope records of past activity, and the possible links to climate.
+    prerequisites:
+    - solar-physics/solar-magnetism/solar-cycle
+  - id: solar-physics/solar-magnetism/solar-irradiance-variation
+    title: Variation of the total and spectral solar irradiance
+    summary: How the Sun's output changes over the cycle by about 0.1 percent, the role of spots and faculae, and the larger ultraviolet changes.
+    prerequisites:
+    - solar-physics/solar-magnetism/active-regions-and-faculae
+    - solar-physics/solar-magnetism/solar-cycle
+  - id: solar-physics/solar-magnetism/prominences-and-filaments
+    title: Prominences and filaments
+    summary: Cool dense plasma suspended in the corona by magnetic fields, seen as prominences at the limb and filaments on the disc.
+    prerequisites:
+    - solar-physics/solar-atmosphere/solar-corona
+    - solar-physics/solar-magnetism/active-regions-and-faculae
+- id: solar-physics/solar-activity-and-heliosphere
+  title: Solar activity and the heliosphere
+  from: SOL.04
+  pages:
+  - id: solar-physics/solar-activity-and-heliosphere/solar-flares
+    title: Solar flares
+    summary: Sudden releases of magnetic energy in active regions, their emission across the spectrum and the standard reconnection model.
+    prerequisites:
+    - solar-physics/solar-magnetism/active-regions-and-faculae
+    - plasma-physics/magnetohydrodynamics/magnetic-reconnection
+  - id: solar-physics/solar-activity-and-heliosphere/solar-radio-bursts
+    title: Solar radio bursts
+    summary: The types of radio bursts from the Sun and the plasma emission and gyrosynchrotron processes that produce them.
+    prerequisites:
+    - solar-physics/solar-activity-and-heliosphere/solar-flares
+    - plasma-physics/basic-concepts/plasma-frequency
+  - id: solar-physics/solar-activity-and-heliosphere/coronal-mass-ejections
+    title: Coronal mass ejections
+    summary: 'Eruptions of magnetized plasma from the corona: their structure, speeds, initiation mechanisms and links with flares and filaments.'
+    prerequisites:
+    - solar-physics/solar-activity-and-heliosphere/solar-flares
+    - solar-physics/solar-magnetism/prominences-and-filaments
+  - id: solar-physics/solar-activity-and-heliosphere/solar-energetic-particles
+    title: Solar energetic particles
+    summary: Protons and ions accelerated by flares and CME-driven shocks, impulsive and gradual events, and their arrival at Earth.
+    prerequisites:
+    - solar-physics/solar-activity-and-heliosphere/coronal-mass-ejections
+  - id: solar-physics/solar-activity-and-heliosphere/sources-of-the-fast-and-slow-solar-wind
+    title: Coronal holes and the fast and slow solar wind
+    summary: How coronal holes feed the fast solar wind and streamers the slow wind, and the open questions about wind acceleration.
+    prerequisites:
+    - solar-physics/solar-atmosphere/solar-corona
+    - plasma-physics/fusion-and-space-plasmas/solar-wind
+  - id: solar-physics/solar-activity-and-heliosphere/parker-spiral-and-heliospheric-current-sheet
+    title: The Parker spiral and heliospheric current sheet
+    summary: The spiral shape of the interplanetary magnetic field, the warped current sheet and corotating interaction regions.
+    prerequisites:
+    - solar-physics/solar-activity-and-heliosphere/sources-of-the-fast-and-slow-solar-wind
+  - id: solar-physics/solar-activity-and-heliosphere/heliosphere-and-heliopause
+    title: The heliosphere, termination shock and heliopause
+    summary: The bubble the solar wind blows in the interstellar medium and its boundaries as measured by the Voyager spacecraft.
+    prerequisites:
+    - solar-physics/solar-activity-and-heliosphere/parker-spiral-and-heliospheric-current-sheet
+  - id: solar-physics/solar-activity-and-heliosphere/geomagnetic-storms
+    title: Geomagnetic storms
+    summary: How CMEs and fast wind streams disturb Earth's magnetosphere, the ring current, storm indices and auroral displays.
+    prerequisites:
+    - solar-physics/solar-activity-and-heliosphere/coronal-mass-ejections
+    - plasma-physics/fusion-and-space-plasmas/planetary-magnetospheres
+  - id: solar-physics/solar-activity-and-heliosphere/space-weather
+    title: Space weather
+    summary: Effects of solar activity on satellites, power grids, communications and astronauts, and how space weather is forecast.
+    prerequisites:
+    - solar-physics/solar-activity-and-heliosphere/geomagnetic-storms
+    - solar-physics/solar-activity-and-heliosphere/solar-energetic-particles
+  - id: solar-physics/solar-activity-and-heliosphere/solar-observing-techniques
+    title: Observing the Sun
+    summary: Solar telescopes, coronagraphs, spectroheliographs, magnetographs and space observatories, and the special challenges of solar observing.
+    prerequisites:
+    - solar-physics/solar-atmosphere/solar-corona
+    - solar-physics/solar-magnetism/solar-magnetography

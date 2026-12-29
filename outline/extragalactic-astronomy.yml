@@ -1,0 +1,317 @@
+area: extragalactic-astronomy
+title: Extragalactic astronomy
+sections:
+- id: extragalactic-astronomy/galaxy-types
+  title: Galaxy types and structure
+  from: EXG.01
+  pages:
+  - id: extragalactic-astronomy/galaxy-types/hubble-sequence
+    title: The Hubble sequence and galaxy classification
+    summary: Hubble's tuning-fork scheme and its refinements by de Vaucouleurs, and what morphology does and does not say about physics.
+    prerequisites:
+    - astrophysics/galaxies/milky-way
+  - id: extragalactic-astronomy/galaxy-types/surface-brightness-profiles
+    title: Surface brightness profiles of galaxies
+    summary: Exponential discs, de Vaucouleurs and Sersic profiles, bulge-disc decomposition and the Freeman law.
+    prerequisites:
+    - extragalactic-astronomy/galaxy-types/hubble-sequence
+  - id: extragalactic-astronomy/galaxy-types/spiral-galaxies
+    title: Spiral galaxies
+    summary: Discs, bulges and halos of spiral galaxies, their gas content, star formation and rotation curves.
+    prerequisites:
+    - extragalactic-astronomy/galaxy-types/surface-brightness-profiles
+    - astrophysics/galaxies/galaxy-rotation-curves
+  - id: extragalactic-astronomy/galaxy-types/spiral-arms-and-density-waves
+    title: Spiral arms and density wave theory
+    summary: Why spiral arms persist, the winding problem, density waves, swing amplification and grand-design versus flocculent spirals.
+    prerequisites:
+    - extragalactic-astronomy/galaxy-types/spiral-galaxies
+    - astrophysics/galaxies/galactic-dynamics
+  - id: extragalactic-astronomy/galaxy-types/galactic-bars-and-secular-evolution
+    title: Galactic bars and secular evolution
+    summary: How bars form in discs, transport gas and angular momentum, and build pseudobulges over billions of years.
+    prerequisites:
+    - extragalactic-astronomy/galaxy-types/spiral-arms-and-density-waves
+  - id: extragalactic-astronomy/galaxy-types/elliptical-galaxies
+    title: Elliptical galaxies
+    summary: Shapes, stellar populations, kinematics and hot gas of elliptical galaxies, and the slow and fast rotator classes.
+    prerequisites:
+    - extragalactic-astronomy/galaxy-types/surface-brightness-profiles
+  - id: extragalactic-astronomy/galaxy-types/lenticular-galaxies
+    title: Lenticular galaxies
+    summary: S0 galaxies with discs but little gas or star formation, and the debate on whether they are faded spirals.
+    prerequisites:
+    - extragalactic-astronomy/galaxy-types/spiral-galaxies
+    - extragalactic-astronomy/galaxy-types/elliptical-galaxies
+  - id: extragalactic-astronomy/galaxy-types/irregular-galaxies
+    title: Irregular galaxies
+    summary: Gas-rich galaxies without regular structure, their star formation and low metallicity.
+    prerequisites:
+    - extragalactic-astronomy/galaxy-types/hubble-sequence
+  - id: extragalactic-astronomy/galaxy-types/dwarf-galaxies
+    title: Dwarf galaxies
+    summary: Dwarf irregulars, dwarf spheroidals, ultra-faint and ultra-diffuse galaxies, and their high dark matter fractions.
+    prerequisites:
+    - extragalactic-astronomy/galaxy-types/irregular-galaxies
+    - cosmology/dark-matter-and-dark-energy/dark-matter-evidence
+  - id: extragalactic-astronomy/galaxy-types/stellar-population-synthesis
+    title: Stellar population synthesis and galaxy colours
+    summary: Modelling the integrated light of galaxies from stellar tracks and the initial mass function to infer ages, metallicities and masses.
+    prerequisites:
+    - stellar-astronomy/clusters-and-populations/stellar-populations
+    - stellar-astronomy/clusters-and-populations/initial-mass-function
+  - id: extragalactic-astronomy/galaxy-types/red-sequence-and-blue-cloud
+    title: The red sequence and blue cloud
+    summary: The bimodal distribution of galaxy colours, star-forming and quiescent galaxies and the green valley between them.
+    prerequisites:
+    - extragalactic-astronomy/galaxy-types/stellar-population-synthesis
+- id: extragalactic-astronomy/local-group
+  title: The Local Group
+  from: EXG.02
+  pages:
+  - id: extragalactic-astronomy/local-group/local-group
+    title: The Local Group of galaxies
+    summary: The Milky Way, Andromeda, Triangulum and dozens of dwarfs bound together, the group's mass and its future merger.
+    prerequisites:
+    - extragalactic-astronomy/galaxy-types/hubble-sequence
+    - extragalactic-astronomy/galaxy-types/dwarf-galaxies
+  - id: extragalactic-astronomy/local-group/magellanic-clouds
+    title: The Magellanic Clouds
+    summary: The two nearest gas-rich satellites of the Milky Way, the Magellanic Stream and their role as astrophysical laboratories.
+    prerequisites:
+    - extragalactic-astronomy/local-group/local-group
+  - id: extragalactic-astronomy/local-group/andromeda-galaxy
+    title: The Andromeda galaxy
+    summary: 'The nearest large spiral: its distance, structure, stellar halo, satellites and approach towards the Milky Way.'
+    prerequisites:
+    - extragalactic-astronomy/local-group/local-group
+    - extragalactic-astronomy/galaxy-types/spiral-galaxies
+  - id: extragalactic-astronomy/local-group/satellite-galaxies-and-small-scale-problems
+    title: Satellite galaxies and small-scale problems
+    summary: Missing satellites, too-big-to-fail, cusp-core and planes of satellites as tests of cold dark matter on small scales.
+    prerequisites:
+    - extragalactic-astronomy/local-group/local-group
+    - cosmology/dark-matter-and-dark-energy/dark-matter-candidates
+- id: extragalactic-astronomy/distances-and-scaling-relations
+  title: Extragalactic distances and scaling relations
+  from: EXG.03
+  pages:
+  - id: extragalactic-astronomy/distances-and-scaling-relations/extragalactic-distance-ladder
+    title: The extragalactic distance ladder
+    summary: How parallax, Cepheids and secondary indicators are chained to measure distances to galaxies, and how errors propagate.
+    prerequisites:
+    - astrophysics/observational-foundations/astronomical-distances
+    - stellar-astronomy/variable-stars/period-luminosity-relation
+  - id: extragalactic-astronomy/distances-and-scaling-relations/tip-of-the-red-giant-branch-distances
+    title: Tip of the red giant branch distances
+    summary: Using the sharp luminosity cutoff of the red giant branch, set by the helium flash, as a standard candle for nearby galaxies.
+    prerequisites:
+    - extragalactic-astronomy/distances-and-scaling-relations/extragalactic-distance-ladder
+    - stellar-astronomy/evolved-stars/red-giant-branch
+  - id: extragalactic-astronomy/distances-and-scaling-relations/tully-fisher-relation
+    title: The Tully-Fisher relation
+    summary: The correlation between the rotation speed and luminosity of spiral galaxies, its baryonic form and its use for distances.
+    prerequisites:
+    - extragalactic-astronomy/distances-and-scaling-relations/extragalactic-distance-ladder
+    - extragalactic-astronomy/galaxy-types/spiral-galaxies
+  - id: extragalactic-astronomy/distances-and-scaling-relations/faber-jackson-relation-and-fundamental-plane
+    title: The Faber-Jackson relation and the fundamental plane
+    summary: Scaling relations of elliptical galaxies between velocity dispersion, size and surface brightness, and their link to the virial theorem.
+    prerequisites:
+    - extragalactic-astronomy/galaxy-types/elliptical-galaxies
+    - extragalactic-astronomy/distances-and-scaling-relations/extragalactic-distance-ladder
+  - id: extragalactic-astronomy/distances-and-scaling-relations/supernovae-as-standard-candles
+    title: Type Ia supernovae as standardisable candles
+    summary: How light-curve shape and colour corrections turn Type Ia supernovae into precise distance indicators out to high redshift.
+    prerequisites:
+    - extragalactic-astronomy/distances-and-scaling-relations/extragalactic-distance-ladder
+    - stellar-astronomy/evolved-stars/type-ia-supernovae
+  - id: extragalactic-astronomy/distances-and-scaling-relations/hubble-constant-and-the-hubble-tension
+    title: Measuring the Hubble constant and the Hubble tension
+    summary: Local distance-ladder measurements of the expansion rate, their disagreement with early-universe values and proposed explanations.
+    prerequisites:
+    - extragalactic-astronomy/distances-and-scaling-relations/supernovae-as-standard-candles
+    - cosmology/homogeneous-universe/cosmological-parameters
+- id: extragalactic-astronomy/supermassive-black-holes-and-active-galaxies
+  title: Supermassive black holes and active galaxies
+  from: EXG.04
+  pages:
+  - id: extragalactic-astronomy/supermassive-black-holes-and-active-galaxies/supermassive-black-holes-in-galaxy-centres
+    title: Supermassive black holes in galaxy centres
+    summary: The dynamical evidence that nearly every massive galaxy hosts a central black hole of millions to billions of solar masses.
+    prerequisites:
+    - astrophysics/compact-objects/astrophysical-black-holes
+    - astrophysics/galaxies/galactic-dynamics
+  - id: extragalactic-astronomy/supermassive-black-holes-and-active-galaxies/sagittarius-a-star
+    title: Sagittarius A*
+    summary: The black hole at the centre of the Milky Way, the stellar orbits that weigh it and the image of its shadow.
+    prerequisites:
+    - extragalactic-astronomy/supermassive-black-holes-and-active-galaxies/supermassive-black-holes-in-galaxy-centres
+  - id: extragalactic-astronomy/supermassive-black-holes-and-active-galaxies/black-hole-mass-measurement
+    title: Measuring supermassive black hole masses
+    summary: Stellar and gas dynamics, masers and reverberation mapping as methods to weigh black holes in other galaxies.
+    prerequisites:
+    - extragalactic-astronomy/supermassive-black-holes-and-active-galaxies/supermassive-black-holes-in-galaxy-centres
+    - astrophysics/galaxies/active-galactic-nuclei
+  - id: extragalactic-astronomy/supermassive-black-holes-and-active-galaxies/m-sigma-relation
+    title: The black hole mass and bulge relations
+    summary: The tight correlations between black hole mass and bulge velocity dispersion or mass, and what they imply for coevolution.
+    prerequisites:
+    - extragalactic-astronomy/supermassive-black-holes-and-active-galaxies/black-hole-mass-measurement
+  - id: extragalactic-astronomy/supermassive-black-holes-and-active-galaxies/seyfert-galaxies
+    title: Seyfert galaxies
+    summary: Spiral galaxies with bright nuclei, the type 1 and type 2 classes and the evidence for obscuring tori.
+    prerequisites:
+    - astrophysics/galaxies/active-galactic-nuclei
+    - extragalactic-astronomy/galaxy-types/spiral-galaxies
+  - id: extragalactic-astronomy/supermassive-black-holes-and-active-galaxies/quasars
+    title: Quasars as observed objects
+    summary: Discovery, spectra, luminosities, redshift distribution and host galaxies of quasars, and how they are found in surveys.
+    prerequisites:
+    - astrophysics/galaxies/active-galactic-nuclei
+  - id: extragalactic-astronomy/supermassive-black-holes-and-active-galaxies/radio-galaxies
+    title: Radio galaxies
+    summary: Lobes, jets and hotspots of radio galaxies, the Fanaroff-Riley classes and the energetics of synchrotron emission.
+    prerequisites:
+    - extragalactic-astronomy/supermassive-black-holes-and-active-galaxies/quasars
+    - astrophysics/radiative-processes/astrophysical-synchrotron-emission
+  - id: extragalactic-astronomy/supermassive-black-holes-and-active-galaxies/blazars-and-superluminal-motion
+    title: Blazars and superluminal motion
+    summary: Jets pointed close to our line of sight, relativistic beaming, apparent superluminal motion and rapid variability.
+    prerequisites:
+    - extragalactic-astronomy/supermassive-black-holes-and-active-galaxies/radio-galaxies
+    - relativity/special-relativity/relativistic-doppler-effect
+  - id: extragalactic-astronomy/supermassive-black-holes-and-active-galaxies/agn-feedback
+    title: AGN feedback
+    summary: How energy from accreting black holes heats and expels gas, quenching star formation in massive galaxies.
+    prerequisites:
+    - extragalactic-astronomy/supermassive-black-holes-and-active-galaxies/m-sigma-relation
+    - extragalactic-astronomy/supermassive-black-holes-and-active-galaxies/radio-galaxies
+- id: extragalactic-astronomy/interactions-and-mergers
+  title: Galaxy interactions and mergers
+  from: EXG.05
+  pages:
+  - id: extragalactic-astronomy/interactions-and-mergers/galaxy-interactions-and-tidal-tails
+    title: Galaxy interactions and tidal tails
+    summary: How close encounters raise tidal tails, bridges and rings, as shown by the Toomre simulations and systems like the Antennae.
+    prerequisites:
+    - astrophysics/galaxies/galactic-dynamics
+    - mechanics/gravitation-and-central-forces/tides
+  - id: extragalactic-astronomy/interactions-and-mergers/dynamical-friction
+    title: Dynamical friction
+    summary: The drag felt by a massive body moving through a sea of stars or dark matter, the Chandrasekhar formula and merger timescales.
+    prerequisites:
+    - astrophysics/galaxies/galactic-dynamics
+  - id: extragalactic-astronomy/interactions-and-mergers/galaxy-mergers
+    title: Galaxy mergers
+    summary: Major and minor mergers, violent relaxation, the formation of ellipticals and the merger rate through cosmic time.
+    prerequisites:
+    - extragalactic-astronomy/interactions-and-mergers/galaxy-interactions-and-tidal-tails
+    - extragalactic-astronomy/interactions-and-mergers/dynamical-friction
+  - id: extragalactic-astronomy/interactions-and-mergers/starburst-galaxies
+    title: Starburst galaxies
+    summary: Galaxies forming stars far faster than they can sustain, ultraluminous infrared galaxies, galactic winds and their triggers.
+    prerequisites:
+    - extragalactic-astronomy/interactions-and-mergers/galaxy-mergers
+- id: extragalactic-astronomy/groups-and-clusters
+  title: Galaxy groups and clusters
+  from: EXG.06
+  pages:
+  - id: extragalactic-astronomy/groups-and-clusters/galaxy-groups
+    title: Galaxy groups and compact groups
+    summary: Small gravitationally bound systems of galaxies, compact groups such as Stephan's Quintet and their evolution.
+    prerequisites:
+    - extragalactic-astronomy/local-group/local-group
+  - id: extragalactic-astronomy/groups-and-clusters/galaxy-clusters
+    title: Galaxy clusters
+    summary: 'The richest bound structures: classification, galaxy content, velocity dispersions and the dark matter they contain.'
+    prerequisites:
+    - extragalactic-astronomy/groups-and-clusters/galaxy-groups
+    - cosmology/dark-matter-and-dark-energy/dark-matter-evidence
+  - id: extragalactic-astronomy/groups-and-clusters/intracluster-medium
+    title: The intracluster medium
+    summary: 'Hot X-ray emitting gas filling clusters: temperature, metallicity, hydrostatic equilibrium and the baryon budget.'
+    prerequisites:
+    - extragalactic-astronomy/groups-and-clusters/galaxy-clusters
+    - astrophysics/radiative-processes/thermal-bremsstrahlung
+  - id: extragalactic-astronomy/groups-and-clusters/sunyaev-zeldovich-effect
+    title: The Sunyaev-Zeldovich effect
+    summary: The distortion of the cosmic microwave background by hot cluster gas and its use to find clusters at any redshift.
+    prerequisites:
+    - extragalactic-astronomy/groups-and-clusters/intracluster-medium
+    - cosmology/thermal-history/cosmic-microwave-background
+  - id: extragalactic-astronomy/groups-and-clusters/cool-cores-and-cooling-flows
+    title: Cool cores and the cooling-flow problem
+    summary: Why gas in cluster cores should cool rapidly yet does not, and the evidence for heating by central radio sources.
+    prerequisites:
+    - extragalactic-astronomy/groups-and-clusters/intracluster-medium
+    - extragalactic-astronomy/supermassive-black-holes-and-active-galaxies/agn-feedback
+  - id: extragalactic-astronomy/groups-and-clusters/environmental-effects-on-galaxies
+    title: Environmental effects and the morphology-density relation
+    summary: Why clusters are rich in ellipticals, with ram-pressure stripping, harassment and strangulation as transforming processes.
+    prerequisites:
+    - extragalactic-astronomy/groups-and-clusters/galaxy-clusters
+    - extragalactic-astronomy/groups-and-clusters/intracluster-medium
+  - id: extragalactic-astronomy/groups-and-clusters/galaxy-cluster-masses
+    title: Measuring galaxy cluster masses
+    summary: Velocity dispersions, X-ray hydrostatic masses, gravitational lensing and their comparison, with the Bullet Cluster as an example.
+    prerequisites:
+    - extragalactic-astronomy/groups-and-clusters/intracluster-medium
+    - cosmology/large-scale-structure/gravitational-lensing
+- id: extragalactic-astronomy/galaxy-evolution-and-surveys
+  title: Galaxy evolution and surveys
+  from: EXG.07
+  pages:
+  - id: extragalactic-astronomy/galaxy-evolution-and-surveys/galaxy-redshift-surveys
+    title: Galaxy redshift surveys
+    summary: Mapping the three-dimensional galaxy distribution from the CfA survey to 2dF, SDSS and DESI, and redshift-space distortions.
+    prerequisites:
+    - cosmology/homogeneous-universe/cosmological-redshift
+    - observational-astronomy/data-and-surveys/sky-surveys
+  - id: extragalactic-astronomy/galaxy-evolution-and-surveys/cosmic-web-as-observed
+    title: The cosmic web as observed
+    summary: Filaments, walls, clusters and voids traced by galaxies, the Great Wall and the measurement of their statistics.
+    prerequisites:
+    - extragalactic-astronomy/galaxy-evolution-and-surveys/galaxy-redshift-surveys
+    - cosmology/large-scale-structure/matter-power-spectrum
+  - id: extragalactic-astronomy/galaxy-evolution-and-surveys/galaxy-luminosity-function
+    title: The galaxy luminosity function
+    summary: The number density of galaxies by luminosity, the Schechter function and its dependence on type and environment.
+    prerequisites:
+    - extragalactic-astronomy/galaxy-evolution-and-surveys/galaxy-redshift-surveys
+  - id: extragalactic-astronomy/galaxy-evolution-and-surveys/photometric-redshifts
+    title: Photometric redshifts
+    summary: Estimating galaxy redshifts from broadband colours with templates or machine learning, and their errors and outliers.
+    prerequisites:
+    - extragalactic-astronomy/galaxy-types/stellar-population-synthesis
+    - observational-astronomy/photometry-astrometry-and-spectroscopy/photometric-systems
+  - id: extragalactic-astronomy/galaxy-evolution-and-surveys/high-redshift-galaxies
+    title: High-redshift galaxies
+    summary: Finding galaxies in the first billion years with the Lyman-break technique, Lyman-alpha emitters and infrared space telescopes.
+    prerequisites:
+    - extragalactic-astronomy/galaxy-evolution-and-surveys/photometric-redshifts
+  - id: extragalactic-astronomy/galaxy-evolution-and-surveys/cosmic-star-formation-history
+    title: The cosmic star formation history
+    summary: How the star formation rate density of the universe rose to a peak near redshift two and declined since.
+    prerequisites:
+    - extragalactic-astronomy/galaxy-evolution-and-surveys/high-redshift-galaxies
+    - extragalactic-astronomy/galaxy-evolution-and-surveys/galaxy-luminosity-function
+  - id: extragalactic-astronomy/galaxy-evolution-and-surveys/lyman-alpha-forest-and-intergalactic-medium
+    title: The Lyman-alpha forest and the intergalactic medium
+    summary: Absorption lines in quasar spectra that trace the diffuse gas between galaxies and its temperature and ionization.
+    prerequisites:
+    - extragalactic-astronomy/supermassive-black-holes-and-active-galaxies/quasars
+    - cosmology/homogeneous-universe/cosmological-redshift
+  - id: extragalactic-astronomy/galaxy-evolution-and-surveys/observations-of-cosmic-reionization
+    title: Observations of cosmic reionization
+    summary: Gunn-Peterson troughs, CMB polarization and 21 cm experiments as probes of when the first sources ionized the universe.
+    prerequisites:
+    - extragalactic-astronomy/galaxy-evolution-and-surveys/lyman-alpha-forest-and-intergalactic-medium
+    - extragalactic-astronomy/galaxy-evolution-and-surveys/high-redshift-galaxies
+  - id: extragalactic-astronomy/galaxy-evolution-and-surveys/galaxy-evolution-and-quenching
+    title: Galaxy evolution and quenching
+    summary: How galaxies grow by gas accretion and mergers, why star formation stops, downsizing and the build-up of the red sequence.
+    prerequisites:
+    - extragalactic-astronomy/galaxy-evolution-and-surveys/cosmic-star-formation-history
+    - extragalactic-astronomy/galaxy-types/red-sequence-and-blue-cloud
+    - extragalactic-astronomy/supermassive-black-holes-and-active-galaxies/agn-feedback

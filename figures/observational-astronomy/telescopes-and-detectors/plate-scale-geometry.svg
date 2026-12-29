@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" width="680" height="330" font-family="sans-serif">
+<path d="M40 170 L650 170" fill="none" stroke="#8a837c" stroke-width="1" stroke-dasharray="4 4"/>
+<path d="M600 50 L600 280" fill="none" stroke="#2b2724" stroke-width="2"/>
+<path d="M40 88 L170 88 L600 170" fill="none" stroke="#2F5D7C" stroke-width="1.4"/>
+<path d="M40 170 L170 170 L600 170" fill="none" stroke="#2F5D7C" stroke-width="1.4"/>
+<path d="M40 252 L170 252 L600 170" fill="none" stroke="#2F5D7C" stroke-width="1.4"/>
+<path d="M40 108.6 L170 88 L600 101.9" fill="none" stroke="#8C3B2E" stroke-width="1.4" stroke-dasharray="6 3"/>
+<path d="M40 190.6 L170 170 L600 101.9" fill="none" stroke="#8C3B2E" stroke-width="1.4" stroke-dasharray="6 3"/>
+<path d="M40 272.6 L170 252 L600 101.9" fill="none" stroke="#8C3B2E" stroke-width="1.4" stroke-dasharray="6 3"/>
+<path d="M170 290 L600 290" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M600 290 L170 290" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M618 170 L618 101.9" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M618 101.9 L618 170" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="164" y="80" width="12" height="180" fill="#d5e1ea" stroke="#2F5D7C" stroke-width="1.5"/>
+<path d="M600 290 L591.7 286.5 L591.7 293.5 Z" fill="#2b2724"/>
+<path d="M170 290 L178.3 293.5 L178.3 286.5 Z" fill="#2b2724"/>
+<path d="M618 101.9 L614.5 110.2 L621.5 110.2 Z" fill="#2b2724"/>
+<path d="M618 170 L621.5 161.7 L614.5 161.7 Z" fill="#2b2724"/>
+<text x="170" y="66.5" font-size="13" fill="#2F5D7C" text-anchor="middle">objective, aperture D</text>
+<text x="600" y="39.5" font-size="13" fill="#2b2724" text-anchor="middle">focal plane</text>
+<text x="385" y="310.6" font-size="13" fill="#2b2724" text-anchor="middle">focal length f</text>
+<text x="626" y="140.8" font-size="14" fill="#2b2724">s = f θ</text>
+<text x="360" y="161.2" font-size="15" fill="#8C3B2E" text-anchor="middle">θ</text>
+<text x="240" y="276.2" font-size="12" fill="#2F5D7C">star on axis (solid)</text>
+<text x="60" y="30.2" font-size="12" fill="#8C3B2E">star at angle θ (dashed)</text>
+</svg>
