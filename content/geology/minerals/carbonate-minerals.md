@@ -117,7 +117,7 @@ Why is a single drop enough? A drop of $0.05\unit{mL}$ of $10\%$ hydrochloric ac
 - **"If it fizzes, it is calcite."** Aragonite does too, and so does a sandstone with calcite cement.
 - **Mineral and rock.** *Dolomite* names both. The rock is also called dolostone.
 - **Stable means present.** Aragonite shells exist because conversion is slow, not because they are in equilibrium.
-- **Ideal solutions.** The estimate above ignores other ions and assumes equilibrium. Sea water needs activities, as in the *carbonate system*.
+- **Ideal solutions.** The estimate above ignores other ions and assumes equilibrium. Sea water needs activities, as in the [carbonate system](../../environmental-chemistry/water-and-carbon/carbonate-system-and-ocean-acidification.md).
 
 ## Connections
 

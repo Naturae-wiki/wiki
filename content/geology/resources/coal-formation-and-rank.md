@@ -122,4 +122,4 @@ The Carboniferous (359 to 299 Ma) is named after its coal, and one estimate assi
 
 ## Connections
 
-Coal is the land-plant branch of the [organic sedimentary rocks](../weathering-and-sedimentary-rocks/chemical-and-organic-sedimentary-rocks.md), and its burial is an advanced form of [diagenesis](../weathering-and-sedimentary-rocks/diagenesis-and-lithification.md). Burning it returns carbon stored over millions of years to the *carbon cycle*, and the sulfur in it contributes to [acid rain](../../environmental-chemistry/atmosphere-and-climate/acid-rain.md).
+Coal is the land-plant branch of the [organic sedimentary rocks](../weathering-and-sedimentary-rocks/chemical-and-organic-sedimentary-rocks.md), and its burial is an advanced form of [diagenesis](../weathering-and-sedimentary-rocks/diagenesis-and-lithification.md). Burning it returns carbon stored over millions of years to the [carbon cycle](../../environmental-chemistry/water-and-carbon/carbon-cycle.md), and the sulfur in it contributes to [acid rain](../../environmental-chemistry/atmosphere-and-climate/acid-rain.md).

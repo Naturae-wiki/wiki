@@ -2,7 +2,7 @@
 id: geology/resources/geological-carbon-storage
 title: "Geological carbon storage"
 summary: "Injecting carbon dioxide into deep saline aquifers and depleted fields: trapping mechanisms, capacity and leakage risk."
-prerequisites: [geology/resources/petroleum-reservoirs-and-traps]
+prerequisites: [geology/resources/petroleum-reservoirs-and-traps, environmental-chemistry/water-and-carbon/carbon-cycle]
 tags: [carbon-storage, carbon-dioxide, saline-aquifers, climate, trapping]
 aliases: ["stoccaggio geologico del carbonio", "stoccaggio geologico della CO2", "confinamento geologico dell'anidride carbonica"]
 references:
@@ -26,7 +26,7 @@ generated_by: claude-opus-5-6
 reviews: []
 ---
 
-For millions of years, layers of salt and shale have kept oil, methane and even natural carbon dioxide underground. Geological carbon storage uses the same arrangement on purpose. Carbon dioxide is separated from the gases of a factory or a gas field, compressed until it is nearly as dense as a liquid, and pumped into porous rock, typically about a kilometre down, below a rock that will not let it through. The aim is to keep the carbon out of the fast part of the *carbon cycle* for thousands of years. The geological questions are whether it fits, whether it stays, and how we would know.
+For millions of years, layers of salt and shale have kept oil, methane and even natural carbon dioxide underground. Geological carbon storage uses the same arrangement on purpose. Carbon dioxide is separated from the gases of a factory or a gas field, compressed until it is nearly as dense as a liquid, and pumped into porous rock, typically about a kilometre down, below a rock that will not let it through. The aim is to keep the carbon out of the fast part of the [carbon cycle](../../environmental-chemistry/water-and-carbon/carbon-cycle.md) for thousands of years. The geological questions are whether it fits, whether it stays, and how we would know.
 
 ## Where to put it, and why so deep
 

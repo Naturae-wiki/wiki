@@ -126,4 +126,4 @@ Known examples are the Upper Jurassic Kimmeridge Clay, source of most North Sea 
 
 ## Connections
 
-The page continues [evaporites, chert and organic sedimentary rocks](../weathering-and-sedimentary-rocks/chemical-and-organic-sedimentary-rocks.md) into the subsurface. Buried organic carbon is also the slow branch of the *carbon cycle*: by burning it, we return in decades what took millions of years to store.
+The page continues [evaporites, chert and organic sedimentary rocks](../weathering-and-sedimentary-rocks/chemical-and-organic-sedimentary-rocks.md) into the subsurface. Buried organic carbon is also the slow branch of the [carbon cycle](../../environmental-chemistry/water-and-carbon/carbon-cycle.md): by burning it, we return in decades what took millions of years to store.

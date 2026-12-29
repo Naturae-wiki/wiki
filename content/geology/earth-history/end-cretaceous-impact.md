@@ -108,4 +108,4 @@ For $h = 3\unit{m}$ and $z = 3\unit{m}$, $P = 0.37$: a gap of three metres is un
 
 ## Connections
 
-How a shock wave digs and reshapes a crater is the subject of *impact cratering mechanics*. The survivors' world is described in [the Cenozoic era](cenozoic-era.md), and the fate of one dinosaur branch in [dinosaurs and the origin of birds](../../evolutionary-biology/history-of-life/dinosaurs-and-the-origin-of-birds.md).
+How a shock wave digs and reshapes a crater is the subject of [impact cratering mechanics](../../planetary-science/surfaces-and-impacts/impact-cratering-mechanics.md). The survivors' world is described in [the Cenozoic era](cenozoic-era.md), and the fate of one dinosaur branch in [dinosaurs and the origin of birds](../../evolutionary-biology/history-of-life/dinosaurs-and-the-origin-of-birds.md).
