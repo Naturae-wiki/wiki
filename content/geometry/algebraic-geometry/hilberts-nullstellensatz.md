@@ -1,0 +1,108 @@
+---
+id: geometry/algebraic-geometry/hilberts-nullstellensatz
+title: "Hilbert's Nullstellensatz"
+summary: "The dictionary between varieties and radical ideals over an algebraically closed field."
+prerequisites: [geometry/algebraic-geometry/affine-varieties, abstract-algebra/fields-and-galois-theory/field-extensions]
+tags: [algebraic-geometry, ideals, commutative-algebra]
+aliases: [Teorema degli zeri di Hilbert, Nullstellensatz]
+status: ai-draft
+generated_by: claude-opus-5-6
+reviews: []
+references:
+  - title: "An Infinitely Large Napkin"
+    author: "Evan Chen"
+    url: "https://github.com/vEnhance/napkin"
+    license: "CC-BY-SA-4.0"
+    note: "File tex/alg-geom/affine-var.tex: radicals, weak and strong statements, dictionary, Rabinowitsch trick. The weak form is stated there without proof."
+---
+
+When does a system of polynomial equations have no solution? One obvious reason is that the equations contradict each other: combining them, with polynomial coefficients, produces $1=0$. Hilbert's Nullstellensatz, the "theorem of zeros", says that over an algebraically closed field this is the sole reason. From it follows an exact dictionary: varieties on one side, a special kind of ideal on the other.
+
+## Radicals and the statement
+
+Let $K$ be a field and $R=K[x_1,\dots,x_n]$. For an ideal $J$ of $R$ let $V(J)$ be its set of common zeros in $K^n$, and for a set $X$ of points let $I(X)$ be the ideal of polynomials vanishing on $X$, as in [affine varieties](affine-varieties.md).
+
+If a power $f^N$ vanishes at a point, so does $f$. So $I(V(J))$ contains not just $J$ but its **radical**
+$$
+\sqrt J=\{f\in R : f^N\in J\ \text{ for some } N\ge1\}.
+$$
+This is an ideal: if $f^N,g^M\in J$, every term in the binomial expansion of $(f+g)^{N+M}$ contains $f^N$ or $g^M$. An ideal with $J=\sqrt J$ is called radical.
+
+**Theorem (Nullstellensatz).** Let $K$ be algebraically closed.
+
+1. Every maximal ideal of $R$ is $(x_1-a_1,\dots,x_n-a_n)$ for some point $a\in K^n$.
+2. If $J\neq R$, then $V(J)\neq\varnothing$.
+3. For every ideal $J$, $I(V(J))=\sqrt J$.
+
+The first two are often called the weak form, the third the strong form.
+
+## Zariski's lemma
+
+The heart of the proof is a statement about [field extensions](../../abstract-algebra/fields-and-galois-theory/field-extensions.md), valid for every field.
+
+**Lemma.** Let $F\subseteq L$ be fields with $L=F[a_1,\dots,a_n]$, so that every element of $L$ is a polynomial in the $a_i$. Then every $a_i$ is algebraic over $F$.
+
+*Proof.* We use induction on $n$. For $n=1$, if $a_1$ were transcendental, $F[a_1]$ would be a polynomial ring, where $a_1$ has no inverse; but $L$ is a field.
+
+Let $n\ge2$. The field $F(a_1)$ lies in $L$ and $L=F(a_1)[a_2,\dots,a_n]$, so by induction $a_2,\dots,a_n$ are algebraic over $F(a_1)$. If $a_1$ is algebraic over $F$, the tower law finishes the proof. Suppose $a_1$ is transcendental; we look for a contradiction.
+
+Clearing denominators, each $a_i$ with $i\ge2$ is a root of a polynomial with coefficients in $F[a_1]$ and leading coefficient $c_i\neq0$. Put $c=c_2\cdots c_n$ and $A=F[a_1][1/c]\subseteq L$. In $A$ we can divide by $c_i$, so $a_i$ satisfies a monic equation of some degree $d_i$ over $A$. High powers of $a_i$ can thus be reduced, and the finitely many products $a_2^{e_2}\cdots a_n^{e_n}$ with $e_i<d_i$ generate $L$ as an $A$-module. Call them $m_1,\dots,m_r$.
+
+Let $u\in L$. Write $u\,m_i=\sum_j b_{ij}m_j$ with $b_{ij}\in A$ and $B=(b_{ij})$. The matrix $uE-B$, with $E$ the identity, sends the column of the $m_j$ to zero. Multiplying by its adjugate, $\det(uE-B)\,m_j=0$ for all $j$. One of the $m_j$ is $1$, so $\det(uE-B)=0$. This is a monic equation for $u$ over $A$.
+
+Now let $p$ be an irreducible factor in $F[a_1]$ of $1+a_1c$, which is not constant. Then $p$ does not divide $c$, or it would divide $1$. Apply the previous paragraph to $u=1/p\in L$:
+$$
+p^{-r}+b_1p^{-(r-1)}+\dots+b_r=0,\qquad b_i\in A .
+$$
+Multiply by $p^r$ and by a power $c^M$ that clears the denominators of the $b_i$. The result has the form $c^M+p\,q=0$ with $q\in F[a_1]$. So $p$ divides $c^M$, hence $c$, a contradiction. $\blacksquare$
+
+## Proof of the theorem
+
+*Part 1.* Let $\mathfrak m$ be maximal. The field $L=R/\mathfrak m$ is generated as a ring by $K$ and the classes of the $x_i$. By the lemma those classes are algebraic over $K$, and $K$ is algebraically closed, so they lie in $K$: the class of $x_i$ is some $a_i\in K$. Therefore $x_i-a_i\in\mathfrak m$ for all $i$. The ideal $(x_1-a_1,\dots,x_n-a_n)$ is maximal, because the quotient by it is $K$, so it equals $\mathfrak m$.
+
+*Part 2.* Since $R$ is Noetherian, a proper ideal $J$ is contained in a maximal ideal, which by part 1 belongs to a point $a$. Every polynomial of $J$ vanishes at $a$.
+
+*Part 3.* We saw that $\sqrt J\subseteq I(V(J))$. Conversely let $f\ne0$ vanish on $V(J)$, with $J=(f_1,\dots,f_r)$. Add a variable $y$ and consider in $K[x_1,\dots,x_n,y]$ the ideal generated by $f_1,\dots,f_r$ and $1-yf$. It has no zeros: where all $f_i$ vanish, $f$ vanishes too, and $1-yf=1$. By part 2, applied with $n+1$ variables, this ideal contains $1$:
+$$
+1=\sum_i g_i(x,y)f_i(x)+h(x,y)\,\big(1-y f(x)\big).
+$$
+Substitute $y=1/f$, working in the field of fractions of $R$. The last term disappears. Multiplying by a power $f^N$, with $N\ge1$ at least the degree in $y$ of every $g_i$, clears the denominators and gives $f^N=\sum_i G_if_i$ with $G_i\in R$. So $f\in\sqrt J$. $\blacksquare$
+
+The extra variable is known as the Rabinowitsch trick.
+
+## The dictionary
+
+For $K$ algebraically closed, $V\mapsto I(V)$ and $J\mapsto V(J)$ are inverse bijections between varieties in $K^n$ and radical ideals of $R$. One composition is $V(I(V))=V$, true over any field; the other is part 3. The correspondence reverses inclusions.
+
+| Ideals of $R$ | Subsets of $K^n$ |
+|---|---|
+| radical | variety |
+| prime | irreducible variety |
+| maximal | point |
+| the whole ring $(1)$ | empty set |
+
+Prime ideals are radical, so the second line follows from the criterion for irreducibility on the page about affine varieties. The dictionary also applies to a variety $V$ itself: its points correspond to the maximal ideals of the coordinate ring $K[V]$. In this way the ring alone recovers the points.
+
+## Worked example: a tangency
+
+Over $\mathbb C$ let $J=(x^2+y^2-2,\;xy-1)$. Subtracting twice the second equation from the first,
+$$
+(x-y)^2=(x^2+y^2-2)-2(xy-1)\in J .
+$$
+So $x=y$ at every common zero, and then $x^2=1$: the solutions are $(1,1)$ and $(-1,-1)$. The polynomial $f=x-y$ vanishes at both, and the displayed identity is the certificate that the theorem promises, with $N=2$.
+
+![The circle $x^2+y^2=2$ and the hyperbola $xy=1$ touch at two points. The line $x=y$ passes through both, and $(x-y)^2$ is a combination of the two equations](../../../figures/geometry/algebraic-geometry/circle-hyperbola-tangency.svg)
+
+Is $N=1$ enough? No. Consider the ring $\mathbb C[\varepsilon]/(\varepsilon^2)$ and set $x=1+\varepsilon$, $y=1-\varepsilon$. Then $xy=1$ and $x^2+y^2=2$, so every element of $J$ becomes $0$, while $x-y=2\varepsilon\neq0$. Hence $x-y\notin J$, and $J$ is not radical. The number $\varepsilon$ records a small movement along the common tangent direction.
+
+The radical is $\sqrt J=(x-y,\;x^2-1)$. This ideal has the same two zeros and contains $J$, since modulo it $y=x$ and $x^2=1$. It is radical: the quotient is $\mathbb C[x]/(x^2-1)\cong\mathbb C\times\mathbb C$, by evaluation at $x=\pm1$, and this ring has no nonzero nilpotent elements.
+
+For an inconsistent system the certificate has the shape of part 2. The equations $x=0$ and $xy=1$ have no common solution, and indeed $1=y\cdot x-(xy-1)$.
+
+## Common mistakes and where it leads
+
+- **Forgetting that $K$ must be algebraically closed.** In $\mathbb R[x]$ the ideal $(x^2+1)$ is proper, even maximal, and has no real zero. All three parts fail there.
+- **Omitting the radical.** Two ideals with the same zeros need not be equal: they have the same radical, as $J$ and $\sqrt J$ above.
+- **Expecting the proof to compute.** The argument shows that an exponent $N$ exists but gives no bound for it.
+
+The version for homogeneous polynomials, with one exceptional ideal, is on the page about [projective varieties](projective-varieties.md). The information lost in passing from $J$ to $\sqrt J$ is the multiplicity needed for [Bézout's theorem](bezouts-theorem.md). [Schemes](schemes.md) keep it by working with the ring itself.
