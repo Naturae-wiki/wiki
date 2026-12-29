@@ -124,7 +124,7 @@ $$
 \mathrm{CaAl_2Si_2O_8 + 2\,CO_2 + 3\,H_2O \rightarrow Al_2Si_2O_5(OH)_4 + Ca^{2+} + 2\,HCO_3^-} ,
 $$
 
-and only one returns. The other is stored in limestone, $0.158\unit{kg}$ of $\mathrm{CO_2}$ per kilogram of anorthite. Volcanoes and metamorphism eventually give it back. Because warm, wet conditions speed up weathering, this cycle tends to stabilise climate over millions of years. How strong the feedback is, and how much mountain building changes it, are still debated: see *the long-term carbon cycle*.
+and only one returns. The other is stored in limestone, $0.158\unit{kg}$ of $\mathrm{CO_2}$ per kilogram of anorthite. Volcanoes and metamorphism eventually give it back. Because warm, wet conditions speed up weathering, this cycle tends to stabilise climate over millions of years. How strong the feedback is, and how much mountain building changes it, are still debated: see [the long-term carbon cycle](../../climate-science/paleoclimate/long-term-carbon-cycle.md).
 
 ## Common mistakes and limits
 

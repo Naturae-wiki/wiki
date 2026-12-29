@@ -70,7 +70,7 @@ The outline of a marine delta reflects which agent handles the sediment.
 - **Wave-dominated.** Waves spread sand along the shore by [longshore drift](coastal-landforms.md), giving a smooth front with beach ridges and few mouths.
 - **Tide-dominated.** Strong ebb and flood currents widen the channels and shape sand into bars lying along the flow, as in the Ganges delta.
 
-These are end members of a continuous range, and most deltas are mixtures. Where tides or waves remove sediment as fast as it arrives, or a drowned valley is still filling, the river ends in an *estuary* instead.
+These are end members of a continuous range, and most deltas are mixtures. Where tides or waves remove sediment as fast as it arrives, or a drowned valley is still filling, the river ends in an [estuary](../../oceanography/coasts-and-sea-ice/estuaries.md) instead.
 
 **A delta must keep up.** Fresh mud compacts and the crust sags under the load, so delta plains sink. If a plain of $10\,000\unit{km^2}$ sinks relative to the sea by $5\unit{mm}$ a year, holding its level takes $5\times10^7\unit{m^3}$ of sediment a year, about 75 million tonnes at $1.5\unit{t/m^3}$. Dams hold back this supply, embankments keep floods off the plain, and pumping of water, oil and gas speeds the sinking. This is why many deltas are now losing land; the Nile and Colorado deltas are among the most strongly affected.
 

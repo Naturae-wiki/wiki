@@ -103,4 +103,4 @@ Underground routes are found by putting dye into a sinking stream and watching t
 
 ## Connections
 
-The dissolving reaction is one case of [chemical weathering](../weathering-and-sedimentary-rocks/chemical-weathering.md), acting on [carbonate rocks](../weathering-and-sedimentary-rocks/carbonate-sedimentary-rocks.md). Flow and storage are treated in *karst hydrogeology*, climate records in *tree rings, corals and speleothems*, and other ways of lowering the land in [landscape evolution](landscape-evolution.md).
+The dissolving reaction is one case of [chemical weathering](../weathering-and-sedimentary-rocks/chemical-weathering.md), acting on [carbonate rocks](../weathering-and-sedimentary-rocks/carbonate-sedimentary-rocks.md). Flow and storage are treated in [karst hydrogeology](../../hydrology/groundwater/karst-hydrogeology.md), climate records in [tree rings, corals and speleothems](../../climate-science/paleoclimate/tree-rings-corals-and-speleothems.md), and other ways of lowering the land in [landscape evolution](landscape-evolution.md).

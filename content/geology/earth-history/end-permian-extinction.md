@@ -105,4 +105,4 @@ Reefs, forests and food webs were slow to return. No coal is known from the Earl
 
 ## Connections
 
-The crisis closes the Palaeozoic and opens [the Mesozoic era](mesozoic-era.md). The [end-Cretaceous extinction](end-cretaceous-impact.md) offers a contrast, a sudden trigger with a layer of debris. The isotope method is developed in *stable isotopes in paleoclimate*.
+The crisis closes the Palaeozoic and opens [the Mesozoic era](mesozoic-era.md). The [end-Cretaceous extinction](end-cretaceous-impact.md) offers a contrast, a sudden trigger with a layer of debris. The isotope method is developed in [stable isotopes in paleoclimate](../../climate-science/paleoclimate/stable-isotopes-in-paleoclimate.md).

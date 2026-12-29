@@ -77,7 +77,7 @@ The rising speed follows from the same flow: $w = 2vh/W = 7.5\unit{mm/s}$, or $0
 
 Along the equator the Pacific has a second loop, oriented east-west. Surface water is warm near Indonesia and cool near South America. Air rises over the warm west, flows east aloft, sinks over the cool east and returns as easterly trades. In 1969 Jacob Bjerknes named this the **Walker circulation**, after Gilbert Walker, who had discovered the seesaw of pressure between the Indian and Pacific oceans called the *Southern Oscillation*.
 
-The temperature contrast that drives the winds is itself produced by them. Easterlies push warm water west and draw up cold water in the east by *upwelling*. This cools the east, raises the pressure there and strengthens the easterlies. The loop is a positive feedback, the **Bjerknes feedback**.
+The temperature contrast that drives the winds is itself produced by them. Easterlies push warm water west and draw up cold water in the east by [upwelling](../../oceanography/circulation/upwelling.md). This cools the east, raises the pressure there and strengthens the easterlies. The loop is a positive feedback, the **Bjerknes feedback**.
 
 It leaves a mark on the sea surface, which stands about $0.6\unit{m}$ higher in the west. Can the wind support that? On the equator there is no Coriolis force, so the wind stress $\tau$ must balance the pressure force of the slope over the warm layer. With a layer $D = 150\unit{m}$ deep across $L = 15{,}000\unit{km}$,
 
@@ -87,7 +87,7 @@ $$
 
 A wind of $6\unit{m/s}$ exerts $\rho C_dU^2 = 1.2\times0.0013\times36 = 0.056\unit{Pa}$, where $C_d$ is the drag coefficient of the sea. The two agree. Below the warm layer the water is only about $5\unit{kg/m^3}$ denser, so to cancel the slope there the thermocline must tilt the other way, $1025/5 \approx 200$ times more: some $120\unit{m}$ deeper in the west.
 
-When the trades weaken, the feedback runs in reverse. Warm water spreads east, the rain follows it, and the winds weaken further. This is *El Niño*. A stronger than normal Walker circulation belongs to La Niña.
+When the trades weaken, the feedback runs in reverse. Warm water spreads east, the rain follows it, and the winds weaken further. This is [El Niño](../../oceanography/circulation/el-nino-and-la-nina.md). A stronger than normal Walker circulation belongs to La Niña.
 
 ## Common mistakes and limits
 
@@ -98,4 +98,4 @@ When the trades weaken, the feedback runs in reverse. Warm water spreads east, t
 
 What warming does to these systems is only partly settled. Observations suggest that the Pacific ITCZ has narrowed and intensified since 1979, but models disagree on how its position will shift. Studies of the long-term trend of the Walker circulation also disagree: one, from 2006, found a slowdown since the nineteenth century, and another, from 2011, found no change between 1871 and 2008.
 
-The ITCZ also supplies rotating winds and moist air from which [tropical cyclones](../weather-systems/tropical-cyclones.md) can grow. The wider effects of its Pacific swings are described in *ENSO teleconnections*.
+The ITCZ also supplies rotating winds and moist air from which [tropical cyclones](../weather-systems/tropical-cyclones.md) can grow. The wider effects of its Pacific swings are described in [ENSO teleconnections](../../climate-science/variability-and-natural-forcing/enso-teleconnections.md).

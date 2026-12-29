@@ -91,4 +91,4 @@ Fossil soils between loess layers mark mild, moist intervals when less dust fell
 
 ## Connections
 
-Sand gathered by saltation builds the landforms of [deserts and dunes](deserts-and-dunes.md). Glacial sources of silt are described with [glacial landforms](glacial-landforms.md) and the world that produced most loess in *the last glacial maximum*. Ripples and cross-beds belong to [bedforms and sedimentary structures](../weathering-and-sedimentary-rocks/bedforms-and-sedimentary-structures.md).
+Sand gathered by saltation builds the landforms of [deserts and dunes](deserts-and-dunes.md). Glacial sources of silt are described with [glacial landforms](glacial-landforms.md) and the world that produced most loess in [the last glacial maximum](../../climate-science/paleoclimate/last-glacial-maximum-and-deglaciation.md). Ripples and cross-beds belong to [bedforms and sedimentary structures](../weathering-and-sedimentary-rocks/bedforms-and-sedimentary-structures.md).

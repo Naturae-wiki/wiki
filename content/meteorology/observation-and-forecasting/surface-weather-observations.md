@@ -108,7 +108,7 @@ The collecting area is $\pi(0.1524\unit{m})^2 = 0.0730\unit{m^2}$. One millimetr
 
 At a steady $10\unit{mm/h}$ the time between tips is $0.254/10$ of an hour, or $91\unit{s}$. If you count the tips in each minute, you get either $0$ or $1$, that is $0$ or $15.2\unit{mm/h}$, and never the true rate. Over an hour you count $39$ or $40$ tips, and the resolution error is below $3\%$. The gauge is good for totals and poor for short bursts.
 
-Other errors are systematic. Some water stays on the funnel, some is lost while the bucket tips in heavy rain, and snow may be blown past the opening. All three make the reading too low. Weighing gauges avoid the tipping loss and handle snow better, but they cost more. More on this is on the page about *measuring precipitation*.
+Other errors are systematic. Some water stays on the funnel, some is lost while the bucket tips in heavy rain, and snow may be blown past the opening. All three make the reading too low. Weighing gauges avoid the tipping loss and handle snow better, but they cost more. More on this is on the page about [measuring precipitation](../../hydrology/water-cycle/precipitation-measurement.md).
 
 ## Common mistakes and limits
 

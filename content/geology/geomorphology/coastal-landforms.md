@@ -43,7 +43,7 @@ $$
 
 In deep water $c_\text{g} = gT/4\pi$ for period $T$. A swell with $H = 2\unit{m}$ and $T = 10\unit{s}$, in sea water of density $1025\unit{kg/m^3}$, brings $5.0\unit{kJ/m^2}$ at $7.8\unit{m/s}$, or $39\unit{kW}$ per metre of coast. Doubling the height quadruples the power, so storms count for much more than their short duration suggests.
 
-Waves slow down in shallow water. A crest approaching at an angle is slowed first at its inshore end and swings towards the line of the shore, a *refraction* governed by $\sin\alpha/c = \text{constant}$, where $\alpha$ is the angle between crest and shore. The swell above has $c = 15.6\unit{m/s}$ in deep water and $\sqrt{gh} = 4.4\unit{m/s}$ in a depth $h$ of $2\unit{m}$; if it sets out at 45°, it arrives at about 12°. Refraction also concentrates energy on headlands, where the shallows bend waves inwards, and spreads it out in bays. Headlands therefore tend to be worn back and bays to fill with sand, which slowly straightens a coast.
+Waves slow down in shallow water. A crest approaching at an angle is slowed first at its inshore end and swings towards the line of the shore, a [refraction](../../oceanography/waves-and-tides/wave-shoaling-refraction-and-breaking.md) governed by $\sin\alpha/c = \text{constant}$, where $\alpha$ is the angle between crest and shore. The swell above has $c = 15.6\unit{m/s}$ in deep water and $\sqrt{gh} = 4.4\unit{m/s}$ in a depth $h$ of $2\unit{m}$; if it sets out at 45°, it arrives at about 12°. Refraction also concentrates energy on headlands, where the shallows bend waves inwards, and spreads it out in bays. Headlands therefore tend to be worn back and bays to fill with sand, which slowly straightens a coast.
 
 ## Carving: cliffs and platforms
 
@@ -94,4 +94,4 @@ On a beach sloping at 1 in 100, a rise of $0.3\unit{m}$ floods a strip $30\unit{
 
 ## Connections
 
-Cliff falls are a form of [mass wasting](mass-wasting.md). River mouths are treated in [deltas and alluvial fans](deltas-and-alluvial-fans.md), the physics of the surf in *beach dynamics and longshore drift*, and the present rise of the sea in *sea-level rise*.
+Cliff falls are a form of [mass wasting](mass-wasting.md). River mouths are treated in [deltas and alluvial fans](deltas-and-alluvial-fans.md), the physics of the surf in [beach dynamics and longshore drift](../../oceanography/coasts-and-sea-ice/beach-dynamics-and-longshore-drift.md), and the present rise of the sea in [sea-level rise](../../climate-science/carbon-ocean-and-cryosphere/sea-level-rise.md).

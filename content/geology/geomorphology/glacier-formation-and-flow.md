@@ -114,4 +114,4 @@ Stakes drilled into the ice show how much surface melts, and pits or probes give
 
 ## Connections
 
-What moving ice does to rock is the subject of [glacial erosion and landforms](glacial-landforms.md). Frozen ground without glaciers is treated in [periglacial processes](periglacial-processes-and-permafrost.md). The response of today's glaciers to warming is followed in *glaciers in a changing climate*, and larger bodies in *ice-sheet dynamics*.
+What moving ice does to rock is the subject of [glacial erosion and landforms](glacial-landforms.md). Frozen ground without glaciers is treated in [periglacial processes](periglacial-processes-and-permafrost.md). The response of today's glaciers to warming is followed in [glaciers in a changing climate](../../climate-science/carbon-ocean-and-cryosphere/glaciers-in-a-changing-climate.md), and larger bodies in [ice-sheet dynamics](../../climate-science/carbon-ocean-and-cryosphere/ice-sheet-dynamics.md).

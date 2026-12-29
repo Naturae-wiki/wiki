@@ -101,4 +101,4 @@ The first temperature profiles from orbit came from Nimbus 3 in 1969 and brought
 
 ## Connections
 
-The infrared radiance seen here is the outgoing half of the [Earth's radiative balance](../../geophysics/climate-and-energy/earths-radiative-balance.md), split by wavelength. Following clouds from image to image gives winds over the oceans, and infrared cloud patterns are used to estimate the strength of [tropical cyclones](../weather-systems/tropical-cyclones.md). Similar sensors measure *ocean colour and temperature*.
+The infrared radiance seen here is the outgoing half of the [Earth's radiative balance](../../geophysics/climate-and-energy/earths-radiative-balance.md), split by wavelength. Following clouds from image to image gives winds over the oceans, and infrared cloud patterns are used to estimate the strength of [tropical cyclones](../weather-systems/tropical-cyclones.md). Similar sensors measure [ocean colour and temperature](../../oceanography/observing-and-climate/satellite-ocean-colour-and-temperature.md).

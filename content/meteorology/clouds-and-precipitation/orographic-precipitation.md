@@ -97,4 +97,4 @@ Local names abound: chinook east of the Rocky Mountains, zonda in Argentina, fav
 
 ## Connections
 
-The calculation rests on the dry and saturated adiabats of [atmospheric thermodynamics](../../geophysics/atmosphere-and-ocean/atmospheric-thermodynamics.md), and can be read off a [thermodynamic diagram](thermodynamic-diagrams.md). Rain shadows help to make several of the world's [deserts](../../geology/geomorphology/deserts-and-dunes.md) and steppes. Windward rain fills rivers, and enters the *hydrological cycle* as one of its most uneven terms.
+The calculation rests on the dry and saturated adiabats of [atmospheric thermodynamics](../../geophysics/atmosphere-and-ocean/atmospheric-thermodynamics.md), and can be read off a [thermodynamic diagram](thermodynamic-diagrams.md). Rain shadows help to make several of the world's [deserts](../../geology/geomorphology/deserts-and-dunes.md) and steppes. Windward rain fills rivers, and enters the [hydrological cycle](../../hydrology/water-cycle/hydrological-cycle.md) as one of its most uneven terms.

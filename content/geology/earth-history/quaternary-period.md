@@ -52,7 +52,7 @@ Ice carries material of every size and drops it without sorting. The result is *
 
 Early geologists noticed that some tills are separated by peat, lake beds or buried soils. Soils need a surface free of ice and a mild climate. So the ice had come more than once. Four Alpine glaciations were long the standard count.
 
-Land is a poor archive for counting, however, because each large advance tends to erase the traces of the one before. The full sequence came from mud on the deep-sea floor, where shells of microscopic organisms record ice volume through their oxygen isotopes: see *marine sediment cores*.
+Land is a poor archive for counting, however, because each large advance tends to erase the traces of the one before. The full sequence came from mud on the deep-sea floor, where shells of microscopic organisms record ice volume through their oxygen isotopes: see [marine sediment cores](../../climate-science/paleoclimate/marine-sediment-cores.md).
 
 ## Loess: dust from cold times
 
@@ -90,7 +90,7 @@ or 43 million cubic kilometres. As ice of density $917\unit{kg/m^3}$ that is 47 
 
 ## Why the rhythm
 
-The pace is set by the Earth's motion. The tilt of the axis varies between $22.1^\circ$ and $24.5^\circ$ in 41,000 years, the direction of the axis turns, and the shape of the orbit changes with a period near 100,000 years. These *Milankovitch cycles* hardly alter the yearly total of sunlight, but they change how it is spread over seasons and latitudes. Cool northern summers let snow survive, and ice then grows. Bright ice and falling $\mathrm{CO_2}$ amplify the cooling.
+The pace is set by the Earth's motion. The tilt of the axis varies between $22.1^\circ$ and $24.5^\circ$ in 41,000 years, the direction of the axis turns, and the shape of the orbit changes with a period near 100,000 years. These [Milankovitch cycles](../../climate-science/paleoclimate/milankovitch-cycles.md) hardly alter the yearly total of sunlight, but they change how it is spread over seasons and latitudes. Cool northern summers let snow survive, and ice then grows. Bright ice and falling $\mathrm{CO_2}$ amplify the cooling.
 
 Two questions remain open. Why did the 41,000-year rhythm give way to the longer one? And why is the 100,000-year signal so strong, when eccentricity has the weakest direct effect on sunlight? Several models reproduce the change, for example through a slow fall in $\mathrm{CO_2}$ and the removal by ice of loose soil, but there is no agreed answer.
 
@@ -107,4 +107,4 @@ Humans now move sediment, change the air and spread new materials. The proposal 
 
 ## Connections
 
-*Glacial-interglacial cycles* follows the climate physics, and [human evolution](../../evolutionary-biology/history-of-life/human-evolution.md) unfolds largely within this period. Frozen ground beyond the ice is treated in [periglacial processes and permafrost](../geomorphology/periglacial-processes-and-permafrost.md).
+[Glacial-interglacial cycles](../../climate-science/paleoclimate/glacial-interglacial-cycles.md) follows the climate physics, and [human evolution](../../evolutionary-biology/history-of-life/human-evolution.md) unfolds largely within this period. Frozen ground beyond the ice is treated in [periglacial processes and permafrost](../geomorphology/periglacial-processes-and-permafrost.md).

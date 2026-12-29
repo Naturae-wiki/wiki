@@ -117,4 +117,4 @@ The model here is *barotropic*: one layer, uniform wind, no divergence. It overe
 
 ## Connections
 
-The meanders are those of the [jet streams](../general-circulation/jet-streams.md). Waves that travel upwards disturb the winter polar vortex, as described under [stratospheric circulation](../general-circulation/stratospheric-circulation.md). The ocean has its own, much slower *Rossby waves*, which take months to years to cross a basin.
+The meanders are those of the [jet streams](../general-circulation/jet-streams.md). Waves that travel upwards disturb the winter polar vortex, as described under [stratospheric circulation](../general-circulation/stratospheric-circulation.md). The ocean has its own, much slower [Rossby waves](../../oceanography/circulation/equatorial-currents-and-waves.md), which take months to years to cross a basin.
