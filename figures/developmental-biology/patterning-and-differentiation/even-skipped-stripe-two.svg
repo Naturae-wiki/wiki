@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="440" viewBox="0 0 660 440" font-family="Helvetica, Arial, sans-serif">
+<text x="60" y="24" font-size="14" fill="#2b2724" text-anchor="start" font-weight="bold">Inputs: protein concentration (relative)</text>
+<line x1="60" y1="178" x2="500" y2="178" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="60" y1="178" x2="60" y2="38" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="55" y1="178" x2="60" y2="178" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="51" y="182" font-size="13" fill="#2b2724" text-anchor="end">0</text>
+<line x1="55" y1="108" x2="60" y2="108" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="51" y="112" font-size="13" fill="#2b2724" text-anchor="end">0.5</text>
+<line x1="55" y1="38" x2="60" y2="38" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="51" y="42" font-size="13" fill="#2b2724" text-anchor="end">1</text>
+<line x1="60" y1="178" x2="60" y2="183" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="60" y="197" font-size="13" fill="#2b2724" text-anchor="middle">20</text>
+<line x1="170" y1="178" x2="170" y2="183" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="170" y="197" font-size="13" fill="#2b2724" text-anchor="middle">30</text>
+<line x1="280" y1="178" x2="280" y2="183" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="280" y="197" font-size="13" fill="#2b2724" text-anchor="middle">40</text>
+<line x1="390" y1="178" x2="390" y2="183" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="390" y="197" font-size="13" fill="#2b2724" text-anchor="middle">50</text>
+<line x1="500" y1="178" x2="500" y2="183" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="500" y="197" font-size="13" fill="#2b2724" text-anchor="middle">60</text>
+<path d="M60,126.5L65.5,127.8L71,129L76.5,130.2L82,131.4L87.5,132.5L93,133.7L98.5,134.8L104,135.8L109.5,136.9L115,137.9L120.5,138.9L126,139.8L131.5,140.8L137,141.7L142.5,142.6L148,143.5L153.5,144.3L159,145.2L164.5,146L170,146.8L175.5,147.5L181,148.3L186.5,149L192,149.7L197.5,150.4L203,151.1L208.5,151.8L214,152.4L219.5,153.1L225,153.7L230.5,154.3L236,154.9L241.5,155.4L247,156L252.5,156.5L258,157.1L263.5,157.6L269,158.1L274.5,158.6L280,159.1L285.5,159.5L291,160L296.5,160.4L302,160.9L307.5,161.3L313,161.7L318.5,162.1L324,162.5L329.5,162.9L335,163.2L340.5,163.6L346,164L351.5,164.3L357,164.6L362.5,165L368,165.3L373.5,165.6L379,165.9L384.5,166.2L390,166.5L395.5,166.8L401,167.1L406.5,167.3L412,167.6L417.5,167.9L423,168.1L428.5,168.4L434,168.6L439.5,168.8L445,169.1L450.5,169.3L456,169.5L461.5,169.7L467,169.9L472.5,170.1L478,170.3L483.5,170.5L489,170.7L494.5,170.9L500,171" fill="none" stroke="#2F5D7C" stroke-width="2.2" stroke-linejoin="round"/>
+<line x1="520" y1="76" x2="552" y2="76" stroke="#2F5D7C" stroke-width="2.2" stroke-linecap="round"/>
+<text x="560" y="80" font-size="13" fill="#2F5D7C" text-anchor="start">Bicoid +</text>
+<path d="M60,38L65.5,38L71,38L76.5,38L82,38L87.5,38L93,38L98.5,38L104,38L109.5,38L115,38L120.5,38L126,38L131.5,38L137,38L142.5,38L148,38L153.5,38L159,38L164.5,38L170,38L175.5,38L181,38L186.5,38.1L192,38.1L197.5,38.1L203,38.1L208.5,38.2L214,38.2L219.5,38.3L225,38.3L230.5,38.4L236,38.6L241.5,38.7L247,38.9L252.5,39.2L258,39.5L263.5,40L269,40.5L274.5,41.2L280,42.1L285.5,43.2L291,44.6L296.5,46.4L302,48.6L307.5,51.3L313,54.7L318.5,58.7L324,63.5L329.5,69.2L335,75.7L340.5,82.9L346,90.9L351.5,99.3L357,108L362.5,116.7L368,125.1L373.5,133.1L379,140.3L384.5,146.8L390,152.5L395.5,157.3L401,161.3L406.5,164.7L412,167.4L417.5,169.6L423,171.4L428.5,172.8L434,173.9L439.5,174.8L445,175.5L450.5,176L456,176.5L461.5,176.8L467,177.1L472.5,177.3L478,177.4L483.5,177.6L489,177.7L494.5,177.7L500,177.8" fill="none" stroke="#5B7F3A" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="8 4"/>
+<line x1="520" y1="100" x2="552" y2="100" stroke="#5B7F3A" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="8 4"/>
+<text x="560" y="104" font-size="13" fill="#5B7F3A" text-anchor="start">Hunchback +</text>
+<path d="M60,63.6L65.5,58.9L71,54.9L76.5,51.6L82,48.9L87.5,46.8L93,45.2L98.5,43.9L104,43L109.5,42.4L115,42L120.5,41.9L126,42L131.5,42.4L137,43L142.5,43.9L148,45.2L153.5,46.8L159,48.9L164.5,51.6L170,54.9L175.5,58.9L181,63.6L186.5,69.3L192,75.7L197.5,83L203,90.9L208.5,99.3L214,108L219.5,116.7L225,125.2L230.5,133.1L236,140.4L241.5,146.8L247,152.5L252.5,157.3L258,161.3L263.5,164.7L269,167.4L274.5,169.6L280,171.4L285.5,172.8L291,173.9L296.5,174.8L302,175.5L307.5,176L313,176.5L318.5,176.8L324,177.1L329.5,177.3L335,177.4L340.5,177.6L346,177.7L351.5,177.7L357,177.8L362.5,177.8L368,177.9L373.5,177.9L379,177.9L384.5,177.9L390,178L395.5,178L401,178L406.5,178L412,178L417.5,178L423,178L428.5,178L434,178L439.5,178L445,178L450.5,178L456,178L461.5,178L467,178L472.5,178L478,178L483.5,178L489,178L494.5,178L500,178" fill="none" stroke="#B07A2A" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="2 4"/>
+<line x1="520" y1="124" x2="552" y2="124" stroke="#B07A2A" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="2 4"/>
+<text x="560" y="128" font-size="13" fill="#B07A2A" text-anchor="start">Giant −</text>
+<path d="M60,178L65.5,178L71,178L76.5,178L82,178L87.5,178L93,178L98.5,178L104,178L109.5,178L115,178L120.5,178L126,178L131.5,178L137,178L142.5,178L148,178L153.5,178L159,178L164.5,178L170,178L175.5,177.9L181,177.9L186.5,177.9L192,177.8L197.5,177.7L203,177.6L208.5,177.4L214,177.2L219.5,176.9L225,176.4L230.5,175.9L236,175.2L241.5,174.3L247,173.2L252.5,171.8L258,170.1L263.5,168.1L269,165.6L274.5,162.6L280,159.1L285.5,155L291,150.3L296.5,145L302,139.1L307.5,132.5L313,125.5L318.5,117.9L324,109.9L329.5,101.5L335,93.1L340.5,84.6L346,76.3L351.5,68.4L357,61.1L362.5,54.5L368,48.8L373.5,44.2L379,40.8L384.5,38.7L390,38L395.5,38.7L401,40.8L406.5,44.2L412,48.8L417.5,54.5L423,61.1L428.5,68.4L434,76.3L439.5,84.6L445,93.1L450.5,101.5L456,109.9L461.5,117.9L467,125.5L472.5,132.5L478,139.1L483.5,145L489,150.3L494.5,155L500,159.1" fill="none" stroke="#8C3B2E" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="10 3 2 3"/>
+<line x1="520" y1="148" x2="552" y2="148" stroke="#8C3B2E" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="10 3 2 3"/>
+<text x="560" y="152" font-size="13" fill="#8C3B2E" text-anchor="start">Krüppel −</text>
+<text x="60" y="222" font-size="14" fill="#2b2724" text-anchor="start" font-weight="bold">Output: activity of the stripe 2 enhancer</text>
+<line x1="60" y1="376" x2="500" y2="376" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="60" y1="376" x2="60" y2="236" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="55" y1="376" x2="60" y2="376" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="51" y="380" font-size="13" fill="#2b2724" text-anchor="end">0</text>
+<line x1="55" y1="306" x2="60" y2="306" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="51" y="310" font-size="13" fill="#2b2724" text-anchor="end">0.5</text>
+<line x1="55" y1="236" x2="60" y2="236" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="51" y="240" font-size="13" fill="#2b2724" text-anchor="end">1</text>
+<line x1="60" y1="376" x2="60" y2="381" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="60" y="395" font-size="13" fill="#2b2724" text-anchor="middle">20</text>
+<line x1="170" y1="376" x2="170" y2="381" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="170" y="395" font-size="13" fill="#2b2724" text-anchor="middle">30</text>
+<line x1="280" y1="376" x2="280" y2="381" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="280" y="395" font-size="13" fill="#2b2724" text-anchor="middle">40</text>
+<line x1="390" y1="376" x2="390" y2="381" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="390" y="395" font-size="13" fill="#2b2724" text-anchor="middle">50</text>
+<line x1="500" y1="376" x2="500" y2="381" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="500" y="395" font-size="13" fill="#2b2724" text-anchor="middle">60</text>
+<path d="M60,376L60,368.9L65.5,369.4L71,369.8L76.5,370.1L82,370.4L87.5,370.6L93,370.7L98.5,370.8L104,370.9L109.5,370.9L115,371L120.5,371L126,371L131.5,371L137,371L142.5,370.9L148,370.9L153.5,370.8L159,370.6L164.5,370.5L170,370.2L175.5,369.9L181,369.4L186.5,368.8L192,368L197.5,366.9L203,365.5L208.5,363.5L214,360.8L219.5,357.2L225,352.4L230.5,346.4L236,338.9L241.5,330.5L247,321.9L252.5,314.1L258,308.5L263.5,305.9L269,306.6L274.5,310.5L280,316.9L285.5,324.7L291,333.1L296.5,341.1L302,348.3L307.5,354.2L313,359.1L318.5,362.8L324,365.7L329.5,368L335,369.7L340.5,371L346,372L351.5,372.8L357,373.4L362.5,373.9L368,374.4L373.5,374.7L379,375L384.5,375.3L390,375.5L395.5,375.6L401,375.8L406.5,375.8L412,375.9L417.5,375.9L423,376L428.5,376L434,376L439.5,376L445,376L450.5,376L456,376L461.5,376L467,376L472.5,376L478,376L483.5,376L489,376L494.5,376L500,376L500,376" fill="#d9d2c4" stroke="#2b2724" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M60,250.1L65.5,250.3L71,250.5L76.5,250.7L82,251L87.5,251.2L93,251.5L98.5,251.8L104,252.1L109.5,252.4L115,252.8L120.5,253.2L126,253.6L131.5,254.1L137,254.5L142.5,255L148,255.6L153.5,256.2L159,256.8L164.5,257.5L170,258.2L175.5,258.9L181,259.7L186.5,260.6L192,261.5L197.5,262.5L203,263.5L208.5,264.6L214,265.8L219.5,267.1L225,268.5L230.5,270.1L236,271.9L241.5,274.1L247,276.8L252.5,280.2L258,284.5L263.5,289.9L269,296.6L274.5,304.6L280,313.5L285.5,322.9L291,332.2L296.5,340.7L302,348L307.5,354.1L313,359L318.5,362.8L324,365.7L329.5,368L335,369.7L340.5,371L346,372L351.5,372.8L357,373.4L362.5,373.9L368,374.4L373.5,374.7L379,375L384.5,375.3L390,375.5L395.5,375.6L401,375.8L406.5,375.8L412,375.9L417.5,375.9L423,376L428.5,376L434,376L439.5,376L445,376L450.5,376L456,376L461.5,376L467,376L472.5,376L478,376L483.5,376L489,376L494.5,376L500,376" fill="none" stroke="#B07A2A" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="2 4"/>
+<path d="M60,368.9L65.5,369.4L71,369.8L76.5,370.1L82,370.4L87.5,370.6L93,370.7L98.5,370.8L104,370.9L109.5,370.9L115,371L120.5,371L126,371L131.5,371L137,371L142.5,370.9L148,370.9L153.5,370.8L159,370.6L164.5,370.5L170,370.2L175.5,369.9L181,369.4L186.5,368.8L192,368L197.5,366.9L203,365.5L208.5,363.5L214,360.8L219.5,357.2L225,352.4L230.5,346.2L236,338.6L241.5,329.7L247,320.3L252.5,311.1L258,303.2L263.5,297L269,292.9L274.5,290.6L280,289.8L285.5,290.1L291,291.1L296.5,292.7L302,294.7L307.5,296.9L313,299.4L318.5,302.1L324,305L329.5,308.1L335,311.4L340.5,315L346,319L351.5,323.4L357,328.2L362.5,333.5L368,339.3L373.5,345.4L379,351.6L384.5,357.4L390,362.5L395.5,366.7L401,369.8L406.5,372.1L412,373.6L417.5,374.5L423,375.1L428.5,375.5L434,375.7L439.5,375.8L445,375.9L450.5,375.9L456,376L461.5,376L467,376L472.5,376L478,376L483.5,376L489,376L494.5,376L500,376" fill="none" stroke="#8C3B2E" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="10 3 2 3"/>
+<line x1="520" y1="286" x2="552" y2="286" stroke="#2b2724" stroke-width="2.2" stroke-linecap="round"/>
+<text x="560" y="290" font-size="13" fill="#2b2724" text-anchor="start">normal</text>
+<line x1="520" y1="310" x2="552" y2="310" stroke="#B07A2A" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="2 4"/>
+<text x="560" y="314" font-size="13" fill="#B07A2A" text-anchor="start">no Giant</text>
+<line x1="520" y1="334" x2="552" y2="334" stroke="#8C3B2E" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="10 3 2 3"/>
+<text x="560" y="338" font-size="13" fill="#8C3B2E" text-anchor="start">no Krüppel</text>
+<text x="280" y="416" font-size="13" fill="#2b2724" text-anchor="middle">position, % of embryo length from the anterior end</text>
+</svg>

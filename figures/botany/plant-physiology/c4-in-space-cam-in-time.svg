@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="400" viewBox="0 0 660 400" font-family="Helvetica, Arial, sans-serif">
+<text x="160" y="24" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">C4: separated in space</text>
+<rect x="12" y="76" width="140" height="270" rx="10" fill="#f7efd9" stroke="#2b2724" stroke-width="1.5"/>
+<text x="82" y="336" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">mesophyll cell</text>
+<rect x="168" y="76" width="140" height="270" rx="10" fill="#dfe8d2" stroke="#2b2724" stroke-width="1.5"/>
+<text x="238" y="336" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">bundle sheath</text>
+<text x="62" y="50" font-size="13" fill="#2b2724" text-anchor="middle">CO<tspan font-size="9.4" dy="3.6">2</tspan><tspan font-size="0.1" dy="-3.6">​</tspan> from the air</text>
+<line x1="62" y1="57" x2="62" y2="120" stroke="#2F5D7C" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="62,126 65.6,118 58.4,118" fill="#2F5D7C"/>
+<text x="82" y="143" font-size="13" fill="#2F5D7C" text-anchor="middle">PEP carboxylase</text>
+<line x1="62" y1="151" x2="62" y2="172" stroke="#2F5D7C" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="62,178 65.6,170 58.4,170" fill="#2F5D7C"/>
+<text x="62" y="196" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">C<tspan font-size="9.4" dy="3.6">4</tspan><tspan font-size="0.1" dy="-3.6">​</tspan> acid</text>
+<line x1="92" y1="191" x2="200" y2="191" stroke="#2b2724" stroke-width="2" stroke-linecap="round"/>
+<polygon points="206,191 198,187.4 198,194.6" fill="#2b2724"/>
+<text x="238" y="196" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">C<tspan font-size="9.4" dy="3.6">4</tspan><tspan font-size="0.1" dy="-3.6">​</tspan> acid</text>
+<line x1="238" y1="204" x2="238" y2="224" stroke="#8C3B2E" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="238,230 241.6,222 234.4,222" fill="#8C3B2E"/>
+<text x="238" y="248" font-size="13" fill="#8C3B2E" text-anchor="middle">CO<tspan font-size="9.4" dy="3.6">2</tspan><tspan font-size="0.1" dy="-3.6">​</tspan>, concentrated</text>
+<line x1="238" y1="255" x2="238" y2="269" stroke="#5B7F3A" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="238,275 241.6,267 234.4,267" fill="#5B7F3A"/>
+<text x="238" y="291" font-size="13" fill="#5B7F3A" text-anchor="middle">rubisco and</text>
+<text x="238" y="307" font-size="13" fill="#5B7F3A" text-anchor="middle">Calvin cycle</text>
+<path d="M226,204L206,218L192,218" fill="none" stroke="#B07A2A" stroke-width="2" stroke-linejoin="round"/>
+<line x1="192" y1="218" x2="78" y2="218" stroke="#B07A2A" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="72,218 80,221.6 80,214.4" fill="#B07A2A"/>
+<text x="62" y="236" font-size="13" fill="#B07A2A" text-anchor="middle">C<tspan font-size="9.4" dy="3.6">3</tspan><tspan font-size="0.1" dy="-3.6">​</tspan> acid</text>
+<path d="M34,226L24,226L24,162" fill="none" stroke="#B07A2A" stroke-width="2" stroke-linejoin="round"/>
+<line x1="24" y1="162" x2="24" y2="157" stroke="#B07A2A" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="24,151 20.4,159 27.6,159" fill="#B07A2A"/>
+<text x="82" y="268" font-size="13" fill="#B07A2A" text-anchor="middle">PEP remade,</text>
+<text x="82" y="285" font-size="13" fill="#B07A2A" text-anchor="middle">costs 2 ATP</text>
+<text x="160" y="370" font-size="13" fill="#2b2724" text-anchor="middle">both steps by day, stomata open</text>
+<line x1="330" y1="40" x2="330" y2="385" stroke="#2b2724" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 4"/>
+<text x="500" y="24" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">CAM: separated in time</text>
+<rect x="352" y="76" width="140" height="270" rx="10" fill="#dfe5ea" stroke="#2b2724" stroke-width="1.5"/>
+<text x="422" y="336" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">night</text>
+<rect x="508" y="76" width="140" height="270" rx="10" fill="#f7efd9" stroke="#2b2724" stroke-width="1.5"/>
+<text x="578" y="336" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">day, same cell</text>
+<text x="402" y="50" font-size="13" fill="#2b2724" text-anchor="middle">CO<tspan font-size="9.4" dy="3.6">2</tspan><tspan font-size="0.1" dy="-3.6">​</tspan> from the air</text>
+<line x1="402" y1="57" x2="402" y2="120" stroke="#2F5D7C" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="402,126 405.6,118 398.4,118" fill="#2F5D7C"/>
+<text x="422" y="143" font-size="13" fill="#2F5D7C" text-anchor="middle">PEP carboxylase</text>
+<line x1="402" y1="151" x2="402" y2="178" stroke="#2F5D7C" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="402,184 405.6,176 398.4,176" fill="#2F5D7C"/>
+<circle cx="402" cy="209" r="25" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<text x="402" y="206" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">malic</text>
+<text x="402" y="220" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">acid</text>
+<circle cx="578" cy="209" r="25" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<text x="578" y="206" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">malic</text>
+<text x="578" y="220" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">acid</text>
+<line x1="427" y1="209" x2="547" y2="209" stroke="#2b2724" stroke-width="2" stroke-linecap="round"/>
+<polygon points="553,209 545,205.4 545,212.6" fill="#2b2724"/>
+<line x1="578" y1="234" x2="578" y2="248" stroke="#8C3B2E" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="578,254 581.6,246 574.4,246" fill="#8C3B2E"/>
+<text x="578" y="269" font-size="13" fill="#8C3B2E" text-anchor="middle">CO<tspan font-size="9.4" dy="3.6">2</tspan><tspan font-size="0.1" dy="-3.6">​</tspan>, concentrated</text>
+<line x1="578" y1="275" x2="578" y2="281" stroke="#5B7F3A" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="578,287 581.6,279 574.4,279" fill="#5B7F3A"/>
+<text x="578" y="300" font-size="13" fill="#5B7F3A" text-anchor="middle">rubisco and</text>
+<text x="578" y="315" font-size="13" fill="#5B7F3A" text-anchor="middle">Calvin cycle</text>
+<text x="402" y="254" font-size="13" fill="#2b2724" text-anchor="middle">vacuole fills</text>
+<text x="422" y="285" font-size="13" fill="#B07A2A" text-anchor="middle">PEP comes from</text>
+<text x="422" y="301" font-size="13" fill="#B07A2A" text-anchor="middle">stored starch or sugar</text>
+<text x="578" y="127" font-size="13" fill="#2b2724" text-anchor="middle">vacuole empties</text>
+<text x="422" y="370" font-size="13" fill="#2b2724" text-anchor="middle">stomata open</text>
+<text x="578" y="370" font-size="13" fill="#2b2724" text-anchor="middle">stomata mostly shut</text>
+</svg>

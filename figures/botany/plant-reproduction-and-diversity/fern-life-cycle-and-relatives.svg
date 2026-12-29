@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="400" viewBox="0 0 660 400" font-family="Helvetica, Arial, sans-serif">
+<text x="205" y="24" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">Life cycle of a typical fern</text>
+<line x1="20" y1="215" x2="390" y2="215" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 4"/>
+<path d="M96,215L96.1,209.3L96.6,203.6L97.3,197.9L98.4,192.3L99.7,186.8L101.3,181.3L103.2,175.9L105.4,170.7L107.9,165.5L110.6,160.5L113.6,155.6L116.8,150.9L120.3,146.4L124,142.1L127.9,137.9L132.1,134L136.4,130.3L140.9,126.8L145.6,123.6L150.5,120.6L155.5,117.9L160.7,115.4L165.9,113.2L171.3,111.3L176.8,109.7L182.3,108.4L187.9,107.3L193.6,106.6L199.3,106.1L205,106L210.7,106.1L216.4,106.6L222.1,107.3L227.7,108.4L233.2,109.7L238.7,111.3L244.1,113.2L249.3,115.4L254.5,117.9L259.5,120.6L264.4,123.6L269.1,126.8L273.6,130.3L277.9,134L282.1,137.9L286,142.1L289.7,146.4L293.2,150.9L296.4,155.6L299.4,160.5L302.1,165.5L304.6,170.7L306.8,175.9L308.7,181.3L310.3,186.8L311.6,192.3L312.7,197.9L313.4,203.6L313.9,209.3L314,215" fill="none" stroke="#2F5D7C" stroke-width="2" stroke-linejoin="round"/>
+<path d="M90,215L90.2,209L90.6,203L91.4,197L92.5,191.1L93.9,185.2L95.6,179.5L97.6,173.8L99.9,168.2L102.5,162.8L105.4,157.5L108.6,152.4L112,147.4L115.6,142.6L119.5,138L123.7,133.7L128,129.5L132.6,125.6L137.4,122L142.4,118.6L147.5,115.4L152.8,112.5L158.2,109.9L163.8,107.6L169.5,105.6L175.2,103.9L181.1,102.5L187,101.4L193,100.6L199,100.2L205,100L211,100.2L217,100.6L223,101.4L228.9,102.5L234.8,103.9L240.5,105.6L246.2,107.6L251.8,109.9L257.2,112.5L262.5,115.4L267.6,118.6L272.6,122L277.4,125.6L282,129.5L286.3,133.7L290.5,138L294.4,142.6L298,147.4L301.4,152.4L304.6,157.5L307.5,162.8L310.1,168.2L312.4,173.8L314.4,179.5L316.1,185.2L317.5,191.1L318.6,197L319.4,203L319.8,209L320,215" fill="none" stroke="#2F5D7C" stroke-width="2" stroke-linejoin="round"/>
+<path d="M317,215L316.8,220.9L316.4,226.7L315.6,232.5L314.6,238.3L313.2,244L311.5,249.6L309.6,255.1L307.3,260.6L304.8,265.8L302,271L298.9,276L295.6,280.8L292,285.5L288.2,289.9L284.2,294.2L279.9,298.2L275.5,302L270.8,305.6L266,308.9L261,312L255.8,314.8L250.6,317.3L245.1,319.6L239.6,321.5L234,323.2L228.3,324.6L222.5,325.6L216.7,326.4L210.9,326.8L205,327L199.1,326.8L193.3,326.4L187.5,325.6L181.7,324.6L176,323.2L170.4,321.5L164.9,319.6L159.4,317.3L154.2,314.8L149,312L144,308.9L139.2,305.6L134.5,302L130.1,298.2L125.8,294.2L121.8,289.9L118,285.5L114.4,280.8L111.1,276L108,271L105.2,265.8L102.7,260.6L100.4,255.1L98.5,249.6L96.8,244L95.4,238.3L94.4,232.5L93.6,226.7L93.2,220.9L93,215" fill="none" stroke="#8C3B2E" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="125.8,135.8 112.5,140.9 120.7,149.1" fill="#2F5D7C"/>
+<polygon points="284.2,135.8 279.1,122.5 270.9,130.7" fill="#2F5D7C"/>
+<polygon points="284.2,294.2 297.5,289.1 289.3,280.9" fill="#8C3B2E"/>
+<polygon points="125.8,294.2 130.9,307.5 139.1,299.3" fill="#8C3B2E"/>
+<text x="205" y="181" font-size="14" fill="#2F5D7C" text-anchor="middle" font-weight="bold">Diploid, 2n</text>
+<text x="205" y="199" font-size="13" fill="#2b2724" text-anchor="middle">the fern we see</text>
+<text x="205" y="241" font-size="14" fill="#8C3B2E" text-anchor="middle" font-weight="bold">Haploid, n</text>
+<text x="205" y="259" font-size="13" fill="#2b2724" text-anchor="middle">millimetres across</text>
+<circle cx="205" cy="103" r="5" fill="#2F5D7C" stroke="#2b2724" stroke-width="1"/>
+<text x="205" y="87" font-size="13" fill="#2b2724" text-anchor="middle">sporophyte: roots, stem, fronds</text>
+<circle cx="205" cy="327" r="5" fill="#8C3B2E" stroke="#2b2724" stroke-width="1"/>
+<text x="205" y="351" font-size="13" fill="#2b2724" text-anchor="middle">prothallus: eggs</text>
+<text x="205" y="367" font-size="13" fill="#2b2724" text-anchor="middle">and swimming sperm</text>
+<circle cx="103.5" cy="167.7" r="5" fill="#2F5D7C" stroke="#2b2724" stroke-width="1"/>
+<text x="91.5" y="153.7" font-size="13" fill="#2b2724" text-anchor="end">young</text>
+<text x="91.5" y="169.7" font-size="13" fill="#2b2724" text-anchor="end">sporophyte</text>
+<circle cx="306.5" cy="167.7" r="5" fill="#2F5D7C" stroke="#2b2724" stroke-width="1"/>
+<text x="318.5" y="153.7" font-size="13" fill="#2b2724" text-anchor="start">sporangia</text>
+<text x="318.5" y="169.7" font-size="13" fill="#2b2724" text-anchor="start">in sori</text>
+<circle cx="306.5" cy="262.3" r="5" fill="#8C3B2E" stroke="#2b2724" stroke-width="1"/>
+<text x="318.5" y="270.3" font-size="13" fill="#2b2724" text-anchor="start">spores</text>
+<text x="318.5" y="286.3" font-size="13" fill="#2b2724" text-anchor="start">in the wind</text>
+<text x="327" y="209" font-size="13" fill="#2b2724" text-anchor="start" font-weight="bold">MEIOSIS</text>
+<rect x="103" y="208.9" width="115.5" height="14.9" rx="0" fill="#fbf8f2" stroke="none" stroke-width="1.5"/>
+<text x="105" y="220" font-size="13" fill="#2b2724" text-anchor="start" font-weight="bold">FERTILISATION</text>
+<text x="530" y="24" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">Living vascular plants</text>
+<line x1="418" y1="157.5" x2="436" y2="157.5" stroke="#2b2724" stroke-width="2" stroke-linecap="round"/>
+<line x1="436" y1="80" x2="436" y2="235" stroke="#2b2724" stroke-width="2" stroke-linecap="round"/>
+<line x1="436" y1="80" x2="520" y2="80" stroke="#2b2724" stroke-width="2" stroke-linecap="round"/>
+<line x1="436" y1="235" x2="462" y2="235" stroke="#2b2724" stroke-width="2" stroke-linecap="round"/>
+<line x1="462" y1="180" x2="462" y2="290" stroke="#2b2724" stroke-width="2" stroke-linecap="round"/>
+<line x1="462" y1="290" x2="520" y2="290" stroke="#2b2724" stroke-width="2" stroke-linecap="round"/>
+<line x1="462" y1="180" x2="490" y2="180" stroke="#2b2724" stroke-width="2" stroke-linecap="round"/>
+<line x1="490" y1="150" x2="490" y2="210" stroke="#2b2724" stroke-width="2" stroke-linecap="round"/>
+<line x1="490" y1="150" x2="520" y2="150" stroke="#2b2724" stroke-width="2" stroke-linecap="round"/>
+<line x1="490" y1="210" x2="520" y2="210" stroke="#2b2724" stroke-width="2" stroke-linecap="round"/>
+<text x="527" y="84.5" font-size="14" fill="#2b2724" text-anchor="start" font-weight="bold">Lycophytes</text>
+<text x="527" y="101" font-size="13" fill="#2b2724" text-anchor="start">microphylls</text>
+<text x="527" y="154.5" font-size="14" fill="#2b2724" text-anchor="start" font-weight="bold">Horsetails</text>
+<text x="527" y="214.5" font-size="14" fill="#2b2724" text-anchor="start" font-weight="bold">Ferns</text>
+<text x="527" y="231" font-size="13" fill="#2b2724" text-anchor="start">with whisk ferns</text>
+<text x="527" y="294.5" font-size="14" fill="#2b2724" text-anchor="start" font-weight="bold">Seed plants</text>
+<line x1="646" y1="142" x2="646" y2="236" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="640" y1="142" x2="646" y2="142" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="640" y1="236" x2="646" y2="236" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<text x="644" y="130" font-size="13" fill="#2b2724" text-anchor="end">ferns, broad sense</text>
+<text x="540" y="340" font-size="13" fill="#2b2724" text-anchor="middle">Only the last branch bears seeds;</text>
+<text x="540" y="357" font-size="13" fill="#2b2724" text-anchor="middle">the others spread by spores.</text>
+</svg>

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="350" viewBox="0 0 660 350" font-family="Helvetica, Arial, sans-serif">
+<text x="193" y="24" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">Share of patches, d = 0.05</text>
+<line x1="58" y1="290" x2="328" y2="290" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="58" y1="290" x2="58" y2="60" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="58" y1="290" x2="58" y2="295" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="58" y="310" font-size="13" fill="#2b2724" text-anchor="middle">0</text>
+<line x1="125.5" y1="290" x2="125.5" y2="295" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="125.5" y="310" font-size="13" fill="#2b2724" text-anchor="middle">5</text>
+<line x1="193" y1="290" x2="193" y2="295" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="193" y="310" font-size="13" fill="#2b2724" text-anchor="middle">10</text>
+<line x1="260.5" y1="290" x2="260.5" y2="295" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="260.5" y="310" font-size="13" fill="#2b2724" text-anchor="middle">15</text>
+<line x1="328" y1="290" x2="328" y2="295" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="328" y="310" font-size="13" fill="#2b2724" text-anchor="middle">20</text>
+<line x1="53" y1="290" x2="58" y2="290" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="49" y="295" font-size="13" fill="#2b2724" text-anchor="end">0</text>
+<line x1="53" y1="232.5" x2="58" y2="232.5" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="49" y="237.5" font-size="13" fill="#2b2724" text-anchor="end">0.25</text>
+<line x1="53" y1="175" x2="58" y2="175" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="49" y="180" font-size="13" fill="#2b2724" text-anchor="end">0.5</text>
+<line x1="53" y1="117.5" x2="58" y2="117.5" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="49" y="122.5" font-size="13" fill="#2b2724" text-anchor="end">0.75</text>
+<line x1="53" y1="60" x2="58" y2="60" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="49" y="65" font-size="13" fill="#2b2724" text-anchor="end">1</text>
+<text x="193" y="332" font-size="13" fill="#2b2724" text-anchor="middle">decades since clearing</text>
+<path d="M58,60L71.5,234.8L85,268L98.5,274.3L112,275.5L125.5,275.7L139,275.8L152.5,275.8L166,275.8L179.5,275.8L193,275.8L206.5,275.8L220,275.8L233.5,275.8L247,275.8L260.5,275.8L274,275.8L287.5,275.8L301,275.8L314.5,275.8L328,275.8" fill="none" stroke="#2b2724" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="2 4"/>
+<path d="M58,290L71.5,137.1L85,180.6L98.5,223.4L112,248L125.5,260.4L139,266.5L152.5,269.4L166,270.8L179.5,271.4L193,271.7L206.5,271.9L220,272L233.5,272L247,272L260.5,272L274,272L287.5,272L301,272L314.5,272L328,272" fill="none" stroke="#B07A2A" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="8 4"/>
+<path d="M58,290L71.5,268.1L85,212.1L98.5,194.6L112,199.7L125.5,212.6L139,225.9L152.5,237.1L166,245.6L179.5,251.8L193,256.2L206.5,259.2L220,261.3L233.5,262.7L247,263.7L260.5,264.3L274,264.7L287.5,265L301,265.2L314.5,265.3L328,265.4" fill="none" stroke="#2F5D7C" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="10 3 2 3"/>
+<path d="M58,290L71.5,290L85,269.2L98.5,237.7L112,206.8L125.5,181.2L139,161.8L152.5,147.7L166,137.8L179.5,130.9L193,126.3L206.5,123.1L220,120.9L233.5,119.5L247,118.5L260.5,117.9L274,117.5L287.5,117.2L301,117L314.5,116.9L328,116.8" fill="none" stroke="#5B7F3A" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="66.1" y="76.1" font-size="13" fill="#2b2724" text-anchor="start">open</text>
+<text x="81" y="147.4" font-size="13" fill="#B07A2A" text-anchor="start">herbs</text>
+<text x="139" y="216.4" font-size="13" fill="#2F5D7C" text-anchor="start">shrubs</text>
+<text x="233.5" y="106" font-size="13" fill="#5B7F3A" text-anchor="middle">trees</text>
+<text x="520" y="24" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">Steady state: effective types</text>
+<line x1="400" y1="290" x2="640" y2="290" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="400" y1="290" x2="400" y2="60" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="400" y1="290" x2="400" y2="295" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="400" y="310" font-size="13" fill="#2b2724" text-anchor="middle">0</text>
+<line x1="460" y1="290" x2="460" y2="295" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="460" y="310" font-size="13" fill="#2b2724" text-anchor="middle">0.25</text>
+<line x1="520" y1="290" x2="520" y2="295" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="520" y="310" font-size="13" fill="#2b2724" text-anchor="middle">0.5</text>
+<line x1="580" y1="290" x2="580" y2="295" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="580" y="310" font-size="13" fill="#2b2724" text-anchor="middle">0.75</text>
+<line x1="640" y1="290" x2="640" y2="295" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="640" y="310" font-size="13" fill="#2b2724" text-anchor="middle">1</text>
+<line x1="395" y1="290" x2="400" y2="290" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="391" y="295" font-size="13" fill="#2b2724" text-anchor="end">1</text>
+<line x1="395" y1="237.7" x2="400" y2="237.7" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="391" y="242.7" font-size="13" fill="#2b2724" text-anchor="end">1.5</text>
+<line x1="395" y1="185.5" x2="400" y2="185.5" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="391" y="190.5" font-size="13" fill="#2b2724" text-anchor="end">2</text>
+<line x1="395" y1="133.2" x2="400" y2="133.2" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="391" y="138.2" font-size="13" fill="#2b2724" text-anchor="end">2.5</text>
+<line x1="395" y1="80.9" x2="400" y2="80.9" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="391" y="85.9" font-size="13" fill="#2b2724" text-anchor="end">3</text>
+<text x="520" y="332" font-size="13" fill="#2b2724" text-anchor="middle">disturbance probability d per decade</text>
+<path d="M400.1,288.2L400.5,283.9L401.2,276.5L402.4,265.7L405.3,242.5L408.3,221.8L411.2,203.2L414.1,186.4L417,171.1L420,157.5L422.9,145.3L425.8,134.5L428.8,124.9L431.7,116.6L434.6,109.4L437.5,103.3L440.5,98.1L443.4,93.8L446.3,90.2L449.2,87.5L452.2,85.3L455.1,83.8L458,82.9L461,82.4L463.9,82.4L466.8,82.8L469.7,83.5L472.7,84.6L475.6,85.9L478.5,87.5L481.5,89.4L484.4,91.4L487.3,93.6L490.2,96L493.2,98.5L496.1,101.1L499,103.9L502,106.7L504.9,109.6L507.8,112.5L510.7,115.6L513.7,118.6L516.6,121.7L519.5,124.8L522.4,128L525.4,131.1L528.3,134.3L531.2,137.4L534.2,140.6L537.1,143.8L540,146.9L542.9,150.1L545.9,153.2L548.8,156.3L551.7,159.4L554.7,162.5L557.6,165.5L560.5,168.5L563.4,171.5L566.4,174.5L569.3,177.5L572.2,180.4L575.2,183.3L578.1,186.1L581,189L583.9,191.8L586.9,194.6L589.8,197.3L592.7,200.1L595.6,202.8L598.6,205.5L601.5,208.1L604.4,210.8L607.4,213.4L610.3,216L613.2,218.5L616.1,221.1L619.1,223.6L622,226.2L624.9,228.7L627.9,231.2L630.8,233.7L633.7,236.3" fill="none" stroke="#8C3B2E" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="412" cy="198.4" r="4.5" fill="#8C3B2E" stroke="#2b2724" stroke-width="1.5"/>
+<text x="424" y="204.4" font-size="13" fill="#2b2724" text-anchor="start">d = 0.05: 1.88</text>
+<text x="404.8" y="277.5" font-size="13" fill="#2b2724" text-anchor="start">mostly trees</text>
+<text x="635.2" y="277.5" font-size="13" fill="#2b2724" text-anchor="end">mostly open</text>
+</svg>

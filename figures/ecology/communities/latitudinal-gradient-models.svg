@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="370" viewBox="0 0 660 370" font-family="Helvetica, Arial, sans-serif">
+<text x="10" y="24" font-size="13" fill="#2b2724" text-anchor="start" font-weight="bold">Geometry alone</text>
+<line x1="50" y1="60" x2="50" y2="295" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="50" y1="295" x2="300" y2="295" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="46" y1="295" x2="50" y2="295" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="42" y="299" font-size="13" fill="#2b2724" text-anchor="end">0</text>
+<line x1="46" y1="236.2" x2="50" y2="236.2" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="42" y="240.2" font-size="13" fill="#2b2724" text-anchor="end">0.25</text>
+<line x1="46" y1="177.5" x2="50" y2="177.5" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="42" y="181.5" font-size="13" fill="#2b2724" text-anchor="end">0.5</text>
+<line x1="46" y1="118.8" x2="50" y2="118.8" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="42" y="122.8" font-size="13" fill="#2b2724" text-anchor="end">0.75</text>
+<line x1="46" y1="60" x2="50" y2="60" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="42" y="64" font-size="13" fill="#2b2724" text-anchor="end">1</text>
+<line x1="50" y1="295" x2="50" y2="299" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="50" y="314" font-size="13" fill="#2b2724" text-anchor="middle">90°S</text>
+<line x1="112.5" y1="295" x2="112.5" y2="299" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="112.5" y="314" font-size="13" fill="#2b2724" text-anchor="middle">45°S</text>
+<line x1="175" y1="295" x2="175" y2="299" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="175" y="314" font-size="13" fill="#2b2724" text-anchor="middle">0°</text>
+<line x1="237.5" y1="295" x2="237.5" y2="299" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="237.5" y="314" font-size="13" fill="#2b2724" text-anchor="middle">45°N</text>
+<line x1="300" y1="295" x2="300" y2="299" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="300" y="314" font-size="13" fill="#2b2724" text-anchor="middle">90°N</text>
+<text x="175" y="335" font-size="13" fill="#2b2724" text-anchor="middle">latitude</text>
+<path d="M50,295L54.2,282.7L58.3,270.4L62.5,258.2L66.7,246.1L70.8,234.2L75,222.4L79.2,210.8L83.3,199.4L87.5,188.3L91.7,177.5L95.8,167L100,156.9L104.2,147.1L108.3,137.8L112.5,128.8L116.7,120.4L120.8,112.4L125,104.9L129.2,97.9L133.3,91.5L137.5,85.6L141.7,80.3L145.8,75.6L150,71.5L154.2,68L158.3,65.1L162.5,62.9L166.7,61.3L170.8,60.3L175,60L179.2,60.3L183.3,61.3L187.5,62.9L191.7,65.1L195.8,68L200,71.5L204.2,75.6L208.3,80.3L212.5,85.6L216.7,91.5L220.8,97.9L225,104.9L229.2,112.4L233.3,120.4L237.5,128.8L241.7,137.8L245.8,147.1L250,156.9L254.2,167L258.3,177.5L262.5,188.3L266.7,199.4L270.8,210.8L275,222.4L279.2,234.2L283.3,246.1L287.5,258.2L291.7,270.4L295.8,282.7L300,295" fill="none" stroke="#2F5D7C" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7 4"/>
+<path d="M50,295L54.2,287.3L58.3,279.9L62.5,272.7L66.7,265.8L70.8,259.1L75,252.7L79.2,246.6L83.3,240.7L87.5,235.1L91.7,229.7L95.8,224.6L100,219.8L104.2,215.2L108.3,210.9L112.5,206.9L116.7,203.1L120.8,199.6L125,196.3L129.2,193.3L133.3,190.6L137.5,188.1L141.7,185.9L145.8,183.9L150,182.2L154.2,180.8L158.3,179.6L162.5,178.7L166.7,178L170.8,177.6L175,177.5L179.2,177.6L183.3,178L187.5,178.7L191.7,179.6L195.8,180.8L200,182.2L204.2,183.9L208.3,185.9L212.5,188.1L216.7,190.6L220.8,193.3L225,196.3L229.2,199.6L233.3,203.1L237.5,206.9L241.7,210.9L245.8,215.2L250,219.8L254.2,224.6L258.3,229.7L262.5,235.1L266.7,240.7L270.8,246.6L275,252.7L279.2,259.1L283.3,265.8L287.5,272.7L291.7,279.9L295.8,287.3L300,295" fill="none" stroke="#8C3B2E" stroke-width="2.4" stroke-linejoin="round"/>
+<text x="175" y="107" font-size="13" fill="#2F5D7C" text-anchor="middle">relative area</text>
+<text x="175" y="123.5" font-size="13" fill="#2F5D7C" text-anchor="middle">of a band</text>
+<text x="175" y="219.8" font-size="13" fill="#8C3B2E" text-anchor="middle">share of species,</text>
+<text x="175" y="236.2" font-size="13" fill="#8C3B2E" text-anchor="middle">random ranges</text>
+<text x="335" y="24" font-size="13" fill="#2b2724" text-anchor="start" font-weight="bold">Species, from rate or from time (log scale)</text>
+<line x1="375" y1="60" x2="375" y2="295" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="375" y1="295" x2="545" y2="295" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="371" y1="295" x2="375" y2="295" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="367" y="299" font-size="13" fill="#2b2724" text-anchor="end">1</text>
+<line x1="371" y1="231.5" x2="375" y2="231.5" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="367" y="235.5" font-size="13" fill="#2b2724" text-anchor="end">2</text>
+<line x1="371" y1="147.5" x2="375" y2="147.5" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="367" y="151.5" font-size="13" fill="#2b2724" text-anchor="end">5</text>
+<line x1="371" y1="84" x2="375" y2="84" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="367" y="88" font-size="13" fill="#2b2724" text-anchor="end">10</text>
+<line x1="375" y1="295" x2="375" y2="299" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="375" y="314" font-size="13" fill="#2b2724" text-anchor="middle">35</text>
+<line x1="447.9" y1="295" x2="447.9" y2="299" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="447.9" y="314" font-size="13" fill="#2b2724" text-anchor="middle">20</text>
+<line x1="496.4" y1="295" x2="496.4" y2="299" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="496.4" y="314" font-size="13" fill="#2b2724" text-anchor="middle">10</text>
+<line x1="545" y1="295" x2="545" y2="299" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="545" y="314" font-size="13" fill="#2b2724" text-anchor="middle">0</text>
+<text x="460" y="335" font-size="13" fill="#2b2724" text-anchor="middle">millions of years ago</text>
+<path d="M375,295L545,67.6" fill="none" stroke="#8C3B2E" stroke-width="2.4" stroke-linejoin="round"/>
+<text x="552" y="68.6" font-size="13" fill="#8C3B2E" text-anchor="start">A: faster,</text>
+<text x="552" y="83.6" font-size="13" fill="#8C3B2E" text-anchor="start">early start</text>
+<path d="M375,295L545,134.7" fill="none" stroke="#2F5D7C" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="7 4"/>
+<text x="552" y="135.7" font-size="13" fill="#2F5D7C" text-anchor="start">B: slower,</text>
+<text x="552" y="150.7" font-size="13" fill="#2F5D7C" text-anchor="start">early start</text>
+<path d="M446.1,295L545,201.8" fill="none" stroke="#5B7F3A" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="2 4"/>
+<text x="552" y="202.8" font-size="13" fill="#5B7F3A" text-anchor="start">C: slower,</text>
+<text x="552" y="217.8" font-size="13" fill="#5B7F3A" text-anchor="start">late start</text>
+</svg>

@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="400" viewBox="0 0 660 400" font-family="Helvetica, Arial, sans-serif">
+<rect x="8" y="8" width="372" height="170" rx="12" fill="#f1ebdd" stroke="#8a827a" stroke-width="1.2"/>
+<text x="20" y="30" font-size="14" fill="#2b2724" text-anchor="start" font-style="italic">nucleus</text>
+<text x="650" y="30" font-size="14" fill="#2b2724" text-anchor="end" font-style="italic">cytoplasm</text>
+<path d="M22,67L40,77L52,88" fill="none" stroke="#2b2724" stroke-width="2" stroke-linejoin="round"/>
+<path d="M22,123L40,113L52,102" fill="none" stroke="#2b2724" stroke-width="2" stroke-linejoin="round"/>
+<line x1="52" y1="88" x2="124" y2="88" stroke="#8C3B2E" stroke-width="3" stroke-linecap="round"/>
+<line x1="52" y1="102" x2="124" y2="102" stroke="#2F5D7C" stroke-width="3" stroke-linecap="round"/>
+<line x1="61" y1="91" x2="61" y2="99" stroke="#8a827a" stroke-width="1" stroke-linecap="round"/>
+<line x1="70" y1="91" x2="70" y2="99" stroke="#8a827a" stroke-width="1" stroke-linecap="round"/>
+<line x1="79" y1="91" x2="79" y2="99" stroke="#8a827a" stroke-width="1" stroke-linecap="round"/>
+<line x1="88" y1="91" x2="88" y2="99" stroke="#8a827a" stroke-width="1" stroke-linecap="round"/>
+<line x1="97" y1="91" x2="97" y2="99" stroke="#8a827a" stroke-width="1" stroke-linecap="round"/>
+<line x1="106" y1="91" x2="106" y2="99" stroke="#8a827a" stroke-width="1" stroke-linecap="round"/>
+<line x1="115" y1="91" x2="115" y2="99" stroke="#8a827a" stroke-width="1" stroke-linecap="round"/>
+<path d="M124.1,88L125.8,85.8L128,84.1L130.4,82.8L133.1,82.1L135.9,82L138.7,82.5L141.2,83.6L143.5,85.2L145.4,87.2L146.8,89.6L147.7,92.2L148,95L147.7,97.8L146.8,100.4L145.4,102.8L143.5,104.8L141.2,106.4L138.7,107.5L135.9,108L133.1,107.9L130.4,107.2L128,105.9L125.8,104.2L124.1,102" fill="none" stroke="#2b2724" stroke-width="2" stroke-linejoin="round"/>
+<text x="95" y="151" font-size="14" fill="#2b2724" text-anchor="middle">primary transcript</text>
+<line x1="158" y1="95" x2="216" y2="95" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="222,95 214,91.4 214,98.6" fill="#2b2724"/>
+<text x="190" y="83" font-size="14" fill="#2b2724" text-anchor="middle">Drosha</text>
+<line x1="236" y1="88" x2="308" y2="88" stroke="#8C3B2E" stroke-width="3" stroke-linecap="round"/>
+<line x1="236" y1="102" x2="308" y2="102" stroke="#2F5D7C" stroke-width="3" stroke-linecap="round"/>
+<line x1="245" y1="91" x2="245" y2="99" stroke="#8a827a" stroke-width="1" stroke-linecap="round"/>
+<line x1="254" y1="91" x2="254" y2="99" stroke="#8a827a" stroke-width="1" stroke-linecap="round"/>
+<line x1="263" y1="91" x2="263" y2="99" stroke="#8a827a" stroke-width="1" stroke-linecap="round"/>
+<line x1="272" y1="91" x2="272" y2="99" stroke="#8a827a" stroke-width="1" stroke-linecap="round"/>
+<line x1="281" y1="91" x2="281" y2="99" stroke="#8a827a" stroke-width="1" stroke-linecap="round"/>
+<line x1="290" y1="91" x2="290" y2="99" stroke="#8a827a" stroke-width="1" stroke-linecap="round"/>
+<line x1="299" y1="91" x2="299" y2="99" stroke="#8a827a" stroke-width="1" stroke-linecap="round"/>
+<path d="M308.1,88L309.8,85.8L312,84.1L314.4,82.8L317.1,82.1L319.9,82L322.7,82.5L325.2,83.6L327.5,85.2L329.4,87.2L330.8,89.6L331.7,92.2L332,95L331.7,97.8L330.8,100.4L329.4,102.8L327.5,104.8L325.2,106.4L322.7,107.5L319.9,108L317.1,107.9L314.4,107.2L312,105.9L309.8,104.2L308.1,102" fill="none" stroke="#2b2724" stroke-width="2" stroke-linejoin="round"/>
+<text x="282" y="151" font-size="14" fill="#2b2724" text-anchor="middle">precursor</text>
+<line x1="342" y1="95" x2="440" y2="95" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="446,95 438,91.4 438,98.6" fill="#2b2724"/>
+<text x="414" y="83" font-size="14" fill="#2b2724" text-anchor="middle">Dicer</text>
+<text x="414" y="117" font-size="14" fill="#2b2724" text-anchor="middle">export,</text>
+<text x="414" y="133" font-size="14" fill="#2b2724" text-anchor="middle">cutting</text>
+<line x1="458" y1="88" x2="530" y2="88" stroke="#8C3B2E" stroke-width="3" stroke-linecap="round"/>
+<line x1="458" y1="102" x2="530" y2="102" stroke="#2F5D7C" stroke-width="3" stroke-linecap="round"/>
+<line x1="467" y1="91" x2="467" y2="99" stroke="#8a827a" stroke-width="1" stroke-linecap="round"/>
+<line x1="476" y1="91" x2="476" y2="99" stroke="#8a827a" stroke-width="1" stroke-linecap="round"/>
+<line x1="485" y1="91" x2="485" y2="99" stroke="#8a827a" stroke-width="1" stroke-linecap="round"/>
+<line x1="494" y1="91" x2="494" y2="99" stroke="#8a827a" stroke-width="1" stroke-linecap="round"/>
+<line x1="503" y1="91" x2="503" y2="99" stroke="#8a827a" stroke-width="1" stroke-linecap="round"/>
+<line x1="512" y1="91" x2="512" y2="99" stroke="#8a827a" stroke-width="1" stroke-linecap="round"/>
+<line x1="521" y1="91" x2="521" y2="99" stroke="#8a827a" stroke-width="1" stroke-linecap="round"/>
+<text x="494" y="151" font-size="14" fill="#2b2724" text-anchor="middle">duplex</text>
+<line x1="540" y1="95" x2="566" y2="95" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="572,95 564,91.4 564,98.6" fill="#2b2724"/>
+<ellipse cx="614" cy="95" rx="38" ry="24" fill="#d9e3cf" stroke="#5B7F3A" stroke-width="1.5"/>
+<line x1="580" y1="95" x2="648" y2="95" stroke="#8C3B2E" stroke-width="3" stroke-linecap="round"/>
+<text x="612" y="151" font-size="14" fill="#2b2724" text-anchor="middle">Argonaute</text>
+<text x="20" y="212" font-size="14" fill="#2b2724" text-anchor="start" font-weight="bold">Pairing with the target</text>
+<rect x="402" y="255" width="148" height="78" rx="4" fill="#f6dcd4" stroke="#8C3B2E" stroke-width="1.2"/>
+<text x="560" y="275" font-size="14" fill="#2F5D7C" text-anchor="middle">C</text>
+<text x="560" y="325" font-size="14" fill="#8C3B2E" text-anchor="middle">U</text>
+<text x="539" y="275" font-size="14" fill="#2F5D7C" text-anchor="middle">C</text>
+<text x="539" y="325" font-size="14" fill="#8C3B2E" text-anchor="middle">G</text>
+<line x1="539" y1="282" x2="539" y2="308" stroke="#2b2724" stroke-width="2" stroke-linecap="round"/>
+<text x="518" y="275" font-size="14" fill="#2F5D7C" text-anchor="middle">U</text>
+<text x="518" y="325" font-size="14" fill="#8C3B2E" text-anchor="middle">A</text>
+<line x1="518" y1="282" x2="518" y2="308" stroke="#2b2724" stroke-width="2" stroke-linecap="round"/>
+<text x="497" y="275" font-size="14" fill="#2F5D7C" text-anchor="middle">G</text>
+<text x="497" y="325" font-size="14" fill="#8C3B2E" text-anchor="middle">C</text>
+<line x1="497" y1="282" x2="497" y2="308" stroke="#2b2724" stroke-width="2" stroke-linecap="round"/>
+<text x="476" y="275" font-size="14" fill="#2F5D7C" text-anchor="middle">A</text>
+<text x="476" y="325" font-size="14" fill="#8C3B2E" text-anchor="middle">U</text>
+<line x1="476" y1="282" x2="476" y2="308" stroke="#2b2724" stroke-width="2" stroke-linecap="round"/>
+<text x="455" y="275" font-size="14" fill="#2F5D7C" text-anchor="middle">U</text>
+<text x="455" y="325" font-size="14" fill="#8C3B2E" text-anchor="middle">A</text>
+<line x1="455" y1="282" x2="455" y2="308" stroke="#2b2724" stroke-width="2" stroke-linecap="round"/>
+<text x="434" y="275" font-size="14" fill="#2F5D7C" text-anchor="middle">C</text>
+<text x="434" y="325" font-size="14" fill="#8C3B2E" text-anchor="middle">G</text>
+<line x1="434" y1="282" x2="434" y2="308" stroke="#2b2724" stroke-width="2" stroke-linecap="round"/>
+<text x="413" y="275" font-size="14" fill="#2F5D7C" text-anchor="middle">G</text>
+<text x="413" y="325" font-size="14" fill="#8C3B2E" text-anchor="middle">C</text>
+<line x1="413" y1="282" x2="413" y2="308" stroke="#2b2724" stroke-width="2" stroke-linecap="round"/>
+<text x="392" y="275" font-size="14" fill="#2F5D7C" text-anchor="middle">A</text>
+<text x="392" y="325" font-size="14" fill="#8C3B2E" text-anchor="middle">A</text>
+<text x="371" y="275" font-size="14" fill="#2F5D7C" text-anchor="middle">C</text>
+<text x="371" y="325" font-size="14" fill="#8C3B2E" text-anchor="middle">U</text>
+<text x="350" y="275" font-size="14" fill="#2F5D7C" text-anchor="middle">C</text>
+<text x="350" y="325" font-size="14" fill="#8C3B2E" text-anchor="middle">U</text>
+<text x="329" y="275" font-size="14" fill="#2F5D7C" text-anchor="middle">C</text>
+<text x="329" y="325" font-size="14" fill="#8C3B2E" text-anchor="middle">C</text>
+<text x="308" y="275" font-size="14" fill="#2F5D7C" text-anchor="middle">C</text>
+<text x="308" y="325" font-size="14" fill="#8C3B2E" text-anchor="middle">G</text>
+<line x1="308" y1="282" x2="308" y2="308" stroke="#2b2724" stroke-width="2" stroke-linecap="round"/>
+<text x="287" y="275" font-size="14" fill="#2F5D7C" text-anchor="middle">C</text>
+<text x="287" y="325" font-size="14" fill="#8C3B2E" text-anchor="middle">G</text>
+<line x1="287" y1="282" x2="287" y2="308" stroke="#2b2724" stroke-width="2" stroke-linecap="round"/>
+<text x="266" y="275" font-size="14" fill="#2F5D7C" text-anchor="middle">U</text>
+<text x="266" y="325" font-size="14" fill="#8C3B2E" text-anchor="middle">A</text>
+<line x1="266" y1="282" x2="266" y2="308" stroke="#2b2724" stroke-width="2" stroke-linecap="round"/>
+<text x="245" y="275" font-size="14" fill="#2F5D7C" text-anchor="middle">A</text>
+<text x="245" y="325" font-size="14" fill="#8C3B2E" text-anchor="middle">U</text>
+<line x1="245" y1="282" x2="245" y2="308" stroke="#2b2724" stroke-width="2" stroke-linecap="round"/>
+<text x="224" y="275" font-size="14" fill="#2F5D7C" text-anchor="middle">A</text>
+<text x="224" y="325" font-size="14" fill="#8C3B2E" text-anchor="middle">A</text>
+<text x="203" y="275" font-size="14" fill="#2F5D7C" text-anchor="middle">C</text>
+<text x="203" y="325" font-size="14" fill="#8C3B2E" text-anchor="middle">C</text>
+<text x="182" y="275" font-size="14" fill="#2F5D7C" text-anchor="middle">A</text>
+<text x="182" y="325" font-size="14" fill="#8C3B2E" text-anchor="middle">G</text>
+<text x="161" y="275" font-size="14" fill="#2F5D7C" text-anchor="middle">C</text>
+<text x="161" y="325" font-size="14" fill="#8C3B2E" text-anchor="middle">U</text>
+<text x="140" y="275" font-size="14" fill="#2F5D7C" text-anchor="middle">C</text>
+<text x="140" y="325" font-size="14" fill="#8C3B2E" text-anchor="middle">C</text>
+<text x="119" y="275" font-size="14" fill="#2F5D7C" text-anchor="middle">A</text>
+<text x="119" y="325" font-size="14" fill="#8C3B2E" text-anchor="middle">A</text>
+<text x="99" y="275" font-size="14" fill="#2b2724" text-anchor="middle">5′</text>
+<text x="582" y="275" font-size="14" fill="#2b2724" text-anchor="middle">3′</text>
+<text x="20" y="275" font-size="14" fill="#2b2724" text-anchor="start">mRNA</text>
+<text x="99" y="325" font-size="14" fill="#2b2724" text-anchor="middle">3′</text>
+<text x="582" y="325" font-size="14" fill="#2b2724" text-anchor="middle">5′</text>
+<text x="20" y="325" font-size="14" fill="#2b2724" text-anchor="start">miRNA</text>
+<text x="476" y="246" font-size="14" fill="#2b2724" text-anchor="middle">seed site</text>
+<text x="413" y="352" font-size="13" fill="#2b2724" text-anchor="middle">8</text>
+<text x="539" y="352" font-size="13" fill="#2b2724" text-anchor="middle">2</text>
+<text x="276.5" y="352" font-size="13" fill="#2b2724" text-anchor="middle">extra pairs</text>
+<text x="330" y="384" font-size="14" fill="#2b2724" text-anchor="middle">loss of the poly(A) tail and decay of the mRNA, less translation</text>
+</svg>

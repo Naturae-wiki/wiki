@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="370" viewBox="0 0 660 370" font-family="Helvetica, Arial, sans-serif">
+<text x="150" y="22" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">One round of copying</text>
+<line x1="35" y1="62" x2="265" y2="62" stroke="#2b2724" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="35" y1="88" x2="265" y2="88" stroke="#2b2724" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="68" cy="62" r="6" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<circle cx="82" cy="88" r="6" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<circle cx="143" cy="62" r="6" fill="#fbf8f2" stroke="#8C3B2E" stroke-width="1.5"/>
+<circle cx="157" cy="88" r="6" fill="#fbf8f2" stroke="#8C3B2E" stroke-width="1.5"/>
+<circle cx="218" cy="62" r="6" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<circle cx="232" cy="88" r="6" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<text x="150" y="48" font-size="13" fill="#2b2724" text-anchor="middle">before: both strands marked, or neither</text>
+<line x1="150" y1="100" x2="150" y2="124" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="150,130 153.6,122 146.4,122" fill="#2b2724"/>
+<text x="160" y="120" font-size="13" fill="#2b2724" text-anchor="start">replication</text>
+<line x1="35" y1="162" x2="265" y2="162" stroke="#2b2724" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="35" y1="188" x2="265" y2="188" stroke="#2F5D7C" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="7 5"/>
+<circle cx="68" cy="162" r="6" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<circle cx="82" cy="188" r="6" fill="#fbf8f2" stroke="#8C3B2E" stroke-width="1.5"/>
+<circle cx="143" cy="162" r="6" fill="#fbf8f2" stroke="#8C3B2E" stroke-width="1.5"/>
+<circle cx="157" cy="188" r="6" fill="#fbf8f2" stroke="#8C3B2E" stroke-width="1.5"/>
+<circle cx="218" cy="162" r="6" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<circle cx="232" cy="188" r="6" fill="#fbf8f2" stroke="#8C3B2E" stroke-width="1.5"/>
+<text x="150" y="149" font-size="13" fill="#2b2724" text-anchor="middle">one daughter: new strand (dashed) bare</text>
+<line x1="150" y1="200" x2="150" y2="224" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="150,230 153.6,222 146.4,222" fill="#2b2724"/>
+<text x="160" y="220" font-size="13" fill="#2b2724" text-anchor="start">UHRF1 and DNMT1</text>
+<line x1="35" y1="262" x2="265" y2="262" stroke="#2b2724" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="35" y1="288" x2="265" y2="288" stroke="#2F5D7C" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="7 5"/>
+<circle cx="68" cy="262" r="6" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<circle cx="82" cy="288" r="6" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<circle cx="143" cy="262" r="6" fill="#fbf8f2" stroke="#8C3B2E" stroke-width="1.5"/>
+<circle cx="157" cy="288" r="6" fill="#fbf8f2" stroke="#8C3B2E" stroke-width="1.5"/>
+<circle cx="218" cy="262" r="6" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<circle cx="232" cy="288" r="6" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<text x="150" y="249" font-size="13" fill="#2b2724" text-anchor="middle">pattern restored, bare site left bare</text>
+<circle cx="60" cy="322" r="6" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<text x="72" y="327" font-size="13" fill="#2b2724" text-anchor="start">methylated C</text>
+<circle cx="172" cy="322" r="6" fill="#fbf8f2" stroke="#8C3B2E" stroke-width="1.5"/>
+<text x="184" y="327" font-size="13" fill="#2b2724" text-anchor="start">unmethylated C</text>
+<text x="490" y="22" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">Predicted methylation level</text>
+<line x1="350" y1="310" x2="640" y2="310" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="350" y1="310" x2="350" y2="50" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="350" y1="310" x2="350" y2="315" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="350" y="331" font-size="13" fill="#2b2724" text-anchor="middle">0</text>
+<line x1="397.5" y1="310" x2="397.5" y2="315" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="397.5" y="331" font-size="13" fill="#2b2724" text-anchor="middle">10</text>
+<line x1="445" y1="310" x2="445" y2="315" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="445" y="331" font-size="13" fill="#2b2724" text-anchor="middle">20</text>
+<line x1="492.5" y1="310" x2="492.5" y2="315" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="492.5" y="331" font-size="13" fill="#2b2724" text-anchor="middle">30</text>
+<line x1="540" y1="310" x2="540" y2="315" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="540" y="331" font-size="13" fill="#2b2724" text-anchor="middle">40</text>
+<line x1="587.5" y1="310" x2="587.5" y2="315" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="587.5" y="331" font-size="13" fill="#2b2724" text-anchor="middle">50</text>
+<line x1="635" y1="310" x2="635" y2="315" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="635" y="331" font-size="13" fill="#2b2724" text-anchor="middle">60</text>
+<line x1="345" y1="310" x2="350" y2="310" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="341" y="315" font-size="13" fill="#2b2724" text-anchor="end">0</text>
+<line x1="345" y1="247.5" x2="350" y2="247.5" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="341" y="252.5" font-size="13" fill="#2b2724" text-anchor="end">0.25</text>
+<line x1="345" y1="185" x2="350" y2="185" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="341" y="190" font-size="13" fill="#2b2724" text-anchor="end">0.5</text>
+<line x1="345" y1="122.5" x2="350" y2="122.5" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="341" y="127.5" font-size="13" fill="#2b2724" text-anchor="end">0.75</text>
+<line x1="345" y1="60" x2="350" y2="60" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="341" y="65" font-size="13" fill="#2b2724" text-anchor="end">1</text>
+<text x="495" y="354" font-size="13" fill="#2b2724" text-anchor="middle">cell divisions</text>
+<line x1="350" y1="122.5" x2="635" y2="122.5" stroke="#2b2724" stroke-width="1" stroke-linecap="round" stroke-dasharray="2 4"/>
+<path d="M350,60L354.8,185L359.5,247.5L364.2,278.8L369,294.4L373.8,302.2L378.5,306.1L383.2,308L388,309L392.8,309.5L397.5,309.8L402.2,309.9L407,309.9L411.8,310L416.5,310L421.2,310L426,310L430.8,310L435.5,310L440.2,310L445,310L449.8,310L454.5,310L459.2,310L464,310L468.8,310L473.5,310L478.2,310L483,310L487.8,310L492.5,310L497.2,310L502,310L506.8,310L511.5,310L516.2,310L521,310L525.8,310L530.5,310L535.2,310L540,310L544.8,310L549.5,310L554.2,310L559,310L563.8,310L568.5,310L573.2,310L578,310L582.8,310L587.5,310L592.2,310L597,310L601.8,310L606.5,310L611.2,310L616,310L620.8,310L625.5,310L630.2,310L635,310" fill="none" stroke="#8C3B2E" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7 4"/>
+<path d="M350,60L354.8,62.5L359.5,65L364.2,67.4L369,69.9L373.8,72.3L378.5,74.6L383.2,77L388,79.3L392.8,81.6L397.5,83.9L402.2,86.2L407,88.4L411.8,90.6L416.5,92.8L421.2,95L426,97.1L430.8,99.3L435.5,101.4L440.2,103.5L445,105.5L449.8,107.6L454.5,109.6L459.2,111.6L464,113.6L468.8,115.5L473.5,117.5L478.2,119.4L483,121.3L487.8,123.2L492.5,125.1L497.2,126.9L502,128.8L506.8,130.6L511.5,132.4L516.2,134.1L521,135.9L525.8,137.6L530.5,139.4L535.2,141.1L540,142.8L544.8,144.4L549.5,146.1L554.2,147.7L559,149.3L563.8,151L568.5,152.5L573.2,154.1L578,155.7L582.8,157.2L587.5,158.7L592.2,160.3L597,161.8L601.8,163.2L606.5,164.7L611.2,166.2L616,167.6L620.8,169L625.5,170.4L630.2,171.8L635,173.2" fill="none" stroke="#B07A2A" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="2 4"/>
+<path d="M350,60L354.8,62.5L359.5,64.9L364.2,67.2L369,69.4L373.8,71.5L378.5,73.6L383.2,75.5L388,77.4L392.8,79.2L397.5,80.9L402.2,82.6L407,84.2L411.8,85.7L416.5,87.2L421.2,88.6L426,90L430.8,91.3L435.5,92.5L440.2,93.7L445,94.9L449.8,96L454.5,97L459.2,98.1L464,99L468.8,100L473.5,100.9L478.2,101.7L483,102.6L487.8,103.4L492.5,104.1L497.2,104.9L502,105.6L506.8,106.3L511.5,106.9L516.2,107.5L521,108.1L525.8,108.7L530.5,109.3L535.2,109.8L540,110.3L544.8,110.8L549.5,111.2L554.2,111.7L559,112.1L563.8,112.5L568.5,112.9L573.2,113.3L578,113.7L582.8,114L587.5,114.4L592.2,114.7L597,115L601.8,115.3L606.5,115.6L611.2,115.9L616,116.1L620.8,116.4L625.5,116.6L630.2,116.9L635,117.1" fill="none" stroke="#2F5D7C" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M350,310L354.8,302.5L359.5,295.3L364.2,288.4L369,281.8L373.8,275.4L378.5,269.3L383.2,263.4L388,257.8L392.8,252.4L397.5,247.2L402.2,242.2L407,237.4L411.8,232.8L416.5,228.4L421.2,224.1L426,220.1L430.8,216.2L435.5,212.4L440.2,208.8L445,205.4L449.8,202.1L454.5,198.9L459.2,195.8L464,192.9L468.8,190.1L473.5,187.4L478.2,184.8L483,182.3L487.8,179.9L492.5,177.6L497.2,175.4L502,173.3L506.8,171.2L511.5,169.3L516.2,167.4L521,165.6L525.8,163.9L530.5,162.2L535.2,160.7L540,159.1L544.8,157.7L549.5,156.3L554.2,154.9L559,153.6L563.8,152.4L568.5,151.2L573.2,150L578,148.9L582.8,147.9L587.5,146.9L592.2,145.9L597,144.9L601.8,144L606.5,143.2L611.2,142.4L616,141.6L620.8,140.8L625.5,140.1L630.2,139.4L635,138.7" fill="none" stroke="#2F5D7C" stroke-width="2.4" stroke-linejoin="round"/>
+<text x="384" y="302.5" font-size="13" fill="#8C3B2E" text-anchor="start">no upkeep</text>
+<text x="560" y="185" font-size="13" fill="#B07A2A" text-anchor="start">copying only</text>
+<text x="480" y="77.5" font-size="13" fill="#2F5D7C" text-anchor="start">copying + de novo</text>
+<text x="405" y="275" font-size="13" fill="#2F5D7C" text-anchor="start">same, from zero</text>
+</svg>
