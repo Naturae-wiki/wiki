@@ -2,7 +2,7 @@
 id: extragalactic-astronomy/distances-and-scaling-relations/extragalactic-distance-ladder
 title: The extragalactic distance ladder
 summary: How parallax, Cepheids and secondary indicators are chained to measure distances to galaxies, and how errors propagate.
-prerequisites: [astrophysics/observational-foundations/astronomical-distances, stellar-astronomy/variable-stars/period-luminosity-relation]
+prerequisites: [astrophysics/observational-foundations/astronomical-distances]
 tags: [extragalactic-astronomy, distance-ladder, cepheids, megamasers, error-propagation]
 aliases: [scala delle distanze extragalattiche, scala delle distanze cosmiche, indicatori di distanza]
 references:
@@ -73,7 +73,7 @@ No luminosity appears. With round numbers of the right size, chosen for illustra
 
 ## The middle rung: comparing Cepheids
 
-The [period-luminosity relation](../../stellar-astronomy/variable-stars/period-luminosity-relation.md) says that Cepheids obey $M = \alpha\,(\log_{10}P-1)+\beta$, with $P$ in days. In a galaxy at distance modulus $\mu$ their apparent magnitudes, corrected for dust, are
+The *period-luminosity relation* says that Cepheids obey $M = \alpha\,(\log_{10}P-1)+\beta$, with $P$ in days. In a galaxy at distance modulus $\mu$ their apparent magnitudes, corrected for dust, are
 
 $$
 m = \alpha\,(\log_{10}P-1)+b,\qquad b = \beta+\mu .

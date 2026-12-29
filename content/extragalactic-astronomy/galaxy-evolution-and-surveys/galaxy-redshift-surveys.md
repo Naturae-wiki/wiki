@@ -2,7 +2,7 @@
 id: extragalactic-astronomy/galaxy-evolution-and-surveys/galaxy-redshift-surveys
 title: Galaxy redshift surveys
 summary: Mapping the three-dimensional galaxy distribution from the CfA survey to 2dF, SDSS and DESI, and redshift-space distortions.
-prerequisites: [cosmology/homogeneous-universe/cosmological-redshift, observational-astronomy/data-and-surveys/sky-surveys]
+prerequisites: [cosmology/homogeneous-universe/cosmological-redshift]
 tags: [extragalactic-astronomy, surveys, large-scale-structure, spectroscopy, cosmology]
 aliases: [survey di redshift, cataloghi di redshift di galassie, distorsioni nello spazio dei redshift]
 references:
@@ -126,4 +126,4 @@ Converting redshifts with a wrong cosmological model also makes the clustering l
 
 ## Connections
 
-These surveys follow up the images of [wide-field sky surveys](../../observational-astronomy/data-and-surveys/sky-surveys.md), from which their targets are chosen. Later pages use them for the *cosmic web*, for the *luminosity function* of galaxies, and to train *photometric redshifts*, which replace the spectrum with colours and lose precision in depth. The fit of the acoustic scale over many redshifts is part of the evidence for [accelerating expansion](../../cosmology/dark-matter-and-dark-energy/accelerating-expansion.md).
+These surveys follow up the images of *wide-field sky surveys*, from which their targets are chosen. Later pages use them for the *cosmic web*, for the *luminosity function* of galaxies, and to train *photometric redshifts*, which replace the spectrum with colours and lose precision in depth. The fit of the acoustic scale over many redshifts is part of the evidence for [accelerating expansion](../../cosmology/dark-matter-and-dark-energy/accelerating-expansion.md).

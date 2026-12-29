@@ -2,7 +2,7 @@
 id: extragalactic-astronomy/galaxy-types/stellar-population-synthesis
 title: Stellar population synthesis and galaxy colours
 summary: Modelling the integrated light of galaxies from stellar tracks and the initial mass function to infer ages, metallicities and masses.
-prerequisites: [stellar-astronomy/clusters-and-populations/stellar-populations, stellar-astronomy/clusters-and-populations/initial-mass-function]
+prerequisites: [stellar-astronomy/clusters-and-populations/initial-mass-function]
 tags: [extragalactic-astronomy, galaxies, stellar-populations, colours, mass-to-light-ratio]
 aliases: [sintesi di popolazioni stellari, sintesi evolutiva delle popolazioni stellari, colori delle galassie]
 references:
@@ -135,4 +135,4 @@ A limiting case tests the composite integral. If $\psi$ is a single spike, it re
 
 ## Connections
 
-Beatrice Tinsley laid the foundations of these models from the late 1960s, building on the [stellar populations](../../stellar-astronomy/clusters-and-populations/stellar-populations.md) known from the Milky Way. The next step is to look at the colours of many galaxies together, which fall into *the red sequence and blue cloud*. The same model spectra, shifted in wavelength, are the templates behind *photometric redshifts*.
+Beatrice Tinsley laid the foundations of these models from the late 1960s, building on the *stellar populations* known from the Milky Way. The next step is to look at the colours of many galaxies together, which fall into *the red sequence and blue cloud*. The same model spectra, shifted in wavelength, are the templates behind *photometric redshifts*.
