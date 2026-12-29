@@ -15,7 +15,7 @@ references:
     author: "Wikipedia contributors"
     url: "https://en.wikipedia.org/wiki/Echinoderm"
     license: "CC-BY-SA-4.0"
-    note: "Species per class, stereom, catch connective tissue, madreporite and tube feet by class, larval left side and oral surface, class tree, Cambrian fossils, urchin barrens, Diadema die-off."
+    note: "Species per class, stereom, catch connective tissue, madreporite and tube feet by class, larval left side and oral surface, class tree, debate on Cambrian fossils, urchin barrens, Diadema die-off."
   - title: "Biology 2e, Community Ecology"
     author: "Mary Ann Clark, Matthew Douglas, Jung Choi"
     url: "https://github.com/openstax/osbooks-biology-bundle/blob/d2779c2edfb435e75047325434fe2fe93d5aa120/modules/m66698/index.cnxml"
@@ -26,6 +26,16 @@ references:
     url: "https://doi.org/10.3390/md21030145"
     license: "CC-BY-4.0"
     note: "Tube feet of disc and stem; adhesive cells secrete the glue and de-adhesive cells a releasing secretion (sea urchins)."
+  - title: "A stem group echinoderm from the basal Cambrian of China and the origins of Ambulacraria"
+    author: "Timothy P. Topper et al."
+    url: "https://doi.org/10.1038/s41467-019-09059-3"
+    license: "CC-BY-4.0"
+    note: "Cambrian echinoderms: five-part symmetry evolved from bilateral, asymmetrical and three-rayed forms. The position of its new fossil is disputed; not used here."
+  - title: "Ancient role of vasopressin/oxytocin-type neuropeptides as regulators of feeding revealed in an echinoderm"
+    author: "Esther A. Odekunle et al."
+    url: "https://doi.org/10.1186/s12915-019-0680-2"
+    license: "CC-BY-4.0"
+    note: "Righting of an upturned starfish: some arms twist and grip, the others follow; nerve ring and radial nerves; shells pried apart, stomach everted."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -85,7 +95,7 @@ Body fluids have nearly the same salt concentration as the surrounding sea, and 
 
 Most species have separate sexes and shed eggs and sperm into the water. The larva is bilateral and swims with bands of cilia; in many species it feeds on plankton. At metamorphosis the adult is not a stretched larva. It grows from a cluster of cells and coelomic pouches within it, in which the left side plays the main part and gives rise to the adult's oral surface. Much of the remaining larval body is resorbed or discarded.
 
-Development thus shows that five-part symmetry was laid over a bilateral plan. Fossils agree: early echinoderms of the [Cambrian](../../evolutionary-biology/history-of-life/cambrian-explosion.md) already had stereom, but some were asymmetrical and others had three rays.
+Development thus shows that five-part symmetry was laid over a bilateral plan. Many palaeontologists read the fossils in the same way: among the echinoderms of the [Cambrian](../../evolutionary-biology/history-of-life/cambrian-explosion.md), some were bilateral or asymmetrical and others had three rays. The question is not closed, because forms with radial symmetry are among the first undisputed echinoderms in the record.
 
 ## Five classes, one plan
 

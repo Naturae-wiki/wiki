@@ -20,7 +20,22 @@ references:
     author: "Wikipedia contributors"
     url: "https://en.wikipedia.org/wiki/Holdridge_life_zones"
     license: "CC-BY-SA-4.0"
-    note: "Definition of biotemperature, use of evapotranspiration and rainfall as axes, aridity index with limits 0.2 and 0.5, limits of the scheme."
+    note: "Definition of biotemperature, use of evapotranspiration and rainfall as axes, aridity index with limits 0.2 (arid) and 0.5 (dry), limits of the scheme."
+  - title: "Evaluation of Limiting Climatic Factors and Simulation of a Climatically Suitable Habitat for Chinese Sea Buckthorn"
+    author: "Guoqing Li, Sheng Du, Ke Guo"
+    url: "https://doi.org/10.1371/journal.pone.0131659"
+    license: "CC-BY-4.0"
+    note: "Table of climatic factors: potential evapotranspiration rate = 58.93 x annual biotemperature / annual precipitation."
+  - title: "Tipping points induced by palaeo-human impacts can explain presence of savannah in Malagasy and global systems where forest is expected"
+    author: "Grant S. Joseph, Andrinajoro R. Rakotoarivelo, Colleen L. Seymour"
+    url: "https://doi.org/10.1098/rspb.2021.2771"
+    license: "CC-BY-4.0"
+    note: "Savanna and forest as alternate stable states; roles of rainfall, fire, herbivory, soil fertility and past human action."
+  - title: "Regional opportunities for tundra conservation in the next 1000 years"
+    author: "Stefan Kruse, Ulrike Herzschuh"
+    url: "https://doi.org/10.7554/eLife.75163"
+    license: "CC-BY-4.0"
+    note: "Siberian treeline formed by larch; simulated migration lags the climate by hundreds of years."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -95,7 +110,7 @@ As a check, water must be conserved: in the first case $526 + 74 = 600\unit{mm}$
 - **Trusting potential vegetation.** Such diagrams show what climate would allow. Farming, grazing and towns have replaced much of it, especially in temperate grassland and forest.
 - **Trusting the temperature rule.** $E_\text{p}$ also depends on wind, humidity and cloud, so $58.93\,T_\text{b}$ is a rough average.
 
-Because biomes follow climate, they move when it changes, though trees spread slowly and may lag far behind.
+Because biomes follow climate, they move when it changes, though trees spread slowly and may lag far behind: in simulations of the Siberian treeline, by hundreds of years.
 
 ## Connections
 

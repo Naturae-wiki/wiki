@@ -10,7 +10,7 @@ references:
     author: "Wikipedia contributors"
     url: "https://en.wikipedia.org/wiki/Parasitism"
     license: "CC-BY-SA-4.0"
-    note: "Definition, parasitoids and castrators, micro- and macroparasites, direct and indirect cycles, aggregation, Euhaplorchis in killifish, 40% of species."
+    note: "Definition, parasitoids and castrators, direct and indirect cycles, aggregation, Euhaplorchis in killifish, about 40% of described species (cites Dobson 2008)."
   - title: "Long-term temporal trends in gastrointestinal parasite infection in wild Soay sheep"
     author: "Adam D. Hayward et al."
     url: "https://doi.org/10.1017/S0031182022001263"
@@ -26,6 +26,16 @@ references:
     url: "https://github.com/openstax/osbooks-biology-bundle/blob/d2779c2edfb435e75047325434fe2fe93d5aa120/modules/m66396/index.cnxml"
     license: "CC-BY-4.0"
     note: "Fluke cycle: sexual reproduction in a vertebrate, asexual multiplication in a mollusc; tapeworm eggs, intermediate host, muscle cysts."
+  - title: "The predicted impact of resource provisioning on the epidemiological responses of different parasites"
+    author: "Diana Erazo, Amy B. Pedersen, Andy Fenton"
+    url: "https://doi.org/10.1111/1365-2656.13751"
+    license: "CC-BY-4.0"
+    note: "Full text: models of microparasites count hosts by infection status; the macroparasite model follows numbers of worms and the mean burden."
+  - title: "Brain-encysting trematodes (Euhaplorchis californiensis) decrease raphe serotonergic activity in California killifish (Fundulus parvipinnis)"
+    author: "Siri H. Helland-Riise et al."
+    url: "https://doi.org/10.1242/bio.049551"
+    license: "CC-BY-4.0"
+    note: "Full text: horn snails shed the larvae, cysts on the killifish brain, birds as final hosts, conspicuous behaviour and more predation by birds."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

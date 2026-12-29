@@ -15,12 +15,12 @@ references:
     author: "Wikipedia contributors"
     url: "https://en.wikipedia.org/wiki/Fern"
     license: "CC-BY-SA-4.0"
-    note: "About 10,560 species, groups included, prothallus 3 to 10 mm, tree ferns about 20 m, Cretaceous rise of Polypodiales (80% of species)."
+    note: "Over 10,500 species, groups included, prothallus 3 to 10 mm, tree ferns about 20 m, Cretaceous rise of Polypodiales (80% of species)."
   - title: "Lepidodendron"
     author: "Wikipedia contributors"
     url: "https://en.wikipedia.org/wiki/Lepidodendron"
     license: "CC-BY-SA-4.0"
-    note: "Height, little wood and much bark, Stigmaria, dispute on growth rate, 70 to 80% of coal-swamp biomass, decline, survival in China."
+    note: "Height, little wood and much bark, unbranched young trunk, dispute on growth rate, 70 to 80% of coal-swamp biomass, decline, survival in China."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

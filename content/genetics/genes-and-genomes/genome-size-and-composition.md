@@ -30,7 +30,7 @@ references:
     author: "Wikipedia contributors"
     url: "https://en.wikipedia.org/wiki/Genome_size"
     license: "CC-BY-SA-4.0"
-    note: "One picogram of DNA is 978 megabases; genome size correlates with cell size and division rate; genome reduction in bacterial symbionts."
+    note: "One picogram of DNA is 978 megabases; genome size correlates with cell size and division rate; genome reduction in bacterial symbionts, with a bias towards deletions."
   - title: "Biology 2e, DNA Replication in Prokaryotes"
     author: "Mary Ann Clark, Matthew Douglas, Jung Choi"
     url: "https://github.com/openstax/osbooks-biology-bundle/blob/d2779c2edfb435e75047325434fe2fe93d5aa120/modules/m66390/index.cnxml"
@@ -41,6 +41,11 @@ references:
     url: "https://github.com/openstax/osbooks-biology-bundle/blob/d2779c2edfb435e75047325434fe2fe93d5aa120/modules/m66398/index.cnxml"
     license: "CC-BY-4.0"
     note: "Caenorhabditis elegans has about 1,000 cells and about 20,000 genes."
+  - title: "Genome sizes and repeatome evolution in zoantharians (Cnidaria: Hexacorallia: Zoantharia)"
+    author: "Chloé Julie Loïs Fourreau et al."
+    url: "https://doi.org/10.7717/peerj.16188"
+    license: "CC-BY-4.0"
+    note: "Introduction read: meaning of the terms C-value paradox and C-value enigma."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

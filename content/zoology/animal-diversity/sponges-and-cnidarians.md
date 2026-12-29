@@ -20,7 +20,7 @@ references:
     author: "Wikipedia contributors"
     url: "https://en.wikipedia.org/wiki/Sponge"
     license: "CC-BY-SA-4.0"
-    note: "Water speeds in Leuconia at entry, chambers and osculum, its size and number of chambers, three canal plans, about 79% capture in glass sponges, sponge or comb jelly debate."
+    note: "Leuconia: size, chambers, water speeds; three canal plans; about 79% capture in glass sponges, food by particle size, carnivorous species, sponge or comb jelly debate."
   - title: "The architecture and operating mechanism of a cnidarian stinging organelle"
     author: "Ahmet Karabulut, Melainia McClain, Boris Rubinstein, Keith Z Sabin, Sean A McKinney, Matthew C Gibson"
     url: "https://doi.org/10.1038/s41467-022-31090-0"
@@ -62,7 +62,7 @@ The low speed in the chambers matters as well. Water crosses $30\unit{\mu m}$ in
 
 ![Top left: a simple sponge in section; water enters through pores in the wall, passes the choanocytes and leaves by the osculum. Top right: on logarithmic axes the speed falls in proportion as the total area rises, from 85 mm/s at the osculum to 1 in the entry canals and 0.01 in the chambers. Bottom: polyp and medusa have the same two layers; the mouth faces up in one and down in the other, and the medusa has more jelly.](../../../figures/zoology/animal-diversity/sponge-flow-and-cnidarian-forms.svg)
 
-Choanocytes engulf the captured particles, and digestion takes place **inside** cells. A sponge has no gut, so it cannot use a prey item much larger than its cells in the usual way. There are exceptions: more than a hundred species, many from deep water, snare small crustaceans on hooked spicules or sticky threads.
+Choanocytes engulf the smallest particles, mainly bacteria, which make up most of the food; other cells take up larger ones on the way in. Digestion takes place **inside** cells. A sponge has no gut, so it cannot use a prey item much larger than its cells in the usual way. There are exceptions: more than a hundred species, many from deep water, snare small crustaceans on hooked spicules or sticky threads. Most of these have lost their choanocytes and the flow of water.
 
 ## Two layers and a cavity
 

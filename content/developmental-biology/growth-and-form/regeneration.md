@@ -40,7 +40,7 @@ references:
     author: "Wikipedia contributors"
     url: "https://en.wikipedia.org/wiki/Planarian"
     license: "CC-BY-SA-4.0"
-    note: "Smallest regenerating fragment, time course, remodelling of old tissue, two-headed animals."
+    note: "Neoblasts 20 % or more of the cells and the only dividing ones, new growth combined with morphallaxis, remodelling of old tissue, two-headed animals when the Wnt pathway is blocked."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -60,7 +60,7 @@ These are ends of a range. Salamander limbs lie near the first, *Hydra* near the
 
 ## Planarians: stem cells and polarity
 
-In *Schmidtea mediterranea*, the cells for new tissue come from **neoblasts**, roughly a fifth to a third of all cells in the body. They are the only somatic cells that divide in the adult. Strong irradiation destroys them, and the animal can then neither regenerate nor replace its worn cells, and dies. In some experiments a single transplanted neoblast has repopulated such a host, so at least some neoblasts are pluripotent.
+In *Schmidtea mediterranea*, the cells for new tissue come from **neoblasts**, roughly 20 to 30 per cent of all cells in the body. They are the only somatic cells that divide in the adult. Strong irradiation destroys them, and the animal can then neither regenerate nor replace its worn cells, and dies. In some experiments a single transplanted neoblast has repopulated such a host, so at least some neoblasts are pluripotent.
 
 Neoblasts supply cells but do not by themselves decide what to build. A large part of that decision lies in the Wnt pathway, which acts through β-catenin. Within about six hours of a cut, muscle cells near the wound switch on *wnt1* and *notum*. The Notum protein inhibits Wnt signalling, and *notum* is expressed more strongly at wounds that face forwards. In short:
 

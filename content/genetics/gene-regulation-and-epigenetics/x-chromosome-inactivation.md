@@ -25,7 +25,17 @@ references:
     author: "Wikipedia contributors"
     url: "https://en.wikipedia.org/wiki/X-inactivation"
     license: "CC-BY-SA-4.0"
-    note: "Barr 1949, Lyon 1961, two red cell populations 1962, timing in mouse, paternal X in marsupials, inactivation centre, Tsix, transgenes, skewing."
+    note: "Lyon 1961, two red cell populations (Beutler), timing in mouse, paternal X in marsupials, inactivation centre, Tsix, Xist on another chromosome, skewing, clonal tumours."
+  - title: "A History of the Discovery of Random X Chromosome Inactivation in the Human Female and its Significance"
+    author: "Balderman, Lichtman"
+    url: "https://doi.org/10.5041/RMMJ.10058"
+    license: "CC-BY-3.0"
+    note: "Found through PubMed: Barr and Bertram 1949, neurons of female but not male cats; Lyon 1961; Beutler 1962, women heterozygous for G6PD."
+  - title: "Mechanisms of Choice in X-Chromosome Inactivation"
+    author: "Furlan, Galupa"
+    url: "https://doi.org/10.3390/cells11030535"
+    license: "CC-BY-4.0"
+    note: "Review 2022, found through PubMed: paternal X always chosen in marsupials; early paternal wave in the mouse, reversed in the cells that form the body."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

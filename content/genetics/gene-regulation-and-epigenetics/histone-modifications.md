@@ -36,6 +36,11 @@ references:
     url: "https://en.wikipedia.org/wiki/Histone_code"
     license: "CC-BY-SA-4.0"
     note: "Typical places of H3K4me3, H3K36me3, H3K27ac, H3K9me3 and H3K27me3; H3 serine 10 and 28 phosphorylation; the code as a hypothesis."
+  - title: "Nucleosome conformation dictates the histone code"
+    author: "Marunde et al."
+    url: "https://doi.org/10.7554/eLife.78866"
+    license: "CC-BY-4.0"
+    note: "eLife 2024, found through PubMed: BPTF binds H3K4me3 and acetylated lysines on one H3 tail of a nucleosome; its preference for acetylated H4 is seen only with peptides."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -72,7 +77,7 @@ So "histone methylation" by itself says nothing about activity: on lysine 4 it g
 
 **Erasers** remove them. Histone deacetylases (HDACs) cut off acetyl groups. Lysine demethylases fall into two families. One, with LSD1, works by oxidation with the cofactor FAD; the other has a JmjC domain and acts on more of the sites.
 
-**Readers** carry a domain with a pocket that fits a mark. **Bromodomains** bind acetylated lysine. **Chromodomains** and several other types bind methylated lysine; the protein HP1 recognises H3K9me3 in this way and helps to form compact chromatin. Many proteins have more than one such domain. BPTF, part of a complex that moves nucleosomes, binds H3K4me3 with one domain and acetylated H4 with another, so it holds best where both are present.
+**Readers** carry a domain with a pocket that fits a mark. **Bromodomains** bind acetylated lysine. **Chromodomains** and several other types bind methylated lysine; the protein HP1 recognises H3K9me3 in this way and helps to form compact chromatin. Many proteins have more than one such domain. BPTF, part of a complex that moves nucleosomes, binds H3K4me3 with one domain and acetylated lysines with another. On whole nucleosomes it holds best where both marks lie on the same H3 tail.
 
 ## From mark to open or closed chromatin
 

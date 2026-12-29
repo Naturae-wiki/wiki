@@ -16,6 +16,11 @@ references:
     url: "https://en.wikipedia.org/wiki/Pedigree_chart"
     license: "CC-BY-SA-4.0"
     note: "Symbols, sibship lines, birth order, numbering of generations and individuals, proband arrow, usual patterns of the modes of inheritance."
+  - title: "Incomplete Penetrance and Variable Expressivity: From Clinical Studies to Population Cohorts"
+    author: "Rebecca Kingdom, Caroline F. Wright"
+    url: "https://doi.org/10.3389/fgene.2022.920390"
+    license: "CC-BY-4.0"
+    note: "Incomplete penetrance and late onset; apparently unaffected parents can pass on a disease variant."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

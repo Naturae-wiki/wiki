@@ -21,6 +21,11 @@ references:
     url: "https://github.com/openstax/osbooks-biology-bundle/blob/d2779c2edfb435e75047325434fe2fe93d5aa120/modules/m66454/index.cnxml"
     license: "CC-BY-4.0"
     note: "Microfilaments disassemble and re-form quickly, which lets white blood cells change shape, move to an infection and engulf the pathogen."
+  - title: "Spontaneous signal generation by an excitable system for cell migration"
+    author: "S. Matsuoka, K. Iwamoto, D. Y. Shin, M. Ueda"
+    url: "https://doi.org/10.3389/fcell.2024.1373609"
+    license: "CC-BY-4.0"
+    note: "Local excitation with global inhibition as the model of gradient sensing; PIP3 and PTEN exclude each other from the membrane; Rac, Cdc42 and Rho unevenly distributed."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -113,7 +118,7 @@ A weak difference must then become a clear front. One widely used explanation co
 
 - **"Stickier is better."** Too much adhesion holds the cell still, as the right-hand graph shows.
 - **"Myosin pushes the front out."** On flat surfaces actin growth usually does. There is a second way, however: in a **bleb**, contraction raises the internal pressure and the membrane bulges where it is detached from the cortex.
-- **"Crawling requires integrins."** Confined in a narrow space, many cells advance with little specific adhesion, pushing against the walls. *Dictyostelium* and neutrophils can even move while suspended in a fluid, and a rearward flow of the membrane has been proposed as a drive.
+- **"Crawling requires integrins."** Confined in a narrow space, many cells advance with little specific adhesion, apparently by pushing against the walls. *Dictyostelium* and neutrophils can even move while suspended in a fluid, and a rearward flow of the membrane has been proposed as a drive.
 - **"Bacteria do the same."** Swimming bacteria such as *Escherichia coli* compare concentrations over *time* and adjust how often they turn.
 - **The friction model is a sketch.** It ignores the stretching of the cell, the stiffness of the surface and bonds that strengthen under load. In real cells $T$, $v_\text{p}$ and adhesion influence one another.
 

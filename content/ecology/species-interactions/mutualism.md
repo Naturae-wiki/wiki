@@ -31,6 +31,16 @@ references:
     url: "https://en.wikipedia.org/wiki/Mutualism_(biology)"
     license: "CC-BY-SA-4.0"
     note: "Net benefit to each species; exchanges of resources and services; unbounded growth and saturation in models; sudden collapse; abandoned mycorrhizas."
+  - title: "Relative Brain and Brain Part Sizes Provide Only Limited Evidence that Machiavellian Behaviour in Cleaner Wrasse Is Cognitively Demanding"
+    author: "Dominika Chojnacka, Karin Isler, Jaroslaw Jerzy Barski, Redouan Bshary"
+    url: "https://doi.org/10.1371/journal.pone.0135373"
+    license: "CC-BY-4.0"
+    note: "Found via PubMed. Cleaners remove parasites but also mucus, tissue and scales; feeding on mucus is cheating."
+  - title: "Vertical Transmission at the Pathogen-Symbiont Interface: Serratia symbiotica and Aphids"
+    author: "Julie Perreau, Devki J. Patel, Hanna Anderson, Gerald P. Maeda, Katherine M. Elston, Jeffrey E. Barrick, Nancy A. Moran"
+    url: "https://doi.org/10.1128/mBio.00359-21"
+    license: "CC-BY-4.0"
+    note: "Found via PubMed. Many insects have beneficial bacteria that pass from mother to offspring."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

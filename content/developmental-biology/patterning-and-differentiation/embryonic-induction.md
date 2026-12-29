@@ -15,7 +15,7 @@ references:
     author: "Avi Leibovich, Hadas Kot-Leibovich, Danny Ben-Zvi, Abraham Fainsod"
     url: "https://doi.org/10.1186/s12915-018-0483-x"
     license: "CC-BY-4.0"
-    note: "In Xenopus the organiser secretes BMP antagonists such as chordin, which binds BMP4; low BMP signalling dorsally; the BMP-like ADMP."
+    note: "In Xenopus the organiser secretes BMP antagonists such as chordin, which binds BMP4; low BMP signalling dorsally; chordin shuttles BMP4."
   - title: "Spemann-Mangold organizer"
     author: "Wikipedia contributors"
     url: "https://en.wikipedia.org/wiki/Spemann-Mangold_organizer"
@@ -31,6 +31,16 @@ references:
     url: "https://doi.org/10.1371/journal.pgen.1006441"
     license: "CC-BY-4.0"
     note: "Lens origin in pre-placodal ectoderm; removing Pax6, or both its enhancers, from the lens ectoderm of mice prevents lens formation."
+  - title: "Synthetic enzyme-substrate tethering obviates the Tolloid-ECM interaction during Drosophila BMP gradient formation"
+    author: "Jennifer Winstanley, Annick Sawala, Clair Baldock, Hilary L. Ashe"
+    url: "https://doi.org/10.7554/eLife.05508"
+    license: "CC-BY-4.0"
+    note: "Tolloid enzymes cut the BMP inhibitors, Sog in flies and chordin in vertebrates, and release BMP."
+  - title: "Fibroblast Growth Factor Receptor 2 (FGFR2) Is Required for Corneal Epithelial Cell Proliferation and Differentiation during Embryonic Development"
+    author: "Jinglin Zhang, Dinesh Upadhya, Lin Lu, Lixing W. Reneker"
+    url: "https://doi.org/10.1371/journal.pone.0117089"
+    license: "CC-BY-4.0"
+    note: "The corneal epithelium forms from the surface ectoderm after the lens vesicle has detached."
   - title: "Biology 2e, Organogenesis and Vertebrate Axis Formation"
     author: "Mary Ann Clark, Matthew Douglas, Jung Choi"
     url: "https://github.com/openstax/osbooks-biology-bundle/blob/d2779c2edfb435e75047325434fe2fe93d5aa120/modules/m66679/index.cnxml"
@@ -67,7 +77,7 @@ The donor and the host belonged to species with different pigmentation, so that 
 
 If the graft had only developed according to its own fate, it would have made a piece of notochord and nothing more. Instead it recruited its neighbours into an ordered whole. Spemann called the region the **organiser**. He received the Nobel Prize in 1935; Mangold had died before then.
 
-Regions with equivalent properties exist in other vertebrates: *Hensen's node* at the tip of the primitive streak in birds and mammals, and the *embryonic shield* in bony fishes.
+Regions with equivalent properties exist in other vertebrates: *Hensen's node* at the tip of the primitive streak in birds and mammals, and the *embryonic shield* in teleost fishes.
 
 ## What the organiser says
 

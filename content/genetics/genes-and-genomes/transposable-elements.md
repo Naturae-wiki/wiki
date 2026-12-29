@@ -15,7 +15,7 @@ references:
     author: "Wikipedia contributors"
     url: "https://en.wikipedia.org/wiki/Transposable_element"
     license: "CC-BY-SA-4.0"
-    note: "McClintock's work and dates, Ac and Ds, staggered cut and target duplication, transposition in S phase, 26 new insertions in 437 births, L1 insertion in the factor VIII gene, resistance genes."
+    note: "McClintock's work and dates, Ac and Ds, staggered cut, jumps in S phase, 26 new insertions in 437 births and rates by family, L1 insertion in the factor VIII gene, resistance genes."
   - title: "Biology 2e, Perspectives on the Phylogenetic Tree"
     author: "Mary Ann Clark, Matthew Douglas, Jung Choi"
     url: "https://github.com/openstax/osbooks-biology-bundle/blob/d2779c2edfb435e75047325434fe2fe93d5aa120/modules/m66532/index.cnxml"
@@ -69,7 +69,7 @@ In humans the active elements are the LINE called L1 and those that use its enzy
 
 $$u=\frac1{21}+\frac1{95}\approx0.058,$$
 
-about one new insertion in every 17 births. An independent study of families found 26 new insertions in 437 births, or one in $16.8$ (this count includes a third, rarer family). The agreement is good.
+about one new insertion in every 17 births. An independent study of families found 26 new insertions in 437 births, or one in $16.8$. The totals agree, but the shares do not: the study puts Alu at one birth in 40, and L1 and a third family, SVA, at one in 63 each. The rate of a single family is therefore known only roughly.
 
 *How often does this damage a gene?* Protein-coding sequence is about $1\%$ of the genome. If insertions fell at random, the probability of one in coding sequence would be about $0.058\times0.01\approx6\times10^{-4}$ per birth, or about six in ten thousand. This is an order of magnitude only, because insertion sites are not random. Such cases are known: insertions of L1 in the gene for clotting factor VIII cause haemophilia A.
 
@@ -77,7 +77,7 @@ about one new insertion in every 17 births. An independent study of families fou
 
 $$\frac{1/95}{100}\approx1\times10^{-4}$$
 
-new copies per generation. If every new copy were active and none were ever lost, the number of active elements would double in $\ln2/10^{-4}\approx7000$ generations. In fact most new copies are truncated and active ones are disabled by mutation. The active population is small and is continually renewed, while its inactive remains accumulate.
+new copies per generation, or $1.6\times10^{-4}$ with the rate of one in 63. Take the first value. If every new copy were active and none were ever lost, the number of active elements would double in $\ln2/10^{-4}\approx7000$ generations. In fact most new copies are truncated and active ones are disabled by mutation. The active population is small and is continually renewed, while its inactive remains accumulate.
 
 ## Why genomes are not overrun
 

@@ -11,6 +11,11 @@ references:
     url: "https://en.wikipedia.org/wiki/Neutral_theory_of_molecular_evolution"
     license: "CC-BY-SA-4.0"
     note: "Kimura 1968, King and Jukes 1969, Ohta's nearly neutral mutations, haemoglobin surface and pocket, third codon positions, diversity against census size, criticism of the tests."
+  - title: "Molecular Population Genetics"
+    author: "Sònia Casillas, Antonio Barbadilla"
+    url: "https://doi.org/10.1534/genetics.116.196493"
+    license: "CC-BY-4.0"
+    note: "K equal to the neutral mutation rate, 4Nu, d_N/d_S and its low power, McDonald-Kreitman test, formula and biases of alpha, linked selection and the small range of diversity."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

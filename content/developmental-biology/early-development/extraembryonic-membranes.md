@@ -36,6 +36,11 @@ references:
     url: "https://doi.org/10.1371/journal.pone.0092672"
     license: "CC-BY-4.0"
     note: "Somatopleure and splanchnopleure origins, amnion folds in the chick from the second day to closure at 72 h, cavitation of the human epiblast."
+  - title: "Extended embryo retention and viviparity in the first amniotes"
+    author: "Baoyu Jiang, Yiming He, Armin Elsler, Shengyu Wang, Joseph N. Keating, Junyi Song, Stuart L. Kearns, Michael J. Benton"
+    url: "https://doi.org/10.1038/s41559-023-02074-0"
+    license: "CC-BY-4.0"
+    note: "Debate on whether the membranes evolved in eggs laid on land or with embryos retained in the mother; scarcity of early fossil eggs."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

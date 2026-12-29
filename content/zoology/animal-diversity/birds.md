@@ -91,7 +91,7 @@ Blood crosses the parabronchi roughly at right angles to the air, a **cross-curr
 
 Birds are endotherms, usually somewhat warmer than most mammals. The cost weighs most on small ones. The line in [allometry and metabolic scaling](../comparative-physiology/allometry-and-metabolic-scaling.md), $B = 3.4\,M^{0.75}$ in watts with $M$ in kilograms, serves for a rough estimate. For a $4\unit{g}$ hummingbird, $B = 3.4\times0.004^{0.75} = 0.054\unit{W}$, or $4.7\unit{kJ}$ a day. At $39\unit{kJ}$ per gram of fat this is $0.12\unit{g}$, about $3\,\%$ of body mass every day before any movement. Flying costs many times the resting rate, and hovering is especially demanding. Many hummingbirds therefore let their temperature fall on cold nights, the torpor described in [ectothermy and endothermy](../comparative-physiology/ectothermy-and-endothermy.md).
 
-The rest of the body fits this pace. The heart is large for the size of the animal, and its two sides are fully separate. Nitrogen waste leaves as a paste of uric acid, with little water, and most birds have no urinary bladder. In most species only the left ovary develops.
+The rest of the body fits this pace. The heart is large for the size of the animal, and its two sides are fully separate. Nitrogen waste leaves mostly as a paste of uric acid, with little water, and most birds have no urinary bladder. In most species only the left ovary develops.
 
 ## The main groups
 

@@ -21,6 +21,11 @@ references:
     url: "https://en.wikipedia.org/wiki/Alternation_of_generations"
     license: "CC-BY-SA-4.0"
     note: "Hofmeister 1851, antithetic and homologous views, Ulva, early Devonian plants, dispute on masking, asexual ferns."
+  - title: "Deleterious Mutation Accumulation in Arabidopsis thaliana Pollen Genes: A Role for a Recent Relaxation of Selection"
+    author: "Mark C. Harrison, Eamonn B. Mallon, Dave Twell, Robert L. Hammond"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6640295/"
+    license: "CC-BY-4.0"
+    note: "Conflicting tests of selection on pollen genes; relaxed selection in self-fertilising thale cress, stronger in outcrossing Capsella; pollen competition."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -96,7 +101,7 @@ Fossils complicate the simple story of a sporophyte that grew steadily. Some ear
 Several advantages of a large sporophyte have been proposed:
 
 - **Dispersal.** Spores released from higher up are carried farther. A gametophyte that relies on swimming sperm does better low down, where water collects.
-- **Masking.** A diploid cell with one faulty copy of a gene often works with the other. If each of 1000 genes is faulty in a fraction $q = 0.001$ of gene copies, a haploid carries no faulty gene with probability $0.999^{1000} = 0.37$. A diploid formed at random has no gene with *both* copies faulty with probability $(1 - q^2)^{1000} = 0.999$. This explanation is debated. It predicts that selection removes faulty genes more effectively in the haploid phase, and tests disagree: a comparison in a moss and in thale cress found no such effect, while genes active only in pollen did show stronger selection in another flowering plant, perhaps because pollen grains compete.
+- **Masking.** A diploid cell with one faulty copy of a gene often works with the other. If each of 1000 genes is faulty in a fraction $q = 0.001$ of gene copies, a haploid carries no faulty gene with probability $0.999^{1000} = 0.37$. A diploid formed at random has no gene with *both* copies faulty with probability $(1 - q^2)^{1000} = 0.999$. This explanation is debated. It predicts that selection removes faulty genes more effectively in the haploid phase, and tests disagree: a comparison in a moss and in thale cress found no such effect, while genes active only in pollen did show stronger selection in an outcrossing relative of thale cress, perhaps because pollen grains compete. Thale cress mostly fertilises itself, which weakens that competition.
 - **Independence from free water.** The smaller the gametophyte, the more easily it can be sheltered within the sporophyte. In seed plants this is complete, and pollen carries the male gametophyte to the female one.
 
 ## Common mistakes and limits

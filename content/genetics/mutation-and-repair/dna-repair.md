@@ -21,6 +21,11 @@ references:
     url: "https://en.wikipedia.org/wiki/DNA_repair"
     license: "CC-BY-SA-4.0"
     note: "Lesions per cell per day, breaks per cycle, photolyase and methyltransferase, translesion synthesis, inherited repair defects."
+  - title: "All You Need Is Light. Photorepair of UV-Induced Pyrimidine Dimers"
+    author: "Agnieszka Katarzyna Banaś, Piotr Zgłobicki, Ewa Kowalska, Aneta Bażant, Dariusz Dziga, Wojciech Strzałka"
+    url: "https://doi.org/10.3390/genes11111304"
+    license: "CC-BY-4.0"
+    note: "Photolyases in plants and most organisms investigated, lost in placental mammals; RNA polymerase stalled at lesions in transcription-coupled excision repair."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -49,7 +54,7 @@ Most faults affect one strand. The remedy then has a common plan: **recognise** 
 
 **Base excision repair** handles small changes that hardly bend the helix: uracil, oxidised guanine, some methylated bases.
 
-1. A **DNA glycosylase** specific for one or a few kinds of damage flips the base out and cuts it from its sugar. Humans have 11 glycosylase genes.
+1. A **DNA glycosylase** specific for one or a few kinds of damage flips the base out and cuts it from its sugar. Human cells have several.
 2. An endonuclease cuts the backbone at the site left without a base. The same step serves the sites where a purine has simply fallen off.
 3. A polymerase inserts one nucleotide, or a few, and a ligase closes the nick.
 
@@ -57,7 +62,7 @@ This pathway suggests why DNA contains thymine and RNA uracil. If uracil were a 
 
 **Nucleotide excision repair** recognises a distortion of the helix instead of a particular base. The classic case is the **pyrimidine dimer**, two neighbouring pyrimidines, often thymines, joined by ultraviolet light. The strand is cut on both sides of the lesion, an oligonucleotide is removed, and the gap is filled. One set of proteins can thus deal with many bulky lesions, including some never met before. A blocked RNA polymerase can also summon it, so transcribed strands tend to be repaired sooner.
 
-A few lesions are simply **reversed**, with no cutting. *Photolyase*, found in bacteria, fungi, plants and most animals but not functional in humans, uses the energy of light to split pyrimidine dimers. A methyltransferase takes the methyl group off a guanine and is used up by the act: one protein molecule for each lesion.
+A few lesions are simply **reversed**, with no cutting. *Photolyase*, found in most organisms examined but lost in placental mammals, humans included, uses the energy of light to split pyrimidine dimers. A methyltransferase takes the methyl group off a guanine and is used up by the act: one protein molecule for each lesion.
 
 ## When both strands are broken
 

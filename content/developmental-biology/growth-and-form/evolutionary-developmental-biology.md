@@ -37,7 +37,7 @@ A fly, a fish and a human look so different that one might expect each to be bui
 
 The genes that control development are a small fraction of the genome, often called the **toolkit**. Most encode transcription factors or parts of signalling pathways. [Hox genes](../patterning-and-differentiation/hox-genes.md) are the best-known example. *Distal-less* and its vertebrate relatives are another: they take part in the growth of legs in flies and of fins in fish, and in the eyespots on butterfly wings.
 
-A striking case is *Pax6*. Flies and mice need it to form eyes, and it is active in the developing eyes of animals as distant from both as squid. The eye of a fly, with its many facets, and that of a mouse, with one lens, were not inherited as finished organs from a common ancestor. Yet both use related regulatory genes, probably because that ancestor already used them in simpler light-sensitive cells. Such a sharing of old genetic machinery by structures that are not themselves homologous as organs is called **deep homology**.
+A striking case is *Pax6*. Flies and mice need it to form eyes, and it is active in the developing eyes of animals as distant from both as squid. The eye of a fly, with its many facets, and that of a mouse, with one lens, were not inherited as finished organs from a common ancestor. Yet both use related regulatory genes, perhaps because that ancestor already used them in simpler light-sensitive cells. Such a sharing of old genetic machinery by structures that are not themselves homologous as organs is called **deep homology**.
 
 ## Why change the switch and not the gene
 

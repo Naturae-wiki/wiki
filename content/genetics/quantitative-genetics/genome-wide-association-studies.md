@@ -15,7 +15,7 @@ references:
     author: "Wikipedia contributors"
     url: "https://en.wikipedia.org/wiki/Genome-wide_association_study"
     license: "CC-BY-SA-4.0"
-    note: "2005 macular degeneration study, threshold 5 × 10⁻⁸, odds ratio, Manhattan plot, median odds ratio 1.33, imputation, European bias."
+    note: "2005 macular degeneration study, threshold 5 × 10⁻⁸, odds ratio, Manhattan plot, median odds ratio 1.33 (from a 2010 review), samples above one million, imputation, European bias."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -77,7 +77,7 @@ $$
 
 The p-value is $1.3\times10^{-4}$. In a study of one variant chosen in advance this would be strong evidence. In a scan of a million variants, about 126 with no effect would do at least as well, so the result is not reported as a discovery.
 
-With the same frequencies, $\chi^2$ is proportional to the number of people. To reach 29.7 the study needs $29.7/14.7 = 2.02$ times as many, a little over 4000 cases and 4000 controls. This is why such studies grew so large: the median odds ratio reported per variant is about 1.33, and many are smaller.
+With the same frequencies, $\chi^2$ is proportional to the number of people. To reach 29.7 the study needs $29.7/14.7 = 2.02$ times as many, a little over 4000 cases and 4000 controls. This is why such studies grew so large: in a survey of the results published up to about 2010 the median odds ratio per variant was 1.33, and larger samples have since revealed many smaller effects.
 
 For a measured trait the same reasoning gives a rule. A variant with allele frequency $p$ explains a fraction $q^2 = 2p(1-p)\beta^2$ of the variance, if $\beta$ is in standard deviations of the trait, and for small effects $\chi^2$ is on average close to $Nq^2$ (plus 1 from chance). With $p = 0.3$ and $\beta = 0.02$, $q^2 = 1.68\times10^{-4}$, and $N = 29.7/q^2$ is about 177 000 people. Even then the variant would pass the threshold only about half of the time.
 

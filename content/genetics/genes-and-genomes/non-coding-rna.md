@@ -31,6 +31,16 @@ references:
     url: "https://doi.org/10.3390/genes16070765"
     license: "CC-BY-4.0"
     note: "Full text through PubMed: limit of 200 nucleotides for long non-coding RNAs, short peptides encoded by some of them, RNAs with both activities."
+  - title: "Antiviral RNAi in Insects and Mammals: Parallels and Differences"
+    author: "Susan Schuster, Pascal Miesen, Ronald P. van Rij"
+    url: "https://doi.org/10.3390/v11050448"
+    license: "CC-BY-4.0"
+    note: "RNA interference as an antiviral defence in plants and invertebrates; double-stranded RNA from viral replication as its trigger."
+  - title: "The Role of Incoherent MicroRNA-Mediated Feedforward Loops in Noise Buffering"
+    author: "Matteo Osella, Carla Bosia, Davide Corá, Michele Caselle"
+    url: "https://doi.org/10.1371/journal.pcbi.1001101"
+    license: "CC-BY-4.0"
+    note: "Used only for the statement that the lowering of a target by a microRNA is often modest."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

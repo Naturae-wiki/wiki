@@ -21,6 +21,26 @@ references:
     url: "https://doi.org/10.1371/journal.pone.0024999"
     license: "CC-BY-4.0"
     note: "Steinberg's hypothesis, bond energy as product of cadherin levels, condition for engulfment, cells with more cadherin move to the centre, sorting fails with too little or too much motility."
+  - title: "Sorting at embryonic boundaries requires high heterotypic interfacial tension"
+    author: "L. Canty, E. Zarour, L. Kashkooli, P. François, F. Fagotto"
+    url: "https://doi.org/10.1038/s41467-017-00146-x"
+    license: "CC-BY-4.0"
+    note: "Frog ectoderm and mesoderm: ephrin-Eph repulsion and tension along the border separate the tissues; differences in adhesion or contractility have little effect."
+  - title: "Imaging of dynamic actin remodeling reveals distinct behaviors of head and trunk mesoderm in gastrulating Xenopus laevis"
+    author: "V. Komatsu, V. Doddihal, C. Chang"
+    url: "https://doi.org/10.17912/micropub.biology.000483"
+    license: "CC-BY-4.0"
+    note: "Trunk mesoderm cells of the frog lengthen across the axis and intercalate; in this film mainly by changes of shape rather than by crawling."
+  - title: "Heterogeneity in Mechanical Properties of Plant Cell Walls"
+    author: "H. Zhang, L. Xiao, S. Qin, et al."
+    url: "https://doi.org/10.3390/plants13243561"
+    license: "CC-BY-4.0"
+    note: "Plant organs: cell expansion as a main determinant of final shape and size, directional growth from walls with different stiffness in different directions."
+  - title: "Morphogenesis"
+    author: "Wikipedia contributors"
+    url: "https://en.wikipedia.org/wiki/Morphogenesis"
+    license: "CC-BY-SA-4.0"
+    note: "Steinberg's differential adhesion; two cell populations with equal levels of the same adhesion molecule can sort through contractility; pulses of contraction."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -83,7 +103,7 @@ Direction is the key. If myosin shortened junctions at random, cells would shuff
 
 **Check.** In the fly, one body unit (a parasegment) was measured to be on average 3.6 cells long when extension starts and 7.3 after an hour. The ratio is 2.0, as expected if each row of cells has intercalated about once.
 
-Shrinking junctions are not the only way. In the mesoderm of frogs, cells also crawl between each other by pulling on their neighbours, and the two ways can act together. In vertebrates, when the movement fails, the neural folds may stay too far apart to close.
+Shrinking junctions are not the only way. In the mesoderm of frogs, cells grow long across the axis and wedge themselves between one another. How much of this is crawling, and how much a change of shape and of contacts, is still being studied. In vertebrates, when the movement fails, the neural folds may stay too far apart to close.
 
 ## Sorting: adhesion as a surface tension
 
@@ -110,7 +130,7 @@ $$
 ## Common mistakes and limits
 
 - **"Genes determine shape directly."** Genes set where myosin, cadherins and polarity proteins act; shape follows from forces, geometry and neighbours.
-- **"Sorting is only about adhesion."** Cortical tension counts as well. Cells with equal adhesion but different contractility can sort, and at some embryonic boundaries repulsion or high tension along the border keeps tissues apart.
+- **"Sorting is only about adhesion."** Cortical tension counts as well. Cells with equal adhesion but different contractility can sort. At some embryonic boundaries, such as that between ectoderm and mesoderm in the frog, repulsion and high tension along the border separate the tissues far better than differences in adhesion do.
 - **"Growth makes the axis longer."** Often it contributes, but rearrangement alone can double a length.
 - **"One force, one movement."** Mechanisms overlap. In models of the fly furrow, weakening one force usually delays or deforms the fold rather than abolishing it; loss of apical constriction is the exception.
 - **The models are flat and static.** Real tissues are three-dimensional, contract in pulses, and are held by matrix and by neighbouring tissues. Plant cells, fixed by their walls, neither crawl nor intercalate like this: plants are shaped mainly by how much, and in which direction, each region grows.

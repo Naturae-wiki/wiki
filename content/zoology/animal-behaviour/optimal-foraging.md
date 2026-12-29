@@ -118,7 +118,7 @@ Let $E_1 = 100\unit{J}$, $h_1 = 10\unit{s}$, $E_2 = 20\unit{J}$, $h_2 = 5\unit{s
 
 **Macaques.** Three rhesus macaques (*Macaca mulatta*) could look at pictures of faces and pass to the next after a delay. They looked longer when the delay was longer, but the effect was weaker than calculated.
 
-**Diet.** Birds offered large and small prey in the laboratory become selective when large prey is frequent, but usually still take a small item now and then. The all-or-nothing rule is thus only approximate. Errors of recognition and sampling of the alternatives are possible reasons.
+**Diet.** Tests of the prey model often find *partial preferences*: an animal that should ignore the poorer kind still takes it now and then. The all-or-nothing rule is thus only approximate. Errors of recognition and sampling of the alternatives are possible reasons.
 
 The common result is that the *direction* of the predictions is often right, and the exact values often are not.
 

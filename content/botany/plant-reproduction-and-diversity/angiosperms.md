@@ -31,6 +31,16 @@ references:
     url: https://github.com/openstax/osbooks-biology-bundle/blob/d2779c2edfb435e75047325434fe2fe93d5aa120/modules/m66575/index.cnxml
     license: CC-BY-4.0
     note: "More than 80% of angiosperms pollinated by animals; herbivory and pollination proposed as causes of diversity."
+  - title: "Biology 2e, Pollination and Fertilization"
+    author: "Mary Ann Clark, Matthew Douglas, Jung Choi"
+    url: "https://github.com/openstax/osbooks-biology-bundle/blob/d2779c2edfb435e75047325434fe2fe93d5aa120/modules/m66608/index.cnxml"
+    license: "CC-BY-4.0"
+    note: "Pollen tube guided by chemicals from the synergids; double fertilisation; reserves moved from endosperm to cotyledons in some eudicots."
+  - title: "Orchid Reintroduction Based on Seed Germination-Promoting Mycorrhizal Fungi Derived From Protocorms or Seedlings"
+    author: "Da-Ke Zhao, Marc-André Selosse, Limin Wu and others"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8278863/"
+    license: "CC-BY-4.0"
+    note: "Orchid seeds lack endosperm, and nearly all depend on fungi to germinate in the wild."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

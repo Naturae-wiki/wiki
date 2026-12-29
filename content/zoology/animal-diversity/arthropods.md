@@ -21,6 +21,11 @@ references:
     url: "https://doi.org/10.1371/journal.pone.0127988"
     license: "CC-BY-4.0"
     note: "Dyar coefficients 1.720 (5 instars) and 1.015 (7 instars), increments that rise from instar to instar, epicuticle that cannot grow, ecdysone as trigger of the moult."
+  - title: "Biology 2e, Features of the Animal Kingdom"
+    author: "Mary Ann Clark, Matthew Douglas, Jung Choi"
+    url: "https://github.com/openstax/osbooks-biology-bundle/blob/d2779c2edfb435e75047325434fe2fe93d5aa120/modules/m66577/index.cnxml"
+    license: "CC-BY-4.0"
+    note: "Hox genes affect the number and placement of appendages; a mutation in the fruit fly puts legs in place of antennae."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

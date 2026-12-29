@@ -39,7 +39,7 @@ Lakes and coastal seas receive the nutrients that [leak from the land](decomposi
 
 ## From clear water to green water
 
-Limnologists place lakes on a scale of **trophic state**: *oligotrophic* (few nutrients, clear water), *mesotrophic*, *eutrophic* (many nutrients, much algal growth). Lakes can become richer by natural causes over centuries or millennia. What people cause is far faster and has recognisable sources: fertiliser and manure washed from fields, sewage, and, for nitrogen, also combustion gases that return with rain.
+Limnologists place lakes on a scale of **trophic state**: *oligotrophic* (few nutrients, clear water), *mesotrophic*, *eutrophic* (many nutrients, much algal growth). Lakes can also become richer by natural causes, but very slowly, on geological time scales. What people cause is far faster and has recognisable sources: fertiliser and manure washed from fields, sewage, and, for nitrogen, also combustion gases that return with rain.
 
 As nutrients increase, several changes follow.
 
