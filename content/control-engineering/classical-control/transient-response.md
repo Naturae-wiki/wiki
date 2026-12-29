@@ -126,4 +126,4 @@ Now double the gain to $1.0\unit{N\,m/rad}$ to make it faster. The natural frequ
 
 ## Where it leads
 
-The parameters $\tau$, $\zeta$ and $\omega_n$ come from a [model](modelling-dynamic-systems.md) of the plant. The *root locus* shows how the poles, and so the transient, move with the gain. What remains after the transient has died is the subject of *steady-state error*.
+The parameters $\tau$, $\zeta$ and $\omega_n$ come from a [model](modelling-dynamic-systems.md) of the plant. The [root locus](root-locus.md) shows how the poles, and so the transient, move with the gain. What remains after the transient has died is the subject of [steady-state error](steady-state-error.md).

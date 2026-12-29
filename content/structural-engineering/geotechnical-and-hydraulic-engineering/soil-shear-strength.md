@@ -105,13 +105,13 @@ $$
 
 Using $\tau_f = c_u$ with total stresses is called a "$\varphi_u = 0$" analysis. It does not mean that the clay has no friction. Compare the drained case: at a constant cell pressure of $200\unit{kPa}$, the same clay would fail at a stress difference of $1.464 \times 200 = 292.8\unit{kPa}$, more than twice as much.
 
-This difference decides which moment is critical. Under an embankment on soft clay the end of construction is often the most dangerous time, since *consolidation* later raises $\sigma'$. After an excavation in stiff clay the danger can grow with time, as the reduced pore pressure recovers and $\sigma'$ falls.
+This difference decides which moment is critical. Under an embankment on soft clay the end of construction is often the most dangerous time, since [consolidation](consolidation-of-clay.md) later raises $\sigma'$. After an excavation in stiff clay the danger can grow with time, as the reduced pore pressure recovers and $\sigma'$ falls.
 
 ## Checks, mistakes and limits
 
 **Dimensions.** $\tan\varphi'$ and $N_\varphi$ are pure numbers, so each term of the criterion is a stress.
 
-**Limiting cases.** With $c' = 0$ and $\sigma'_3 = 0$ the formula gives $\sigma'_1 = 0$: dry sand cannot stand as an unsupported column. With $\varphi = 0$ and $c = c_u$, $N_\varphi = 1$ and $\sigma_1 - \sigma_3 = 2c_u$, the undrained result. This is also the form of the Tresca *yield criterion* for metals.
+**Limiting cases.** With $c' = 0$ and $\sigma'_3 = 0$ the formula gives $\sigma'_1 = 0$: dry sand cannot stand as an unsupported column. With $\varphi = 0$ and $c = c_u$, $N_\varphi = 1$ and $\sigma_1 - \sigma_3 = 2c_u$, the undrained result. This is also the form of the Tresca [yield criterion](../strength-of-materials/yield-criteria.md) for metals.
 
 Mistakes to avoid:
 
@@ -121,4 +121,4 @@ Mistakes to avoid:
 
 The criterion ignores the intermediate principal stress and treats strength as one number, whereas dense soil passes a **peak** and then weakens towards a **critical state**, in which it shears at constant volume. The inclination of real slip surfaces in undrained soil is also debated, with predictions between $45^\circ$ and $45^\circ + \varphi'/2$.
 
-This strength sets the *bearing capacity of foundations*. It also sets the push of soil on walls and the safety of slopes, treated in *earth pressure and slope stability*, where $N_\varphi$ returns as the passive pressure coefficient.
+This strength sets the [bearing capacity of foundations](bearing-capacity-of-foundations.md). It also sets the push of soil on walls and the safety of slopes, treated in [earth pressure and slope stability](earth-pressure-and-slope-stability.md), where $N_\varphi$ returns as the passive pressure coefficient.

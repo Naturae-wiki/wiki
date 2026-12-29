@@ -26,7 +26,7 @@ $$
 V_a = V_p, \qquad V_b = V_p\,e^{-\mathrm{j}120^\circ}, \qquad V_c = V_p\,e^{+\mathrm{j}120^\circ} .
 $$
 
-The peaks occur in the order $a$, $b$, $c$; this is the **phase sequence**. Swapping any two wires reverses it, and with it the direction of rotation of an *induction motor*.
+The peaks occur in the order $a$, $b$, $c$; this is the **phase sequence**. Swapping any two wires reverses it, and with it the direction of rotation of an [induction motor](../electrical-machines/induction-motors.md).
 
 The three phasors sum to zero:
 
@@ -116,4 +116,4 @@ If the load is unbalanced, the currents no longer cancel and the phases must be 
 - **Trusting the neutral to be idle with nonlinear loads.** A third harmonic is shifted by $3 \times 120^\circ = 360^\circ$ between phases, so the three third harmonics are in step and add in the neutral instead of cancelling.
 - **Forgetting the assumptions.** Constant total power needs balanced sinusoidal voltages and a balanced linear load in the steady state.
 
-The per-phase method used here underlies the study of *transmission lines*, *synchronous machines* and *faults*. The reactive power $Q$ found above can be reduced at the supply by [power factor correction](power-factor-correction.md).
+The per-phase method used here underlies the study of [transmission lines](../power-systems/power-transmission-lines.md), [synchronous machines](../electrical-machines/synchronous-machines.md) and [faults](../power-systems/faults-and-protection.md). The reactive power $Q$ found above can be reduced at the supply by [power factor correction](power-factor-correction.md).

@@ -2,7 +2,7 @@
 id: control-engineering/classical-control/pid-control
 title: "PID control"
 summary: "What the proportional, integral and derivative terms each do, tuning rules, integral windup and the filtering of the derivative."
-prerequisites: [control-engineering/classical-control/transient-response]
+prerequisites: [control-engineering/classical-control/transient-response, control-engineering/classical-control/steady-state-error]
 tags: [control, pid, feedback, tuning]
 aliases: ["controllore PID", "regolatore PID", "controllo proporzionale-integrale-derivativo"]
 references:
@@ -50,7 +50,7 @@ $$
 0 = \dot u = K_p\left[\dot e + \frac{e}{T_i} + T_d\ddot e\right] = \frac{K_p}{T_i}\,e ,
 $$
 
-because $\dot e = \ddot e = 0$. Hence $e = 0$, whatever the plant gain or the constant load. The integral holds the value of $u$ needed at zero error. This is the effect of the extra integrator described in *steady-state error and system type*. The price is phase lag: the angle of $1 + 1/(\mathrm{j}\omega T_i)$ is $-\arctan[1/(\omega T_i)]$, where $\mathrm{j}$ is the imaginary unit and $\omega$ the angular frequency in $\mathrm{rad/s}$. A short $T_i$ therefore reduces damping.
+because $\dot e = \ddot e = 0$. Hence $e = 0$, whatever the plant gain or the constant load. The integral holds the value of $u$ needed at zero error. This is the effect of the extra integrator described in [steady-state error and system type](steady-state-error.md). The price is phase lag: the angle of $1 + 1/(\mathrm{j}\omega T_i)$ is $-\arctan[1/(\omega T_i)]$, where $\mathrm{j}$ is the imaginary unit and $\omega$ the angular frequency in $\mathrm{rad/s}$. A short $T_i$ therefore reduces damping.
 
 **Derivative.** For slow changes $e(t) + T_d\dot e(t) \approx e(t + T_d)$, the first-order Taylor expansion: the PD part acts on a prediction of the error $T_d$ ahead. It adds phase lead and, used moderately, damping. It gives nothing when the error is constant, so it cannot remove a steady error.
 
@@ -102,4 +102,4 @@ For $\omega \ll N_f/T_d$ the denominator is about $1$ and the term still differe
 - **"The integral makes any loop accurate."** The argument assumed a stable loop, constant $r$ and $d$, and an actuator away from its limits.
 - **Wrong sign.** If the output falls when $u$ rises, as in cooling, $K_p$ must be negative. Otherwise the feedback is positive.
 
-Three parameters cannot suit every plant. A long dead time or a lightly damped resonance limits what a PID can do; *dead time, feedforward and cascade control* treats some remedies. Overshoot and settling time are defined in [transient response](transient-response.md). In the frequency domain, PI and filtered PD are close relatives of *lag and lead compensators*, and *digital control* shows how the law is computed at discrete times.
+Three parameters cannot suit every plant. A long dead time or a lightly damped resonance limits what a PID can do; [dead time, feedforward and cascade control](time-delay-and-feedforward.md) treats some remedies. Overshoot and settling time are defined in [transient response](transient-response.md). In the frequency domain, PI and filtered PD are close relatives of [lag and lead compensators](lead-and-lag-compensators.md), and [digital control](../digital-and-nonlinear-control/digital-control.md) shows how the law is computed at discrete times.

@@ -124,4 +124,4 @@ A low-pass filter removes the second term and leaves $A_c[1+\mu x(t)]\cos\varphi
 
 Two variants remove the waste. Double-sideband suppressed-carrier modulation sends $x(t)\cos(2\pi f_ct)$ alone, so all its power is in the sidebands. Single-sideband modulation also drops one of the mirror images and needs a bandwidth of only $W$. Both are normally received coherently.
 
-*Frequency modulation* puts the message in the frequency instead and exchanges bandwidth for resistance to noise. In *digital modulation*, quadrature amplitude modulation varies the amplitudes of two carriers in quadrature, $\cos(2\pi f_ct)$ and $\sin(2\pi f_ct)$, which a coherent receiver can separate.
+[Frequency modulation](frequency-modulation.md) puts the message in the frequency instead and exchanges bandwidth for resistance to noise. In [digital modulation](digital-modulation.md), quadrature amplitude modulation varies the amplitudes of two carriers in quadrature, $\cos(2\pi f_ct)$ and $\sin(2\pi f_ct)$, which a coherent receiver can separate.

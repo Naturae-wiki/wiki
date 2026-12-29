@@ -116,9 +116,9 @@ and both voltages can be found. Suppose $u = 0$ and at $t = 0$ we record $y = 1\
 - **Reaching is not holding.** Controllability means that the state can pass through $x_f$ at time $T$. Staying there needs $Ax_f + Bu = 0$ for some constant $u$, which often has no solution. Here only states with $v_1 = v_2$ can be held.
 - **Rank is yes or no.** It ignores limits on the actuator and noise in the sensor. The Gramian says how large an input is needed, and it depends on units and on $T$. In floating-point arithmetic, judge the rank from singular values, not from whether a determinant is exactly zero.
 - **More sensors or actuators are not always needed.** One input can control many states if the dynamics couple them or give them different modes.
-- **Differentiating real data.** The derivatives of $y$ serve the proof. With noisy signals a *state observer* recovers the state without them.
+- **Differentiating real data.** The derivatives of $y$ serve the proof. With noisy signals a [state observer](state-observers.md) recovers the state without them.
 - **A change of coordinates changes nothing.** With $x = Pz$, $\mathcal C$ becomes $P^{-1}\mathcal C$, which has the same rank.
 
 The rank tests given here hold for linear, time-invariant models. For a nonlinear system, applying them to its linearisation gives local information, and failure there does not prove that the nonlinear system is uncontrollable.
 
-Controllability is the condition for *pole placement* to move every eigenvalue at will, and observability is the same condition for an observer. The *linear-quadratic regulator* balances the size of the input against the error, and the [Kalman filter](kalman-filter.md) faces the question of which states the measurements reveal when noise is present.
+Controllability is the condition for [pole placement](pole-placement.md) to move every eigenvalue at will, and observability is the same condition for an observer. The [linear-quadratic regulator](linear-quadratic-regulator.md) balances the size of the input against the error, and the [Kalman filter](kalman-filter.md) faces the question of which states the measurements reveal when noise is present.

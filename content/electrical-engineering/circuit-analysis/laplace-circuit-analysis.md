@@ -134,4 +134,4 @@ If all poles have negative real part, the transients die out, and under a sinuso
 
 ## Connections
 
-The result agrees with the direct solution of the differential equation for [RLC circuits](../../electromagnetism/circuits/rlc-circuits.md). The ideas extend beyond circuits: [transfer functions](../../signals-and-systems/linear-systems/transfer-functions.md) describe any linear time-invariant system, and [poles and zeros](../../signals-and-systems/linear-systems/poles-and-zeros.md) show its behaviour at a glance. In electronics the same impedances are used to design *active filters*.
+The result agrees with the direct solution of the differential equation for [RLC circuits](../../electromagnetism/circuits/rlc-circuits.md). The ideas extend beyond circuits: [transfer functions](../../signals-and-systems/linear-systems/transfer-functions.md) describe any linear time-invariant system, and [poles and zeros](../../signals-and-systems/linear-systems/poles-and-zeros.md) show its behaviour at a glance. In electronics the same impedances are used to design [active filters](../analog-electronics/active-filters.md).

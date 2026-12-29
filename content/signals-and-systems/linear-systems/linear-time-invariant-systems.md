@@ -134,4 +134,4 @@ $$
 y(t) = \int_{-\infty}^{\infty} h(\tau)\,e^{\mathrm{j}\omega(t-\tau)}\,\dd\tau = H(\omega)\,e^{\mathrm{j}\omega t}, \qquad H(\omega) = \int_{-\infty}^{\infty} h(\tau)\,e^{-\mathrm{j}\omega\tau}\,\dd\tau .
 $$
 
-A sinusoid keeps its frequency and changes only in amplitude and phase. $H(\omega)$ is the [Fourier transform](../../analysis/fourier-analysis-and-transforms/fourier-transform.md) of $h$. Extending it to complex frequencies gives the [transfer function](transfer-functions.md), whose [poles](poles-and-zeros.md) offer a quicker test of stability. Discrete systems with a finite $h$ are the *FIR filters* of digital signal processing.
+A sinusoid keeps its frequency and changes only in amplitude and phase. $H(\omega)$ is the [Fourier transform](../../analysis/fourier-analysis-and-transforms/fourier-transform.md) of $h$. Extending it to complex frequencies gives the [transfer function](transfer-functions.md), whose [poles](poles-and-zeros.md) offer a quicker test of stability. Discrete systems with a finite $h$ are the [FIR filters](../digital-signal-processing/fir-filters.md) of digital signal processing.

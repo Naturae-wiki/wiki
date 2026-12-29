@@ -2,7 +2,7 @@
 id: control-engineering/classical-control/routh-hurwitz-criterion
 title: "Routh-Hurwitz criterion"
 summary: "Deciding from the coefficients of a polynomial, without finding its roots, whether all of them lie in the left half-plane."
-prerequisites: [signals-and-systems/linear-systems/poles-and-zeros]
+prerequisites: [signals-and-systems/linear-systems/poles-and-zeros, control-engineering/classical-control/block-diagrams]
 tags: [control, stability, polynomials, routh-array]
 aliases: [criterio di Routh-Hurwitz, criterio di Routh, tabella di Routh]
 status: ai-draft
@@ -20,7 +20,7 @@ A feedback loop is useful only if it is stable, and it is stable when every [pol
 
 ## What is being tested
 
-For a loop with unity feedback and open-loop transfer function $L(s) = N(s)/D(s)$, the rules of *block diagrams* give the closed-loop transfer function $L/(1+L) = N/(D+N)$. Its poles are the roots of the **characteristic polynomial** $D(s) + N(s)$, provided $N$ and $D$ share no factor. Write it as
+For a loop with unity feedback and open-loop transfer function $L(s) = N(s)/D(s)$, the rules of [block diagrams](block-diagrams.md) give the closed-loop transfer function $L/(1+L) = N/(D+N)$. Its poles are the roots of the **characteristic polynomial** $D(s) + N(s)$, provided $N$ and $D$ share no factor. Write it as
 
 $$
 p(s) = a_n s^n + a_{n-1}s^{n-1} + \dots + a_1 s + a_0 , \qquad a_n > 0 ,
@@ -117,4 +117,4 @@ The cubic conditions give $0 < 20K_v - 7.125 < 10.5 \times 8.75 = 91.875$, so $0
 
 The test needs a polynomial with real coefficients. A pure delay adds a factor $e^{-s\tau}$, which must first be approximated by a ratio of polynomials, or handled by the [Nyquist criterion](nyquist-stability-criterion.md). The criterion also gives a yes or no, not a quality: at $K_v = 4\unit{s^{-1}}$ the servo is stable, but the figure shows a strongly oscillating [transient response](transient-response.md).
 
-The *root locus* shows how the poles travel to the limit found here, and *gain and phase margins* measure the distance from it. The same servo returns in *steady-state error*, where accuracy asks for a high gain and this criterion sets the ceiling.
+The [root locus](root-locus.md) shows how the poles travel to the limit found here, and [gain and phase margins](gain-and-phase-margins.md) measure the distance from it. The same servo returns in [steady-state error](steady-state-error.md), where accuracy asks for a high gain and this criterion sets the ceiling.

@@ -128,4 +128,4 @@ Mistakes to avoid:
 
 Darcy's law is linear because the flow in the pores is slow and viscous. In coarse gravel and rockfill, inertia adds a term that grows with the square of the velocity. Many natural deposits conduct better horizontally than vertically, and then the coordinates must be rescaled before drawing squares. Inside an earth dam the top flow line is itself unknown.
 
-When a load squeezes the skeleton, the water content changes in time and the balance above gains a new term: that leads to the *consolidation of clay*. Seepage also lowers the strength available on a slope, as in *earth pressure and slope stability*.
+When a load squeezes the skeleton, the water content changes in time and the balance above gains a new term: that leads to the [consolidation of clay](consolidation-of-clay.md). Seepage also lowers the strength available on a slope, as in [earth pressure and slope stability](earth-pressure-and-slope-stability.md).

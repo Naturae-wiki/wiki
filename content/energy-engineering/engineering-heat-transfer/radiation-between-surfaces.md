@@ -114,4 +114,4 @@ If the shield has the same emissivity as the plates, the resistance doubles and 
 - **Assuming a surface is grey for sunlight and infrared alike.** White paint reflects most sunlight but emits infrared well. Solar problems treat the two bands separately.
 - **Ignoring other paths.** Air between plates and shield also conducts and convects. Shields work best in a vacuum.
 
-The network is the basis of *spacecraft thermal control*, where radiation is the way to reject heat to space. It also explains the selective coatings of *solar thermal collectors*, and it adds a parallel path to the surface film in [resistance networks](thermal-resistance-networks.md) near room temperature.
+The network is the basis of [spacecraft thermal control](../../aerospace-engineering/spaceflight/spacecraft-thermal-control.md), where radiation is the way to reject heat to space. It also explains the selective coatings of [solar thermal collectors](../../energy-engineering/renewable-energy-and-storage/solar-thermal-energy.md), and it adds a parallel path to the surface film in [resistance networks](thermal-resistance-networks.md) near room temperature.

@@ -110,4 +110,4 @@ Mistakes to avoid:
 
 The model has limits too. It says how much void there is, not how it is arranged. Two samples with equal $e$ can differ in permeability and strength, because pore size and grain contacts differ.
 
-These quantities enter most later calculations. The unit weights give the stress at depth in [effective stress](effective-stress.md), the size of the pores governs [seepage through soils](seepage-through-soils.md), and the decrease of $e$ under load is the settlement studied in *consolidation of clay*.
+These quantities enter most later calculations. The unit weights give the stress at depth in [effective stress](effective-stress.md), the size of the pores governs [seepage through soils](seepage-through-soils.md), and the decrease of $e$ under load is the settlement studied in [consolidation of clay](consolidation-of-clay.md).

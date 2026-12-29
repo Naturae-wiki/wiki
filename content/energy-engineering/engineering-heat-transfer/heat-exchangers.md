@@ -2,7 +2,7 @@
 id: energy-engineering/engineering-heat-transfer/heat-exchangers
 title: "Heat exchangers"
 summary: "Parallel and counter flow, the log mean temperature difference, and the effectiveness-NTU method."
-prerequisites: [energy-engineering/engineering-heat-transfer/thermal-resistance-networks]
+prerequisites: [energy-engineering/engineering-heat-transfer/thermal-resistance-networks, energy-engineering/engineering-heat-transfer/forced-convection-correlations]
 tags: [heat-exchanger, lmtd, ntu, counter-flow]
 aliases: ["scambiatori di calore", "differenza di temperatura media logaritmica", "metodo efficienza-NTU"]
 status: ai-draft
@@ -28,7 +28,7 @@ $$
 
 The stream with the smaller capacity rate has the larger temperature change.
 
-Across a small piece of wall $\dd A$ the heat rate is $\dd q = U\,\Delta T\,\dd A$, where $\Delta T$ is the local difference between the streams and $U$, in $\mathrm{W/(m^2\,K)}$, is the overall coefficient. It collects the two fluid films and the wall as [thermal resistances in series](thermal-resistance-networks.md), and the film coefficients come from *forced convection correlations*.
+Across a small piece of wall $\dd A$ the heat rate is $\dd q = U\,\Delta T\,\dd A$, where $\Delta T$ is the local difference between the streams and $U$, in $\mathrm{W/(m^2\,K)}$, is the overall coefficient. It collects the two fluid films and the wall as [thermal resistances in series](thermal-resistance-networks.md), and the film coefficients come from [forced convection correlations](forced-convection-correlations.md).
 
 The streams can be arranged in two basic ways. In **parallel flow** both enter at the same end and move together. In **counter flow** they enter at opposite ends and move against each other.
 
@@ -130,7 +130,7 @@ Now suppose that the hot water must leave at $40\,^\circ\mathrm{C}$. This requir
 
 - **Dimensions.** $UA$ and $C_\text{min}$ are both in $\mathrm{W/K}$, so $\mathrm{NTU}$ is a pure number.
 - **Small exchanger.** For $\mathrm{NTU} \to 0$ both formulas give $\varepsilon \approx \mathrm{NTU}$, so $q \approx UA\,(T_{h,i} - T_{c,i})$: the streams hardly change temperature, and the arrangement is irrelevant.
-- **Phase change.** A pure fluid that *boils or condenses* at constant pressure keeps its temperature, as if its capacity rate were infinite. Then $C_r = 0$ and $\varepsilon = 1 - e^{-\mathrm{NTU}}$ in every arrangement.
+- **Phase change.** A pure fluid that [boils or condenses](boiling-and-condensation.md) at constant pressure keeps its temperature, as if its capacity rate were infinite. Then $C_r = 0$ and $\varepsilon = 1 - e^{-\mathrm{NTU}}$ in every arrangement.
 - **The arithmetic mean.** Averaging the end differences overestimates the heat rate whenever they are unequal. In the parallel-flow case it gives $32.9\unit{K}$ instead of $23.2\unit{K}$.
 - **Wrong pairs.** $\Delta T_1$ and $\Delta T_2$ belong to the two ends of the device. In counter flow the hot inlet is paired with the cold *outlet*.
 - **Effectiveness is not energy efficiency.** An exchanger with $\varepsilon = 0.655$ does not waste the other $34.5\%$. That heat stays in the hot stream.

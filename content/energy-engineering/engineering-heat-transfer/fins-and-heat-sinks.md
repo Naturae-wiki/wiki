@@ -104,4 +104,4 @@ Where should an engineer act next? Replacing aluminium with copper, $k = 400\uni
 - **Judging a heat sink by $\eta_f$ alone.** What matters is $\eta_ohA_t$, as the longer fins above show.
 - **Ignoring the joint.** Paste, contact and spreading of heat from a small chip into a wide base add resistances that no fin removes. Spreading was neglected above, so the real chip would run hotter.
 
-The value of $h$ comes from *forced convection correlations*. Finned surfaces return in [heat exchangers](heat-exchangers.md), where $\eta_o$ multiplies the area on the gas side.
+The value of $h$ comes from [forced convection correlations](forced-convection-correlations.md). Finned surfaces return in [heat exchangers](heat-exchangers.md), where $\eta_o$ multiplies the area on the gas side.

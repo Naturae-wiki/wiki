@@ -49,7 +49,7 @@ For small strain, $\varepsilon \to 0$, true and engineering values coincide, whi
 - **Tensile strength** $R_m = F_\text{max}/A_0$ is the maximum of the engineering stress.
 - **Ductility** is given by the **elongation after fracture**, $(L_u - L_0)/L_0$, and by the **reduction of area**, $(A_0 - A_u)/A_0$. Here $L_u$ is the gauge length measured with the broken halves fitted together, and $A_u$ is the smallest area at the break.
 
-Between yield and maximum load the metal undergoes *work hardening*: dislocations multiply and obstruct each other, so more stress is needed to go on.
+Between yield and maximum load the metal undergoes [work hardening](../microstructure-and-metals/strengthening-of-metals.md): dislocations multiply and obstruct each other, so more stress is needed to go on.
 
 ![Stress-strain curves of the model steel used in this page. Left: engineering stress against engineering strain, and true stress against true strain, drawn up to the start of necking. The dashed part after the maximum is a sketch between the maximum and the measured fracture point. Right: the start of the engineering curve, with the offset line that defines the proof strength of 253 MPa.](../../../figures/materials-engineering/mechanical-behaviour/tensile-curve-engineering-true.svg)
 
@@ -109,4 +109,4 @@ A round steel specimen has diameter $d_0 = 10.0\unit{mm}$ and gauge length $L_0 
 - **Finding $E$ from the movement of the grips.** That movement includes the stretch of the machine and the specimen ends, so $E$ comes out too low.
 - **Treating the results as constants of the metal.** They depend on temperature, strain rate and heat treatment. For most metals $E$ changes much less with heat treatment than $R_{p0.2}$ and $R_m$ do.
 
-The test uses one slow, steadily increasing load in one direction. Yielding under combined stresses needs the criteria of [plasticity](../../continuum-mechanics/stress-and-constitutive-laws/plasticity.md). Repeated loads can break a part well below $R_m$ (*fatigue*), and at high temperature a constant load can deform it slowly (*creep*). When a specimen cannot be cut from the part, *hardness testing* gives a quick estimate of its strength.
+The test uses one slow, steadily increasing load in one direction. Yielding under combined stresses needs the criteria of [plasticity](../../continuum-mechanics/stress-and-constitutive-laws/plasticity.md). Repeated loads can break a part well below $R_m$ ([fatigue](fatigue-of-materials.md)), and at high temperature a constant load can deform it slowly ([creep](creep-of-materials.md)). When a specimen cannot be cut from the part, [hardness testing](hardness-testing.md) gives a quick estimate of its strength.

@@ -160,4 +160,4 @@ $$
 \dot q = \tfrac12\,(0, \vec\omega)\,q .
 $$
 
-No denominator appears, so nothing diverges at any orientation. This equation follows the attitude of *multirotor drones* from *gyroscope* readings, which are along the body axes and therefore enter on the right of $q$ instead.
+No denominator appears, so nothing diverges at any orientation. This equation follows the attitude of [multirotor drones](multirotor-drones.md) from [gyroscope](../perception-and-navigation/encoders-and-inertial-sensors.md) readings, which are along the body axes and therefore enter on the right of $q$ instead.
