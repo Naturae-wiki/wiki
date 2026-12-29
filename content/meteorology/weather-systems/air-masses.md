@@ -1,0 +1,98 @@
+---
+id: meteorology/weather-systems/air-masses
+title: "Air masses"
+summary: "Source regions and the classification of air masses as continental or maritime, polar or tropical, and how they are modified."
+prerequisites: [meteorology/general-circulation/three-cell-circulation]
+tags: [meteorology, air-masses, source-regions, air-sea-interaction, classification]
+aliases: ["masse d'aria", "masse d'aria continentali e marittime"]
+references:
+  - title: "Air mass"
+    author: "Wikipedia contributors"
+    url: https://en.wikipedia.org/wiki/Air_mass
+    license: CC-BY-SA-4.0
+    note: "Checked: definition, Bergeron letters and the k and w suffixes, source regions, change over 35 to 40 km of warm water, the 13 degree contrast for lake-effect snow."
+status: ai-draft
+generated_by: claude-opus-5-6
+reviews: []
+---
+
+Air that lies for a week over the snow of Siberia becomes cold and dry. Air that lies over a warm tropical ocean becomes warm and humid. When such a body of air finally moves, it carries the climate of its birthplace with it, and a town a thousand kilometres away can wake up to Arctic cold or to tropical mugginess. An **air mass** is a large body of air, many hundreds or thousands of kilometres across, whose temperature and humidity vary little along the horizontal at any given height.
+
+The idea is useful for two reasons. It sums up the state of the air over a whole region in two letters. And it draws attention to the narrow zones between air masses, the [fronts](fronts.md), where much of the active weather of middle latitudes is found.
+
+## Source regions
+
+Two conditions make a good **source region**. The surface must be uniform over a large area, and the air must stay there long enough to adjust to it. The second condition favours the light winds of large, slow anticyclones. The [three-cell circulation](../general-circulation/three-cell-circulation.md) supplies them: air sinks in the subtropical highs near 30° latitude, and shallow cold highs form over the winter continents at high latitudes. The middle latitudes, with their changeable westerly winds, are mostly a place where air masses meet, not where they form.
+
+**How long is long enough?** Take a layer of air $1.5\unit{km}$ deep over snow in the polar night. With a mean density of $1.35\unit{kg/m^3}$ its mass per unit area is $m = 2025\unit{kg/m^2}$. Suppose that it loses a net $Q = 40\unit{W/m^2}$ by infrared radiation, a plausible round value for clear polar air. It cools at the rate
+
+$$
+\frac{\dd T}{\dd t} = -\frac{Q}{m\,c_p} = -\frac{40}{2025\times1005} = -2.0\times10^{-5}\unit{K/s},
+$$
+
+or about $1.7\unit{K}$ per day. Cooling by $20\unit{K}$ takes about 12 days. Source regions therefore need residence times of days to weeks.
+
+## The classification
+
+The most widely used scheme goes back to Tor Bergeron. A small letter gives the moisture, a capital letter the source by latitude.
+
+- **c**, continental: formed over land, dry. **m**, maritime: formed over sea, moist.
+- **A**, Arctic or Antarctic; **P**, polar; **T**, tropical; **E**, equatorial. Some schemes add **M** for monsoon air and **S** for "superior" air, dried and warmed by sinking from high levels.
+
+The common combinations are these.
+
+| Symbol | Typical source | Character |
+|---|---|---|
+| cA | ice and snow of the Arctic, Siberia in winter | very cold, very dry |
+| cP | interior Canada and Eurasia | cold, dry, stable |
+| mP | high-latitude oceans | cool, moist, often unstable |
+| mT | subtropical oceans, such as the Caribbean and the Gulf of Mexico | warm, humid |
+| cT | deserts, above all the Sahara | hot, dry |
+
+The word *polar* is misleading: polar air comes from high latitudes, not from the pole, and is less cold than Arctic air.
+
+A third letter compares the air with the surface it is crossing. **k** means that the air is colder than the surface, **w** that it is warmer. So cPk is continental polar air crossing, for example, the Gulf Stream. This letter tells us about stability. Cold air heated from below develops a steep fall of temperature with height, and so [convection](../clouds-and-precipitation/atmospheric-stability-and-convection.md), cumulus clouds, showers and good visibility between them. Warm air cooled from below becomes stable, and brings low stratus, drizzle and [fog](../clouds-and-precipitation/fog.md).
+
+**Why humidity depends so much on temperature.** The largest possible amount of vapour is set by the [saturation vapour pressure](../../thermodynamics/thermodynamic-phase-transitions/clausius-clapeyron-equation.md). At $1000\unit{hPa}$, saturated air at $26\unit{^\circ C}$ contains $21.6\unit{g}$ of vapour per kilogram of dry air. At $-30\unit{^\circ C}$, air saturated over ice holds $0.24\unit{g}$, some ninety times less. Arctic air is thus dry in the absolute sense even when its relative humidity is near 100%. Brought indoors and heated to $20\unit{^\circ C}$, the same air has a relative humidity below 2%.
+
+![Left: typical places of five air masses on a chart of temperature and water vapour (illustrative values, at 1000 hPa); the curve is saturation, and the dashed arrow shows continental polar air turning into maritime polar air over a warmer sea. Right: computed warming of air that starts at minus 10 °C and crosses a sea at 10 °C, for mixed layers 500, 1000 and 2000 m deep](../../../figures/meteorology/weather-systems/air-mass-chart-and-modification.svg)
+
+## Modification: how an air mass loses its identity
+
+Once it leaves its source, an air mass exchanges heat and water with the new surface. We can estimate how far it travels before it is transformed.
+
+Let air at temperature $T$ cross a sea at temperature $T_s$ with wind speed $U$. Assume that convection keeps a layer of depth $h$ well mixed. The upward heat flux (in $\mathrm{W/m^2}$) is given by an empirical *bulk formula*, $H = \rho c_pC_HU(T_s - T)$, where the exchange coefficient $C_H$ is a pure number, about $1.3\times10^{-3}$ over the sea. The heat warms the layer:
+
+$$
+\rho c_ph\,\frac{\dd T}{\dd t} = \rho c_pC_HU(T_s - T).
+$$
+
+Moving with the air, $\dd x = U\,\dd t$. The wind speed cancels, and
+
+$$
+\frac{\dd T}{\dd x} = \frac{T_s - T}{L},\qquad L = \frac{h}{C_H},\qquad
+T_s - T = (T_s - T_0)\,e^{-x/L}.
+$$
+
+For $h = 1000\unit{m}$ the length is $L = 770\unit{km}$. A stronger wind shortens the time for the exchange, but it increases the flux in the same proportion.
+
+**Example.** Air at $-10\unit{^\circ C}$ flows at $10\unit{m/s}$ over a sea at $10\unit{^\circ C}$. The initial heat flux, with $\rho = 1.3\unit{kg/m^3}$, is $340\unit{W/m^2}$, about a third of strong midday sunshine. After $500\unit{km}$, or 14 hours, the layer has warmed by $20(1 - e^{-0.65}) = 9.6\unit{K}$, to about $0\unit{^\circ C}$. Vapour follows the same law, with the saturation value at the sea surface as its target. Starting at $1.6\unit{g/kg}$ and tending to $7.7\unit{g/kg}$, it reaches about $4.5\unit{g/kg}$. Continental polar air has become maritime polar air, written cP-mP.
+
+The change begins much sooner near the surface. Over the first tens of kilometres only a shallow layer is affected. With $h = 100\unit{m}$, $L$ is only $77\unit{km}$, and 40% of the temperature difference has gone after $40\unit{km}$. Aircraft measurements over the Sea of Okhotsk indeed found marked changes within 35 to $40\unit{km}$ of open water. When the water is more than about $13\unit{K}$ warmer than the air above, narrow bands of cloud can give heavy [lake-effect snow](winter-storms-and-lake-effect-snow.md).
+
+Warm air moving over a cold surface is modified more slowly. Cooling from below makes the lowest layer stable, which suppresses the turbulence that would spread the change upwards. Air is also altered from within: sinking warms and dries it, ascent and rain remove water, and radiation cools it.
+
+## How air masses are recognised
+
+Forecasters use quantities that change little as the air moves. Surface temperature is a poor label, because it rises and falls every day. Better ones are the temperature at $850\unit{hPa}$ (about $1.5\unit{km}$ up), the dew point, and the [potential temperature](../../geophysics/atmosphere-and-ocean/atmospheric-thermodynamics.md), which is conserved in dry adiabatic motion. [Radiosondes](../observation-and-forecasting/radiosondes-and-upper-air-observations.md) show the whole profile: cA air often has an inversion near the ground, while cT air over a desert in the afternoon is mixed through a deep layer. Computed back-trajectories tell where the air was several days earlier.
+
+## Common mistakes and limits
+
+- **Treating the letters as sharp boxes.** Properties vary continuously. The classes are labels for typical states, and national services draw the limits differently.
+- **Assuming uniformity in the vertical.** An air mass is nearly uniform along the horizontal, not in height. One may also lie on top of another, as when mT air flows over cP air (written mT/cP).
+- **Equating "maritime" with "warm".** mP air is cool, and it is unstable because the water below is warmer still.
+- **Trusting the numbers of the simple model too far.** In reality $h$ grows as the air warms, clouds release latent heat, and the sea surface temperature changes along the path.
+
+## Connections
+
+The [three-cell circulation](../general-circulation/three-cell-circulation.md) explains where the source regions lie. The boundaries between air masses are the subject of [fronts](fronts.md), and the contrast across them feeds [extratropical cyclones](extratropical-cyclones.md). The exchange with the surface belongs to the [surface energy balance](../atmosphere/surface-energy-balance.md), and the highs that let air rest are described in [anticyclones and blocking](anticyclones-and-blocking.md).
