@@ -2,7 +2,7 @@
 id: signals-and-systems/digital-signal-processing/short-time-fourier-transform
 title: "Short-time Fourier transform"
 summary: "Spectrograms that show how a spectrum changes in time, and the trade-off between time and frequency resolution."
-prerequisites: []
+prerequisites: [signals-and-systems/digital-signal-processing/spectral-leakage-and-windows]
 tags: [stft, spectrogram, time-frequency-analysis, windows]
 aliases: ["trasformata di Fourier a breve termine", "spettrogramma"]
 references:
@@ -20,7 +20,7 @@ The Fourier transform of a whole melody tells which notes were played, but not w
 
 ## Definition
 
-Let $x[n]$ be a signal sampled at rate $f_s$, in $\mathrm{Hz}$, and let $w[n]$ be a *window* of $N$ samples, zero outside $0 \le n \le N-1$. Move the window in steps of $H$ samples, the **hop**. The STFT is
+Let $x[n]$ be a signal sampled at rate $f_s$, in $\mathrm{Hz}$, and let $w[n]$ be a [window](spectral-leakage-and-windows.md) of $N$ samples, zero outside $0 \le n \le N-1$. Move the window in steps of $H$ samples, the **hop**. The STFT is
 
 $$
 X[m, k] = \sum_{n=0}^{N-1} x[n + mH]\,w[n]\,e^{-\mathrm j2\pi kn/N} ,

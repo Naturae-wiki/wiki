@@ -2,7 +2,7 @@
 id: structural-engineering/structural-analysis/reinforced-concrete-beams
 title: "Reinforced concrete beams"
 summary: "How steel carries the tension that concrete cannot, the moment capacity of a section, and why under-reinforced beams are safer."
-prerequisites: [materials-engineering/ceramics-polymers-composites/concrete]
+prerequisites: [materials-engineering/ceramics-polymers-composites/concrete, structural-engineering/strength-of-materials/stresses-in-beams]
 tags: [reinforced-concrete, bending, ductility, ultimate-strength]
 aliases: [travi in cemento armato, calcestruzzo armato, momento resistente]
 status: ai-draft
@@ -32,7 +32,7 @@ Hairline cracks in the tension zone are normal in service. Design limits their w
 
 Take a rectangular section of width $b$ under a sagging moment. The bars have total area $A_s$, and their centre lies at the **effective depth** $d$ below the compressed face. Tension is positive for the steel; for concrete we quote the size of the compression. The material properties are the compressive strength of concrete $f_c$ and the yield stress $f_y$ and modulus $E_s$ of the steel, all in $\mathrm{MPa}$.
 
-The elastic formula of *stresses in beams* does not apply here, because the section is cracked and the stresses are no longer proportional to strain. Four assumptions replace it:
+The elastic formula of [stresses in beams](../strength-of-materials/stresses-in-beams.md) does not apply here, because the section is cracked and the stresses are no longer proportional to strain. Four assumptions replace it:
 
 1. Plane sections stay plane, so strain varies linearly over the depth.
 2. Steel and concrete at the same level have the same strain.

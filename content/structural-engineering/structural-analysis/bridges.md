@@ -2,7 +2,7 @@
 id: structural-engineering/structural-analysis/bridges
 title: "Bridges"
 summary: "Beam, arch, truss, cable-stayed and suspension bridges, how each carries load, and the span each suits."
-prerequisites: [structural-engineering/structural-analysis/cables-and-arches, structural-engineering/structural-analysis/trusses]
+prerequisites: [structural-engineering/structural-analysis/cables-and-arches, structural-engineering/structural-analysis/trusses, structural-engineering/strength-of-materials/stresses-in-beams]
 tags: [bridges, structural-forms, span, self-weight]
 aliases: [ponti, tipologie di ponti, ponte sospeso]
 status: ai-draft
@@ -32,7 +32,7 @@ $$
 H = \frac{M_0}{z} = \frac{wL^2}{8z} .
 $$
 
-**Beam.** Compression in the upper part, tension in the lower part, both inside the depth of the girder. The arm $z$ is less than the depth $h$, and material near the neutral axis carries little *bending stress*. The supports receive only vertical forces.
+**Beam.** Compression in the upper part, tension in the lower part, both inside the depth of the girder. The arm $z$ is less than the depth $h$, and material near the neutral axis carries little [bending stress](../strength-of-materials/stresses-in-beams.md). The supports receive only vertical forces.
 
 **Truss.** The two forces are gathered into two chords, and light diagonals and verticals replace the web. The arm $z$ is the full distance between the chords, so it can be large without much weight. The bars are found as in [trusses](trusses.md).
 
@@ -75,7 +75,7 @@ $$
 
 The area has cancelled: a thicker cable is no better at carrying itself. For a fixed ratio $f/L$ the stress is proportional to $L$. Setting $\sigma = \sigma_a = 700\unit{MPa}$ with $f/L = 1/10$ gives a limiting span $L_\text{max} = 6750\unit{m}$.
 
-**Beam.** Write the section modulus as $S = \eta A h$. The number $\eta$ is $1/6$ for a rectangle and about $0.35$ for the I-section in *stresses in beams*. Then
+**Beam.** Write the section modulus as $S = \eta A h$. The number $\eta$ is $1/6$ for a rectangle and about $0.35$ for the I-section in [stresses in beams](../strength-of-materials/stresses-in-beams.md). Then
 
 $$
 \sigma = \frac{\gamma A L^2/8}{\eta A h} = \frac{\gamma L}{8\eta}\,\frac Lh .

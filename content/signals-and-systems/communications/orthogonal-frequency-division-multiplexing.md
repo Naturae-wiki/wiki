@@ -2,7 +2,7 @@
 id: signals-and-systems/communications/orthogonal-frequency-division-multiplexing
 title: "Orthogonal frequency-division multiplexing"
 summary: "Splitting a fast stream over many slow orthogonal carriers with a Fourier transform, and the cyclic prefix that defeats echoes."
-prerequisites: [signals-and-systems/digital-signal-processing/discrete-fourier-transform]
+prerequisites: [signals-and-systems/digital-signal-processing/discrete-fourier-transform, signals-and-systems/communications/digital-modulation]
 tags: [communications, ofdm, multipath, cyclic-prefix, equalisation]
 aliases: ["multiplazione a divisione di frequenza ortogonale", "modulazione OFDM"]
 references:
@@ -20,7 +20,7 @@ A radio signal in a city reaches the receiver many times: once directly and agai
 
 ## Orthogonal subcarriers
 
-Let $T_u$ be the **useful symbol time**, in $\mathrm{s}$. During it, subcarrier number $k$ carries one complex number $X[k]$, a point of a *QPSK or QAM constellation*. With $\mathrm{j}$ the imaginary unit, the complex envelope of the symbol is
+Let $T_u$ be the **useful symbol time**, in $\mathrm{s}$. During it, subcarrier number $k$ carries one complex number $X[k]$, a point of a [QPSK or QAM constellation](digital-modulation.md). With $\mathrm{j}$ the imaginary unit, the complex envelope of the symbol is
 
 $$
 x(t) = \frac1N\sum_{k=0}^{N-1}X[k]\,e^{\mathrm{j}2\pi k\,\Delta f\,t} , \qquad 0\le t<T_u ,
@@ -108,4 +108,4 @@ The second weakness is the **peak-to-average power ratio**. Many independent car
 
 ## Connections
 
-The page combines the constellations of *digital modulation* with the circular convolution property of the [discrete Fourier transform](../digital-signal-processing/discrete-fourier-transform.md). A single carrier fights the same echoes with pulse shaping and long equalisers, the subject of [intersymbol interference](intersymbol-interference.md). The [bit error rate](bit-error-rate.md) of each subcarrier follows from its own signal-to-noise ratio. Several antennas can be added by treating every subcarrier as a narrowband signal, as in [antenna arrays and beamforming](antenna-arrays-and-beamforming.md).
+The page combines the constellations of [digital modulation](digital-modulation.md) with the circular convolution property of the [discrete Fourier transform](../digital-signal-processing/discrete-fourier-transform.md). A single carrier fights the same echoes with pulse shaping and long equalisers, the subject of [intersymbol interference](intersymbol-interference.md). The [bit error rate](bit-error-rate.md) of each subcarrier follows from its own signal-to-noise ratio. Several antennas can be added by treating every subcarrier as a narrowband signal, as in [antenna arrays and beamforming](antenna-arrays-and-beamforming.md).

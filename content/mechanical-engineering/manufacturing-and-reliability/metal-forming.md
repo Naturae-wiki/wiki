@@ -2,7 +2,7 @@
 id: mechanical-engineering/manufacturing-and-reliability/metal-forming
 title: "Metal forming"
 summary: "Rolling, forging, extrusion and sheet bending: forces from the flow stress, friction, and springback."
-prerequisites: [materials-engineering/mechanical-behaviour/tensile-test]
+prerequisites: [materials-engineering/mechanical-behaviour/tensile-test, structural-engineering/strength-of-materials/yield-criteria]
 tags: [metal-forming, rolling, forging, flow-stress, springback]
 aliases: ["lavorazioni per deformazione plastica", "laminazione", "ritorno elastico"]
 status: ai-draft
@@ -51,7 +51,7 @@ $$
 \frac{\dd\sigma_r}{\dd r} = \frac{2\mu p}{h} .
 $$
 
-The axial stress is $-p$. Neglecting the effect of the friction shear on yielding, both *yield criteria* give $\sigma_r - (-p) = \sigma_f$, so $\dd\sigma_r = -\dd p$. Then $\dd p/p = -2\mu\,\dd r/h$. The outer edge is free, $\sigma_r = 0$, which means $p(R) = \sigma_f$. Integrating,
+The axial stress is $-p$. Neglecting the effect of the friction shear on yielding, both [yield criteria](../../structural-engineering/strength-of-materials/yield-criteria.md) give $\sigma_r - (-p) = \sigma_f$, so $\dd\sigma_r = -\dd p$. Then $\dd p/p = -2\mu\,\dd r/h$. The outer edge is free, $\sigma_r = 0$, which means $p(R) = \sigma_f$. Integrating,
 
 $$
 p(r) = \sigma_f\,e^{2\mu(R - r)/h}, \qquad \bar p \approx \sigma_f\left(1 + \frac{2\mu R}{3h}\right) .
@@ -104,4 +104,4 @@ Here $R_f$ is the final radius. For $t = 2\unit{mm}$, $E = 210\unit{GPa}$ and $R
 - **Treating the tools as rigid.** Rolls bend and flatten under load, so the strip can come out thicker in the middle than at its edges.
 - **Forgetting residual stresses.** After springback the total moment is zero, but the stress at each depth is not.
 
-The slab method ignores internal shearing and gives estimates, which finite element programs refine. The theory behind the flow is [plasticity](../../continuum-mechanics/stress-and-constitutive-laws/plasticity.md), and hardening by cold work is explained in *strengthening of metals*. Formed parts are often finished by [machining](machining.md), where the same plastic flow is concentrated in a very thin zone.
+The slab method ignores internal shearing and gives estimates, which finite element programs refine. The theory behind the flow is [plasticity](../../continuum-mechanics/stress-and-constitutive-laws/plasticity.md), and hardening by cold work is explained in [strengthening of metals](../../materials-engineering/microstructure-and-metals/strengthening-of-metals.md). Formed parts are often finished by [machining](machining.md), where the same plastic flow is concentrated in a very thin zone.

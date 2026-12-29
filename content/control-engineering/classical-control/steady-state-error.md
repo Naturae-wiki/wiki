@@ -2,7 +2,7 @@
 id: control-engineering/classical-control/steady-state-error
 title: "Steady-state error and system type"
 summary: "How many integrators a loop needs to follow a step, ramp or parabola without error, and what limits disturbance rejection."
-prerequisites: [control-engineering/classical-control/feedback-control-systems]
+prerequisites: [control-engineering/classical-control/feedback-control-systems, control-engineering/classical-control/block-diagrams]
 tags: [control, steady-state, system-type, integral-action, disturbance-rejection]
 aliases: [errore a regime, tipo di sistema, precisione statica]
 status: ai-draft
@@ -20,7 +20,7 @@ An oven under proportional control settles a little below the temperature that w
 
 ## The error and its final value
 
-Take the standard loop of [feedback control](feedback-control-systems.md) with unity feedback. The controller $C(s)$ acts on the error $e = r - y$, where $r$ is the reference and $y$ the output, both in the same unit. The plant is $G(s)$, and a disturbance $d$ adds to the plant input. By the rules of *block diagrams*, $Y = G\,(CE + D)$ and $E = R - Y$. Eliminating $Y$ gives $E(1 + CG) = R - GD$, so with the open loop $L = CG$
+Take the standard loop of [feedback control](feedback-control-systems.md) with unity feedback. The controller $C(s)$ acts on the error $e = r - y$, where $r$ is the reference and $y$ the output, both in the same unit. The plant is $G(s)$, and a disturbance $d$ adds to the plant input. By the rules of [block diagrams](block-diagrams.md), $Y = G\,(CE + D)$ and $E = R - Y$. Eliminating $Y$ gives $E(1 + CG) = R - GD$, so with the open loop $L = CG$
 
 $$
 E(s) = \frac{1}{1+L(s)}\,R(s) - \frac{G(s)}{1+L(s)}\,D(s) .

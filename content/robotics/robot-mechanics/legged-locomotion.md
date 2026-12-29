@@ -2,7 +2,7 @@
 id: robotics/robot-mechanics/legged-locomotion
 title: "Legged locomotion"
 summary: "Static and dynamic balance, the zero moment point, and the inverted pendulum model of walking."
-prerequisites: [mechanics/angular-momentum/static-equilibrium]
+prerequisites: [mechanics/angular-momentum/static-equilibrium, robotics/robot-mechanics/manipulator-dynamics]
 tags: [robotics, walking, balance, zero-moment-point]
 aliases: ["locomozione su gambe", "punto di momento nullo", "modello a pendolo inverso del cammino"]
 status: ai-draft
@@ -107,4 +107,4 @@ The body is fastest when the support changes and slowest above the foot. To find
 
 The model leaves out the mass of the legs, the turning of the trunk and changes of height. Swinging the arms or bending the trunk changes the angular momentum and gives some extra control. Running has phases without contact, where no ZMP exists, and uneven ground or hands on a wall need the full set of contact forces.
 
-The real joint torques come from the *dynamics of robot arms*, applied to a body whose base is not bolted down, and they are commanded with the methods of [motion and force control](robot-motion-and-force-control.md). Steps are often planned by [model predictive control](../../control-engineering/state-space-control/model-predictive-control.md) with this pendulum as the model. The state $(x, \dot x)$ is estimated from [encoders and inertial sensors](../perception-and-navigation/encoders-and-inertial-sensors.md). *Wheeled robots* avoid most of these problems, but need smoother ground.
+The real joint torques come from the *dynamics of robot arms*, applied to a body whose base is not bolted down, and they are commanded with the methods of [motion and force control](robot-motion-and-force-control.md). Steps are often planned by [model predictive control](../../control-engineering/state-space-control/model-predictive-control.md) with this pendulum as the model. The state $(x, \dot x)$ is estimated from [encoders and inertial sensors](../perception-and-navigation/encoders-and-inertial-sensors.md). [Wheeled robots](wheeled-mobile-robots.md) avoid most of these problems, but need smoother ground.

@@ -2,7 +2,7 @@
 id: materials-engineering/mechanical-behaviour/nondestructive-testing
 title: "Non-destructive testing"
 summary: "Finding cracks with ultrasound, X-rays, eddy currents, dyes and magnetic particles, and the probability of detection."
-prerequisites: [acoustics/acoustics/ultrasound]
+prerequisites: [acoustics/acoustics/ultrasound, materials-engineering/mechanical-behaviour/fatigue-of-materials]
 tags: [nondestructive-testing, inspection, cracks, probability-of-detection]
 aliases: ["controlli non distruttivi", "prove non distruttive", "probabilità di rilevamento"]
 status: ai-draft
@@ -64,7 +64,7 @@ These parameters are estimated from trials on parts with known cracks, so they a
 
 ## Worked example: when to inspect
 
-Take the cracked plate of the page on *fatigue*. The edge crack starts at $1.0\unit{mm}$, grows by the Paris law with $m = 3$, and causes fracture at $21.6\unit{mm}$ after $36\,700$ cycles. With $B = 1.352\times10^{-3}\unit{m^{-1/2}}$ per cycle from that page, the length after $N$ cycles is
+Take the cracked plate of the page on [fatigue](fatigue-of-materials.md). The edge crack starts at $1.0\unit{mm}$, grows by the Paris law with $m = 3$, and causes fracture at $21.6\unit{mm}$ after $36\,700$ cycles. With $B = 1.352\times10^{-3}\unit{m^{-1/2}}$ per cycle from that page, the length after $N$ cycles is
 
 $$
 a(N) = \left(a_0^{-1/2} - \tfrac12BN\right)^{-2} .
@@ -93,4 +93,4 @@ A simpler method uses the time available between a crack that is reliably found 
 - **Repeated misses may be linked.** If a crack is hidden by its orientation or by dirt, a second identical inspection may miss it again. The product above is then too optimistic. A different method helps more than a repetition.
 - **A single method for everything.** Penetrant and magnetic particles serve the surface, ultrasound and radiography the volume. Radiography is good for pores and ultrasound for flat cracks facing the beam.
 
-NDT supplies the initial crack size for [fracture mechanics](../../continuum-mechanics/stress-and-constitutive-laws/fracture-mechanics.md), and it is a regular part of quality control in [welding](../../mechanical-engineering/manufacturing-and-reliability/welding.md) and *casting*.
+NDT supplies the initial crack size for [fracture mechanics](../../continuum-mechanics/stress-and-constitutive-laws/fracture-mechanics.md), and it is a regular part of quality control in [welding](../../mechanical-engineering/manufacturing-and-reliability/welding.md) and [casting](../../mechanical-engineering/manufacturing-and-reliability/metal-casting.md).

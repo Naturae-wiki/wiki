@@ -2,7 +2,7 @@
 id: signals-and-systems/communications/bit-error-rate
 title: "Bit error rate"
 summary: "The probability of deciding a wrong bit in Gaussian noise as a function of the energy per bit, for the common modulations."
-prerequisites: [signals-and-systems/digital-signal-processing/matched-filter, probability-and-statistics/probability/gaussian-distribution]
+prerequisites: [signals-and-systems/digital-signal-processing/matched-filter, probability-and-statistics/probability/gaussian-distribution, signals-and-systems/communications/digital-modulation]
 tags: [communications, noise, detection, error-probability]
 aliases: ["tasso di errore sul bit", "probabilità di errore sul bit"]
 references:
@@ -75,7 +75,7 @@ $$
 
 This costs $3.0\unit{dB}$ more than BPSK for the same error probability.
 
-**Square QAM.** For $M$ points and mean symbol energy $E_s = E_b\log_2M$, the page on *digital modulation* finds $d = \sqrt{6E_s/(M-1)}$. A point has neighbours to the left, right, above and below, unless it is on the edge. Each row of $\sqrt M$ points has $\sqrt M-1$ adjacent pairs, so a point has on average $2(1-1/\sqrt M)$ neighbours per axis and $4(1-1/\sqrt M)$ in all. With Gray labels a step to a neighbour costs one bit out of $\log_2M$. Neglecting larger jumps,
+**Square QAM.** For $M$ points and mean symbol energy $E_s = E_b\log_2M$, the page on [digital modulation](digital-modulation.md) finds $d = \sqrt{6E_s/(M-1)}$. A point has neighbours to the left, right, above and below, unless it is on the edge. Each row of $\sqrt M$ points has $\sqrt M-1$ adjacent pairs, so a point has on average $2(1-1/\sqrt M)$ neighbours per axis and $4(1-1/\sqrt M)$ in all. With Gray labels a step to a neighbour costs one bit out of $\log_2M$. Neglecting larger jumps,
 
 $$
 P_b \approx \frac{4}{\log_2M}\left(1-\frac{1}{\sqrt M}\right)Q\left(\sqrt{\frac{3\log_2M}{M-1}\,\frac{E_b}{N_0}}\right) .

@@ -2,7 +2,7 @@
 id: aerospace-engineering/flight-mechanics/aircraft-stability
 title: Stability and control of aircraft
 summary: Centre of gravity, neutral point and static margin, control surfaces, and the natural modes of flight.
-prerequisites: [mechanics/rigid-body/eulers-equations]
+prerequisites: [mechanics/rigid-body/eulers-equations, aerospace-engineering/flight-mechanics/steady-level-flight]
 tags: [stability, static-margin, control-surfaces, phugoid, flight-mechanics]
 aliases: [stabilità e controllo del velivolo, margine statico, punto neutro]
 status: ai-draft
@@ -20,7 +20,7 @@ A dart flies point first because its weight is in front and its feathers are beh
 
 ## Balance of pitching moments
 
-*Steady flight* requires zero total force and also zero total moment about the centre of gravity. Let $M$ be the pitching moment about it, in $\mathrm{N\,m}$, positive when it raises the nose. With wing area $S$, mean chord $\bar c$ and dynamic pressure $q = \tfrac12\rho V^2$, its coefficient is $C_m = M/(qS\bar c)$.
+[Steady flight](steady-level-flight.md) requires zero total force and also zero total moment about the centre of gravity. Let $M$ be the pitching moment about it, in $\mathrm{N\,m}$, positive when it raises the nose. With wing area $S$, mean chord $\bar c$ and dynamic pressure $q = \tfrac12\rho V^2$, its coefficient is $C_m = M/(qS\bar c)$.
 
 Measure positions rearwards from the leading edge of the mean chord, in units of $\bar c$: the centre of gravity at $h$, the aerodynamic centre of the wing at $h_\text{ac}$, close to $0.25$ at low speed. About the aerodynamic centre the wing's moment coefficient $C_{m,\text{ac}}$ does not depend on the angle of attack (see [airfoils](../aerodynamics/airfoils.md)). The tail has area $S_t$ and its lift acts a distance $l$ behind the wing's aerodynamic centre. Its lift coefficient $C_{L,t}$ is referred to $S_t$, and we take the same $q$ at the tail as at the wing.
 

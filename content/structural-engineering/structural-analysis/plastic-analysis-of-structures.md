@@ -2,7 +2,7 @@
 id: structural-engineering/structural-analysis/plastic-analysis-of-structures
 title: "Plastic analysis of structures"
 summary: "Plastic hinges, the shape factor and collapse mechanisms, and why a ductile structure carries more than first yield suggests."
-prerequisites: [structural-engineering/structural-analysis/statically-indeterminate-structures]
+prerequisites: [structural-engineering/structural-analysis/statically-indeterminate-structures, structural-engineering/strength-of-materials/stresses-in-beams, structural-engineering/strength-of-materials/yield-criteria]
 tags: [plastic-hinge, collapse, beams, limit-analysis]
 aliases: [calcolo a rottura, analisi limite delle strutture, cerniera plastica]
 references:
@@ -20,9 +20,9 @@ Bend a paper clip and it does not snap at the first permanent kink. It goes on r
 
 ## From first yield to the plastic hinge
 
-Idealise ductile steel as **elastic, perfectly plastic**: the stress grows in proportion to the strain up to the yield stress $\sigma_Y$, in $\mathrm{MPa}$, then stays at $\pm\sigma_Y$ while the strain increases. In a bent beam the stress is almost uniaxial, so each *yield criterion* reduces to $|\sigma| = \sigma_Y$. Plane sections still remain plane.
+Idealise ductile steel as **elastic, perfectly plastic**: the stress grows in proportion to the strain up to the yield stress $\sigma_Y$, in $\mathrm{MPa}$, then stays at $\pm\sigma_Y$ while the strain increases. In a bent beam the stress is almost uniaxial, so each [yield criterion](../strength-of-materials/yield-criteria.md) reduces to $|\sigma| = \sigma_Y$. Plane sections still remain plane.
 
-By the formula for *stresses in beams*, the extreme fibre yields at the **yield moment**
+By the formula for [stresses in beams](../strength-of-materials/stresses-in-beams.md), the extreme fibre yields at the **yield moment**
 
 $$
 M_Y = \sigma_Y S ,

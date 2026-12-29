@@ -110,4 +110,4 @@ The same formula explains why $T_g$ depends on the rate. Close to $T_g$ the slop
 - **Superposing data blindly.** If crystals melt or grow between the test temperatures, one shift factor is not enough.
 - **Forgetting the environment.** Absorbed water plasticises nylon, and some solvents cause cracking under stress.
 
-Glassy polymers serve as the matrix of *fibre composites*, which lose compressive strength when the matrix softens. The size and elasticity of a single coil are derived in [polymers](../../condensed-matter-physics/soft-matter/polymers.md). $T_g$ and $T_m$ are commonly measured by [thermal analysis](../../analytical-chemistry/electroanalytical-and-thermal-methods/thermal-analysis.md).
+Glassy polymers serve as the matrix of [fibre composites](fibre-composites.md), which lose compressive strength when the matrix softens. The size and elasticity of a single coil are derived in [polymers](../../condensed-matter-physics/soft-matter/polymers.md). $T_g$ and $T_m$ are commonly measured by [thermal analysis](../../analytical-chemistry/electroanalytical-and-thermal-methods/thermal-analysis.md).

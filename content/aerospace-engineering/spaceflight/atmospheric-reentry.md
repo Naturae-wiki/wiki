@@ -129,4 +129,4 @@ These are combined in an **effective heat of ablation** $q^*$, in $\mathrm{J/kg}
 
 **Dimensions.** $v_E^2/H$ is in $\mathrm{(m/s)^2/m} = \mathrm{m/s^2}$. **Limit.** For $\gamma \to 0$ the formula gives $a_\text{max} \to 0$, which only shows that the straight path is no longer a valid assumption.
 
-Re-entry begins with a braking burn, one of the [orbital manoeuvres](orbital-manoeuvres.md), which lowers the perigee into the atmosphere and fixes $v_E$ and $\gamma$. The shield must face the flow, a task for [attitude control](spacecraft-attitude-control.md). The heat that soaks inwards is a case of *transient conduction*.
+Re-entry begins with a braking burn, one of the [orbital manoeuvres](orbital-manoeuvres.md), which lowers the perigee into the atmosphere and fixes $v_E$ and $\gamma$. The shield must face the flow, a task for [attitude control](spacecraft-attitude-control.md). The heat that soaks inwards is a case of [transient conduction](../../energy-engineering/engineering-heat-transfer/transient-heat-conduction.md).

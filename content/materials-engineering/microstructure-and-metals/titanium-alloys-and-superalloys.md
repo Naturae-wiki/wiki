@@ -41,7 +41,7 @@ Pure titanium changes its [crystal structure](../../condensed-matter-physics/cry
 
 This gives three groups of alloys. **Alpha and near-alpha** alloys resist creep best, partly because atoms diffuse much more slowly in the close-packed structure than in the more open $\beta$. **Beta** alloys can be shaped more easily and hardened by precipitating fine $\alpha$ in them, by the same route as in [precipitation hardening](precipitation-hardening.md). **Alpha-beta** alloys lie in between. The best known is Ti-6Al-4V, with $6\%$ aluminium and $4\%$ vanadium by mass.
 
-In an alpha-beta alloy the heat treatment sets the shape of the phases. Slow cooling from the $\beta$ region gives long plates of $\alpha$ separated by thin layers of $\beta$. Working and heating in the two-phase region gives rounded $\alpha$ grains instead. Plates tend to slow down creep and long cracks, and fine rounded grains tend to give better ductility and resistance to the start of *fatigue* cracks.
+In an alpha-beta alloy the heat treatment sets the shape of the phases. Slow cooling from the $\beta$ region gives long plates of $\alpha$ separated by thin layers of $\beta$. Working and heating in the two-phase region gives rounded $\alpha$ grains instead. Plates tend to slow down creep and long cracks, and fine rounded grains tend to give better ductility and resistance to the start of [fatigue](../mechanical-behaviour/fatigue-of-materials.md) cracks.
 
 Titanium melts at $1941\unit{K}$, above nickel at $1728\unit{K}$, yet its conventional alloys are limited to about $600\unit{°C}$, or less. That is only $873/1941 = 0.45$ of the melting temperature. Above it they creep too fast, and they absorb oxygen, which makes the surface brittle.
 
@@ -59,7 +59,7 @@ $$
 
 A second identical dislocation following the first restores the order, so in $\gamma'$ dislocations travel in pairs.
 
-**The channels are narrow.** Below that stress the dislocation must squeeze through the matrix. To pass between two cubes a distance $h$ apart it must bend to a semicircle of diameter $h$, which by the argument of *strengthening* needs
+**The channels are narrow.** Below that stress the dislocation must squeeze through the matrix. To pass between two cubes a distance $h$ apart it must bend to a semicircle of diameter $h$, which by the argument of [strengthening](strengthening-of-metals.md) needs
 
 $$
 \tau \approx \frac{Gb}{h} .

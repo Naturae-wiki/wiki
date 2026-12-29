@@ -133,4 +133,4 @@ If the channel distorts the pulse, an adjustable filter called an *equaliser* ca
 
 ## Connections
 
-*Digital modulation* places these pulses on two carriers. The residual opening of the eye enters the [bit error rate](bit-error-rate.md). [Orthogonal frequency-division multiplexing](orthogonal-frequency-division-multiplexing.md) follows another route: it makes the symbols so long that the tails of the channel become a small fraction of them.
+[Digital modulation](digital-modulation.md) places these pulses on two carriers. The residual opening of the eye enters the [bit error rate](bit-error-rate.md). [Orthogonal frequency-division multiplexing](orthogonal-frequency-division-multiplexing.md) follows another route: it makes the symbols so long that the tails of the channel become a small fraction of them.

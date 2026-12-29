@@ -2,7 +2,7 @@
 id: electrical-engineering/analog-electronics/amplifier-frequency-response
 title: "Frequency response of amplifiers"
 summary: "Coupling and parasitic capacitances, the Miller effect, bandwidth, and the constant gain-bandwidth product of a one-pole amplifier."
-prerequisites: [signals-and-systems/linear-systems/bode-plots]
+prerequisites: [signals-and-systems/linear-systems/bode-plots, electrical-engineering/analog-electronics/single-stage-amplifiers]
 tags: [frequency-response, miller-effect, bandwidth, amplifier, analog-electronics]
 aliases: ["risposta in frequenza degli amplificatori", "effetto Miller", "prodotto guadagno-banda"]
 status: ai-draft
@@ -16,7 +16,7 @@ references:
     note: "Checked in words: input-output capacitance multiplied through the gain of an inverting stage, low-pass with the source resistance, cascode or follower as remedy, validity below the roll-off."
 ---
 
-The gain of a *single-stage amplifier* is usually calculated as if capacitors were either perfect connections or absent. This works over a middle range of frequencies, the **midband**. At low frequency the capacitors that couple the signal in and out no longer pass it easily, and the gain falls. At high frequency tiny capacitances inside the transistor, a few picofarads, begin to short the signal away, and the gain falls again. The amplifier has a window between a lower and an upper limit. The surprise is how low the upper limit can be: the amplifier's own gain makes one of its smallest capacitances look a hundred times larger. This is the **Miller effect**.
+The gain of a [single-stage amplifier](single-stage-amplifiers.md) is usually calculated as if capacitors were either perfect connections or absent. This works over a middle range of frequencies, the **midband**. At low frequency the capacitors that couple the signal in and out no longer pass it easily, and the gain falls. At high frequency tiny capacitances inside the transistor, a few picofarads, begin to short the signal away, and the gain falls again. The amplifier has a window between a lower and an upper limit. The surprise is how low the upper limit can be: the amplifier's own gain makes one of its smallest capacitances look a hundred times larger. This is the **Miller effect**.
 
 ## Bandwidth and corner frequencies
 
@@ -32,7 +32,7 @@ where $R$ is the Thévenin resistance at the capacitor's terminals. If the capac
 
 ## The low-frequency end
 
-Three external capacitors act in the common-emitter stage: the input coupling, the output coupling and the emitter bypass. Take the stage of the *single-stage page*, with source resistance $R_s = 1.0\unit{k\Omega}$, $R_\text{in} = 1.62\unit{k\Omega}$, output resistance $4.44\unit{k\Omega}$ and load $R_L = 10\unit{k\Omega}$, and assume the capacitor values below. Consider each capacitor with the other two as short circuits.
+Three external capacitors act in the common-emitter stage: the input coupling, the output coupling and the emitter bypass. Take the stage of the [single-stage page](single-stage-amplifiers.md), with source resistance $R_s = 1.0\unit{k\Omega}$, $R_\text{in} = 1.62\unit{k\Omega}$, output resistance $4.44\unit{k\Omega}$ and load $R_L = 10\unit{k\Omega}$, and assume the capacitor values below. Consider each capacitor with the other two as short circuits.
 
 - **Input coupling, $10\unit{\mu F}$.** It sees $R_s + R_\text{in} = 2.62\unit{k\Omega}$: $f = 6.1\unit{Hz}$.
 - **Output coupling, $10\unit{\mu F}$.** It sees $4.44 + 10 = 14.4\unit{k\Omega}$: $f = 1.1\unit{Hz}$.

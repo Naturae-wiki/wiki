@@ -39,7 +39,7 @@ If the store also leaks at a rate proportional to its content, with time constan
 
 **Raised water.** A volume $V$ of water of density $\rho$, lifted through a height $H$, gains the potential energy $E = \rho gHV$. Its energy density is therefore $\rho gH$: for each $100\unit{m}$ of height, $1000\cdot9.81\cdot100 = 9.81\times10^5\unit{J/m^3}$, only $0.27\unit{kW\,h}$ per cubic metre. Pumped hydro works because a valley can hold millions of cubic metres, not because water is a dense store.
 
-**A spinning rim.** All the mass $m$ of a thin rim moves at the speed $v$, so $E = \tfrac12mv^2$. The page on *flywheels* shows that the rim is under a tension $\sigma = \rho v^2$. Eliminating $v$,
+**A spinning rim.** All the mass $m$ of a thin rim moves at the speed $v$, so $E = \tfrac12mv^2$. The page on [flywheels](../../mechanical-engineering/mechanisms-and-vibrations/flywheels.md) shows that the rim is under a tension $\sigma = \rho v^2$. Eliminating $v$,
 
 $$
 \frac Em = \frac{\sigma}{2\rho}, \qquad \frac EV = \frac\sigma2 .

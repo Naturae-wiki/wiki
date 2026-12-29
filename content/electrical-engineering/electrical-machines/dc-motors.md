@@ -109,4 +109,4 @@ For a precise speed under a changing load, the voltage is adjusted by [feedback]
 
 The model takes $K$ and $R$ as constant. A copper winding $80\unit{K}$ hotter has about $30\%$ more resistance, magnets weaken somewhat with heat, and the brushes add a small voltage drop. In a **series motor** the field winding carries the armature current, so $K$ itself depends on $I$ and the speed-torque curve is no longer a line; unloaded, such a motor can reach a dangerous speed.
 
-Brushes wear and spark. [Brushless motors](brushless-and-stepper-motors.md) replace the commutator with electronic switches and keep nearly the same linear characteristic, while *induction motors* avoid both by inducing the rotor current.
+Brushes wear and spark. [Brushless motors](brushless-and-stepper-motors.md) replace the commutator with electronic switches and keep nearly the same linear characteristic, while [induction motors](induction-motors.md) avoid both by inducing the rotor current.

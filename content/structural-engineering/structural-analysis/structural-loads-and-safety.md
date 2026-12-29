@@ -116,4 +116,4 @@ The mean resistance is $1.72$ times the mean load, but this ratio alone does not
 - **Checking members alone.** A structure should also be robust: ductile, tied together, and able to carry its load by another path if one part is lost.
 - **Taking factors from memory.** Those above are examples. A real design follows the code in force and is the responsibility of a qualified engineer.
 
-The same reasoning supports [wind](wind-effects-on-structures.md) and [reinforced concrete](reinforced-concrete-beams.md) design, and in machines it becomes *reliability engineering*.
+The same reasoning supports [wind](wind-effects-on-structures.md) and [reinforced concrete](reinforced-concrete-beams.md) design, and in machines it becomes [reliability engineering](../../mechanical-engineering/manufacturing-and-reliability/reliability-engineering.md).

@@ -130,7 +130,7 @@ Now suppose that the hot water must leave at $40\,^\circ\mathrm{C}$. This requir
 
 - **Dimensions.** $UA$ and $C_\text{min}$ are both in $\mathrm{W/K}$, so $\mathrm{NTU}$ is a pure number.
 - **Small exchanger.** For $\mathrm{NTU} \to 0$ both formulas give $\varepsilon \approx \mathrm{NTU}$, so $q \approx UA\,(T_{h,i} - T_{c,i})$: the streams hardly change temperature, and the arrangement is irrelevant.
-- **Phase change.** A pure fluid that *boils or condenses* at constant pressure keeps its temperature, as if its capacity rate were infinite. Then $C_r = 0$ and $\varepsilon = 1 - e^{-\mathrm{NTU}}$ in every arrangement.
+- **Phase change.** A pure fluid that [boils or condenses](boiling-and-condensation.md) at constant pressure keeps its temperature, as if its capacity rate were infinite. Then $C_r = 0$ and $\varepsilon = 1 - e^{-\mathrm{NTU}}$ in every arrangement.
 - **The arithmetic mean.** Averaging the end differences overestimates the heat rate whenever they are unequal. In the parallel-flow case it gives $32.9\unit{K}$ instead of $23.2\unit{K}$.
 - **Wrong pairs.** $\Delta T_1$ and $\Delta T_2$ belong to the two ends of the device. In counter flow the hot inlet is paired with the cold *outlet*.
 - **Effectiveness is not energy efficiency.** An exchanger with $\varepsilon = 0.655$ does not waste the other $34.5\%$. That heat stays in the hot stream.

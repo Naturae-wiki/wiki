@@ -2,7 +2,7 @@
 id: aerospace-engineering/flight-mechanics/aircraft-structures-and-flutter
 title: "Aircraft structures and flutter"
 summary: "Load factors and the flight envelope, spars, ribs and stressed skins, and the coupling of bending and twist that causes flutter."
-prerequisites: [structural-engineering/strength-of-materials/torsion-of-shafts, mechanics/oscillations/coupled-oscillators]
+prerequisites: [structural-engineering/strength-of-materials/torsion-of-shafts, mechanics/oscillations/coupled-oscillators, aerospace-engineering/flight-mechanics/steady-level-flight, structural-engineering/strength-of-materials/stresses-in-beams]
 tags: [aircraft-structures, load-factor, flutter, aeroelasticity]
 aliases: [strutture aeronautiche, fattore di carico, sbattimento alare]
 status: ai-draft
@@ -19,7 +19,7 @@ A wing must be **strong** enough to carry several times the weight of the aircra
 
 ## Load factor and flight envelope
 
-The **load factor** is the ratio of lift to weight, $n = L/W$, a pure number. In *steady level flight* $n = 1$. In a level turn banked at angle $\phi$ the vertical part of the lift holds the weight, $L\cos\phi = W$, so $n = 1/\cos\phi$: a bank of $60^\circ$ gives $n = 2$.
+The **load factor** is the ratio of lift to weight, $n = L/W$, a pure number. In [steady level flight](steady-level-flight.md) $n = 1$. In a level turn banked at angle $\phi$ the vertical part of the lift holds the weight, $L\cos\phi = W$, so $n = 1/\cos\phi$: a bank of $60^\circ$ gives $n = 2$.
 
 At speed $V$, in air of density $\rho$, a wing of area $S$ gives at most $L = \tfrac12\rho V^2SC_{L,\text{max}}$. This equals $W$ at the stall speed $V_s$, so
 
@@ -43,7 +43,7 @@ The load grows with speed and falls with **wing loading** $W/S$, in $\mathrm{N/m
 
 A wing is a cantilever beam fixed at the fuselage. Three groups of parts share the work.
 
-- **Spars** run along the span. Their top and bottom flanges, the caps, carry the bending as a pair of forces: with upward lift the top is compressed and the bottom stretched. If the caps are a height $h$ apart and take the whole moment $M$, each force is $M/h$, as in the *bending of beams*. The thin web between them carries the shear.
+- **Spars** run along the span. Their top and bottom flanges, the caps, carry the bending as a pair of forces: with upward lift the top is compressed and the bottom stretched. If the caps are a height $h$ apart and take the whole moment $M$, each force is $M/h$, as in the [bending of beams](../../structural-engineering/strength-of-materials/stresses-in-beams.md). The thin web between them carries the shear.
 - **The stressed skin** closes the section into a tube, which resists torsion.
 - **Ribs and stringers** hold the aerofoil shape. They also divide the skin into small panels, so that the compressed side does not [buckle](../../structural-engineering/strength-of-materials/column-buckling.md) too early.
 
@@ -123,4 +123,4 @@ Moving mass forward, so that $x$ falls to $0.02\unit{m}$, raises the flutter spe
 - **"Below $V_A$ any control movement is safe."** The argument covers one pull. Repeated or combined movements can still overload parts such as the tail.
 - **Limits of the model.** Real lift lags behind the motion and also depends on $\dot w$, which adds damping or sometimes removes it. The model gives the mechanism, not a design speed. Near the speed of sound, moving shocks change the result ([transonic flight](../aerodynamics/transonic-flight.md)). Engineers combine calculation with ground vibration tests and careful flight tests.
 
-Repeated gust loads far below the limit also matter, through *fatigue*. Fibre directions in [composite laminates](../../materials-engineering/ceramics-polymers-composites/composite-laminates.md) can be chosen to add torsional stiffness, and bridges can suffer a related instability, treated in [wind effects on structures](../../structural-engineering/structural-analysis/wind-effects-on-structures.md).
+Repeated gust loads far below the limit also matter, through [fatigue](../../materials-engineering/mechanical-behaviour/fatigue-of-materials.md). Fibre directions in [composite laminates](../../materials-engineering/ceramics-polymers-composites/composite-laminates.md) can be chosen to add torsional stiffness, and bridges can suffer a related instability, treated in [wind effects on structures](../../structural-engineering/structural-analysis/wind-effects-on-structures.md).

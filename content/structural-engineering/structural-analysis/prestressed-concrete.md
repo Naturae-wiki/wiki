@@ -28,7 +28,7 @@ This is a different idea from ordinary [reinforced concrete](reinforced-concrete
 
 ## Stresses in a prestressed section
 
-Consider a section of area $A$ (in $\mathrm{m^2}$), symmetric about mid-height, with elastic section modulus $S$ (in $\mathrm{m^3}$). The tendon pulls with force $P$ (in $\mathrm{N}$) at a distance $e$ below the centroid, the **eccentricity**. While the concrete is uncracked it is nearly elastic, and the formulas for *stresses in beams* apply. Tension is positive.
+Consider a section of area $A$ (in $\mathrm{m^2}$), symmetric about mid-height, with elastic section modulus $S$ (in $\mathrm{m^3}$). The tendon pulls with force $P$ (in $\mathrm{N}$) at a distance $e$ below the centroid, the **eccentricity**. While the concrete is uncracked it is nearly elastic, and the formulas for [stresses in beams](../strength-of-materials/stresses-in-beams.md) apply. Tension is positive.
 
 The tendon pushes on the concrete with a force $P$ at depth $e$. Move this force to the centroid: it becomes an axial compression $P$ plus a moment $Pe$ that bends the beam *upwards*, opposite to a sagging moment $M$ from the loads. Adding the three contributions at the top and bottom faces,
 

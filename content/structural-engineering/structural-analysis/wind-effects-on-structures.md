@@ -76,7 +76,7 @@ $$
 U_\text{crit} = \frac{f_1D}{\mathrm{St}} .
 $$
 
-A steel chimney with $D = 3\unit{m}$ and $f_1 = 0.5\unit{Hz}$ has $U_\text{crit} = 7.5\unit{m/s}$. That is a moderate wind, so the danger is fatigue from very many cycles rather than one great storm. Near this speed the moving body can capture the shedding (**lock-in**), which widens the range. The amplitude is limited, since shedding becomes disorganised when the motion reaches a sizeable fraction of $D$. Helical fins on the upper part spoil the rhythm, and a *tuned mass damper* absorbs the motion.
+A steel chimney with $D = 3\unit{m}$ and $f_1 = 0.5\unit{Hz}$ has $U_\text{crit} = 7.5\unit{m/s}$. That is a moderate wind, so the danger is fatigue from very many cycles rather than one great storm. Near this speed the moving body can capture the shedding (**lock-in**), which widens the range. The amplitude is limited, since shedding becomes disorganised when the motion reaches a sizeable fraction of $D$. Helical fins on the upper part spoil the rhythm, and a [tuned mass damper](../../mechanical-engineering/mechanisms-and-vibrations/tuned-mass-damper.md) absorbs the motion.
 
 ## Tacoma Narrows: motion that feeds itself
 

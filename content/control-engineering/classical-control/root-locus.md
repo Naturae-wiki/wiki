@@ -2,7 +2,7 @@
 id: control-engineering/classical-control/root-locus
 title: "Root locus"
 summary: "The paths of the closed-loop poles as the gain grows, with the rules to sketch them and read off a suitable gain."
-prerequisites: [control-engineering/classical-control/transient-response, control-engineering/classical-control/routh-hurwitz-criterion]
+prerequisites: [control-engineering/classical-control/transient-response, control-engineering/classical-control/routh-hurwitz-criterion, control-engineering/classical-control/block-diagrams]
 tags: [control, root-locus, poles, gain-selection]
 aliases: ["luogo delle radici", "metodo di Evans"]
 status: ai-draft
@@ -20,7 +20,7 @@ Turn up the gain of a position controller and the motor first moves faster, then
 
 ## Definition
 
-Take a loop with negative feedback, as in *block diagrams*, and write its loop transfer function as
+Take a loop with negative feedback, as in [block diagrams](block-diagrams.md), and write its loop transfer function as
 
 $$
 L(s) = K\,\frac{N(s)}{D(s)}, \qquad N(s) = \prod_{i=1}^{m}(s - z_i), \quad D(s) = \prod_{k=1}^{n}(s - p_k), \qquad m < n .
@@ -110,4 +110,4 @@ Add a zero at $-3$, as a proportional-derivative controller does. Now $n - m = 2
 - **Cancelling an unstable pole.** A controller zero placed on a right half-plane pole removes a branch from the drawing, not the unstable mode from the machine.
 - **Sign of the feedback.** For positive feedback, or $K < 0$, the angle condition becomes a multiple of $360^\circ$ and the locus is different.
 
-The method needs a rational model and follows one parameter at a time. It is not limited to gains: any parameter that enters the characteristic equation linearly can play the role of $K$ after rearranging it into $D + KN = 0$. A pure delay adds infinitely many branches, and frequency methods are more convenient there. The [Nyquist criterion](nyquist-stability-criterion.md) and *gain and phase margins* answer the same stability question from the frequency response. With full state feedback, *pole placement* chooses the poles directly, without being tied to the branches of one gain.
+The method needs a rational model and follows one parameter at a time. It is not limited to gains: any parameter that enters the characteristic equation linearly can play the role of $K$ after rearranging it into $D + KN = 0$. A pure delay adds infinitely many branches, and frequency methods are more convenient there. The [Nyquist criterion](nyquist-stability-criterion.md) and [gain and phase margins](gain-and-phase-margins.md) answer the same stability question from the frequency response. With full state feedback, [pole placement](../state-space-control/pole-placement.md) chooses the poles directly, without being tied to the branches of one gain.

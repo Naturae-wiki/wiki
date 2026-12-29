@@ -2,7 +2,7 @@
 id: control-engineering/state-space-control/linear-quadratic-regulator
 title: "Linear-quadratic regulator"
 summary: "The state feedback that minimises a quadratic cost of error and effort, from the Riccati equation."
-prerequisites: [analysis/variational-and-asymptotic-methods/lagrange-multipliers]
+prerequisites: [analysis/variational-and-asymptotic-methods/lagrange-multipliers, control-engineering/state-space-control/pole-placement]
 tags: [optimal-control, state-feedback, riccati-equation, lqr]
 aliases: [regolatore lineare quadratico, controllo ottimo LQ]
 status: ai-draft
@@ -16,7 +16,7 @@ references:
     note: "Checked: cost with state and control weights, algebraic Riccati equation for infinite horizon, differential one solved backward for finite horizon, simulation tuning, links to Kalman filter and MPC."
 ---
 
-A cart has stopped one metre away from where it should be. A strong push brings it back quickly but asks a lot of the motor; a gentle push is cheap but slow. *Pole placement* lets us choose how fast the return is, but it does not say which speed is worth its price. The **linear-quadratic regulator** (LQR) starts from the price. We say how much we dislike error and how much we dislike effort, and the mathematics returns the feedback that makes the total as small as possible.
+A cart has stopped one metre away from where it should be. A strong push brings it back quickly but asks a lot of the motor; a gentle push is cheap but slow. [Pole placement](pole-placement.md) lets us choose how fast the return is, but it does not say which speed is worth its price. The **linear-quadratic regulator** (LQR) starts from the price. We say how much we dislike error and how much we dislike effort, and the mathematics returns the feedback that makes the total as small as possible.
 
 ## The problem and its solution
 
@@ -125,4 +125,4 @@ The figure compares other designs. Keep $k_1 = 16\unit{N/m}$ but lower the dampi
 - **The accepted values are not limits.** In the example the force starts at $16\unit{N}$, twice the $8\unit{N}$ used to choose $r$. LQR does not enforce a maximum force.
 - **Regulation, not tracking.** A constant disturbance leaves a constant error, as with a proportional and derivative controller. Adding the integral of the error as an extra state removes it, provided the enlarged system can be stabilised.
 
-LQR needs the whole state. When only some outputs are measured, the feedback acts on the estimate from a *state observer* or from a [Kalman filter](kalman-filter.md). When limits on force or position matter, [model predictive control](model-predictive-control.md) minimises a similar cost over a finite horizon with the constraints included. Over a finite horizon the gain varies with time, even for a system with constant coefficients: $P$ then follows a differential Riccati equation solved backwards from the final time.
+LQR needs the whole state. When only some outputs are measured, the feedback acts on the estimate from a [state observer](state-observers.md) or from a [Kalman filter](kalman-filter.md). When limits on force or position matter, [model predictive control](model-predictive-control.md) minimises a similar cost over a finite horizon with the constraints included. Over a finite horizon the gain varies with time, even for a system with constant coefficients: $P$ then follows a differential Riccati equation solved backwards from the final time.

@@ -104,7 +104,7 @@ Now play the samples through a zero-order hold at the same rate. The output cont
 - **Filtering after sampling.** A digital filter that removes $3\unit{kHz}$ removes the alias and any true $3\unit{kHz}$ signal together.
 - **Sampling at exactly twice the frequency of a tone.** Samples of $\sin(2\pi f t)$ at $f_s = 2f$, taken from $t = 0$, are all zero. For a pure tone the inequality must be strict.
 - **Thinking only of the wanted signal.** Noise and interference above $f_s/2$ fold too, even if the signal itself is narrow in frequency.
-- **Expecting zero aliasing.** A signal of finite duration is never strictly band-limited. In practice the folded part is made small compared with the other errors, such as *quantisation noise*.
+- **Expecting zero aliasing.** A signal of finite duration is never strictly band-limited. In practice the folded part is made small compared with the other errors, such as [quantisation noise](quantisation-noise.md).
 - **Treating aliasing as always harmful.** If a signal occupies a known narrow band at high frequency, a suitable lower rate can shift it down on purpose, without overlap. This is bandpass sampling.
 
-The repeated spectrum found here is the starting point of the [discrete Fourier transform](discrete-fourier-transform.md), which computes it at a finite set of frequencies. Digital filters such as *FIR filters* do the sharp filtering that oversampling moves out of the analogue circuit.
+The repeated spectrum found here is the starting point of the [discrete Fourier transform](discrete-fourier-transform.md), which computes it at a finite set of frequencies. Digital filters such as [FIR filters](fir-filters.md) do the sharp filtering that oversampling moves out of the analogue circuit.

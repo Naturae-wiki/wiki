@@ -2,7 +2,7 @@
 id: structural-engineering/strength-of-materials/energy-methods-for-structures
 title: "Energy methods for structures"
 summary: "Strain energy, Castigliano's theorem and the unit-load method for the deflection of beams and trusses."
-prerequisites: [mechanics/lagrangian-mechanics/virtual-work-principle]
+prerequisites: [mechanics/lagrangian-mechanics/virtual-work-principle, structural-engineering/strength-of-materials/beam-deflections]
 tags: [strength-of-materials, strain-energy, deflection, virtual-work]
 aliases: [teorema di Castigliano, metodo della forza unitaria, energia di deformazione]
 references:
@@ -25,7 +25,7 @@ $$
 U = \tfrac12 N\delta = \frac{N^2L}{2EA} .
 $$
 
-This is the **strain energy**, in joules. For bending, take a slice of beam of length $\dd x$ under a moment $M$. Its two faces turn relative to each other by $\dd\theta = \dd x/R = M\,\dd x/(EI)$, as in *beam deflections*. The moment grows in proportion to the angle, so the slice stores $\tfrac12M\,\dd\theta$. Adding slices and members gives
+This is the **strain energy**, in joules. For bending, take a slice of beam of length $\dd x$ under a moment $M$. Its two faces turn relative to each other by $\dd\theta = \dd x/R = M\,\dd x/(EI)$, as in [beam deflections](beam-deflections.md). The moment grows in proportion to the angle, so the slice stores $\tfrac12M\,\dd\theta$. Adding slices and members gives
 
 $$
 U = \sum_\text{bars}\frac{N^2L}{2EA} + \sum_\text{beams}\int\frac{M^2}{2EI}\,\dd x .

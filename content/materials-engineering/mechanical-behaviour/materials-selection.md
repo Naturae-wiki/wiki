@@ -47,7 +47,7 @@ $$
 
 This is the specific modulus found in [classes of engineering materials](classes-of-engineering-materials.md).
 
-**Beam.** Take a square section of side $b$ that may grow in both directions. Its [second moment of area](../../structural-engineering/strength-of-materials/second-moment-of-area.md) is $I=b^4/12=A^2/12$. The *bending stiffness* is $k=C_1EI/L^3$, where $C_1$ depends on the supports; it is $48$ for a beam on two simple supports loaded at the centre. Solve for the area and insert it:
+**Beam.** Take a square section of side $b$ that may grow in both directions. Its [second moment of area](../../structural-engineering/strength-of-materials/second-moment-of-area.md) is $I=b^4/12=A^2/12$. The [bending stiffness](../../structural-engineering/strength-of-materials/beam-deflections.md) is $k=C_1EI/L^3$, where $C_1$ depends on the supports; it is $48$ for a beam on two simple supports loaded at the centre. Solve for the area and insert it:
 
 $$
 A=\left(\frac{12kL^3}{C_1E}\right)^{1/2}, \qquad
@@ -86,7 +86,7 @@ $$
 b=\left(\frac{kL^3}{4E}\right)^{1/4}=\left(\frac{1.0\times10^5}{4\cdot2.1\times10^{11}}\right)^{1/4}=18.6\unit{mm}, \qquad m=7850\cdot1.0\cdot b^2=2.71\unit{kg} .
 $$
 
-The largest bending moment is $FL/4$, so the largest *stress* is $\sigma=6(FL/4)/b^3=1.5FL/b^3$. The allowable stresses below are illustrative.
+The largest bending moment is $FL/4$, so the largest [stress](../../structural-engineering/strength-of-materials/stresses-in-beams.md) is $\sigma=6(FL/4)/b^3=1.5FL/b^3$. The allowable stresses below are illustrative.
 
 | Material | $E$ (GPa) | $\rho$ ($\mathrm{Mg/m^3}$) | $E^{1/2}/\rho$ | $b$ (mm) | $m$ (kg) | $\sigma$ (MPa) | allowable (MPa) |
 |---|---|---|---|---|---|---|---|
@@ -114,7 +114,7 @@ The index is in $\mathrm{GPa^{1/2}\,m^3/Mg}$. The product of $m$ and the index i
 - **Using $E/\rho$ for everything.** It is right for tension. For bending it would rank aluminium level with steel.
 - **Forgetting the assumption about shape.** The indices compare sections of the *same* shape. Tubes and I-beams are stiffer than a solid square of equal area, by a factor $\varphi=12I/A^2$, and the beam index becomes $(\varphi E)^{1/2}/\rho$. A steel section with $\varphi=2.8$ equals the solid aluminium square. How thin a wall can be made without local buckling differs between materials.
 - **Forgetting space.** The wooden beam is twice as wide as the steel one. If the outer size is fixed, a high $E$ matters more than a low $\rho$.
-- **Trusting one index.** Fracture toughness, *fatigue*, corrosion, joining, temperature and recycling can exclude the winner. First remove the materials that fail a fixed limit, then rank the rest.
+- **Trusting one index.** Fracture toughness, [fatigue](fatigue-of-materials.md), corrosion, joining, temperature and recycling can exclude the winner. First remove the materials that fail a fixed limit, then rank the rest.
 - **Reading a chart as data.** The values are typical. Final design needs the certified properties of the actual product, from tests such as the [tensile test](tensile-test.md).
 
-The same method gives indices for springs, flywheels, columns and heat exchangers: only the function and the constraint change. The strong direction dependence of *fibre composites* needs special care, since the table assumes that all fibres lie along the beam.
+The same method gives indices for springs, flywheels, columns and heat exchangers: only the function and the constraint change. The strong direction dependence of [fibre composites](../ceramics-polymers-composites/fibre-composites.md) needs special care, since the table assumes that all fibres lie along the beam.

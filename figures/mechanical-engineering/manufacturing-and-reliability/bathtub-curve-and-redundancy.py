@@ -1,0 +1,31 @@
+import sys
+from pathlib import Path
+sys.path.insert(0, str(next(p for p in Path(__file__).resolve().parents if p.name == "figures")))
+from naturae import plt, np, INK, RED, BLUE, GREEN, OCHRE, save
+
+fig, (a, b) = plt.subplots(1, 2, figsize=(9.6, 3.7))
+t = np.concatenate([np.geomspace(0.01, 1, 25), np.linspace(1.2, 12, 35)])
+w = lambda t, k, eta: k / eta * (t / eta) ** (k - 1)
+early, const, wear = w(t, 0.5, 100), np.full_like(t, 0.05), w(t, 5, 12)
+a.plot(t, early + const + wear, color=INK, lw=2.4)
+a.plot(t, early, "--", color=RED, lw=1.4)
+a.plot(t, const, "-.", color=BLUE, lw=1.4)
+a.plot(t, wear, ":", color=OCHRE, lw=2)
+a.text(0.35, 0.255, "total", color=INK)
+a.text(1.0, 0.057, "k = 0.5", color=RED, fontsize=9)
+a.text(10.2, 0.057, "k = 1", color=BLUE, fontsize=9)
+a.text(10.0, 0.16, "k = 5", color=OCHRE, fontsize=9)
+a.set(xlabel="age (years)", ylabel="failure rate (per year)", xlim=(0, 12), ylim=(0, 0.35))
+a.set_xticks([0, 4, 8, 12]); a.set_yticks([0, 0.1, 0.2, 0.3])
+x = np.linspace(0, 2, 41); R = np.exp(-x)
+for y, ls, c in ((1 - (1 - R) ** 2, "-", BLUE), (3 * R**2 - 2 * R**3, "--", OCHRE), (R, "-", INK), (R**2, ":", RED)):
+    b.plot(x, y, ls, color=c, lw=2)
+b.text(1.2, 0.56, "1 of 2", color=BLUE, fontsize=9)
+b.text(0.05, 0.12, "2 of 2", color=RED, fontsize=9)
+b.text(1.55, 0.255, "single", color=INK, fontsize=9)
+b.text(0.86, 0.45, "2 of 3", color=OCHRE, fontsize=9)
+b.plot([np.log(2)], [0.5], "o", color=INK, ms=5)
+b.set(xlabel="λt", ylabel="reliability R", xlim=(0, 2), ylim=(0, 1.02))
+b.set_xticks([0, 1, 2]); b.set_yticks([0, 0.5, 1])
+fig.tight_layout()
+save(fig)

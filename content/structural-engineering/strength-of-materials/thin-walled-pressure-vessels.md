@@ -82,7 +82,7 @@ $$
 \tau_\text{max} = \frac{\sigma_h - 0}{2} = \frac{pr}{2t} .
 $$
 
-The *yield criteria* follow. Tresca compares $2\tau_\text{max} = \sigma_h$ with the yield strength $\sigma_y$. Von Mises uses
+The [yield criteria](yield-criteria.md) follow. Tresca compares $2\tau_\text{max} = \sigma_h$ with the yield strength $\sigma_y$. Von Mises uses
 
 $$
 \sigma_\text{vM} = \sqrt{\sigma_h^2 - \sigma_h\sigma_\ell + \sigma_\ell^2} = \frac{\sqrt3}{2}\,\sigma_h \approx 0.866\,\sigma_h ,
@@ -118,4 +118,4 @@ The exact elastic solution for a cylinder (Lamé's) has its largest hoop stress 
 - **Forgetting the out-of-plane shear.** The in-plane circle gives half the true $\tau_\text{max}$.
 - **Only reversing the sign for external pressure.** The formulas give a compressive stress correctly, but a thin wall under external pressure can collapse by buckling, as in [columns](column-buckling.md), at a far lower pressure than the one that causes yield.
 
-Openings and nozzles raise the stress locally, as explained in *stress concentrations*. Repeated filling and emptying can cause *fatigue*, and a crack may grow until [fracture mechanics](../../continuum-mechanics/stress-and-constitutive-laws/fracture-mechanics.md) decides whether the vessel leaks or breaks.
+Openings and nozzles raise the stress locally, as explained in [stress concentrations](stress-concentrations.md). Repeated filling and emptying can cause [fatigue](../../materials-engineering/mechanical-behaviour/fatigue-of-materials.md), and a crack may grow until [fracture mechanics](../../continuum-mechanics/stress-and-constitutive-laws/fracture-mechanics.md) decides whether the vessel leaks or breaks.

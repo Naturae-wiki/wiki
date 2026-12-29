@@ -136,4 +136,4 @@ From $10^\circ$ to $5^\circ$ the speeds double, as expected from a determinant p
 
 A singularity is a property of the mechanism, not of the coordinates chosen in a program. It limits instantaneous motion, to first order: a straight arm can still fold, but the hand starts inwards with zero speed. The model also ignores the bending of links and the play in the gears.
 
-The Jacobian drives the numerical methods of [inverse kinematics](inverse-kinematics.md), enters the kinetic energy in the *dynamics of robot arms*, and turns desired contact forces into motor torques in [motion and force control](robot-motion-and-force-control.md).
+The Jacobian drives the numerical methods of [inverse kinematics](inverse-kinematics.md), enters the kinetic energy in the [dynamics of robot arms](manipulator-dynamics.md), and turns desired contact forces into motor torques in [motion and force control](robot-motion-and-force-control.md).

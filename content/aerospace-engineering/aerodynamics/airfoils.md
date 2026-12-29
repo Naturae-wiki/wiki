@@ -112,4 +112,4 @@ As $\alpha$ grows, the pressure on the upper surface must rise more and more ste
 - **Stall depends on angle.** A wing can stall at high speed if $\alpha$ is too large, for example in a sharp pull-up.
 - **What potential flow misses.** It predicts zero drag for a section. Friction and the pressure drag of the boundary layer supply $c_d$, and the formula for $c_l$ fails near stall.
 
-A real wing has ends, which reduce the lift slope and add drag: see *finite wings and induced drag*. Delaying stall for take-off and landing is the subject of [high-lift devices](high-lift-devices.md), and coefficients are measured in [wind tunnels](wind-tunnels.md). Blade sections of [propellers](../flight-mechanics/propellers.md) are airfoils too.
+A real wing has ends, which reduce the lift slope and add drag: see [finite wings and induced drag](finite-wings-and-induced-drag.md). Delaying stall for take-off and landing is the subject of [high-lift devices](high-lift-devices.md), and coefficients are measured in [wind tunnels](wind-tunnels.md). Blade sections of [propellers](../flight-mechanics/propellers.md) are airfoils too.

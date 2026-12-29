@@ -86,7 +86,7 @@ $$
 t_\text{build} = \frac{V}{v\,h\,t} + \frac Ht\,t_r .
 $$
 
-A part of $30\unit{cm^3}$, $60\unit{mm}$ high, with $t_r = 10\unit{s}$, has $1500$ layers. Scanning takes $2.6\unit{h}$ and spreading $4.2\unit{h}$, in total $6.8\unit{h}$. Laid down so that it is $20\unit{mm}$ high, the same part needs $4.0\unit{h}$. Building four upright copies together takes $14.6\unit{h}$, or $3.6\unit{h}$ each, because they share the spreading time. The cost per part changes little with the number made, since there is no mould to pay for. This favours small series and complicated shapes, while large series usually favour *casting* or [forming](metal-forming.md).
+A part of $30\unit{cm^3}$, $60\unit{mm}$ high, with $t_r = 10\unit{s}$, has $1500$ layers. Scanning takes $2.6\unit{h}$ and spreading $4.2\unit{h}$, in total $6.8\unit{h}$. Laid down so that it is $20\unit{mm}$ high, the same part needs $4.0\unit{h}$. Building four upright copies together takes $14.6\unit{h}$, or $3.6\unit{h}$ each, because they share the spreading time. The cost per part changes little with the number made, since there is no mould to pay for. This favours small series and complicated shapes, while large series usually favour [casting](metal-casting.md) or [forming](metal-forming.md).
 
 ## Anisotropy and design rules
 
@@ -110,7 +110,7 @@ Some rules follow from the physics:
 
 - **"Equal energy density means equal quality."** Doubling both $P$ and $v$ leaves $E_V$ unchanged, but the melt pool changes. The number compares nearby settings and cannot replace $W$ and $D$.
 - **"Any shape is free."** Overhangs, supports, trapped powder and finishing all restrict the shape.
-- **Using handbook strengths of the wrought alloy.** Strength may be similar or higher, thanks to fast cooling and fine structure, but pores and rough surfaces can lower *fatigue* strength considerably.
+- **Using handbook strengths of the wrought alloy.** Strength may be similar or higher, thanks to fast cooling and fine structure, but pores and rough surfaces can lower [fatigue](../../materials-engineering/mechanical-behaviour/fatigue-of-materials.md) strength considerably.
 - **Forgetting residual stress.** Each layer contracts on a colder one, as in a weld, and the top surface ends in tension. Metal parts are often heat treated before they are cut from the base plate, otherwise they may bend.
 
 The pool model assumes identical, regular tracks, while real pools fluctuate and spatter. Critical parts are therefore inspected by [nondestructive testing](../../materials-engineering/mechanical-behaviour/nondestructive-testing.md), and lattices and optimised shapes are checked as any other structure.

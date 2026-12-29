@@ -97,7 +97,7 @@ The main defects are gas **porosity**, trapped **slag**, **lack of fusion** (the
 
 - **"Less heat is always better."** Low heat input gives a narrow HAZ but fast cooling and a higher risk of lack of fusion. Too much heat coarsens the grains and lowers toughness.
 - **"The weld metal is the weak point."** Often it is as strong as the plate or stronger. Failure can start in the HAZ or at the toe, where the shape raises the stress.
-- **Ignoring residual stress in fatigue.** Tension left at the toe keeps cracks open. Together with the notch at the toe, this makes the *fatigue* strength much lower than for the plain plate.
+- **Ignoring residual stress in fatigue.** Tension left at the toe keeps cracks open. Together with the notch at the toe, this makes the [fatigue](../../materials-engineering/mechanical-behaviour/fatigue-of-materials.md) strength much lower than for the plain plate.
 - **Using the thick-plate formula for a thin sheet.** When heat reaches the back face, cooling is slower than calculated and depends on the thickness.
 
 The model also ignores latent heat, convection in the pool and the change of properties with temperature, and its semicircular pool is only an average shape. It is reliable for trends more than for tenths of a millimetre. Sizing a joint for a load belongs to [bolted and welded joints](../machine-elements/bolted-and-welded-joints.md), and finding hidden defects to [nondestructive testing](../../materials-engineering/mechanical-behaviour/nondestructive-testing.md). Repeating a tiny weld thousands of times builds a whole part, as in [additive manufacturing](additive-manufacturing.md).

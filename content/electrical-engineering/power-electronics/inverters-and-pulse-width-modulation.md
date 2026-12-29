@@ -2,7 +2,7 @@
 id: electrical-engineering/power-electronics/inverters-and-pulse-width-modulation
 title: "Inverters and pulse-width modulation"
 summary: "Turning direct into alternating voltage with a switching bridge, sinusoidal pulse-width modulation, and the harmonics it leaves."
-prerequisites: [analysis/fourier-analysis-and-transforms/fourier-series]
+prerequisites: [analysis/fourier-analysis-and-transforms/fourier-series, electrical-engineering/power-electronics/power-semiconductor-switches]
 tags: [inverter, pulse-width-modulation, power-electronics, harmonics]
 aliases: [inverter, modulazione di larghezza di impulso, modulazione a larghezza d'impulso]
 status: ai-draft
@@ -28,7 +28,7 @@ The single-phase full bridge has two *legs*, each with two switches in series ac
 - S2 and S3 closed: $v = -V_\text{dc}$.
 - S1 and S3 closed, or S2 and S4 closed: $v = 0$.
 
-The two switches of one leg must not conduct together, because they would short-circuit the supply. Transistors need time to turn off, so a short **dead time** is left between opening one and closing the other. The current of an inductive load cannot stop during this interval. The diodes in parallel with the switches give it a path. They also conduct whenever the current and the voltage have opposite signs, and energy then returns from the load to the supply. The devices are described in *power semiconductor switches*.
+The two switches of one leg must not conduct together, because they would short-circuit the supply. Transistors need time to turn off, so a short **dead time** is left between opening one and closing the other. The current of an inductive load cannot stop during this interval. The diodes in parallel with the switches give it a path. They also conduct whenever the current and the voltage have opposite signs, and energy then returns from the load to the supply. The devices are described in [power semiconductor switches](power-semiconductor-switches.md).
 
 ## The square wave and its harmonics
 
@@ -99,4 +99,4 @@ The same filter would be useless for a square wave: at the third harmonic, $150\
 - **Ignoring dead time.** With a dead time $t_d$ per transition, two-level PWM has a mean voltage error of magnitude about $2V_\text{dc}t_df_c$ that opposes the load current. In the example $1\unit{\mu s}$ gives $16\unit{V}$. The error changes sign with the current, so it adds low harmonics.
 - **Using a carrier only a few times faster than the reference.** The groups of harmonics are wide, and their lower edges approach the fundamental.
 
-A three-phase inverter uses three legs with references shifted by $120^\circ$. It feeds [three-phase circuits](../circuit-analysis/three-phase-circuits.md) and, by varying frequency and amplitude together, controls the speed of *induction motors* and [brushless motors](../electrical-machines/brushless-and-stepper-motors.md). Each leg on its own is a [buck converter](buck-converter.md) with two active switches whose duty cycle varies in time. Multiplying a slow signal by a fast one to shift its spectrum is also the idea of [amplitude modulation](../../signals-and-systems/communications/amplitude-modulation.md). The fast edges radiate, a problem of [electromagnetic compatibility](../integrated-and-embedded-electronics/electromagnetic-compatibility.md).
+A three-phase inverter uses three legs with references shifted by $120^\circ$. It feeds [three-phase circuits](../circuit-analysis/three-phase-circuits.md) and, by varying frequency and amplitude together, controls the speed of [induction motors](../electrical-machines/induction-motors.md) and [brushless motors](../electrical-machines/brushless-and-stepper-motors.md). Each leg on its own is a [buck converter](buck-converter.md) with two active switches whose duty cycle varies in time. Multiplying a slow signal by a fast one to shift its spectrum is also the idea of [amplitude modulation](../../signals-and-systems/communications/amplitude-modulation.md). The fast edges radiate, a problem of [electromagnetic compatibility](../integrated-and-embedded-electronics/electromagnetic-compatibility.md).

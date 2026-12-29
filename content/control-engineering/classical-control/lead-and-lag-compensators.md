@@ -2,7 +2,7 @@
 id: control-engineering/classical-control/lead-and-lag-compensators
 title: "Lead and lag compensators"
 summary: "Shaping the loop frequency response: phase lead for damping and speed, lag for low-frequency accuracy."
-prerequisites: [control-engineering/classical-control/steady-state-error]
+prerequisites: [control-engineering/classical-control/steady-state-error, control-engineering/classical-control/gain-and-phase-margins]
 tags: [control, compensators, frequency-response, loop-shaping]
 aliases: [reti correttrici, rete anticipatrice, rete ritardatrice]
 status: ai-draft
@@ -35,7 +35,7 @@ $$
 - **Lead:** $\omega_z < \omega_p$. The phase is positive and the gain rises with frequency.
 - **Lag:** $\omega_p < \omega_z$. The phase is negative and the gain falls with frequency.
 
-Two facts from earlier pages say what to aim for. The *phase margin* is $180^\circ$ plus the phase of $L$ at the **crossover frequency** $\omega_c$, where $|L| = 1$. For many simple loops, a larger margin means better damping and a higher $\omega_c$ means a faster response. The [steady-state error](steady-state-error.md) depends on $L$ near $\omega = 0$ alone, so the zero and pole do not affect it: $C(0) = K_c$.
+Two facts from earlier pages say what to aim for. The [phase margin](gain-and-phase-margins.md) is $180^\circ$ plus the phase of $L$ at the **crossover frequency** $\omega_c$, where $|L| = 1$. For many simple loops, a larger margin means better damping and a higher $\omega_c$ means a faster response. The [steady-state error](steady-state-error.md) depends on $L$ near $\omega = 0$ alone, so the zero and pole do not affect it: $C(0) = K_c$.
 
 ## How much phase a lead can give
 

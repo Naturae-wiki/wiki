@@ -2,7 +2,7 @@
 id: materials-engineering/ceramics-polymers-composites/composite-laminates
 title: "Composite laminates"
 summary: "Stacking plies at different angles, classical lamination theory, and why unsymmetric laminates warp."
-prerequisites: [continuum-mechanics/stress-and-constitutive-laws/plate-bending]
+prerequisites: [continuum-mechanics/stress-and-constitutive-laws/plate-bending, materials-engineering/ceramics-polymers-composites/fibre-composites]
 tags: [composites, laminates, anisotropy, plates, thermal-stress]
 aliases: ["laminati compositi", "teoria classica della laminazione"]
 references:
@@ -22,7 +22,7 @@ One layer of parallel fibres is excellent along the fibres and poor across them.
 
 A lay-up lists the angles between the fibres and the $x$ axis, from the top ply to the bottom one. $[0/90]$ has two plies. The subscript $s$ means that the list is followed by its mirror image, so $[0/90]_s$ is $0/90/90/0$.
 
-In the axes of the ply, 1 along the fibres and 2 across them, the thin layer is in plane stress. It needs four constants: the moduli $E_1$ and $E_2$ of *fibre composites*, the shear modulus $G_{12}$ and Poisson's ratio $\nu_{12}$, with $\nu_{21} = \nu_{12}E_2/E_1$. Solving the elastic law for the stresses gives
+In the axes of the ply, 1 along the fibres and 2 across them, the thin layer is in plane stress. It needs four constants: the moduli $E_1$ and $E_2$ of [fibre composites](fibre-composites.md), the shear modulus $G_{12}$ and Poisson's ratio $\nu_{12}$, with $\nu_{21} = \nu_{12}E_2/E_1$. Solving the elastic law for the stresses gives
 
 $$
 \begin{pmatrix}\sigma_1\\ \sigma_2\\ \tau_{12}\end{pmatrix} =
@@ -128,4 +128,4 @@ The symmetric laminate stays flat, but it is not free of stress. The same data g
 - **Using the linear theory for large curvature.** When the displacement exceeds the thickness, the mid-plane must stretch. A large thin $[0/90]$ plate often takes a nearly cylindrical shape instead of a saddle.
 - **Forgetting the edges.** The theory ignores stresses through the thickness. Near free edges these can separate the plies, a failure called delamination.
 
-Laminates extend the single layer of *fibre composites*, and the change of axes is the one behind [Mohr's circle](../../structural-engineering/strength-of-materials/mohrs-circle.md). The thermal part rests on [thermal expansion](../../thermodynamics/temperature-and-heat/thermal-expansion.md). They are used in [aircraft structures](../../aerospace-engineering/flight-mechanics/aircraft-structures-and-flutter.md).
+Laminates extend the single layer of [fibre composites](fibre-composites.md), and the change of axes is the one behind [Mohr's circle](../../structural-engineering/strength-of-materials/mohrs-circle.md). The thermal part rests on [thermal expansion](../../thermodynamics/temperature-and-heat/thermal-expansion.md). They are used in [aircraft structures](../../aerospace-engineering/flight-mechanics/aircraft-structures-and-flutter.md).

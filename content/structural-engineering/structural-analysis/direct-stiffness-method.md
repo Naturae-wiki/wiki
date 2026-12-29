@@ -103,7 +103,7 @@ The joint goes down and to the left. For the bar forces the far end is fixed, so
 
 ## Beams and frames
 
-A joint of a plane frame can also rotate. For a beam element without axial force, take at each end the upward displacement $v$ and the anticlockwise rotation $\theta$. The *beam equation* with no load between the ends has cubic solutions. Imposing one unit displacement at a time gives
+A joint of a plane frame can also rotate. For a beam element without axial force, take at each end the upward displacement $v$ and the anticlockwise rotation $\theta$. The [beam equation](../strength-of-materials/beam-deflections.md) with no load between the ends has cubic solutions. Imposing one unit displacement at a time gives
 
 $$
 \begin{pmatrix} V_1 \\ M_1 \\ V_2 \\ M_2 \end{pmatrix} = \frac{EI}{L^3}

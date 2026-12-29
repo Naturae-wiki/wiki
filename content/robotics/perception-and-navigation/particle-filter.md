@@ -2,7 +2,7 @@
 id: robotics/perception-and-navigation/particle-filter
 title: "Particle filter and localisation"
 summary: "Following a robot's position with many weighted guesses, moved, compared with the measurements and resampled."
-prerequisites: [control-engineering/state-space-control/kalman-filter]
+prerequisites: [control-engineering/state-space-control/kalman-filter, robotics/robot-mechanics/wheeled-mobile-robots]
 tags: [robotics, localisation, particle-filter, state-estimation]
 aliases: ["filtro particellare", "localizzazione Monte Carlo", "filtro a particelle"]
 status: ai-draft
@@ -20,7 +20,7 @@ You wake up in a hotel corridor in the dark and touch a door. You have a map wit
 
 ## The belief and its recursion
 
-Let $x_k$ be the state at step $k$, for a wheeled robot its pose $(x, y, \theta)$; $u_k$ the motion reported by *odometry* between steps $k-1$ and $k$; and $z_k$ the measurement. The map is known. Finding $x_k$ in it is the problem of **localisation**. Two models are needed:
+Let $x_k$ be the state at step $k$, for a wheeled robot its pose $(x, y, \theta)$; $u_k$ the motion reported by [odometry](../robot-mechanics/wheeled-mobile-robots.md) between steps $k-1$ and $k$; and $z_k$ the measurement. The map is known. Finding $x_k$ in it is the problem of **localisation**. Two models are needed:
 
 - the **motion model** $p(x_k \mid x_{k-1}, u_k)$, the probability density of the new state given the old one;
 - the **measurement model** $p(z_k \mid x_k)$, the probability of the reading if the robot were at $x_k$. As a function of $x_k$ it is called the likelihood.

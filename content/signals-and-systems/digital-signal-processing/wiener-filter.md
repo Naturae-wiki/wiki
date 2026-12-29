@@ -109,7 +109,7 @@ $$
 \sum_{l=0}^{N-1} R_x[k-l]\,h[l] = R_{sx}[k], \qquad k = 0, \dots, N-1 .
 $$
 
-The matrix has equal entries along each diagonal, and fast algorithms use this. The correlations can be estimated from data, which makes this the usual practical form with *FIR filters*.
+The matrix has equal entries along each diagonal, and fast algorithms use this. The correlations can be estimated from data, which makes this the usual practical form with [FIR filters](fir-filters.md).
 
 ## Checks, mistakes and limits
 

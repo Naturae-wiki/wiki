@@ -28,7 +28,7 @@ $$
 x[n] = x(nT_s), \qquad f_s = \frac{1}{T_s},
 $$
 
-where $f_s$ is the sampling frequency in $\mathrm{Hz}$. Others are discrete from the start, such as a daily count. Sampling makes time discrete; rounding the values to a finite set of levels is a separate step, treated under *quantisation noise*.
+where $f_s$ is the sampling frequency in $\mathrm{Hz}$. Others are discrete from the start, such as a daily count. Sampling makes time discrete; rounding the values to a finite set of levels is a separate step, treated under [quantisation noise](../digital-signal-processing/quantisation-noise.md).
 
 ![Top: a voltage pulse that starts at 5 V and decays with a time constant of 2 ms, with its samples every 0.5 ms drawn as dots on stems. Middle and bottom: two sampled cosines, with the continuous curves dashed. The middle sequence repeats every 8 samples. The bottom one does not repeat, although the dashed curve through it does.](../../../figures/signals-and-systems/linear-systems/continuous-and-discrete-signals-examples.svg)
 

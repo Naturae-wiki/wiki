@@ -2,7 +2,7 @@
 id: electrical-engineering/integrated-and-embedded-electronics/integrated-circuit-fabrication
 title: "Integrated circuit fabrication"
 summary: "How oxidation, photolithography, etching, doping and metal deposition build a chip layer by layer, and how defects set the yield."
-prerequisites: [condensed-matter-physics/semiconductors/doping]
+prerequisites: [condensed-matter-physics/semiconductors/doping, electrical-engineering/integrated-and-embedded-electronics/cmos-logic-gates]
 tags: [microfabrication, photolithography, silicon, yield, integrated-circuits]
 aliases: [fabbricazione dei circuiti integrati, processo planare, fotolitografia]
 status: ai-draft
@@ -43,7 +43,7 @@ The figure shows a simplified sequence for one n-channel transistor.
 
 ![Cross-sections of one n-channel transistor at six stages; heights are not to scale. 1: light opens a window in the resist. 2: the oxide is etched in the window. 3: the resist is removed, and a thin gate oxide and a polysilicon gate are formed. 4: donor ions make the two n regions, with the gate as a mask. 5: an insulator is deposited and holes are etched. 6: metal fills the holes.](../../../figures/electrical-engineering/integrated-and-embedded-electronics/transistor-fabrication-steps.svg)
 
-Step 4 contains the best idea of the sequence. The gate is made *before* the source and drain, and it stops the ions. The two n regions therefore begin at the edges of the gate, whatever small error was made in placing it. The transistor is **self-aligned**. If instead the regions were made first, the gate would need a wide overlap to be safe, and the overlap would add capacitance and *slow the gate*.
+Step 4 contains the best idea of the sequence. The gate is made *before* the source and drain, and it stops the ions. The two n regions therefore begin at the edges of the gate, whatever small error was made in placing it. The transistor is **self-aligned**. If instead the regions were made first, the gate would need a wide overlap to be safe, and the overlap would add capacitance and [slow the gate](cmos-logic-gates.md).
 
 A CMOS circuit also needs p-channel transistors, which must sit in n-type silicon. So an early implant makes an **n-well** in the p-type wafer, and masks protect each type of transistor while the other is being doped.
 

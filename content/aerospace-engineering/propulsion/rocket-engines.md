@@ -2,7 +2,7 @@
 id: aerospace-engineering/propulsion/rocket-engines
 title: "Rocket engines"
 summary: "Thrust chamber, characteristic velocity, thrust coefficient and specific impulse, with solid and liquid propellants."
-prerequisites: [mechanics/newtonian-dynamics/rocket-equation]
+prerequisites: [mechanics/newtonian-dynamics/rocket-equation, aerospace-engineering/propulsion/converging-diverging-nozzles]
 tags: [rocket-engines, specific-impulse, thrust-coefficient, propulsion]
 aliases: [endoreattore, motore a razzo, impulso specifico]
 status: ai-draft
@@ -37,7 +37,7 @@ It is the time for which an engine could give a thrust equal to the initial weig
 
 ## Characteristic velocity and thrust coefficient
 
-The gas in the chamber has pressure $p_0$ and temperature $T_0$. Treat it as ideal, with heat capacity ratio $\gamma$ and specific gas constant $R = R_u/\mathcal M$, where $R_u = 8.314\unit{J/(mol\,K)}$ and $\mathcal M$ is the molar mass in $\mathrm{kg/mol}$. The throat, of area $A_t$, is choked. The page on *converging-diverging nozzles* then gives
+The gas in the chamber has pressure $p_0$ and temperature $T_0$. Treat it as ideal, with heat capacity ratio $\gamma$ and specific gas constant $R = R_u/\mathcal M$, where $R_u = 8.314\unit{J/(mol\,K)}$ and $\mathcal M$ is the molar mass in $\mathrm{kg/mol}$. The throat, of area $A_t$, is choked. The page on [converging-diverging nozzles](converging-diverging-nozzles.md) then gives
 
 $$
 \dot m = \frac{\Gamma\,p_0A_t}{\sqrt{RT_0}}, \qquad \Gamma = \sqrt\gamma\left(\frac{2}{\gamma+1}\right)^{\frac{\gamma+1}{2(\gamma-1)}} .
@@ -128,4 +128,4 @@ If the pressure rises by a small fraction, the outflow rises in proportion, but 
 - **"High specific impulse means high thrust."** One concerns propellant economy, the other force. [Electric propulsion](electric-propulsion.md) has a high $I_\text{sp}$ and a tiny thrust.
 - **Limits.** Real gases react during expansion and $\gamma$ varies. Friction and the sideways component of the jet reduce thrust. If $p_e$ is far below $p_a$, the flow separates from the wall and the formula for $C_F$ no longer holds.
 
-The speed $c$ found here feeds the mass budget in *rocket staging*, where lower stages need thrust in air and upper stages benefit from large area ratios. A [jet engine](jet-engines.md) obeys the same momentum law, but takes its oxygen and most of its jet mass from the air.
+The speed $c$ found here feeds the mass budget in [rocket staging](rocket-staging.md), where lower stages need thrust in air and upper stages benefit from large area ratios. A [jet engine](jet-engines.md) obeys the same momentum law, but takes its oxygen and most of its jet mass from the air.

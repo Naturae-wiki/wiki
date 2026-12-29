@@ -124,4 +124,4 @@ The output noise density grows as $f^2$, so high audio frequencies suffer most. 
 
 ## Connections
 
-Because the envelope is constant, the amplifier may be nonlinear without distorting the message, unlike in AM or in the dense constellations of *digital modulation*. A wave whose frequency rises steadily is the pulse used in many [radars](radar.md). The exchange of bandwidth for signal-to-noise ratio is a general theme of communications, and its ultimate limit is set by the [channel capacity](../../information-theory/channel-coding/channel-capacity.md).
+Because the envelope is constant, the amplifier may be nonlinear without distorting the message, unlike in AM or in the dense constellations of [digital modulation](digital-modulation.md). A wave whose frequency rises steadily is the pulse used in many [radars](radar.md). The exchange of bandwidth for signal-to-noise ratio is a general theme of communications, and its ultimate limit is set by the [channel capacity](../../information-theory/channel-coding/channel-capacity.md).

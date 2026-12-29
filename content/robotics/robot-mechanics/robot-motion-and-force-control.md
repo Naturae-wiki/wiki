@@ -2,7 +2,7 @@
 id: robotics/robot-mechanics/robot-motion-and-force-control
 title: "Motion and force control of robots"
 summary: "Independent joint control, computed torque, and impedance control for a robot that touches its environment."
-prerequisites: [control-engineering/classical-control/pid-control]
+prerequisites: [control-engineering/classical-control/pid-control, robotics/robot-mechanics/manipulator-dynamics]
 tags: [robotics, control, computed-torque, impedance-control]
 aliases: ["controllo del moto dei robot", "controllo a coppia calcolata", "controllo di impedenza"]
 status: ai-draft
@@ -20,7 +20,7 @@ Waving a hand in the air and wiping a window are different tasks. In the air onl
 
 ## The arm and the joint-by-joint controller
 
-Let $q$ be the vector of joint angles, in $\mathrm{rad}$. The *dynamics of the arm* are
+Let $q$ be the vector of joint angles, in $\mathrm{rad}$. The [dynamics of the arm](manipulator-dynamics.md) are
 
 $$
 M(q)\,\ddot q + C(q,\dot q)\,\dot q + g(q) = \tau + J^{\mathsf T}F .

@@ -2,7 +2,7 @@
 id: mechanical-engineering/mechanisms-and-vibrations/slider-crank-mechanism
 title: "Slider-crank mechanism"
 summary: "Position, velocity and acceleration of a piston, and the inertia forces it produces."
-prerequisites: []
+prerequisites: [mechanical-engineering/mechanisms-and-vibrations/planar-linkages]
 tags: [slider-crank, piston, kinematics, inertia-forces, engine]
 aliases: [manovellismo di spinta rotativa, meccanismo biella-manovella, forze d'inerzia del pistone]
 references:
@@ -20,7 +20,7 @@ A piston moves back and forth in a cylinder, and a crankshaft turns. A single ba
 
 ## Geometry
 
-The crank $OA$ has length $r$ and the rod $AB$ has length $l > r$, both in metres. The piston pin $B$ slides on a line through $O$. This is a *planar linkage* with four links, three hinges and one slider, so its mobility is $3\cdot3 - 2\cdot4 = 1$: the crank angle fixes everything. Let $\theta$ be the crank angle measured from the line $OB$, and $\beta$ the tilt of the rod. The position $x$ is the distance $OB$, positive away from the crankshaft.
+The crank $OA$ has length $r$ and the rod $AB$ has length $l > r$, both in metres. The piston pin $B$ slides on a line through $O$. This is a [planar linkage](planar-linkages.md) with four links, three hinges and one slider, so its mobility is $3\cdot3 - 2\cdot4 = 1$: the crank angle fixes everything. Let $\theta$ be the crank angle measured from the line $OB$, and $\beta$ the tilt of the rod. The position $x$ is the distance $OB$, positive away from the crankshaft.
 
 The heights of $A$ computed along the crank and along the rod must agree, so $l\sin\beta = r\sin\theta$. With the **rod ratio** $\lambda = r/l$, a pure number,
 
@@ -73,7 +73,7 @@ positive away from the crankshaft. If $F$ is the total axial force on the piston
 - the **side thrust** of the piston on the wall, $F\tan\beta$, because the rod is oblique;
 - the torque on the crank. With friction neglected, power is conserved, so the torque in the direction of rotation is $F\dot x/\omega = -Fr\sin(\theta+\beta)/\cos\beta$.
 
-At both dead centres $\sin(\theta + \beta) = 0$: no axial force, however large, gives any torque there. A *flywheel* carries the crank through. Over a full turn at constant speed the inertia force does no net work, since the piston returns with the same kinetic energy.
+At both dead centres $\sin(\theta + \beta) = 0$: no axial force, however large, gives any torque there. A [flywheel](flywheels.md) carries the crank through. Over a full turn at constant speed the inertia force does no net work, since the piston returns with the same kinetic energy.
 
 The inertia force also acts on the engine frame, as a **shaking force** along the cylinder.
 
@@ -100,7 +100,7 @@ At TDC, without gas pressure, the rod is in tension with $11.5\unit{kN}$, more t
 - **Limiting case.** For $l \to \infty$, $\lambda \to 0$ and the motion becomes the pure cosine $r\cos\theta$ about a fixed centre.
 - **"The piston is fastest at $90^\circ$."** This holds only for the infinite rod. A finite rod moves the maximum before $90^\circ$, but not exactly to the point where rod and crank are perpendicular.
 - **Halving the load by halving the speed.** Inertia forces grow with $\omega^2$, so half the speed gives a quarter of the force.
-- **Dropping the sign of the rod force.** Near TDC inertia pulls the rod while gas pressure pushes it, so the stress alternates and *fatigue* matters.
+- **Dropping the sign of the rod force.** Near TDC inertia pulls the rod while gas pressure pushes it, so the stress alternates and [fatigue](../../materials-engineering/mechanical-behaviour/fatigue-of-materials.md) matters.
 - **Limits.** The rod is not a point mass: replacing it by one mass at each end reproduces its total mass and centre of mass but, in general, not its moment of inertia. Many engines offset the cylinder axis from $O$, which changes the formulas. Real crank speed also fluctuates.
 
-The primary and secondary forces are the starting point for *balancing of machines*, where several cylinders are arranged so that their forces cancel. The volume swept by the piston enters the [Otto cycle](../../thermodynamics/second-law/otto-cycle.md) and the study of [internal combustion engines](../../energy-engineering/thermal-power-and-refrigeration/internal-combustion-engines.md).
+The primary and secondary forces are the starting point for [balancing of machines](balancing-of-machines.md), where several cylinders are arranged so that their forces cancel. The volume swept by the piston enters the [Otto cycle](../../thermodynamics/second-law/otto-cycle.md) and the study of [internal combustion engines](../../energy-engineering/thermal-power-and-refrigeration/internal-combustion-engines.md).

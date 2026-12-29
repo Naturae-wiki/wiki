@@ -2,7 +2,7 @@
 id: mechanical-engineering/mechanisms-and-vibrations/cams-and-followers
 title: "Cams and followers"
 summary: "Turning rotation into a chosen motion: displacement laws, jerk, pressure angle and valve trains."
-prerequisites: []
+prerequisites: [mechanical-engineering/mechanisms-and-vibrations/planar-linkages]
 tags: [cam, follower, jerk, pressure-angle, valve-train]
 aliases: [camme, camma e cedente, angolo di pressione della camma]
 references:
@@ -16,7 +16,7 @@ generated_by: claude-opus-5-6
 reviews: []
 ---
 
-Hold a finger against the edge of a slowly turning plate. If the plate is a disc centred on its axis, the finger stays still. If the edge bulges, the finger is pushed out as the bulge passes and comes back afterwards. A shaped plate used in this way is a **cam**, and the part that rests on it is the **follower**. The shape stores a motion. A *linkage* gives whatever motion its bar lengths allow, whereas a cam can be cut for a motion chosen in advance, including long pauses. The freedom has a price. Contact is usually kept by a spring, the load falls on a small area, and a careless choice of motion makes the follower hammer or jump.
+Hold a finger against the edge of a slowly turning plate. If the plate is a disc centred on its axis, the finger stays still. If the edge bulges, the finger is pushed out as the bulge passes and comes back afterwards. A shaped plate used in this way is a **cam**, and the part that rests on it is the **follower**. The shape stores a motion. A [linkage](planar-linkages.md) gives whatever motion its bar lengths allow, whereas a cam can be cut for a motion chosen in advance, including long pauses. The freedom has a price. Contact is usually kept by a spring, the load falls on a small area, and a careless choice of motion makes the follower hammer or jump.
 
 ## The displacement law
 

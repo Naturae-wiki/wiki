@@ -2,7 +2,7 @@
 id: structural-engineering/structural-analysis/statically-indeterminate-structures
 title: "Statically indeterminate structures"
 summary: "Structures with more supports than equilibrium can resolve, solved by adding compatibility of displacements."
-prerequisites: [structural-engineering/structural-analysis/trusses]
+prerequisites: [structural-engineering/structural-analysis/trusses, structural-engineering/strength-of-materials/beam-deflections]
 tags: [structural-analysis, compatibility, force-method, continuous-beams]
 aliases: [strutture iperstatiche, metodo delle forze, equazioni di congruenza]
 references:
@@ -43,7 +43,7 @@ $$
 \delta_{i0} + \sum_{j=1}^{s} f_{ij}X_j = \Delta_i , \qquad i = 1, \dots, s .
 $$
 
-The right side is the displacement that really occurs: zero for a rigid support, or a known settlement. Displacements are in $\mathrm{m}$, forces in $\mathrm{N}$ and flexibilities $f_{ij}$ in $\mathrm{m/N}$. The coefficients come from standard *beam deflections* or from [energy methods](../strength-of-materials/energy-methods-for-structures.md), which also show that $f_{ij} = f_{ji}$. There are as many equations as unknowns. Once the redundants are known, everything else follows from equilibrium.
+The right side is the displacement that really occurs: zero for a rigid support, or a known settlement. Displacements are in $\mathrm{m}$, forces in $\mathrm{N}$ and flexibilities $f_{ij}$ in $\mathrm{m/N}$. The coefficients come from standard [beam deflections](../strength-of-materials/beam-deflections.md) or from [energy methods](../strength-of-materials/energy-methods-for-structures.md), which also show that $f_{ij} = f_{ji}$. There are as many equations as unknowns. Once the redundants are known, everything else follows from equilibrium.
 
 ## Worked example: a beam on three supports
 

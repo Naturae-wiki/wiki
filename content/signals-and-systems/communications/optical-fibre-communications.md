@@ -2,7 +2,7 @@
 id: signals-and-systems/communications/optical-fibre-communications
 title: "Optical fibre communications"
 summary: "Attenuation, dispersion, amplifiers and wavelength multiplexing, and how they set the reach and capacity of a fibre link."
-prerequisites: [optics/fibers-and-photonics/dielectric-waveguides]
+prerequisites: [optics/fibers-and-photonics/dielectric-waveguides, signals-and-systems/communications/digital-modulation]
 tags: [communications, optical-fibre, dispersion, optical-amplifier, wdm]
 aliases: ["comunicazioni in fibra ottica", "comunicazioni ottiche", "trasmissione su fibra ottica"]
 references:
@@ -15,7 +15,7 @@ status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
 ---
-A glass fibre as thin as a hair can carry light for tens of kilometres and still deliver enough of it to read the message. Three things happen on the way. The light becomes weaker, the pulses become longer, and every amplifier that restores the power adds some noise. The first two decide how far a simple link can go. The third decides how far an amplified one can go, and with which *constellation*. Since light of different wavelengths travels in the same glass almost independently, many such links can share one fibre. This page puts numbers on each effect. How the fibre guides the light is explained in [dielectric waveguides and optical fibres](../../optics/fibers-and-photonics/dielectric-waveguides.md).
+A glass fibre as thin as a hair can carry light for tens of kilometres and still deliver enough of it to read the message. Three things happen on the way. The light becomes weaker, the pulses become longer, and every amplifier that restores the power adds some noise. The first two decide how far a simple link can go. The third decides how far an amplified one can go, and with which [constellation](digital-modulation.md). Since light of different wavelengths travels in the same glass almost independently, many such links can share one fibre. This page puts numbers on each effect. How the fibre guides the light is explained in [dielectric waveguides and optical fibres](../../optics/fibers-and-photonics/dielectric-waveguides.md).
 
 We consider single-mode fibre near the wavelength $\lambda = 1550\unit{nm}$, where silica fibre has its lowest loss. The optical frequency is $\nu = c/\lambda = 193.4\unit{THz}$, with $c$ the speed of light.
 

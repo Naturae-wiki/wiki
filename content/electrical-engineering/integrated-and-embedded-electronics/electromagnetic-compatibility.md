@@ -91,7 +91,7 @@ A logic output switches by $3.3\unit{V}$ in $t_r = 2.0\unit{ns}$ and its current
 - **Capacitance** $C_{12} = 1.0\unit{pF}$, $C_{2g} = 10\unit{pF}$, $R = 1.0\unit{k\Omega}$: $\tau = 11\unit{ns}$ and $V_{N,\text{peak}} = 1.65\,(1 - e^{-0.182}) = 0.27\unit{V}$. This is close to the divider limit $3.3/11 = 0.30\unit{V}$. With $R = 50\unit{\Omega}$, $\tau = 0.55\unit{ns}$ and the peak is $0.080\unit{V}$.
 - **Mutual inductance** $M = 2.0\unit{nH}$: $V_N = 0.020\unit{V}$ for either resistance.
 
-These disturbances would be tolerated by the *CMOS inverter* with a $1.8\unit{V}$ supply, whose margin is $0.788\unit{V}$. They would be serious for a 12-bit converter whose step is about $1\unit{mV}$.
+These disturbances would be tolerated by the [CMOS inverter](cmos-logic-gates.md) with a $1.8\unit{V}$ supply, whose margin is $0.788\unit{V}$. They would be serious for a 12-bit converter whose step is about $1\unit{mV}$.
 
 Now radiation at $f = 100\unit{MHz}$, observed at $r = 3.0\unit{m}$. A loop of $5.0\unit{cm^2}$ with $1.0\unit{mA}$ gives $E = 22\unit{\mu V/m}$. A cable $0.30\unit{m}$ long, one tenth of the wavelength, with a common-mode current of only $5.0\unit{\mu A}$ gives $31\unit{\mu V/m}$. A current 200 times smaller produces the larger field.
 

@@ -103,4 +103,4 @@ Speed is also limited by the winding inductance. For $3\unit{mH}$, $1.5\unit{\Om
 - **Using the holding torque at speed.** The torque available in motion, the **pull-out torque**, falls with speed because the current has less time to rise.
 - **Saving current at rest without thought.** A stepper draws its current even when it does no work. It gets hot, and reducing the current reduces $T_h$.
 
-The model assumes linear iron and equal inductance on the two axes. With magnets buried in the rotor the inductances differ, and $i_d$ also contributes to the torque. The *induction motor* can be controlled in rotating axes too, but there the direction of the rotor flux must be estimated.
+The model assumes linear iron and equal inductance on the two axes. With magnets buried in the rotor the inductances differ, and $i_d$ also contributes to the torque. The [induction motor](induction-motors.md) can be controlled in rotating axes too, but there the direction of the rotor flux must be estimated.

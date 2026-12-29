@@ -2,7 +2,7 @@
 id: mechanical-engineering/machine-elements/shaft-design
 title: "Shaft design"
 summary: "Combined bending and torsion, fatigue at shoulders and keyways, and critical speeds of rotating shafts."
-prerequisites: [structural-engineering/strength-of-materials/torsion-of-shafts]
+prerequisites: [structural-engineering/strength-of-materials/torsion-of-shafts, structural-engineering/strength-of-materials/yield-criteria, materials-engineering/mechanical-behaviour/fatigue-of-materials]
 tags: [shaft, fatigue, keyway, critical-speed, whirling]
 aliases: [progetto degli alberi, alberi di trasmissione, velocità critiche flessionali]
 references:
@@ -22,19 +22,19 @@ A shaft carries torque from one machine part to another. A gear or pulley on it 
 
 Start with the forces. A shaft that transmits the power $P$ (in $\mathrm{W}$) at angular speed $\omega$ (in $\mathrm{rad/s}$) carries the torque $T = P/\omega$ (in $\mathrm{N\,m}$). A gear of pitch diameter $D$ receives a tangential force $F_\text{t} = 2T/D$. With pressure angle $\alpha$, [spur gear teeth](gears-and-gear-trains.md) also push radially with $F_\text{t}\tan\alpha$. The two are perpendicular, so together they load the shaft with $F = F_\text{t}/\cos\alpha$. Treat the shaft as a beam on its bearings and draw the [bending moment diagram](../../structural-engineering/strength-of-materials/shear-and-moment-diagrams.md) $M(x)$ beside the torque diagram.
 
-At the surface of a solid shaft of diameter $d$, *bending* and [torsion](../../structural-engineering/strength-of-materials/torsion-of-shafts.md) give
+At the surface of a solid shaft of diameter $d$, [bending](../../structural-engineering/strength-of-materials/stresses-in-beams.md) and [torsion](../../structural-engineering/strength-of-materials/torsion-of-shafts.md) give
 
 $$
 \sigma = \frac{32M}{\pi d^3}, \qquad \tau = \frac{16T}{\pi d^3} .
 $$
 
-For a steady state of stress the *von Mises criterion* combines them as $\sqrt{\sigma^2 + 3\tau^2}$, to be compared with the yield stress $\sigma_Y$.
+For a steady state of stress the [von Mises criterion](../../structural-engineering/strength-of-materials/yield-criteria.md) combines them as $\sqrt{\sigma^2 + 3\tau^2}$, to be compared with the yield stress $\sigma_Y$.
 
 ![Left: a stepped shaft with a gear midway between two bearings 400 mm apart, and below it the bending moment $M$ and the torque $T$, both in N m, along the distance $x$. Lengths are in proportion. Right: radius $|r|$ of the whirling motion of a disc, divided by the offset $e$ of its centre of mass, against speed. Without damping it grows without limit at the critical speed and approaches $e$ far above it.](../../../figures/mechanical-engineering/machine-elements/shaft-loads-and-whirl.svg)
 
 ## Fatigue at the critical sections
 
-Shafts have shoulders to locate the parts and keyways to pass on the torque. Both are *stress concentrations*. In fatigue their effect is described by the factors $K_\text{f}$ for bending and $K_\text{fs}$ for torsion. These are pure numbers, usually somewhat smaller than the elastic stress concentration factors, because the material is not fully sensitive to a very sharp peak.
+Shafts have shoulders to locate the parts and keyways to pass on the torque. Both are [stress concentrations](../../structural-engineering/strength-of-materials/stress-concentrations.md). In fatigue their effect is described by the factors $K_\text{f}$ for bending and $K_\text{fs}$ for torsion. These are pure numbers, usually somewhat smaller than the elastic stress concentration factors, because the material is not fully sensitive to a very sharp peak.
 
 Suppose that $M$ and $T$ are constant in time and the shaft rotates. Then the bending stress is fully reversed: it has an amplitude and no mean. The torsional stress has a mean and no amplitude. Using the von Mises combination separately for each part,
 
@@ -43,7 +43,7 @@ $$
 \sigma_m = \sqrt3\,K_\text{fs}\,\frac{16T}{\pi d^3} .
 $$
 
-Let $S_e$ be the fatigue limit in reversed bending of the *actual part*, already reduced for its surface finish and size, and $R_m$ the tensile strength. The Goodman line of *fatigue design* joins $S_e$ on the amplitude axis to $R_m$ on the mean axis. If both stresses are multiplied by the safety factor $n$, the point reaches the line:
+Let $S_e$ be the fatigue limit in reversed bending of the *actual part*, already reduced for its surface finish and size, and $R_m$ the tensile strength. The Goodman line of [fatigue design](../../materials-engineering/mechanical-behaviour/fatigue-of-materials.md) joins $S_e$ on the amplitude axis to $R_m$ on the mean axis. If both stresses are multiplied by the safety factor $n$, the point reaches the line:
 
 $$
 \frac{n\sigma_a}{S_e} + \frac{n\sigma_m}{R_m} = 1 .
@@ -69,7 +69,7 @@ $$
 
 At $\omega = \omega_\text{c}$, the **critical speed**, the bow would be infinite without damping. This value is also the natural frequency of the disc vibrating sideways on the shaft, so whirling is a form of [resonance](../../mechanics/oscillations/resonance.md) excited by the unbalance. Above $\omega_\text{c}$ the sign of $r$ changes: $G$ now lies between $C$ and the bearing axis. As $\omega \to \infty$, $r \to -e$, and the disc turns about its own centre of mass while the shaft centre circles around it.
 
-The weight of the disc would bend a horizontal shaft by $\delta = mg/k$, so $\omega_\text{c} = \sqrt{g/\delta}$. For simple supports at distance $L$ and a central load, *beam theory* gives $k = 48EI/L^3$ with $I = \pi d^4/64$.
+The weight of the disc would bend a horizontal shaft by $\delta = mg/k$, so $\omega_\text{c} = \sqrt{g/\delta}$. For simple supports at distance $L$ and a central load, [beam theory](../../structural-engineering/strength-of-materials/beam-deflections.md) gives $k = 48EI/L^3$ with $I = \pi d^4/64$.
 
 ## Worked example
 
@@ -97,4 +97,4 @@ The keyway governs, but by little: the shoulder has a smaller moment and also a 
 - **Limits of the fatigue formula.** Frequent starts make the torque vary, and then it also has an amplitude. Press fits and corrosion lower the fatigue strength.
 - **Limits of the whirl model.** Flexible bearings lower the critical speed. The mass of the shaft adds further critical speeds, and gyroscopic effects shift them for large discs away from midspan.
 
-Stiffness also sets limits of its own: gears need small deflections and [rolling bearings](rolling-bearings.md) small slopes. The seats that hold these parts are specified with [tolerances and fits](tolerances-and-fits.md). Reducing $e$ is the task of *balancing*.
+Stiffness also sets limits of its own: gears need small deflections and [rolling bearings](rolling-bearings.md) small slopes. The seats that hold these parts are specified with [tolerances and fits](tolerances-and-fits.md). Reducing $e$ is the task of [balancing](../mechanisms-and-vibrations/balancing-of-machines.md).

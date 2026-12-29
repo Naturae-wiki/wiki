@@ -104,4 +104,4 @@ For example, with $r = 1.0\unit{m}$, $S = 0.25\unit{m^2}$ and $C_L = 0.80$, $S/C
 - **Forgetting the support.** Struts and stings have drag and disturb the flow. They are measured separately or estimated.
 - **Trusting results at low $\mathrm{Re}$.** Stall and friction drag are the most sensitive, because they depend on the boundary layer.
 
-Tunnel data supply the coefficients of [airfoils](airfoils.md) and the maximum lift of [wings with flaps and slats](high-lift-devices.md). The image argument uses the same trailing vortices as *finite wings and induced drag*. Tests of [transonic flight](transonic-flight.md) are among the hardest, since they need both numbers right and the walls disturb them most.
+Tunnel data supply the coefficients of [airfoils](airfoils.md) and the maximum lift of [wings with flaps and slats](high-lift-devices.md). The image argument uses the same trailing vortices as [finite wings and induced drag](finite-wings-and-induced-drag.md). Tests of [transonic flight](transonic-flight.md) are among the hardest, since they need both numbers right and the walls disturb them most.

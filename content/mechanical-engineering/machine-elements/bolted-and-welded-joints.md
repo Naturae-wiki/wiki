@@ -2,7 +2,7 @@
 id: mechanical-engineering/machine-elements/bolted-and-welded-joints
 title: "Bolted and welded joints"
 summary: "Preload and tightening torque, how a joint shares the external load, and the strength of fillet welds."
-prerequisites: [structural-engineering/strength-of-materials/axial-loading]
+prerequisites: [structural-engineering/strength-of-materials/axial-loading, structural-engineering/strength-of-materials/stress-concentrations]
 tags: [bolts, preload, welds, joints, machine-elements]
 aliases: ["collegamenti bullonati e saldati", "giunzioni bullonate", "serraggio delle viti"]
 references:
@@ -73,7 +73,7 @@ Let $P$ vary between $0$ and $20\unit{kN}$.
 | bolt force | $36.7\unit{kN}$ | $40.5\unit{kN}$ |
 | clamping force | $36.7\unit{kN}$ | $20.5\unit{kN}$ |
 
-The bolt feels only $3.8\unit{kN}$ of the $20\unit{kN}$. Its stress amplitude is $3.8/2$ divided by $A_t$, or $23\unit{MPa}$. Without preload the same load would give $119\unit{MPa}$, more than five times as much. Threads are severe *stress concentrations*, so this reduction can decide whether the bolt survives *fatigue*. The mean stress is higher with preload, but in bolts the smaller amplitude normally matters more.
+The bolt feels only $3.8\unit{kN}$ of the $20\unit{kN}$. Its stress amplitude is $3.8/2$ divided by $A_t$, or $23\unit{MPa}$. Without preload the same load would give $119\unit{MPa}$, more than five times as much. Threads are severe [stress concentrations](../../structural-engineering/strength-of-materials/stress-concentrations.md), so this reduction can decide whether the bolt survives [fatigue](../../materials-engineering/mechanical-behaviour/fatigue-of-materials.md). The mean stress is higher with preload, but in bolts the smaller amplitude normally matters more.
 
 Now let the preload come out 30% too low, at $25.7\unit{kN}$. Separation moves from $45$ to $32\unit{kN}$, and the clamping force left at $P = 20\unit{kN}$ is only $9.5\unit{kN}$. A joint is therefore checked twice: against overloading with the highest likely preload, and against opening with the lowest.
 

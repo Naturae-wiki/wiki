@@ -114,7 +114,7 @@ $$
 
 **Sensible and latent parts.** Lowering the temperature alone, at constant $w_A$, would take $22.2\unit{kW}$: the **sensible** load. The rest, $25.5\unit{kW}$, is the **latent** load of drying. More than half of the effort goes into water. As a check, $10.3\unit{g/s}$ times $2470\unit{kJ/kg}$, the heat of evaporation at $13\unit{^\circ C}$, is $25.5\unit{kW}$.
 
-**Reheating.** Air at $13\unit{^\circ C}$ may be too cold to supply directly. Heating it to $20\unit{^\circ C}$ (C) takes $8.0\unit{kW}$ and brings $\varphi$ down to $61\%$. Cooling and then heating the same air is wasteful if the heat is bought. It can instead come from the condenser of the *refrigerating machine*, which has to get rid of heat anyway.
+**Reheating.** Air at $13\unit{^\circ C}$ may be too cold to supply directly. Heating it to $20\unit{^\circ C}$ (C) takes $8.0\unit{kW}$ and brings $\varphi$ down to $61\%$. Cooling and then heating the same air is wasteful if the heat is bought. It can instead come from the condenser of the [refrigerating machine](vapour-compression-refrigeration.md), which has to get rid of heat anyway.
 
 ## Common mistakes and limits
 

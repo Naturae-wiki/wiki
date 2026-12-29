@@ -20,7 +20,7 @@ To place an object on a map, a robot must know where it stands. To know where it
 
 ## The problem and its unknowns
 
-The unknowns are the poses of the robot $x_0, x_1, \dots, x_n$ at successive moments and the map, for instance the positions $m_1, m_2, \dots$ of recognisable objects called **landmarks**. The data are the motions $u_i$ measured by *odometry* between successive poses, and the observations of landmarks relative to the robot, made with [cameras or lidar](stereo-vision-and-lidar.md).
+The unknowns are the poses of the robot $x_0, x_1, \dots, x_n$ at successive moments and the map, for instance the positions $m_1, m_2, \dots$ of recognisable objects called **landmarks**. The data are the motions $u_i$ measured by [odometry](../robot-mechanics/wheeled-mobile-robots.md) between successive poses, and the observations of landmarks relative to the robot, made with [cameras or lidar](stereo-vision-and-lidar.md).
 
 All these data are *relative*. Shifting and turning the whole path together with the whole map changes none of them. The absolute position is therefore undetermined, and one pose must be fixed by choice, usually $x_0 = 0$. With one moving camera and no other sensor, even the overall scale is free.
 

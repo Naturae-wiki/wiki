@@ -84,7 +84,7 @@ This is the condition of the [Nyquist criterion](../classical-control/nyquist-st
 
 ## Worked example: relay and saturation on a servo
 
-Take the plant of the *gain and phase margins* page, with $s$ in $\mathrm{rad/s}$:
+Take the plant of the [gain and phase margins](../classical-control/gain-and-phase-margins.md) page, with $s$ in $\mathrm{rad/s}$:
 
 $$
 G(s) = \frac{4}{s(0.5s+1)(0.1s+1)} .

@@ -85,7 +85,7 @@ $$
 \Delta B = \frac{V_\text{in}D}{N_1Af} .
 $$
 
-The material limits $\Delta B$, through saturation and core losses. For a given voltage, raising $f$ lets the product $N_1A$ fall in proportion. The gain is not unlimited: core losses, winding losses and the losses of the *switches* grow with frequency.
+The material limits $\Delta B$, through saturation and core losses. For a given voltage, raising $f$ lets the product $N_1A$ fall in proportion. The gain is not unlimited: core losses, winding losses and the losses of the [switches](power-semiconductor-switches.md) grow with frequency.
 
 ## Worked example: a 36 W flyback supply
 

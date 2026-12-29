@@ -2,7 +2,7 @@
 id: aerospace-engineering/flight-mechanics/breguet-range-equation
 title: Breguet range equation
 summary: How far an aircraft flies on its fuel, from lift-to-drag ratio, engine efficiency and mass fractions.
-prerequisites: [mechanics/newtonian-dynamics/rocket-equation]
+prerequisites: [mechanics/newtonian-dynamics/rocket-equation, aerospace-engineering/flight-mechanics/steady-level-flight]
 tags: [range, fuel-consumption, cruise, flight-mechanics]
 aliases: [equazione di Breguet, autonomia chilometrica]
 status: ai-draft
@@ -20,7 +20,7 @@ An aircraft in cruise burns fuel to push against drag. Drag is the weight divide
 
 ## Quantities and derivation
 
-Let $m$ be the mass of the aircraft in $\mathrm{kg}$, $V$ its speed through the air in $\mathrm{m/s}$ and $E = L/D$ its lift-to-drag ratio, a pure number. In *steady level flight* lift equals weight and thrust $T$ equals drag $D$, so
+Let $m$ be the mass of the aircraft in $\mathrm{kg}$, $V$ its speed through the air in $\mathrm{m/s}$ and $E = L/D$ its lift-to-drag ratio, a pure number. In [steady level flight](steady-level-flight.md) lift equals weight and thrust $T$ equals drag $D$, so
 
 $$
 T = D = \frac{D}{L}\,mg = \frac{mg}{E} .
@@ -118,4 +118,4 @@ With $e_\text{b} = 200\unit{Wh/kg} = 0.72\unit{MJ/kg}$, the length $e_\text{b}/g
 - **Usable fuel.** Real flights also burn fuel in taxi, climb and descent, and must land with a reserve. The mass $m_1$ includes that reserve.
 - **Units of consumption.** Tables may give fuel weight per thrust per hour. Convert to $\mathrm{kg/(N\,s)}$ first.
 
-The value of $E$ comes from the drag polar and hence from *induced drag*. The efficiency $\eta_o$ is explained for [jet engines](../propulsion/jet-engines.md) and [propellers](propellers.md), and the speed limit of the cruise belongs to [transonic flight](../aerodynamics/transonic-flight.md).
+The value of $E$ comes from the drag polar and hence from [induced drag](../aerodynamics/finite-wings-and-induced-drag.md). The efficiency $\eta_o$ is explained for [jet engines](../propulsion/jet-engines.md) and [propellers](propellers.md), and the speed limit of the cruise belongs to [transonic flight](../aerodynamics/transonic-flight.md).

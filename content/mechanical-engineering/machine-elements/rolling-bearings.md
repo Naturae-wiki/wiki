@@ -2,7 +2,7 @@
 id: mechanical-engineering/machine-elements/rolling-bearings
 title: "Rolling bearings"
 summary: "Ball and roller bearings, Hertz contact, load rating and the statistical life of a bearing."
-prerequisites: []
+prerequisites: [materials-engineering/mechanical-behaviour/fatigue-of-materials]
 tags: [bearings, hertz-contact, fatigue, reliability, machine-elements]
 aliases: ["cuscinetti volventi", "cuscinetti a sfere e a rulli", "contatto hertziano"]
 references:
@@ -16,7 +16,7 @@ generated_by: claude-opus-5-6
 reviews: []
 ---
 
-It is easier to move a heavy crate on rollers than to drag it. A rolling bearing uses the same idea around a shaft: balls or rollers sit between an inner ring, usually fixed to the shaft, and an outer ring, usually fixed to the housing. The rings turn relative to each other, and the parts between them mostly roll instead of sliding. The price is paid at the contacts. A ball touches its track over a tiny patch, so the pressure there is enormous, and every point of the track is squeezed again each time a ball passes. Even a clean, well-lubricated bearing can therefore fail by *fatigue*, and its life can be predicted only as a probability. This page follows that chain: load on one ball, pressure in the contact, life of the whole bearing.
+It is easier to move a heavy crate on rollers than to drag it. A rolling bearing uses the same idea around a shaft: balls or rollers sit between an inner ring, usually fixed to the shaft, and an outer ring, usually fixed to the housing. The rings turn relative to each other, and the parts between them mostly roll instead of sliding. The price is paid at the contacts. A ball touches its track over a tiny patch, so the pressure there is enormous, and every point of the track is squeezed again each time a ball passes. Even a clean, well-lubricated bearing can therefore fail by [fatigue](../../materials-engineering/mechanical-behaviour/fatigue-of-materials.md), and its life can be predicted only as a probability. This page follows that chain: load on one ball, pressure in the contact, life of the whole bearing.
 
 ## Types and load sharing
 
@@ -110,4 +110,4 @@ A small deep-groove bearing has $C = 14\unit{kN}$ and eight balls of radius $4.0
 
 ## Connections
 
-A thin oil film, squeezed to very high pressure, normally separates balls and raceways. It is a relative of [hydrodynamic lubrication](hydrodynamic-lubrication.md), in which the solids also deform. Hertz contact governs the flanks of [gears](gears-and-gear-trains.md) as well, where similar pitting occurs. The bearing loads come from the equilibrium of the shaft, part of [shaft design](shaft-design.md), and the rings are mounted with chosen [fits](tolerances-and-fits.md). The rule for bearings in series is an example of *reliability engineering*.
+A thin oil film, squeezed to very high pressure, normally separates balls and raceways. It is a relative of [hydrodynamic lubrication](hydrodynamic-lubrication.md), in which the solids also deform. Hertz contact governs the flanks of [gears](gears-and-gear-trains.md) as well, where similar pitting occurs. The bearing loads come from the equilibrium of the shaft, part of [shaft design](shaft-design.md), and the rings are mounted with chosen [fits](tolerances-and-fits.md). The rule for bearings in series is an example of [reliability engineering](../manufacturing-and-reliability/reliability-engineering.md).

@@ -2,7 +2,7 @@
 id: aerospace-engineering/aerodynamics/transonic-flight
 title: Transonic flight and swept wings
 summary: Compressibility corrections, critical Mach number, drag rise, and why airliners have swept wings.
-prerequisites: [fluid-dynamics/compressible-flow/supersonic-flow]
+prerequisites: [fluid-dynamics/compressible-flow/supersonic-flow, aerospace-engineering/aerodynamics/finite-wings-and-induced-drag]
 tags: [transonic, critical-mach-number, swept-wing, wave-drag, aerodynamics]
 aliases: [volo transonico, ala a freccia, numero di Mach critico]
 status: ai-draft
@@ -100,4 +100,4 @@ The curves in the figure add an empirical law often used with the Korn equation 
 - **Tip stall.** On a wing swept back, air in the boundary layer drifts outwards and the outer wing tends to stall first. The tips lie behind the centre of gravity, so losing their lift pitches the nose up, which makes the stall worse. Twist, fences and slats are used against it.
 - **Finite wings.** The simple sweep argument fails near the root and the tips, where the flow is not uniform along the span. Sweeping forwards gives the same cosine, but bending then tends to increase the angle of attack of the tips.
 
-*Finite wings and induced drag* treats the other large part of the drag. Both limits meet in the [Breguet range equation](../flight-mechanics/breguet-range-equation.md): range depends on the product of speed and lift-to-drag ratio, so the best cruise lies close to the start of the drag rise. The local shocks are those of [supersonic flow](../../fluid-dynamics/compressible-flow/supersonic-flow.md), here standing on a wing instead of in a nozzle.
+[Finite wings and induced drag](finite-wings-and-induced-drag.md) treats the other large part of the drag. Both limits meet in the [Breguet range equation](../flight-mechanics/breguet-range-equation.md): range depends on the product of speed and lift-to-drag ratio, so the best cruise lies close to the start of the drag rise. The local shocks are those of [supersonic flow](../../fluid-dynamics/compressible-flow/supersonic-flow.md), here standing on a wing instead of in a nozzle.

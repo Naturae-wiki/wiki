@@ -118,4 +118,4 @@ The pressure difference across the line is $\rho V\gamma$, because the two speed
 - **The infinite speed at the nose.** It is a product of zero thickness. A rounded nose has a high but finite suction peak. Pressures near the nose are wrong, while the lift is still good.
 - **What is missing.** Without viscosity there is no friction drag and no stall. The theory fails when the flow separates, and it needs a correction when the Mach number is no longer small.
 
-The result is the section law used in *finite wings and induced drag*, where downwash reduces the effective angle. A deflected flap is a kinked camber line, treated in [stall and high-lift devices](high-lift-devices.md). Compressibility divides the coefficients by a common factor, derived in [transonic flight](transonic-flight.md).
+The result is the section law used in [finite wings and induced drag](finite-wings-and-induced-drag.md), where downwash reduces the effective angle. A deflected flap is a kinked camber line, treated in [stall and high-lift devices](high-lift-devices.md). Compressibility divides the coefficients by a common factor, derived in [transonic flight](transonic-flight.md).

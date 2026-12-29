@@ -61,7 +61,7 @@ $$
 X_c(f_k) \approx T\sum_{n=0}^{N-1} x(nT)\,e^{-\mathrm{j}2\pi f_k nT} = T\,X[k] .
 $$
 
-The approximation is useful for $|f_k| < f_s/2$, after the upper bins are read as negative frequencies. Its error is exactly the aliasing: $T X[k]$ is the sum of $X_c(f_k - mf_s)$ over all integers $m$ (at a jump, the sample must be the mean of the two sides). A signal that continues outside the record is also cut by it, which spreads its spectral lines. That second effect has its own page, *spectral leakage and windows*.
+The approximation is useful for $|f_k| < f_s/2$, after the upper bins are read as negative frequencies. Its error is exactly the aliasing: $T X[k]$ is the sum of $X_c(f_k - mf_s)$ over all integers $m$ (at a jump, the sample must be the mean of the two sides). A signal that continues outside the record is also cut by it, which spreads its spectral lines. That second effect has its own page, [spectral leakage and windows](spectral-leakage-and-windows.md).
 
 ## Circular convolution
 

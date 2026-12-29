@@ -86,7 +86,7 @@ Halving the open-loop gain changes the result by $0.10\%$. These improvements be
 
 ## When feedback makes things worse
 
-Every pole of the amplifier adds up to $90^\circ$ of lag. If the total lag reaches $180^\circ$, the subtracted signal is in fact added. Should $|T| = 1$ at that frequency, then $T = -1$ and the denominator $1 + T$ vanishes: an output can exist with no input. If $|T|$ is larger than $1$ there, the oscillation normally grows. The distance from this condition is the *phase margin*,
+Every pole of the amplifier adds up to $90^\circ$ of lag. If the total lag reaches $180^\circ$, the subtracted signal is in fact added. Should $|T| = 1$ at that frequency, then $T = -1$ and the denominator $1 + T$ vanishes: an output can exist with no input. If $|T|$ is larger than $1$ there, the oscillation normally grows. The distance from this condition is the [phase margin](../../control-engineering/classical-control/gain-and-phase-margins.md),
 
 $$
 \mathrm{PM} = 180^\circ + \arg T(\mathrm{j}\omega_\text{c}), \qquad |T(\mathrm{j}\omega_\text{c})| = 1,

@@ -141,4 +141,4 @@ The two receivers above have $T_e = 109\unit{K}$ and $202\unit{K}$. With $T_a = 
 
 ## Connections
 
-The result feeds the choice of constellation in *digital modulation*. An [antenna array](antenna-arrays-and-beamforming.md) improves the account by raising the gain. In [radar](radar.md) the wave spreads twice, on the way out and on the way back, so the received power falls as $1/d^4$. [Satellite navigation](satellite-navigation.md) works with a signal below the noise in its own bandwidth and recovers it by correlation.
+The result feeds the choice of constellation in [digital modulation](digital-modulation.md). An [antenna array](antenna-arrays-and-beamforming.md) improves the account by raising the gain. In [radar](radar.md) the wave spreads twice, on the way out and on the way back, so the received power falls as $1/d^4$. [Satellite navigation](satellite-navigation.md) works with a signal below the noise in its own bandwidth and recovers it by correlation.

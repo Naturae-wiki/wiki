@@ -91,7 +91,7 @@ From the other side, the area between $x_0$ and the roller is $-\tfrac12\times 3
 
 Since $\dd M/\dd x = V$, a smooth maximum or minimum of $M$ inside the span lies where $V = 0$. If $V$ changes sign by a jump, at a point load or a support, $M$ has a peak in the form of a corner. The largest $|M|$ must therefore be sought at these sections, at the ends of the beam and on both sides of any applied couple.
 
-This matters because the greatest bending stress at a section is proportional to $|M|$, as shown in *stresses in beams*. In a beam with the same cross-section everywhere, equally strong in tension and compression, a bending failure is expected to begin where $|M|$ is largest, here $0.6\unit{m}$ from the point load and not under it. Three qualifications apply:
+This matters because the greatest bending stress at a section is proportional to $|M|$, as shown in [stresses in beams](stresses-in-beams.md). In a beam with the same cross-section everywhere, equally strong in tension and compression, a bending failure is expected to begin where $|M|$ is largest, here $0.6\unit{m}$ from the point load and not under it. Three qualifications apply:
 
 - A material weak in tension, such as unreinforced concrete, cracks on the tension side: the bottom where $M > 0$, the top where $M < 0$.
 - If the section varies along the beam, compare the stress at each section, not $M$ alone.
@@ -109,4 +109,4 @@ Common mistakes:
 
 **Limits.** The relations are pure equilibrium, so they hold whatever the material, provided the deflections are small enough for the original geometry to be used. Finding the reactions is a separate matter. With more supports than equilibrium can resolve, for example a beam on three supports, stiffness enters too: see [statically indeterminate structures](../structural-analysis/statically-indeterminate-structures.md).
 
-The moment diagram is the starting point for *beam deflections*, where $M(x)$ is integrated twice more. It also guides the placing of steel in [reinforced concrete beams](../structural-analysis/reinforced-concrete-beams.md).
+The moment diagram is the starting point for [beam deflections](beam-deflections.md), where $M(x)$ is integrated twice more. It also guides the placing of steel in [reinforced concrete beams](../structural-analysis/reinforced-concrete-beams.md).

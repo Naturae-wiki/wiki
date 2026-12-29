@@ -121,4 +121,4 @@ With an assumed $K = 4\unit{mm/year^{1/2}}$, the front reaches bars under $20\un
 - **Mixing up cube and cylinder strengths.** A cube gives a higher value, because friction at the plates restrains more of it.
 - **Counting on tensile strength.** Cracks from shrinkage or temperature may already have used it.
 
-Because concrete is weak in tension, steel is placed where tension acts, as in [reinforced concrete beams](../../structural-engineering/structural-analysis/reinforced-concrete-beams.md). The bond between bar and concrete transfers load as in *fibre composites*. Why flaws control brittle solids is explained in [fracture mechanics](../../continuum-mechanics/stress-and-constitutive-laws/fracture-mechanics.md).
+Because concrete is weak in tension, steel is placed where tension acts, as in [reinforced concrete beams](../../structural-engineering/structural-analysis/reinforced-concrete-beams.md). The bond between bar and concrete transfers load as in [fibre composites](fibre-composites.md). Why flaws control brittle solids is explained in [fracture mechanics](../../continuum-mechanics/stress-and-constitutive-laws/fracture-mechanics.md).

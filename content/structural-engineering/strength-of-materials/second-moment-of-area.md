@@ -105,9 +105,9 @@ The advantage has a direction. About the vertical axis the same I-section has on
 - **Adding $bh^3/12$ for parts whose centroids are off the axis.** In the T-section this would give $2.96$ instead of $8.84\times10^6\unit{mm^4}$.
 - **Using the theorem between two axes neither of which is centroidal.** Go through the centroid: subtract $Ad^2$ first, then add the new term.
 - **Confusing it with the [moment of inertia](../../mechanics/rigid-body/moment-of-inertia.md).** Engineers often use the same name and letter, but that quantity weights mass, is in $\mathrm{kg\,m^2}$ and governs rotation.
-- **Reading stiffness as strength.** The largest stress is $My_\text{max}/I$, so strength depends on the section modulus $I/y_\text{max}$, treated in *stresses in beams*.
+- **Reading stiffness as strength.** The largest stress is $My_\text{max}/I$, so strength depends on the section modulus $I/y_\text{max}$, treated in [stresses in beams](stresses-in-beams.md).
 - **Taking $J$ for the torsion of any section.** The polar moment gives the torsional stiffness of circular sections. For an open thin-walled section such as an I it greatly overestimates it; see [torsion of shafts](torsion-of-shafts.md).
 - **Bending about an arbitrary axis.** $M = EI_x/R$ with the beam curving in the plane of the load assumes that $x$ is a principal axis, for example when the section has an axis of symmetry along $x$ or $y$. An angle section loaded parallel to one leg also deflects sideways.
 - **Making the web ever thinner.** The integral keeps rewarding it, but thin plates in compression or shear buckle locally.
 
-The value of $I$ enters *beam deflections*, where the sag is inversely proportional to $EI$, and the [buckling of columns](column-buckling.md), where the smaller of the two principal second moments usually decides.
+The value of $I$ enters [beam deflections](beam-deflections.md), where the sag is inversely proportional to $EI$, and the [buckling of columns](column-buckling.md), where the smaller of the two principal second moments usually decides.

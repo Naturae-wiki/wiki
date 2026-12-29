@@ -2,7 +2,7 @@
 id: electrical-engineering/power-electronics/buck-converter
 title: "Buck converter"
 summary: "The step-down switching converter: volt-second balance, inductor ripple, output ripple and the limit of continuous conduction."
-prerequisites: [electromagnetism/circuits/rc-and-rl-circuits]
+prerequisites: [electromagnetism/circuits/rc-and-rl-circuits, electrical-engineering/power-electronics/power-semiconductor-switches]
 tags: [buck-converter, power-electronics, switching-converter, ripple]
 aliases: [convertitore buck, convertitore abbassatore, convertitore step-down]
 status: ai-draft
@@ -27,7 +27,7 @@ The switch S, usually a MOSFET, closes for a time $DT$ in every period $T = 1/f$
 - **Switch closed, for $DT$.** The diode is reverse biased. The inductor has $V_\text{in}$ at one end and $V_o$ at the other, so $v_L = V_\text{in} - V_o > 0$ and its current rises.
 - **Switch open, for $(1-D)T$.** The inductor current cannot jump, so it continues through the diode, which connects the left end of the inductor to the return rail. Now $v_L = -V_o$ and the current falls.
 
-The diode is essential: it gives the current a path when the switch opens. Without it, the inductor would produce a large voltage across the opening switch. The choice of these devices is discussed in *power semiconductor switches*.
+The diode is essential: it gives the current a path when the switch opens. Without it, the inductor would produce a large voltage across the opening switch. The choice of these devices is discussed in [power semiconductor switches](power-semiconductor-switches.md).
 
 ![Top: buck converter with switch S, diode D, inductor and output capacitor. Middle: inductor voltage in continuous conduction for 12 V in and 5 V out; the two shaded areas are equal. Bottom: inductor current with 10 microhenries at 500 kHz for three loads. At 0.1 A the current stops for part of the period, and the duty cycle has been reduced to 0.24 to keep 5 V.](../../../figures/electrical-engineering/power-electronics/buck-converter-waveforms.svg)
 

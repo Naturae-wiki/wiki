@@ -70,7 +70,7 @@ $$
 
 The width depends on the total length $Nd$ in wavelengths. It grows as $1/\cos\theta_0$ when the beam is turned away from broadside, because the array seen obliquely looks shorter.
 
-**Side lobes.** Between the zeros there are smaller maxima. For equal amplitudes and large $N$ the first is $13.3\unit{dB}$ below the main beam. Giving the outer elements smaller amplitudes lowers the side lobes and widens the beam, the same compromise as with *windows in spectral analysis*. Indeed the array factor is a Fourier sum, over position instead of time.
+**Side lobes.** Between the zeros there are smaller maxima. For equal amplitudes and large $N$ the first is $13.3\unit{dB}$ below the main beam. Giving the outer elements smaller amplitudes lowers the side lobes and widens the beam, the same compromise as with [windows in spectral analysis](../digital-signal-processing/spectral-leakage-and-windows.md). Indeed the array factor is a Fourier sum, over position instead of time.
 
 ## Grating lobes
 

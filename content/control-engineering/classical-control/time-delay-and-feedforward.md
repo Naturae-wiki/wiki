@@ -2,7 +2,7 @@
 id: control-engineering/classical-control/time-delay-and-feedforward
 title: "Dead time, feedforward and cascade control"
 summary: "Why delay limits every feedback loop, the Smith predictor, and how extra measurements improve a loop."
-prerequisites: [control-engineering/classical-control/pid-control]
+prerequisites: [control-engineering/classical-control/pid-control, control-engineering/classical-control/gain-and-phase-margins]
 tags: [control, dead-time, smith-predictor, feedforward, cascade-control]
 aliases: ["tempo morto e predittore di Smith", "azione in avanti", "controllo in cascata"]
 references:
@@ -33,7 +33,7 @@ $$
 C(s)G(s) = \frac{K_pK}{\tau}\,\frac{e^{-Ls}}{s} .
 $$
 
-Its modulus is $K_pK/(\tau\omega)$, which equals $1$ at the crossover $\omega_{gc} = K_pK/\tau$. The phase there is $-90^\circ$ from the integrator and $-\omega_{gc}L$ from the delay. The *phase margin*, in radians, is therefore
+Its modulus is $K_pK/(\tau\omega)$, which equals $1$ at the crossover $\omega_{gc} = K_pK/\tau$. The phase there is $-90^\circ$ from the integrator and $-\omega_{gc}L$ from the delay. The [phase margin](gain-and-phase-margins.md), in radians, is therefore
 
 $$
 \mathrm{PM} = \frac{\pi}{2} - \omega_{gc}L .

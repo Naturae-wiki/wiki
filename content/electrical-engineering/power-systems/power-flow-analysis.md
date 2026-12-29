@@ -2,7 +2,7 @@
 id: electrical-engineering/power-systems/power-flow-analysis
 title: "Power flow analysis"
 summary: "The nonlinear equations that link voltages and powers at the nodes of a grid, per-unit quantities, and their solution by Newton's method."
-prerequisites: [electrical-engineering/circuit-analysis/nodal-and-mesh-analysis, numerical-analysis/core-algorithms/root-finding]
+prerequisites: [electrical-engineering/circuit-analysis/nodal-and-mesh-analysis, numerical-analysis/core-algorithms/root-finding, electrical-engineering/power-systems/power-transmission-lines]
 tags: [power-systems, power-flow, newton-method, per-unit]
 aliases: ["calcolo dei flussi di potenza", "load flow", "ripartizione dei flussi di potenza"]
 status: ai-draft
@@ -30,7 +30,7 @@ $$
 
 The results are pure numbers, marked p.u. With these bases the factors $3$ and $\sqrt3$ disappear, so $S = VI^*$ holds for the three-phase power. If the base voltages have the ratio of the transformer, an ideal transformer disappears as well: its referred impedance has the same per-unit value on both sides, because $Z_b$ changes with the square of the voltage, as the impedance does.
 
-Take the $400\unit{kV}$, $200\unit{km}$ line of the page on *overhead lines*: $R = 6\unit{\Omega}$, $X = 65.5\unit{\Omega}$, and a susceptance of $343\unit{\mu S}$ at each end. With $S_b = 500\unit{MVA}$ the base impedance is $400^2/500 = 320\unit{\Omega}$. The series impedance is $0.01875 + \mathrm j0.2047$ and each end susceptance is $343\times10^{-6}\times320 = 0.1098$. Here $\mathrm j$ is the imaginary unit.
+Take the $400\unit{kV}$, $200\unit{km}$ line of the page on [overhead lines](power-transmission-lines.md): $R = 6\unit{\Omega}$, $X = 65.5\unit{\Omega}$, and a susceptance of $343\unit{\mu S}$ at each end. With $S_b = 500\unit{MVA}$ the base impedance is $400^2/500 = 320\unit{\Omega}$. The series impedance is $0.01875 + \mathrm j0.2047$ and each end susceptance is $343\times10^{-6}\times320 = 0.1098$. Here $\mathrm j$ is the imaginary unit.
 
 ## The equations
 

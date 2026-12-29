@@ -107,4 +107,4 @@ Near the ground the pilot raises the nose to slow down and then raises the colle
 - **Speed limit.** At high speed the retreating blade nears stall while the advancing tip nears the speed of sound: at $60\unit{m/s}$ its Mach number is already $0.79$.
 - **Limits.** The formulas fail in steep powered descent, where the rotor sinks into its own wake. Close to the ground the hover power is lower than calculated.
 
-The power curve has the same origin as that of aircraft in *steady flight*, and the airfoil limits come from [stall](../aerodynamics/high-lift-devices.md) and [transonic flow](../aerodynamics/transonic-flight.md).
+The power curve has the same origin as that of aircraft in [steady flight](steady-level-flight.md), and the airfoil limits come from [stall](../aerodynamics/high-lift-devices.md) and [transonic flow](../aerodynamics/transonic-flight.md).

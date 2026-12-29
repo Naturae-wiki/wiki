@@ -2,7 +2,7 @@
 id: control-engineering/classical-control/nyquist-stability-criterion
 title: "Nyquist stability criterion"
 summary: "Counting encirclements of the point -1 by the open-loop frequency response to know the stability of the closed loop."
-prerequisites: [signals-and-systems/linear-systems/bode-plots, analysis/complex-analysis/residue-theorem]
+prerequisites: [signals-and-systems/linear-systems/bode-plots, analysis/complex-analysis/residue-theorem, control-engineering/classical-control/block-diagrams]
 tags: [control, stability, feedback, frequency-response]
 aliases: ["criterio di Nyquist", "diagramma di Nyquist"]
 references:
@@ -20,7 +20,7 @@ A feedback loop sends a signal round a circle: through the controller, through t
 
 ## Statement
 
-Let $L(s)$ be the **loop transfer function**, the product of all blocks met in one trip round a loop with negative feedback (see *block diagrams*). It is a dimensionless function of the Laplace variable $s = \sigma + \mathrm{j}\omega$, where $\mathrm{j}$ is the imaginary unit, and $\sigma$ and the angular frequency $\omega$ are in $\mathrm{rad/s}$. The closed-loop transfer functions have the denominator $1 + L(s)$, so the closed-loop poles are the solutions of
+Let $L(s)$ be the **loop transfer function**, the product of all blocks met in one trip round a loop with negative feedback (see [block diagrams](block-diagrams.md)). It is a dimensionless function of the Laplace variable $s = \sigma + \mathrm{j}\omega$, where $\mathrm{j}$ is the imaginary unit, and $\sigma$ and the angular frequency $\omega$ are in $\mathrm{rad/s}$. The closed-loop transfer functions have the denominator $1 + L(s)$, so the closed-loop poles are the solutions of
 
 $$
 1 + L(s) = 0 .
@@ -104,4 +104,4 @@ The limit is $K = 8$, where the curve passes through $-1$. The closed-loop equat
 - **Plotting the wrong function.** The curve is the open loop $L$, not the closed loop $L/(1+L)$.
 - **Hidden cancellations.** If a controller zero cancels an unstable plant pole, that pole disappears from $L$ but stays in the system. The criterion applied to the simplified $L$ does not see it.
 
-The criterion applies to linear time-invariant loops. It gives a yes or no and a number of poles. How *close* the curve comes to $-1$ is the subject of *gain and phase margins*. [Describing functions](../digital-and-nonlinear-control/describing-functions.md) extend the idea, approximately, to relays and saturation, and [robust control](../digital-and-nonlinear-control/robust-control.md) uses the distance from $-1$ to allow for an uncertain model.
+The criterion applies to linear time-invariant loops. It gives a yes or no and a number of poles. How *close* the curve comes to $-1$ is the subject of [gain and phase margins](gain-and-phase-margins.md). [Describing functions](../digital-and-nonlinear-control/describing-functions.md) extend the idea, approximately, to relays and saturation, and [robust control](../digital-and-nonlinear-control/robust-control.md) uses the distance from $-1$ to allow for an uncertain model.

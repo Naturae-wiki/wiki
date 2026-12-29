@@ -118,7 +118,7 @@ where $P$ is the shaft power. For a fixed blade angle, small $J$ means a large a
 
 ## Worked example
 
-The light aircraft of *steady flight performance* cruises at $V = 55\unit{m/s}$ at sea level and needs $T = 1098\unit{N}$. Let $D = 1.9\unit{m}$ and $n = 40\unit{s^{-1}}$ ($2400$ turns per minute).
+The light aircraft of [steady flight performance](steady-level-flight.md) cruises at $V = 55\unit{m/s}$ at sea level and needs $T = 1098\unit{N}$. Let $D = 1.9\unit{m}$ and $n = 40\unit{s^{-1}}$ ($2400$ turns per minute).
 
 1. $A = 2.84\unit{m^2}$ and $C = 0.209$, so $w = 2.74\unit{m/s}$ and $\eta_i = 0.953$. The pressure jump is only $387\unit{Pa}$.
 2. $J = 55/(40\cdot1.9) = 0.724$.

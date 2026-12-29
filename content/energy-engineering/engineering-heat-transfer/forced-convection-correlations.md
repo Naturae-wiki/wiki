@@ -112,10 +112,10 @@ With mass flow rate $\dot m = 0.312\unit{kg/s}$, an energy balance on a slice $\
 
 - **Dimensions.** $\mathrm{Nu}$: $\mathrm{W/(m^2\,K)}\cdot\mathrm{m}/(\mathrm{W/(m\,K)}) = 1$.
 - **Speed.** Turbulent pipe flow has $h \propto U^{0.8}$. Doubling the speed raises $h$ by $74\%$, but by the Blasius friction law the pumping power, close to $U^{2.8}$, rises about sevenfold.
-- **Which conductivity?** $\mathrm{Nu}$ uses $k$ of the *fluid*. The similar *Biot number* uses $k$ of the solid.
+- **Which conductivity?** $\mathrm{Nu}$ uses $k$ of the *fluid*. The similar [Biot number](transient-heat-conduction.md) uses $k$ of the solid.
 - **Wrong regime.** At $\mathrm{Re} = 2000$ the water pipe would have $h = 3.66\,k/D = 115\unit{W/(m^2\,K)}$ far from the inlet, not the value of the turbulent formula. Check $\mathrm{Re}$ first.
 - **Wrong length or temperature.** Each correlation states its length and the temperature for the properties: usually the mean of wall and stream for a plate, and the bulk value in a pipe.
 - **Too many digits.** Errors of $10$ to $25\%$ are normal. Rough walls, bends, short pipes and strongly variable viscosity need corrections.
 - **Liquid metals.** For very small $\mathrm{Pr}$ conduction reaches across the whole stream, and these formulas fail.
 
-The coefficient $h$ then enters a [thermal resistance network](thermal-resistance-networks.md) as $1/(hA)$, and two of them form the overall coefficient of a [heat exchanger](heat-exchangers.md). If the fluid changes phase at the wall, other mechanisms take over: see *boiling and condensation*.
+The coefficient $h$ then enters a [thermal resistance network](thermal-resistance-networks.md) as $1/(hA)$, and two of them form the overall coefficient of a [heat exchanger](heat-exchangers.md). If the fluid changes phase at the wall, other mechanisms take over: see [boiling and condensation](boiling-and-condensation.md).

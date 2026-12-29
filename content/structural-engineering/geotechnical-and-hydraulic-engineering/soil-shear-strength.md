@@ -111,7 +111,7 @@ This difference decides which moment is critical. Under an embankment on soft cl
 
 **Dimensions.** $\tan\varphi'$ and $N_\varphi$ are pure numbers, so each term of the criterion is a stress.
 
-**Limiting cases.** With $c' = 0$ and $\sigma'_3 = 0$ the formula gives $\sigma'_1 = 0$: dry sand cannot stand as an unsupported column. With $\varphi = 0$ and $c = c_u$, $N_\varphi = 1$ and $\sigma_1 - \sigma_3 = 2c_u$, the undrained result. This is also the form of the Tresca *yield criterion* for metals.
+**Limiting cases.** With $c' = 0$ and $\sigma'_3 = 0$ the formula gives $\sigma'_1 = 0$: dry sand cannot stand as an unsupported column. With $\varphi = 0$ and $c = c_u$, $N_\varphi = 1$ and $\sigma_1 - \sigma_3 = 2c_u$, the undrained result. This is also the form of the Tresca [yield criterion](../strength-of-materials/yield-criteria.md) for metals.
 
 Mistakes to avoid:
 

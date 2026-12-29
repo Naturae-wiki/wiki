@@ -112,4 +112,4 @@ More detail is not always better. A model for control should be right about the 
 
 ## Where it leads
 
-Models of single parts are joined by *block diagrams*, and their [transient response](transient-response.md) follows from the time constants found here. When the parameters cannot be computed from physics, [system identification](../digital-and-nonlinear-control/system-identification.md) estimates them from measured inputs and outputs.
+Models of single parts are joined by [block diagrams](block-diagrams.md), and their [transient response](transient-response.md) follows from the time constants found here. When the parameters cannot be computed from physics, [system identification](../digital-and-nonlinear-control/system-identification.md) estimates them from measured inputs and outputs.

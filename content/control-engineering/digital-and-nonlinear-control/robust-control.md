@@ -2,7 +2,7 @@
 id: control-engineering/digital-and-nonlinear-control/robust-control
 title: "Robust control"
 summary: "Keeping stability and performance when the model is uncertain: sensitivity functions, the small-gain theorem and the waterbed effect."
-prerequisites: [control-engineering/state-space-control/state-space-models]
+prerequisites: [control-engineering/state-space-control/state-space-models, control-engineering/classical-control/gain-and-phase-margins]
 tags: [control, robustness, sensitivity, uncertainty]
 aliases: ["controllo robusto", "funzione di sensitività", "teorema del piccolo guadagno"]
 status: ai-draft
@@ -38,7 +38,7 @@ $$
 S(s) + T(s) = 1 .
 $$
 
-At one frequency both cannot be small. The usual compromise is $|S|$ small at low frequencies, where references and loads act, and $|T|$ small at high frequencies, where noise and model errors dominate. The largest value of $|S(\mathrm{j}\omega)|$ is the peak sensitivity $M_s$ of the *gain and phase margins* page, the inverse of the shortest distance from the Nyquist curve to $-1$.
+At one frequency both cannot be small. The usual compromise is $|S|$ small at low frequencies, where references and loads act, and $|T|$ small at high frequencies, where noise and model errors dominate. The largest value of $|S(\mathrm{j}\omega)|$ is the peak sensitivity $M_s$ of the [gain and phase margins](../classical-control/gain-and-phase-margins.md) page, the inverse of the shortest distance from the Nyquist curve to $-1$.
 
 ## Robust stability
 

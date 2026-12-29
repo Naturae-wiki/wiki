@@ -2,7 +2,7 @@
 id: materials-engineering/microstructure-and-metals/precipitation-hardening
 title: "Aluminium alloys and precipitation hardening"
 summary: "Solution treatment, quenching and ageing, and why an aluminium alloy reaches a peak strength and then softens."
-prerequisites: [materials-engineering/microstructure-and-metals/phase-transformation-kinetics]
+prerequisites: [materials-engineering/microstructure-and-metals/phase-transformation-kinetics, materials-engineering/microstructure-and-metals/strengthening-of-metals]
 tags: [aluminium, precipitation-hardening, ageing, dislocations, heat-treatment]
 aliases: ["indurimento per precipitazione", "invecchiamento delle leghe di alluminio", "bonifica delle leghe di alluminio"]
 status: ai-draft
@@ -44,7 +44,7 @@ $$
 n = \frac{f}{\pi r^2}
 $$
 
-particles per unit area, because their sections of area about $\pi r^2$ cover the fraction $f$ of it. From the page on *strengthening* we take two results. A dislocation with Burgers vector $b$ has a line tension $T_\ell \approx Gb^2/2$, with $G$ the shear modulus. Under a shear stress $\tau$ it bends to a radius $R = T_\ell/(\tau b)$.
+particles per unit area, because their sections of area about $\pi r^2$ cover the fraction $f$ of it. From the page on [strengthening](strengthening-of-metals.md) we take two results. A dislocation with Burgers vector $b$ has a line tension $T_\ell \approx Gb^2/2$, with $G$ the shear modulus. Under a shear stress $\tau$ it bends to a radius $R = T_\ell/(\tau b)$.
 
 **Small particles are cut.** Shearing a particle creates new interface or disorder inside it. Let this cost an effective energy $\gamma$ per unit area, in $\mathrm{J/m^2}$. When the line advances by $\dd x$ through a particle of width about $2r$, it creates an area $2r\,\dd x$, so the particle resists with a force $F = 2r\gamma$.
 
@@ -124,4 +124,4 @@ At the peak there are $n_V = f/(\tfrac43\pi r^{*3}) \approx 9\times10^{21}$ part
 - **Reading the model as exact.** Real particles in these alloys are often discs or rods, with a spread of sizes, and their coherency strain also resists dislocations. Using the free gap $L - 2r$ instead of $L$ raises the bypass stress at the peak from $84$ to $110\unit{MPa}$. Only the trends and orders of magnitude are reliable.
 - **Heating a finished part.** Service or welding near the ageing temperature continues the ageing. The strength lost is not recovered on cooling.
 
-Heat-treatable aluminium alloys include the 2000 series (with copper), the 6000 series (magnesium and silicon) and the 7000 series (zinc and magnesium). The 5000 series, with magnesium, is instead strengthened mainly by solid solution and cold work. Particles rich in copper can also make an alloy less resistant to corrosion, which matters in [corrosion protection](corrosion-protection.md). The same principle, with particles that stay stable at much higher temperatures, is the basis of nickel [superalloys](titanium-alloys-and-superalloys.md). *Hardness testing* is the usual quick way to follow an ageing curve.
+Heat-treatable aluminium alloys include the 2000 series (with copper), the 6000 series (magnesium and silicon) and the 7000 series (zinc and magnesium). The 5000 series, with magnesium, is instead strengthened mainly by solid solution and cold work. Particles rich in copper can also make an alloy less resistant to corrosion, which matters in [corrosion protection](corrosion-protection.md). The same principle, with particles that stay stable at much higher temperatures, is the basis of nickel [superalloys](titanium-alloys-and-superalloys.md). [Hardness testing](../mechanical-behaviour/hardness-testing.md) is the usual quick way to follow an ageing curve.

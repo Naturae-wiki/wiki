@@ -34,7 +34,7 @@ $$
 = T\,\frac{\sin(\omega T/2)}{\omega T/2}\;e^{-\mathrm{j}\omega T/2} .
 $$
 
-The sampler contributes a factor $1/T$ at low frequency, which cancels the $T$. For $\omega T \ll 1$ the fraction is close to $1$, and what remains is a delay of **half a sampling period**. In a feedback loop, delay means less *phase margin*: about $\omega_cT/2$ radians at the crossover frequency $\omega_c$.
+The sampler contributes a factor $1/T$ at low frequency, which cancels the $T$. For $\omega T \ll 1$ the fraction is close to $1$, and what remains is a delay of **half a sampling period**. In a feedback loop, delay means less [phase margin](../classical-control/gain-and-phase-margins.md): about $\omega_cT/2$ radians at the crossover frequency $\omega_c$.
 
 ## The plant seen from the computer
 

@@ -2,7 +2,7 @@
 id: electrical-engineering/analog-electronics/differential-amplifiers
 title: "Differential amplifiers and current mirrors"
 summary: "The matched transistor pair that amplifies a difference and rejects what is common, biased and loaded by current mirrors."
-prerequisites: []
+prerequisites: [electrical-engineering/analog-electronics/single-stage-amplifiers]
 tags: [differential-amplifier, current-mirror, common-mode-rejection, analog-electronics]
 aliases: ["amplificatore differenziale", "coppia differenziale", "specchio di corrente"]
 status: ai-draft
@@ -37,7 +37,7 @@ $$
 
 ## How the pair splits the current
 
-Q1 and Q2 have the same saturation current $I_S$ and the same temperature. Their emitters are joined, so $v_{BE1} - v_{BE2} = v_1 - v_2 = v_d$. Neglect the Early effect. The exponential law $i_C = I_Se^{v_{BE}/V_T}$ of the *transistor*, with thermal voltage $V_T$, gives for the ratio of the currents
+Q1 and Q2 have the same saturation current $I_S$ and the same temperature. Their emitters are joined, so $v_{BE1} - v_{BE2} = v_1 - v_2 = v_d$. Neglect the Early effect. The exponential law $i_C = I_Se^{v_{BE}/V_T}$ of the [transistor](small-signal-models.md), with thermal voltage $V_T$, gives for the ratio of the currents
 
 $$
 \frac{i_{C1}}{i_{C2}} = e^{v_d/V_T} .
@@ -56,7 +56,7 @@ The common-mode voltage does not appear, as long as the tail current is constant
 
 Now add the finite resistance $R_\text{EE}$, in $\Omega$, that the tail source has for signals. By symmetry the two cases separate.
 
-**Differential input.** One transistor receives $+v_d/2$, the other $-v_d/2$. The currents change by opposite amounts, so the current in the tail and the voltage of the joined emitters do not change. That node is a signal ground. Each half is a *common-emitter stage* with input $\pm v_d/2$:
+**Differential input.** One transistor receives $+v_d/2$, the other $-v_d/2$. The currents change by opposite amounts, so the current in the tail and the voltage of the joined emitters do not change. That node is a signal ground. Each half is a [common-emitter stage](single-stage-amplifiers.md) with input $\pm v_d/2$:
 
 $$
 v_{c1} = -g_mR_C\frac{v_d}{2}, \quad v_{c2} = +g_mR_C\frac{v_d}{2}

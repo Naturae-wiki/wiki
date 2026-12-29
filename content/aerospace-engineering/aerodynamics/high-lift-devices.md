@@ -106,4 +106,4 @@ For comparison, the devices of the Boeing 747-400 are reported to increase the w
 - **The whole wing.** The maximum of a wing is lower than that of its section, since not all sections reach their limit together. Designers try to make the inner wing stall first, so that the ailerons near the tips keep working.
 - **Limits of the formulas.** The flap result is for small angles and attached flow. Maximum lift itself depends on viscosity and turbulence, and is found from experiments, in [wind tunnels](wind-tunnels.md) and in flight, or from detailed computation.
 
-The stall speed is the left end of the curves in *steady flight performance*. The sweep that helps in [transonic flight](transonic-flight.md) lowers the maximum lift, which makes good high-lift devices more important on fast aircraft.
+The stall speed is the left end of the curves in [steady flight performance](../flight-mechanics/steady-level-flight.md). The sweep that helps in [transonic flight](transonic-flight.md) lowers the maximum lift, which makes good high-lift devices more important on fast aircraft.
