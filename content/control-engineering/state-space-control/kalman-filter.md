@@ -26,7 +26,7 @@ $$
 x_{k+1} = Fx_k + Gu_k + w_k, \qquad y_k = Cx_k + v_k .
 $$
 
-Here $x_k$ is the state, $u_k$ the known input and $y_k$ the measurement. For a continuous model sampled with period $h$, $F = e^{Ah}$. The **process noise** $w_k$ stands for unknown pushes and model errors, and the **measurement noise** $v_k$ for sensor errors. Both have zero mean, with covariance matrices $Q$ and $R$. These are not the weights of the *linear-quadratic regulator*, although the letters are the same. The noises are independent from step to step, of each other and of the initial state.
+Here $x_k$ is the state, $u_k$ the known input and $y_k$ the measurement. For a continuous model sampled with period $h$, $F = e^{Ah}$. The **process noise** $w_k$ stands for unknown pushes and model errors, and the **measurement noise** $v_k$ for sensor errors. Both have zero mean, with covariance matrices $Q$ and $R$. These are not the weights of the [linear-quadratic regulator](linear-quadratic-regulator.md), although the letters are the same. The noises are independent from step to step, of each other and of the initial state.
 
 A covariance matrix holds the variances of the components on its diagonal and their covariances off it. The filter carries two objects: the estimate $\hat x_k$, and the covariance $P_k$ of the error $x_k - \hat x_k$. A superscript minus marks values before the measurement $y_k$ is used.
 
@@ -133,4 +133,4 @@ In the simulated run of the figure, the root-mean-square error is $1.07\unit{m}$
 
 The method given here is for linear models. For nonlinear ones, the extended Kalman filter linearises around the current estimate, and it can fail when the error is large compared with the range where the linearisation holds.
 
-With a constant gain, the filter has the structure of a *state observer*. The observer's designer chooses the gain through its eigenvalues, while here it follows from the noise. Finding the steady gain means solving a Riccati equation, the dual of the one in the *linear-quadratic regulator*. Feeding the estimate to that regulator gives the linear-quadratic-Gaussian controller, usually run on a computer as described in *digital control*.
+With a constant gain, the filter has the structure of a [state observer](state-observers.md). The observer's designer chooses the gain through its eigenvalues, while here it follows from the noise. Finding the steady gain means solving a Riccati equation, the dual of the one in the [linear-quadratic regulator](linear-quadratic-regulator.md). Feeding the estimate to that regulator gives the linear-quadratic-Gaussian controller, usually run on a computer as described in [digital control](../digital-and-nonlinear-control/digital-control.md).

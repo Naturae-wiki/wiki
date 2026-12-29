@@ -105,7 +105,7 @@ Take a conductor of radius $3\unit{mm}$ in plastic with $k = 0.15\unit{W/(m\,K)}
 - **Forgetting the films.** Using air temperatures with the resistance of the solid alone overestimates the loss. The error is large for thin or conducting walls, such as a single pane of glass.
 - **Adding U-values in series.** Resistances add in series; values of $UA$ add in parallel.
 - **Assuming perfect contact.** Two pressed solids touch at few points, and the gaps add a **contact resistance** in series.
-- **Using the network with storage or sources.** The derivations assume steady flow and no heat generated inside an element. While temperatures are changing, storage matters, as in *transient conduction*.
+- **Using the network with storage or sources.** The derivations assume steady flow and no heat generated inside an element. While temperatures are changing, storage matters, as in [transient conduction](transient-heat-conduction.md).
 - **Treating $h$ as a constant of the surface.** It depends on the flow, and often on size and temperature, so $r_c = k/h$ is an estimate.
 
 The same circuits return in [fins and heat sinks](fins-and-heat-sinks.md), which lower the film resistance by adding area, in [heat exchangers](heat-exchangers.md), where $UA$ measures the size of the exchanger, and in [radiation between surfaces](radiation-between-surfaces.md), where the resistances act between radiosities instead of temperatures.

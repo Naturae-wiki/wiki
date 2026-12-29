@@ -136,4 +136,4 @@ The matrix in brackets is invertible for every $\lambda\neq0$. For position erro
 
 The computed angles are as accurate as the geometric model: errors in link lengths or encoder zeros pass directly to the hand.
 
-Inverse kinematics turns the points of a task into joint values, between which [trajectory generation](trajectory-generation.md) builds smooth motions. When obstacles matter, the choice among solutions becomes part of *sampling-based motion planning*.
+Inverse kinematics turns the points of a task into joint values, between which [trajectory generation](trajectory-generation.md) builds smooth motions. When obstacles matter, the choice among solutions becomes part of [sampling-based motion planning](../perception-and-navigation/sampling-based-motion-planning.md).

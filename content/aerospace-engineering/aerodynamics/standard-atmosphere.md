@@ -123,4 +123,4 @@ The aircraft performs as if it were about $1000\unit{m}$ higher than the runway.
 
 The model leaves out humidity, wind, weather and the change of tropopause height with latitude and season. Non-standard days are often described by a temperature offset, such as ISA $+20\unit{K}$, with the pressure kept at its standard value and the density recomputed, as in the example. Why real air cools with height is a question for [atmospheric thermodynamics](../../geophysics/atmosphere-and-ocean/atmospheric-thermodynamics.md).
 
-The density table is an input to *steady flight performance*, where it links lift to speed. The temperature sets the Mach number used in *transonic flight*, and the nearly exponential fall of density shapes the deceleration in *atmospheric re-entry*.
+The density table is an input to [steady flight performance](../flight-mechanics/steady-level-flight.md), where it links lift to speed. The temperature sets the Mach number used in [transonic flight](transonic-flight.md), and the nearly exponential fall of density shapes the deceleration in [atmospheric re-entry](../spaceflight/atmospheric-reentry.md).

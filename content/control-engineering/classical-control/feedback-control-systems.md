@@ -111,7 +111,7 @@ The final change is $-353/660 = -0.54\unit{m/s}$, smaller by the factor $1 + L_0
 
 **A different plant.** For a constant reference the closed-loop gain is $T(0) = 10/11 = 0.909$. If the plant gain falls by 20%, $L_0$ becomes $8$ and $T(0) = 8/9 = 0.889$. The loss is 2.2% instead of 20%.
 
-The value $0.909$ also shows a limit: a request for $1\unit{m/s}$ more produces only $0.91\unit{m/s}$. A proportional controller needs a nonzero error to hold a changed force. How to remove the remainder is the subject of *steady-state error*.
+The value $0.909$ also shows a limit: a request for $1\unit{m/s}$ more produces only $0.91\unit{m/s}$. A proportional controller needs a nonzero error to hold a changed force. How to remove the remainder is the subject of [steady-state error](steady-state-error.md).
 
 ## The price: stability
 
@@ -144,4 +144,4 @@ The reason is delay. At $2.05\unit{rad/s}$ the three lags together shift the pha
 
 The analysis assumes a linear, time-invariant loop. Real actuators saturate: an engine at full power gives no further correction, and the loop is then effectively open.
 
-The algebra of such loops is treated in *block diagrams*. Stability limits can be found from the coefficients with the [Routh-Hurwitz criterion](routh-hurwitz-criterion.md) or from the frequency response with the [Nyquist criterion](nyquist-stability-criterion.md), and the distance from the limit is measured by *gain and phase margins*. A widely used controller that balances speed, accuracy and stability is the [PID controller](pid-control.md).
+The algebra of such loops is treated in [block diagrams](block-diagrams.md). Stability limits can be found from the coefficients with the [Routh-Hurwitz criterion](routh-hurwitz-criterion.md) or from the frequency response with the [Nyquist criterion](nyquist-stability-criterion.md), and the distance from the limit is measured by [gain and phase margins](gain-and-phase-margins.md). A widely used controller that balances speed, accuracy and stability is the [PID controller](pid-control.md).

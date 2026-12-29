@@ -2,7 +2,7 @@
 id: structural-engineering/strength-of-materials/column-buckling
 title: "Buckling of columns"
 summary: "The critical load of a slender column, effective length, slenderness ratio, and why real columns fail below Euler's value."
-prerequisites: [differential-equations/ordinary-differential-equations/second-order-linear-odes]
+prerequisites: [differential-equations/ordinary-differential-equations/second-order-linear-odes, structural-engineering/strength-of-materials/beam-deflections]
 tags: [buckling, columns, stability, slenderness]
 aliases: ["instabilità a carico di punta", "carico critico euleriano", "instabilità delle colonne"]
 status: ai-draft
@@ -22,7 +22,7 @@ Press down on the end of a thin plastic ruler standing on a table. At first it s
 
 Take a straight, uniform, elastic column of length $L$ (in $\mathrm{m}$), pinned at both ends so that the ends can rotate but not move sideways. It carries an axial compressive force of magnitude $P$ (in $\mathrm{N}$) through its axis. Its Young's modulus is $E$ (in $\mathrm{Pa}$) and its [second moment of area](second-moment-of-area.md) is $I$ (in $\mathrm{m^4}$). On this page $P$ and the stresses derived from it are magnitudes of compression, the usual choice for columns; with tension positive they would carry a minus sign.
 
-Suppose the column is slightly bent, with a sideways deflection $w(x)$ at distance $x$ from one end. Cut it at $x$. The load acts along the line through the pins, at distance $w$ from the cut section, so the section carries a bending moment of magnitude $Pw$. This moment curves the column towards the line of the load, so the curvature is negative where $w$ is positive. For small slopes the equation of *beam deflections* gives
+Suppose the column is slightly bent, with a sideways deflection $w(x)$ at distance $x$ from one end. Cut it at $x$. The load acts along the line through the pins, at distance $w$ from the cut section, so the section carries a bending moment of magnitude $Pw$. This moment curves the column towards the line of the load, so the curvature is negative where $w$ is positive. For small slopes the equation of [beam deflections](beam-deflections.md) gives
 
 $$
 EI\,\frac{\dd^2 w}{\dd x^2} = -Pw
@@ -125,4 +125,4 @@ A solid round bar with the same area has a diameter of $29.9\unit{mm}$ and buckl
 - **Checking stress alone.** At $64\unit{kN}$ the mean stress in the tube is only $39\%$ of yield, yet the tube is at its critical load.
 - **Forgetting other modes.** Thin walls can wrinkle locally, and open thin-walled sections can twist as they buckle. Neither is covered here.
 
-The model assumes a linear elastic material, small slopes, negligible self-weight and a load that keeps its direction. The critical loads are eigenvalues of a boundary value problem, in the same sense as the [eigenvalues](../../algebra/linear-algebra/eigenvalues-and-eigenvectors.md) of a matrix. *Energy methods* give approximate values when the section varies, and the choice of loads and margins belongs to *structural loads and safety*.
+The model assumes a linear elastic material, small slopes, negligible self-weight and a load that keeps its direction. The critical loads are eigenvalues of a boundary value problem, in the same sense as the [eigenvalues](../../algebra/linear-algebra/eigenvalues-and-eigenvectors.md) of a matrix. [Energy methods](energy-methods-for-structures.md) give approximate values when the section varies, and the choice of loads and margins belongs to [structural loads and safety](../structural-analysis/structural-loads-and-safety.md).

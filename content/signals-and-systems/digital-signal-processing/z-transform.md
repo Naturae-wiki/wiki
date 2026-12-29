@@ -122,4 +122,4 @@ $$
 
 The method applies to linear systems with constant coefficients. If the coefficients change with time, or the arithmetic saturates or rounds, the algebra holds only approximately or not at all.
 
-The z-transform is the working language of the pages that follow. *FIR filters* have no feedback, so their poles can lie only at the origin. *IIR filters* place poles inside the circle to obtain sharp responses, and *digital control* uses the same circle to judge a sampled feedback loop.
+The z-transform is the working language of the pages that follow. [FIR filters](fir-filters.md) have no feedback, so their poles can lie only at the origin. [IIR filters](iir-filters.md) place poles inside the circle to obtain sharp responses, and [digital control](../../control-engineering/digital-and-nonlinear-control/digital-control.md) uses the same circle to judge a sampled feedback loop.

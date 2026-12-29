@@ -99,8 +99,8 @@ A motor delivers $20\unit{N\,m}$ at $1450\unit{rpm}$, that is $151.8\unit{rad/s}
 ## Mistakes and limits
 
 - **Using $z_r/z_s$ for a planetary set with a held ring.** That is the ratio with the *carrier* held, here $-2.5$. Holding the ring gives $+3.5$, because the carrier's own turn is added.
-- **"Gears roll without sliding."** The pitch circles do. The flanks roll and slide, except at the instant when contact is at $P$, which is one reason why gears need *lubrication*.
+- **"Gears roll without sliding."** The pitch circles do. The flanks roll and slide, except at the instant when contact is at $P$, which is one reason why gears need [lubrication](hydrodynamic-lubrication.md).
 - **Too few teeth.** When a standard rack-shaped tool cuts a small pinion, it removes part of the useful flank near the root (undercutting) if $z < 2/\sin^2\alpha$, which is $17.1$ for $20^\circ$. Shifting the cutter or using helical teeth allows fewer.
 - **Contact that is not continuous.** A new pair of teeth must meet before the old pair separates. The mean number of pairs in contact, the contact ratio, must exceed $1$. For the example, with teeth projecting one module beyond the pitch circle, it is $1.61$.
 
-The model assumes rigid, perfectly spaced teeth. Real teeth bend under load, so the ratio fluctuates slightly and gears whine. Tooth roots loaded once per turn can crack by *fatigue*. The tooth forces computed above are the starting point for *shaft design*.
+The model assumes rigid, perfectly spaced teeth. Real teeth bend under load, so the ratio fluctuates slightly and gears whine. Tooth roots loaded once per turn can crack by [fatigue](../../materials-engineering/mechanical-behaviour/fatigue-of-materials.md). The tooth forces computed above are the starting point for [shaft design](shaft-design.md).

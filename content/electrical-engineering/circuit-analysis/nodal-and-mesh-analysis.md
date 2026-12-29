@@ -123,8 +123,8 @@ The solution is $v_0 = 12\unit{V}$, the same $v_1$ and $v_2$, and $j = -2.25\uni
 
 Which method is shorter depends on the count: $N-1$ node equations less one for each voltage source, against $B-N+1$ mesh equations less one for each current source.
 
-Linearity is essential for the matrix form. For diodes and transistors KCL still holds, but the equations are nonlinear. They are solved by repeated linearisation, or replaced by *small-signal models* near an operating point.
+Linearity is essential for the matrix form. For diodes and transistors KCL still holds, but the equations are nonlinear. They are solved by repeated linearisation, or replaced by [small-signal models](../analog-electronics/small-signal-models.md) near an operating point.
 
 ## Connections
 
-The linearity of $\mathbf G\,\mathbf v = \mathbf I$ is the origin of superposition and of the Thévenin and Norton equivalents in [network theorems](../../electromagnetism/circuits/network-theorems.md). With alternating sources of a single frequency, the same rules hold with [phasors](../../electromagnetism/circuits/phasors.md) for voltages and complex admittances for conductances. For transients the entries become functions of $s$, as in [circuits in the Laplace domain](laplace-circuit-analysis.md). On the scale of a national grid, the nodal matrix is the starting point of *power flow analysis*.
+The linearity of $\mathbf G\,\mathbf v = \mathbf I$ is the origin of superposition and of the Thévenin and Norton equivalents in [network theorems](../../electromagnetism/circuits/network-theorems.md). With alternating sources of a single frequency, the same rules hold with [phasors](../../electromagnetism/circuits/phasors.md) for voltages and complex admittances for conductances. For transients the entries become functions of $s$, as in [circuits in the Laplace domain](laplace-circuit-analysis.md). On the scale of a national grid, the nodal matrix is the starting point of [power flow analysis](../power-systems/power-flow-analysis.md).
