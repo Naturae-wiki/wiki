@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 340" width="780" height="340" font-family="sans-serif">
+<circle cx="390" cy="150" r="70" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="20" y="60" width="220" height="175" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M100 110 L100 200" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M180 200 L180 110" fill="none" stroke="#8C3B2E" stroke-width="1.5"/>
+<path d="M390 60 L390 240" fill="none" stroke="#2F5D7C" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M608 145 L672 145" fill="none" stroke="#B07A2A" stroke-width="2.5"/>
+<path d="M100 200 L103.5 191.7 L96.5 191.7 Z" fill="#2b2724"/>
+<path d="M180 110 L176.5 118.3 L183.5 118.3 Z" fill="#8C3B2E"/>
+<circle cx="360" cy="110" r="14" fill="#8a837c" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="420" cy="195" r="14" fill="#8a837c" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="560" cy="150" r="46" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="700" cy="150" r="26" fill="#dfe8d5" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M672 145 L663.7 141.5 L663.7 148.5 Z" fill="#B07A2A"/>
+<text x="130" y="29.2" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">Diffusion (Am, HgMn)</text>
+<text x="390" y="29.2" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">Magnetic spots (Ap)</text>
+<text x="650" y="29.2" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">Mass transfer (Ba, CH, S)</text>
+<text x="130" y="82.2" font-size="12" fill="#2b2724" text-anchor="middle">calm atmosphere, slow rotation</text>
+<text x="105" y="222.2" font-size="12" fill="#2b2724" text-anchor="middle">gravity: He, Ca, Sc sink</text>
+<text x="180" y="102.2" font-size="12" fill="#8C3B2E" text-anchor="middle">radiation lifts</text>
+<text x="130" y="266.6" font-size="13" fill="#2b2724" text-anchor="middle">surface: some metals up,</text>
+<text x="130" y="284.6" font-size="13" fill="#2b2724" text-anchor="middle">Ca and Sc down</text>
+<text x="420" y="66.2" font-size="12" fill="#2F5D7C">magnetic axis</text>
+<text x="390" y="266.6" font-size="13" fill="#2b2724" text-anchor="middle">Cr, Sr, rare-earth spots;</text>
+<text x="390" y="284.6" font-size="13" fill="#2b2724" text-anchor="middle">lines vary as the star turns</text>
+<text x="560" y="154.9" font-size="14" fill="#2b2724" text-anchor="middle">AGB</text>
+<text x="700" y="154.9" font-size="14" fill="#2b2724" text-anchor="middle">star</text>
+<text x="640" y="122.2" font-size="12" fill="#B07A2A" text-anchor="middle">C, s-elements</text>
+<text x="650" y="266.6" font-size="13" fill="#2b2724" text-anchor="middle">later: white dwarf + star</text>
+<text x="650" y="284.6" font-size="13" fill="#2b2724" text-anchor="middle">rich in Ba and C</text>
+</svg>

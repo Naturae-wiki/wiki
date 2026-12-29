@@ -98,4 +98,4 @@ Albedo is not simply "how white a surface looks". A high geometric albedo with a
 
 ## Connections
 
-This page builds on the energy balance of the [planetary equilibrium temperature](planetary-equilibrium-temperature.md), which needs the Bond albedo. Later pages use the geometric albedo to turn brightness into size, for *asteroid spectral types and composition*, *near-Earth objects and the impact hazard* and the *large trans-Neptunian objects*, and the ring reflectivities appear in *planetary ring systems*.
+This page builds on the energy balance of the [planetary equilibrium temperature](planetary-equilibrium-temperature.md), which needs the Bond albedo. Later pages use the geometric albedo to turn brightness into size, for *asteroid spectral types and composition*, *near-Earth objects and the impact hazard* and the *large trans-Neptunian objects*, and the ring reflectivities appear in [planetary ring systems](../planetary-rings/planetary-ring-systems.md).

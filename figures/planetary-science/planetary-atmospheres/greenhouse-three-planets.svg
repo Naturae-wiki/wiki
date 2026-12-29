@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="sans-serif">
+<path d="M80 60 L80 330 L600 330" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M75 330 L80 330" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M75 262.5 L80 262.5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M75 195 L80 195" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M75 127.5 L80 127.5" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M75 60 L80 60" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M80 262.5 L600 262.5" fill="none" stroke="#d8d2ca" stroke-width="0.8"/>
+<path d="M80 195 L600 195" fill="none" stroke="#d8d2ca" stroke-width="0.8"/>
+<path d="M80 127.5 L600 127.5" fill="none" stroke="#d8d2ca" stroke-width="0.8"/>
+<path d="M80 60 L600 60" fill="none" stroke="#d8d2ca" stroke-width="0.8"/>
+<rect x="112.7" y="248" width="50" height="82" fill="#d5e1ea" stroke="#2F5D7C" stroke-width="1.5" stroke-dasharray="5 3"/>
+<rect x="170.7" y="83.6" width="50" height="246.4" fill="#ecd9d4" stroke="#8C3B2E" stroke-width="1.5"/>
+<rect x="286" y="244" width="50" height="86" fill="#d5e1ea" stroke="#2F5D7C" stroke-width="1.5" stroke-dasharray="5 3"/>
+<rect x="344" y="232.8" width="50" height="97.2" fill="#ecd9d4" stroke="#8C3B2E" stroke-width="1.5"/>
+<rect x="459.3" y="259" width="50" height="71" fill="#d5e1ea" stroke="#2F5D7C" stroke-width="1.5" stroke-dasharray="5 3"/>
+<rect x="517.3" y="259.1" width="50" height="70.9" fill="#ecd9d4" stroke="#8C3B2E" stroke-width="1.5"/>
+<rect x="330" y="46" width="26" height="16" fill="#d5e1ea" stroke="#2F5D7C" stroke-width="1.5" stroke-dasharray="5 3"/>
+<rect x="330" y="72" width="26" height="16" fill="#ecd9d4" stroke="#8C3B2E" stroke-width="1.5"/>
+<text x="71" y="334.2" font-size="12" fill="#2b2724" text-anchor="end">0</text>
+<text x="71" y="266.7" font-size="12" fill="#2b2724" text-anchor="end">200</text>
+<text x="71" y="199.2" font-size="12" fill="#2b2724" text-anchor="end">400</text>
+<text x="71" y="131.7" font-size="12" fill="#2b2724" text-anchor="end">600</text>
+<text x="71" y="64.2" font-size="12" fill="#2b2724" text-anchor="end">800</text>
+<text x="80" y="50.5" font-size="13" fill="#2b2724">temperature (K)</text>
+<text x="137.7" y="240.5" font-size="13" fill="#2F5D7C" text-anchor="middle">243</text>
+<text x="195.7" y="76.2" font-size="13" fill="#8C3B2E" text-anchor="middle">730</text>
+<text x="166.7" y="352.9" font-size="14" fill="#2b2724" text-anchor="middle">Venus</text>
+<text x="311" y="236.5" font-size="13" fill="#2F5D7C" text-anchor="middle">255</text>
+<text x="369" y="225.4" font-size="13" fill="#8C3B2E" text-anchor="middle">288</text>
+<text x="340" y="352.9" font-size="14" fill="#2b2724" text-anchor="middle">Earth</text>
+<text x="484.3" y="251.6" font-size="13" fill="#2F5D7C" text-anchor="middle">210</text>
+<text x="542.3" y="251.7" font-size="13" fill="#8C3B2E" text-anchor="middle">210</text>
+<text x="513.3" y="352.9" font-size="14" fill="#2b2724" text-anchor="middle">Mars</text>
+<text x="364" y="58.5" font-size="13" fill="#2b2724">emission temperature (computed)</text>
+<text x="364" y="84.5" font-size="13" fill="#2b2724">surface temperature (measured)</text>
+</svg>

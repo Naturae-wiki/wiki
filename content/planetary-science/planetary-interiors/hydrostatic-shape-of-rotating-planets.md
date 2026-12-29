@@ -116,4 +116,4 @@ Flattening is not caused by the centrifugal effect alone pushing the equator out
 
 ## Where this leads
 
-The page builds on [hydrostatic pressure](../../fluid-dynamics/fluid-statics/hydrostatic-pressure.md), and the tidal analogue of the same balance appears in *tidal deformation and Love numbers*. Clairaut's relation links the shape to the quadrupole of the gravity field, developed on *planetary gravity fields and the J2 coefficient*, and the position between the two limits leads to the *moment of inertia factor*, the standard measure of central condensation.
+The page builds on [hydrostatic pressure](../../fluid-dynamics/fluid-statics/hydrostatic-pressure.md), and the tidal analogue of the same balance appears in [tidal deformation and Love numbers](../magnetospheres-and-tides/tidal-deformation-and-love-numbers.md). Clairaut's relation links the shape to the quadrupole of the gravity field, developed on *planetary gravity fields and the J2 coefficient*, and the position between the two limits leads to the *moment of inertia factor*, the standard measure of central condensation.

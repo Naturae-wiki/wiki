@@ -94,4 +94,4 @@ The most frequent error is to measure an apparent dip and record it as the true 
 
 ## Connections
 
-This page needs only school trigonometry. Later structural geology pages use it constantly: *stereographic projection in structural geology* plots planes and lines on nets so that intersections and rotations can be found without computation, and the pages on *folds*, *faults and Anderson's theory of faulting* and *joints and fractures* describe their structures in these terms. *Stress in the crust* uses the same language to describe the orientation of the principal stresses.
+This page needs only school trigonometry. Later structural geology pages use it constantly: *stereographic projection in structural geology* plots planes and lines on nets so that intersections and rotations can be found without computation, and the pages on *folds*, *faults and Anderson's theory of faulting* and *joints and fractures* describe their structures in these terms. [Stress in the crust](stress-in-the-crust.md) uses the same language to describe the orientation of the principal stresses.

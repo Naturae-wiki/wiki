@@ -123,4 +123,4 @@ The most frequent mistake is subtracting right ascensions and treating the resul
 
 ## Where this is used
 
-The pole triangle extended to the zenith becomes the astronomical triangle linking hour angle, declination, altitude and azimuth, the basis of *diurnal motion* and of *transformations between celestial coordinate systems*. The same separations are needed for proper motions, for the *aberration of starlight*, and for the Sun's position along the ecliptic in *the ecliptic and the Sun's annual motion*.
+The pole triangle extended to the zenith becomes the astronomical triangle linking hour angle, declination, altitude and azimuth, the basis of *diurnal motion* and of *transformations between celestial coordinate systems*. The same separations are needed for proper motions, for the [aberration of starlight](aberration-of-starlight.md), and for the Sun's position along the ecliptic in *the ecliptic and the Sun's annual motion*.
