@@ -106,7 +106,7 @@ The conclusion is that these mutations occur without regard to their usefulness.
 - **"A large variance is bad technique."** The control samples, handled in the same way, vary little.
 - **"Random means that all mutations are equally likely."** Here it means only that they are not directed by need. Rates differ between sites and conditions, and stress can raise them.
 - **Confusing mutant frequency with mutation rate.** A jackpot culture has a high frequency and an ordinary rate.
-- **Scope.** The test concerns this kind of resistance under this lethal agent. Cells that all die at once cannot adapt afterwards. Work on starved, non-dividing bacteria from the 1980s onwards, begun by John Cairns, reopened the question of whether some mutations appear under selection, and its interpretation was much debated.
+- **Scope.** The test concerns this kind of resistance under this lethal agent. Cells that all die at once cannot adapt afterwards. Work on bacteria under nutritional stress, notably a 1988 paper by John Cairns and colleagues, reopened the question of whether some mutations appear under selection, and its interpretation was much debated.
 - **Assumptions.** If mutants grow more slowly, or only part of the culture is plated, the formulas need corrections.
 
 ## Connections

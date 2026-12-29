@@ -25,7 +25,12 @@ references:
     author: "Wikipedia contributors"
     url: "https://en.wikipedia.org/wiki/Limb_development"
     license: "CC-BY-SA-4.0"
-    note: "FGF10 induction of the ectoderm, Tbx5 and Tbx4, ridge removal and rescue by FGF beads, status of the progress zone model, Wnt7a and Engrailed-1, cell death between digits."
+    note: "FGF10 induction of the ectoderm, Tbx5 and Tbx4, ridge removal and rescue by FGF beads, progress zone and early specification, retinoic acid, Wnt7a and Engrailed-1, cell death between digits."
+  - title: "Data-driven modelling of a gene regulatory network for cell fate decisions in the growing limb bud"
+    author: "Manu Uzkudun, Luciano Marcon, James Sharpe"
+    url: "https://doi.org/10.15252/msb.20145882"
+    license: "CC-BY-4.0"
+    note: "Proximo-distal models: opposing signals from trunk (retinoic acid) and ridge (FGF), and the lack of consensus on how important retinoic acid is."
   - title: "Biology 2e, Amphibians"
     author: "Mary Ann Clark, Matthew Douglas, Jung Choi"
     url: "https://github.com/openstax/osbooks-biology-bundle/blob/d2779c2edfb435e75047325434fe2fe93d5aa120/modules/m66590/index.cnxml"
@@ -99,7 +104,7 @@ The minimum is in the middle: $2e^{-0.5\,w/\lambda}\,C_0 = 0.155\,C_0$. This is 
 
 **Digits can form without Shh.** Shh works largely by preventing the protein Gli3 from being cut into a repressor. Mice that lack Gli3 have many similar digits, even if Shh is also absent. The spacing of digits seems to come from self-organisation, of the kind studied in *Turing patterns*, while Shh influences their number and identity.
 
-**The proximo-distal axis is not settled either.** In the older "progress zone" model, cells measure how long they have spent under the ridge. Newer models give a larger part to opposing signals, retinoic acid from the trunk and FGFs from the ridge. Neither fits all the data. *Hox* genes take part: mice without both Hoxa13 and Hoxd13 fail to form normal digits, while the upper limb is present.
+**The proximo-distal axis is not settled either.** In the older "progress zone" model, cells measure how long they have spent under the ridge. A rival model has the three segments specified already in the early bud, before they expand. Neither fits all the data. Later models give a larger part to opposing signals, retinoic acid from the trunk and FGFs from the ridge. The role of retinoic acid is disputed, however: experiments with mice that cannot make it suggest that the pattern of the limb does not need it. *Hox* genes take part: mice without both Hoxa13 and Hoxd13 fail to form normal digits, while the upper limb is present.
 
 ## From fins to limbs
 

@@ -26,6 +26,11 @@ references:
     url: "https://doi.org/10.3390/biom16010022"
     license: "CC-BY-4.0"
     note: "Diameter of the Xenopus laevis egg, about 1.2 mm."
+  - title: "Unraveling the regulative development and molecular mechanisms of identical sea urchin twins"
+    author: "Haruka Suzuki, Junko Yaguchi, Koki Tsuyuzaki, Shunsuke Yaguchi"
+    url: "https://doi.org/10.1038/s41467-025-63111-z"
+    license: "CC-BY-4.0"
+    note: "Sea urchin blastomeres isolated at the 2-cell stage each develop into a complete individual."
   - title: "Cleavage (embryo)"
     author: "Wikipedia contributors"
     url: "https://en.wikipedia.org/wiki/Cleavage_(embryo)"
@@ -103,7 +108,7 @@ In many blastulas the outer cells become a sealed epithelium. They pump ions, ma
 
 ## Mammals: slow and different
 
-A mammalian egg has little yolk and cleaves slowly, with divisions roughly 12 to 24 hours apart that soon lose synchrony. Gap phases are present from early on in the mouse. The embryo's genes start early as well: mainly at the two-cell stage in the mouse, around the eight-cell stage in humans. The threshold model above does not describe these embryos.
+The egg of a placental mammal has little yolk and cleaves slowly, with divisions roughly 12 to 24 hours apart that soon lose synchrony. Gap phases are present from early on in the mouse. The embryo's genes start early as well: mainly at the two-cell stage in the mouse, around the eight-cell stage in humans. The threshold model above does not describe these embryos.
 
 At about the eight-cell stage in the mouse, the cells flatten against each other, held by E-cadherin. This is **compaction**. Cells on the outside and inside then take different paths. The outer ones form the **trophoblast**, which pumps fluid inwards and will contribute to the placenta. The inner ones form the **inner cell mass**, the source of the embryo itself and of some of its membranes. The whole is a **blastocyst**. It resembles a blastula with a cavity, but its outer wall, the trophoblast, does not normally become part of the body.
 

@@ -26,11 +26,16 @@ references:
     url: "https://doi.org/10.3390/plants10050908"
     license: "CC-BY-4.0"
     note: "3.5 ATP and 2 NADPH per oxygenation against 3 ATP and 2 NADPH per carboxylation; ratio of oxygenation to carboxylation as twice Gamma* over C; ammonia release."
+  - title: "Uncertainty in measurements of the photorespiratory CO2 compensation point and its impact on models of leaf photosynthesis"
+    author: "Berkley J. Walker et al."
+    url: "https://doi.org/10.1007/s11120-017-0369-8"
+    license: "CC-BY-4.0"
+    note: "Gamma* in tobacco, soybean and wheat: 3.6 to 4.5 Pa at 25 °C (about 36 to 45 ppm), rising with temperature, dependent on method."
   - title: "C4 carbon fixation"
     author: "Wikipedia contributors"
     url: "https://en.wikipedia.org/wiki/C4_carbon_fixation"
     license: "CC-BY-SA-4.0"
-    note: "Share of species and of land carbon fixation, number of origins, crops, subtypes, water lost per carbon dioxide in C3 and C4 grasses at 30 °C."
+    note: "Share of species and of land carbon fixation, number of origins, crops, subtypes, PEP remade via AMP, single-cell C4, water lost per carbon dioxide in C3 and C4 grasses at 30 °C."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -53,7 +58,7 @@ $$
 \phi = \frac{2\,\Gamma^*}{C}.
 $$
 
-$\Gamma^*$ rises with temperature, for two reasons: rubisco discriminates less well between the gases when warm, and $\mathrm{CO_2}$ loses solubility faster than $\mathrm{O_2}$ does. A typical value for C3 leaves in air is about $43$ parts per million (ppm) at 25 °C. With an internal concentration of $280\unit{ppm}$ this gives $\phi = 0.31$: about three oxygenations for every ten carboxylations, and 15% of the carbon fixed is released again.
+$\Gamma^*$ rises with temperature, for two reasons: rubisco discriminates less well between the gases when warm, and $\mathrm{CO_2}$ loses solubility faster than $\mathrm{O_2}$ does. A typical value for C3 leaves in air is about $43$ parts per million (ppm) at 25 °C; measurements range from about 36 to 45, depending on the method and the species. With an internal concentration of $280\unit{ppm}$ this gives $\phi = 0.31$: about three oxygenations for every ten carboxylations, and 15% of the carbon fixed is released again.
 
 ## C4: a pump between two cells
 

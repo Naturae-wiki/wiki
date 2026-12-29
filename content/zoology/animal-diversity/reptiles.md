@@ -15,7 +15,7 @@ references:
     author: "Wikipedia contributors"
     url: "https://en.wikipedia.org/wiki/Reptile"
     license: "CC-BY-SA-4.0"
-    note: "Species counts of 2013 (9193, 327, 25, 1), origin about 310 to 320 Ma, paraphyly of the traditional class, sex determination by temperature."
+    note: "Species counts of 2013 (9193, 327, 25, 1), about 12,000 today, doubts on Hylonomus, origin about 310 to 320 Ma, paraphyly of the traditional class, sex determination by temperature."
   - title: "Using genes as characters and a parsimony analysis to explore the phylogenetic position of turtles"
     author: "B. Lu, W. Yang, Q. Dai, J. Fu"
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3836853/"
@@ -26,6 +26,11 @@ references:
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3628916/"
     license: "CC-BY-3.0"
     note: "Abstract read: one-way airflow in crocodilian lungs, similar in pattern and anatomy to that of birds."
+  - title: "Earliest amniote tracks recalibrate the timeline of tetrapod evolution"
+    author: "Long et al."
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12119326/"
+    license: "CC-BY-4.0"
+    note: "Checked: clawed footprints from the earliest Carboniferous of Australia, attributed to amniotes, at least 35 to 40 million years older than the previous record."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -35,7 +40,7 @@ A frog keeps its skin damp and usually leaves its eggs in water. A lizard can li
 
 ## Amniotes: vertebrates with a new kind of egg
 
-Reptiles, birds and mammals are the **amniotes**, named after one membrane of the egg, the amnion. The oldest skeletons of reptiles are roughly $310$ to $320$ million years old, from the Carboniferous; the small, lizard-like *Hylonomus* is among the earliest. Footprints with claws from Australia, described in 2025, suggest that amniotes arose at least $35$ million years earlier, near the start of that period.
+Reptiles, birds and mammals are the **amniotes**, named after one membrane of the egg, the amnion. The oldest skeletons of reptiles are roughly $310$ to $320$ million years old, from the Carboniferous; the small, lizard-like *Hylonomus* is usually counted among the earliest, although its exact place has been questioned. Footprints with claws from Australia, described in 2025, suggest that amniotes arose at least $35$ million years earlier, near the start of that period.
 
 Early on the amniotes split into two branches. One, the **synapsids**, has mammals as its living members. The other, the **sauropsids**, led to all living reptiles and birds. Skulls help to tell the fossils apart. Behind the eye, synapsids have one opening for the jaw muscles on each side, and **diapsids**, the group containing most sauropsids, have two. The openings are often altered later. Living turtles have none, although most evidence places them inside the diapsids, and birds have lost the bars of bone that separated them.
 
@@ -86,7 +91,7 @@ Units check: $(\mathrm{m^2/s})(\mathrm{mol/m^3})/(\mathrm{mol\,m^{-3}\,s^{-1}}) 
 
 ## The living groups
 
-The counts below are those of a 2013 tally of $9546$ species. New species are described every year, so today's totals are higher.
+The counts below are those of a 2013 tally of $9546$ species. New species are described every year, so today's totals are higher, about $12\,000$ in all.
 
 - **Squamates** (lizards and snakes, $9193$ species, $96\,\%$). They have a mobile skull. In snakes the two halves of the lower jaw are not firmly joined in front, so the mouth can open around large prey. Snakes evolved from lizards with legs, and limbs were lost or reduced many other times, as in the slow worm. "Lizard" is thus also a name for a group minus one of its branches.
 - **Tuatara** (*Sphenodon punctatus*, New Zealand; some authors have counted two species). It looks like a lizard but is the sole survivor of a separate line, the sister group of squamates.

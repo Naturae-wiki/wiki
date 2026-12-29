@@ -26,6 +26,11 @@ references:
     url: "https://github.com/openstax/osbooks-biology-bundle/blob/d2779c2edfb435e75047325434fe2fe93d5aa120/modules/m66513/index.cnxml"
     license: "CC-BY-4.0"
     note: "Shotgun sequencing, contigs, reads from both ends of a fragment."
+  - title: "Unicycler: Resolving bacterial genome assemblies from short and long sequencing reads"
+    author: "Ryan R. Wick, Louise M. Judd, Claire L. Gorrie, Kathryn E. Holt"
+    url: "https://doi.org/10.1371/journal.pcbi.1005595"
+    license: "CC-BY-4.0"
+    note: "Short reads are smaller than many bacterial repeats, so short-read assemblies are fragmented into dozens of contigs; long reads can complete them."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -72,7 +77,7 @@ Reads of $15\,000$ bases with $T=1500$ need far less: $n\approx15$ already at $C
 
 ## What repeats do
 
-By this formula a bacterial genome should close into one piece at coverage 30 with short reads. Real assemblies from short reads often stop at dozens or hundreds of contigs, and adding coverage hardly helps. The model left out repeats.
+By this formula a bacterial genome should close into one piece at coverage 30 with short reads. Real bacterial assemblies from short reads usually stop at dozens of contigs or more, and adding coverage hardly helps. The model left out repeats.
 
 ![Left: expected number of contigs, on a logarithmic scale, against coverage for a repeat-free genome of 4 million bases. The solid red curve for reads of 150 bases rises to about 15 thousand and falls to about one near coverage 20; the dashed blue curve for reads of 15 kb reaches one before coverage 10. Right: a genome A R B R C R D, and the graph built from reads shorter than R. The three copies merge into one node, and two orders of B and C fit it.](../../../figures/genetics/genetic-methods/contigs-coverage-and-repeats.svg)
 

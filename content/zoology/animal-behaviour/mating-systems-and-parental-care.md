@@ -15,7 +15,7 @@ references:
     author: "Wikipedia contributors"
     url: "https://en.wikipedia.org/wiki/Parental_care"
     license: "CC-BY-SA-4.0"
-    note: "Checked: shares of care by sex in birds, mammals and fishes; paternity, order of gamete release and association with the young as explanations."
+    note: "Checked: shares of care by sex in birds and fishes; maternal care in all mammals; paternity, order of gamete release and association with the young as explanations."
   - title: "What Amphibians Can Teach Us About the Evolution of Parental Care"
     author: "Eva Ringler, Bibiana Rojas, Jennifer L. Stynoski, Lisa M. Schulte"
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7616154/"
@@ -31,6 +31,16 @@ references:
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8042933/"
     license: "CC-BY-4.0"
     note: "Checked: polygyny threshold model; reduced male care for polygynously mated females; second females similar to monogamous ones in recruits and grand-offspring, few cases, support not convincing."
+  - title: "Paternal care and litter size coevolution in mammals"
+    author: "Paula Stockley, Liane Hobson"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4855383/"
+    license: "CC-BY-4.0"
+    note: "Checked: care by males is uncommon in mammals, with known examples in around 10% of genera."
+  - title: "No evidence of immediate fitness benefits of within-season divorce in monogamous birds"
+    author: "Antica Culina, Lyanne Brouwer"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9091848/"
+    license: "CC-BY-4.0"
+    note: "Checked: extra-pair young occur in socially monogamous birds, in 16% of broods on average over 18 species, from 0 to 65%."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -49,7 +59,7 @@ The picture to keep in mind is a budget. Time and energy spent on present young 
 | **Polyandry** | several × one | jacanas, some pipefishes |
 | **Promiscuity** (polygynandry) | several × several | many mammals and fishes |
 
-**Social** monogamy, a pair that shares a nest or territory, need not be **genetic** monogamy: paternity tests on many pair-living birds have found young fathered by males outside the pair.
+**Social** monogamy, a pair that shares a nest or territory, need not be **genetic** monogamy: paternity tests on many pair-living birds have found young fathered by males outside the pair, in some species in more than half of the broods and in others in none.
 
 Polygyny comes in several forms. A male may defend *resources* that females need, such as a feeding place; he may defend a *group of females* directly, as in the harems of elephant seals; or males may gather on a display ground, a **lek**, where females visit, choose a mate and leave, as in sage grouse. Some males can monopolise mates more easily when females, or what they need, are clumped, and when females are not all receptive on the same day. When females are scattered and hard to find, a male may do better by staying with one.
 
@@ -57,7 +67,7 @@ Polygyny comes in several forms. A male may defend *resources* that females need
 
 Most animals give their young nothing after the eggs are laid. Where care exists, the caring sex differs strikingly between groups:
 
-- **Mammals:** females care in every species, because they produce milk. In about 95% they do so without the male.
+- **Mammals:** females care in every species, because they produce milk. In most they do so without the male: care by fathers is known in around 10% of genera.
 - **Birds:** in about 90% of species both parents care.
 - **Fishes:** counting genera with care, male-only care is the most common pattern, ahead of both parents and of the female alone, roughly in the ratio 9 : 3 : 1.
 - **Amphibians:** about 10–20% of species care, with male-only and female-only care in similar proportions.

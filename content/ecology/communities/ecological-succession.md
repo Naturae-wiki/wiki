@@ -26,6 +26,11 @@ references:
     url: "https://en.wikipedia.org/wiki/Ecological_succession"
     license: "CC-BY-SA-4.0"
     note: "Views of Clements, Gleason (1926), Tansley and Whittaker on the climax; autogenic and allogenic change; course of diversity."
+  - title: "Disturbance–diversity models: what do they really predict and how are they tested?"
+    author: "J. Robin Svensson, Mats Lindegarth, Per R. Jonsson, Henrik Pavia"
+    url: "https://doi.org/10.1098/rspb.2011.2620"
+    license: "CC-BY-3.0"
+    note: "Found via PubMed. Intermediate disturbance hypothesis; cites a review of 85 articles in which 19 showed a hump for species richness."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

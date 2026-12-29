@@ -21,6 +21,11 @@ references:
     url: "https://github.com/openstax/osbooks-biology-bundle/blob/d2779c2edfb435e75047325434fe2fe93d5aa120/modules/m66513/index.cnxml"
     license: "CC-BY-4.0"
     note: "DNA microarrays: fragments fixed to a slide or chip, used to detect gene expression."
+  - title: "Transcriptomics technologies"
+    author: "Lowe, Shirley, Bleackley, Dolan, Shafee"
+    url: "https://doi.org/10.1371/journal.pcbi.1005457"
+    license: "CC-BY-4.0"
+    note: "PLoS Computational Biology 2017, found through PubMed: the dynamic range of microarrays is limited by saturation of the fluorescence."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

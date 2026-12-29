@@ -26,6 +26,11 @@ references:
     url: "https://en.wikipedia.org/wiki/Holocene_extinction"
     license: "CC-BY-SA-4.0"
     note: "Current rates put at 100 to 1000 times background; IPBES 2019: about one million species at risk and order of drivers; Barnosky 2011 on the mass extinction question."
+  - title: "Species Extinction Curves Under Emergent Spatiotemporal Land-Use Processes and the Role of Protected Areas"
+    author: "Nao Takashina, Buntarou Kusumoto"
+    url: "https://doi.org/10.1002/ece3.74433"
+    license: "CC-BY-4.0"
+    note: "Found via PubMed. Extinction debt as delayed extinction, from a few years to 570 years; the species-area relation can overestimate extinctions."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -71,7 +76,7 @@ about twelve times the background.
 
 ## A second method: from habitat to species
 
-The other approach starts from the area of habitat destroyed. By the *species–area relation*, an area $A$ holds about $S = kA^z$ species, where $k$ and $z$ are constants and $z$ is often between $0.2$ and $0.35$. If a fraction $h$ of the habitat is removed, the area left is $(1-h)A$ and the constant $k$ cancels:
+The other approach starts from the area of habitat destroyed. By the *species–area relation*, an area $A$ holds about $S = kA^z$ species, where $k$ and $z$ are constants and $z$ is less than $1$, usually a few tenths. If a fraction $h$ of the habitat is removed, the area left is $(1-h)A$ and the constant $k$ cancels:
 
 $$
 \frac{S_\text{lost}}{S} = 1 - \frac{k\,[(1-h)A]^z}{kA^z} = 1-(1-h)^z .

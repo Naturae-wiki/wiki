@@ -10,7 +10,7 @@ references:
     author: "Wikipedia contributors"
     url: "https://en.wikipedia.org/wiki/Molecular_clock"
     license: "CC-BY-SA-4.0"
-    note: "Zuckerkandl and Pauling, carp cytochrome c, Sarich and Wilson, rates in bacteria, seabirds and turtles, node and tip calibration, relaxed clocks, saturation."
+    note: "Zuckerkandl and Pauling, carp cytochrome c, Sarich and Wilson, rates of weakly constrained DNA, ribosomal RNA genes and turtles, node and tip calibration, relaxed clocks, saturation."
   - title: "Biology 2e, Proteins"
     author: "Mary Ann Clark, Matthew Douglas, Jung Choi"
     url: "https://github.com/openstax/osbooks-biology-bundle/blob/d2779c2edfb435e75047325434fe2fe93d5aa120/modules/m66442/index.cnxml"
@@ -100,7 +100,7 @@ The unknown $c$ and the unknown date drop out. A strict clock predicts $a-b=0$ o
 
 The test cannot detect a rate that changed equally in both lineages, and the outgroup must really lie outside.
 
-Vincent Sarich and Allan Wilson used this reasoning in 1967 on albumins, compared through immune reactions. Human and chimpanzee were about equally distant from New World monkeys, and a calibrated clock put their split at about 4 to 6 million years ago. Current estimates are similar or somewhat older.
+Vincent Sarich and Allan Wilson used this reasoning in 1967 on albumins, compared through immune reactions. Human and chimpanzee were about equally distant from New World monkeys, and a calibrated clock put their split at about 4 to 6 million years ago. Many later estimates are similar or somewhat older.
 
 ## Why the clock runs unevenly
 
@@ -112,7 +112,7 @@ Each symbol in $r = f_0\mu/g$ may vary.
 - **Population size.** For slightly harmful mutations the substitution rate rises in small populations.
 - **Positive selection** adds bursts of substitutions.
 
-The differences can be large. One study found turtles running at about one-eighth of the rate of small mammals. Counts are also often more scattered than Poisson statistics allow.
+The differences can be large. One study put the mitochondrial DNA of turtles at about one-eighth of the rate then usually assumed for animals. Counts are also often more scattered than Poisson statistics allow.
 
 **Relaxed clocks** let each branch have its own rate, drawn from a common distribution or similar to that of the branch before it. Rates, dates and calibrations are then estimated together, usually with Bayesian methods. A sequence distance contains only the product of rate and time, so the separation of the two rests on the calibrations and on the assumed model.
 

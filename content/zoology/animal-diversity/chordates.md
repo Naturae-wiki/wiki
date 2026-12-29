@@ -21,6 +21,11 @@ references:
     url: https://en.wikipedia.org/wiki/Chordate
     license: CC-BY-SA-4.0
     note: "Checked: species numbers of the three subphyla, Olfactores, pharyngeal openings and stomochord of hemichordates."
+  - title: "Hox gene cluster of the ascidian, Halocynthia roretzi, reveals multiple ancient steps of cluster disintegration during ascidian evolution"
+    author: "Sekigami et al."
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5602962/
+    license: CC-BY-4.0
+    note: "Checked: the lancelet (amphioxus) has a single Hox gene cluster, as the common ancestor of chordates probably had."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

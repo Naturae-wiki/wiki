@@ -26,6 +26,11 @@ references:
     url: "https://github.com/openstax/osbooks-biology-bundle/blob/d2779c2edfb435e75047325434fe2fe93d5aa120/modules/m66512/index.cnxml"
     license: "CC-BY-4.0"
     note: "Some parts of a genome are recombination hotspots, while others rarely recombine."
+  - title: "Centimorgan"
+    author: "Wikipedia contributors"
+    url: "https://en.wikipedia.org/wiki/Centimorgan"
+    license: "CC-BY-SA-4.0"
+    note: "About one centimorgan per million base pairs on average in humans, varying along the genome and between the sexes."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

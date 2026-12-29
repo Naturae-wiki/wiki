@@ -20,7 +20,7 @@ references:
     author: "Wikipedia contributors"
     url: "https://en.wikipedia.org/wiki/DNA_methylation"
     license: "CC-BY-SA-4.0"
-    note: "About 75% of CpGs methylated, CpGs at 21% of expectation, island criteria, gene bodies, mouse knockouts, bisulfite, yeast, worm and fly."
+    note: "About 75% of CpGs methylated, CpGs at 21% of expectation, island criteria, gene bodies, mouse knockouts, bisulfite, yeast, worm and fly, adenine in bacteria."
   - title: "Do social insects support Haig's kin theory for the evolution of genomic imprinting?"
     author: "Pegoraro, Marshall, Lonsdale, Mallon"
     url: "https://doi.org/10.1080/15592294.2017.1348445"
@@ -31,6 +31,11 @@ references:
     url: "https://doi.org/10.3390/genes8080196"
     license: "CC-BY-4.0"
     note: "Review found through PubMed: methyl donor, DNMT3 proteins bind histone H3 when lysine 4 is unmethylated, MeCP2 recruits histone deacetylases."
+  - title: "On the length, weight and GC content of the human genome"
+    author: "Piovesan et al."
+    url: "https://doi.org/10.1186/s13104-019-4137-z"
+    license: "CC-BY-4.0"
+    note: "BMC Research Notes 2019, found through PubMed: 40.9% G+C and 3.09 billion base pairs in the human reference chromosomes."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

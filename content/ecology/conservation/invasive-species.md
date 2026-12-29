@@ -26,6 +26,16 @@ references:
     url: "https://doi.org/10.1098/rsos.160687"
     license: "CC-BY-4.0"
     note: "Found via PubMed. Relative limb length of cane toads lowest 11-20 years after arrival, higher at the front; offspring reared together; spatial sorting."
+  - title: "A review and meta-analysis of the enemy release hypothesis in plant–herbivorous insect systems"
+    author: "Kim Meijer, Menno Schilthuizen, Leo Beukeboom, Christian Smit"
+    url: "https://doi.org/10.7717/peerj.2778"
+    license: "CC-BY-4.0"
+    note: "Found via PubMed. Enemy release: definition, general support in plants and insects, but results that vary between studies and measures."
+  - title: "Millimeter-sized smart sensors reveal that a solar refuge protects tree snail Partula hyalina from extirpation"
+    author: "Cindy S. Bick, Inhee Lee, Trevor Coote, Amanda E. Haponski, David Blaauw, Diarmaid Ó Foighil"
+    url: "https://doi.org/10.1038/s42003-021-02124-y"
+    license: "CC-BY-4.0"
+    note: "Found via PubMed. Rosy wolfsnail released for biological control on Pacific islands; implicated in the extinction of at least 134 snail species."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -63,7 +73,7 @@ For $b = 0.6$ and $d = 0.5$ per year, one founder succeeds with probability $0.1
 - **Traits that already fit**, such as tolerance of many conditions, rapid reproduction, or being used to land disturbed by people.
 - **Disturbance**, which frees space and resources.
 
-No list of traits predicts invaders reliably. A better guide is whether the species has become invasive elsewhere.
+No list of traits predicts invaders reliably. A useful guide in practice is whether the species has already become invasive elsewhere.
 
 ## The speed of the advance
 

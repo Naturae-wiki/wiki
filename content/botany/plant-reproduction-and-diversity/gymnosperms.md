@@ -20,7 +20,7 @@ references:
     author: "Wikipedia contributors"
     url: https://en.wikipedia.org/wiki/Gymnosperm
     license: CC-BY-SA-4.0
-    note: "Numbers of living species, monophyly of living gymnosperms, gnetophytes placed among conifers, share of threatened species."
+    note: "Numbers of living species, monophyly of living gymnosperms, gnetophytes placed among conifers, share of threatened species, fleshy aril of yew."
   - title: "Consistent decrease in conifer embolism resistance from the stem apex to base resulting from axial trends in tracheid and pit traits"
     author: "Dario Zambonini, Tadeja Savi, Sabine Rosner, Giai Petit"
     url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11234846/

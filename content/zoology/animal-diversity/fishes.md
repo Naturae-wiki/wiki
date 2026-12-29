@@ -16,6 +16,16 @@ references:
     url: https://en.wikipedia.org/wiki/Swim_bladder
     license: CC-BY-SA-4.0
     note: "Checked: open and closed bladders, gas gland with lactic acid and rete mirabile, homology with lungs, absence in cartilaginous fishes."
+  - title: "Chordate"
+    author: "Wikipedia contributors"
+    url: https://en.wikipedia.org/wiki/Chordate
+    license: CC-BY-SA-4.0
+    note: "Checked: 85 hagfishes and 53 lampreys, the upper counts of the text; Biology 2e gives at least 70 and about 40."
+  - title: "Enhanced thermoregulation abilities of shortfin mako sharks as the key adaptive significance of regional endothermy in fishes"
+    author: "Tokunaga et al."
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12586780/
+    license: CC-BY-4.0
+    note: "Checked: tunas, billfishes and lamnid sharks keep parts of the body warmer than the water; most other fishes lose metabolic heat through the gills."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -33,7 +43,7 @@ A **clade** is an ancestor with *all* its descendants. The smallest clade that c
 
 The living groups are these:
 
-- **Jawless fishes**, or cyclostomes: hagfishes (about 70 species) and lampreys (about 40).
+- **Jawless fishes**, or cyclostomes: hagfishes (70 to 85 species, depending on the count) and lampreys (40 to 53).
 - **Cartilaginous fishes**, Chondrichthyes: sharks, rays, skates and chimaeras, about 1,000 species.
 - **Ray-finned fishes**, Actinopterygii: about 30,000 species, from sturgeons to tuna.
 - **Lobe-finned fishes**, Sarcopterygii: fewer than ten living species of coelacanths and lungfishes, plus, as a clade, all tetrapods.

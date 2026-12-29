@@ -30,7 +30,7 @@ references:
     author: "Wikipedia contributors"
     url: "https://en.wikipedia.org/wiki/Caenorhabditis_elegans"
     license: "CC-BY-SA-4.0"
-    note: "959 somatic cells, 302 neurons, 131 programmed deaths, about 300 self-progeny, Brenner 1963."
+    note: "959 somatic cells, 302 neurons, 131 programmed deaths, about 300 self-progeny. Its 1963 date is for Brenner's proposal, which named C. briggsae (Félix 2008, doi 10.1186/jbiol97)."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -85,11 +85,11 @@ The hose has limits as a model. In a mechanical model of *C. elegans*, less than
 
 ## Growth and moulting
 
-A cuticle allows only limited growth, so nematodes moult four times: each time a new cuticle forms beneath the old one, which is then shed. The stages between hatching and adulthood are called L1 to L4. Unlike the hard plates of an arthropod, the nematode cuticle can also enlarge between moults, and many species grow considerably after the last one. Moulting is shared with arthropods and a few smaller phyla. Together with molecular data it supports a single branch, the **Ecdysozoa**, in which the closest relatives of nematodes are the horsehair worms (Nematomorpha).
+A cuticle allows only limited growth, so nematodes moult four times: each time a new cuticle forms beneath the old one, which is then shed. The stages between hatching and adulthood are called L1 to L4. Unlike the hard plates of an arthropod, the nematode cuticle can also enlarge between moults, and some species, large parasites among them, go on growing after the last one. Moulting is shared with arthropods and a few smaller phyla. Together with molecular data it supports a single branch, the **Ecdysozoa**, in which the closest relatives of nematodes are the horsehair worms (Nematomorpha).
 
 ## *Caenorhabditis elegans*
 
-Sydney Brenner proposed this species as a laboratory model in 1963. It is about $1\unit{mm}$ long, transparent, eats bacteria and goes from egg to adult in about three days. Its genome was the first of any animal to be sequenced.
+In 1963 Sydney Brenner proposed to study a small nematode in the laboratory; he first had a close relative in mind and settled on this species soon afterwards. It is about $1\unit{mm}$ long, transparent, eats bacteria and goes from egg to adult in about three days. Its genome was the first of any animal to be sequenced.
 
 - **A countable body.** Development follows nearly the same sequence of divisions in each individual, a condition called **eutely**. The adult hermaphrodite has $959$ somatic cells (strictly nuclei, because some cells fuse), of which $302$ are neurons: $302/959 = 31\%$. A further $131$ cells are formed and then die on schedule, so $959 + 131 = 1090$ are produced. That regular loss made the worm a key system for studying programmed cell death.
 - **Selfing.** Most individuals are hermaphrodites (XX) that make some 200 to 300 sperm and then switch to eggs. Males (X0) are rare, of the order of one in a thousand in the laboratory. They arise when the X chromosomes fail to separate at meiosis, and make up half the offspring of a mating with a male. Selfing halves heterozygosity in each generation, so after ten generations $2^{-10} \approx 0.1\%$ of the initial value is left. Pure lines come almost for free.

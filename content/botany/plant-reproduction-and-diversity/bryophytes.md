@@ -31,6 +31,11 @@ references:
     url: "https://doi.org/10.3390/genes14020390"
     license: "CC-BY-4.0"
     note: "Recovery from years of drying within minutes, most functions back after about 6 h; role of sugars and protective proteins."
+  - title: "What can hornworts teach us?"
+    author: "Eftychios Frangedakis, Alan O. Marron, Manuel Waller and others"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10030945/"
+    license: "CC-BY-4.0"
+    note: "About 220 hornwort species; stomata on the sporophyte; symbiosis with cyanobacteria in the thallus; bryophytes as one clade."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -50,7 +55,7 @@ Bryophytes number roughly 20,000 to 25,000 species, depending on the count, whic
 | Spore release | often through a ring of teeth | often helped by **elaters**, cells that twist as they dry | by splitting lengthwise from the tip |
 | Stomata | on the sporophyte of many species | none | on the sporophyte of many species |
 
-Hornworts are the smallest group, with a few hundred species at most. Many house nitrogen-fixing cyanobacteria in their thallus.
+Hornworts are the smallest group, with about 220 known species. Many house nitrogen-fixing cyanobacteria in their thallus.
 
 The term **non-vascular plants** is common but loose. Bryophytes lack *lignified* conducting cells. Some mosses nevertheless have a central strand of **hydroids**, elongated cells that are dead and empty at maturity and conduct water, and a few also have living cells that carry sugars.
 

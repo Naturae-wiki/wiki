@@ -41,6 +41,16 @@ references:
     url: "https://doi.org/10.3390/ijms222212444"
     license: "CC-BY-4.0"
     note: "Full text through PubMed: branch sequence conserved in budding yeast and degenerate in humans, SR proteins on exonic enhancers, splicing during transcription."
+  - title: "Alternative Polyadenylation and Nonsense-Mediated Decay Coordinately Regulate the Human HFE mRNA Levels"
+    author: "Rute Martins et al."
+    url: "https://doi.org/10.1371/journal.pone.0035461"
+    license: "CC-BY-4.0"
+    note: "Introduction read: in mammalian cells a stop codon more than 50 to 54 nucleotides before an exon junction leads to nonsense-mediated decay."
+  - title: "Splicing and Polyadenylation of Human Papillomavirus Type 16 mRNAs"
+    author: "Chengjun Wu, Naoko Kajitani, Stefan Schwartz"
+    url: "https://doi.org/10.3390/ijms18020366"
+    license: "CC-BY-4.0"
+    note: "Used only for the hnRNP proteins: hnRNP A1 often binds splicing silencers on cellular messengers and inhibits splicing."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

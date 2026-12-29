@@ -26,6 +26,21 @@ references:
     url: "https://github.com/openstax/osbooks-biology-bundle/blob/d2779c2edfb435e75047325434fe2fe93d5aa120/modules/m66396/index.cnxml"
     license: "CC-BY-4.0"
     note: "Bdelloid rotifers reproduce only by parthenogenesis, apparently for millions of years, and all are female."
+  - title: "The power of randomization by sex in multilocus genetic evolution"
+    author: "Liudmyla Vasylenko, Marcus W. Feldman, Adi Livnat"
+    url: "https://doi.org/10.1186/s13062-020-00277-0"
+    license: "CC-BY-4.0"
+    note: "Fisher-Muller theory (Fisher 1930, Muller 1932): sex combines beneficial mutations that arose in different individuals, which asexuals must acquire in series."
+  - title: "Biology 2e, Reproduction Methods"
+    author: "Mary Ann Clark, Matthew Douglas, Jung Choi"
+    url: "https://github.com/openstax/osbooks-biology-bundle/blob/d2779c2edfb435e75047325434fe2fe93d5aa120/modules/m66668/index.cnxml"
+    license: "CC-BY-4.0"
+    note: "Parthenogenesis occurs in water fleas and aphids, among other invertebrates (their occasional sexual generations are not mentioned)."
+  - title: "Genomic imprinting"
+    author: "Wikipedia contributors"
+    url: "https://en.wikipedia.org/wiki/Genomic_imprinting"
+    license: "CC-BY-SA-4.0"
+    note: "No natural case of parthenogenesis is known in mammals, because of imprinted genes."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -94,7 +109,7 @@ $$
 
 individuals out of $N$. With $U = 0.1$, $s = 0.02$ and $N = 500$ this is $500\,e^{-5} = 3.4$. So few are sooner or later lost by chance. Without recombination, and with back mutation negligible, the lost class cannot be rebuilt: the next best becomes the best, and the ratchet has clicked. In the simulation of the figure, the least loaded asexual genome carries 15 mutations after 1000 generations. In the sexual population, two parents with different mutations can have offspring with fewer than either, and the mean stays near $U/s = 5$. For $N = 10^6$ the best class would number about 6700, and the ratchet would be far slower.
 
-**Purging in groups.** Alexey Kondrashov pointed out that if each additional harmful mutation hurts more than the previous one, sex lets selection remove many of them together, in the few individuals that carry the most. This works in large populations too, but it needs more than about one new harmful mutation per genome per generation. Estimates quoted for yeast (0.0027 mutations per cell division) and the worm *Caenorhabditis elegans* (0.036 per generation) are far lower. Mammals, with larger genomes and many more cell divisions per generation, have higher rates, so the idea may fit some organisms and not others.
+**Purging in groups.** Alexey Kondrashov pointed out that if each additional harmful mutation hurts more than the previous one, sex lets selection remove many of them together, in the few individuals that carry the most. This works in large populations too, but it needs more than about one new harmful mutation per genome per generation. Estimates quoted for yeast (0.0027 mutations per cell division) and the worm *Caenorhabditis elegans* (0.036 per generation, counting only the part of the genome where mutations tend to matter) are far lower. Mammals, with larger genomes and many more cell divisions per generation, have higher rates, so the idea may fit some organisms and not others.
 
 **The Red Queen.** Parasites that adapt to common hosts turn yesterday's best genotype into today's worst. Rare combinations then have an advantage, and recombination keeps producing them. In *P. antipodarum*, common clones declined after becoming heavily infected by a sterilising worm. In experiments published in 2011, self-fertilising populations of *C. elegans* exposed to a coevolving bacterium died out, while outcrossing ones persisted. The evidence is not uniform: in a study of geckos, sexual animals carried more mites than asexual ones.
 

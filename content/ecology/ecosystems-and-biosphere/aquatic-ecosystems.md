@@ -20,12 +20,17 @@ references:
     author: "Wikipedia contributors"
     url: "https://en.wikipedia.org/wiki/Ocean"
     license: "CC-BY-SA-4.0"
-    note: "Mean depth 3688 m, area, volume, salinity 35 g/kg, photic zone as the 1% light level, twilight zone, depth zones, oxygen in deep water."
+    note: "Mean depth 3688 m, typical salinity 35 per mille (mean 34.7), photic zone as the 1% light level, twilight zone, depth zones, oxygen in deep water."
   - title: "Planktonic events may cause polymictic-dimictic regime shifts in temperate lakes"
     author: "Tom Shatwell, Rita Adrian, Georgiy Kirillin"
     url: "https://doi.org/10.1038/srep24361"
     license: "CC-BY-4.0"
     note: "Deep dimictic lakes mix in spring and autumn and stratify in summer; shallow polymictic lakes mix repeatedly; mentions monomictic lakes."
+  - title: "Pyrosequencing analysis of the protist communities in a High Arctic meromictic lake: DNA preservation and change"
+    author: "Sophie Charvet, Warwick F. Vincent, André Comeau, Connie Lovejoy"
+    url: "https://doi.org/10.3389/fmicb.2012.00422"
+    license: "CC-BY-3.0"
+    note: "Full text: lakes permanently stratified, with oxygenated fresh water above a saline layer without oxygen."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

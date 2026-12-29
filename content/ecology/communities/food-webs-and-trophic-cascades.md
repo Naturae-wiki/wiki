@@ -26,6 +26,11 @@ references:
     url: "https://en.wikipedia.org/wiki/Trophic_cascade"
     license: "CC-BY-SA-4.0"
     note: "Hairston, Smith and Slobodkin 1960; Oksanen 1981 on odd and even chains; lakes; debate on Yellowstone; cascades weaker on land."
+  - title: "Beaver Dams and Fallen Trees as Ecological Corridors Allowing Movements of Mammals across Water Barriers—A Case Study with the Application of Novel Substrate for Tracking Tunnels"
+    author: "Zuzanna Wikar, Mateusz Ciechanowski"
+    url: "https://doi.org/10.3390/ani13081302"
+    license: "CC-BY-4.0"
+    note: "Found via PubMed. Names the Eurasian beaver as a keystone species and ecosystem engineer that builds dams."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

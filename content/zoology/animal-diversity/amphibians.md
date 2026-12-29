@@ -15,7 +15,7 @@ references:
     author: "Wikipedia contributors"
     url: https://en.wikipedia.org/wiki/Amphibian
     license: CC-BY-SA-4.0
-    note: "Checked: species numbers of the orders, hypotheses on the origin of living amphibians, lungless salamanders, axolotl, giant salamander, share of threatened species."
+    note: "Checked: species numbers of the orders, hypotheses on the origin of living amphibians, lungless salamanders, axolotl, giant salamander."
   - title: "A phylogenomic framework and timescale for comparative studies of tunicates"
     author: "Delsuc et al."
     url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5899321/
@@ -31,6 +31,16 @@ references:
     url: https://github.com/openstax/osbooks-biology-bundle/blob/d2779c2edfb435e75047325434fe2fe93d5aa120/modules/m66709/index.cnxml
     license: CC-BY-4.0
     note: "Checked: chytridiomycosis, caused by Batrachochytrium dendrobatidis, as a cause of amphibian declines."
+  - title: "Earliest amniote tracks recalibrate the timeline of tetrapod evolution"
+    author: "Long et al."
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12119326/
+    license: CC-BY-4.0
+    note: "Checked: clawed footprints from the earliest Carboniferous of Australia, attributed to amniotes, imply a Devonian split between the lines to amphibians and amniotes."
+  - title: "Ongoing declines for the world’s amphibians in the face of emerging threats"
+    author: "Luedtke et al."
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10567568/
+    license: CC-BY-4.0
+    note: "Checked: 8,011 species assessed, 40.7 per cent globally threatened, the most threatened vertebrate class; disease and habitat loss as main drivers."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -56,7 +66,7 @@ Tetrapods arose from lobe-finned fishes, whose paired fins already contained a c
 2. *Acanthostega*, about $10\unit{Myr}$ younger, has limbs with digits, but limbs that could not have carried it well on land.
 3. *Ichthyostega*, of similar age, has stronger forelimbs than hind limbs, and may have dragged itself over short distances.
 
-Limbs with digits thus appear in animals that were mainly aquatic, probably as an aid in moving through shallow, weedy water. Regular use on land is usually thought to have come afterwards. These species are samples from a branching tree, not a line of ancestors. Footprints with digit marks from Poland, about $390\unit{Ma}$ old, are attributed to limbed vertebrates; if that is right, limbs are older than all three fossils, and walking on land may have begun earlier too.
+Limbs with digits thus appear in animals that were mainly aquatic, probably as an aid in moving through shallow, weedy water. Regular use on land is usually thought to have come afterwards. These species are samples from a branching tree, not a line of ancestors. Footprints with digit marks from Poland, about $390\unit{Ma}$ old, are attributed to limbed vertebrates; if that is right, limbs are older than all three fossils, and walking on land may have begun earlier too. Clawed footprints from Australia, described in 2025, would likewise push the split between amphibians and amniotes back into the Devonian, before the molecular age used in the figure.
 
 Which extinct group gave rise to the living orders is debated. Most specialists favour the *temnospondyls*; others argue for the *lepospondyls*, or for two separate origins.
 
@@ -127,7 +137,7 @@ Exceptions to the aquatic life cycle are common. Frogs of the genus *Eleutheroda
 
 ## Declines
 
-Amphibians are among the most threatened classes of vertebrates: assessments put about a third of species, or more, at risk. The causes combine. Habitat loss is widespread. The fungus *Batrachochytrium dendrobatidis* causes *chytridiomycosis*, an infection of the skin. In animals that use the skin to regulate water and salts, a skin disease can be fatal. Pollution, introduced species and climate change add to these.
+Amphibians are the most threatened class of vertebrates. The global assessment published in 2023, which covered $8011$ species, put about $41\,\%$ of them at risk. The causes combine. Habitat loss is widespread. The fungus *Batrachochytrium dendrobatidis* causes *chytridiomycosis*, an infection of the skin. In animals that use the skin to regulate water and salts, a skin disease can be fatal. Pollution, introduced species and climate change add to these.
 
 ## Common mistakes and limits
 

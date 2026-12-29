@@ -31,6 +31,16 @@ references:
     url: "https://doi.org/10.3390/genes14020357"
     license: "CC-BY-4.0"
     note: "Abstract: messenger RNAs with a premature stop codon are selectively recognised and rapidly degraded."
+  - title: "Muver, a computational framework for accurately calling accumulated mutations"
+    author: "Adam B. Burkholder, Scott A. Lujan, Christopher A. Lavender, Sara A. Grimm, Thomas A. Kunkel, David C. Fargo"
+    url: "https://doi.org/10.1186/s12864-018-4753-3"
+    license: "CC-BY-4.0"
+    note: "Introduction: insertions and deletions arise by slippage of a DNA strand during replication of repetitive sequences."
+  - title: "The dark matter of the cancer genome: aberrations in regulatory elements, untranslated regions, splice sites, non-coding RNA and synonymous mutations"
+    author: "Sven Diederichs et al."
+    url: "https://doi.org/10.15252/emmm.201506055"
+    license: "CC-BY-4.0"
+    note: "Synonymous changes can alter splicing, RNA stability and translation; exon skipping and intron retention."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -49,7 +59,7 @@ A **substitution** replaces one base pair by another. Adenine and guanine are pu
 
 The class is the same whichever strand is read: A→G on one is T→C on the other.
 
-Each base has one possible transition and two possible transversions. If all changes were equally frequent, transversions would be twice as common. In most genomes studied the observed bias goes the other way: among new mutations in humans, transitions are about twice as frequent. One reason is chemical: a cytosine that carries a methyl group and loses its amino group becomes thymine, which is a C→T transition. Another is geometric: a mispair between a purine and a pyrimidine, such as G with T, distorts the double helix less than a pair of two purines, so it is more likely to escape notice. If a G·T mispair is still there at the next replication, one of the two daughter molecules carries a transition.
+Each base has one possible transition and two possible transversions. If all changes were equally frequent, transversions would be twice as common. In most genomes studied the observed bias goes the other way: among new mutations in humans, transitions are about twice as frequent. One reason is chemical: a cytosine that carries a methyl group and loses its amino group becomes thymine, which is a C→T transition. Another is probably geometric: a mispair between a purine and a pyrimidine, such as G with T, fits the double helix better than a pair of two purines, so it may escape notice more easily. If a G·T mispair is still there at the next replication, one of the two daughter molecules carries a transition.
 
 An **insertion** adds base pairs and a **deletion** removes them; together they are called **indels**. Many arise in short repeats, such as a run of A, where the new strand can slip by one unit on its template during replication.
 

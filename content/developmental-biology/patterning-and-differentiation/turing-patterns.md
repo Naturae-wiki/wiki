@@ -16,6 +16,16 @@ references:
     url: "https://en.wikipedia.org/wiki/Morphogenesis"
     license: "CC-BY-SA-4.0"
     note: "Turing's 1952 paper on the chemical basis of morphogenesis, with one signal that activates and one that inhibits growth."
+  - title: "The fin-to-limb transition as the re-organization of a Turing pattern"
+    author: "K. Onimaru, L. Marcon, M. Musy, M. Tanaka, J. Sharpe"
+    url: "https://doi.org/10.1038/ncomms11582"
+    license: "CC-BY-4.0"
+    note: "Digits of the mouse as a Turing pattern of Sox9; distal Hox genes and Fgf signalling modulate it, and Fgf influences the local wavelength."
+  - title: "Morphogene adsorption as a Turing instability regulator: Theoretical analysis and possible applications in multicellular embryonic systems"
+    author: "A. M. Nesterenko, M. B. Kuznetsov, D. D. Korotkova, A. G. Zaraisky"
+    url: "https://doi.org/10.1371/journal.pone.0171212"
+    license: "CC-BY-4.0"
+    note: "Morphogens of similar size diffuse at similar speeds; binding to the matrix can supply the difference needed for the instability."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -118,7 +128,7 @@ The linear analysis tells which waves *start*. What they become, spots or stripe
 
 The mechanism, however, is not two diffusing molecules. The players are pigment *cells*. Black and yellow ones harm each other at short range, while black cells need yellow ones at a distance to survive. The signals travel along cell protrusions, short and long, rather than by diffusion. What survives of the theory is its logic: opposite effects at short and long range.
 
-**Digits.** Experiments on mice indicate that a Turing-type mechanism spaces the digits of the paw, with other signals setting the size of the region and the wavelength.
+**Digits.** Experiments on mice indicate that a Turing-type mechanism spaces the digits of the paw, with other signals, such as the growth factor Fgf, adjusting the wavelength from place to place.
 
 **A prediction about hybrids.** In simulations, parameters halfway between white spots on dark and dark spots on white give a maze. Hybrids of a white-spotted charr and a dark-spotted salmon do have maze-like skin.
 

@@ -16,6 +16,21 @@ references:
     url: "https://en.wikipedia.org/wiki/Insect"
     license: "CC-BY-SA-4.0"
     note: "Species numbers and five largest orders, oldest flying insects, hypotheses on wing origin, direct and indirect flight, heaviest insect under 100 g, Hexapoda and the three groups outside the insects."
+  - title: "Global patterns of insect diversification: towards a reconciliation of fossil and molecular evidence?"
+    author: "Fabien L. Condamine, Matthew E. Clapham, Gael J. Kergoat"
+    url: "https://doi.org/10.1038/srep19208"
+    license: "CC-BY-4.0"
+    note: "Proposed causes of insect diversity (wings, metamorphosis, small size, low extinction), rate shifts later than wings and complete metamorphosis, species numbers of the four richest orders."
+  - title: "The evolution of insect metamorphosis: a developmental and endocrine view"
+    author: "James W. Truman, Lynn M. Riddiford"
+    url: "https://doi.org/10.1098/rstb.2019.0070"
+    license: "CC-BY-4.0"
+    note: "Three patterns of life cycle and their orders; silverfish are primitively wingless and moult as adults; wings become functional at the moult to the adult."
+  - title: "Arthropod"
+    author: "Wikipedia contributors"
+    url: "https://en.wikipedia.org/wiki/Arthropod"
+    license: "CC-BY-SA-4.0"
+    note: "Hexapods are nested within the crustaceans, in the group Pancrustacea, while myriapods are not."
   - title: "Structure, function and evolution of insect flight muscle"
     author: "Hiroyuki Iwamoto"
     url: "https://doi.org/10.2142/biophysics.7.21"
@@ -111,7 +126,7 @@ An insect grows by moults, and wings become functional only at the last one or, 
 - **Incomplete:** in grasshoppers, cockroaches and true bugs, nymphs resemble adults and develop wings gradually, as external buds.
 - **Complete:** in beetles, flies, butterflies and moths, bees, wasps and ants, a larva without external wing buds is followed by a pupa and then the adult.
 
-Four of the five largest orders, with roughly 100,000 described species or more each, have complete metamorphosis: beetles, flies, butterflies and moths, and the bee–wasp–ant order. The fifth, the bugs, does not. Larva and adult can use different foods and places, which may have favoured diversity. But this is a correlation. Flight, small size, a close association with flowering plants and long persistence of lineages have also been proposed, and their shares are not settled.
+Four of the five largest orders, with roughly 100,000 described species or more each, have complete metamorphosis: beetles, flies, butterflies and moths, and the bee–wasp–ant order. The fifth, the bugs, does not. Larva and adult can use different foods and places, which may have favoured diversity. But this is a correlation: in a study of insect family trees and fossils, the major rises in diversification came well after complete metamorphosis had appeared. Flight, small size, a close association with flowering plants and long persistence of lineages have also been proposed, and their shares are not settled.
 
 ## Common mistakes and limits
 

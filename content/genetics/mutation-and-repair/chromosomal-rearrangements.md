@@ -21,6 +21,11 @@ references:
     url: "https://doi.org/10.3389/fgene.2022.880208"
     license: "CC-BY-4.0"
     note: "Quadrivalent, segregation classes and their counts in 10,846 human blastocysts, 0.14% of newborns."
+  - title: "Frequency, Origins, and Evolutionary Role of Chromosomal Inversions in Plants"
+    author: "Kaichi Huang, Loren H. Rieseberg"
+    url: "https://doi.org/10.3389/fpls.2020.00296"
+    license: "CC-BY-4.0"
+    note: "Bridge that breaks and acentric fragment that is lost; little effect of inversions on fertility in Drosophila; inviable gametes of translocation heterozygotes."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -94,7 +99,7 @@ About 0.14% of human newborns carry a reciprocal translocation.
 
 ## Where the loss appears
 
-In plants, unbalanced pollen often fails to develop, so a translocation heterozygote may show about half of its pollen aborted. In animals the unbalanced sperm or egg usually works, and it is the embryo that dies or develops abnormally. In *Drosophila melanogaster* paracentric inversions cost little: males have no crossing over, and in females the bridged chromatids tend to be left out of the egg nucleus.
+In plants, unbalanced pollen often fails to develop, so a translocation heterozygote may show about half of its pollen aborted. In animals the unbalanced sperm or egg usually works, and it is the embryo that dies or develops abnormally. In *Drosophila* inversions typically have little effect on fertility. The classical explanation, for paracentric ones, is that males have no crossing over and that in females the bridged chromatids tend to be left out of the egg nucleus.
 
 ## Common mistakes and limits
 

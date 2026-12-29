@@ -16,11 +16,16 @@ references:
     url: "https://doi.org/10.1371/journal.pgen.1011993"
     license: "CC-BY-4.0"
     note: "Two types of insect metamorphosis, glands, roles of Kr-h1, Broad-Complex, E93 and Chinmo, methoprene effect, cockroach nymphs without Chinmo that skip the last nymphal stage."
+  - title: "The evolution of insect metamorphosis: a developmental and endocrine view"
+    author: "James W. Truman, Lynn M. Riddiford"
+    url: "https://doi.org/10.1098/rstb.2019.0070"
+    license: "CC-BY-4.0"
+    note: "Imaginal discs, larval neurons remodelled for the adult, juvenile hormone lost in the last instar and its brief return before the pupa, roles of Kr-h1, Broad and E93."
   - title: "Metamorphosis"
     author: "Wikipedia contributors"
     url: "https://en.wikipedia.org/wiki/Metamorphosis"
     license: "CC-BY-SA-4.0"
-    note: "PTTH from the brain, prothoracic glands and ecdysone, juvenile hormone from the corpora allata, thyroid control in amphibians and fishes, flatfish, axolotl."
+    note: "PTTH from the brain, prothoracic glands and ecdysone, juvenile hormone from the corpora allata, thyroid control in amphibians and fishes, prolactin, flatfish, axolotl."
   - title: "Biology 2e, Amphibians"
     author: "Mary Ann Clark, Matthew Douglas, Jung Choi"
     url: "https://github.com/openstax/osbooks-biology-bundle/blob/d2779c2edfb435e75047325434fe2fe93d5aa120/modules/m66590/index.cnxml"
@@ -125,7 +130,7 @@ The model leaves out much. Real tissues amplify the signal, because bound recept
 | | Insects | Amphibians |
 |---|---|---|
 | Trigger | ecdysone pulses | rise of thyroid hormone |
-| Hormone that holds it back | juvenile hormone | no close equivalent |
+| Hormone that holds it back | juvenile hormone | no clear equivalent; prolactin has been proposed |
 | Course | in steps, with moults | continuous |
 | Adult structures | often from set-aside cells | from remodelled larval tissue and new growth, as in the limbs |
 

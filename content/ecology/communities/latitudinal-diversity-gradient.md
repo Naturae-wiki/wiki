@@ -15,7 +15,7 @@ references:
     author: "Wikipedia contributors"
     url: https://en.wikipedia.org/wiki/Latitudinal_gradients_in_species_diversity
     license: CC-BY-SA-4.0
-    note: "Hillebrand's meta-analysis, exceptions, hypotheses and objections, marine fishes and flowering plants with faster speciation away from the equator."
+    note: "Hillebrand's meta-analysis, exceptions, hypotheses, mixed tests of interactions and mid-domain effect, marine fishes and flowering plants with faster speciation away from the equator."
   - title: "Biology 2e, The Biodiversity Crisis"
     author: "Mary Ann Clark, Matthew Douglas, Jung Choi"
     url: https://github.com/openstax/osbooks-biology-bundle/blob/d2779c2edfb435e75047325434fe2fe93d5aa120/modules/m66707/index.cnxml
@@ -100,7 +100,7 @@ Both are plausible. A present-day count of species therefore cannot tell the two
 - **Energy.** Warm, wet regions produce more plant matter, which can feed more individuals. More individuals allow more species with populations large enough to persist. Yet the number of species does not follow the number of individuals closely.
 - **Temperature.** Warmth may shorten generations and speed up mutation, and so evolution. Several comparisons found faster change of DNA in warmer places. Faster change of DNA does not by itself mean faster speciation.
 - **Stability.** Where seasons are mild and climates changed less, narrow specialists may survive. But some very rich tropical regions have strong wet and dry seasons.
-- **Interactions.** Stronger predation, parasitism and competition may keep any one species from dominating and may drive specialisation. This cannot be the first cause, because it leaves open why there are so many predators and parasites.
+- **Interactions.** Stronger predation, parasitism and competition may keep any one species from dominating and may drive specialisation. This cannot be the first cause, because it leaves open why there are so many predators and parasites. Tests of whether interactions really are stronger in the tropics have given mixed results.
 
 These causes do not exclude one another. Several may act together, and all of them vary with latitude, so they are hard to separate by correlation.
 

@@ -46,7 +46,7 @@
           "title": { "type": "string", "minLength": 1 },
           "author": { "type": "string", "minLength": 1 },
           "url": { "type": "string", "pattern": "^https://" },
-          "license": { "enum": ["public-domain", "CC0-1.0", "CC-BY-4.0", "CC-BY-3.0", "CC-BY-SA-4.0", "CC-BY-SA-3.0"] },
+          "license": { "enum": ["public-domain", "CC0-1.0", "CC-BY-4.0", "CC-BY-3.0", "CC-BY-2.0", "CC-BY-SA-4.0", "CC-BY-SA-3.0"] },
           "note": { "type": "string", "maxLength": 200, "description": "What was checked, e.g. chapter and equations." }
         }
       }

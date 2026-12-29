@@ -30,7 +30,7 @@ references:
     author: "Wikipedia contributors"
     url: "https://en.wikipedia.org/wiki/Polyspermy"
     license: "CC-BY-SA-4.0"
-    note: "Electrical block in sea urchins and frogs, absent in mouse, hamster and rabbit; slow block after about a minute; polyspermy in birds."
+    note: "Electrical block in sea urchins and frogs, not in mouse, hamster, rabbit; mechanical block after about a minute; enzymes free the envelope; extra spindle organisers; birds, salamanders."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

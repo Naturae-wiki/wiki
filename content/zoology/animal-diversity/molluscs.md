@@ -21,6 +21,11 @@ references:
     url: "https://doi.org/10.1038/s41598-017-05605-5"
     license: "CC-BY-4.0"
     note: "Abstract: Aculifera and Conchifera treated as the two sister groups of molluscs; the mantle secretes shells and spicules."
+  - title: "Coordinated adaptations define the ontogenetic shift from worm- to fish-hunting in a venomous cone snail"
+    author: "Aymeric Rogalski, S. W. A. Himaya, Richard J. Lewis"
+    url: "https://doi.org/10.1038/s41467-023-38924-5"
+    license: "CC-BY-4.0"
+    note: "Cone snails inject venom through highly modified, hollow radular teeth."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

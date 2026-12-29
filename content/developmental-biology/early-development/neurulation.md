@@ -30,7 +30,7 @@ references:
     author: "Wikipedia contributors"
     url: "https://en.wikipedia.org/wiki/Neurulation"
     license: "CC-BY-SA-4.0"
-    note: "Human timing: folding from about day 20, cranial neuropore closed about day 24 and caudal neuropore about day 28."
+    note: "Human timing: folding from about day 20, cranial neuropore closed about day 24 and caudal neuropore about day 28. Switch from E-cadherin to N-cadherin in the closing tube."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []

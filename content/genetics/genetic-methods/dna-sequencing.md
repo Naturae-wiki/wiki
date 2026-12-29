@@ -21,6 +21,11 @@ references:
     url: "https://doi.org/10.1186/s13059-020-1935-5"
     license: "CC-BY-4.0"
     note: "SMRT and nanopore principles, release in 2011 and 2014, read lengths, single-pass accuracies, passes needed for Q20 and Q30, homopolymer errors."
+  - title: "GC bias affects genomic and metagenomic reconstructions, underrepresenting GC-poor organisms"
+    author: "Patrick Denis Browne et al."
+    url: "https://doi.org/10.1093/gigascience/giaa008"
+    license: "CC-BY-4.0"
+    note: "Low coverage of GC-poor and GC-rich sequence depends on platform and library preparation; PCR a major cause; the nanopore workflow tested showed no GC bias."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
@@ -98,7 +103,7 @@ A genome has $G=4.2\times10^6$ bases. We want $C=40$ with pairs of reads of 150 
 
 The same sum shows why inaccurate reads can still give an accurate sequence. With $p=0.1$ it is $1.6\times10^{-3}$ for 10 reads, but $3.6\times10^{-8}$ for 30. These values are upper bounds, since the wrong reads would also have to agree on the same wrong base.
 
-**Check against real data.** Measured coverage is more uneven than the Poisson curve. Copying steps favour some sequences, and fragments very rich or very poor in G and C are often under-represented. Projects therefore aim well above the coverage that the formula demands.
+**Check against real data.** Measured coverage is more uneven than the Poisson curve. Copying steps favour some sequences, and with many short-read protocols fragments very rich or very poor in G and C are under-represented. Projects therefore aim well above the coverage that the formula demands.
 
 ## Common mistakes and limits
 

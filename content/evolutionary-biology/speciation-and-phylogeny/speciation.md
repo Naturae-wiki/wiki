@@ -20,12 +20,17 @@ references:
     author: "Wikipedia contributors"
     url: https://en.wikipedia.org/wiki/Hybrid_zone
     license: CC-BY-SA-4.0
-    note: "Primary and secondary contact, tension zones, width of order sigma/sqrt(s), mussel hybrid zones. The factor sqrt(8) was derived and simulated."
+    note: "Primary and secondary contact, tension zones, width of order sigma/sqrt(s), semipermeable zones, zones lasting up to 100,000 years. The factor sqrt(8) was derived and simulated."
   - title: "Cytonuclear Coordination Is Not Immediate upon Allopolyploid Formation in Tragopogon miscellus (Asteraceae) Allopolyploids"
     author: "Tina Sehrish, V. Vaughan Symonds, Douglas E. Soltis, Pamela S. Soltis, Jennifer A. Tate"
     url: https://doi.org/10.1371/journal.pone.0144339
     license: CC-BY-4.0
     note: "Parents, place, date and repeated origin of the two Tragopogon allotetraploids (introduction)."
+  - title: "Multispecies Outcomes of Sympatric Speciation after Admixture with the Source Population in Two Radiations of Nicaraguan Crater Lake Cichlids"
+    author: "Andreas F. Kautt, Gonzalo Machado-Schiaffino, Axel Meyer"
+    url: https://doi.org/10.1371/journal.pgen.1006157
+    license: CC-BY-4.0
+    note: "Sympatric speciation: possible in theory, few accepted cases, continuing debate; how hard it is to exclude an earlier separation or a second colonisation."
 status: ai-draft
 generated_by: claude-opus-5-6
 reviews: []
