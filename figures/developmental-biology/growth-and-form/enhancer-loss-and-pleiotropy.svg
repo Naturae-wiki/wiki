@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="490" viewBox="0 0 660 490" font-family="Helvetica, Arial, sans-serif">
+<text x="12" y="22" font-size="14" fill="#2b2724" text-anchor="start" font-weight="bold">One gene, three switches</text>
+<text x="515" y="22" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">working protein in</text>
+<text x="12" y="63" font-size="13" fill="#2b2724" text-anchor="start">intact</text>
+<line x1="130" y1="58" x2="410" y2="58" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="142" y="47" width="44" height="22" rx="0" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<text x="164" y="63" font-size="13" fill="#fbf8f2" text-anchor="middle" font-weight="bold">pel</text>
+<text x="450" y="63" font-size="13" fill="#8C3B2E" text-anchor="middle">pelvis</text>
+<rect x="200" y="47" width="44" height="22" rx="0" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1.5"/>
+<text x="222" y="63" font-size="13" fill="#fbf8f2" text-anchor="middle" font-weight="bold">jaw</text>
+<text x="520" y="63" font-size="13" fill="#5B7F3A" text-anchor="middle">jaw</text>
+<rect x="258" y="47" width="44" height="22" rx="0" fill="#B07A2A" stroke="#B07A2A" stroke-width="1.5"/>
+<text x="280" y="63" font-size="13" fill="#fbf8f2" text-anchor="middle" font-weight="bold">pit</text>
+<text x="590" y="63" font-size="13" fill="#B07A2A" text-anchor="middle">pituitary</text>
+<rect x="322" y="45" width="78" height="26" rx="0" fill="#d9d2c4" stroke="#2b2724" stroke-width="1.5"/>
+<text x="361" y="63" font-size="13" fill="#2b2724" text-anchor="middle">coding</text>
+<text x="12" y="109" font-size="13" fill="#2b2724" text-anchor="start">enhancer deleted</text>
+<line x1="130" y1="104" x2="410" y2="104" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="142" y="93" width="44" height="22" rx="0" fill="#fbf8f2" stroke="#8C3B2E" stroke-width="1.4"/>
+<line x1="146" y1="97" x2="182" y2="111" stroke="#8C3B2E" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="146" y1="111" x2="182" y2="97" stroke="#8C3B2E" stroke-width="1.6" stroke-linecap="round"/>
+<text x="450" y="109" font-size="13" fill="#2b2724" text-anchor="middle" font-style="italic">none</text>
+<rect x="200" y="93" width="44" height="22" rx="0" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1.5"/>
+<text x="222" y="109" font-size="13" fill="#fbf8f2" text-anchor="middle" font-weight="bold">jaw</text>
+<text x="520" y="109" font-size="13" fill="#5B7F3A" text-anchor="middle">jaw</text>
+<rect x="258" y="93" width="44" height="22" rx="0" fill="#B07A2A" stroke="#B07A2A" stroke-width="1.5"/>
+<text x="280" y="109" font-size="13" fill="#fbf8f2" text-anchor="middle" font-weight="bold">pit</text>
+<text x="590" y="109" font-size="13" fill="#B07A2A" text-anchor="middle">pituitary</text>
+<rect x="322" y="91" width="78" height="26" rx="0" fill="#d9d2c4" stroke="#2b2724" stroke-width="1.5"/>
+<text x="361" y="109" font-size="13" fill="#2b2724" text-anchor="middle">coding</text>
+<text x="12" y="155" font-size="13" fill="#2b2724" text-anchor="start">protein damaged</text>
+<line x1="130" y1="150" x2="410" y2="150" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="142" y="139" width="44" height="22" rx="0" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<text x="164" y="155" font-size="13" fill="#fbf8f2" text-anchor="middle" font-weight="bold">pel</text>
+<text x="450" y="155" font-size="13" fill="#2b2724" text-anchor="middle" font-style="italic">none</text>
+<rect x="200" y="139" width="44" height="22" rx="0" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1.5"/>
+<text x="222" y="155" font-size="13" fill="#fbf8f2" text-anchor="middle" font-weight="bold">jaw</text>
+<text x="520" y="155" font-size="13" fill="#2b2724" text-anchor="middle" font-style="italic">none</text>
+<rect x="258" y="139" width="44" height="22" rx="0" fill="#B07A2A" stroke="#B07A2A" stroke-width="1.5"/>
+<text x="280" y="155" font-size="13" fill="#fbf8f2" text-anchor="middle" font-weight="bold">pit</text>
+<text x="590" y="155" font-size="13" fill="#2b2724" text-anchor="middle" font-style="italic">none</text>
+<rect x="322" y="137" width="78" height="26" rx="0" fill="#d9d2c4" stroke="#8C3B2E" stroke-width="2.4"/>
+<text x="361" y="155" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">damaged</text>
+<text x="12" y="204" font-size="14" fill="#2b2724" text-anchor="start" font-weight="bold">Fate of the two mutant alleles where losing the pelvis is an advantage</text>
+<line x1="70" y1="430" x2="470" y2="430" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="70" y1="430" x2="70" y2="230" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="65" y1="430" x2="70" y2="430" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="62" y="434" font-size="13" fill="#2b2724" text-anchor="end">0.00001</text>
+<line x1="65" y1="390" x2="70" y2="390" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="62" y="394" font-size="13" fill="#2b2724" text-anchor="end">0.0001</text>
+<line x1="65" y1="350" x2="70" y2="350" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="62" y="354" font-size="13" fill="#2b2724" text-anchor="end">0.001</text>
+<line x1="65" y1="310" x2="70" y2="310" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="62" y="314" font-size="13" fill="#2b2724" text-anchor="end">0.01</text>
+<line x1="65" y1="270" x2="70" y2="270" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="62" y="274" font-size="13" fill="#2b2724" text-anchor="end">0.1</text>
+<line x1="65" y1="230" x2="70" y2="230" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="62" y="234" font-size="13" fill="#2b2724" text-anchor="end">1</text>
+<line x1="70" y1="430" x2="70" y2="435" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="70" y="449" font-size="13" fill="#2b2724" text-anchor="middle">0</text>
+<line x1="170" y1="430" x2="170" y2="435" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="170" y="449" font-size="13" fill="#2b2724" text-anchor="middle">200</text>
+<line x1="270" y1="430" x2="270" y2="435" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="270" y="449" font-size="13" fill="#2b2724" text-anchor="middle">400</text>
+<line x1="370" y1="430" x2="370" y2="435" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="370" y="449" font-size="13" fill="#2b2724" text-anchor="middle">600</text>
+<line x1="470" y1="430" x2="470" y2="435" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="470" y="449" font-size="13" fill="#2b2724" text-anchor="middle">800</text>
+<text x="270" y="472" font-size="13" fill="#2b2724" text-anchor="middle">generations (frequency on a logarithmic scale)</text>
+<path d="M70,350L75,346.6L80,343.1L85,339.7L90,336.3L95,332.8L100,329.4L105,326L110,322.5L115,319.1L120,315.7L125,312.3L130,308.9L135,305.5L140,302.1L145,298.7L150,295.4L155,292L160,288.7L165,285.4L170,282.1L175,278.8L180,275.6L185,272.4L190,269.3L195,266.3L200,263.3L205,260.4L210,257.6L215,254.9L220,252.4L225,250L230,247.7L235,245.6L240,243.6L245,241.8L250,240.2L255,238.8L260,237.5L265,236.4L270,235.4L275,234.5L280,233.8L285,233.2L290,232.6L295,232.2L300,231.8L305,231.5L310,231.2L315,231L320,230.8L325,230.7L330,230.6L335,230.5L340,230.4L345,230.3L350,230.3L355,230.2L360,230.2L365,230.1L370,230.1L375,230.1L380,230.1L385,230.1L390,230.1L395,230L400,230L405,230L410,230L415,230L420,230L425,230L430,230L435,230L440,230L445,230L450,230L455,230L460,230L465,230L470,230" fill="none" stroke="#8C3B2E" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M70,350L70.7,352L71.3,354L72,356L72.7,358L73.4,360L74,362L74.7,364L75.4,366L76.1,368L76.7,370L77.4,372L78.1,374L78.7,376L79.4,378L80.1,380L80.8,382L81.4,384L82.1,386L82.8,388L83.5,390L84.1,392L84.8,394L85.5,396L86.1,398L86.8,400L87.5,402L88.2,404L88.8,406L89.5,408L90.2,410L90.9,412L91.5,414L92.2,416L92.9,418L93.5,420L94.2,422L94.9,424L95.6,426L96.2,428L96.9,430" fill="none" stroke="#2F5D7C" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="7 4"/>
+<text x="484" y="235" font-size="13" fill="#8C3B2E" text-anchor="start">enhancer deleted</text>
+<text x="484" y="253" font-size="13" fill="#8C3B2E" text-anchor="start">relative fitness 1.02</text>
+<text x="108.9" y="405.9" font-size="13" fill="#2F5D7C" text-anchor="start">protein damaged</text>
+<text x="108.9" y="423.9" font-size="13" fill="#2F5D7C" text-anchor="start">relative fitness 0.918</text>
+</svg>

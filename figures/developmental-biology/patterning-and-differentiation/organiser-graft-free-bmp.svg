@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="470" viewBox="0 0 660 470" font-family="Helvetica, Arial, sans-serif">
+<text x="160" y="22" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">Normal gastrula</text>
+<text x="500" y="22" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">With a second organiser grafted</text>
+<circle cx="160" cy="122" r="62" fill="none" stroke="#5B7F3A" stroke-width="3"/>
+<path d="M209.9,158.8L211.8,156.1L213.5,153.3L215.1,150.4L216.5,147.5L217.8,144.4L218.9,141.4L219.8,138.2L220.6,135L221.2,131.8L221.7,128.5L221.9,125.3L222,122L221.9,118.7L221.7,115.5L221.2,112.2L220.6,109L219.8,105.8L218.9,102.6L217.8,99.6L216.5,96.5L215.1,93.6L213.5,90.7L211.8,87.9L209.9,85.2" fill="none" stroke="#2F5D7C" stroke-width="10" stroke-linejoin="round"/>
+<rect x="198" y="109" width="14" height="26" rx="4" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="2.5"/>
+<text x="236" y="127" font-size="13" fill="#2b2724" text-anchor="start">dorsal</text>
+<text x="84" y="127" font-size="13" fill="#2b2724" text-anchor="end">ventral</text>
+<circle cx="500" cy="122" r="62" fill="none" stroke="#5B7F3A" stroke-width="3"/>
+<path d="M549.7,159.1L551.6,156.4L553.4,153.6L555,150.7L556.4,147.7L557.7,144.6L558.8,141.5L559.8,138.4L560.6,135.1L561.2,131.9L561.6,128.6L561.9,125.3L562,122L561.9,118.7L561.6,115.4L561.2,112.1L560.6,108.9L559.8,105.6L558.8,102.5L557.7,99.4L556.4,96.3L555,93.3L553.4,90.4L551.6,87.6L549.7,84.9" fill="none" stroke="#2F5D7C" stroke-width="10" stroke-linejoin="round"/>
+<rect x="538" y="109" width="14" height="26" rx="4" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="2.5"/>
+<path d="M450.3,84.9L448.4,87.6L446.6,90.4L445,93.3L443.6,96.3L442.3,99.4L441.2,102.5L440.2,105.6L439.4,108.9L438.8,112.1L438.4,115.4L438.1,118.7L438,122L438.1,125.3L438.4,128.6L438.8,131.9L439.4,135.1L440.2,138.4L441.2,141.5L442.3,144.6L443.6,147.7L445,150.7L446.6,153.6L448.4,156.4L450.3,159.1" fill="none" stroke="#2F5D7C" stroke-width="10" stroke-linejoin="round"/>
+<rect x="448" y="109" width="14" height="26" rx="4" fill="#ffffff" stroke="#8C3B2E" stroke-width="2.5"/>
+<text x="576" y="127" font-size="13" fill="#2b2724" text-anchor="start">dorsal</text>
+<text x="424" y="127" font-size="13" fill="#2b2724" text-anchor="end">ventral</text>
+<text x="163" y="118" font-size="13" fill="#8C3B2E" text-anchor="middle">organiser</text>
+<text x="484" y="118" font-size="13" fill="#8C3B2E" text-anchor="middle">graft</text>
+<text x="518" y="140" font-size="13" fill="#8C3B2E" text-anchor="middle">host</text>
+<text x="330" y="62" font-size="13" fill="#5B7F3A" text-anchor="middle">epidermis</text>
+<line x1="296" y1="60" x2="193" y2="62.8" stroke="#5B7F3A" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="187,63 195.1,66.4 194.9,59.2" fill="#5B7F3A"/>
+<text x="330" y="172" font-size="13" fill="#2F5D7C" text-anchor="middle">neural plate</text>
+<line x1="290" y1="166" x2="229.7" y2="147.7" stroke="#2F5D7C" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="224,146 230.6,151.8 232.7,144.9" fill="#2F5D7C"/>
+<line x1="371" y1="166" x2="428.3" y2="147.8" stroke="#2F5D7C" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="434,146 425.3,145 427.5,151.9" fill="#2F5D7C"/>
+<line x1="80" y1="420" x2="630" y2="420" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="80" y1="420" x2="80" y2="236" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="75" y1="420" x2="80" y2="420" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="71" y="425" font-size="13" fill="#2b2724" text-anchor="end">0</text>
+<line x1="75" y1="328" x2="80" y2="328" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="71" y="333" font-size="13" fill="#2b2724" text-anchor="end">0.5</text>
+<line x1="75" y1="236" x2="80" y2="236" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="71" y="241" font-size="13" fill="#2b2724" text-anchor="end">1</text>
+<line x1="80" y1="420" x2="80" y2="425" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="80" y="440" font-size="13" fill="#2b2724" text-anchor="middle">−90°</text>
+<line x1="217.5" y1="420" x2="217.5" y2="425" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="217.5" y="440" font-size="13" fill="#2b2724" text-anchor="middle">0° dorsal</text>
+<line x1="355" y1="420" x2="355" y2="425" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="355" y="440" font-size="13" fill="#2b2724" text-anchor="middle">90°</text>
+<line x1="492.5" y1="420" x2="492.5" y2="425" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="492.5" y="440" font-size="13" fill="#2b2724" text-anchor="middle">180° ventral</text>
+<text x="355" y="462" font-size="13" fill="#2b2724" text-anchor="middle">position around the embryo</text>
+<text x="40" y="222" font-size="13" fill="#2b2724" text-anchor="start">free BMP (nmol/L)</text>
+<line x1="80" y1="364.8" x2="630" y2="364.8" stroke="#B07A2A" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="3 4"/>
+<path d="M80,254.1L86.1,257.2L92.2,260.8L98.3,265.1L104.4,270L110.6,275.7L116.7,282.3L122.8,290L128.9,298.8L135,308.8L141.1,320.1L147.2,332.6L153.3,345.9L159.4,359.5L165.6,372.3L171.7,383.4L177.8,392.3L183.9,398.9L190,403.8L196.1,407.3L202.2,410L208.3,412L214.4,413.5L220.6,413.5L226.7,412L232.8,410L238.9,407.3L245,403.8L251.1,398.9L257.2,392.3L263.3,383.4L269.4,372.3L275.6,359.5L281.7,345.9L287.8,332.6L293.9,320.1L300,308.8L306.1,298.8L312.2,290L318.3,282.3L324.4,275.7L330.6,270L336.7,265.1L342.8,260.8L348.9,257.2L355,254.1L361.1,251.5L367.2,249.2L373.3,247.2L379.4,245.6L385.6,244.2L391.7,243L397.8,241.9L403.9,241.1L410,240.3L416.1,239.7L422.2,239.1L428.3,238.7L434.4,238.3L440.6,237.9L446.7,237.7L452.8,237.4L458.9,237.2L465,237L471.1,236.9L477.2,236.7L483.3,236.6L489.4,236.5L495.6,236.5L501.7,236.6L507.8,236.7L513.9,236.9L520,237L526.1,237.2L532.2,237.4L538.3,237.7L544.4,237.9L550.6,238.3L556.7,238.7L562.8,239.1L568.9,239.7L575,240.3L581.1,241.1L587.2,241.9L593.3,243L599.4,244.2L605.6,245.6L611.7,247.2L617.8,249.2L623.9,251.5L630,254.1" fill="none" stroke="#5B7F3A" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M80,271.8L86.1,272.2L92.2,273.6L98.3,275.9L104.4,279.1L110.6,283.4L116.7,288.8L122.8,295.4L128.9,303.3L135,312.5L141.1,323.1L147.2,334.9L153.3,347.7L159.4,360.7L165.6,373.2L171.7,384L177.8,392.6L183.9,399.1L190,403.9L196.1,407.4L202.2,410L208.3,412L214.4,413.5L220.6,413.5L226.7,412L232.8,410L238.9,407.4L245,403.9L251.1,399.1L257.2,392.6L263.3,384L269.4,373.2L275.6,360.7L281.7,347.7L287.8,334.9L293.9,323.1L300,312.5L306.1,303.3L312.2,295.4L318.3,288.8L324.4,283.4L330.6,279.1L336.7,275.9L342.8,273.6L348.9,272.2L355,271.8L361.1,272.2L367.2,273.6L373.3,275.9L379.4,279.1L385.6,283.4L391.7,288.8L397.8,295.4L403.9,303.3L410,312.5L416.1,323.1L422.2,334.9L428.3,347.7L434.4,360.7L440.6,373.2L446.7,384L452.8,392.6L458.9,399.1L465,403.9L471.1,407.4L477.2,410L483.3,412L489.4,413.5L495.6,413.5L501.7,412L507.8,410L513.9,407.4L520,403.9L526.1,399.1L532.2,392.6L538.3,384L544.4,373.2L550.6,360.7L556.7,347.7L562.8,334.9L568.9,323.1L575,312.5L581.1,303.3L587.2,295.4L593.3,288.8L599.4,283.4L605.6,279.1L611.7,275.9L617.8,273.6L623.9,272.2L630,271.8" fill="none" stroke="#8C3B2E" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="7 4"/>
+<text x="492.5" y="357.8" font-size="13" fill="#B07A2A" text-anchor="middle">threshold 0.3</text>
+<text x="492.5" y="261.8" font-size="13" fill="#5B7F3A" text-anchor="middle">one organiser</text>
+<text x="355" y="324.3" font-size="13" fill="#8C3B2E" text-anchor="middle">two organisers</text>
+</svg>

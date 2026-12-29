@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="350" viewBox="0 0 660 350" font-family="Helvetica, Arial, sans-serif">
+<text x="10" y="24" font-size="13" fill="#2b2724" text-anchor="start" font-weight="bold">Number of species (log scale)</text>
+<line x1="50" y1="60" x2="50" y2="275" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="50" y1="275" x2="280" y2="275" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="46" y1="275" x2="50" y2="275" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="42" y="279" font-size="13" fill="#2b2724" text-anchor="end">1</text>
+<line x1="46" y1="223.7" x2="50" y2="223.7" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="42" y="227.7" font-size="13" fill="#2b2724" text-anchor="end">3</text>
+<line x1="46" y1="167.5" x2="50" y2="167.5" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="42" y="171.5" font-size="13" fill="#2b2724" text-anchor="end">10</text>
+<line x1="46" y1="116.2" x2="50" y2="116.2" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="42" y="120.2" font-size="13" fill="#2b2724" text-anchor="end">30</text>
+<line x1="46" y1="60" x2="50" y2="60" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="42" y="64" font-size="13" fill="#2b2724" text-anchor="end">100</text>
+<line x1="50" y1="275" x2="50" y2="279" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="50" y="294" font-size="13" fill="#2b2724" text-anchor="middle">0</text>
+<line x1="96" y1="275" x2="96" y2="279" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="96" y="294" font-size="13" fill="#2b2724" text-anchor="middle">1</text>
+<line x1="142" y1="275" x2="142" y2="279" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="142" y="294" font-size="13" fill="#2b2724" text-anchor="middle">2</text>
+<line x1="188" y1="275" x2="188" y2="279" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="188" y="294" font-size="13" fill="#2b2724" text-anchor="middle">3</text>
+<line x1="234" y1="275" x2="234" y2="279" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="234" y="294" font-size="13" fill="#2b2724" text-anchor="middle">4</text>
+<line x1="280" y1="275" x2="280" y2="279" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="280" y="294" font-size="13" fill="#2b2724" text-anchor="middle">5</text>
+<text x="165" y="315" font-size="13" fill="#2b2724" text-anchor="middle">time since arrival (Myr)</text>
+<line x1="50" y1="148.6" x2="280" y2="148.6" stroke="#2b2724" stroke-width="1" stroke-linecap="round" stroke-dasharray="2 4"/>
+<path d="M50,275L53.3,272L56.6,269L59.9,266L63.1,263L66.4,259.9L69.7,256.9L73,253.9L76.3,250.9L79.6,247.9L82.9,244.9L86.1,241.9L89.4,238.9L92.7,235.9L96,232.9L99.3,229.8L102.6,226.8L105.9,223.8L109.1,220.8L112.4,217.8L115.7,214.8L119,211.8L122.3,208.8L125.6,205.8L128.9,202.8L132.1,199.7L135.4,196.7L138.7,193.7L142,190.7L145.3,187.7L148.6,184.7L151.9,181.7L155.1,178.7L158.4,175.7L161.7,172.7L165,169.6L168.3,166.6L171.6,163.6L174.9,160.6L178.1,157.6L181.4,154.6L184.7,151.6L188,148.6L191.3,145.6L194.6,142.5L197.9,139.5L201.1,136.5L204.4,133.5L207.7,130.5L211,127.5L214.3,124.5L217.6,121.5L220.9,118.5L224.1,115.5L227.4,112.4L230.7,109.4L234,106.4L237.3,103.4L240.6,100.4L243.9,97.4L247.1,94.4L250.4,91.4L253.7,88.4L257,85.4L260.3,82.3L263.6,79.3L266.9,76.3L270.1,73.3L273.4,70.3L276.7,67.3L280,64.3" fill="none" stroke="#2F5D7C" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7 4"/>
+<path d="M50,275L53.3,270.3L56.6,265.7L59.9,261.2L63.1,256.6L66.4,252.1L69.7,247.7L73,243.3L76.3,239L79.6,234.8L82.9,230.6L86.1,226.5L89.4,222.5L92.7,218.6L96,214.7L99.3,211L102.6,207.3L105.9,203.8L109.1,200.4L112.4,197.1L115.7,193.9L119,190.9L122.3,188L125.6,185.2L128.9,182.5L132.1,180L135.4,177.6L138.7,175.4L142,173.3L145.3,171.3L148.6,169.4L151.9,167.7L155.1,166L158.4,164.5L161.7,163.1L165,161.9L168.3,160.7L171.6,159.6L174.9,158.6L178.1,157.6L181.4,156.8L184.7,156L188,155.3L191.3,154.7L194.6,154.1L197.9,153.6L201.1,153.1L204.4,152.6L207.7,152.2L211,151.9L214.3,151.6L217.6,151.3L220.9,151L224.1,150.8L227.4,150.5L230.7,150.3L234,150.2L237.3,150L240.6,149.9L243.9,149.7L247.1,149.6L250.4,149.5L253.7,149.4L257,149.3L260.3,149.3L263.6,149.2L266.9,149.1L270.1,149.1L273.4,149L276.7,149L280,148.9" fill="none" stroke="#8C3B2E" stroke-width="2.4" stroke-linejoin="round"/>
+<text x="192.6" y="95.2" font-size="13" fill="#2F5D7C" text-anchor="end">constant rate</text>
+<text x="169.6" y="199.9" font-size="13" fill="#8C3B2E" text-anchor="start">rate falls as</text>
+<text x="169.6" y="213.9" font-size="13" fill="#8C3B2E" text-anchor="start">niches fill</text>
+<text x="54.6" y="141.4" font-size="13" fill="#2b2724" text-anchor="start">15 niches</text>
+<text x="330" y="24" font-size="13" fill="#2b2724" text-anchor="start" font-weight="bold">Average net rate, per Myr (log scale)</text>
+<line x1="450" y1="275" x2="640" y2="275" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="450" y1="60" x2="450" y2="275" stroke="#2b2724" stroke-width="0.5" stroke-linecap="round" stroke-dasharray="2 5"/>
+<text x="450" y="294" font-size="13" fill="#2b2724" text-anchor="middle">0.01</text>
+<line x1="488" y1="60" x2="488" y2="275" stroke="#2b2724" stroke-width="0.5" stroke-linecap="round" stroke-dasharray="2 5"/>
+<text x="488" y="294" font-size="13" fill="#2b2724" text-anchor="middle">0.1</text>
+<line x1="526" y1="60" x2="526" y2="275" stroke="#2b2724" stroke-width="0.5" stroke-linecap="round" stroke-dasharray="2 5"/>
+<text x="526" y="294" font-size="13" fill="#2b2724" text-anchor="middle">1</text>
+<line x1="564" y1="60" x2="564" y2="275" stroke="#2b2724" stroke-width="0.5" stroke-linecap="round" stroke-dasharray="2 5"/>
+<text x="564" y="294" font-size="13" fill="#2b2724" text-anchor="middle">10</text>
+<line x1="602" y1="60" x2="602" y2="275" stroke="#2b2724" stroke-width="0.5" stroke-linecap="round" stroke-dasharray="2 5"/>
+<text x="602" y="294" font-size="13" fill="#2b2724" text-anchor="middle">100</text>
+<line x1="640" y1="60" x2="640" y2="275" stroke="#2b2724" stroke-width="0.5" stroke-linecap="round" stroke-dasharray="2 5"/>
+<text x="640" y="294" font-size="13" fill="#2b2724" text-anchor="middle">1000</text>
+<text x="440" y="85" font-size="13" fill="#2b2724" text-anchor="end">Mammals</text>
+<text x="440" y="101" font-size="13" fill="#2b2724" text-anchor="end">5020 species</text>
+<circle cx="476.6" cy="87" r="5" fill="#8C3B2E" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="457.4" y="65" width="38.3" height="14.9" rx="0" fill="#fbf8f2" stroke="none" stroke-width="1.5"/>
+<text x="476.6" y="76" font-size="13" fill="#2b2724" text-anchor="middle">0.05</text>
+<text x="440" y="139" font-size="13" fill="#2b2724" text-anchor="end">Silverswords</text>
+<text x="440" y="155" font-size="13" fill="#2b2724" text-anchor="end">28 species</text>
+<circle cx="516.3" cy="141" r="5" fill="#8C3B2E" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="497.1" y="119" width="38.3" height="14.9" rx="0" fill="#fbf8f2" stroke="none" stroke-width="1.5"/>
+<text x="516.3" y="130" font-size="13" fill="#2b2724" text-anchor="middle">0.56</text>
+<text x="440" y="193" font-size="13" fill="#2b2724" text-anchor="end">Darwin's finches</text>
+<text x="440" y="209" font-size="13" fill="#2b2724" text-anchor="end">15 species</text>
+<circle cx="524.3" cy="195" r="5" fill="#8C3B2E" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="505.2" y="172.9" width="38.3" height="14.9" rx="0" fill="#fbf8f2" stroke="none" stroke-width="1.5"/>
+<text x="524.3" y="184" font-size="13" fill="#2b2724" text-anchor="middle">0.90</text>
+<text x="440" y="247" font-size="13" fill="#2b2724" text-anchor="end">Victoria cichlids</text>
+<text x="440" y="263" font-size="13" fill="#2b2724" text-anchor="end">500 species</text>
+<circle cx="582.7" cy="249" r="5" fill="#8C3B2E" stroke="#2b2724" stroke-width="1.5"/>
+<line x1="582.7" y1="249" x2="625.5" y2="249" stroke="#8C3B2E" stroke-width="3" stroke-linecap="round"/>
+<circle cx="625.5" cy="249" r="5" fill="#8C3B2E" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="563.5" y="226.9" width="81.2" height="14.9" rx="0" fill="#fbf8f2" stroke="none" stroke-width="1.5"/>
+<text x="604.1" y="238" font-size="13" fill="#2b2724" text-anchor="middle">31 to 414</text>
+</svg>

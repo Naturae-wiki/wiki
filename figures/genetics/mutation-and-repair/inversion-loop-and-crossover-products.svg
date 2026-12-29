@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="470" viewBox="0 0 660 470" font-family="Helvetica, Arial, sans-serif">
+<text x="14" y="26" font-size="15" fill="#2b2724" text-anchor="start" font-weight="bold">Paracentric: centromere outside the loop</text>
+<circle cx="302" cy="59" r="8" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="314" y="48" width="144" height="22" rx="0" fill="#fbf8f2" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="326 350 374 398 422 446" y="64" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">ABCDEF</text>
+<text x="466" y="64" font-size="13" fill="#2b2724" text-anchor="start">normal</text>
+<circle cx="302" cy="101" r="8" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="494" cy="101" r="8" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="314" y="90" width="72" height="22" rx="0" fill="#fbf8f2" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="326 350 374" y="106" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">ABC</text>
+<rect x="386" y="90" width="96" height="22" rx="0" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<text x="398 422 446 470" y="106" font-size="14" fill="#fbf8f2" text-anchor="middle" font-weight="bold">DEBA</text>
+<text x="514" y="106" font-size="13" fill="#2b2724" text-anchor="start">2 centromeres, no F</text>
+<rect x="290" y="132" width="72" height="22" rx="0" fill="#fbf8f2" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="302 326 350" y="148" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">FED</text>
+<rect x="362" y="132" width="48" height="22" rx="0" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<text x="374 398" y="148" font-size="14" fill="#fbf8f2" text-anchor="middle" font-weight="bold">CF</text>
+<text x="418" y="148" font-size="13" fill="#2b2724" text-anchor="start">no centromere</text>
+<circle cx="302" cy="185" r="8" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="314" y="174" width="144" height="22" rx="0" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<text x="326 350 374 398 422 446" y="190" font-size="14" fill="#fbf8f2" text-anchor="middle" font-weight="bold">ABEDCF</text>
+<text x="466" y="190" font-size="13" fill="#2b2724" text-anchor="start">inverted, balanced</text>
+<path d="M15,198L95,198L114.7,180.6L103.5,174.1L93.9,165.4L86.3,155L81,143.1L78.3,130.4L78.3,117.5L81,104.8L86.3,93L93.9,82.5L103.6,73.8L114.8,67.4L127.1,63.4L140,62L152.9,63.4L165.2,67.4L176.4,73.8L186.1,82.5L193.7,93L199,104.8L201.7,117.5L201.7,130.4L199,143.1L193.7,155L186.1,165.4L176.5,174.1L165.3,180.6L185,198L265,198" fill="none" stroke="#2F5D7C" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M15,210L108,210L159.6,167.8L168.3,162.8L175.7,156.1L181.6,148L185.7,138.8L187.7,129L187.7,119L185.6,109.1L181.6,100L175.7,91.9L168.2,85.2L159.5,80.1L150,77L140,76L130,77L120.5,80.1L111.8,85.2L104.3,91.9L98.4,100L94.4,109.1L92.3,119L92.3,129L94.3,138.8L98.4,148L104.3,156.1L111.7,162.8L120.4,167.8L172,210L265,210" fill="none" stroke="#8C3B2E" stroke-width="2.6" stroke-linejoin="round" stroke-dasharray="7 3"/>
+<text x="61" y="131.3" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">C</text>
+<text x="140" y="50" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">D</text>
+<text x="219" y="131.3" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">E</text>
+<text x="52" y="188" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">B</text>
+<text x="248" y="188" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">F</text>
+<text x="28" y="188" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">A</text>
+<line x1="92.7" y1="78" x2="108.4" y2="93.3" stroke="#2b2724" stroke-width="5" stroke-linecap="round"/>
+<circle cx="15" cy="204" r="8" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<line x1="14" y1="236" x2="646" y2="236" stroke="#2b2724" stroke-width="0.8" stroke-linecap="round" stroke-dasharray="3 4"/>
+<text x="14" y="262" font-size="15" fill="#2b2724" text-anchor="start" font-weight="bold">Pericentric: centromere inside the loop</text>
+<circle cx="374" cy="295" r="8" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="290" y="284" width="72" height="22" rx="0" fill="#fbf8f2" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="302 326 350" y="300" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">ABC</text>
+<rect x="386" y="284" width="72" height="22" rx="0" fill="#fbf8f2" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="398 422 446" y="300" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">DEF</text>
+<text x="466" y="300" font-size="13" fill="#2b2724" text-anchor="start">normal</text>
+<circle cx="374" cy="337" r="8" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="290" y="326" width="48" height="22" rx="0" fill="#fbf8f2" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="302 326" y="342" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">AB</text>
+<rect x="338" y="326" width="24" height="22" rx="0" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<text x="350" y="342" font-size="14" fill="#fbf8f2" text-anchor="middle" font-weight="bold">C</text>
+<rect x="386" y="326" width="48" height="22" rx="0" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<text x="398 422" y="342" font-size="14" fill="#fbf8f2" text-anchor="middle" font-weight="bold">DA</text>
+<text x="442" y="342" font-size="13" fill="#2b2724" text-anchor="start">A twice, no E, F</text>
+<circle cx="374" cy="379" r="8" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="290" y="368" width="72" height="22" rx="0" fill="#fbf8f2" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="302 326 350" y="384" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">FED</text>
+<rect x="386" y="368" width="24" height="22" rx="0" fill="#fbf8f2" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="398" y="384" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">C</text>
+<rect x="410" y="368" width="72" height="22" rx="0" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<text x="422 446 470" y="384" font-size="14" fill="#fbf8f2" text-anchor="middle" font-weight="bold">BEF</text>
+<text x="490" y="384" font-size="13" fill="#2b2724" text-anchor="start">E, F twice, no A</text>
+<circle cx="350" cy="421" r="8" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="290" y="410" width="48" height="22" rx="0" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<text x="302 326" y="426" font-size="14" fill="#fbf8f2" text-anchor="middle" font-weight="bold">AD</text>
+<rect x="362" y="410" width="96" height="22" rx="0" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<text x="374 398 422 446" y="426" font-size="14" fill="#fbf8f2" text-anchor="middle" font-weight="bold">CBEF</text>
+<text x="466" y="426" font-size="13" fill="#2b2724" text-anchor="start">inverted, balanced</text>
+<path d="M15,426L95,426L114.7,408.6L103.5,402.1L93.9,393.4L86.3,383L81,371.1L78.3,358.4L78.3,345.5L81,332.8L86.3,321L93.9,310.5L103.6,301.8L114.8,295.4L127.1,291.4L140,290L152.9,291.4L165.2,295.4L176.4,301.8L186.1,310.5L193.7,321L199,332.8L201.7,345.5L201.7,358.4L199,371.1L193.7,383L186.1,393.4L176.5,402.1L165.3,408.6L185,426L265,426" fill="none" stroke="#2F5D7C" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M15,438L108,438L159.6,395.8L168.3,390.8L175.7,384.1L181.6,376L185.7,366.8L187.7,357L187.7,347L185.6,337.1L181.6,328L175.7,319.9L168.2,313.2L159.5,308.1L150,305L140,304L130,305L120.5,308.1L111.8,313.2L104.3,319.9L98.4,328L94.4,337.1L92.3,347L92.3,357L94.3,366.8L98.4,376L104.3,384.1L111.7,390.8L120.4,395.8L172,438L265,438" fill="none" stroke="#8C3B2E" stroke-width="2.6" stroke-linejoin="round" stroke-dasharray="7 3"/>
+<text x="65.2" y="382.5" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">B</text>
+<text x="95.4" y="291.8" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">C</text>
+<text x="218.3" y="367.2" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">D</text>
+<text x="45" y="416" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">A</text>
+<text x="228" y="416" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">E</text>
+<text x="252" y="416" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">F</text>
+<line x1="77.4" y1="331.2" x2="98.2" y2="338.1" stroke="#2b2724" stroke-width="5" stroke-linecap="round"/>
+<circle cx="175" cy="300.8" r="6" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="167.1" cy="312.4" r="6" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+</svg>

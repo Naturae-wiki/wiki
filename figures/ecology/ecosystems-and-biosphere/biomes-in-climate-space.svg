@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="400" viewBox="0 0 660 400" font-family="Helvetica, Arial, sans-serif">
+<line x1="70" y1="30" x2="70" y2="345" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="70" y1="345" x2="635" y2="345" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="65" y1="322.6" x2="70" y2="322.6" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="61" y="326.6" font-size="13" fill="#2b2724" text-anchor="end">30</text>
+<line x1="65" y1="256.1" x2="70" y2="256.1" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="61" y="260.1" font-size="13" fill="#2b2724" text-anchor="end">100</text>
+<line x1="65" y1="195.4" x2="70" y2="195.4" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="61" y="199.4" font-size="13" fill="#2b2724" text-anchor="end">300</text>
+<line x1="65" y1="129" x2="70" y2="129" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="61" y="133" font-size="13" fill="#2b2724" text-anchor="end">1000</text>
+<line x1="65" y1="68.3" x2="70" y2="68.3" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="61" y="72.3" font-size="13" fill="#2b2724" text-anchor="end">3000</text>
+<line x1="95.2" y1="345" x2="95.2" y2="350" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="95.2" y="366" font-size="13" fill="#2b2724" text-anchor="middle">1.5</text>
+<line x1="217.5" y1="345" x2="217.5" y2="350" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="217.5" y="366" font-size="13" fill="#2b2724" text-anchor="middle">3</text>
+<line x1="339.7" y1="345" x2="339.7" y2="350" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="339.7" y="366" font-size="13" fill="#2b2724" text-anchor="middle">6</text>
+<line x1="462" y1="345" x2="462" y2="350" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="462" y="366" font-size="13" fill="#2b2724" text-anchor="middle">12</text>
+<line x1="584.3" y1="345" x2="584.3" y2="350" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="584.3" y="366" font-size="13" fill="#2b2724" text-anchor="middle">24</text>
+<text x="352" y="390" font-size="13" fill="#2b2724" text-anchor="middle">biotemperature (°C, log scale)</text>
+<text x="70" y="20" font-size="13" fill="#2b2724" text-anchor="start">rainfall (mm per year, log scale)</text>
+<line x1="117" y1="345" x2="635" y2="182.8" stroke="#B07A2A" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="7 4"/>
+<line x1="70" y1="309.1" x2="635" y2="132.2" stroke="#B07A2A" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="3 4"/>
+<line x1="70" y1="270.8" x2="635" y2="93.9" stroke="#B07A2A" stroke-width="1.5" stroke-linecap="round"/>
+<text x="78" y="247.9" font-size="13" fill="#B07A2A" text-anchor="start">P/E<tspan font-size="9.4" dy="3.6">p</tspan><tspan font-size="0.1" dy="-3.6">​</tspan> = 1</text>
+<text x="78" y="287.2" font-size="13" fill="#B07A2A" text-anchor="start">0.5</text>
+<text x="78" y="336.1" font-size="13" fill="#B07A2A" text-anchor="start">0.2</text>
+<rect x="141" y="205.5" width="10" height="28.2" rx="0" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1.5"/>
+<text x="146" y="198.5" font-size="13" fill="#5B7F3A" text-anchor="middle">tundra</text>
+<rect x="271.8" y="129" width="10" height="50.6" rx="0" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1.5"/>
+<text x="276.8" y="122" font-size="13" fill="#5B7F3A" text-anchor="middle">boreal forest</text>
+<rect x="406.3" y="106.6" width="10" height="38.3" rx="0" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1.5"/>
+<text x="411.3" y="99.6" font-size="13" fill="#5B7F3A" text-anchor="middle">temperate forest</text>
+<rect x="385.5" y="144.8" width="10" height="60.7" rx="0" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<rect x="307" y="211.5" width="167" height="14.9" rx="0" fill="#fbf8f2" stroke="none" stroke-width="1.5"/>
+<text x="390.5" y="222.5" font-size="13" fill="#2F5D7C" text-anchor="middle">temperate grassland</text>
+<rect x="496.4" y="144.8" width="10" height="7.9" rx="0" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<rect x="460.8" y="126.8" width="81.2" height="14.9" rx="0" fill="#fbf8f2" stroke="none" stroke-width="1.5"/>
+<text x="501.4" y="137.8" font-size="13" fill="#8C3B2E" text-anchor="middle">chaparral</text>
+<rect x="586.5" y="115.8" width="10" height="50.4" rx="0" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="591.5" y="183.1" font-size="13" fill="#2F5D7C" text-anchor="middle">savanna</text>
+<rect x="586.5" y="45.9" width="10" height="32.5" rx="0" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1.5"/>
+<rect x="414.4" y="55.1" width="167" height="14.9" rx="0" fill="#fbf8f2" stroke="none" stroke-width="1.5"/>
+<text x="579.5" y="66.1" font-size="13" fill="#5B7F3A" text-anchor="end">tropical rainforest</text>
+<rect x="563.9" y="195.4" width="10" height="149.6" rx="0" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<rect x="400.5" y="263.2" width="158.4" height="14.9" rx="0" fill="#fbf8f2" stroke="none" stroke-width="1.5"/>
+<text x="556.9" y="274.2" font-size="13" fill="#8C3B2E" text-anchor="end">subtropical desert</text>
+</svg>

@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="500" viewBox="0 0 660 500" font-family="Helvetica, Arial, sans-serif">
+<text x="90" y="22" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">Sea urchin</text>
+<text x="90" y="156" font-size="13" fill="#2b2724" text-anchor="middle">little yolk</text>
+<text x="90" y="174" font-size="13" fill="#2F5D7C" text-anchor="middle">complete, equal</text>
+<text x="250" y="22" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">Frog</text>
+<text x="250" y="156" font-size="13" fill="#2b2724" text-anchor="middle">yolk in lower half</text>
+<text x="250" y="174" font-size="13" fill="#2F5D7C" text-anchor="middle">complete, unequal</text>
+<text x="410" y="22" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">Bird, many fishes</text>
+<text x="410" y="156" font-size="13" fill="#2b2724" text-anchor="middle">yolk nearly fills egg</text>
+<text x="410" y="174" font-size="13" fill="#2F5D7C" text-anchor="middle">partial, a disc</text>
+<text x="570" y="22" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">Insect</text>
+<text x="570" y="156" font-size="13" fill="#2b2724" text-anchor="middle">yolk in the centre</text>
+<text x="570" y="174" font-size="13" fill="#2F5D7C" text-anchor="middle">partial, at surface</text>
+<circle cx="90" cy="88" r="46" fill="none" stroke="#2b2724" stroke-width="2"/>
+<line x1="90" y1="42" x2="90" y2="134" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="44" y1="88" x2="136" y2="88" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M296,88L295.7,92.8L295,97.6L293.7,102.2L292,106.7L289.8,111L287.2,115L284.2,118.8L280.8,122.2L277,125.2L273,127.8L268.7,130L264.2,131.7L259.6,133L254.8,133.7L250,134L245.2,133.7L240.4,133L235.8,131.7L231.3,130L227,127.8L223,125.2L219.2,122.2L215.8,118.8L212.8,115L210.2,111L208,106.7L206.3,102.2L205,97.6L204.3,92.8L204,88Z" fill="#ecd49a" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="250" cy="88" r="46" fill="none" stroke="#2b2724" stroke-width="2"/>
+<line x1="250" y1="42" x2="250" y2="134" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="208.6" y1="68" x2="291.4" y2="68" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M441,54L446,59.4L450.1,65.5L453.2,72.2L455.2,79.3L456,86.6L455.6,93.9L454.1,101.1L451.4,108L447.7,114.3L443,120L437.5,124.9L431.3,128.8L424.5,131.7L417.3,133.4L410,134L402.7,133.4L395.5,131.7L388.7,128.8L382.5,124.9L377,120L372.3,114.3L368.6,108L365.9,101.1L364.4,93.9L364,86.6L364.8,79.3L366.8,72.2L369.9,65.5L374,59.4L379,54Z" fill="#ecd49a" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="410" cy="88" r="46" fill="none" stroke="#2b2724" stroke-width="2"/>
+<line x1="379" y1="54" x2="441" y2="54" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="390" y1="46.6" x2="390" y2="54" stroke="#2b2724" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="400" y1="43.1" x2="400" y2="54" stroke="#2b2724" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="410" y1="42" x2="410" y2="54" stroke="#2b2724" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="420" y1="43.1" x2="420" y2="54" stroke="#2b2724" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="430" y1="46.6" x2="430" y2="54" stroke="#2b2724" stroke-width="1.4" stroke-linecap="round"/>
+<path d="M636,88L635.4,93.2L633.8,98.4L631,103.3L627.2,108L622.4,112.4L616.7,116.3L610.2,119.7L603,122.6L595.3,125L587.1,126.6L578.6,127.7L570,128L561.4,127.7L552.9,126.6L544.7,125L537,122.6L529.8,119.7L523.3,116.3L517.6,112.4L512.8,108L509,103.3L506.2,98.4L504.6,93.2L504,88L504.6,82.8L506.2,77.6L509,72.7L512.8,68L517.6,63.6L523.3,59.7L529.8,56.3L537,53.4L544.7,51L552.9,49.4L561.4,48.3L570,48L578.6,48.3L587.1,49.4L595.3,51L603,53.4L610.2,56.3L616.7,59.7L622.4,63.6L627.2,68L631,72.7L633.8,77.6L635.4,82.8Z" fill="none" stroke="#2b2724" stroke-width="2" stroke-linejoin="round"/>
+<path d="M620,88L619.6,91.3L618.3,94.5L616.2,97.6L613.3,100.5L609.7,103.2L605.4,105.7L600.4,107.8L595,109.7L589.1,111.1L582.9,112.1L576.5,112.8L570,113L563.5,112.8L557.1,112.1L550.9,111.1L545,109.7L539.6,107.8L534.6,105.7L530.3,103.2L526.7,100.5L523.8,97.6L521.7,94.5L520.4,91.3L520,88L520.4,84.7L521.7,81.5L523.8,78.4L526.7,75.5L530.3,72.8L534.6,70.3L539.6,68.2L545,66.3L550.9,64.9L557.1,63.9L563.5,63.2L570,63L576.5,63.2L582.9,63.9L589.1,64.9L595,66.3L600.4,68.2L605.4,70.3L609.7,72.8L613.3,75.5L616.2,78.4L618.3,81.5L619.6,84.7Z" fill="#ecd49a" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="628" cy="88" r="3" fill="#2b2724" stroke="#2b2724" stroke-width="0.5"/>
+<circle cx="625.2" cy="98" r="3" fill="#2b2724" stroke="#2b2724" stroke-width="0.5"/>
+<circle cx="616.9" cy="107.1" r="3" fill="#2b2724" stroke="#2b2724" stroke-width="0.5"/>
+<circle cx="604.1" cy="114.3" r="3" fill="#2b2724" stroke="#2b2724" stroke-width="0.5"/>
+<circle cx="587.9" cy="118.9" r="3" fill="#2b2724" stroke="#2b2724" stroke-width="0.5"/>
+<circle cx="570" cy="120.5" r="3" fill="#2b2724" stroke="#2b2724" stroke-width="0.5"/>
+<circle cx="552.1" cy="118.9" r="3" fill="#2b2724" stroke="#2b2724" stroke-width="0.5"/>
+<circle cx="535.9" cy="114.3" r="3" fill="#2b2724" stroke="#2b2724" stroke-width="0.5"/>
+<circle cx="523.1" cy="107.1" r="3" fill="#2b2724" stroke="#2b2724" stroke-width="0.5"/>
+<circle cx="514.8" cy="98" r="3" fill="#2b2724" stroke="#2b2724" stroke-width="0.5"/>
+<circle cx="512" cy="88" r="3" fill="#2b2724" stroke="#2b2724" stroke-width="0.5"/>
+<circle cx="514.8" cy="78" r="3" fill="#2b2724" stroke="#2b2724" stroke-width="0.5"/>
+<circle cx="523.1" cy="68.9" r="3" fill="#2b2724" stroke="#2b2724" stroke-width="0.5"/>
+<circle cx="535.9" cy="61.7" r="3" fill="#2b2724" stroke="#2b2724" stroke-width="0.5"/>
+<circle cx="552.1" cy="57.1" r="3" fill="#2b2724" stroke="#2b2724" stroke-width="0.5"/>
+<circle cx="570" cy="55.5" r="3" fill="#2b2724" stroke="#2b2724" stroke-width="0.5"/>
+<circle cx="587.9" cy="57.1" r="3" fill="#2b2724" stroke="#2b2724" stroke-width="0.5"/>
+<circle cx="604.1" cy="61.7" r="3" fill="#2b2724" stroke="#2b2724" stroke-width="0.5"/>
+<circle cx="616.9" cy="68.9" r="3" fill="#2b2724" stroke="#2b2724" stroke-width="0.5"/>
+<circle cx="625.2" cy="78" r="3" fill="#2b2724" stroke="#2b2724" stroke-width="0.5"/>
+<line x1="90" y1="450" x2="470" y2="450" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="90" y1="450" x2="90" y2="222" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="128" y1="450" x2="128" y2="455" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="128" y="470" font-size="13" fill="#2b2724" text-anchor="middle">10</text>
+<line x1="204" y1="450" x2="204" y2="455" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="204" y="470" font-size="13" fill="#2b2724" text-anchor="middle">11</text>
+<line x1="280" y1="450" x2="280" y2="455" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="280" y="470" font-size="13" fill="#2b2724" text-anchor="middle">12</text>
+<line x1="356" y1="450" x2="356" y2="455" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="356" y="470" font-size="13" fill="#2b2724" text-anchor="middle">13</text>
+<line x1="432" y1="450" x2="432" y2="455" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="432" y="470" font-size="13" fill="#2b2724" text-anchor="middle">14</text>
+<line x1="85" y1="431" x2="90" y2="431" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="81" y="436" font-size="13" fill="#2b2724" text-anchor="end">1/16</text>
+<line x1="85" y1="393" x2="90" y2="393" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="81" y="398" font-size="13" fill="#2b2724" text-anchor="end">1/8</text>
+<line x1="85" y1="355" x2="90" y2="355" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="81" y="360" font-size="13" fill="#2b2724" text-anchor="end">1/4</text>
+<line x1="85" y1="317" x2="90" y2="317" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="81" y="322" font-size="13" fill="#2b2724" text-anchor="end">1/2</text>
+<line x1="85" y1="279" x2="90" y2="279" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="81" y="284" font-size="13" fill="#2b2724" text-anchor="end">1</text>
+<line x1="85" y1="241" x2="90" y2="241" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="81" y="246" font-size="13" fill="#2b2724" text-anchor="end">2</text>
+<text x="280" y="490" font-size="13" fill="#2b2724" text-anchor="middle">nuclear divisions completed</text>
+<text transform="translate(32 336) rotate(-90)" font-size="13" text-anchor="middle" fill="#2b2724">DNA / cytoplasm</text>
+<line x1="90" y1="279" x2="470" y2="279" stroke="#B07A2A" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 5"/>
+<text x="480" y="284" font-size="13" fill="#B07A2A" text-anchor="start">threshold</text>
+<path d="M128,375.7L204,337.7L280,299.7L356,261.7" fill="none" stroke="#2F5D7C" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="128" cy="375.7" r="5" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="204" cy="337.7" r="5" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="280" cy="299.7" r="5" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<circle cx="356" cy="261.7" r="5" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<path d="M128,413.7L204,375.7L280,337.7L356,299.7L432,261.7" fill="none" stroke="#8C3B2E" stroke-width="2" stroke-linejoin="round" stroke-dasharray="7 4"/>
+<rect x="123" y="408.7" width="10" height="10" rx="0" fill="#fbf8f2" stroke="#8C3B2E" stroke-width="2"/>
+<rect x="199" y="370.7" width="10" height="10" rx="0" fill="#fbf8f2" stroke="#8C3B2E" stroke-width="2"/>
+<rect x="275" y="332.7" width="10" height="10" rx="0" fill="#fbf8f2" stroke="#8C3B2E" stroke-width="2"/>
+<rect x="351" y="294.7" width="10" height="10" rx="0" fill="#fbf8f2" stroke="#8C3B2E" stroke-width="2"/>
+<rect x="427" y="256.7" width="10" height="10" rx="0" fill="#fbf8f2" stroke="#8C3B2E" stroke-width="2"/>
+<circle cx="490" cy="322" r="5" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="504" y="327" font-size="13" fill="#2F5D7C" text-anchor="start">diploid:</text>
+<text x="504" y="344" font-size="13" fill="#2F5D7C" text-anchor="start">stops after 13</text>
+<rect x="485" y="372" width="10" height="10" rx="0" fill="none" stroke="#8C3B2E" stroke-width="2"/>
+<text x="504" y="382" font-size="13" fill="#8C3B2E" text-anchor="start">haploid:</text>
+<text x="504" y="399" font-size="13" fill="#8C3B2E" text-anchor="start">stops after 14</text>
+</svg>

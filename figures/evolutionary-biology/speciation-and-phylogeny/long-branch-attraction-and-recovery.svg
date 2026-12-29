@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="370" viewBox="0 0 660 370" font-family="Helvetica, Arial, sans-serif">
+<text x="130" y="24" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">True tree</text>
+<line x1="100" y1="95" x2="160" y2="95" stroke="#2b2724" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="100" y1="95" x2="30" y2="45" stroke="#2b2724" stroke-width="2.2" stroke-linecap="round"/>
+<text x="20" y="45" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">A</text>
+<line x1="100" y1="95" x2="88" y2="120" stroke="#2b2724" stroke-width="2.2" stroke-linecap="round"/>
+<text x="84" y="137" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">B</text>
+<line x1="160" y1="95" x2="230" y2="45" stroke="#2b2724" stroke-width="2.2" stroke-linecap="round"/>
+<text x="240" y="45" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">C</text>
+<line x1="160" y1="95" x2="172" y2="120" stroke="#2b2724" stroke-width="2.2" stroke-linecap="round"/>
+<text x="176" y="137" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">D</text>
+<text x="78" y="55" font-size="13" fill="#2b2724" text-anchor="middle">0.8</text>
+<text x="182" y="55" font-size="13" fill="#2b2724" text-anchor="middle">0.8</text>
+<text x="130" y="87" font-size="13" fill="#2b2724" text-anchor="middle">0.05</text>
+<text x="70" y="116" font-size="13" fill="#2b2724" text-anchor="middle">0.05</text>
+<text x="191" y="116" font-size="13" fill="#2b2724" text-anchor="middle">0.05</text>
+<text x="130" y="192" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">Tree chosen by parsimony</text>
+<line x1="110" y1="265" x2="150" y2="265" stroke="#8C3B2E" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="6 4"/>
+<line x1="110" y1="265" x2="60" y2="222" stroke="#8C3B2E" stroke-width="2.2" stroke-linecap="round"/>
+<text x="48" y="226" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">A</text>
+<line x1="110" y1="265" x2="60" y2="308" stroke="#8C3B2E" stroke-width="2.2" stroke-linecap="round"/>
+<text x="48" y="318" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">C</text>
+<line x1="150" y1="265" x2="172" y2="246" stroke="#8C3B2E" stroke-width="2.2" stroke-linecap="round"/>
+<text x="183" y="248" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">B</text>
+<line x1="150" y1="265" x2="172" y2="284" stroke="#8C3B2E" stroke-width="2.2" stroke-linecap="round"/>
+<text x="183" y="294" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">D</text>
+<text x="130" y="345" font-size="13" fill="#2b2724" text-anchor="middle">long branches wrongly joined</text>
+<text x="475" y="24" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">True grouping recovered</text>
+<line x1="325" y1="295" x2="635" y2="295" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="325" y1="295" x2="325" y2="45" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="325" y1="295" x2="325" y2="300" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<text x="325" y="316" font-size="13" fill="#2b2724" text-anchor="middle">100</text>
+<line x1="475" y1="295" x2="475" y2="300" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<text x="475" y="316" font-size="13" fill="#2b2724" text-anchor="middle">1000</text>
+<line x1="625" y1="295" x2="625" y2="300" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<text x="625" y="316" font-size="13" fill="#2b2724" text-anchor="middle">10000</text>
+<line x1="320" y1="295" x2="325" y2="295" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<text x="316" y="300" font-size="13" fill="#2b2724" text-anchor="end">0</text>
+<line x1="320" y1="175" x2="325" y2="175" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<text x="316" y="180" font-size="13" fill="#2b2724" text-anchor="end">0.5</text>
+<line x1="320" y1="55" x2="325" y2="55" stroke="#2b2724" stroke-width="1.2" stroke-linecap="round"/>
+<text x="316" y="60" font-size="13" fill="#2b2724" text-anchor="end">1</text>
+<path d="M325,287L370.2,291.4L429.8,295L475,295L520.2,295L579.8,295L625,295" fill="none" stroke="#8C3B2E" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<circle cx="325" cy="287" r="4" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<circle cx="370.2" cy="291.4" r="4" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<circle cx="429.8" cy="295" r="4" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<circle cx="475" cy="295" r="4" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<circle cx="520.2" cy="295" r="4" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<circle cx="579.8" cy="295" r="4" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<circle cx="625" cy="295" r="4" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<path d="M325,295L370.2,295L429.8,295L475,295L520.2,295L579.8,295L625,295" fill="none" stroke="#B07A2A" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="2 4"/>
+<rect x="321" y="291" width="8" height="8" rx="0" fill="#ffffff" stroke="#B07A2A" stroke-width="2"/>
+<rect x="366.2" y="291" width="8" height="8" rx="0" fill="#ffffff" stroke="#B07A2A" stroke-width="2"/>
+<rect x="425.8" y="291" width="8" height="8" rx="0" fill="#ffffff" stroke="#B07A2A" stroke-width="2"/>
+<rect x="471" y="291" width="8" height="8" rx="0" fill="#ffffff" stroke="#B07A2A" stroke-width="2"/>
+<rect x="516.2" y="291" width="8" height="8" rx="0" fill="#ffffff" stroke="#B07A2A" stroke-width="2"/>
+<rect x="575.8" y="291" width="8" height="8" rx="0" fill="#ffffff" stroke="#B07A2A" stroke-width="2"/>
+<rect x="621" y="291" width="8" height="8" rx="0" fill="#ffffff" stroke="#B07A2A" stroke-width="2"/>
+<path d="M325,182.6L370.2,147L429.8,126.2L475,101.4L520.2,75.8L579.8,58.2L625,55" fill="none" stroke="#2F5D7C" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="325" cy="182.6" r="4" fill="#ffffff" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="370.2" cy="147" r="4" fill="#ffffff" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="429.8" cy="126.2" r="4" fill="#ffffff" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="475" cy="101.4" r="4" fill="#ffffff" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="520.2" cy="75.8" r="4" fill="#ffffff" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="579.8" cy="58.2" r="4" fill="#ffffff" stroke="#2F5D7C" stroke-width="2"/>
+<circle cx="625" cy="55" r="4" fill="#ffffff" stroke="#2F5D7C" stroke-width="2"/>
+<text x="430" y="85" font-size="13" fill="#2F5D7C" text-anchor="middle">corrected distances</text>
+<text x="400" y="210" font-size="13" fill="#8C3B2E" text-anchor="start">parsimony (dots)</text>
+<text x="400" y="228" font-size="13" fill="#B07A2A" text-anchor="start">raw distances (squares)</text>
+<text x="475" y="345" font-size="13" fill="#2b2724" text-anchor="middle">sites in the alignment</text>
+</svg>

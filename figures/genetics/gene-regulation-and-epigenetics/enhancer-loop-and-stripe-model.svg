@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="350" viewBox="0 0 660 350" font-family="Helvetica, Arial, sans-serif">
+<text x="150" y="24" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">(a) A loop of DNA</text>
+<path d="M20,122H190C330,122 330,276 190,276" fill="none" stroke="#2b2724" stroke-width="3" transform="translate(0,0)"/>
+<line x1="20" y1="276" x2="190" y2="276" stroke="#2b2724" stroke-width="3" stroke-linecap="round"/>
+<rect x="50" y="113" width="110" height="18" rx="0" fill="#f0d9d3" stroke="#2b2724" stroke-width="1.5"/>
+<text x="105" y="56" font-size="13" fill="#2b2724" text-anchor="middle">activators on the enhancer</text>
+<circle cx="72" cy="98" r="14" fill="#ffffff" stroke="#8C3B2E" stroke-width="1.5"/>
+<text x="72" y="103" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="105" cy="98" r="14" fill="#ffffff" stroke="#8C3B2E" stroke-width="1.5"/>
+<text x="105" y="103" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">B</text>
+<circle cx="138" cy="98" r="14" fill="#ffffff" stroke="#8C3B2E" stroke-width="1.5"/>
+<text x="138" y="103" font-size="13" fill="#2b2724" text-anchor="middle" font-weight="bold">C</text>
+<rect x="60" y="142" width="90" height="50" rx="20" fill="#ffffff" stroke="#5B7F3A" stroke-width="1.5"/>
+<text x="105" y="164" font-size="13" fill="#2b2724" text-anchor="middle">Mediator,</text>
+<text x="105" y="181" font-size="13" fill="#2b2724" text-anchor="middle">coactivators</text>
+<rect x="60" y="202" width="90" height="62" rx="14" fill="#ffffff" stroke="#2F5D7C" stroke-width="1.5"/>
+<text x="105" y="220" font-size="13" fill="#2b2724" text-anchor="middle">general</text>
+<text x="105" y="236" font-size="13" fill="#2b2724" text-anchor="middle">factors, RNA</text>
+<text x="105" y="252" font-size="13" fill="#2b2724" text-anchor="middle">polymerase II</text>
+<rect x="70" y="267" width="70" height="18" rx="0" fill="#e9dcc0" stroke="#2b2724" stroke-width="1.5"/>
+<text x="118" y="304" font-size="13" fill="#2b2724" text-anchor="middle">promoter</text>
+<rect x="20" y="267" width="38" height="18" rx="0" fill="#dfe7ee" stroke="#2b2724" stroke-width="1.5"/>
+<text x="39" y="304" font-size="13" fill="#2b2724" text-anchor="middle">gene</text>
+<line x1="66" y1="322" x2="26" y2="322" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="20,322 28,325.6 28,318.4" fill="#2b2724"/>
+<text x="72" y="327" font-size="13" fill="#2b2724" text-anchor="start">transcription</text>
+<text x="236" y="194" font-size="13" fill="#2b2724" text-anchor="middle">often</text>
+<text x="236" y="211" font-size="13" fill="#2b2724" text-anchor="middle">10<tspan font-size="9.4" dy="-4.9">4</tspan><tspan font-size="0.1" dy="4.9">​</tspan> to</text>
+<text x="236" y="228" font-size="13" fill="#2b2724" text-anchor="middle">10<tspan font-size="9.4" dy="-4.9">6</tspan><tspan font-size="0.1" dy="4.9">​</tspan> bp</text>
+<text x="500" y="24" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">(b) A stripe from three factors</text>
+<line x1="372" y1="178" x2="642" y2="178" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="372" y1="178" x2="372" y2="60" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="368" y1="178" x2="372" y2="178" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="364" y="183" font-size="13" fill="#2b2724" text-anchor="end">0</text>
+<line x1="368" y1="119" x2="372" y2="119" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="364" y="124" font-size="13" fill="#2b2724" text-anchor="end">2</text>
+<line x1="368" y1="60" x2="372" y2="60" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="364" y="65" font-size="13" fill="#2b2724" text-anchor="end">4</text>
+<path d="M372,60L375.4,65.8L378.8,71.2L382.1,76.4L385.5,81.4L388.9,86.1L392.2,90.6L395.6,94.8L399,98.9L402.4,102.8L405.8,106.4L409.1,109.9L412.5,113.2L415.9,116.4L419.2,119.4L422.6,122.3L426,125L429.4,127.6L432.8,130L436.1,132.4L439.5,134.6L442.9,136.7L446.2,138.7L449.6,140.6L453,142.5L456.4,144.2L459.8,145.8L463.1,147.4L466.5,148.9L469.9,150.3L473.2,151.7L476.6,153L480,154.2L483.4,155.3L486.8,156.4L490.1,157.5L493.5,158.5L496.9,159.4L500.2,160.4L503.6,161.2L507,162L510.4,162.8L513.8,163.6L517.1,164.3L520.5,164.9L523.9,165.6L527.2,166.2L530.6,166.7L534,167.3L537.4,167.8L540.8,168.3L544.1,168.8L547.5,169.2L550.9,169.7L554.2,170.1L557.6,170.5L561,170.8L564.4,171.2L567.8,171.5L571.1,171.8L574.5,172.1L577.9,172.4L581.2,172.7L584.6,172.9L588,173.2L591.4,173.4L594.8,173.6L598.1,173.9L601.5,174.1L604.9,174.3L608.2,174.4L611.6,174.6L615,174.8L618.4,174.9L621.8,175.1L625.1,175.2L628.5,175.4L631.9,175.5L635.2,175.6L638.6,175.7L642,175.8" fill="none" stroke="#5B7F3A" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M372,89.5L375.4,89.5L378.8,89.5L382.1,89.5L385.5,89.5L388.9,89.5L392.2,89.5L395.6,89.6L399,89.6L402.4,89.7L405.8,89.8L409.1,89.9L412.5,90.2L415.9,90.7L419.2,91.4L422.6,92.6L426,94.6L429.4,97.6L432.8,102.1L436.1,108.5L439.5,116.9L442.9,127.2L446.2,138.2L449.6,148.6L453,157.5L456.4,164.3L459.8,169.2L463.1,172.4L466.5,174.5L469.9,175.9L473.2,176.7L476.6,177.2L480,177.5L483.4,177.7L486.8,177.8L490.1,177.9L493.5,177.9L496.9,178L500.2,178L503.6,178L507,178L510.4,178L513.8,178L517.1,178L520.5,178L523.9,178L527.2,178L530.6,178L534,178L537.4,178L540.8,178L544.1,178L547.5,178L550.9,178L554.2,178L557.6,178L561,178L564.4,178L567.8,178L571.1,178L574.5,178L577.9,178L581.2,178L584.6,178L588,178L591.4,178L594.8,178L598.1,178L601.5,178L604.9,178L608.2,178L611.6,178L615,178L618.4,178L621.8,178L625.1,178L628.5,178L631.9,178L635.2,178L638.6,178L642,178" fill="none" stroke="#8C3B2E" stroke-width="2" stroke-linejoin="round" stroke-dasharray="7 4"/>
+<path d="M372,178L375.4,178L378.8,178L382.1,178L385.5,178L388.9,178L392.2,178L395.6,178L399,178L402.4,178L405.8,178L409.1,178L412.5,178L415.9,178L419.2,178L422.6,178L426,178L429.4,178L432.8,178L436.1,178L439.5,178L442.9,178L446.2,177.9L449.6,177.9L453,177.8L456.4,177.6L459.8,177.4L463.1,177L466.5,176.4L469.9,175.4L473.2,173.8L476.6,171.3L480,167.5L483.4,161.9L486.8,154.2L490.1,144.6L493.5,133.8L496.9,123L500.2,113.4L503.6,105.8L507,100.2L510.4,96.5L513.8,94.2L517.1,92.8L520.5,92.2L523.9,92.2L527.2,92.7L530.6,93.7L534,95.5L537.4,98.1L540.8,101.8L544.1,106.8L547.5,113.3L550.9,121.2L554.2,130.1L557.6,139.3L561,148L564.4,155.6L567.8,161.9L571.1,166.7L574.5,170.2L577.9,172.7L581.2,174.4L584.6,175.6L588,176.4L591.4,176.9L594.8,177.3L598.1,177.5L601.5,177.7L604.9,177.8L608.2,177.9L611.6,177.9L615,177.9L618.4,178L621.8,178L625.1,178L628.5,178L631.9,178L635.2,178L638.6,178L642,178" fill="none" stroke="#B07A2A" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="2 4"/>
+<text x="372" y="48" font-size="13" fill="#2b2724" text-anchor="start">concentration</text>
+<text x="413" y="82" font-size="13" fill="#5B7F3A" text-anchor="start">activator</text>
+<text x="384" y="116" font-size="13" fill="#8C3B2E" text-anchor="start" font-weight="bold">R1</text>
+<text x="523.2" y="82" font-size="13" fill="#B07A2A" text-anchor="middle" font-weight="bold">R2</text>
+<line x1="372" y1="306" x2="642" y2="306" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="372" y1="306" x2="372" y2="214" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="368" y1="306" x2="372" y2="306" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="364" y="311" font-size="13" fill="#2b2724" text-anchor="end">0</text>
+<line x1="368" y1="240.3" x2="372" y2="240.3" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="364" y="245.3" font-size="13" fill="#2b2724" text-anchor="end">0.5</text>
+<path d="M372,304.5L375.4,304.5L378.8,304.5L382.1,304.5L385.5,304.5L388.9,304.5L392.2,304.6L395.6,304.6L399,304.6L402.4,304.6L405.8,304.6L409.1,304.6L412.5,304.6L415.9,304.6L419.2,304.6L422.6,304.6L426,304.5L429.4,304.3L432.8,303.9L436.1,303.1L439.5,301.4L442.9,297.1L446.2,286.6L449.6,265.1L453,242.9L456.4,234.7L459.8,235.2L463.1,238L466.5,241.2L469.9,244.5L473.2,247.7L476.6,251.1L480,255L483.4,261.2L486.8,273.9L490.1,289.8L493.5,299.4L496.9,303.2L500.2,304.6L503.6,305.1L507,305.4L510.4,305.5L513.8,305.6L517.1,305.7L520.5,305.7L523.9,305.7L527.2,305.7L530.6,305.8L534,305.8L537.4,305.7L540.8,305.7L544.1,305.7L547.5,305.6L550.9,305.3L554.2,304.9L557.6,304L561,302.5L564.4,301L567.8,300.4L571.1,300.6L574.5,301L577.9,301.5L581.2,301.9L584.6,302.2L588,302.6L591.4,302.9L594.8,303.2L598.1,303.5L601.5,303.7L604.9,303.9L608.2,304.1L611.6,304.3L615,304.4L618.4,304.6L621.8,304.7L625.1,304.8L628.5,305L631.9,305.1L635.2,305.1L638.6,305.2L642,305.3" fill="none" stroke="#2F5D7C" stroke-width="2.6" stroke-linejoin="round"/>
+<text x="372" y="203" font-size="13" fill="#2b2724" text-anchor="start">enhancer output</text>
+<line x1="372" y1="306" x2="372" y2="311" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="372" y="326" font-size="13" fill="#2b2724" text-anchor="middle">0</text>
+<line x1="507" y1="306" x2="507" y2="311" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="507" y="326" font-size="13" fill="#2b2724" text-anchor="middle">50</text>
+<line x1="642" y1="306" x2="642" y2="311" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="642" y="326" font-size="13" fill="#2b2724" text-anchor="middle">100</text>
+<text x="507" y="344" font-size="13" fill="#2b2724" text-anchor="middle">position from front to back (%)</text>
+</svg>

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="350" viewBox="0 0 660 350" font-family="Helvetica, Arial, sans-serif">
+<text x="196" y="22" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">Loss at a constant rate</text>
+<line x1="62" y1="50" x2="62" y2="280" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="62" y1="280" x2="330" y2="280" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="57" y1="280" x2="62" y2="280" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="53" y="285" font-size="13" fill="#2b2724" text-anchor="end">0</text>
+<line x1="57" y1="222.5" x2="62" y2="222.5" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="53" y="227.5" font-size="13" fill="#2b2724" text-anchor="end">25</text>
+<line x1="57" y1="165" x2="62" y2="165" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="53" y="170" font-size="13" fill="#2b2724" text-anchor="end">50</text>
+<line x1="57" y1="107.5" x2="62" y2="107.5" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="53" y="112.5" font-size="13" fill="#2b2724" text-anchor="end">75</text>
+<line x1="57" y1="50" x2="62" y2="50" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="53" y="55" font-size="13" fill="#2b2724" text-anchor="end">100</text>
+<line x1="62" y1="280" x2="62" y2="285" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="62" y="302" font-size="13" fill="#2b2724" text-anchor="middle">10<tspan font-size="9.4" dy="-4.9">2</tspan><tspan font-size="0.1" dy="4.9">​</tspan></text>
+<line x1="115.6" y1="280" x2="115.6" y2="285" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="115.6" y="302" font-size="13" fill="#2b2724" text-anchor="middle">10<tspan font-size="9.4" dy="-4.9">3</tspan><tspan font-size="0.1" dy="4.9">​</tspan></text>
+<line x1="169.2" y1="280" x2="169.2" y2="285" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="169.2" y="302" font-size="13" fill="#2b2724" text-anchor="middle">10<tspan font-size="9.4" dy="-4.9">4</tspan><tspan font-size="0.1" dy="4.9">​</tspan></text>
+<line x1="222.8" y1="280" x2="222.8" y2="285" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="222.8" y="302" font-size="13" fill="#2b2724" text-anchor="middle">10<tspan font-size="9.4" dy="-4.9">5</tspan><tspan font-size="0.1" dy="4.9">​</tspan></text>
+<line x1="276.4" y1="280" x2="276.4" y2="285" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="276.4" y="302" font-size="13" fill="#2b2724" text-anchor="middle">10<tspan font-size="9.4" dy="-4.9">6</tspan><tspan font-size="0.1" dy="4.9">​</tspan></text>
+<line x1="330" y1="280" x2="330" y2="285" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="330" y="302" font-size="13" fill="#2b2724" text-anchor="middle">10<tspan font-size="9.4" dy="-4.9">7</tspan><tspan font-size="0.1" dy="4.9">​</tspan></text>
+<text x="196" y="328" font-size="14" fill="#2b2724" text-anchor="middle">time (years)</text>
+<text x="20" y="40" font-size="13" fill="#2b2724" text-anchor="start">species lost (%)</text>
+<line x1="62" y1="107.5" x2="330" y2="107.5" stroke="#2b2724" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="2 4"/>
+<path d="M62,258.1L66.5,253.8L70.9,248.6L75.4,242.5L79.9,235.4L84.3,227.2L88.8,217.6L93.3,206.8L97.7,194.6L102.2,181.1L106.7,166.4L111.1,150.8L115.6,134.6L120.1,118.5L124.5,103L129,88.9L133.5,76.7L137.9,66.9L142.4,59.7L146.9,55L151.3,52.2L155.8,50.8L160.3,50.3L164.7,50.1L169.2,50L173.7,50L178.1,50L182.6,50L187.1,50L191.5,50L196,50L200.5,50L204.9,50L209.4,50L213.9,50L218.3,50L222.8,50L227.3,50L231.7,50L236.2,50L240.7,50L245.1,50L249.6,50L254.1,50L258.5,50L263,50L267.5,50L271.9,50L276.4,50L280.9,50L285.3,50L289.8,50L294.3,50L298.7,50L303.2,50L307.7,50L312.1,50L316.6,50L321.1,50L325.5,50L330,50" fill="none" stroke="#8C3B2E" stroke-width="2.4" stroke-linejoin="round"/>
+<rect x="77.9" y="191.1" width="38.3" height="14.9" rx="0" fill="#fbf8f2" stroke="none" stroke-width="1.5"/>
+<text x="97" y="202.2" font-size="13" fill="#8C3B2E" text-anchor="middle">1000</text>
+<path d="M62,277.7L66.5,277.2L70.9,276.6L75.4,275.9L79.9,275.1L84.3,274.1L88.8,272.8L93.3,271.4L97.7,269.6L102.2,267.4L106.7,264.9L111.1,261.8L115.6,258.1L120.1,253.8L124.5,248.6L129,242.5L133.5,235.4L137.9,227.2L142.4,217.6L146.9,206.8L151.3,194.6L155.8,181.1L160.3,166.4L164.7,150.8L169.2,134.6L173.7,118.5L178.1,103L182.6,88.9L187.1,76.7L191.5,66.9L196,59.7L200.5,55L204.9,52.2L209.4,50.8L213.9,50.3L218.3,50.1L222.8,50L227.3,50L231.7,50L236.2,50L240.7,50L245.1,50L249.6,50L254.1,50L258.5,50L263,50L267.5,50L271.9,50L276.4,50L280.9,50L285.3,50L289.8,50L294.3,50L298.7,50L303.2,50L307.7,50L312.1,50L316.6,50L321.1,50L325.5,50L330,50" fill="none" stroke="#B07A2A" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="8 4"/>
+<rect x="135.7" y="191.1" width="29.7" height="14.9" rx="0" fill="#fbf8f2" stroke="none" stroke-width="1.5"/>
+<text x="150.6" y="202.2" font-size="13" fill="#B07A2A" text-anchor="middle">100</text>
+<path d="M62,279.7L66.5,279.7L70.9,279.6L75.4,279.5L79.9,279.4L84.3,279.3L88.8,279.1L93.3,278.9L97.7,278.7L102.2,278.5L106.7,278.1L111.1,277.7L115.6,277.3L120.1,276.7L124.5,276L129,275.1L133.5,274.1L137.9,272.9L142.4,271.4L146.9,269.7L151.3,267.5L155.8,265L160.3,261.9L164.7,258.3L169.2,254L173.7,248.9L178.1,242.9L182.6,235.8L187.1,227.6L191.5,218.2L196,207.4L200.5,195.2L204.9,181.8L209.4,167.1L213.9,151.5L218.3,135.4L222.8,119.3L227.3,103.7L231.7,89.5L236.2,77.2L240.7,67.3L245.1,60L249.6,55.2L254.1,52.3L258.5,50.9L263,50.3L267.5,50.1L271.9,50L276.4,50L280.9,50L285.3,50L289.8,50L294.3,50L298.7,50L303.2,50L307.7,50L312.1,50L316.6,50L321.1,50L325.5,50L330,50" fill="none" stroke="#5B7F3A" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="3 3"/>
+<rect x="189.4" y="191.1" width="21.2" height="14.9" rx="0" fill="#fbf8f2" stroke="none" stroke-width="1.5"/>
+<text x="200" y="202.2" font-size="13" fill="#5B7F3A" text-anchor="middle">12</text>
+<path d="M62,280L66.5,280L70.9,280L75.4,280L79.9,280L84.3,279.9L88.8,279.9L93.3,279.9L97.7,279.9L102.2,279.9L106.7,279.8L111.1,279.8L115.6,279.8L120.1,279.7L124.5,279.7L129,279.6L133.5,279.5L137.9,279.4L142.4,279.3L146.9,279.1L151.3,278.9L155.8,278.7L160.3,278.4L164.7,278.1L169.2,277.7L173.7,277.2L178.1,276.6L182.6,275.9L187.1,275.1L191.5,274.1L196,272.8L200.5,271.4L204.9,269.6L209.4,267.4L213.9,264.9L218.3,261.8L222.8,258.1L227.3,253.8L231.7,248.6L236.2,242.5L240.7,235.4L245.1,227.2L249.6,217.6L254.1,206.8L258.5,194.6L263,181.1L267.5,166.4L271.9,150.8L276.4,134.6L280.9,118.5L285.3,103L289.8,88.9L294.3,76.7L298.7,66.9L303.2,59.7L307.7,55L312.1,52.2L316.6,50.8L321.1,50.3L325.5,50.1L330,50" fill="none" stroke="#2F5D7C" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="10 3 2 3"/>
+<rect x="251.5" y="191.1" width="12.6" height="14.9" rx="0" fill="#fbf8f2" stroke="none" stroke-width="1.5"/>
+<text x="257.8" y="202.2" font-size="13" fill="#2F5D7C" text-anchor="middle">1</text>
+<text x="520" y="22" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">Loss predicted from area</text>
+<line x1="400" y1="50" x2="400" y2="280" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="400" y1="280" x2="640" y2="280" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="395" y1="280" x2="400" y2="280" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="391" y="285" font-size="13" fill="#2b2724" text-anchor="end">0</text>
+<line x1="400" y1="280" x2="400" y2="285" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="400" y="302" font-size="13" fill="#2b2724" text-anchor="middle">0</text>
+<line x1="395" y1="222.5" x2="400" y2="222.5" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="391" y="227.5" font-size="13" fill="#2b2724" text-anchor="end">25</text>
+<line x1="460" y1="280" x2="460" y2="285" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="460" y="302" font-size="13" fill="#2b2724" text-anchor="middle">25</text>
+<line x1="395" y1="165" x2="400" y2="165" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="391" y="170" font-size="13" fill="#2b2724" text-anchor="end">50</text>
+<line x1="520" y1="280" x2="520" y2="285" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="520" y="302" font-size="13" fill="#2b2724" text-anchor="middle">50</text>
+<line x1="395" y1="107.5" x2="400" y2="107.5" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="391" y="112.5" font-size="13" fill="#2b2724" text-anchor="end">75</text>
+<line x1="580" y1="280" x2="580" y2="285" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="580" y="302" font-size="13" fill="#2b2724" text-anchor="middle">75</text>
+<line x1="395" y1="50" x2="400" y2="50" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="391" y="55" font-size="13" fill="#2b2724" text-anchor="end">100</text>
+<line x1="640" y1="280" x2="640" y2="285" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="640" y="302" font-size="13" fill="#2b2724" text-anchor="middle">100</text>
+<text x="520" y="328" font-size="14" fill="#2b2724" text-anchor="middle">habitat lost (%)</text>
+<text x="358" y="40" font-size="13" fill="#2b2724" text-anchor="start">species lost (%)</text>
+<path d="M400,280L407.9,278.5L415.7,276.9L423.4,275.3L430.9,273.7L438.3,272.1L445.6,270.5L452.7,268.9L459.7,267.2L466.6,265.5L473.3,263.8L479.9,262.1L486.4,260.4L492.7,258.6L498.9,256.8L505,255L510.9,253.2L516.7,251.3L522.4,249.4L527.9,247.5L533.3,245.6L538.6,243.6L543.7,241.6L548.7,239.6L553.6,237.5L558.3,235.4L562.9,233.3L567.4,231.1L571.7,228.9L575.9,226.6L580,224.3L583.9,222L587.7,219.6L591.4,217.1L594.9,214.6L598.3,212L601.6,209.4L604.7,206.7L607.7,204L610.6,201.1L613.3,198.2L615.9,195.2L618.4,192.1L620.7,188.9L622.9,185.6L625,182.1L626.9,178.5L628.7,174.8L630.4,170.8L631.9,166.7L633.3,162.3L634.6,157.7L635.7,152.7L636.7,147.4L637.6,141.6L638.3,135.1L638.9,127.9L639.4,119.4L639.7,109L639.9,94.7L640,50" fill="none" stroke="#2F5D7C" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="8 4"/>
+<path d="M400,280L407.9,277.7L415.7,275.4L423.4,273L430.9,270.7L438.3,268.3L445.6,265.9L452.7,263.5L459.7,261.1L466.6,258.6L473.3,256.2L479.9,253.7L486.4,251.2L492.7,248.7L498.9,246.1L505,243.5L510.9,240.9L516.7,238.3L522.4,235.7L527.9,233L533.3,230.3L538.6,227.6L543.7,224.9L548.7,222.1L553.6,219.3L558.3,216.4L562.9,213.6L567.4,210.7L571.7,207.7L575.9,204.8L580,201.7L583.9,198.7L587.7,195.6L591.4,192.4L594.9,189.3L598.3,186L601.6,182.7L604.7,179.4L607.7,176L610.6,172.5L613.3,169L615.9,165.4L618.4,161.7L620.7,157.9L622.9,154.1L625,150.1L626.9,146.1L628.7,141.9L630.4,137.6L631.9,133.1L633.3,128.5L634.6,123.7L635.7,118.7L636.7,113.4L637.6,107.8L638.3,101.8L638.9,95.3L639.4,88.1L639.7,79.9L639.9,69.7L640,50" fill="none" stroke="#8C3B2E" stroke-width="2.4" stroke-linejoin="round"/>
+<line x1="616" y1="280" x2="616" y2="165.3" stroke="#2b2724" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="2 4"/>
+<line x1="400" y1="165.3" x2="616" y2="165.3" stroke="#2b2724" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="2 4"/>
+<circle cx="616" cy="165.3" r="4.5" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<text x="534.4" y="208.7" font-size="13" fill="#8C3B2E" text-anchor="middle">z = 0.30</text>
+<text x="558.4" y="263.9" font-size="13" fill="#2F5D7C" text-anchor="middle">z = 0.20</text>
+</svg>

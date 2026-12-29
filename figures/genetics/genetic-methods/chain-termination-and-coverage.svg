@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="370" viewBox="0 0 660 370" font-family="Helvetica, Arial, sans-serif">
+<text x="155" y="24" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">Fragments sorted by length</text>
+<rect x="24" y="300" width="56" height="12" rx="0" fill="#ddd5c6" stroke="#2b2724" stroke-width="1"/>
+<rect x="84" y="297" width="16" height="18" rx="0" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1"/>
+<text x="92" y="311" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">T</text>
+<rect x="24" y="275" width="56" height="12" rx="0" fill="#ddd5c6" stroke="#2b2724" stroke-width="1"/>
+<text x="92" y="286" font-size="14" fill="#2b2724" text-anchor="middle">T</text>
+<rect x="101" y="272" width="16" height="18" rx="0" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1"/>
+<text x="109" y="286" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">C</text>
+<rect x="24" y="250" width="56" height="12" rx="0" fill="#ddd5c6" stroke="#2b2724" stroke-width="1"/>
+<text x="92 109" y="261" font-size="14" fill="#2b2724" text-anchor="middle">TC</text>
+<rect x="118" y="247" width="16" height="18" rx="0" fill="#2b2724" stroke="#2b2724" stroke-width="1"/>
+<text x="126" y="261" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">G</text>
+<rect x="24" y="225" width="56" height="12" rx="0" fill="#ddd5c6" stroke="#2b2724" stroke-width="1"/>
+<text x="92 109 126" y="236" font-size="14" fill="#2b2724" text-anchor="middle">TCG</text>
+<rect x="135" y="222" width="16" height="18" rx="0" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1"/>
+<text x="143" y="236" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">A</text>
+<rect x="24" y="200" width="56" height="12" rx="0" fill="#ddd5c6" stroke="#2b2724" stroke-width="1"/>
+<text x="92 109 126 143" y="211" font-size="14" fill="#2b2724" text-anchor="middle">TCGA</text>
+<rect x="152" y="197" width="16" height="18" rx="0" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1"/>
+<text x="160" y="211" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">T</text>
+<rect x="24" y="175" width="56" height="12" rx="0" fill="#ddd5c6" stroke="#2b2724" stroke-width="1"/>
+<text x="92 109 126 143 160" y="186" font-size="14" fill="#2b2724" text-anchor="middle">TCGAT</text>
+<rect x="169" y="172" width="16" height="18" rx="0" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1"/>
+<text x="177" y="186" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">A</text>
+<rect x="24" y="150" width="56" height="12" rx="0" fill="#ddd5c6" stroke="#2b2724" stroke-width="1"/>
+<text x="92 109 126 143 160 177" y="161" font-size="14" fill="#2b2724" text-anchor="middle">TCGATA</text>
+<rect x="186" y="147" width="16" height="18" rx="0" fill="#2b2724" stroke="#2b2724" stroke-width="1"/>
+<text x="194" y="161" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">G</text>
+<rect x="24" y="125" width="56" height="12" rx="0" fill="#ddd5c6" stroke="#2b2724" stroke-width="1"/>
+<text x="92 109 126 143 160 177 194" y="136" font-size="14" fill="#2b2724" text-anchor="middle">TCGATAG</text>
+<rect x="203" y="122" width="16" height="18" rx="0" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1"/>
+<text x="211" y="136" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">C</text>
+<rect x="24" y="100" width="56" height="12" rx="0" fill="#ddd5c6" stroke="#2b2724" stroke-width="1"/>
+<text x="92 109 126 143 160 177 194 211" y="111" font-size="14" fill="#2b2724" text-anchor="middle">TCGATAGC</text>
+<rect x="220" y="97" width="16" height="18" rx="0" fill="#2F5D7C" stroke="#2F5D7C" stroke-width="1"/>
+<text x="228" y="111" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">C</text>
+<rect x="24" y="75" width="56" height="12" rx="0" fill="#ddd5c6" stroke="#2b2724" stroke-width="1"/>
+<text x="92 109 126 143 160 177 194 211 228" y="86" font-size="14" fill="#2b2724" text-anchor="middle">TCGATAGCC</text>
+<rect x="237" y="72" width="16" height="18" rx="0" fill="#5B7F3A" stroke="#5B7F3A" stroke-width="1"/>
+<text x="245" y="86" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">A</text>
+<text x="52" y="336" font-size="13" fill="#2b2724" text-anchor="middle">primer</text>
+<text x="180" y="336" font-size="13" fill="#2b2724" text-anchor="middle">new strand, 5' to 3'</text>
+<line x1="292" y1="312" x2="292" y2="82" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="292,76 288.4,84 295.6,84" fill="#2b2724"/>
+<text x="292" y="62" font-size="13" fill="#2b2724" text-anchor="middle">longer</text>
+<text x="292" y="336" font-size="13" fill="#2b2724" text-anchor="middle">read up</text>
+<text x="510" y="24" font-size="15" fill="#2b2724" text-anchor="middle" font-weight="bold">How many reads cover a base</text>
+<line x1="385" y1="306" x2="640" y2="306" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="385" y1="306" x2="385" y2="70" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="385" y1="306" x2="385" y2="311" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="385" y="325" font-size="13" fill="#2b2724" text-anchor="middle">0</text>
+<line x1="436" y1="306" x2="436" y2="311" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="436" y="325" font-size="13" fill="#2b2724" text-anchor="middle">10</text>
+<line x1="487" y1="306" x2="487" y2="311" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="487" y="325" font-size="13" fill="#2b2724" text-anchor="middle">20</text>
+<line x1="538" y1="306" x2="538" y2="311" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="538" y="325" font-size="13" fill="#2b2724" text-anchor="middle">30</text>
+<line x1="589" y1="306" x2="589" y2="311" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="589" y="325" font-size="13" fill="#2b2724" text-anchor="middle">40</text>
+<line x1="640" y1="306" x2="640" y2="311" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="640" y="325" font-size="13" fill="#2b2724" text-anchor="middle">50</text>
+<line x1="380" y1="306" x2="385" y2="306" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="376" y="311" font-size="13" fill="#2b2724" text-anchor="end">0</text>
+<line x1="380" y1="188" x2="385" y2="188" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="376" y="193" font-size="13" fill="#2b2724" text-anchor="end">0.1</text>
+<line x1="380" y1="70" x2="385" y2="70" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="376" y="75" font-size="13" fill="#2b2724" text-anchor="end">0.2</text>
+<text x="512.5" y="348" font-size="13" fill="#2b2724" text-anchor="middle">reads over the base, k</text>
+<text x="393" y="62" font-size="13" fill="#2b2724" text-anchor="start">probability</text>
+<path d="M385,298L390.1,266.2L395.2,206.6L400.3,140.4L405.4,98.9L410.5,98.9L415.6,133.5L420.7,182.8L425.8,229L430.9,263.2L436,284.6L441.1,296.3L446.2,301.9L451.3,304.4L456.4,305.4L461.5,305.8L466.6,305.9L471.7,306L476.8,306L481.9,306L487,306L492.1,306L497.2,306L502.3,306L507.4,306L512.5,306L517.6,306L522.7,306L527.8,306L532.9,306L538,306L543.1,306L548.2,306L553.3,306L558.4,306L563.5,306L568.6,306L573.7,306L578.8,306L583.9,306L589,306L594.1,306L599.2,306L604.3,306L609.4,306L614.5,306L619.6,306L624.7,306L629.8,306L634.9,306L640,306" fill="none" stroke="#8C3B2E" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<path d="M385.0,298.0h0M390.1,266.2h0M395.2,206.6h0M400.3,140.4h0M405.4,98.9h0M410.5,98.9h0M415.6,133.5h0M420.7,182.8h0M425.8,229.0h0M430.9,263.2h0M436.0,284.6h0M441.1,296.3h0M446.2,301.9h0M451.3,304.4h0M456.4,305.4h0M461.5,305.8h0M466.6,305.9h0M471.7,306.0h0M476.8,306.0h0M481.9,306.0h0M487.0,306.0h0M492.1,306.0h0M497.2,306.0h0M502.3,306.0h0M507.4,306.0h0M512.5,306.0h0M517.6,306.0h0M522.7,306.0h0M527.8,306.0h0M532.9,306.0h0M538.0,306.0h0M543.1,306.0h0M548.2,306.0h0M553.3,306.0h0M558.4,306.0h0M563.5,306.0h0M568.6,306.0h0M573.7,306.0h0M578.8,306.0h0M583.9,306.0h0M589.0,306.0h0M594.1,306.0h0M599.2,306.0h0M604.3,306.0h0M609.4,306.0h0M614.5,306.0h0M619.6,306.0h0M624.7,306.0h0M629.8,306.0h0M634.9,306.0h0M640.0,306.0h0" stroke="#8C3B2E" stroke-width="5" stroke-linecap="round"/>
+<path d="M385,306L390.1,306L395.2,306L400.3,306L405.4,306L410.5,306L415.6,306L420.7,306L425.8,306L430.9,306L436,306L441.1,306L446.2,305.9L451.3,305.7L456.4,305.4L461.5,304.8L466.6,303.7L471.7,302L476.8,299.3L481.9,295.4L487,290.2L492.1,283.4L497.2,275.2L502.3,265.8L507.4,255.7L512.5,245.7L517.6,236.4L522.7,228.7L527.8,223.1L532.9,220.3L538,220.3L543.1,223.1L548.2,228.2L553.3,235.3L558.4,243.6L563.5,252.5L568.6,261.4L573.7,269.9L578.8,277.5L583.9,284.1L589,289.5L594.1,294L599.2,297.4L604.3,300L609.4,301.9L614.5,303.3L619.6,304.2L624.7,304.9L629.8,305.3L634.9,305.6L640,305.7" fill="none" stroke="#2F5D7C" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M385.0,306.0h0M390.1,306.0h0M395.2,306.0h0M400.3,306.0h0M405.4,306.0h0M410.5,306.0h0M415.6,306.0h0M420.7,306.0h0M425.8,306.0h0M430.9,306.0h0M436.0,306.0h0M441.1,306.0h0M446.2,305.9h0M451.3,305.7h0M456.4,305.4h0M461.5,304.8h0M466.6,303.7h0M471.7,302.0h0M476.8,299.3h0M481.9,295.4h0M487.0,290.2h0M492.1,283.4h0M497.2,275.2h0M502.3,265.8h0M507.4,255.7h0M512.5,245.7h0M517.6,236.4h0M522.7,228.7h0M527.8,223.1h0M532.9,220.3h0M538.0,220.3h0M543.1,223.1h0M548.2,228.2h0M553.3,235.3h0M558.4,243.6h0M563.5,252.5h0M568.6,261.4h0M573.7,269.9h0M578.8,277.5h0M583.9,284.1h0M589.0,289.5h0M594.1,294.0h0M599.2,297.4h0M604.3,300.0h0M609.4,301.9h0M614.5,303.3h0M619.6,304.2h0M624.7,304.9h0M629.8,305.3h0M634.9,305.6h0M640.0,305.7h0" stroke="#2F5D7C" stroke-width="5" stroke-linecap="round"/>
+<text x="437" y="120" font-size="14" fill="#8C3B2E" text-anchor="start">mean 5</text>
+<text x="538" y="205" font-size="14" fill="#2F5D7C" text-anchor="middle">mean 30</text>
+</svg>

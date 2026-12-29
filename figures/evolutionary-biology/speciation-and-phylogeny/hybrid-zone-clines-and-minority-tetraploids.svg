@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="370" viewBox="0 0 660 370" font-family="Helvetica, Arial, sans-serif">
+<text x="15" y="24" font-size="13" fill="#2b2724" text-anchor="start" font-weight="bold">Allele frequency across a contact zone</text>
+<line x1="55" y1="60" x2="55" y2="295" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="55" y1="295" x2="320" y2="295" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="51" y1="295" x2="55" y2="295" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="47" y="299" font-size="13" fill="#2b2724" text-anchor="end">0</text>
+<line x1="51" y1="177.5" x2="55" y2="177.5" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="47" y="181.5" font-size="13" fill="#2b2724" text-anchor="end">0.5</text>
+<line x1="51" y1="60" x2="55" y2="60" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="47" y="64" font-size="13" fill="#2b2724" text-anchor="end">1</text>
+<line x1="55" y1="295" x2="55" y2="299" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="55" y="314" font-size="13" fill="#2b2724" text-anchor="middle">−30</text>
+<line x1="121.2" y1="295" x2="121.2" y2="299" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="121.2" y="314" font-size="13" fill="#2b2724" text-anchor="middle">−15</text>
+<line x1="187.5" y1="295" x2="187.5" y2="299" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="187.5" y="314" font-size="13" fill="#2b2724" text-anchor="middle">0</text>
+<line x1="253.8" y1="295" x2="253.8" y2="299" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="253.8" y="314" font-size="13" fill="#2b2724" text-anchor="middle">15</text>
+<line x1="320" y1="295" x2="320" y2="299" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="320" y="314" font-size="13" fill="#2b2724" text-anchor="middle">30</text>
+<text x="187.5" y="335" font-size="13" fill="#2b2724" text-anchor="middle">distance from the centre (km)</text>
+<path d="M55,295L58.3,295L61.6,295L64.9,295L68.2,295L71.6,295L74.9,295L78.2,295L81.5,295L84.8,295L88.1,295L91.4,295L94.8,295L98.1,295L101.4,295L104.7,295L108,295L111.3,295L114.6,295L117.9,295L121.2,295L124.6,295L127.9,295L131.2,295L134.5,295L137.8,295L141.1,295L144.4,295L147.8,294.9L151.1,294.9L154.4,294.7L157.7,294.4L161,293.9L164.3,292.9L167.6,290.9L170.9,287.1L174.2,280L177.6,267.3L180.9,246.3L184.2,215.5L187.5,177.5L190.8,139.5L194.1,108.7L197.4,87.7L200.8,75L204.1,67.9L207.4,64.1L210.7,62.1L214,61.1L217.3,60.6L220.6,60.3L223.9,60.1L227.2,60.1L230.6,60L233.9,60L237.2,60L240.5,60L243.8,60L247.1,60L250.4,60L253.8,60L257.1,60L260.4,60L263.7,60L267,60L270.3,60L273.6,60L276.9,60L280.2,60L283.6,60L286.9,60L290.2,60L293.5,60L296.8,60L300.1,60L303.4,60L306.8,60L310.1,60L313.4,60L316.7,60L320,60" fill="none" stroke="#8C3B2E" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M55,295L58.3,294.9L61.6,294.9L64.9,294.9L68.2,294.9L71.6,294.9L74.9,294.8L78.2,294.8L81.5,294.7L84.8,294.7L88.1,294.6L91.4,294.5L94.8,294.4L98.1,294.2L101.4,294.1L104.7,293.8L108,293.6L111.3,293.2L114.6,292.8L117.9,292.3L121.2,291.7L124.6,290.9L127.9,289.9L131.2,288.8L134.5,287.4L137.8,285.6L141.1,283.5L144.4,281L147.8,277.9L151.1,274.2L154.4,269.8L157.7,264.7L161,258.6L164.3,251.6L167.6,243.6L170.9,234.6L174.2,224.6L177.6,213.7L180.9,202.1L184.2,189.9L187.5,177.5L190.8,165.1L194.1,152.9L197.4,141.3L200.8,130.4L204.1,120.4L207.4,111.4L210.7,103.4L214,96.4L217.3,90.3L220.6,85.2L223.9,80.8L227.2,77.1L230.6,74L233.9,71.5L237.2,69.4L240.5,67.6L243.8,66.2L247.1,65.1L250.4,64.1L253.8,63.3L257.1,62.7L260.4,62.2L263.7,61.8L267,61.4L270.3,61.2L273.6,60.9L276.9,60.8L280.2,60.6L283.6,60.5L286.9,60.4L290.2,60.3L293.5,60.3L296.8,60.2L300.1,60.2L303.4,60.1L306.8,60.1L310.1,60.1L313.4,60.1L316.7,60.1L320,60" fill="none" stroke="#2F5D7C" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7 4"/>
+<path d="M55,288.2L58.3,287.4L61.6,286.6L64.9,285.7L68.2,284.7L71.6,283.6L74.9,282.5L78.2,281.2L81.5,279.8L84.8,278.4L88.1,276.8L91.4,275.1L94.8,273.4L98.1,271.5L101.4,269.4L104.7,267.3L108,265L111.3,262.7L114.6,260.1L117.9,257.5L121.2,254.7L124.6,251.8L127.9,248.8L131.2,245.6L134.5,242.4L137.8,239L141.1,235.5L144.4,231.8L147.8,228.1L151.1,224.3L154.4,220.4L157.7,216.3L161,212.2L164.3,208.1L167.6,203.8L170.9,199.5L174.2,195.2L177.6,190.8L180.9,186.4L184.2,181.9L187.5,177.5L190.8,173.1L194.1,168.6L197.4,164.2L200.8,159.8L204.1,155.5L207.4,151.2L210.7,146.9L214,142.8L217.3,138.7L220.6,134.6L223.9,130.7L227.2,126.9L230.6,123.2L233.9,119.5L237.2,116L240.5,112.6L243.8,109.4L247.1,106.2L250.4,103.2L253.8,100.3L257.1,97.5L260.4,94.9L263.7,92.3L267,90L270.3,87.7L273.6,85.6L276.9,83.5L280.2,81.6L283.6,79.9L286.9,78.2L290.2,76.6L293.5,75.2L296.8,73.8L300.1,72.5L303.4,71.4L306.8,70.3L310.1,69.3L313.4,68.4L316.7,67.6L320,66.8" fill="none" stroke="#5B7F3A" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="2 4"/>
+<line x1="65" y1="72" x2="91" y2="72" stroke="#8C3B2E" stroke-width="2.2" stroke-linecap="round"/>
+<text x="97" y="76" font-size="13" fill="#2b2724" text-anchor="start">s = 0.1</text>
+<line x1="65" y1="92" x2="91" y2="92" stroke="#2F5D7C" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="7 4"/>
+<text x="97" y="96" font-size="13" fill="#2b2724" text-anchor="start">s = 0.01</text>
+<line x1="65" y1="112" x2="91" y2="112" stroke="#5B7F3A" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="2 4"/>
+<text x="97" y="116" font-size="13" fill="#2b2724" text-anchor="start">s = 0, after</text>
+<text x="97" y="131" font-size="13" fill="#2b2724" text-anchor="start">1000 gen.</text>
+<text x="355" y="24" font-size="13" fill="#2b2724" text-anchor="start" font-weight="bold">Seed output, tetraploid / diploid</text>
+<line x1="400" y1="60" x2="400" y2="295" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="400" y1="295" x2="635" y2="295" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="396" y1="295" x2="400" y2="295" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="392" y="299" font-size="13" fill="#2b2724" text-anchor="end">0</text>
+<line x1="396" y1="236.2" x2="400" y2="236.2" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="392" y="240.2" font-size="13" fill="#2b2724" text-anchor="end">0.5</text>
+<line x1="396" y1="177.5" x2="400" y2="177.5" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="392" y="181.5" font-size="13" fill="#2b2724" text-anchor="end">1</text>
+<line x1="396" y1="118.8" x2="400" y2="118.8" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="392" y="122.8" font-size="13" fill="#2b2724" text-anchor="end">1.5</text>
+<line x1="396" y1="60" x2="400" y2="60" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="392" y="64" font-size="13" fill="#2b2724" text-anchor="end">2</text>
+<line x1="400" y1="295" x2="400" y2="299" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="400" y="314" font-size="13" fill="#2b2724" text-anchor="middle">0</text>
+<line x1="458.8" y1="295" x2="458.8" y2="299" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="458.8" y="314" font-size="13" fill="#2b2724" text-anchor="middle">0.25</text>
+<line x1="517.5" y1="295" x2="517.5" y2="299" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="517.5" y="314" font-size="13" fill="#2b2724" text-anchor="middle">0.5</text>
+<line x1="576.2" y1="295" x2="576.2" y2="299" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="576.2" y="314" font-size="13" fill="#2b2724" text-anchor="middle">0.75</text>
+<line x1="635" y1="295" x2="635" y2="299" stroke="#2b2724" stroke-width="1.6" stroke-linecap="round"/>
+<text x="635" y="314" font-size="13" fill="#2b2724" text-anchor="middle">1</text>
+<text x="517.5" y="335" font-size="13" fill="#2b2724" text-anchor="middle">frequency of tetraploids, x</text>
+<line x1="400" y1="177.5" x2="635" y2="177.5" stroke="#2b2724" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 3"/>
+<path d="M400,295L402.6,293.7L405.2,292.3L407.8,290.9L410.4,289.5L413.1,288.1L415.7,286.6L418.3,285.1L420.9,283.5L423.5,281.9L426.1,280.3L428.7,278.6L431.3,276.9L433.9,275.2L436.6,273.4L439.2,271.5L441.8,269.6L444.4,267.6L447,265.6L449.6,263.6L452.2,261.4L454.8,259.2L457.4,257L460.1,254.7L462.7,252.3L465.3,249.8L467.9,247.3L470.5,244.6L473.1,241.9L475.7,239.1L478.3,236.2L480.9,233.3L483.6,230.2L486.2,227L488.8,223.7L491.4,220.2L494,216.7L496.6,213L499.2,209.1L501.8,205.1L504.4,201L507.1,196.7L509.7,192.2L512.3,187.5L514.9,182.6L517.5,177.5L520.1,172.2L522.7,166.6L525.3,160.7L527.9,154.6L530.6,148.1L533.2,141.3L535.8,134.2L538.4,126.7L541,118.8L543.6,110.4L546.2,101.5L548.8,92L551.4,82L554.1,71.4L556.7,60" fill="none" stroke="#8C3B2E" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M400,236.2L403.9,234.8L407.8,233.3L411.8,231.7L415.7,230.2L419.6,228.6L423.5,227L427.4,225.3L431.3,223.7L435.2,222L439.2,220.2L443.1,218.5L447,216.7L450.9,214.8L454.8,213L458.8,211.1L462.7,209.1L466.6,207.2L470.5,205.1L474.4,203.1L478.3,201L482.2,198.9L486.2,196.7L490.1,194.5L494,192.2L497.9,189.9L501.8,187.5L505.8,185.1L509.7,182.6L513.6,180.1L517.5,177.5L521.4,174.9L525.3,172.2L529.2,169.4L533.2,166.6L537.1,163.7L541,160.7L544.9,157.7L548.8,154.6L552.8,151.4L556.7,148.1L560.6,144.8L564.5,141.3L568.4,137.8L572.3,134.2L576.2,130.5L580.2,126.7L584.1,122.8L588,118.8L591.9,114.6L595.8,110.4L599.8,106L603.7,101.5L607.6,96.8L611.5,92L615.4,87.1L619.3,82L623.2,76.8L627.2,71.4L631.1,65.8L635,60" fill="none" stroke="#2F5D7C" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7 4"/>
+<circle cx="517.5" cy="177.5" r="4" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<text x="566.9" y="163.4" font-size="13" fill="#2F5D7C" text-anchor="start">half selfed</text>
+<text x="477.6" y="269.1" font-size="13" fill="#8C3B2E" text-anchor="start">no selfing</text>
+<text x="407.1" y="170.4" font-size="13" fill="#2b2724" text-anchor="start">equal output</text>
+</svg>
