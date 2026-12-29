@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 410" width="640" height="410" font-family="sans-serif">
+<path d="M70 330 L420 150" fill="none" stroke="#8a837c" stroke-width="1.2" stroke-dasharray="4 3"/>
+<path d="M420 150 L292.8 215.4" fill="none" stroke="#2F5D7C" stroke-width="2.5"/>
+<path d="M420 150 L366.9 46.7" fill="none" stroke="#8C3B2E" stroke-width="2.5"/>
+<path d="M420 150 L239.7 112.1" fill="none" stroke="#2b2724" stroke-width="2.5"/>
+<path d="M292.8 215.4 L239.7 112.1" fill="none" stroke="#8a837c" stroke-width="1" stroke-dasharray="3 3"/>
+<path d="M366.9 46.7 L239.7 112.1" fill="none" stroke="#8a837c" stroke-width="1" stroke-dasharray="3 3"/>
+<circle cx="70" cy="330" r="9" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="420" cy="150" r="6" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M292.8 215.4 L301.8 214.7 L298.6 208.5 Z" fill="#2F5D7C"/>
+<path d="M366.9 46.7 L367.6 55.7 L373.8 52.5 Z" fill="#8C3B2E"/>
+<path d="M239.7 112.1 L247.1 117.2 L248.5 110.4 Z" fill="#2b2724"/>
+<text x="70" y="358.9" font-size="14" fill="#2b2724" text-anchor="middle">Sun</text>
+<text x="432" y="170.9" font-size="14" fill="#2b2724">star</text>
+<text x="306.8" y="250" font-size="13" fill="#2F5D7C">radial -110 km/s</text>
+<text x="376.9" y="43.3" font-size="13" fill="#8C3B2E">transverse 89 km/s</text>
+<text x="225.7" y="102.7" font-size="13" fill="#2b2724" text-anchor="end">space velocity 142 km/s</text>
+<text x="200" y="304.6" font-size="13" fill="#8a837c">line of sight, d = 1.83 pc</text>
+<text x="330" y="394.6" font-size="13" fill="#2b2724" text-anchor="middle">proper motion μ = transverse velocity / distance</text>
+</svg>

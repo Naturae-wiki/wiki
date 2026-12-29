@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" font-family="sans-serif">
+<path d="M158 95 L255 95" fill="none" stroke="#8C3B2E" stroke-width="1.5"/>
+<path d="M570 58 L570 74" fill="none" stroke="#8a837c" stroke-width="1.5"/>
+<path d="M527 95 L612 95" fill="none" stroke="#8a837c" stroke-width="1.5" stroke-dasharray="4 4"/>
+<path d="M190 222 L190 268" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M570 222 L570 268" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M190 245 L180 272" fill="none" stroke="none" stroke-width="1.5"/>
+<circle cx="110" cy="95" r="48" fill="#ecd9d4" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="270" cy="95" r="12" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M255 95 L246.7 91.5 L246.7 98.5 Z" fill="#8C3B2E"/>
+<rect x="40" y="160" width="300" height="62" fill="#e9e5df" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="510" cy="95" r="13" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="630" cy="95" r="11" fill="#d5e1ea" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="420" y="160" width="300" height="62" fill="#e9e5df" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M190 268 L193.5 259.7 L186.5 259.7 Z" fill="#2b2724"/>
+<path d="M570 268 L573.5 259.7 L566.5 259.7 Z" fill="#2b2724"/>
+<rect x="180" y="272" width="400" height="60" fill="#f0e3cc" stroke="#2b2724" stroke-width="1.5"/>
+<text x="190" y="27.6" font-size="16" fill="#2b2724" text-anchor="middle" font-weight="bold">Single degenerate</text>
+<text x="570" y="27.6" font-size="16" fill="#2b2724" text-anchor="middle" font-weight="bold">Double degenerate</text>
+<text x="110" y="99.5" font-size="13" fill="#2b2724" text-anchor="middle">donor star</text>
+<text x="270" y="129.6" font-size="13" fill="#2b2724" text-anchor="middle">C-O white dwarf</text>
+<text x="205" y="84.2" font-size="12" fill="#8C3B2E" text-anchor="middle">H or He</text>
+<text x="190" y="187.4" font-size="13" fill="#2b2724" text-anchor="middle">accretes until near 1.4 M_sun</text>
+<text x="190" y="203.7" font-size="13" fill="#2b2724" text-anchor="middle">carbon ignites in the dense centre</text>
+<text x="570" y="139.6" font-size="13" fill="#2b2724" text-anchor="middle">two white dwarfs</text>
+<text x="570" y="52.2" font-size="12" fill="#8a837c" text-anchor="middle">orbit shrinks by gravitational waves</text>
+<text x="570" y="187.4" font-size="13" fill="#2b2724" text-anchor="middle">merger or collision, or a detonation</text>
+<text x="570" y="203.7" font-size="13" fill="#2b2724" text-anchor="middle">while still separate</text>
+<text x="380" y="298.1" font-size="14" fill="#2b2724" text-anchor="middle">thermonuclear explosion of the white dwarf</text>
+<text x="380" y="315.6" font-size="14" fill="#2b2724" text-anchor="middle">about 10^44 J, no compact remnant</text>
+<text x="380" y="366.6" font-size="13" fill="#2b2724" text-anchor="middle">ejecta: iron-group elements inside (mostly nickel-56), silicon, sulfur, calcium outside</text>
+<text x="380" y="388.6" font-size="13" fill="#2b2724" text-anchor="middle">no hydrogen in the spectrum near peak brightness</text>
+</svg>

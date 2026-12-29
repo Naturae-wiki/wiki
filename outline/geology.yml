@@ -1,0 +1,499 @@
+area: geology
+title: "Geology"
+sections:
+  - id: geology/minerals
+    title: "Minerals"
+    from: GLG.01
+    pages:
+      - id: geology/minerals/what-is-a-mineral
+        title: "What is a mineral"
+        summary: "The definition of a mineral, its chemical formula and bonding, and how minerals differ from rocks, glasses and mineraloids."
+        prerequisites: [general-chemistry/chemical-bonding/ionic-bonding]
+      - id: geology/minerals/crystal-systems-of-minerals
+        title: "Crystal systems and symmetry of minerals"
+        summary: "The seven crystal systems, point groups and crystal forms as they appear in minerals, and the link to the Bravais lattices."
+        prerequisites: [geology/minerals/what-is-a-mineral, condensed-matter-physics/crystal-structure/bravais-lattices]
+      - id: geology/minerals/physical-properties-of-minerals
+        title: "Physical properties of minerals"
+        summary: "Hardness and the Mohs scale, cleavage and fracture, lustre, colour and streak, density, and how they identify minerals in hand specimen."
+        prerequisites: [geology/minerals/what-is-a-mineral]
+      - id: geology/minerals/optical-mineralogy
+        title: "Optical mineralogy and the petrographic microscope"
+        summary: "Thin sections under polarised light: relief, pleochroism, birefringence, interference colours and extinction angles."
+        prerequisites: [geology/minerals/crystal-systems-of-minerals, optics/wave-optics/birefringence]
+      - id: geology/minerals/silicate-mineral-structures
+        title: "Silicate mineral structures"
+        summary: "How silicon-oxygen tetrahedra link into isolated, chain, sheet and framework silicates, and why this controls cleavage and melting."
+        prerequisites: [geology/minerals/what-is-a-mineral, inorganic-chemistry/solid-state-chemistry/silicates-and-glass]
+      - id: geology/minerals/solid-solution-in-minerals
+        title: "Solid solution in minerals"
+        summary: "Substitution of ions of similar size and charge, end-members, exsolution and binary phase diagrams such as the plagioclase loop."
+        prerequisites: [geology/minerals/silicate-mineral-structures, thermodynamics/thermodynamic-phase-transitions/phase-diagrams]
+      - id: geology/minerals/feldspars-and-quartz
+        title: "Feldspars and quartz"
+        summary: "The framework silicates that make up most of the crust: alkali and plagioclase feldspars, silica polymorphs and their stability."
+        prerequisites: [geology/minerals/solid-solution-in-minerals]
+      - id: geology/minerals/ferromagnesian-silicates
+        title: "Olivine, pyroxenes, amphiboles and micas"
+        summary: "The dark iron-magnesium silicates of mafic rocks and the mantle, their structures, compositions and distinguishing features."
+        prerequisites: [geology/minerals/solid-solution-in-minerals]
+      - id: geology/minerals/clay-minerals
+        title: "Clay minerals"
+        summary: "Sheet silicates such as kaolinite, illite and smectite: layer structures, swelling, cation exchange and their origin by weathering."
+        prerequisites: [geology/minerals/silicate-mineral-structures]
+      - id: geology/minerals/carbonate-minerals
+        title: "Carbonate minerals"
+        summary: "Calcite, aragonite and dolomite: structures, solubility, biological precipitation and the reaction with acid used to identify them."
+        prerequisites: [geology/minerals/what-is-a-mineral, general-chemistry/equilibrium-acids-and-bases/solubility-equilibria]
+      - id: geology/minerals/non-silicate-mineral-groups
+        title: "Oxides, sulfides, sulfates, halides and native elements"
+        summary: "The main non-silicate mineral groups, their typical members and where they form, from magnetite and pyrite to gypsum and halite."
+        prerequisites: [geology/minerals/what-is-a-mineral]
+  - id: geology/igneous-rocks-and-volcanism
+    title: "Igneous rocks and volcanism"
+    from: GLG.02
+    pages:
+      - id: geology/igneous-rocks-and-volcanism/rock-cycle
+        title: "The rock cycle"
+        summary: "How igneous, sedimentary and metamorphic rocks turn into one another through melting, weathering, burial and uplift, driven by plate tectonics."
+        prerequisites: [geophysics/solid-earth/plate-tectonics]
+      - id: geology/igneous-rocks-and-volcanism/origin-of-magma
+        title: "Origin of magma"
+        summary: "Why the mostly solid mantle and crust melt: decompression melting, flux melting by water and heating, with the solidus and geotherm."
+        prerequisites: [geology/igneous-rocks-and-volcanism/rock-cycle, geophysics/solid-earth/earths-internal-structure]
+      - id: geology/igneous-rocks-and-volcanism/magma-properties-and-viscosity
+        title: "Magma properties and viscosity"
+        summary: "Temperature, silica and volatile content of magmas, and how polymerisation and crystals set a viscosity spanning many orders of magnitude."
+        prerequisites: [geology/igneous-rocks-and-volcanism/origin-of-magma, fluid-dynamics/complex-fluids-and-microfluidics/rheology]
+      - id: geology/igneous-rocks-and-volcanism/bowens-reaction-series
+        title: "Bowen's reaction series"
+        summary: "The order in which minerals crystallise from a cooling basaltic magma, continuous and discontinuous branches, and its limits."
+        prerequisites: [geology/igneous-rocks-and-volcanism/origin-of-magma, geology/minerals/solid-solution-in-minerals]
+      - id: geology/igneous-rocks-and-volcanism/magmatic-differentiation
+        title: "Magmatic differentiation"
+        summary: "How one parent magma yields many rock types by fractional crystallisation, assimilation of wall rock and magma mixing."
+        prerequisites: [geology/igneous-rocks-and-volcanism/bowens-reaction-series]
+      - id: geology/igneous-rocks-and-volcanism/igneous-textures
+        title: "Igneous textures"
+        summary: "Phaneritic, aphanitic, porphyritic, glassy and vesicular textures and what they record about cooling rate and degassing."
+        prerequisites: [geology/igneous-rocks-and-volcanism/origin-of-magma]
+      - id: geology/igneous-rocks-and-volcanism/classification-of-igneous-rocks
+        title: "Classification of igneous rocks"
+        summary: "Naming igneous rocks by texture and composition with the QAPF and TAS diagrams, from granite and rhyolite to gabbro, basalt and peridotite."
+        prerequisites: [geology/igneous-rocks-and-volcanism/igneous-textures, geology/igneous-rocks-and-volcanism/bowens-reaction-series]
+      - id: geology/igneous-rocks-and-volcanism/igneous-rocks-and-tectonic-setting
+        title: "Igneous rocks and tectonic setting"
+        summary: "Which magmas form at ridges, subduction zones, continental rifts and hotspots, and the geochemical signatures that tell them apart."
+        prerequisites: [geology/igneous-rocks-and-volcanism/classification-of-igneous-rocks, geophysics/solid-earth/plate-tectonics]
+      - id: geology/igneous-rocks-and-volcanism/igneous-intrusions
+        title: "Igneous intrusions: plutons, dikes and sills"
+        summary: "Bodies of magma that crystallise underground, from dikes, sills and laccoliths to batholiths, and how magma makes room in the crust."
+        prerequisites: [geology/igneous-rocks-and-volcanism/classification-of-igneous-rocks]
+      - id: geology/igneous-rocks-and-volcanism/volcanic-eruption-styles
+        title: "Volcanic eruption styles"
+        summary: "Effusive and explosive eruptions, the role of dissolved gas and viscosity, fragmentation, and the volcanic explosivity index."
+        prerequisites: [geology/igneous-rocks-and-volcanism/magma-properties-and-viscosity]
+      - id: geology/igneous-rocks-and-volcanism/volcano-types-and-landforms
+        title: "Volcano types and volcanic landforms"
+        summary: "Shield volcanoes, stratovolcanoes, cinder cones, lava domes, fissure eruptions and calderas, and the eruptions that build each."
+        prerequisites: [geology/igneous-rocks-and-volcanism/volcanic-eruption-styles]
+      - id: geology/igneous-rocks-and-volcanism/pyroclastic-deposits
+        title: "Pyroclastic flows, falls and deposits"
+        summary: "Tephra, ash fall, pyroclastic density currents and ignimbrites: how they are transported and what their deposits look like."
+        prerequisites: [geology/igneous-rocks-and-volcanism/volcanic-eruption-styles]
+      - id: geology/igneous-rocks-and-volcanism/volcanic-hazards-and-monitoring
+        title: "Volcanic hazards and monitoring"
+        summary: "Lava, pyroclastic flows, lahars, ash and gases as hazards, and monitoring by seismicity, ground deformation and gas emissions."
+        prerequisites: [geology/igneous-rocks-and-volcanism/volcano-types-and-landforms, geology/igneous-rocks-and-volcanism/pyroclastic-deposits]
+      - id: geology/igneous-rocks-and-volcanism/hotspots-and-large-igneous-provinces
+        title: "Hotspots and large igneous provinces"
+        summary: "Intraplate volcanism such as Hawaii and Iceland, the mantle plume hypothesis, age-progressive island chains and flood basalts."
+        prerequisites: [geology/igneous-rocks-and-volcanism/igneous-rocks-and-tectonic-setting]
+  - id: geology/weathering-and-sedimentary-rocks
+    title: "Weathering, sediments and sedimentary rocks"
+    from: GLG.03
+    pages:
+      - id: geology/weathering-and-sedimentary-rocks/mechanical-weathering
+        title: "Mechanical weathering"
+        summary: "Physical breakdown of rock by frost wedging, unloading, thermal stress, salt growth and roots, and the role of joints."
+        prerequisites: [geology/igneous-rocks-and-volcanism/rock-cycle]
+      - id: geology/weathering-and-sedimentary-rocks/chemical-weathering
+        title: "Chemical weathering"
+        summary: "Dissolution, hydrolysis and oxidation of minerals, the Goldich stability series and the products of weathering."
+        prerequisites: [geology/weathering-and-sedimentary-rocks/mechanical-weathering, geology/minerals/clay-minerals, general-chemistry/equilibrium-acids-and-bases/solubility-equilibria]
+      - id: geology/weathering-and-sedimentary-rocks/soil-formation-and-soil-profiles
+        title: "Soil formation and soil profiles"
+        summary: "How parent rock, climate, organisms, relief and time make soil, and the O, A, E, B and C horizons of a soil profile."
+        prerequisites: [geology/weathering-and-sedimentary-rocks/chemical-weathering]
+      - id: geology/weathering-and-sedimentary-rocks/soil-classification
+        title: "Soil classification and soil orders"
+        summary: "The main soil orders, from podzols and laterites to chernozems, and how climate and vegetation set their distribution."
+        prerequisites: [geology/weathering-and-sedimentary-rocks/soil-formation-and-soil-profiles]
+      - id: geology/weathering-and-sedimentary-rocks/erosion-and-sediment-transport
+        title: "Erosion and sediment transport"
+        summary: "Entrainment of grains by flowing water and air, the Shields criterion, settling velocity, bedload and suspended load."
+        prerequisites: [geology/weathering-and-sedimentary-rocks/mechanical-weathering, fluid-dynamics/viscous-fluids/stokes-flow, fluid-dynamics/viscous-fluids/boundary-layer]
+      - id: geology/weathering-and-sedimentary-rocks/bedforms-and-sedimentary-structures
+        title: "Bedforms and sedimentary structures"
+        summary: "Ripples, dunes and plane beds, cross-bedding, graded beds and mud cracks, and what they record about flow and environment."
+        prerequisites: [geology/weathering-and-sedimentary-rocks/erosion-and-sediment-transport]
+      - id: geology/weathering-and-sedimentary-rocks/diagenesis-and-lithification
+        title: "Diagenesis and lithification"
+        summary: "How loose sediment becomes rock through compaction and cementation, and the chemical changes that follow burial."
+        prerequisites: [geology/weathering-and-sedimentary-rocks/erosion-and-sediment-transport]
+      - id: geology/weathering-and-sedimentary-rocks/clastic-sedimentary-rocks
+        title: "Clastic sedimentary rocks"
+        summary: "Conglomerate, sandstone, siltstone and shale: grain size, sorting, rounding and composition as clues to source and transport."
+        prerequisites: [geology/weathering-and-sedimentary-rocks/diagenesis-and-lithification]
+      - id: geology/weathering-and-sedimentary-rocks/carbonate-sedimentary-rocks
+        title: "Limestone and dolostone"
+        summary: "Carbonate rocks built mostly by organisms: grains, reefs, carbonate platforms, the Dunham classification and dolomitisation."
+        prerequisites: [geology/minerals/carbonate-minerals, geology/weathering-and-sedimentary-rocks/diagenesis-and-lithification]
+      - id: geology/weathering-and-sedimentary-rocks/chemical-and-organic-sedimentary-rocks
+        title: "Evaporites, chert and organic sedimentary rocks"
+        summary: "Rocks precipitated from water or built from organic matter: rock salt and gypsum, chert, phosphorites, coal and oil shale."
+        prerequisites: [geology/weathering-and-sedimentary-rocks/diagenesis-and-lithification]
+      - id: geology/weathering-and-sedimentary-rocks/sedimentary-environments-and-facies
+        title: "Sedimentary environments and facies"
+        summary: "Continental, coastal and marine settings of deposition, facies and Walther's law, and how ancient environments are read from rocks."
+        prerequisites: [geology/weathering-and-sedimentary-rocks/bedforms-and-sedimentary-structures, geology/weathering-and-sedimentary-rocks/clastic-sedimentary-rocks]
+  - id: geology/metamorphism
+    title: "Metamorphism"
+    from: GLG.04
+    pages:
+      - id: geology/metamorphism/types-of-metamorphism
+        title: "Agents and types of metamorphism"
+        summary: "Temperature, pressure and fluids as agents of change, and contact, regional, burial, hydrothermal and shock metamorphism."
+        prerequisites: [geology/igneous-rocks-and-volcanism/rock-cycle, thermodynamics/thermodynamic-phase-transitions/phase-diagrams]
+      - id: geology/metamorphism/metamorphic-textures-and-foliation
+        title: "Metamorphic textures and foliation"
+        summary: "Recrystallisation, slaty cleavage, schistosity and gneissic banding, and how directed stress aligns minerals."
+        prerequisites: [geology/metamorphism/types-of-metamorphism]
+      - id: geology/metamorphism/metamorphic-rock-classification
+        title: "Classification of metamorphic rocks"
+        summary: "Naming metamorphic rocks from slate, phyllite, schist and gneiss to marble, quartzite and hornfels by texture and protolith."
+        prerequisites: [geology/metamorphism/metamorphic-textures-and-foliation]
+      - id: geology/metamorphism/metamorphic-grade-and-index-minerals
+        title: "Metamorphic grade and index minerals"
+        summary: "Barrovian zones from chlorite to sillimanite, isograds, and the aluminosilicate triple point as a pressure-temperature marker."
+        prerequisites: [geology/metamorphism/metamorphic-rock-classification]
+      - id: geology/metamorphism/metamorphic-facies
+        title: "Metamorphic facies"
+        summary: "Mineral assemblages that define greenschist, amphibolite, granulite, blueschist and eclogite facies, and their tectonic meaning."
+        prerequisites: [geology/metamorphism/metamorphic-grade-and-index-minerals, thermodynamics/thermodynamic-phase-transitions/gibbs-phase-rule]
+      - id: geology/metamorphism/pressure-temperature-time-paths
+        title: "Pressure-temperature-time paths"
+        summary: "How mineral zoning and inclusions record burial and exhumation histories, and clockwise paths in collision zones."
+        prerequisites: [geology/metamorphism/metamorphic-facies]
+  - id: geology/stratigraphy-and-dating
+    title: "Stratigraphy and geologic dating"
+    from: GLG.05
+    pages:
+      - id: geology/stratigraphy-and-dating/principles-of-stratigraphy
+        title: "Principles of stratigraphy"
+        summary: "Steno's laws of superposition, original horizontality and lateral continuity, and cross-cutting relations and inclusions."
+        prerequisites: [geology/weathering-and-sedimentary-rocks/sedimentary-environments-and-facies]
+      - id: geology/stratigraphy-and-dating/unconformities
+        title: "Unconformities"
+        summary: "Gaps in the rock record: angular unconformities, disconformities and nonconformities, and what they say about uplift and erosion."
+        prerequisites: [geology/stratigraphy-and-dating/principles-of-stratigraphy]
+      - id: geology/stratigraphy-and-dating/lithostratigraphy
+        title: "Lithostratigraphy and formations"
+        summary: "Dividing rock successions into groups, formations and members by rock type, and the rules for naming them."
+        prerequisites: [geology/stratigraphy-and-dating/principles-of-stratigraphy]
+      - id: geology/stratigraphy-and-dating/biostratigraphy-and-index-fossils
+        title: "Biostratigraphy and index fossils"
+        summary: "Ordering and correlating rocks by their fossils, biozones, the qualities of a good index fossil and microfossil biostratigraphy."
+        prerequisites: [geology/stratigraphy-and-dating/principles-of-stratigraphy, evolutionary-biology/history-of-life/fossils-and-taphonomy]
+      - id: geology/stratigraphy-and-dating/trace-fossils
+        title: "Trace fossils"
+        summary: "Tracks, burrows and borings as records of behaviour, ichnofacies and what bioturbation says about past environments."
+        prerequisites: [evolutionary-biology/history-of-life/fossils-and-taphonomy]
+      - id: geology/stratigraphy-and-dating/stratigraphic-correlation
+        title: "Stratigraphic correlation"
+        summary: "Matching rock units between distant sections with lithology, fossils, marker beds and well logs, and the chronostratigraphic framework."
+        prerequisites: [geology/stratigraphy-and-dating/lithostratigraphy, geology/stratigraphy-and-dating/biostratigraphy-and-index-fossils]
+      - id: geology/stratigraphy-and-dating/magnetostratigraphy
+        title: "Magnetostratigraphy"
+        summary: "Using the record of geomagnetic reversals preserved in rocks to correlate and date successions against the polarity time scale."
+        prerequisites: [geology/stratigraphy-and-dating/stratigraphic-correlation, geophysics/solid-earth/geomagnetism]
+      - id: geology/stratigraphy-and-dating/sequence-stratigraphy
+        title: "Sequence stratigraphy"
+        summary: "Packages of sediment bounded by unconformities, systems tracts, and how sea-level change and subsidence control them."
+        prerequisites: [geology/stratigraphy-and-dating/stratigraphic-correlation, geology/stratigraphy-and-dating/unconformities]
+      - id: geology/stratigraphy-and-dating/radiometric-dating-principles
+        title: "Principles of radiometric dating"
+        summary: "Parent and daughter isotopes, half-life, closure temperature, the age equation and isochrons, and the sources of uncertainty."
+        prerequisites: [nuclear-physics/decays/radioactive-decay-law, evolutionary-biology/history-of-life/geological-time-scale]
+      - id: geology/stratigraphy-and-dating/uranium-lead-dating
+        title: "Uranium-lead dating"
+        summary: "The two uranium decay chains, zircon geochronology, the concordia diagram and why U-Pb gives the most precise ancient ages."
+        prerequisites: [geology/stratigraphy-and-dating/radiometric-dating-principles]
+      - id: geology/stratigraphy-and-dating/potassium-argon-and-argon-argon-dating
+        title: "Potassium-argon and argon-argon dating"
+        summary: "Dating volcanic rocks by the decay of potassium-40, step heating in the argon-argon method, and argon loss."
+        prerequisites: [geology/stratigraphy-and-dating/radiometric-dating-principles]
+      - id: geology/stratigraphy-and-dating/radiocarbon-dating
+        title: "Radiocarbon dating"
+        summary: "Production of carbon-14 in the atmosphere, its uptake by organisms, calibration curves and the range of the method."
+        prerequisites: [geology/stratigraphy-and-dating/radiometric-dating-principles]
+      - id: geology/stratigraphy-and-dating/age-of-the-earth
+        title: "Age of the Earth"
+        summary: "From Kelvin's cooling estimate to lead isotopes in meteorites, and how the 4.54 billion year age was established."
+        prerequisites: [geology/stratigraphy-and-dating/uranium-lead-dating]
+  - id: geology/structural-geology
+    title: "Structural geology"
+    from: GLG.06
+    pages:
+      - id: geology/structural-geology/orientation-of-planes-and-lines
+        title: "Strike, dip and plunge"
+        summary: "Describing the orientation of bedding, faults and lineations with strike and dip, dip direction, trend and plunge, and the compass-clinometer."
+        prerequisites: []
+      - id: geology/structural-geology/stereographic-projection
+        title: "Stereographic projection in structural geology"
+        summary: "Plotting planes and lines on equal-area nets, poles, great circles and contoured fabric diagrams."
+        prerequisites: [geology/structural-geology/orientation-of-planes-and-lines]
+      - id: geology/structural-geology/stress-in-the-crust
+        title: "Stress in the crust"
+        summary: "Lithostatic and tectonic stress, principal stresses, the Mohr circle for rocks, pore pressure and measurement of in-situ stress."
+        prerequisites: [continuum-mechanics/stress-and-constitutive-laws/stress-tensor, structural-engineering/strength-of-materials/mohrs-circle]
+      - id: geology/structural-geology/strain-in-rocks
+        title: "Strain in rocks"
+        summary: "Measuring deformation from distorted fossils and pebbles, the strain ellipse, pure and simple shear and finite strain."
+        prerequisites: [continuum-mechanics/continuum-kinematics/strain-tensor, geology/structural-geology/stress-in-the-crust]
+      - id: geology/structural-geology/brittle-and-ductile-deformation
+        title: "Brittle and ductile deformation"
+        summary: "How temperature, pressure, strain rate and fluids decide whether rocks fracture or flow, and the brittle-ductile transition."
+        prerequisites: [geology/structural-geology/strain-in-rocks, materials-engineering/mechanical-behaviour/creep-of-materials]
+      - id: geology/structural-geology/rock-failure-criteria
+        title: "Rock failure and friction"
+        summary: "The Mohr-Coulomb and Griffith criteria, Byerlee's law of rock friction, and the effect of pore fluid pressure on failure."
+        prerequisites: [geology/structural-geology/stress-in-the-crust, structural-engineering/geotechnical-and-hydraulic-engineering/soil-shear-strength]
+      - id: geology/structural-geology/joints-and-fractures
+        title: "Joints and fractures"
+        summary: "Opening-mode fractures, joint sets, veins, plumose structure, and the stress conditions in which joints form."
+        prerequisites: [geology/structural-geology/rock-failure-criteria]
+      - id: geology/structural-geology/faults
+        title: "Faults and Anderson's theory of faulting"
+        summary: "Normal, reverse, thrust and strike-slip faults, fault rocks and slip indicators, and why the stress state sets the fault type."
+        prerequisites: [geology/structural-geology/rock-failure-criteria, geology/structural-geology/orientation-of-planes-and-lines]
+      - id: geology/structural-geology/folds
+        title: "Folds"
+        summary: "Anticlines, synclines, fold geometry and classification, buckling and bending mechanisms, and interference patterns."
+        prerequisites: [geology/structural-geology/brittle-and-ductile-deformation, geology/structural-geology/orientation-of-planes-and-lines]
+      - id: geology/structural-geology/shear-zones-and-tectonic-fabrics
+        title: "Shear zones and tectonic fabrics"
+        summary: "Ductile shear zones, mylonites, foliations and lineations, and kinematic indicators that give the sense of shear."
+        prerequisites: [geology/structural-geology/brittle-and-ductile-deformation, geology/metamorphism/metamorphic-textures-and-foliation]
+      - id: geology/structural-geology/salt-tectonics
+        title: "Salt tectonics"
+        summary: "How weak, buoyant rock salt flows to form diapirs, walls and canopies, and why salt structures trap petroleum."
+        prerequisites: [geology/structural-geology/faults, fluid-dynamics/instabilities-and-turbulence/rayleigh-taylor-instability]
+  - id: geology/tectonics-and-mountain-building
+    title: "Plate boundaries and mountain building"
+    from: GLG.07
+    pages:
+      - id: geology/tectonics-and-mountain-building/continental-rifting
+        title: "Continental rifting"
+        summary: "How continents break apart: rift valleys, half-grabens, volcanism, and the path from rift to passive margin, as in East Africa."
+        prerequisites: [geophysics/solid-earth/plate-tectonics, geology/structural-geology/faults]
+      - id: geology/tectonics-and-mountain-building/mid-ocean-ridges-and-seafloor-spreading
+        title: "Mid-ocean ridges and seafloor spreading"
+        summary: "Creation of oceanic lithosphere at ridges, magnetic stripes, fast and slow spreading, and the structure of oceanic crust and ophiolites."
+        prerequisites: [geology/tectonics-and-mountain-building/continental-rifting, geophysics/solid-earth/geomagnetism]
+      - id: geology/tectonics-and-mountain-building/subduction-zones
+        title: "Subduction zones"
+        summary: "Sinking of oceanic lithosphere: trenches, Wadati-Benioff zones, accretionary wedges and slab dehydration."
+        prerequisites: [geophysics/solid-earth/plate-tectonics]
+      - id: geology/tectonics-and-mountain-building/volcanic-arcs-and-back-arc-basins
+        title: "Volcanic arcs and back-arc basins"
+        summary: "Island and continental arcs above subducting slabs, arc magmatism, and extension behind the arc."
+        prerequisites: [geology/tectonics-and-mountain-building/subduction-zones, geology/igneous-rocks-and-volcanism/igneous-rocks-and-tectonic-setting]
+      - id: geology/tectonics-and-mountain-building/transform-plate-boundaries
+        title: "Transform plate boundaries"
+        summary: "Oceanic fracture zones and continental transforms such as the San Andreas Fault, and their earthquakes."
+        prerequisites: [geophysics/solid-earth/plate-tectonics, geology/structural-geology/faults]
+      - id: geology/tectonics-and-mountain-building/continental-collision
+        title: "Continental collision"
+        summary: "What happens when two continents meet: crustal thickening, nappes, suturing and the Himalaya-Tibet system."
+        prerequisites: [geology/tectonics-and-mountain-building/subduction-zones]
+      - id: geology/tectonics-and-mountain-building/orogeny
+        title: "Orogeny and mountain building"
+        summary: "The life cycle of mountain belts: fold-and-thrust belts, metamorphism, uplift, erosion and gravitational collapse."
+        prerequisites: [geology/tectonics-and-mountain-building/continental-collision, geology/structural-geology/folds]
+      - id: geology/tectonics-and-mountain-building/isostasy
+        title: "Isostasy"
+        summary: "Buoyant support of the lithosphere: Airy and Pratt models, flexure, and post-glacial rebound as a measure of mantle viscosity."
+        prerequisites: [geophysics/solid-earth/gravimetry]
+      - id: geology/tectonics-and-mountain-building/sedimentary-basins
+        title: "Sedimentary basins and subsidence"
+        summary: "Rift, passive-margin, foreland and strike-slip basins, thermal subsidence models and basin fill."
+        prerequisites: [geology/tectonics-and-mountain-building/isostasy, geology/tectonics-and-mountain-building/continental-rifting]
+      - id: geology/tectonics-and-mountain-building/continental-crust-and-cratons
+        title: "Continental crust and cratons"
+        summary: "Composition and growth of continental crust, ancient stable cratons and shields, and their deep lithospheric keels."
+        prerequisites: [geology/tectonics-and-mountain-building/isostasy]
+      - id: geology/tectonics-and-mountain-building/supercontinent-cycle
+        title: "The supercontinent cycle"
+        summary: "Repeated assembly and breakup of supercontinents such as Rodinia and Pangaea, and the Wilson cycle of opening and closing oceans."
+        prerequisites: [geology/tectonics-and-mountain-building/continental-collision, geology/tectonics-and-mountain-building/continental-rifting]
+      - id: geology/tectonics-and-mountain-building/mantle-convection-and-plate-driving-forces
+        title: "Mantle convection and plate driving forces"
+        summary: "Slab pull, ridge push and basal drag, the Rayleigh number of the mantle, and how plates are part of mantle convection."
+        prerequisites: [geophysics/solid-earth/plate-tectonics, fluid-dynamics/instabilities-and-turbulence/rayleigh-benard-convection]
+  - id: geology/geomorphology
+    title: "Geomorphology and landforms"
+    from: GLG.08
+    pages:
+      - id: geology/geomorphology/landscape-evolution
+        title: "Landscape evolution"
+        summary: "The balance of tectonic uplift and erosion, process rates, steady-state topography and the cycle concepts of Davis and Penck."
+        prerequisites: [geology/weathering-and-sedimentary-rocks/erosion-and-sediment-transport, geology/tectonics-and-mountain-building/isostasy]
+      - id: geology/geomorphology/mass-wasting
+        title: "Mass wasting and landslides"
+        summary: "Creep, slumps, slides, rockfalls and debris flows, their triggers, the factor of safety, and landslide hazard."
+        prerequisites: [geology/weathering-and-sedimentary-rocks/mechanical-weathering, structural-engineering/geotechnical-and-hydraulic-engineering/earth-pressure-and-slope-stability]
+      - id: geology/geomorphology/river-profiles-and-base-level
+        title: "River profiles and base level"
+        summary: "The concave longitudinal profile, graded rivers, base level, knickpoints and the stream-power law of incision."
+        prerequisites: [geology/geomorphology/landscape-evolution]
+      - id: geology/geomorphology/river-channel-patterns
+        title: "River channel patterns"
+        summary: "Straight, meandering, braided and anastomosing channels, meander migration, floodplains and river terraces."
+        prerequisites: [geology/weathering-and-sedimentary-rocks/erosion-and-sediment-transport, structural-engineering/geotechnical-and-hydraulic-engineering/open-channel-flow]
+      - id: geology/geomorphology/deltas-and-alluvial-fans
+        title: "Deltas and alluvial fans"
+        summary: "Where rivers drop their load: fan building at mountain fronts, river-, wave- and tide-dominated deltas."
+        prerequisites: [geology/geomorphology/river-channel-patterns]
+      - id: geology/geomorphology/glacier-formation-and-flow
+        title: "Glacier formation and flow"
+        summary: "Snow to ice, accumulation and ablation, glacier types, and flow by internal creep under Glen's law and basal sliding."
+        prerequisites: [fluid-dynamics/complex-fluids-and-microfluidics/non-newtonian-fluids, materials-engineering/mechanical-behaviour/creep-of-materials]
+      - id: geology/geomorphology/glacial-landforms
+        title: "Glacial erosion and landforms"
+        summary: "Cirques, U-shaped valleys, fjords, moraines, drumlins, eskers and erratics, and how they record past ice."
+        prerequisites: [geology/geomorphology/glacier-formation-and-flow]
+      - id: geology/geomorphology/periglacial-processes-and-permafrost
+        title: "Periglacial processes and permafrost"
+        summary: "Frozen ground, the active layer, frost heave, patterned ground, pingos and solifluction in cold climates."
+        prerequisites: [geology/weathering-and-sedimentary-rocks/mechanical-weathering]
+      - id: geology/geomorphology/aeolian-processes
+        title: "Wind as a geological agent"
+        summary: "Saltation and suspension by wind, deflation and abrasion, loess, and the threshold of grain motion in air."
+        prerequisites: [geology/weathering-and-sedimentary-rocks/erosion-and-sediment-transport]
+      - id: geology/geomorphology/deserts-and-dunes
+        title: "Deserts and dunes"
+        summary: "Why deserts form, desert pavements and playas, and the shapes of barchan, transverse, linear and star dunes."
+        prerequisites: [geology/geomorphology/aeolian-processes]
+      - id: geology/geomorphology/coastal-landforms
+        title: "Coastal landforms"
+        summary: "Cliffs, wave-cut platforms, beaches, spits, barrier islands and the effect of sea-level change on coasts."
+        prerequisites: [geology/weathering-and-sedimentary-rocks/erosion-and-sediment-transport]
+      - id: geology/geomorphology/karst-and-caves
+        title: "Karst and caves"
+        summary: "Landscapes made by dissolution of limestone: sinkholes, caves, speleothems, disappearing streams and tower karst."
+        prerequisites: [geology/weathering-and-sedimentary-rocks/chemical-weathering, geology/weathering-and-sedimentary-rocks/carbonate-sedimentary-rocks]
+  - id: geology/resources
+    title: "Mineral and energy resources"
+    from: GLG.09
+    pages:
+      - id: geology/resources/hydrothermal-systems
+        title: "Hydrothermal systems and geothermal energy"
+        summary: "Circulation of hot water in the crust, hot springs and geysers, and how heat is extracted for geothermal power."
+        prerequisites: [geology/igneous-rocks-and-volcanism/origin-of-magma]
+      - id: geology/resources/ore-deposits
+        title: "Ore-forming processes"
+        summary: "How metals are concentrated: magmatic segregation, porphyry and vein deposits, volcanogenic massive sulfides and grade-tonnage."
+        prerequisites: [geology/resources/hydrothermal-systems, geology/igneous-rocks-and-volcanism/magmatic-differentiation]
+      - id: geology/resources/sedimentary-ore-deposits
+        title: "Placer and sedimentary ore deposits"
+        summary: "Gold and tin placers, banded iron ores, bauxite and laterites, and other ores made by surface processes."
+        prerequisites: [geology/resources/ore-deposits, geology/weathering-and-sedimentary-rocks/chemical-weathering]
+      - id: geology/resources/petroleum-source-rocks-and-maturation
+        title: "Petroleum source rocks and maturation"
+        summary: "Organic matter burial, kerogen types, the oil and gas windows and the generation of hydrocarbons with depth."
+        prerequisites: [geology/weathering-and-sedimentary-rocks/chemical-and-organic-sedimentary-rocks]
+      - id: geology/resources/petroleum-reservoirs-and-traps
+        title: "Petroleum migration, reservoirs and traps"
+        summary: "Migration of oil and gas, porosity and permeability of reservoirs, seals, and structural and stratigraphic traps."
+        prerequisites: [geology/resources/petroleum-source-rocks-and-maturation, geology/structural-geology/faults]
+      - id: geology/resources/coal-formation-and-rank
+        title: "Coal formation and rank"
+        summary: "Peat accumulation in swamps and its burial to lignite, bituminous coal and anthracite, and coal-bearing successions."
+        prerequisites: [geology/weathering-and-sedimentary-rocks/chemical-and-organic-sedimentary-rocks]
+      - id: geology/resources/geological-carbon-storage
+        title: "Geological carbon storage"
+        summary: "Injecting carbon dioxide into deep saline aquifers and depleted fields: trapping mechanisms, capacity and leakage risk."
+        prerequisites: [geology/resources/petroleum-reservoirs-and-traps, environmental-chemistry/water-and-carbon/carbon-cycle]
+  - id: geology/earth-history
+    title: "Earth history"
+    from: GLG.10
+    pages:
+      - id: geology/earth-history/formation-of-the-earth-and-the-hadean
+        title: "Formation of the Earth and the Hadean"
+        summary: "Accretion, core formation, the Moon-forming impact, the magma ocean and the oldest zircons of the Hadean eon."
+        prerequisites: [geology/stratigraphy-and-dating/age-of-the-earth]
+      - id: geology/earth-history/archean-eon
+        title: "The Archean eon"
+        summary: "Early continents, greenstone belts and tonalite-trondhjemite-granodiorite crust, early life and debates on Archean tectonics."
+        prerequisites: [geology/earth-history/formation-of-the-earth-and-the-hadean, geology/tectonics-and-mountain-building/continental-crust-and-cratons]
+      - id: geology/earth-history/banded-iron-formations
+        title: "Banded iron formations"
+        summary: "Layered iron-rich sediments of the Archean and Proterozoic, their origin, and what they reveal about ocean and atmosphere oxygen."
+        prerequisites: [geology/earth-history/archean-eon, evolutionary-biology/history-of-life/great-oxidation-event]
+      - id: geology/earth-history/proterozoic-eon
+        title: "The Proterozoic eon"
+        summary: "Rise of oxygen, the supercontinents Columbia and Rodinia, the boring billion and the arrival of complex life."
+        prerequisites: [geology/earth-history/archean-eon, evolutionary-biology/history-of-life/great-oxidation-event]
+      - id: geology/earth-history/snowball-earth
+        title: "Snowball Earth"
+        summary: "Evidence for near-global glaciations in the Cryogenian, cap carbonates, the ice-albedo runaway and how Earth escaped."
+        prerequisites: [geology/earth-history/proterozoic-eon]
+      - id: geology/earth-history/paleozoic-era
+        title: "The Paleozoic era"
+        summary: "From the Cambrian to the Permian: shallow seas, the Caledonian and Variscan orogenies, and life moving onto land."
+        prerequisites: [geology/earth-history/proterozoic-eon, evolutionary-biology/history-of-life/cambrian-explosion]
+      - id: geology/earth-history/assembly-of-pangaea
+        title: "Assembly of Pangaea"
+        summary: "How Laurentia, Baltica, Gondwana and Siberia collided to form Pangaea, and the evidence from mountain belts and fossils."
+        prerequisites: [geology/earth-history/paleozoic-era, geology/tectonics-and-mountain-building/supercontinent-cycle]
+      - id: geology/earth-history/end-permian-extinction
+        title: "End-Permian extinction"
+        summary: "The largest extinction in Earth history, the Siberian Traps, ocean acidification and anoxia as proposed killers."
+        prerequisites: [geology/earth-history/paleozoic-era, evolutionary-biology/history-of-life/mass-extinctions, geology/igneous-rocks-and-volcanism/hotspots-and-large-igneous-provinces]
+      - id: geology/earth-history/mesozoic-era
+        title: "The Mesozoic era"
+        summary: "The Triassic, Jurassic and Cretaceous: breakup of Pangaea, opening of the Atlantic, greenhouse climates and high sea levels."
+        prerequisites: [geology/earth-history/assembly-of-pangaea]
+      - id: geology/earth-history/end-cretaceous-impact
+        title: "End-Cretaceous impact and extinction"
+        summary: "The Chicxulub impact, the iridium anomaly and shocked quartz, the Deccan Traps, and the extinction of non-avian dinosaurs."
+        prerequisites: [geology/earth-history/mesozoic-era, evolutionary-biology/history-of-life/mass-extinctions]
+      - id: geology/earth-history/cenozoic-era
+        title: "The Cenozoic era"
+        summary: "From the Paleocene to today: the Alpine-Himalayan collision, long-term cooling and the opening of ocean gateways."
+        prerequisites: [geology/earth-history/mesozoic-era]
+      - id: geology/earth-history/quaternary-period
+        title: "The Quaternary period"
+        summary: "The Pleistocene and Holocene, glacial deposits and loess as records of ice ages, and the debate over an Anthropocene."
+        prerequisites: [geology/earth-history/cenozoic-era, geology/geomorphology/glacial-landforms]
+  - id: geology/field-methods
+    title: "Geological maps and field methods"
+    from: GLG.11
+    pages:
+      - id: geology/field-methods/geological-fieldwork
+        title: "Geological fieldwork and logging"
+        summary: "Observing outcrops, measuring orientations, sampling, and drawing graphic logs of sedimentary sections."
+        prerequisites: [geology/structural-geology/orientation-of-planes-and-lines, geology/stratigraphy-and-dating/principles-of-stratigraphy]
+      - id: geology/field-methods/geological-maps
+        title: "Geological maps"
+        summary: "Reading geological maps: outcrop patterns, the rule of Vs, map symbols, and how folds, faults and unconformities appear."
+        prerequisites: [geology/field-methods/geological-fieldwork]
+      - id: geology/field-methods/geological-cross-sections
+        title: "Geological cross-sections"
+        summary: "Constructing cross-sections from maps and boreholes, apparent dip, and balancing sections in deformed regions."
+        prerequisites: [geology/field-methods/geological-maps, geology/structural-geology/folds]
+      - id: geology/field-methods/remote-sensing-in-geology
+        title: "Remote sensing in geology"
+        summary: "Satellite and airborne imagery, multispectral mineral mapping, lidar and radar interferometry for geological mapping and hazards."
+        prerequisites: [geology/field-methods/geological-maps]

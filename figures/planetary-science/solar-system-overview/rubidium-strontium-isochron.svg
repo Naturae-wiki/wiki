@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="sans-serif">
+<path d="M90 70 L90 330 L590 330" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M90 330 L90 335" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M215 330 L215 335" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M340 330 L340 335" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M465 330 L465 335" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M590 330 L590 335" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M85 312.7 L90 312.7" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M85 278 L90 278" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M85 243.3 L90 243.3" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M85 208.7 L90 208.7" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M85 174 L90 174" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M85 139.3 L90 139.3" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M85 104.7 L90 104.7" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M90 314.4 L590 314.4" fill="none" stroke="#8a837c" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M90 314.4 L590 82.4" fill="none" stroke="#8C3B2E" stroke-width="1.5"/>
+<path d="M115 314.4 L113.4 303.5" fill="none" stroke="#2F5D7C" stroke-width="1.2"/>
+<path d="M240 314.4 L230.6 249.2" fill="none" stroke="#2F5D7C" stroke-width="1.2"/>
+<path d="M390 314.4 L371.2 183.9" fill="none" stroke="#2F5D7C" stroke-width="1.2"/>
+<path d="M540 314.4 L511.8 118.7" fill="none" stroke="#2F5D7C" stroke-width="1.2"/>
+<path d="M113.4 303.5 L111.1 312.2 L118.1 311.2 Z" fill="#2F5D7C"/>
+<circle cx="115" cy="314.4" r="5" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="113.4" cy="303.5" r="5" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<path d="M230.6 249.2 L228.3 257.9 L235.2 256.9 Z" fill="#2F5D7C"/>
+<circle cx="240" cy="314.4" r="5" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="230.6" cy="249.2" r="5" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<path d="M371.2 183.9 L368.9 192.7 L375.8 191.7 Z" fill="#2F5D7C"/>
+<circle cx="390" cy="314.4" r="5" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="371.2" cy="183.9" r="5" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<path d="M511.8 118.7 L509.5 127.4 L516.4 126.4 Z" fill="#2F5D7C"/>
+<circle cx="540" cy="314.4" r="5" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="511.8" cy="118.7" r="5" fill="#8C3B2E" stroke="#8C3B2E" stroke-width="1.5"/>
+<text x="90" y="349.2" font-size="12" fill="#2b2724" text-anchor="middle">0</text>
+<text x="215" y="349.2" font-size="12" fill="#2b2724" text-anchor="middle">0.5</text>
+<text x="340" y="349.2" font-size="12" fill="#2b2724" text-anchor="middle">1</text>
+<text x="465" y="349.2" font-size="12" fill="#2b2724" text-anchor="middle">1.5</text>
+<text x="590" y="349.2" font-size="12" fill="#2b2724" text-anchor="middle">2</text>
+<text x="81" y="316.9" font-size="12" fill="#2b2724" text-anchor="end">0.70</text>
+<text x="81" y="282.2" font-size="12" fill="#2b2724" text-anchor="end">0.72</text>
+<text x="81" y="247.5" font-size="12" fill="#2b2724" text-anchor="end">0.74</text>
+<text x="81" y="212.9" font-size="12" fill="#2b2724" text-anchor="end">0.76</text>
+<text x="81" y="178.2" font-size="12" fill="#2b2724" text-anchor="end">0.78</text>
+<text x="81" y="143.5" font-size="12" fill="#2b2724" text-anchor="end">0.80</text>
+<text x="81" y="108.9" font-size="12" fill="#2b2724" text-anchor="end">0.82</text>
+<text x="340" y="368.6" font-size="13" fill="#2b2724" text-anchor="middle">⁸⁷Rb / ⁸⁶Sr</text>
+<text x="90" y="60.5" font-size="13" fill="#2b2724">⁸⁷Sr / ⁸⁶Sr</text>
+<text x="577.5" y="304.9" font-size="13" fill="#8a837c" text-anchor="end">at formation</text>
+<text x="110" y="100.6" font-size="13" fill="#8C3B2E">today: slope = e^(λt) − 1 = 0.0669</text>
+<text x="110" y="120.6" font-size="13" fill="#8C3B2E">intercept = initial ratio</text>
+<text x="94" y="30.6" font-size="13" fill="#2b2724">Four minerals of one rock, t = 4.56 billion years (invented example)</text>
+</svg>

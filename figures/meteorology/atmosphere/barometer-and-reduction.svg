@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 770 360" width="770" height="360" font-family="sans-serif">
+<path d="M240 110 L240 230" fill="none" stroke="#8C3B2E" stroke-width="1.5"/>
+<path d="M240 230 L240 110" fill="none" stroke="#8C3B2E" stroke-width="1.5"/>
+<path d="M180 110 L250 110" fill="none" stroke="#8a837c" stroke-width="1.5" stroke-dasharray="3,3"/>
+<path d="M97 175 L97 225" fill="none" stroke="#2F5D7C" stroke-width="1.5"/>
+<path d="M203 175 L203 225" fill="none" stroke="#2F5D7C" stroke-width="1.5"/>
+<path d="M390 290 L700 290" fill="none" stroke="#2b2724" stroke-width="2"/>
+<path d="M400 290 L470 200 L520 120 L560 170 L600 290" fill="none" stroke="#2b2724" stroke-width="2"/>
+<rect x="80" y="230" width="140" height="60" fill="#e9e5df" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="120" y="40" width="60" height="230" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="120" y="110" width="60" height="160" fill="#e9e5df" stroke="none" stroke-width="1.5"/>
+<rect x="120" y="40" width="60" height="230" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M240 230 L243.5 221.7 L236.5 221.7 Z" fill="#8C3B2E"/>
+<path d="M240 110 L236.5 118.3 L243.5 118.3 Z" fill="#8C3B2E"/>
+<path d="M97 225 L100.5 216.7 L93.5 216.7 Z" fill="#2F5D7C"/>
+<path d="M203 225 L206.5 216.7 L199.5 216.7 Z" fill="#2F5D7C"/>
+<circle cx="520" cy="120" r="6" fill="#2b2724" stroke="#2b2724" stroke-width="1.5"/>
+<rect x="505" y="128" width="30" height="160" fill="#d5e1ea" stroke="#2F5D7C" stroke-width="1.5" stroke-dasharray="5,3"/>
+<text x="150" y="79.2" font-size="12" fill="#2b2724" text-anchor="middle">vacuum</text>
+<text x="150" y="194.9" font-size="14" fill="#2b2724" text-anchor="middle" font-weight="bold">Hg</text>
+<text x="250" y="184.6" font-size="13" fill="#8C3B2E">h ≈ 760 mm</text>
+<text x="60" y="164.6" font-size="13" fill="#2F5D7C">air pressure p</text>
+<text x="150" y="324.9" font-size="14" fill="#2b2724" text-anchor="middle">mercury barometer: p = ρ g h</text>
+<text x="700" y="280.2" font-size="12" fill="#2b2724" text-anchor="end">sea level</text>
+<text x="530" y="104.5" font-size="13" fill="#2b2724">station, z = 500 m</text>
+<text x="530" y="84.5" font-size="13" fill="#2b2724">measured p_st = 955.0 hPa</text>
+<text x="612" y="204.2" font-size="12" fill="#2F5D7C">imagined air column,</text>
+<text x="612" y="221.2" font-size="12" fill="#2F5D7C">mean T from station T</text>
+<text x="612" y="238.2" font-size="12" fill="#2F5D7C">and 6.5 K/km lapse rate</text>
+<text x="520" y="324.9" font-size="14" fill="#2b2724" text-anchor="middle">p_sl = p_st exp(g z / R_d T_mean) ≈ 1013 hPa</text>
+</svg>
