@@ -128,4 +128,4 @@ The same fuel flow gives $88\,\%$ more thrust. With $\eta_\text{b} = 0.85$ the b
 
 ## Connections
 
-The open [propeller](../flight-mechanics/propellers.md) carries the same idea further, with a very large air flow and a small speed increase. The work exchanged in each fan, compressor and turbine stage follows from the *Euler turbomachine equation*. The overall efficiency enters directly the [Breguet range equation](../flight-mechanics/breguet-range-equation.md). [Rocket engines](rocket-engines.md) carry their own oxidiser and have no ram drag.
+The open [propeller](../flight-mechanics/propellers.md) carries the same idea further, with a very large air flow and a small speed increase. The work exchanged in each fan, compressor and turbine stage follows from the [Euler turbomachine equation](../../energy-engineering/fluid-machinery/euler-turbomachine-equation.md). The overall efficiency enters directly the [Breguet range equation](../flight-mechanics/breguet-range-equation.md). [Rocket engines](rocket-engines.md) carry their own oxidiser and have no ram drag.

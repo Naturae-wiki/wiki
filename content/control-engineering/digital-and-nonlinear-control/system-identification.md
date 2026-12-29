@@ -61,7 +61,7 @@ $$
 
 with the unique solution $\hat\theta = (\Psi^\top\Psi)^{-1}\Psi^\top Y$ if the columns of $\Psi$ are linearly independent. It is the same calculation as in [least-squares fitting](../../experimental-methods/statistics-for-physics/least-squares-fitting.md). For order $n$ each row holds $n$ past outputs and $n$ past inputs.
 
-To return to physical parameters, compare with the exactly sampled first-order plant of *digital control*, where $a = e^{-T/\tau}$ and $b = K(1-a)$. Hence
+To return to physical parameters, compare with the exactly sampled first-order plant of [digital control](digital-control.md), where $a = e^{-T/\tau}$ and $b = K(1-a)$. Hence
 
 $$
 \tau = -\frac{T}{\ln a}, \qquad K = \frac{b}{1-a} .

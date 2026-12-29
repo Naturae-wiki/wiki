@@ -121,4 +121,4 @@ and both voltages can be found. Suppose $u = 0$ and at $t = 0$ we record $y = 1\
 
 The rank tests given here hold for linear, time-invariant models. For a nonlinear system, applying them to its linearisation gives local information, and failure there does not prove that the nonlinear system is uncontrollable.
 
-Controllability is the condition for *pole placement* to move every eigenvalue at will, and observability is the same condition for an observer. The *linear-quadratic regulator* balances the size of the input against the error, and the [Kalman filter](kalman-filter.md) faces the question of which states the measurements reveal when noise is present.
+Controllability is the condition for *pole placement* to move every eigenvalue at will, and observability is the same condition for an observer. The [linear-quadratic regulator](linear-quadratic-regulator.md) balances the size of the input against the error, and the [Kalman filter](kalman-filter.md) faces the question of which states the measurements reveal when noise is present.

@@ -2,7 +2,7 @@
 id: electrical-engineering/power-systems/grid-frequency-control
 title: "Grid frequency control"
 summary: "How the balance of generation and load sets the frequency, the inertia of rotating machines, and primary and secondary control."
-prerequisites: [control-engineering/classical-control/feedback-control-systems]
+prerequisites: [control-engineering/classical-control/feedback-control-systems, electrical-engineering/electrical-machines/synchronous-machines]
 tags: [power-systems, frequency-control, inertia, droop]
 aliases: ["regolazione della frequenza di rete", "regolazione primaria e secondaria", "regolazione frequenza-potenza"]
 references:
@@ -20,7 +20,7 @@ Switch on a kettle and some generator must deliver more power at once. No turbin
 
 ## Inertia: how fast the frequency moves
 
-A *synchronous machine* turns at a speed proportional to the grid frequency $f$. Treat the whole grid as one rotor, ignoring the small swings of machines against each other. Its [kinetic energy](../../mechanics/rigid-body/rotational-kinetic-energy.md) $W$, in $\mathrm J$, is proportional to the square of the speed:
+A [synchronous machine](../electrical-machines/synchronous-machines.md) turns at a speed proportional to the grid frequency $f$. Treat the whole grid as one rotor, ignoring the small swings of machines against each other. Its [kinetic energy](../../mechanics/rigid-body/rotational-kinetic-energy.md) $W$, in $\mathrm J$, is proportional to the square of the speed:
 
 $$
 W = W_0\left(\frac{f}{f_0}\right)^2 ,
@@ -60,7 +60,7 @@ $$
 \Delta f_\infty = -\frac{\Delta P}{K + D} .
 $$
 
-A deviation remains. It has to, because without a deviation a proportional governor would add no power. This is the usual *steady-state error* of proportional control. It has a useful side: all units see the same $\Delta f$, so units with equal droop share the extra power in proportion to their ratings, with no communication between them.
+A deviation remains. It has to, because without a deviation a proportional governor would add no power. This is the usual [steady-state error](../../control-engineering/classical-control/steady-state-error.md) of proportional control. It has a useful side: all units see the same $\Delta f$, so units with equal droop share the extra power in proportion to their ratings, with no communication between them.
 
 ## The lowest point
 
@@ -113,4 +113,4 @@ Now suppose the grid is two areas, A with $\beta_A = 2.2$ and B with $\beta_B = 
 - **Reserve limits.** The formula fails if the units reach full power. Their spare capacity must exceed the loss.
 - **One frequency.** For the first seconds, distant regions can differ slightly, and [faults](faults-and-protection.md) can make machines swing or lose step. The single-rotor model does not describe this.
 
-[Wind turbines](../../energy-engineering/renewable-energy-and-storage/wind-turbines.md) and solar plants connected through *inverters* do not add inertia automatically, because the converter separates them from the grid frequency. Their controls can be made to respond to frequency, and batteries can do so quickly. The voltage of the grid is a separate problem, tied mainly to reactive power on *transmission lines*.
+[Wind turbines](../../energy-engineering/renewable-energy-and-storage/wind-turbines.md) and solar plants connected through [inverters](../power-electronics/inverters-and-pulse-width-modulation.md) do not add inertia automatically, because the converter separates them from the grid frequency. Their controls can be made to respond to frequency, and batteries can do so quickly. The voltage of the grid is a separate problem, tied mainly to reactive power on *transmission lines*.

@@ -2,7 +2,7 @@
 id: electrical-engineering/power-electronics/isolated-dc-dc-converters
 title: "Isolated DC-DC converters"
 summary: "Flyback, forward and bridge converters, in which a high-frequency transformer isolates the load and sets the voltage ratio."
-prerequisites: [electrical-engineering/electrical-machines/power-transformers]
+prerequisites: [electrical-engineering/electrical-machines/power-transformers, electrical-engineering/power-electronics/boost-and-buck-boost-converters]
 tags: [flyback-converter, forward-converter, galvanic-isolation, power-electronics]
 aliases: ["convertitori DC-DC isolati", "convertitore flyback", "convertitore forward"]
 status: ai-draft
@@ -22,7 +22,7 @@ There are two ways to use the magnetic core. In a **flyback converter** it store
 
 ## The flyback converter
 
-Start from the *buck-boost converter* and split its inductor into two windings on one core, with $N_1$ and $N_2$ turns. Let $V_\text{in}$ be the input voltage, $V_o$ the output voltage (both in $\mathrm{V}$), $D$ the duty cycle of the switch S, $f$ the switching frequency in $\mathrm{Hz}$ and $T = 1/f$ the period. Take ideal parts, a small output ripple and continuous conduction, which here means that the core flux never falls to zero.
+Start from the [buck-boost converter](boost-and-buck-boost-converters.md) and split its inductor into two windings on one core, with $N_1$ and $N_2$ turns. Let $V_\text{in}$ be the input voltage, $V_o$ the output voltage (both in $\mathrm{V}$), $D$ the duty cycle of the switch S, $f$ the switching frequency in $\mathrm{Hz}$ and $T = 1/f$ the period. Take ideal parts, a small output ripple and continuous conduction, which here means that the core flux never falls to zero.
 
 - **S closed, for a time $DT$.** The primary has $V_\text{in}$ across it and its current rises. The winding directions, marked by dots, make the diode reverse biased, so the secondary carries no current. The energy stays in the core.
 - **S open, for a time $(1-D)T$.** The primary current is interrupted. The flux cannot jump, so the ampere-turns pass to the secondary: its current starts at $N_1/N_2$ times the last primary current. The diode conducts, and the secondary voltage is fixed at $V_o$.
@@ -112,4 +112,4 @@ The rectified mains gives $V_\text{in} = 325\unit{V}$. The output is $V_o = 12\u
 - **Breaking the isolation with the feedback wire.** The controller often sits on the input side and must know the output voltage. The signal crosses the barrier through an optocoupler, a small transformer or an auxiliary winding.
 - **Equating isolation with safety.** Isolation protects only if the insulation and the distances between the two sides are adequate. The subject continues in [electrical safety and earthing](../power-systems/electrical-safety-and-earthing.md).
 
-The flyback uses few parts and suits low powers, but its pulsed currents have high peaks. At higher power the forward and bridge circuits share the work better between the parts. In continuous conduction the flyback keeps the right half-plane zero of the buck-boost converter, so its [feedback loop](../../control-engineering/classical-control/feedback-control-systems.md) must be slow. The bridge used here is the same as in an *inverter*, and the input voltage usually comes from a [rectifier with a smoothing capacitor](../analog-electronics/rectifiers-and-smoothing.md).
+The flyback uses few parts and suits low powers, but its pulsed currents have high peaks. At higher power the forward and bridge circuits share the work better between the parts. In continuous conduction the flyback keeps the right half-plane zero of the buck-boost converter, so its [feedback loop](../../control-engineering/classical-control/feedback-control-systems.md) must be slow. The bridge used here is the same as in an [inverter](inverters-and-pulse-width-modulation.md), and the input voltage usually comes from a [rectifier with a smoothing capacitor](../analog-electronics/rectifiers-and-smoothing.md).

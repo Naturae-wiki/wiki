@@ -2,7 +2,7 @@
 id: control-engineering/state-space-control/model-predictive-control
 title: "Model predictive control"
 summary: "Solving a constrained optimisation over a moving horizon at every step and applying only the first move."
-prerequisites: []
+prerequisites: [control-engineering/state-space-control/linear-quadratic-regulator, control-engineering/digital-and-nonlinear-control/digital-control]
 tags: [control, mpc, optimal-control, constraints, quadratic-programming]
 aliases: ["controllo predittivo", "controllo predittivo basato su modello", "controllo a orizzonte recessivo"]
 references:
@@ -17,11 +17,11 @@ reviews: []
 ---
 A driver approaching a bend looks ahead, thinks of a plan (brake now, turn, then accelerate) and begins to carry it out. A moment later the view has changed a little, and the driver plans again. The old plan is never followed to the end. The driver also knows the limits: the brakes have a maximum force, and the road has edges. **Model predictive control** (MPC) works in the same way. At every sampling instant it uses a model to predict the future, finds the best sequence of control moves that respects the limits, applies the first move, and starts again.
 
-Its main strength is the word *limits*. The *linear-quadratic regulator* gives the best linear feedback for a quadratic cost, but it does not know that a motor has a maximum force.
+Its main strength is the word *limits*. The [linear-quadratic regulator](linear-quadratic-regulator.md) gives the best linear feedback for a quadratic cost, but it does not know that a motor has a maximum force.
 
 ## The problem solved at every step
 
-The model is a linear state equation sampled with period $T$, as in *digital control*:
+The model is a linear state equation sampled with period $T$, as in [digital control](../digital-and-nonlinear-control/digital-control.md):
 
 $$
 x_{k+1} = Ax_k + Bu_k .

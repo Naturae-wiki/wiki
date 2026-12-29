@@ -115,4 +115,4 @@ For $d = 0.35\unit{mm}$, $\rho = 4.7\times10^{-7}\unit{\Omega\,m}$, $f = 50\unit
 
 ## Connections
 
-[Power transformers](power-transformers.md) are closed magnetic circuits with two windings, in which reluctance fixes the magnetising current and iron losses set the no-load power. *Synchronous machines* and *induction motors* have an air gap that takes much of the magnetomotive force. Gapped inductors store energy in converters such as the [buck converter](../power-electronics/buck-converter.md).
+[Power transformers](power-transformers.md) are closed magnetic circuits with two windings, in which reluctance fixes the magnetising current and iron losses set the no-load power. [Synchronous machines](synchronous-machines.md) and *induction motors* have an air gap that takes much of the magnetomotive force. Gapped inductors store energy in converters such as the [buck converter](../power-electronics/buck-converter.md).

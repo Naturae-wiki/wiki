@@ -2,7 +2,7 @@
 id: electrical-engineering/electrical-machines/brushless-and-stepper-motors
 title: "Brushless and stepper motors"
 summary: "Permanent-magnet motors commutated by electronics, field-oriented control in outline, and stepper motors that move by fixed angles."
-prerequisites: [electrical-engineering/electrical-machines/dc-motors]
+prerequisites: [electrical-engineering/electrical-machines/dc-motors, electrical-engineering/electrical-machines/synchronous-machines, electrical-engineering/power-electronics/inverters-and-pulse-width-modulation]
 tags: [electrical-machines, brushless-motor, stepper-motor, field-oriented-control, commutation]
 aliases: ["motore brushless", "motore a magneti permanenti", "motore passo-passo"]
 status: ai-draft
@@ -22,7 +22,7 @@ A **stepper motor** uses similar parts with the opposite logic. The controller d
 
 ## Six-step commutation
 
-The brushless motor is a *synchronous machine* with permanent magnets, fed by a three-phase *inverter*. Let the rotor have $p$ pole pairs. If the shaft turns by $\theta$, the magnetic conditions seen by a coil repeat $p$ times per turn, so we use the **electrical angle** $\theta_e = p\,\theta$ and the electrical angular frequency $\omega_e = p\,\omega$, with $\omega$ the shaft speed in $\mathrm{rad/s}$.
+The brushless motor is a [synchronous machine](synchronous-machines.md) with permanent magnets, fed by a three-phase [inverter](../power-electronics/inverters-and-pulse-width-modulation.md). Let the rotor have $p$ pole pairs. If the shaft turns by $\theta$, the magnetic conditions seen by a coil repeat $p$ times per turn, so we use the **electrical angle** $\theta_e = p\,\theta$ and the electrical angular frequency $\omega_e = p\,\omega$, with $\omega$ the shaft speed in $\mathrm{rad/s}$.
 
 Some motors are wound so that the back electromotive force of each phase is roughly a trapezoid, with a flat top about $120^\circ$ wide. The controller then lets current $I$ enter one phase whose voltage is at its positive top and leave by another at its negative top, while the third is off. Every $60^\circ$ electrical it changes one of the two phases. Three Hall sensors in the stator are enough to find the right sector.
 

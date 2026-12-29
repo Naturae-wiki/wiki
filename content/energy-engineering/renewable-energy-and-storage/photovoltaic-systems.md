@@ -98,7 +98,7 @@ $$
 - **Perturb and observe** changes the voltage by a small step. If the power rose, it continues in the same direction; otherwise it turns back. It is simple, but it keeps oscillating around the maximum.
 - **Incremental conductance** measures $\Delta I/\Delta V$ and compares it with $-I/V$. To the left of the maximum the first is larger, so the voltage must rise; to the right it must fall.
 
-This **maximum power point tracking** is usually built into the *inverter* that feeds the grid.
+This **maximum power point tracking** is usually built into the [inverter](../../electrical-engineering/power-electronics/inverters-and-pulse-width-modulation.md) that feeds the grid.
 
 ## Strings, shade and common mistakes
 

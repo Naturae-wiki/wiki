@@ -128,4 +128,4 @@ $$
 \begin{pmatrix} A & BB^\mathsf{T}/\gamma^2 \\ -C^\mathsf{T}C & -A^\mathsf{T} \end{pmatrix}
 $$
 
-has no eigenvalues on the imaginary axis, a test that needs no frequency grid. Design methods called $H_\infty$ search for the controller that minimises such a peak. In simpler cases *lead and lag compensators* are enough to shape $L$ until $|S|$ and $|T|$ lie within their bounds.
+has no eigenvalues on the imaginary axis, a test that needs no frequency grid. Design methods called $H_\infty$ search for the controller that minimises such a peak. In simpler cases [lead and lag compensators](../classical-control/lead-and-lag-compensators.md) are enough to shape $L$ until $|S|$ and $|T|$ lie within their bounds.

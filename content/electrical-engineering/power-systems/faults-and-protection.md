@@ -2,7 +2,7 @@
 id: electrical-engineering/power-systems/faults-and-protection
 title: "Faults and protection"
 summary: "Short-circuit currents, symmetrical components for unbalanced faults, and the relays, breakers and fuses that isolate a fault."
-prerequisites: [electrical-engineering/power-systems/power-flow-analysis]
+prerequisites: [electrical-engineering/power-systems/power-flow-analysis, electrical-engineering/electrical-machines/synchronous-machines]
 tags: [power-systems, short-circuit, symmetrical-components, protection-relay, circuit-breaker]
 aliases: ["guasti e protezioni", "corrente di cortocircuito", "componenti simmetriche"]
 status: ai-draft
@@ -30,7 +30,7 @@ $$
 
 In [per-unit](power-flow-analysis.md) values $E \approx 1$, so the current is about $1/|Z_1|$ times the base current. The **fault level** $\sqrt3\,V_LI_f$, with $V_L$ the rated line voltage, equals $S_b/|Z_1|$ for a base power $S_b$. It is a measure of how strong the grid is at that point.
 
-Near a *synchronous generator* the current changes with time. Just after the fault, currents induced in the rotor oppose the change of flux, and the machine acts as a small **subtransient reactance**. With a typical order of magnitude of $0.2\unit{p.u.}$ an unloaded machine starts at about 5 times its rated current. The induced currents then die out, and the synchronous reactance takes over. For a machine with $X_s = 1.2\unit{p.u.}$ the final value is only $0.83$ times the rated current, if the excitation stays as it was at no load.
+Near a [synchronous generator](../electrical-machines/synchronous-machines.md) the current changes with time. Just after the fault, currents induced in the rotor oppose the change of flux, and the machine acts as a small **subtransient reactance**. With a typical order of magnitude of $0.2\unit{p.u.}$ an unloaded machine starts at about 5 times its rated current. The induced currents then die out, and the synchronous reactance takes over. For a machine with $X_s = 1.2\unit{p.u.}$ the final value is only $0.83$ times the rated current, if the excitation stays as it was at no load.
 
 There is also an offset. The current in an inductive circuit cannot jump, so a decaying direct component is added to the alternating one. If the fault starts at the worst moment, the first peak approaches
 

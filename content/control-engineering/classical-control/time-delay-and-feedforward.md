@@ -128,4 +128,4 @@ The inner loop must be clearly faster than the outer one, and it helps against d
 - **Saying that the predictor removes the delay.** It removes it from the characteristic equation. The output still starts $L$ late.
 - **Treating feedforward as a replacement for feedback.** It cannot see unmeasured disturbances or its own errors.
 
-Delay from sampling is treated in *digital control*. The numbers $K$, $\tau$ and $L$ come from a step test, described in [system identification](../digital-and-nonlinear-control/system-identification.md). [Model predictive control](../state-space-control/model-predictive-control.md) extends the same idea of prediction to several variables and to limits on them.
+Delay from sampling is treated in [digital control](../digital-and-nonlinear-control/digital-control.md). The numbers $K$, $\tau$ and $L$ come from a step test, described in [system identification](../digital-and-nonlinear-control/system-identification.md). [Model predictive control](../state-space-control/model-predictive-control.md) extends the same idea of prediction to several variables and to limits on them.

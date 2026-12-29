@@ -2,7 +2,7 @@
 id: energy-engineering/fluid-machinery/hydraulic-turbines
 title: "Hydraulic turbines"
 summary: "Pelton, Francis and Kaplan turbines, specific speed, and the power of a hydroelectric plant."
-prerequisites: []
+prerequisites: [energy-engineering/fluid-machinery/euler-turbomachine-equation, energy-engineering/fluid-machinery/pumps-and-cavitation]
 tags: [hydropower, turbines, specific-speed, pelton]
 aliases: ["turbine idrauliche", "turbine Pelton, Francis e Kaplan", "numero di giri caratteristico"]
 status: ai-draft
@@ -26,7 +26,7 @@ $$
 P = \eta\,\rho gQH ,
 $$
 
-where $\eta$ is the **turbine efficiency**. This is the pump formula turned round: in a *pump* the shaft power is divided by the efficiency, here it is multiplied. Large turbines exceed $90\%$ near their best point.
+where $\eta$ is the **turbine efficiency**. This is the pump formula turned round: in a [pump](pumps-and-cavitation.md) the shaft power is divided by the efficiency, here it is multiplied. Large turbines exceed $90\%$ near their best point.
 
 Two families do the job:
 
@@ -40,7 +40,7 @@ A jet of speed $c_1$ hits a row of double buckets moving at speed $u$ in the sam
 1. **Jet speed.** From Bernoulli's equation, $c_1 = C_v\sqrt{2gH}$, where the coefficient $C_v \approx 0.98$ accounts for nozzle losses.
 2. **Relative speed.** Seen from the bucket, the water arrives at $w_1 = c_1 - u$. The pressure is atmospheric everywhere, so the water leaves at almost the same relative speed, $w_2 = k w_1$, with $k$ slightly below one because of friction.
 3. **Exit swirl.** Let the relative velocity at the exit make the angle $\beta_2$ with the backward direction. The component of the absolute velocity along $\vec u$ is $c_{u2} = u - k(c_1 - u)\cos\beta_2$.
-4. **Work.** The *Euler turbomachine equation* with $u_1 = u_2 = u$ gives the work extracted per kilogram, here counted as positive:
+4. **Work.** The [Euler turbomachine equation](euler-turbomachine-equation.md) with $u_1 = u_2 = u$ gives the work extracted per kilogram, here counted as positive:
    $$
    w_t = u\,(c_1 - c_{u2}) = u\,(c_1 - u)(1 + k\cos\beta_2) .
    $$
@@ -107,4 +107,4 @@ with $p_0$ the atmospheric pressure and $p_v$ the vapour pressure. With cold wat
 - **Specific speed is not a speed.** It is a shape number. A Pelton wheel can turn faster than a Kaplan runner, as in the example.
 - **One efficiency for every flow.** At part flow a Francis turbine loses efficiency because the water leaves with swirl. Pelton wheels and Kaplan turbines, which adjust nozzle opening and blade angle, keep a flatter curve.
 
-The generator is usually a *synchronous machine*, so $n$ can take only certain values fixed by the grid frequency and the number of poles. Turbines that can also run as pumps are the core of pumped storage, one form of [energy storage](../renewable-energy-and-storage/energy-storage.md).
+The generator is usually a [synchronous machine](../../electrical-engineering/electrical-machines/synchronous-machines.md), so $n$ can take only certain values fixed by the grid frequency and the number of poles. Turbines that can also run as pumps are the core of pumped storage, one form of [energy storage](../renewable-energy-and-storage/energy-storage.md).

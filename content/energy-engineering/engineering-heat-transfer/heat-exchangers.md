@@ -2,7 +2,7 @@
 id: energy-engineering/engineering-heat-transfer/heat-exchangers
 title: "Heat exchangers"
 summary: "Parallel and counter flow, the log mean temperature difference, and the effectiveness-NTU method."
-prerequisites: [energy-engineering/engineering-heat-transfer/thermal-resistance-networks]
+prerequisites: [energy-engineering/engineering-heat-transfer/thermal-resistance-networks, energy-engineering/engineering-heat-transfer/forced-convection-correlations]
 tags: [heat-exchanger, lmtd, ntu, counter-flow]
 aliases: ["scambiatori di calore", "differenza di temperatura media logaritmica", "metodo efficienza-NTU"]
 status: ai-draft
@@ -28,7 +28,7 @@ $$
 
 The stream with the smaller capacity rate has the larger temperature change.
 
-Across a small piece of wall $\dd A$ the heat rate is $\dd q = U\,\Delta T\,\dd A$, where $\Delta T$ is the local difference between the streams and $U$, in $\mathrm{W/(m^2\,K)}$, is the overall coefficient. It collects the two fluid films and the wall as [thermal resistances in series](thermal-resistance-networks.md), and the film coefficients come from *forced convection correlations*.
+Across a small piece of wall $\dd A$ the heat rate is $\dd q = U\,\Delta T\,\dd A$, where $\Delta T$ is the local difference between the streams and $U$, in $\mathrm{W/(m^2\,K)}$, is the overall coefficient. It collects the two fluid films and the wall as [thermal resistances in series](thermal-resistance-networks.md), and the film coefficients come from [forced convection correlations](forced-convection-correlations.md).
 
 The streams can be arranged in two basic ways. In **parallel flow** both enter at the same end and move together. In **counter flow** they enter at opposite ends and move against each other.
 

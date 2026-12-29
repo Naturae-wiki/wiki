@@ -58,7 +58,7 @@ A **Pitot tube** faces the stream and brings a little fluid to rest. The stagnat
 
 ## Meters without a constriction
 
-- **Turbine meter.** The stream turns a light bladed rotor. The *velocity triangle* for blades that hardly deflect the flow gives a blade speed proportional to the fluid speed. A pickup counts pulses, and $Q = f/K$, where $f$ is the pulse frequency in $\mathrm{Hz}$ and the calibration factor $K$ is in pulses per $\mathrm{m^3}$. Bearing friction spoils the proportionality at low flow.
+- **Turbine meter.** The stream turns a light bladed rotor. The [velocity triangle](euler-turbomachine-equation.md) for blades that hardly deflect the flow gives a blade speed proportional to the fluid speed. A pickup counts pulses, and $Q = f/K$, where $f$ is the pulse frequency in $\mathrm{Hz}$ and the calibration factor $K$ is in pulses per $\mathrm{m^3}$. Bearing friction spoils the proportionality at low flow.
 - **Electromagnetic meter.** Coils create a magnetic field $B$ (in $\mathrm{T}$) across an insulating pipe. The [Lorentz force](../../electromagnetism/magnetostatics/lorentz-force.md) separates the charges carried by the liquid until electrodes at the ends of a diameter show a voltage $U = BDV$, with $V$ the mean speed. The formula is exact for a uniform field and an axisymmetric profile. The liquid must conduct, so tap water works, but oil and gases do not.
 - **Transit-time ultrasonic meter.** Two transducers send pulses along a path of length $L$ at an angle $\theta$ to the axis. With $c$ the speed of sound and $V$ the mean speed along the path, the pulse going downstream takes $t_1 = L/(c + V\cos\theta)$ and the one going upstream takes $t_2 = L/(c - V\cos\theta)$. Then
   $$
@@ -100,6 +100,6 @@ Assume $u_C = 0.5\%$, $u_d = 0.05\%$, $u_D = 0.4\%$, $u_{\Delta p} = 0.5\%$ and 
 - **Ignoring the pipe upstream.** An elbow or valve distorts the profile and adds swirl, for which the tabulated $C$ is not valid. Meters need straight pipe before them, and an orifice plate needs more than a Venturi tube.
 - **Wear.** If the sharp edge of an orifice becomes rounded, the stream contracts less, $C$ rises, and the meter reads too low.
 
-For gases the density falls as the pressure falls, and a further expansion factor is needed unless $\Delta p$ is a small part of the absolute pressure. In liquids the throat pressure must stay above the vapour pressure, or *cavitation* begins. The formula gives a volume flow. To obtain mass, the density must be known, or a meter that senses mass flow must be used.
+For gases the density falls as the pressure falls, and a further expansion factor is needed unless $\Delta p$ is a small part of the absolute pressure. In liquids the throat pressure must stay above the vapour pressure, or [cavitation](pumps-and-cavitation.md) begins. The formula gives a volume flow. To obtain mass, the density must be known, or a meter that senses mass flow must be used.
 
 Flow meters supply the horizontal axis of every measured pump curve and of the efficiency tests of [hydraulic turbines](hydraulic-turbines.md).

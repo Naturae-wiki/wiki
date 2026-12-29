@@ -117,4 +117,4 @@ The cubic conditions give $0 < 20K_v - 7.125 < 10.5 \times 8.75 = 91.875$, so $0
 
 The test needs a polynomial with real coefficients. A pure delay adds a factor $e^{-s\tau}$, which must first be approximated by a ratio of polynomials, or handled by the [Nyquist criterion](nyquist-stability-criterion.md). The criterion also gives a yes or no, not a quality: at $K_v = 4\unit{s^{-1}}$ the servo is stable, but the figure shows a strongly oscillating [transient response](transient-response.md).
 
-The *root locus* shows how the poles travel to the limit found here, and *gain and phase margins* measure the distance from it. The same servo returns in *steady-state error*, where accuracy asks for a high gain and this criterion sets the ceiling.
+The [root locus](root-locus.md) shows how the poles travel to the limit found here, and *gain and phase margins* measure the distance from it. The same servo returns in [steady-state error](steady-state-error.md), where accuracy asks for a high gain and this criterion sets the ceiling.
