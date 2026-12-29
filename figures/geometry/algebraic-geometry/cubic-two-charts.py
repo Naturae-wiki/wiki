@@ -1,0 +1,30 @@
+import sys
+from pathlib import Path
+sys.path.insert(0, str(next(p for p in Path(__file__).resolve().parents if p.name == "figures")))
+from naturae import plt, np, INK, RED, BLUE, GREEN, OCHRE, arrow, bare, save
+
+fig, (l, r) = plt.subplots(1, 2, figsize=(7.6, 3.9))
+x = np.linspace(-2.3, 2.3, 101)
+l.plot(x, x**3, color=RED)
+l.axvline(2, color=BLUE, lw=1.5)
+l.plot(2, 8, "o", color=INK)
+l.text(1.85, 8.4, "$(2,8)$", ha="right", va="center")
+l.text(1.9, -7, "$x=2$", color=BLUE, ha="right")
+l.text(-1.7, -8, "$y=x^3$", color=RED, ha="left")
+l.axhline(0, color=INK, lw=0.6)
+l.axvline(0, color=INK, lw=0.6)
+l.set(xlim=(-3, 3), ylim=(-12, 12), xlabel="$x$   (chart $z=1$)", ylabel="$y$")
+
+t = np.linspace(-0.68, 0.68, 121)
+r.plot(t**2, t**3, color=RED)
+z = np.array([-0.14, 0.27])
+r.plot(2 * z, z, color=BLUE, lw=1.5)
+r.axhline(0, color=INK, lw=1.2, ls="--")
+r.plot([0.25, 0], [0.125, 0], "o", color=INK)
+r.text(0.27, 0.095, "$(1/4,\\,1/8)$", ha="left", va="center")
+r.text(0.36, -0.29, "$z^2=x^3$", color=RED, ha="right")
+r.text(0.5, 0.185, "$x=2z$", color=BLUE, ha="left", va="center")
+r.text(-0.27, 0.02, "$z=0$", ha="left", va="bottom")
+r.set(xlim=(-0.3, 0.55), ylim=(-0.33, 0.33), xlabel="$x$   (chart $y=1$)", ylabel="$z$")
+fig.tight_layout(w_pad=2)
+save(fig)
