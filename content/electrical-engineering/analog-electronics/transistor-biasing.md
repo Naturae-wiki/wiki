@@ -122,4 +122,4 @@ and $Q$ is the intersection of line and parabola with $V_{GS} > V_\text{t}$. Tak
 
 The constant $V_{BE}$ and the flat output curves are approximations: $V_{BE}$ varies by about $18\unit{mV}$ when the current doubles at room temperature, and real curves slope slightly upwards.
 
-The value of $I_C$ at $Q$ fixes the transconductance and the resistances of the *small-signal models*, and through them the gain of *single-stage amplifiers*. Integrated circuits, where large resistors are costly, usually bias transistors with the current mirrors of *differential amplifiers*.
+The value of $I_C$ at $Q$ fixes the transconductance and the resistances of the *small-signal models*, and through them the gain of *single-stage amplifiers*. Integrated circuits, where large resistors are costly, usually bias transistors with the current mirrors of [differential amplifiers](differential-amplifiers.md).

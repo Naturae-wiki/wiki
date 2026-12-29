@@ -2,7 +2,7 @@
 id: energy-engineering/fluid-machinery/pressure-losses-in-pipes
 title: "Pressure losses in pipes"
 summary: "The Darcy-Weisbach equation, friction factor and Moody chart, fittings, and pipes in series and parallel."
-prerequisites: [fluid-dynamics/viscous-fluids/poiseuille-and-couette-flow, fluid-dynamics/ideal-fluids/bernoullis-principle]
+prerequisites: [fluid-dynamics/viscous-fluids/poiseuille-and-couette-flow, fluid-dynamics/ideal-fluids/bernoullis-principle, fluid-dynamics/viscous-fluids/reynolds-number]
 tags: [pipe-flow, friction-factor, moody-chart, head-loss]
 aliases: ["perdite di carico", "perdite di carico distribuite e concentrate", "equazione di Darcy-Weisbach"]
 status: ai-draft
@@ -52,7 +52,7 @@ where $z$ is the height and $\alpha$ corrects for the velocity profile: $\alpha 
 
 ## The friction factor and the Moody chart
 
-So far $f$ is only a definition. By dimensional analysis it can depend on two numbers: the *Reynolds number* $\mathrm{Re} = \rho VD/\mu$, with $\mu$ the viscosity in $\mathrm{Pa\,s}$, and the **relative roughness** $\varepsilon/D$, where the length $\varepsilon$ describes the bumps on the wall.
+So far $f$ is only a definition. By dimensional analysis it can depend on two numbers: the [Reynolds number](../../fluid-dynamics/viscous-fluids/reynolds-number.md) $\mathrm{Re} = \rho VD/\mu$, with $\mu$ the viscosity in $\mathrm{Pa\,s}$, and the **relative roughness** $\varepsilon/D$, where the length $\varepsilon$ describes the bumps on the wall.
 
 **Laminar flow** (below $\mathrm{Re} \approx 2300$) can be solved exactly. The [Poiseuille law](../../fluid-dynamics/viscous-fluids/poiseuille-and-couette-flow.md) is $Q = \pi D^4\Delta p/(128\mu L)$. Put $Q = \pi D^2V/4$ and solve for the pressure:
 
@@ -122,4 +122,4 @@ Now replace the pipe with one of $80\unit{mm}$ at the same flow rate. The factor
 
 The equation assumes a fully developed flow of constant density in a full pipe. The entrance region has a larger loss per metre, and a gas whose density changes appreciably needs a compressible treatment. The Colebrook equation is a fit, and the roughness of a real, ageing pipe is poorly known, so three digits in $f$ express arithmetic rather than accuracy. For ducts that are not circular, $D$ is replaced by the hydraulic diameter $4A/P$, with $P$ the wetted perimeter; this works well for many turbulent flows and less well for laminar ones.
 
-The curve of head loss against flow rate is the friction part of the system curve used to choose *pumps*. Obstructions such as an orifice plate cause a pressure difference on purpose, for *flow measurement*. The same turbulent mixing that raises the friction also improves heat transfer at the wall, as the *forced convection correlations* show.
+The curve of head loss against flow rate is the friction part of the system curve used to choose *pumps*. Obstructions such as an orifice plate cause a pressure difference on purpose, for [flow measurement](flow-measurement.md). The same turbulent mixing that raises the friction also improves heat transfer at the wall, as the *forced convection correlations* show.

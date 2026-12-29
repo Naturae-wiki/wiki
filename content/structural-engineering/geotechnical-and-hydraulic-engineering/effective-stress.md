@@ -110,4 +110,4 @@ Mistakes to avoid:
 
 The principle in this form is for saturated soils. When the pores also contain air, the air and water pressures differ, and a single stress $\sigma - u$ does not describe both volume change and strength well. In stiff porous rocks the compressibility of the grains matters too, and only a fraction of $u$ is subtracted when volume changes are computed.
 
-The pore pressures under dams, and the piping that follows when the exit gradient approaches $i_c$, belong to [seepage through soils](seepage-through-soils.md). The slow transfer of load from water to grains is the *consolidation of clay*, and the frictional strength that grows with $\sigma'$ is treated in [shear strength of soils](soil-shear-strength.md).
+The pore pressures under dams, and the piping that follows when the exit gradient approaches $i_c$, belong to [seepage through soils](seepage-through-soils.md). The slow transfer of load from water to grains is the [consolidation of clay](consolidation-of-clay.md), and the frictional strength that grows with $\sigma'$ is treated in [shear strength of soils](soil-shear-strength.md).

@@ -107,6 +107,6 @@ Common mistakes:
 - **Mixing sign conventions.** Some books take $w$ upward or reverse $V$, which changes the signs in the relations. Some structural engineers draw positive $M$ downward, on the tension side. State your choice.
 - **Assuming that the moment peaks under the largest load.** Look for the zero of the shear.
 
-**Limits.** The relations are pure equilibrium, so they hold whatever the material, provided the deflections are small enough for the original geometry to be used. Finding the reactions is a separate matter. With more supports than equilibrium can resolve, for example a beam on three supports, stiffness enters too: see *statically indeterminate structures*.
+**Limits.** The relations are pure equilibrium, so they hold whatever the material, provided the deflections are small enough for the original geometry to be used. Finding the reactions is a separate matter. With more supports than equilibrium can resolve, for example a beam on three supports, stiffness enters too: see [statically indeterminate structures](../structural-analysis/statically-indeterminate-structures.md).
 
-The moment diagram is the starting point for *beam deflections*, where $M(x)$ is integrated twice more. It also guides the placing of steel in *reinforced concrete beams*.
+The moment diagram is the starting point for *beam deflections*, where $M(x)$ is integrated twice more. It also guides the placing of steel in [reinforced concrete beams](../structural-analysis/reinforced-concrete-beams.md).

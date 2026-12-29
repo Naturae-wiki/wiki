@@ -126,4 +126,4 @@ The derivation used only the mean and autocorrelation of the noise, so the filte
 
 ## Connections
 
-In *digital modulation* a matched filter turns each received symbol into one sample, and $2E/N_0$ then fixes the *bit error rate*. *Radar* uses long coded pulses, whose matched filter output is a short peak. *Satellite navigation* finds signal delays by correlation with known codes. The *Wiener filter* answers a different question: it estimates an unknown random waveform with the smallest mean square error, while the matched filter detects a known one.
+In *digital modulation* a matched filter turns each received symbol into one sample, and $2E/N_0$ then fixes the [bit error rate](../communications/bit-error-rate.md). [Radar](../communications/radar.md) uses long coded pulses, whose matched filter output is a short peak. [Satellite navigation](../communications/satellite-navigation.md) finds signal delays by correlation with known codes. The [Wiener filter](wiener-filter.md) answers a different question: it estimates an unknown random waveform with the smallest mean square error, while the matched filter detects a known one.

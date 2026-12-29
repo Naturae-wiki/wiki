@@ -2,7 +2,7 @@
 id: aerospace-engineering/aerodynamics/airfoils
 title: Airfoils
 summary: Lift, drag and moment coefficients of wing sections, angle of attack, circulation, the Kutta condition and stall.
-prerequisites: [fluid-dynamics/ideal-fluids/potential-flow]
+prerequisites: [fluid-dynamics/ideal-fluids/potential-flow, fluid-dynamics/viscous-fluids/lift-and-drag]
 tags: [airfoil, lift, circulation, stall, aerodynamics]
 aliases: [profili alari, profilo alare, condizione di Kutta]
 status: ai-draft
@@ -24,13 +24,13 @@ The **chord line** is the straight line from the leading edge to the trailing ed
 
 ![A cambered airfoil at an angle of attack of 12 degrees. The angle $\alpha$ is measured between the free stream (dotted direction) and the chord line (dash-dotted). Lift is perpendicular to the free stream and drag parallel to it. The force arrows are not to scale.](../../../figures/aerospace-engineering/aerodynamics/airfoil-geometry.svg)
 
-An airfoil is a two-dimensional idea, a slice of an infinitely long wing, so the forces are per unit span. *Lift* $L'$ and drag $D'$ are in $\mathrm{N/m}$, and the pitching moment $M'$ is in $\mathrm{N}$ (newton metres per metre), positive nose-up. Dividing by the dynamic pressure $q = \tfrac12\rho V^2$ gives dimensionless coefficients:
+An airfoil is a two-dimensional idea, a slice of an infinitely long wing, so the forces are per unit span. [Lift](../../fluid-dynamics/viscous-fluids/lift-and-drag.md) $L'$ and drag $D'$ are in $\mathrm{N/m}$, and the pitching moment $M'$ is in $\mathrm{N}$ (newton metres per metre), positive nose-up. Dividing by the dynamic pressure $q = \tfrac12\rho V^2$ gives dimensionless coefficients:
 
 $$
 c_l = \frac{L'}{q\,c}, \qquad c_d = \frac{D'}{q\,c}, \qquad c_m = \frac{M'}{q\,c^2} .
 $$
 
-Here $\rho$ is the air density and $V$ the free-stream speed. For a given shape the coefficients depend on $\alpha$, on the *Reynolds number* and on the Mach number. The moment also depends on the point about which it is taken, which must always be stated; the usual choice is the point at $c/4$ behind the leading edge.
+Here $\rho$ is the air density and $V$ the free-stream speed. For a given shape the coefficients depend on $\alpha$, on the [Reynolds number](../../fluid-dynamics/viscous-fluids/reynolds-number.md) and on the Mach number. The moment also depends on the point about which it is taken, which must always be stated; the usual choice is the point at $c/4$ behind the leading edge.
 
 ## Lift needs circulation
 
@@ -58,7 +58,7 @@ This is the **Kutta-Joukowski theorem**. We derived it for the cylinder, but it 
 
 ## The Kutta condition
 
-The upper panel of the next figure shows the flow with $\Gamma = 0$. Air from below turns round the sharp trailing edge, where the ideal speed would be infinite. In a real fluid the *boundary layer* cannot follow such a turn. When the motion starts, it separates at the edge and a starting vortex is shed downstream, leaving the opposite circulation round the airfoil. The process stops when the flow leaves the edge smoothly. The **Kutta condition** is this statement: *the circulation takes the value for which the velocity at the sharp trailing edge is finite*.
+The upper panel of the next figure shows the flow with $\Gamma = 0$. Air from below turns round the sharp trailing edge, where the ideal speed would be infinite. In a real fluid the [boundary layer](../../fluid-dynamics/viscous-fluids/boundary-layer.md) cannot follow such a turn. When the motion starts, it separates at the edge and a starting vortex is shed downstream, leaving the opposite circulation round the airfoil. The process stops when the flow leaves the edge smoothly. The **Kutta condition** is this statement: *the circulation takes the value for which the velocity at the sharp trailing edge is finite*.
 
 ![Computed potential flow past another cambered airfoil at 10 degrees angle of attack. Top: with zero circulation the dividing streamline (thick) leaves from the upper surface, ahead of the trailing edge. Bottom: with the circulation fixed by the Kutta condition it leaves from the trailing edge, and the streamlines crowd together above the nose, where the air is faster.](../../../figures/aerospace-engineering/aerodynamics/kutta-condition.svg)
 
@@ -80,7 +80,7 @@ $$
 c_l = 2\pi\sin\alpha \approx 2\pi\alpha \qquad (\alpha \text{ in radians}) .
 $$
 
-At $10^\circ$ the approximation is off by only $0.5\,\%$. The slope $2\pi$ per radian is $0.110$ per degree. Camber shifts the line without changing this ideal slope: $c_l \approx 2\pi(\alpha - \alpha_0)$, where $\alpha_0$ is the **zero-lift angle**, negative for ordinary positive camber. *Thin airfoil theory* computes $\alpha_0$ from the camber line.
+At $10^\circ$ the approximation is off by only $0.5\,\%$. The slope $2\pi$ per radian is $0.110$ per degree. Camber shifts the line without changing this ideal slope: $c_l \approx 2\pi(\alpha - \alpha_0)$, where $\alpha_0$ is the **zero-lift angle**, negative for ordinary positive camber. [Thin airfoil theory](thin-airfoil-theory.md) computes $\alpha_0$ from the camber line.
 
 ## Worked example
 
@@ -112,4 +112,4 @@ As $\alpha$ grows, the pressure on the upper surface must rise more and more ste
 - **Stall depends on angle.** A wing can stall at high speed if $\alpha$ is too large, for example in a sharp pull-up.
 - **What potential flow misses.** It predicts zero drag for a section. Friction and the pressure drag of the boundary layer supply $c_d$, and the formula for $c_l$ fails near stall.
 
-A real wing has ends, which reduce the lift slope and add drag: see *finite wings and induced drag*. Delaying stall for take-off and landing is the subject of *high-lift devices*, and coefficients are measured in *wind tunnels*. Blade sections of *propellers* are airfoils too.
+A real wing has ends, which reduce the lift slope and add drag: see *finite wings and induced drag*. Delaying stall for take-off and landing is the subject of [high-lift devices](high-lift-devices.md), and coefficients are measured in [wind tunnels](wind-tunnels.md). Blade sections of [propellers](../flight-mechanics/propellers.md) are airfoils too.

@@ -128,4 +128,4 @@ A second pump, taking $10.1\unit{kJ/kg}$, brings the water to $10\unit{MPa}$. Th
 - **Mixing units in $v\,\Delta P$.** With $P$ in $\mathrm{MPa}$ the pump work comes out in $\mathrm{MJ/kg}$, a thousand times smaller as a number.
 - **Taking $\eta$ for the efficiency of the whole plant.** It counts heat received by the water. Boiler losses, generator losses, pressure drops in pipes and the power used by fans and cooling pumps lower the final figure.
 
-The cycle also works with exhaust gas as its heat source, which is the idea of the *combined cycle*, and with fission heat in *nuclear power plants*.
+The cycle also works with exhaust gas as its heat source, which is the idea of the [combined cycle](gas-turbines-and-combined-cycles.md), and with fission heat in *nuclear power plants*.

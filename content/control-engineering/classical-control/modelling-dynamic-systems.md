@@ -104,7 +104,7 @@ The model also changes with the operating point. At $h_0 = 0.25\unit{m}$ the equ
 
 - **Mixing deviations and absolute values.** The transfer function of a linearised model relates $\delta q$ to $\delta h$. Multiplying the full $q$ by $K$ gives a level of $2\unit{m}$ in the example, not $1\unit{m}$.
 - **Linearising at a point that is not an equilibrium.** The constant $f(x_0, u_0)$ then does not vanish, and the deviations are not described by a transfer function alone.
-- **Trusting the linear model in borderline cases.** The linear model decides local stability when no eigenvalue of the Jacobian has zero real part. Otherwise the neglected terms decide; see *Lyapunov stability*.
+- **Trusting the linear model in borderline cases.** The linear model decides local stability when no eigenvalue of the Jacobian has zero real part. Otherwise the neglected terms decide; see [Lyapunov stability](../digital-and-nonlinear-control/lyapunov-stability.md).
 - **Smoothing what is not smooth.** Dry friction, saturation of an actuator and relays have no useful tangent at the switching point.
 - **Assuming uniform stores.** One temperature for a whole body, or one pressure for a whole pipe, is reasonable when differences inside even out quickly compared with the time scale of interest. Otherwise more stores, or a partial differential equation, are needed.
 
@@ -112,4 +112,4 @@ More detail is not always better. A model for control should be right about the 
 
 ## Where it leads
 
-Models of single parts are joined by *block diagrams*, and their [transient response](transient-response.md) follows from the time constants found here. When the parameters cannot be computed from physics, *system identification* estimates them from measured inputs and outputs.
+Models of single parts are joined by *block diagrams*, and their [transient response](transient-response.md) follows from the time constants found here. When the parameters cannot be computed from physics, [system identification](../digital-and-nonlinear-control/system-identification.md) estimates them from measured inputs and outputs.

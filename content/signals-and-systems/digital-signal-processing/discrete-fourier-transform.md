@@ -120,4 +120,4 @@ the discrete-time Fourier transform, with $\nu$ in cycles per sample. The DFT sa
 
 *Limiting case.* For $N = 1$ the DFT is $X[0] = x[0]$: a single sample has only a mean value.
 
-A single DFT describes the whole record and does not show directly when a frequency was present. Applying it to short, successive pieces gives the *short-time Fourier transform*. The property that circular convolution becomes a product is also what makes *orthogonal frequency-division multiplexing* work.
+A single DFT describes the whole record and does not show directly when a frequency was present. Applying it to short, successive pieces gives the [short-time Fourier transform](short-time-fourier-transform.md). The property that circular convolution becomes a product is also what makes [orthogonal frequency-division multiplexing](../communications/orthogonal-frequency-division-multiplexing.md) work.

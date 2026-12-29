@@ -126,4 +126,4 @@ For $r_\text{m} = 24\unit{mm}$ and $t = 2\unit{mm}$ the slit makes the tube **43
 
 ## Where it leads
 
-Torsion produces shear on the cross-section, but tension and compression on planes at $45^\circ$ to the axis, as [Mohr's circle](mohrs-circle.md) shows. Real shafts usually bend as well as twist, so *shaft design* combines this stress with the *bending stress* through a *yield criterion*. A coil *spring* is mostly a long wire in torsion. The stiffness of closed thin sections is also essential in *aircraft structures*.
+Torsion produces shear on the cross-section, but tension and compression on planes at $45^\circ$ to the axis, as [Mohr's circle](mohrs-circle.md) shows. Real shafts usually bend as well as twist, so [shaft design](../../mechanical-engineering/machine-elements/shaft-design.md) combines this stress with the *bending stress* through a *yield criterion*. A coil [spring](../../mechanical-engineering/machine-elements/helical-springs.md) is mostly a long wire in torsion. The stiffness of closed thin sections is also essential in [aircraft structures](../../aerospace-engineering/flight-mechanics/aircraft-structures-and-flutter.md).

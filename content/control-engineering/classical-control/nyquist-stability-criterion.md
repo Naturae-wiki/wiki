@@ -104,4 +104,4 @@ The limit is $K = 8$, where the curve passes through $-1$. The closed-loop equat
 - **Plotting the wrong function.** The curve is the open loop $L$, not the closed loop $L/(1+L)$.
 - **Hidden cancellations.** If a controller zero cancels an unstable plant pole, that pole disappears from $L$ but stays in the system. The criterion applied to the simplified $L$ does not see it.
 
-The criterion applies to linear time-invariant loops. It gives a yes or no and a number of poles. How *close* the curve comes to $-1$ is the subject of *gain and phase margins*. *Describing functions* extend the idea, approximately, to relays and saturation, and *robust control* uses the distance from $-1$ to allow for an uncertain model.
+The criterion applies to linear time-invariant loops. It gives a yes or no and a number of poles. How *close* the curve comes to $-1$ is the subject of *gain and phase margins*. [Describing functions](../digital-and-nonlinear-control/describing-functions.md) extend the idea, approximately, to relays and saturation, and [robust control](../digital-and-nonlinear-control/robust-control.md) uses the distance from $-1$ to allow for an uncertain model.

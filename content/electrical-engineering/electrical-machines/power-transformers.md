@@ -140,4 +140,4 @@ Divide top and bottom by $x$. The efficiency is greatest when $P_0/x + xP_\text{
 
 ## Connections
 
-The coupled-coil description in [self and mutual inductance](../../electromagnetism/induction/self-and-mutual-inductance.md) is equivalent to this circuit without iron losses. Three-phase units serve the systems of [three-phase circuits](../circuit-analysis/three-phase-circuits.md). The series impedance limits the currents studied in *faults and protection*, and an *induction motor* has a very similar equivalent circuit, with a rotating secondary.
+The coupled-coil description in [self and mutual inductance](../../electromagnetism/induction/self-and-mutual-inductance.md) is equivalent to this circuit without iron losses. Three-phase units serve the systems of [three-phase circuits](../circuit-analysis/three-phase-circuits.md). The series impedance limits the currents studied in [faults and protection](../power-systems/faults-and-protection.md), and an *induction motor* has a very similar equivalent circuit, with a rotating secondary.

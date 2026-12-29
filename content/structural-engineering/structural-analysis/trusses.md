@@ -36,7 +36,7 @@ Consider a plane truss with $m$ bars, $n$ joints and $r$ reaction components. A 
 
 - If $m + r < 2n$, there are too few bars or supports: the truss is a mechanism and collapses under general loads.
 - If $m + r = 2n$ and the bars are well placed, the truss is **statically determinate**: equilibrium fixes every force.
-- If $m + r > 2n$, equilibrium cannot fix all the forces, and the stiffness of the bars is needed: see *statically indeterminate structures*.
+- If $m + r > 2n$, equilibrium cannot fix all the forces, and the stiffness of the bars is needed: see [statically indeterminate structures](statically-indeterminate-structures.md).
 
 The equality is necessary for a stable, determinate truss, but **not sufficient**. A truss can have one panel with two crossed diagonals and another with none. The count may be right while the empty panel folds like the hinged square.
 
@@ -102,4 +102,4 @@ This also gives a limiting case. For fixed loads and span, the chord force under
 - **Taking the pins literally.** Many real joints are welded, bolted or riveted and resist rotation. This adds some bending, which is usually secondary when the bars are slender and their axes meet at one point in each joint.
 - **Checking strength alone.** Slender bars in compression can fail by [column buckling](../strength-of-materials/column-buckling.md) at a stress far below the strength of the material. A bar carrying $-75\unit{kN}$ may need a stouter section than one carrying $+75\unit{kN}$.
 
-The equations also use the original geometry, so they assume that the joints move very little. To find how far they do move, use *energy methods*. For large or indeterminate trusses, the *direct stiffness method* turns the same joint equations into one linear system for a computer, and *bridges* shows where trusses fit among the other ways to span a gap.
+The equations also use the original geometry, so they assume that the joints move very little. To find how far they do move, use [energy methods](../strength-of-materials/energy-methods-for-structures.md). For large or indeterminate trusses, the [direct stiffness method](direct-stiffness-method.md) turns the same joint equations into one linear system for a computer, and [bridges](bridges.md) shows where trusses fit among the other ways to span a gap.

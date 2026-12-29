@@ -127,4 +127,4 @@ An arm has several joints, and they should normally arrive together. Compute the
 
 A constant limit $A$ is itself a simplification. Motors limit torque, and the acceleration that a torque can give depends on posture, load and gravity, as the *dynamics of robot arms* shows. A safe constant $A$ must hold in the worst posture. When the jumps of the trapezoidal profile excite vibrations, its corners can be rounded by limiting the jerk as well, which gives an *S-curve* profile.
 
-The trajectory is the reference that *motion control* then tries to follow. The path itself, when obstacles are in the way, comes from *motion planning*.
+The trajectory is the reference that [motion control](robot-motion-and-force-control.md) then tries to follow. The path itself, when obstacles are in the way, comes from [motion planning](../perception-and-navigation/sampling-based-motion-planning.md).

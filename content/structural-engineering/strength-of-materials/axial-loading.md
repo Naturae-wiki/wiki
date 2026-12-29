@@ -123,4 +123,4 @@ The forces are $+10.5$ and $-10.5\unit{kN}$, which balance. So stresses can exis
 - **Trusting $N/A$ near holes and load points.** The stress there can be several times higher, the subject of *stress concentrations*.
 - **Checking a slender bar in compression by stress alone.** It may bow sideways at a stress well below yield, as explained in [buckling of columns](column-buckling.md).
 
-Bars under axial load are the members of [trusses](../structural-analysis/trusses.md). The three steps used for the rod and tube, equilibrium, material law and compatibility, return in all *statically indeterminate structures*, and the same reasoning with angles in place of lengths gives the [torsion of shafts](torsion-of-shafts.md).
+Bars under axial load are the members of [trusses](../structural-analysis/trusses.md). The three steps used for the rod and tube, equilibrium, material law and compatibility, return in all [statically indeterminate structures](../structural-analysis/statically-indeterminate-structures.md), and the same reasoning with angles in place of lengths gives the [torsion of shafts](torsion-of-shafts.md).
