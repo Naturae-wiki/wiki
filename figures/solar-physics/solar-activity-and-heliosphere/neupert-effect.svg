@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 310" width="640" height="310" font-family="sans-serif">
+<rect x="100.5" y="60" width="128.2" height="190" fill="#e9e5df" stroke="none" stroke-width="0"/>
+<path d="M60 60 L60 250 L600 250" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M60 250 L60 255" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M195 250 L195 255" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M330 250 L330 255" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M465 250 L465 255" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M600 250 L600 255" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M55 250 L60 250" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M55 60 L60 60" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M60 250 L63.4 250 L66.8 250 L70.1 250 L73.5 250 L76.9 250 L80.2 250 L83.6 250 L87 250 L90.4 249.9 L93.8 249.8 L97.1 249.3 L100.5 247.9 L103.9 244.7 L107.2 238 L110.6 226.1 L114 208.1 L117.4 185.1 L120.8 161.2 L124.1 142.7 L127.5 135.1 L130.9 140.1 L134.2 154.4 L137.6 170 L141 178.6 L144.4 174 L147.8 155 L151.1 125.5 L154.5 93.6 L157.9 69.1 L161.2 60 L164.6 69.7 L168 95.5 L171.4 130.2 L174.8 165.2 L178.1 193.4 L181.5 210.4 L184.9 215 L188.2 208.1 L191.6 193 L195 175 L198.4 160.5 L201.8 155 L205.1 160.8 L208.5 176.1 L211.9 195.9 L215.2 215.1 L218.6 230.1 L222 240 L225.4 245.6 L228.8 248.3 L232.1 249.4 L235.5 249.8 L238.9 250 L242.2 250 L245.6 250 L249 250 L252.4 250 L255.8 250 L259.1 250 L262.5 250" fill="none" stroke="#8C3B2E" stroke-width="2.2"/>
+<path d="M60 250 L66.8 250 L73.5 250 L80.2 250 L87 250 L93.8 250 L100.5 249.9 L107.2 249.3 L114 246.3 L120.8 237.5 L127.5 221.4 L134.2 203.5 L141 190.4 L147.8 180 L154.5 163.9 L161.2 138.4 L168 111.1 L174.8 92.7 L181.5 86.1 L188.2 85.3 L195 82.4 L201.8 74.2 L208.5 64.6 L215.2 60 L222 61.7 L228.8 66.7 L235.5 72.6 L242.2 78.4 L249 84.1 L255.8 89.6 L262.5 94.9 L269.2 100 L276 105 L282.8 109.8 L289.5 114.4 L296.2 118.9 L303 123.2 L309.8 127.4 L316.5 131.5 L323.2 135.4 L330 139.2 L336.8 142.8 L343.5 146.4 L350.2 149.8 L357 153.1 L363.8 156.3 L370.5 159.4 L377.2 162.4 L384 165.3 L390.8 168.1 L397.5 170.8 L404.2 173.4 L411 176 L417.8 178.4 L424.5 180.8 L431.2 183.1 L438 185.3 L444.8 187.4 L451.5 189.5 L458.2 191.5 L465 193.4 L471.8 195.3 L478.5 197.1 L485.2 198.8 L492 200.5 L498.8 202.2 L505.5 203.8 L512.2 205.3 L519 206.8 L525.8 208.2 L532.5 209.6 L539.2 210.9 L546 212.2 L552.8 213.4 L559.5 214.7 L566.2 215.8 L573 217 L579.8 218 L586.5 219.1 L593.2 220.1 L600 221.1" fill="none" stroke="#2F5D7C" stroke-width="2.4" stroke-dasharray="8 4"/>
+<text x="60" y="269.2" font-size="12" fill="#2b2724" text-anchor="middle">0</text>
+<text x="195" y="269.2" font-size="12" fill="#2b2724" text-anchor="middle">10</text>
+<text x="330" y="269.2" font-size="12" fill="#2b2724" text-anchor="middle">20</text>
+<text x="465" y="269.2" font-size="12" fill="#2b2724" text-anchor="middle">30</text>
+<text x="600" y="269.2" font-size="12" fill="#2b2724" text-anchor="middle">40</text>
+<text x="51" y="254.2" font-size="12" fill="#2b2724" text-anchor="end">0</text>
+<text x="51" y="64.2" font-size="12" fill="#2b2724" text-anchor="end">1</text>
+<text x="330" y="288.6" font-size="13" fill="#2b2724" text-anchor="middle">time (minutes)</text>
+<text x="60" y="24.9" font-size="14" fill="#2b2724" font-weight="bold">Brightness relative to maximum</text>
+<text x="164" y="50.5" font-size="13" fill="#2b2724" text-anchor="middle">impulsive phase</text>
+<text x="330" y="50.5" font-size="13" fill="#2b2724" text-anchor="middle">gradual phase</text>
+<text x="238" y="229.6" font-size="13" fill="#8C3B2E">hard X-rays: heating rate</text>
+<text x="330" y="109.5" font-size="13" fill="#2F5D7C">soft X-rays: heat stored in the loops</text>
+</svg>
