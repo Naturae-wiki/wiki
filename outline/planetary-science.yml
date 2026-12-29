@@ -1,0 +1,628 @@
+area: planetary-science
+title: Planetary science
+sections:
+- id: planetary-science/solar-system-overview
+  title: The solar system as a whole
+  from: PLA.01
+  pages:
+  - id: planetary-science/solar-system-overview/architecture-of-the-solar-system
+    title: The architecture of the solar system
+    summary: The arrangement of the Sun, planets, moons and small-body reservoirs, with their masses, orbits and the main trends from the inner to the outer system.
+    prerequisites:
+    - astrophysics/planetary-systems-and-exoplanets/solar-system-dynamics
+  - id: planetary-science/solar-system-overview/classification-of-solar-system-bodies
+    title: Planets, dwarf planets and small bodies
+    summary: How solar system bodies are classified, the 2006 IAU planet definition and the physical criteria behind hydrostatic shape and orbit clearing.
+    prerequisites:
+    - planetary-science/solar-system-overview/architecture-of-the-solar-system
+  - id: planetary-science/solar-system-overview/snow-line-and-composition-gradient
+    title: The snow line and the composition gradient of the solar system
+    summary: Why rocky planets formed inside and volatile-rich bodies outside the condensation front of water ice in the solar nebula.
+    prerequisites:
+    - planetary-science/solar-system-overview/architecture-of-the-solar-system
+    - astrophysics/planetary-systems-and-exoplanets/planet-formation
+  - id: planetary-science/solar-system-overview/planetary-equilibrium-temperature
+    title: Planetary equilibrium temperature
+    summary: The temperature a planet reaches by balancing absorbed sunlight against thermal emission, and how albedo and distance set it.
+    prerequisites:
+    - astrophysics/radiative-processes/blackbody-radiation-in-astrophysics
+  - id: planetary-science/solar-system-overview/albedo-and-phase-curves
+    title: Albedo and phase curves of planetary bodies
+    summary: Bond and geometric albedo, phase functions and what the brightness of a body at different viewing angles reveals about its surface.
+    prerequisites:
+    - planetary-science/solar-system-overview/planetary-equilibrium-temperature
+  - id: planetary-science/solar-system-overview/radiometric-age-of-the-solar-system
+    title: Radiometric dating and the age of the solar system
+    summary: Using long-lived and extinct radionuclides in meteorites to date the solar system at about 4.57 billion years and order its earliest events.
+    prerequisites:
+    - nuclear-physics/decays/radioactive-decay-law
+  - id: planetary-science/solar-system-overview/giant-planet-migration-and-the-nice-model
+    title: Giant planet migration and the Nice model
+    summary: How the giant planets moved after formation, the Nice and Grand Tack scenarios, and their links to the Kuiper belt and early bombardment.
+    prerequisites:
+    - astrophysics/planetary-systems-and-exoplanets/planet-formation
+    - astrophysics/planetary-systems-and-exoplanets/solar-system-dynamics
+- id: planetary-science/planetary-interiors
+  title: Planetary interiors
+  from: PLA.02
+  pages:
+  - id: planetary-science/planetary-interiors/bulk-density-and-planetary-composition
+    title: Bulk density and planetary composition
+    summary: How mass and radius give a planet's mean density and constrain the mix of iron, rock, ice and gas inside it.
+    prerequisites:
+    - planetary-science/solar-system-overview/architecture-of-the-solar-system
+  - id: planetary-science/planetary-interiors/hydrostatic-shape-of-rotating-planets
+    title: Hydrostatic shape and oblateness of rotating planets
+    summary: Why large bodies are round, how rotation flattens them, and how oblateness relates to internal density structure.
+    prerequisites:
+    - fluid-dynamics/fluid-statics/hydrostatic-pressure
+  - id: planetary-science/planetary-interiors/planetary-gravity-fields
+    title: Planetary gravity fields and the J2 coefficient
+    summary: Describing a planet's external gravity with spherical harmonics and using J2 and higher moments to probe its interior.
+    prerequisites:
+    - planetary-science/planetary-interiors/hydrostatic-shape-of-rotating-planets
+    - differential-equations/special-functions/spherical-harmonics
+  - id: planetary-science/planetary-interiors/moment-of-inertia-factor
+    title: The moment of inertia factor as a probe of interiors
+    summary: How the normalized moment of inertia, from precession or gravity data, tells whether a body is differentiated and how large its core is.
+    prerequisites:
+    - mechanics/rigid-body/moment-of-inertia
+    - planetary-science/planetary-interiors/planetary-gravity-fields
+  - id: planetary-science/planetary-interiors/planetary-differentiation
+    title: Planetary differentiation and core formation
+    summary: How heating from accretion, short-lived radionuclides and impacts melted young planets so that iron sank to form cores.
+    prerequisites:
+    - planetary-science/planetary-interiors/bulk-density-and-planetary-composition
+  - id: planetary-science/planetary-interiors/planetary-heat-budgets-and-thermal-evolution
+    title: Planetary heat budgets and thermal evolution
+    summary: Sources and losses of internal heat in planets and moons, and how size controls how long a body stays geologically active.
+    prerequisites:
+    - planetary-science/planetary-interiors/planetary-differentiation
+    - thermodynamics/temperature-and-heat/convection
+  - id: planetary-science/planetary-interiors/mantle-convection-and-stagnant-lid-tectonics
+    title: Mantle convection and stagnant-lid tectonics
+    summary: How solid-state convection removes heat from rocky mantles and why most planets have a single rigid lid instead of plate tectonics.
+    prerequisites:
+    - planetary-science/planetary-interiors/planetary-heat-budgets-and-thermal-evolution
+    - geophysics/solid-earth/plate-tectonics
+  - id: planetary-science/planetary-interiors/planetary-seismology
+    title: Planetary seismology on the Moon and Mars
+    summary: What seismometers on the Moon and Mars have revealed about moonquakes, marsquakes, crusts and cores.
+    prerequisites:
+    - geophysics/solid-earth/seismic-waves
+    - planetary-science/planetary-interiors/planetary-differentiation
+  - id: planetary-science/planetary-interiors/interiors-of-giant-planets
+    title: Interiors of giant planets
+    summary: Hydrogen and helium at high pressure, metallic hydrogen, helium rain and the debated nature of giant planet cores.
+    prerequisites:
+    - planetary-science/planetary-interiors/bulk-density-and-planetary-composition
+    - planetary-science/planetary-interiors/planetary-gravity-fields
+- id: planetary-science/surfaces-and-impacts
+  title: Surfaces and impact cratering
+  from: PLA.03
+  pages:
+  - id: planetary-science/surfaces-and-impacts/impact-cratering-mechanics
+    title: Mechanics of impact crater formation
+    summary: The contact, excavation and modification stages of a hypervelocity impact and the scaling laws linking crater size to impactor energy.
+    prerequisites:
+    - mechanics/newtonian-dynamics/collisions
+  - id: planetary-science/surfaces-and-impacts/crater-morphology
+    title: Simple craters, complex craters and multi-ring basins
+    summary: How crater shape changes with size and gravity, from bowl-shaped craters to central peaks, peak rings and giant basins.
+    prerequisites:
+    - planetary-science/surfaces-and-impacts/impact-cratering-mechanics
+  - id: planetary-science/surfaces-and-impacts/crater-counting-and-surface-ages
+    title: Crater counting and the dating of planetary surfaces
+    summary: Using the density and size distribution of craters, calibrated by lunar samples, to estimate the ages of planetary surfaces.
+    prerequisites:
+    - planetary-science/surfaces-and-impacts/crater-morphology
+    - planetary-science/solar-system-overview/radiometric-age-of-the-solar-system
+  - id: planetary-science/surfaces-and-impacts/planetary-volcanism
+    title: Volcanism on terrestrial planets and moons
+    summary: Lava flows, shield volcanoes and flood basalts on Mercury, Venus, the Moon and Mars, and how gravity and atmosphere shape them.
+    prerequisites:
+    - planetary-science/planetary-interiors/planetary-heat-budgets-and-thermal-evolution
+  - id: planetary-science/surfaces-and-impacts/cryovolcanism
+    title: Cryovolcanism on icy bodies
+    summary: Eruptions of water, ammonia and other volatiles on icy moons and dwarf planets, and the evidence for them.
+    prerequisites:
+    - planetary-science/surfaces-and-impacts/planetary-volcanism
+  - id: planetary-science/surfaces-and-impacts/tectonics-on-other-worlds
+    title: Tectonics on other worlds
+    summary: Faults, wrinkle ridges, rifts and global contraction on Mercury, Venus, Mars and icy satellites.
+    prerequisites:
+    - planetary-science/planetary-interiors/mantle-convection-and-stagnant-lid-tectonics
+  - id: planetary-science/surfaces-and-impacts/aeolian-processes-on-planets
+    title: Aeolian processes on Mars, Venus and Titan
+    summary: How wind moves sand and dust on other worlds, forming dunes and dust storms under very different gravity and air density.
+    prerequisites:
+    - geophysics/atmosphere-and-ocean/atmospheric-dynamics
+  - id: planetary-science/surfaces-and-impacts/space-weathering-and-regolith
+    title: Space weathering and regolith
+    summary: How micrometeorites, solar wind and cosmic rays break up and darken the surfaces of airless bodies into a layer of regolith.
+    prerequisites:
+    - planetary-science/surfaces-and-impacts/impact-cratering-mechanics
+  - id: planetary-science/surfaces-and-impacts/remote-sensing-of-planetary-surfaces
+    title: Spectroscopic remote sensing of planetary surfaces
+    summary: Reflectance, thermal and gamma-ray spectroscopy used from orbit to map minerals, ices and elements on planetary surfaces.
+    prerequisites:
+    - astrophysics/observational-foundations/astronomical-spectroscopy
+    - planetary-science/solar-system-overview/albedo-and-phase-curves
+- id: planetary-science/planetary-atmospheres
+  title: Planetary atmospheres
+  from: PLA.04
+  pages:
+  - id: planetary-science/planetary-atmospheres/vertical-structure-of-planetary-atmospheres
+    title: Vertical structure of planetary atmospheres
+    summary: Scale height, lapse rates, tropospheres, stratospheres and thermospheres compared across the planets with substantial atmospheres.
+    prerequisites:
+    - geophysics/atmosphere-and-ocean/atmospheric-thermodynamics
+    - planetary-science/solar-system-overview/planetary-equilibrium-temperature
+  - id: planetary-science/planetary-atmospheres/atmospheric-escape
+    title: Atmospheric escape
+    summary: Jeans escape, hydrodynamic escape and non-thermal loss processes, and why small or hot bodies lose their atmospheres.
+    prerequisites:
+    - mechanics/gravitation-and-central-forces/escape-velocity
+    - planetary-science/planetary-atmospheres/vertical-structure-of-planetary-atmospheres
+  - id: planetary-science/planetary-atmospheres/greenhouse-effect-on-terrestrial-planets
+    title: The greenhouse effect on Venus, Earth and Mars
+    summary: How infrared absorption raises surface temperatures above equilibrium, compared for three planets with very different atmospheres.
+    prerequisites:
+    - geophysics/climate-and-energy/earths-radiative-balance
+    - planetary-science/planetary-atmospheres/vertical-structure-of-planetary-atmospheres
+  - id: planetary-science/planetary-atmospheres/runaway-greenhouse
+    title: Runaway and moist greenhouse states
+    summary: The instability that can boil away a planet's oceans, its threshold in absorbed sunlight, and its role in Venus's history.
+    prerequisites:
+    - planetary-science/planetary-atmospheres/greenhouse-effect-on-terrestrial-planets
+  - id: planetary-science/planetary-atmospheres/circulation-of-terrestrial-atmospheres
+    title: Atmospheric circulation of terrestrial planets
+    summary: Hadley cells, thermal tides and superrotation on Venus, Earth, Mars and Titan, and how rotation rate controls the pattern.
+    prerequisites:
+    - geophysics/atmosphere-and-ocean/atmospheric-dynamics
+    - planetary-science/planetary-atmospheres/vertical-structure-of-planetary-atmospheres
+  - id: planetary-science/planetary-atmospheres/giant-planet-atmospheric-dynamics
+    title: Zonal jets, storms and vortices on giant planets
+    summary: Banded jets, the Great Red Spot, polar hexagons and the energy sources driving weather on Jupiter, Saturn, Uranus and Neptune.
+    prerequisites:
+    - planetary-science/planetary-atmospheres/circulation-of-terrestrial-atmospheres
+  - id: planetary-science/planetary-atmospheres/clouds-and-hazes-in-planetary-atmospheres
+    title: Clouds and photochemical hazes in planetary atmospheres
+    summary: Condensation clouds of water, ammonia, methane and sulfuric acid, and hazes made by photochemistry on Titan and the giant planets.
+    prerequisites:
+    - planetary-science/planetary-atmospheres/vertical-structure-of-planetary-atmospheres
+    - geophysics/atmosphere-and-ocean/cloud-physics
+  - id: planetary-science/planetary-atmospheres/origin-and-evolution-of-planetary-atmospheres
+    title: Origin and evolution of planetary atmospheres
+    summary: Primary and secondary atmospheres, outgassing, volatile delivery by impacts, and how loss processes shaped today's atmospheres.
+    prerequisites:
+    - planetary-science/planetary-atmospheres/atmospheric-escape
+    - planetary-science/planetary-atmospheres/runaway-greenhouse
+- id: planetary-science/magnetospheres-and-tides
+  title: Magnetospheres and tides
+  from: PLA.05
+  pages:
+  - id: planetary-science/magnetospheres-and-tides/planetary-dynamos
+    title: Planetary dynamos across the solar system
+    summary: Which planets and moons have intrinsic magnetic fields, how their dynamos work, and why Venus and Mars lack one today.
+    prerequisites:
+    - plasma-physics/magnetohydrodynamics/dynamo-theory
+    - planetary-science/planetary-interiors/planetary-differentiation
+  - id: planetary-science/magnetospheres-and-tides/magnetospheres-of-the-giant-planets
+    title: Magnetospheres of Jupiter and Saturn
+    summary: The largest magnetospheres in the solar system, driven by fast rotation and internal plasma sources rather than the solar wind alone.
+    prerequisites:
+    - plasma-physics/fusion-and-space-plasmas/planetary-magnetospheres
+    - planetary-science/magnetospheres-and-tides/planetary-dynamos
+  - id: planetary-science/magnetospheres-and-tides/induced-magnetospheres
+    title: Induced magnetospheres of Venus, Mars and comets
+    summary: How the solar wind interacts with conducting ionospheres of unmagnetized bodies to drape magnetic field around them.
+    prerequisites:
+    - plasma-physics/fusion-and-space-plasmas/solar-wind
+  - id: planetary-science/magnetospheres-and-tides/planetary-aurorae
+    title: Planetary aurorae
+    summary: Auroral emission on Earth, Jupiter, Saturn and other bodies, and the particle acceleration processes behind it.
+    prerequisites:
+    - plasma-physics/fusion-and-space-plasmas/planetary-magnetospheres
+  - id: planetary-science/magnetospheres-and-tides/io-plasma-torus-and-moon-magnetosphere-interactions
+    title: The Io plasma torus and moon-magnetosphere interactions
+    summary: How volcanic gas from Io fills Jupiter's magnetosphere with plasma and how moons couple electrically to their planet's field.
+    prerequisites:
+    - planetary-science/magnetospheres-and-tides/magnetospheres-of-the-giant-planets
+  - id: planetary-science/magnetospheres-and-tides/tidal-deformation-and-love-numbers
+    title: Tidal deformation and Love numbers
+    summary: How tidal forces deform planets and moons, and how the Love numbers measure the response and reveal interior rigidity and oceans.
+    prerequisites:
+    - mechanics/gravitation-and-central-forces/tides
+  - id: planetary-science/magnetospheres-and-tides/tidal-locking-and-spin-orbit-resonance
+    title: Tidal locking and spin-orbit resonance
+    summary: How tidal torques slow a body's rotation until it keeps one face toward its partner, and resonant states such as Mercury's 3:2.
+    prerequisites:
+    - planetary-science/magnetospheres-and-tides/tidal-deformation-and-love-numbers
+  - id: planetary-science/magnetospheres-and-tides/roche-limit
+    title: The Roche limit and tidal disruption
+    summary: The distance inside which tides pull apart a self-gravitating body, and its link to rings and comet break-up.
+    prerequisites:
+    - mechanics/gravitation-and-central-forces/tides
+  - id: planetary-science/magnetospheres-and-tides/mean-motion-resonances-among-satellites
+    title: Mean-motion resonances among satellites
+    summary: Orbital resonances such as the Laplace resonance of Io, Europa and Ganymede, and how tidal evolution creates and maintains them.
+    prerequisites:
+    - astrophysics/planetary-systems-and-exoplanets/solar-system-dynamics
+    - planetary-science/magnetospheres-and-tides/tidal-locking-and-spin-orbit-resonance
+  - id: planetary-science/magnetospheres-and-tides/tidal-heating
+    title: Tidal heating of moons
+    summary: How periodic tidal flexing in eccentric orbits dissipates energy as heat, powering Io's volcanoes and icy moon oceans.
+    prerequisites:
+    - planetary-science/magnetospheres-and-tides/mean-motion-resonances-among-satellites
+- id: planetary-science/terrestrial-planets-and-the-moon
+  title: Terrestrial planets and the Moon
+  from: PLA.06
+  pages:
+  - id: planetary-science/terrestrial-planets-and-the-moon/planet-mercury
+    title: Mercury
+    summary: 'The smallest planet: its huge iron core, cratered surface, global contraction, polar ice and weak magnetic field.'
+    prerequisites:
+    - planetary-science/planetary-interiors/moment-of-inertia-factor
+    - planetary-science/magnetospheres-and-tides/tidal-locking-and-spin-orbit-resonance
+  - id: planetary-science/terrestrial-planets-and-the-moon/planet-venus
+    title: Venus
+    summary: 'Earth''s twin in size: its dense carbon dioxide atmosphere, surface resurfacing, volcanism and slow retrograde rotation.'
+    prerequisites:
+    - planetary-science/planetary-atmospheres/runaway-greenhouse
+    - planetary-science/surfaces-and-impacts/planetary-volcanism
+  - id: planetary-science/terrestrial-planets-and-the-moon/earth-as-a-planet
+    title: Earth as a planet
+    summary: 'Earth compared with its neighbours: plate tectonics, liquid oceans, an oxygen atmosphere and a strong magnetic field.'
+    prerequisites:
+    - geophysics/solid-earth/earths-internal-structure
+    - planetary-science/planetary-interiors/mantle-convection-and-stagnant-lid-tectonics
+  - id: planetary-science/terrestrial-planets-and-the-moon/planet-mars
+    title: Mars
+    summary: The red planet's interior, crustal dichotomy, giant volcanoes, thin atmosphere, polar caps and seasons.
+    prerequisites:
+    - planetary-science/surfaces-and-impacts/planetary-volcanism
+    - planetary-science/planetary-atmospheres/vertical-structure-of-planetary-atmospheres
+  - id: planetary-science/terrestrial-planets-and-the-moon/water-and-climate-history-of-mars
+    title: Water and the climate history of Mars
+    summary: Evidence for ancient rivers, lakes and groundwater on Mars, today's ice, and how the planet lost its early warmer climate.
+    prerequisites:
+    - planetary-science/terrestrial-planets-and-the-moon/planet-mars
+    - planetary-science/planetary-atmospheres/atmospheric-escape
+  - id: planetary-science/terrestrial-planets-and-the-moon/the-moon
+    title: The Moon
+    summary: 'Earth''s satellite: its orbit, interior, synchronous rotation and the scientific value of a body preserving early solar system history.'
+    prerequisites:
+    - planetary-science/magnetospheres-and-tides/tidal-locking-and-spin-orbit-resonance
+  - id: planetary-science/terrestrial-planets-and-the-moon/lunar-geology
+    title: 'Lunar geology: maria, highlands and basins'
+    summary: The anorthositic highlands, basaltic maria, impact basins and the magma ocean model of the Moon's crust.
+    prerequisites:
+    - planetary-science/terrestrial-planets-and-the-moon/the-moon
+    - planetary-science/surfaces-and-impacts/crater-counting-and-surface-ages
+  - id: planetary-science/terrestrial-planets-and-the-moon/origin-of-the-moon
+    title: Origin of the Moon and the giant-impact hypothesis
+    summary: Evidence that the Moon formed from debris of a collision between proto-Earth and a Mars-sized body, and the open isotopic puzzles.
+    prerequisites:
+    - planetary-science/terrestrial-planets-and-the-moon/lunar-geology
+  - id: planetary-science/terrestrial-planets-and-the-moon/phobos-and-deimos
+    title: Phobos and Deimos
+    summary: The two small moons of Mars, their possible origins by capture or impact, and the tidal decay of Phobos's orbit.
+    prerequisites:
+    - planetary-science/terrestrial-planets-and-the-moon/planet-mars
+    - planetary-science/magnetospheres-and-tides/roche-limit
+- id: planetary-science/giant-planets
+  title: Giant planets
+  from: PLA.07
+  pages:
+  - id: planetary-science/giant-planets/jupiter
+    title: Jupiter
+    summary: 'The largest planet: bulk properties, banded atmosphere, internal heat, magnetic field and its role in shaping the solar system.'
+    prerequisites:
+    - planetary-science/planetary-interiors/interiors-of-giant-planets
+    - planetary-science/planetary-atmospheres/giant-planet-atmospheric-dynamics
+  - id: planetary-science/giant-planets/saturn
+    title: Saturn
+    summary: 'The ringed gas giant: low density, helium depletion, hexagonal polar jet, axisymmetric magnetic field and seasonal changes.'
+    prerequisites:
+    - planetary-science/giant-planets/jupiter
+  - id: planetary-science/giant-planets/uranus
+    title: Uranus
+    summary: 'An ice giant tipped on its side: its extreme seasons, faint internal heat, offset magnetic field and possible origin of its tilt.'
+    prerequisites:
+    - planetary-science/planetary-interiors/interiors-of-giant-planets
+  - id: planetary-science/giant-planets/neptune
+    title: Neptune
+    summary: 'The outermost planet: strong winds, dark storms, internal heat source and its capture of Triton.'
+    prerequisites:
+    - planetary-science/giant-planets/uranus
+- id: planetary-science/major-moons
+  title: Major moons
+  from: PLA.08
+  pages:
+  - id: planetary-science/major-moons/galilean-moons
+    title: The Galilean moons
+    summary: The four large moons of Jupiter as a system, their density gradient, resonant orbits and contrasting surfaces.
+    prerequisites:
+    - planetary-science/magnetospheres-and-tides/mean-motion-resonances-among-satellites
+    - planetary-science/giant-planets/jupiter
+  - id: planetary-science/major-moons/io
+    title: Io
+    summary: The most volcanically active body known, heated by tides, with sulfur-rich lavas and plumes feeding Jupiter's magnetosphere.
+    prerequisites:
+    - planetary-science/major-moons/galilean-moons
+    - planetary-science/magnetospheres-and-tides/tidal-heating
+  - id: planetary-science/major-moons/subsurface-oceans-in-icy-moons
+    title: Subsurface oceans in icy moons
+    summary: How induced magnetic fields, gravity, libration and plumes reveal liquid water oceans beneath the ice of outer solar system moons.
+    prerequisites:
+    - planetary-science/magnetospheres-and-tides/tidal-heating
+    - planetary-science/magnetospheres-and-tides/tidal-deformation-and-love-numbers
+  - id: planetary-science/major-moons/europa
+    title: Europa
+    summary: Jupiter's ice-covered moon with a young fractured surface and a global ocean considered a prime target in the search for life.
+    prerequisites:
+    - planetary-science/major-moons/subsurface-oceans-in-icy-moons
+  - id: planetary-science/major-moons/ganymede
+    title: Ganymede
+    summary: The largest moon, with its own dynamo-generated magnetic field, grooved terrain and a deep internal ocean.
+    prerequisites:
+    - planetary-science/major-moons/galilean-moons
+    - planetary-science/magnetospheres-and-tides/planetary-dynamos
+  - id: planetary-science/major-moons/callisto
+    title: Callisto
+    summary: The heavily cratered, partially differentiated outer Galilean moon and what it shows about slow, cold accretion.
+    prerequisites:
+    - planetary-science/major-moons/galilean-moons
+    - planetary-science/planetary-interiors/moment-of-inertia-factor
+  - id: planetary-science/major-moons/titan
+    title: Titan
+    summary: Saturn's largest moon, the only moon with a thick atmosphere, a nitrogen-methane world with organic haze and dunes.
+    prerequisites:
+    - planetary-science/giant-planets/saturn
+    - planetary-science/planetary-atmospheres/clouds-and-hazes-in-planetary-atmospheres
+  - id: planetary-science/major-moons/methane-cycle-of-titan
+    title: The methane cycle, lakes and seas of Titan
+    summary: Titan's hydrological-like cycle of methane rain, rivers and polar seas, and its comparison with Earth's water cycle.
+    prerequisites:
+    - planetary-science/major-moons/titan
+  - id: planetary-science/major-moons/enceladus
+    title: Enceladus
+    summary: A small Saturnian moon venting water plumes from south polar fractures, revealing a salty ocean with organic molecules.
+    prerequisites:
+    - planetary-science/major-moons/subsurface-oceans-in-icy-moons
+    - planetary-science/surfaces-and-impacts/cryovolcanism
+  - id: planetary-science/major-moons/mid-sized-icy-moons-of-saturn
+    title: Saturn's mid-sized icy moons
+    summary: 'Mimas, Tethys, Dione, Rhea and Iapetus: their cratering, tectonics, densities and the two-tone surface of Iapetus.'
+    prerequisites:
+    - planetary-science/giant-planets/saturn
+  - id: planetary-science/major-moons/moons-of-uranus
+    title: The moons of Uranus
+    summary: Miranda, Ariel, Umbriel, Titania and Oberon, their varied geology and the puzzle of Miranda's patchwork surface.
+    prerequisites:
+    - planetary-science/giant-planets/uranus
+  - id: planetary-science/major-moons/triton
+    title: Triton
+    summary: Neptune's large retrograde moon, a captured Kuiper belt object with nitrogen geysers and a young surface.
+    prerequisites:
+    - planetary-science/giant-planets/neptune
+    - planetary-science/surfaces-and-impacts/cryovolcanism
+- id: planetary-science/planetary-rings
+  title: Planetary rings
+  from: PLA.09
+  pages:
+  - id: planetary-science/planetary-rings/planetary-ring-systems
+    title: Planetary ring systems
+    summary: 'The rings of the four giant planets compared: composition, particle sizes, optical depth and their likely origins.'
+    prerequisites:
+    - planetary-science/magnetospheres-and-tides/roche-limit
+  - id: planetary-science/planetary-rings/ring-dynamics
+    title: 'Ring dynamics: shepherd moons, gaps and density waves'
+    summary: How moons sculpt rings through resonances, confine narrow rings, open gaps and launch spiral density and bending waves.
+    prerequisites:
+    - planetary-science/planetary-rings/planetary-ring-systems
+    - planetary-science/magnetospheres-and-tides/mean-motion-resonances-among-satellites
+  - id: planetary-science/planetary-rings/rings-of-saturn
+    title: The rings of Saturn
+    summary: 'The main rings of Saturn in detail: structure, mass, age debate and what Cassini''s final orbits revealed.'
+    prerequisites:
+    - planetary-science/planetary-rings/ring-dynamics
+- id: planetary-science/small-bodies
+  title: Asteroids, comets and dwarf planets
+  from: PLA.10
+  pages:
+  - id: planetary-science/small-bodies/main-asteroid-belt
+    title: The main asteroid belt
+    summary: The distribution, total mass and orbital structure of asteroids between Mars and Jupiter and why no planet formed there.
+    prerequisites:
+    - planetary-science/solar-system-overview/architecture-of-the-solar-system
+  - id: planetary-science/small-bodies/kirkwood-gaps-and-asteroid-families
+    title: Kirkwood gaps and asteroid families
+    summary: Resonance gaps cleared by Jupiter and families of asteroids sharing orbits as fragments of past collisions.
+    prerequisites:
+    - planetary-science/small-bodies/main-asteroid-belt
+    - astrophysics/planetary-systems-and-exoplanets/solar-system-dynamics
+  - id: planetary-science/small-bodies/asteroid-spectral-types
+    title: Asteroid spectral types and composition
+    summary: The S, C, M and other taxonomic classes, their link to meteorites and to the composition gradient of the belt.
+    prerequisites:
+    - planetary-science/small-bodies/main-asteroid-belt
+    - planetary-science/surfaces-and-impacts/remote-sensing-of-planetary-surfaces
+  - id: planetary-science/small-bodies/rubble-piles-and-binary-asteroids
+    title: Rubble piles, rotation and binary asteroids
+    summary: Why most asteroids are loose aggregates, the spin barrier, and how binary and contact-binary asteroids form.
+    prerequisites:
+    - planetary-science/small-bodies/asteroid-spectral-types
+  - id: planetary-science/small-bodies/yarkovsky-and-yorp-effects
+    title: Yarkovsky and YORP effects
+    summary: Thermal recoil forces that slowly change asteroid orbits and spins, delivering material to resonances and to near-Earth space.
+    prerequisites:
+    - planetary-science/small-bodies/rubble-piles-and-binary-asteroids
+  - id: planetary-science/small-bodies/near-earth-objects-and-impact-hazard
+    title: Near-Earth objects and the impact hazard
+    summary: Populations and orbits of asteroids approaching Earth, impact probability, risk scales and the physics of deflection.
+    prerequisites:
+    - planetary-science/small-bodies/yarkovsky-and-yorp-effects
+    - planetary-science/surfaces-and-impacts/impact-cratering-mechanics
+  - id: planetary-science/small-bodies/trojans-and-centaurs
+    title: Trojan asteroids and centaurs
+    summary: Bodies trapped at the Lagrange points of planets and the unstable centaurs crossing giant planet orbits.
+    prerequisites:
+    - mechanics/gravitation-and-central-forces/lagrange-points
+    - planetary-science/small-bodies/main-asteroid-belt
+  - id: planetary-science/small-bodies/comets
+    title: 'Comets: nuclei, comae and tails'
+    summary: The structure of comet nuclei, sublimation-driven activity, dust and ion tails, and what missions found at comets.
+    prerequisites:
+    - planetary-science/solar-system-overview/snow-line-and-composition-gradient
+  - id: planetary-science/small-bodies/cometary-orbits-and-reservoirs
+    title: Short- and long-period comets and their reservoirs
+    summary: Jupiter-family and long-period comets, their dynamical lifetimes and their sources in the Kuiper belt, scattered disc and Oort cloud.
+    prerequisites:
+    - planetary-science/small-bodies/comets
+    - astrophysics/planetary-systems-and-exoplanets/solar-system-dynamics
+  - id: planetary-science/small-bodies/kuiper-belt
+    title: The Kuiper belt and scattered disc
+    summary: 'The belt of icy bodies beyond Neptune: classical, resonant and scattered populations and their record of planetary migration.'
+    prerequisites:
+    - planetary-science/solar-system-overview/giant-planet-migration-and-the-nice-model
+  - id: planetary-science/small-bodies/oort-cloud
+    title: The Oort cloud
+    summary: The distant spherical comet reservoir, its formation by planetary scattering and its perturbation by passing stars and the Galactic tide.
+    prerequisites:
+    - planetary-science/small-bodies/cometary-orbits-and-reservoirs
+  - id: planetary-science/small-bodies/interstellar-objects
+    title: Interstellar objects
+    summary: Bodies passing through the solar system on hyperbolic orbits, such as 1I/Oumuamua and 2I/Borisov, and what they say about other systems.
+    prerequisites:
+    - planetary-science/small-bodies/oort-cloud
+  - id: planetary-science/small-bodies/dwarf-planets
+    title: Dwarf planets
+    summary: 'The bodies large enough to be round but not orbit-clearing: their sizes, shapes, densities and locations.'
+    prerequisites:
+    - planetary-science/solar-system-overview/classification-of-solar-system-bodies
+    - planetary-science/small-bodies/kuiper-belt
+  - id: planetary-science/small-bodies/ceres
+    title: Ceres
+    summary: 'The largest body in the asteroid belt: a partially differentiated, water-rich dwarf planet with bright salt deposits.'
+    prerequisites:
+    - planetary-science/small-bodies/dwarf-planets
+    - planetary-science/small-bodies/main-asteroid-belt
+  - id: planetary-science/small-bodies/pluto-and-charon
+    title: Pluto and Charon
+    summary: 'The binary dwarf planet system: nitrogen glaciers, a hazy atmosphere, possible ocean and the large moon Charon.'
+    prerequisites:
+    - planetary-science/small-bodies/dwarf-planets
+  - id: planetary-science/small-bodies/large-trans-neptunian-objects
+    title: Eris, Haumea, Makemake and other large trans-Neptunian objects
+    summary: The largest known bodies beyond Pluto, their moons, rapid rotation of Haumea and the surface ices they carry.
+    prerequisites:
+    - planetary-science/small-bodies/pluto-and-charon
+- id: planetary-science/meteorites-and-dust
+  title: Meteors, meteorites and dust
+  from: PLA.11
+  pages:
+  - id: planetary-science/meteorites-and-dust/meteors-and-meteor-showers
+    title: Meteors and meteor showers
+    summary: The physics of meteors in the atmosphere and how showers arise when Earth crosses debris streams left by comets.
+    prerequisites:
+    - planetary-science/small-bodies/comets
+  - id: planetary-science/meteorites-and-dust/fireballs-and-meteoroid-entry
+    title: Fireballs and the atmospheric entry of meteoroids
+    summary: Ablation, deceleration and fragmentation of larger meteoroids, airbursts such as Chelyabinsk and the survival of meteorites.
+    prerequisites:
+    - planetary-science/meteorites-and-dust/meteors-and-meteor-showers
+    - aerospace-engineering/spaceflight/atmospheric-reentry
+  - id: planetary-science/meteorites-and-dust/meteorite-classification
+    title: Meteorite classification
+    summary: Chondrites, achondrites, irons and stony-irons, and how their composition traces parent bodies that did or did not melt.
+    prerequisites:
+    - planetary-science/planetary-interiors/planetary-differentiation
+    - planetary-science/small-bodies/asteroid-spectral-types
+  - id: planetary-science/meteorites-and-dust/chondrites-and-chondrules
+    title: Chondrites, chondrules and calcium-aluminium-rich inclusions
+    summary: The most primitive meteorites and their components, which record conditions and timescales in the solar nebula.
+    prerequisites:
+    - planetary-science/meteorites-and-dust/meteorite-classification
+    - planetary-science/solar-system-overview/radiometric-age-of-the-solar-system
+  - id: planetary-science/meteorites-and-dust/interplanetary-dust-and-zodiacal-light
+    title: Interplanetary dust and the zodiacal light
+    summary: The sources, dynamics and removal of dust in the solar system, including radiation pressure and Poynting-Robertson drag.
+    prerequisites:
+    - planetary-science/small-bodies/comets
+  - id: planetary-science/meteorites-and-dust/terrestrial-impact-structures
+    title: Terrestrial impact structures and mass extinctions
+    summary: Impact craters preserved on Earth, shock metamorphism as evidence, and the Chicxulub impact at the end of the Cretaceous.
+    prerequisites:
+    - planetary-science/surfaces-and-impacts/crater-morphology
+    - planetary-science/small-bodies/near-earth-objects-and-impact-hazard
+- id: planetary-science/exploration-methods
+  title: Methods of planetary exploration
+  from: PLA.12
+  pages:
+  - id: planetary-science/exploration-methods/spacecraft-mission-architectures
+    title: Flybys, orbiters, landers and sample return
+    summary: The main types of planetary mission, what each can measure and the trade-offs in mass, distance and risk that decide between them.
+    prerequisites:
+    - aerospace-engineering/spaceflight/interplanetary-trajectories
+  - id: planetary-science/exploration-methods/radio-science-and-gravity-mapping
+    title: 'Radio science: gravity mapping and radio occultation'
+    summary: How tracking a spacecraft's radio signal measures planetary gravity fields and how occultations probe atmospheres and rings.
+    prerequisites:
+    - planetary-science/exploration-methods/spacecraft-mission-architectures
+    - planetary-science/planetary-interiors/planetary-gravity-fields
+  - id: planetary-science/exploration-methods/planetary-radar
+    title: Planetary radar
+    summary: Ground-based and orbital radar used to measure rotation, shape, topography and subsurface ice of planets and asteroids.
+    prerequisites:
+    - signals-and-systems/communications/radar
+  - id: planetary-science/exploration-methods/stellar-occultations-by-solar-system-bodies
+    title: Stellar occultations by solar system bodies
+    summary: Timing the disappearance of a star behind a body to measure sizes, shapes, atmospheres and rings of distant objects.
+    prerequisites:
+    - planetary-science/solar-system-overview/architecture-of-the-solar-system
+  - id: planetary-science/exploration-methods/in-situ-planetary-instruments
+    title: 'In situ instruments: spectrometers, seismometers and rovers'
+    summary: Instruments that analyse a planet from its surface or atmosphere, from mass spectrometers to drills and rover laboratories.
+    prerequisites:
+    - planetary-science/exploration-methods/spacecraft-mission-architectures
+    - analytical-chemistry/spectroscopic-analysis/mass-spectrometry
+- id: planetary-science/astrobiology
+  title: Astrobiology basics
+  from: PLA.13
+  pages:
+  - id: planetary-science/astrobiology/habitability-in-the-solar-system
+    title: Habitability in the solar system
+    summary: The requirements of liquid water, energy and chemistry, and which places in the solar system meet them today or did in the past.
+    prerequisites:
+    - astrophysics/planetary-systems-and-exoplanets/exoplanet-atmospheres-and-habitability
+    - planetary-science/planetary-atmospheres/greenhouse-effect-on-terrestrial-planets
+  - id: planetary-science/astrobiology/prebiotic-chemistry-in-space
+    title: Prebiotic chemistry in space and on early Earth
+    summary: Organic molecules in meteorites, comets and interstellar clouds, and their possible role in the origin of life.
+    prerequisites:
+    - evolutionary-biology/history-of-life/origin-of-life
+    - planetary-science/meteorites-and-dust/chondrites-and-chondrules
+  - id: planetary-science/astrobiology/extremophiles-and-limits-of-life
+    title: Extremophiles and the limits of life
+    summary: Organisms that live in extreme heat, cold, salt, acidity or radiation, and what they suggest about where life could survive elsewhere.
+    prerequisites:
+    - planetary-science/astrobiology/habitability-in-the-solar-system
+  - id: planetary-science/astrobiology/biosignatures
+    title: Biosignatures
+    summary: Chemical, isotopic, morphological and atmospheric signs of life, and how false positives are ruled out.
+    prerequisites:
+    - planetary-science/astrobiology/extremophiles-and-limits-of-life
+  - id: planetary-science/astrobiology/search-for-life-on-mars
+    title: The search for life on Mars
+    summary: From the Viking experiments to modern rovers, the methods and results of looking for past or present life on Mars.
+    prerequisites:
+    - planetary-science/terrestrial-planets-and-the-moon/water-and-climate-history-of-mars
+    - planetary-science/astrobiology/biosignatures
+  - id: planetary-science/astrobiology/ocean-worlds-as-habitats
+    title: Ocean worlds as habitats
+    summary: Whether the oceans of Europa, Enceladus and Titan could support life, considering energy sources, chemistry and ice-shell exchange.
+    prerequisites:
+    - planetary-science/major-moons/subsurface-oceans-in-icy-moons
+    - planetary-science/astrobiology/biosignatures

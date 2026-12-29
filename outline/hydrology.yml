@@ -1,0 +1,159 @@
+area: hydrology
+title: "Hydrology"
+sections:
+  - id: hydrology/water-cycle
+    title: "The water cycle and its components"
+    from: HYD.01
+    pages:
+      - id: hydrology/water-cycle/hydrological-cycle
+        title: "The hydrological cycle"
+        summary: "Reservoirs of water on Earth, the fluxes between them, residence times and the energy that drives the cycle."
+        prerequisites: []
+      - id: hydrology/water-cycle/water-balance
+        title: "Water balance of a catchment"
+        summary: "The water balance equation linking precipitation, evapotranspiration, runoff and storage change, and the Budyko framework."
+        prerequisites: [hydrology/water-cycle/hydrological-cycle]
+      - id: hydrology/water-cycle/precipitation-measurement
+        title: "Precipitation measurement"
+        summary: "Rain gauges and their errors, snow gauges, radar and satellite rainfall estimates, and gauge networks."
+        prerequisites: [meteorology/clouds-and-precipitation/precipitation-processes]
+      - id: hydrology/water-cycle/areal-precipitation-and-design-storms
+        title: "Areal precipitation and design storms"
+        summary: "Averaging rainfall over a basin with Thiessen polygons and isohyets, intensity-duration-frequency curves and design storms."
+        prerequisites: [hydrology/water-cycle/precipitation-measurement]
+      - id: hydrology/water-cycle/evaporation-from-open-water
+        title: "Evaporation from open water"
+        summary: "Physics of evaporation, the energy balance and mass transfer methods, the Penman equation and evaporation pans."
+        prerequisites: [hydrology/water-cycle/water-balance, thermodynamics/temperature-and-heat/latent-heat]
+      - id: hydrology/water-cycle/evapotranspiration
+        title: "Evapotranspiration"
+        summary: "Transpiration and interception by vegetation, potential and actual evapotranspiration, and the Penman-Monteith equation."
+        prerequisites: [hydrology/water-cycle/evaporation-from-open-water, botany/plant-physiology/transpiration-and-cohesion-tension]
+      - id: hydrology/water-cycle/snow-hydrology
+        title: "Snow hydrology and snowmelt"
+        summary: "Snowpack accumulation and properties, the snowmelt energy balance, degree-day models and snow-fed river regimes."
+        prerequisites: [hydrology/water-cycle/water-balance, meteorology/atmosphere/surface-energy-balance]
+  - id: hydrology/surface-water
+    title: "Surface water"
+    from: HYD.02
+    pages:
+      - id: hydrology/surface-water/soil-moisture-and-the-unsaturated-zone
+        title: "Soil moisture and the unsaturated zone"
+        summary: "Water held in soil pores, soil water potential, retention curves, field capacity and wilting point, and the Richards equation."
+        prerequisites: [structural-engineering/geotechnical-and-hydraulic-engineering/soil-phase-relations, botany/plant-physiology/water-potential]
+      - id: hydrology/surface-water/infiltration
+        title: "Infiltration"
+        summary: "How rain enters the soil, infiltration capacity, the Horton and Green-Ampt models, and the effect of land use."
+        prerequisites: [hydrology/surface-water/soil-moisture-and-the-unsaturated-zone]
+      - id: hydrology/surface-water/runoff-generation
+        title: "Runoff generation"
+        summary: "Infiltration-excess and saturation-excess overland flow, subsurface stormflow, and variable source areas."
+        prerequisites: [hydrology/surface-water/infiltration]
+      - id: hydrology/surface-water/drainage-basins
+        title: "Drainage basins and their morphometry"
+        summary: "Watersheds and divides, stream ordering, drainage density, basin shape and how they influence runoff."
+        prerequisites: [hydrology/water-cycle/hydrological-cycle]
+      - id: hydrology/surface-water/hydrographs-and-baseflow
+        title: "Streamflow hydrographs and baseflow"
+        summary: "Shape of the storm hydrograph, lag time, recession curves and separating quickflow from baseflow."
+        prerequisites: [hydrology/surface-water/runoff-generation, hydrology/surface-water/drainage-basins]
+      - id: hydrology/surface-water/unit-hydrograph
+        title: "Unit hydrograph"
+        summary: "Linear response of a basin to rainfall excess, deriving and applying the unit hydrograph, and synthetic unit hydrographs."
+        prerequisites: [hydrology/surface-water/hydrographs-and-baseflow]
+      - id: hydrology/surface-water/river-discharge-measurement
+        title: "River discharge measurement"
+        summary: "Velocity-area gauging with current meters and acoustic profilers, weirs and flumes, stage recorders and rating curves."
+        prerequisites: [structural-engineering/geotechnical-and-hydraulic-engineering/open-channel-flow, energy-engineering/fluid-machinery/flow-measurement]
+      - id: hydrology/surface-water/flood-routing
+        title: "Flood routing"
+        summary: "How a flood wave moves and attenuates along a river and through a reservoir, Muskingum and level-pool routing."
+        prerequisites: [hydrology/surface-water/unit-hydrograph, structural-engineering/geotechnical-and-hydraulic-engineering/open-channel-flow]
+      - id: hydrology/surface-water/flood-frequency-analysis
+        title: "Flood frequency analysis"
+        summary: "Annual maxima, return periods, extreme value distributions such as Gumbel, and fitting and extrapolating flood records."
+        prerequisites: [hydrology/surface-water/river-discharge-measurement, probability-and-statistics/stochastic-processes/poisson-process]
+      - id: hydrology/surface-water/floods-and-flood-risk
+        title: "Floods and flood risk"
+        summary: "River, flash, coastal and urban floods, floodplain mapping, flood defences and the components of flood risk."
+        prerequisites: [hydrology/surface-water/flood-frequency-analysis]
+      - id: hydrology/surface-water/droughts
+        title: "Droughts"
+        summary: "Meteorological, agricultural and hydrological drought, drought indices such as SPI and PDSI, and how droughts propagate."
+        prerequisites: [hydrology/water-cycle/water-balance]
+      - id: hydrology/surface-water/lakes
+        title: "Lake hydrology"
+        summary: "Lake water balances, residence time, thermal stratification and seasonal turnover, and closed-basin lakes."
+        prerequisites: [hydrology/water-cycle/water-balance, fluid-dynamics/geophysical-and-astrophysical-fluid-dynamics/stratification]
+      - id: hydrology/surface-water/reservoirs
+        title: "Reservoirs and their operation"
+        summary: "Storage-yield analysis, the Rippl diagram, reservoir sedimentation and the effects of dams on rivers."
+        prerequisites: [hydrology/surface-water/lakes, hydrology/surface-water/flood-routing]
+  - id: hydrology/groundwater
+    title: "Groundwater"
+    from: HYD.03
+    pages:
+      - id: hydrology/groundwater/aquifers-and-aquitards
+        title: "Aquifers and aquitards"
+        summary: "Confined and unconfined aquifers, perched water, the water table, and the rocks and sediments that make good aquifers."
+        prerequisites: [hydrology/water-cycle/hydrological-cycle, geology/weathering-and-sedimentary-rocks/clastic-sedimentary-rocks]
+      - id: hydrology/groundwater/porosity-and-storage-in-aquifers
+        title: "Porosity and storage in aquifers"
+        summary: "Total and effective porosity, specific yield, specific storage and storativity of confined and unconfined aquifers."
+        prerequisites: [hydrology/groundwater/aquifers-and-aquitards, structural-engineering/geotechnical-and-hydraulic-engineering/soil-phase-relations]
+      - id: hydrology/groundwater/hydraulic-conductivity
+        title: "Hydraulic conductivity and permeability"
+        summary: "Intrinsic permeability versus hydraulic conductivity, typical values, heterogeneity and anisotropy, and how they are measured."
+        prerequisites: [hydrology/groundwater/porosity-and-storage-in-aquifers, structural-engineering/geotechnical-and-hydraulic-engineering/seepage-through-soils]
+      - id: hydrology/groundwater/groundwater-flow-equation
+        title: "Groundwater flow equation"
+        summary: "Combining Darcy's law with conservation of mass to obtain the diffusion equation for hydraulic head, and boundary conditions."
+        prerequisites: [hydrology/groundwater/hydraulic-conductivity, differential-equations/partial-differential-equations/heat-equation]
+      - id: hydrology/groundwater/regional-groundwater-flow
+        title: "Regional groundwater flow systems"
+        summary: "Recharge and discharge areas, Toth flow systems, flow nets in aquifers and travel times of groundwater."
+        prerequisites: [hydrology/groundwater/hydraulic-conductivity]
+      - id: hydrology/groundwater/well-hydraulics
+        title: "Well hydraulics and pumping tests"
+        summary: "Drawdown around pumping wells, the Thiem and Theis solutions, cones of depression and analysis of pumping tests."
+        prerequisites: [hydrology/groundwater/groundwater-flow-equation]
+      - id: hydrology/groundwater/groundwater-recharge
+        title: "Groundwater recharge"
+        summary: "Diffuse and focused recharge, methods to estimate it from water balance, tracers and water-table fluctuations."
+        prerequisites: [hydrology/groundwater/regional-groundwater-flow, hydrology/surface-water/infiltration]
+      - id: hydrology/groundwater/groundwater-surface-water-interaction
+        title: "Groundwater and surface water interaction"
+        summary: "Gaining and losing streams, the hyporheic zone, springs, and groundwater-fed wetlands and lakes."
+        prerequisites: [hydrology/groundwater/regional-groundwater-flow, hydrology/surface-water/hydrographs-and-baseflow]
+      - id: hydrology/groundwater/karst-hydrogeology
+        title: "Karst hydrogeology"
+        summary: "Flow through conduits and fractures in limestone, springs, rapid recharge, tracer tests and vulnerability to pollution."
+        prerequisites: [hydrology/groundwater/aquifers-and-aquitards, geology/geomorphology/karst-and-caves]
+      - id: hydrology/groundwater/contaminant-transport-in-groundwater
+        title: "Contaminant transport in groundwater"
+        summary: "Advection, dispersion, sorption and decay of solutes, the advection-dispersion equation and contaminant plumes."
+        prerequisites: [hydrology/groundwater/groundwater-flow-equation]
+      - id: hydrology/groundwater/saltwater-intrusion
+        title: "Saltwater intrusion in coastal aquifers"
+        summary: "The freshwater-saltwater interface, the Ghyben-Herzberg relation, and intrusion caused by over-pumping."
+        prerequisites: [hydrology/groundwater/regional-groundwater-flow, hydrology/groundwater/well-hydraulics]
+      - id: hydrology/groundwater/land-subsidence-from-groundwater
+        title: "Land subsidence from groundwater pumping"
+        summary: "Compaction of aquifer systems as heads fall, effective stress, and examples of subsiding cities and valleys."
+        prerequisites: [hydrology/groundwater/well-hydraulics, structural-engineering/geotechnical-and-hydraulic-engineering/effective-stress]
+  - id: hydrology/water-quality
+    title: "Water quality"
+    from: HYD.04
+    pages:
+      - id: hydrology/water-quality/water-quality-parameters
+        title: "Water quality parameters"
+        summary: "Temperature, pH, conductivity, turbidity, dissolved solids, nutrients and pathogens as measures of water quality."
+        prerequisites: [environmental-chemistry/water-and-carbon/water-hardness-and-treatment]
+      - id: hydrology/water-quality/dissolved-oxygen-in-rivers
+        title: "Dissolved oxygen in rivers"
+        summary: "Biochemical oxygen demand, reaeration and the Streeter-Phelps oxygen sag curve downstream of a pollution source."
+        prerequisites: [hydrology/water-quality/water-quality-parameters]
+      - id: hydrology/water-quality/sediment-load-of-rivers
+        title: "Sediment load of rivers"
+        summary: "Suspended and bed load measurement, sediment rating curves, sediment yield of basins and its controls."
+        prerequisites: [hydrology/surface-water/river-discharge-measurement, geology/weathering-and-sedimentary-rocks/erosion-and-sediment-transport]

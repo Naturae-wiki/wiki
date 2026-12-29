@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 420" width="660" height="420" font-family="sans-serif">
+<path d="M90 40 L90 360 L610 360" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M90 360 L90 365" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M184.6 360 L184.6 365" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M296.5 360 L296.5 365" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M433.4 360 L433.4 365" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M610 360 L610 365" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M85 324.4 L90 324.4" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M85 253.3 L90 253.3" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M85 182.2 L90 182.2" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M85 111.1 L90 111.1" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M85 40 L90 40" fill="none" stroke="#2b2724" stroke-width="1.5"/>
+<path d="M164.5 345.8 L194.9 324.4 L205.4 306.7" fill="none" stroke="#8a837c" stroke-width="3"/>
+<path d="M205.4 306.7 L296.5 292.4 L321.6 285.3" fill="none" stroke="#2F5D7C" stroke-width="3"/>
+<path d="M321.6 285.3 L361.2 239.1 L389.1 210.7 L418.3 153.8 L449 111.1 L481.3 84.8" fill="none" stroke="#8C3B2E" stroke-width="3"/>
+<path d="M481.3 84.8 L347.7 200" fill="none" stroke="#2b2724" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M347.7 200 L356.2 197.2 L351.7 191.9 Z" fill="#2b2724"/>
+<circle cx="194.9" cy="324.4" r="5" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="296.5" cy="292.4" r="5" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="361.2" cy="239.1" r="5" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="389.1" cy="210.7" r="5" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="347.7" cy="200" r="5" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<circle cx="481.3" cy="84.8" r="5" fill="#ffffff" stroke="#2b2724" stroke-width="1.5"/>
+<text x="90" y="379.2" font-size="12" fill="#2b2724" text-anchor="middle">7000 K</text>
+<text x="184.6" y="379.2" font-size="12" fill="#2b2724" text-anchor="middle">6000 K</text>
+<text x="296.5" y="379.2" font-size="12" fill="#2b2724" text-anchor="middle">5000 K</text>
+<text x="433.4" y="379.2" font-size="12" fill="#2b2724" text-anchor="middle">4000 K</text>
+<text x="610" y="379.2" font-size="12" fill="#2b2724" text-anchor="middle">3000 K</text>
+<text x="81" y="328.6" font-size="12" fill="#2b2724" text-anchor="end">1</text>
+<text x="81" y="257.5" font-size="12" fill="#2b2724" text-anchor="end">10</text>
+<text x="81" y="186.4" font-size="12" fill="#2b2724" text-anchor="end">100</text>
+<text x="81" y="115.3" font-size="12" fill="#2b2724" text-anchor="end">1000</text>
+<text x="81" y="44.2" font-size="12" fill="#2b2724" text-anchor="end">10000</text>
+<text x="350" y="398.6" font-size="13" fill="#2b2724" text-anchor="middle">surface temperature (hotter to the left)</text>
+<text x="90" y="30.6" font-size="13" fill="#2b2724">luminosity (L_sun)</text>
+<text x="206.9" y="329" font-size="13" fill="#2b2724">main sequence</text>
+<text x="308.5" y="297" font-size="13" fill="#2b2724">subgiant branch</text>
+<text x="375.2" y="243.7" font-size="13" fill="#2b2724">first dredge-up</text>
+<text x="403.1" y="215.2" font-size="13" fill="#2b2724">RGB bump</text>
+<text x="333.7" y="204.6" font-size="13" fill="#2b2724" text-anchor="end">core helium burning (red clump)</text>
+<text x="469.3" y="89.4" font-size="13" fill="#2b2724" text-anchor="end">tip: helium flash</text>
+<text x="441.2" y="169" font-size="13" fill="#8C3B2E">red giant branch</text>
+</svg>
