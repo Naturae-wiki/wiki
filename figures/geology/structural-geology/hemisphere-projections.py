@@ -1,0 +1,48 @@
+import sys
+from pathlib import Path
+sys.path.insert(0, str(next(p for p in Path(__file__).resolve().parents if p.name == "figures")))
+from naturae import plt, np, INK, RED, BLUE, GREEN, OCHRE, arrow, bare, save
+
+# Vertical section through the reference sphere: the two ways of sending a line to the paper.
+fig, axs = plt.subplots(1, 2, figsize=(7.4, 3.6))
+pl = np.radians(35)
+P = np.array([np.cos(pl), -np.sin(pl)])
+a = np.linspace(np.pi, 2 * np.pi, 40)
+u = np.linspace(0, np.pi, 40)
+for ax in axs:
+    ax.plot(np.cos(a), np.sin(a), color=INK, lw=1.6)
+    ax.plot([-1, 1], [0, 0], color=INK, lw=1)
+    ax.plot([0, P[0]], [0, P[1]], color=RED, lw=2.2)
+    ax.plot(*P, "o", color=RED, ms=6)
+    ax.text(P[0] + .06, P[1] - .1, "P", color=RED)
+    t = np.linspace(-pl, 0, 12)
+    ax.plot(.3 * np.cos(t), .3 * np.sin(t), color=INK, lw=1)
+    ax.text(.36, -.18, "$p$", fontsize=12)
+    t = np.linspace(-np.pi / 2, -pl, 12)
+    ax.plot(.2 * np.cos(t), .2 * np.sin(t), color=INK, lw=1)
+    ax.text(.08, -.4, r"$\psi$", fontsize=12)
+    ax.plot([0, 0], [0, -1], color=INK, lw=.8, ls=":")
+    bare(ax)
+    ax.set_ylim(-1.45, 1.25)
+    ax.set_xlim(-1.2, 1.55)
+ax = axs[0]
+ax.plot(np.cos(u), np.sin(u), color=INK, lw=.8, ls=":")
+Z = np.array([0, 1])
+q = P[0] / (1 - P[1])
+ax.plot([0, P[0]], [1, P[1]], color=BLUE, lw=1.6, ls="--")
+ax.plot(0, 1, "o", color=BLUE, ms=5)
+ax.text(.07, 1.07, "zenith", color=BLUE)
+ax.plot(q, 0, "s", color=BLUE, ms=7)
+ax.text(q + .02, .1, "P′", color=BLUE)
+ax.text(0, -1.4, "equal angle", ha="center")
+ax = axs[1]
+d = np.hypot(P[0], P[1] + 1)
+ax.plot([-1.2, 1.5], [-1, -1], color=INK, lw=1)
+ax.plot([0, P[0]], [-1, P[1]], color=BLUE, lw=1.6, ls="--")
+t = np.linspace(0, np.arctan2(P[1] + 1, P[0]), 20)
+ax.plot(d * np.cos(t), -1 + d * np.sin(t), color=BLUE, lw=1.6)
+ax.plot(d, -1, "s", color=BLUE, ms=7)
+ax.text(d + .06, -.92, "P′", color=BLUE)
+ax.text(-.12, -.93, "S", ha="center")
+ax.text(0, -1.4, "equal area", ha="center")
+save(fig)

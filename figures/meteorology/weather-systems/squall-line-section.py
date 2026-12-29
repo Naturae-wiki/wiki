@@ -1,0 +1,32 @@
+"""Sketch: section across a mature squall line moving right, with the surface pressure trace below."""
+import sys
+from pathlib import Path
+sys.path.insert(0, str(next(p for p in Path(__file__).resolve().parents if p.name == "figures")))
+from naturae import plt, np, INK, RED, BLUE, OCHRE, arrow, save
+
+fig, (ax, bx) = plt.subplots(2, 1, figsize=(8, 5.4), sharex=True, gridspec_kw=dict(height_ratios=[2.7, 1]))
+cl = np.array([(-190, 5), (-205, 9), (-190, 12), (60, 12.6), (95, 12), (60, 11.2), (22, 10.4), (12, 6), (6, 1.4), (-14, 1.6), (-45, 4.4)])
+ax.fill(cl[:, 0], cl[:, 1], color=INK, alpha=.14, lw=0)
+x = np.array([-170, -120, -60, -20, -8, 0]); h = np.array([.5, 1.0, 1.5, 1.7, 1.4, 0])
+ax.fill(np.r_[x, -170], np.r_[h, 0], color=BLUE, alpha=.3, lw=0)
+for u in np.arange(-24, 0, 6): ax.plot([u, u - 3], [6, .1], color=INK, lw=1.6)
+for u in np.arange(-160, -50, 20): ax.plot([u, u - 3], [4.4, .1], color=INK, lw=.8, ls=":")
+kw = dict(arrowstyle="-|>", lw=2.2)
+ax.annotate("", xy=(-2, 9.6), xytext=(100, .8), arrowprops=dict(color=RED, connectionstyle="arc3,rad=-.42", **kw))
+ax.annotate("", xy=(-175, 9.2), xytext=(-8, 9.4), arrowprops=dict(color=RED, connectionstyle="arc3,rad=-.08", **kw))
+ax.annotate("", xy=(-30, .9), xytext=(-215, 5.4), arrowprops=dict(color=BLUE, ls="--", connectionstyle="arc3,rad=.12", **kw))
+ax.text(103, 1.3, "warm, moist\ninflow", fontsize=9, va="center", ha="left")
+ax.text(-212, 3.0, "rear\ninflow", fontsize=9, ha="center")
+ax.text(-95, .35, "cold pool", fontsize=9, ha="center", bbox=dict(fc="#cfd9df", ec="none", pad=1))
+ax.text(-105, 13.1, "stratiform region", ha="center", fontsize=9); ax.text(-5, 13.1, "convective line", ha="center", fontsize=9)
+ax.text(5, .3, "gust front", fontsize=9)
+ax.annotate("", xy=(140, 7), xytext=(95, 7), arrowprops=dict(color=INK, **kw)); ax.text(117, 7.5, "motion", ha="center", fontsize=9)
+ax.set(xlim=(-240, 150), ylim=(0, 14.2), ylabel="height (km)", yticks=[0, 4, 8, 12])
+s = np.linspace(-240, 150, 79)
+p = 3.2 / (1 + np.exp((s - 0) / 3)) * np.exp(-np.clip(-s - 25, 0, None) / 60) - 1.8 * np.exp(-((s + 175) / 22) ** 2) - .8 * np.exp(-((s - 22) / 16) ** 2)
+bx.axhline(0, color=INK, lw=.6, ls=":")
+bx.plot(s, p, color=INK)
+bx.text(-60, 2.6, "mesohigh", ha="right", fontsize=9); bx.text(-150, -1.7, "wake low", fontsize=9); bx.text(35, -1.3, "pre-squall low", fontsize=9)
+bx.set(ylim=(-2.4, 3.8), ylabel="surface pressure\nchange (hPa)", yticks=[-2, 0, 2], xticks=[-200, -100, 0, 100], xlabel="distance ahead of the gust front (km)")
+fig.align_ylabels(); fig.tight_layout()
+save(fig)
